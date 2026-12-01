@@ -7,8 +7,8 @@ const T = {
   en: {home: "Disciplines", search: "Search a lesson", results: "%n results", more: "Showing the first 50.", start: "Start", next: "Continue", check: "Check", ok: "Correct. ", no: "Not yet. ", hint: "Hint", done: "Lesson finished", score: "First-try score", back: "Back", lessons: "lessons", foot: "Local, no account, no tracking. Draft: AI-written, unreviewed lessons.", ans: "Your answer", skip: "Skip", up: "Move up", down: "Move down", pick: "choose…", nextLesson: "Next lesson", completed: "done", reset: "Reset progress", resetq: "Delete all progress on this device?", min: "min", steps: "steps", empty: "No lesson matches.", multi: "More than one answer is correct.", order: "Your order", show: "Show answer", right: "Correct answer: ", grade: "Grade", dark: "Dark theme", light: "Light theme", review: "Review", hero1: "Learn by discovering, one step at a time", hero2: "Interactive lessons following the Romanian school curriculum. Free, offline, no tracking.", iamL: "I'm a learner", iamT: "I'm a parent or teacher", why: "Why?", cont: "Continue", good: "That's it! ", exit: "Leave lesson", sparks: "points", cd1: "Color half of the shape.", cd2: "Write a recursive function.", cd3: "Complete the expression.", cd4: "How many marbles make a volume of 40?", cd5: "Put the steps in order.", cd6: "When is sin(x) equal to −1?", cd7: "Find the missing angle.", reviewDue: "%n cards to review now", reviewNone: "Review cards appear here after you finish lessons that have them.", listen: "Listen", stopl: "Stop", transcript: "Transcript", media: "Media", reviewDone: "Review finished", cards: "cards"},
 };
 let lang = (navigator.language || "ro").startsWith("en") ? "en" : "ro", idx = null; const cache = {};
-Object.assign(T.ro, {tapcat: "Atinge un element, apoi coșul potrivit.", putin: "Pune aici", remove: "scoate", tapmatch: "Atinge un element din stânga, apoi perechea lui din dreapta. Atinge o pereche ca s-o desfaci.", pts: "Puncte puse", gridhelp: "Atinge grila sau folosește săgețile; Enter pune sau scoate un punct.", sliderL: "Valoare", slope: "Panta m", icpt: "Termenul liber b", tapreg: "Atinge zona potrivită din imagine.", drag: "Trage pentru a muta", tapw: "Atinge cuvintele potrivite.", fillh: "Completează spațiile.", line: "Dreapta ta", yours: "Răspunsul tău"});
-Object.assign(T.en, {tapcat: "Tap an item, then the matching bin.", putin: "Put here", remove: "remove", tapmatch: "Tap an item on the left, then its pair on the right. Tap a pair to undo it.", pts: "Points placed", gridhelp: "Tap the grid or use the arrow keys; Enter adds or removes a point.", sliderL: "Value", slope: "Slope m", icpt: "Intercept b", tapreg: "Tap the matching area of the image.", drag: "Drag to move", tapw: "Tap the matching words.", fillh: "Fill in the blanks.", line: "Your line", yours: "Your answer"});
+Object.assign(T.ro, {axis: "Sau mută punctul pe axă:", tapcat: "Atinge un element, apoi coșul potrivit.", putin: "Pune aici", remove: "scoate", tapmatch: "Atinge un element din stânga, apoi perechea lui din dreapta. Atinge o pereche ca s-o desfaci.", pts: "Puncte puse", gridhelp: "Atinge grila sau folosește săgețile; Enter pune sau scoate un punct.", sliderL: "Valoare", slope: "Panta m", icpt: "Termenul liber b", tapreg: "Atinge zona potrivită din imagine.", drag: "Trage pentru a muta", tapw: "Atinge cuvintele potrivite.", fillh: "Completează spațiile.", line: "Dreapta ta", yours: "Răspunsul tău"});
+Object.assign(T.en, {axis: "Or move the point on the line:", tapcat: "Tap an item, then the matching bin.", putin: "Put here", remove: "remove", tapmatch: "Tap an item on the left, then its pair on the right. Tap a pair to undo it.", pts: "Points placed", gridhelp: "Tap the grid or use the arrow keys; Enter adds or removes a point.", sliderL: "Value", slope: "Slope m", icpt: "Intercept b", tapreg: "Tap the matching area of the image.", drag: "Drag to move", tapw: "Tap the matching words.", fillh: "Fill in the blanks.", line: "Your line", yours: "Your answer"});
 const t = k => T[lang][k], tx = s => E.tex(s);
 const store = {
   get() { try { return JSON.parse(localStorage.getItem("ahaorbis.progress") || "{}"); } catch (_) { return {}; } },
@@ -156,7 +156,10 @@ function run(l, nextL, code) {
     else if (s.type === "numeric" || s.type === "expression") {
       const inp = el("input", {type: "text", inputmode: s.type === "numeric" ? "decimal" : "text", autocomplete: "off", "aria-label": t("ans")});
       inp.onkeydown = e => { if (e.key === "Enter") finish(E.check(s, inp.value)); };
-      card.append(inp); foot.append(checkBtn(() => inp.value)); extras();
+      card.append(inp);
+      const ax = s.type === "numeric" ? numAxis(s.answer) : null;
+      if (ax) { const w = wSlider(ax, true, v => { inp.value = fmtN(v); }); inp.addEventListener("input", () => { const n = E.parseNum(inp.value); if (isFinite(n)) w.ext(n); }); card.append(el("p", {class: "sm"}, t("axis")), w.node); }
+      foot.append(checkBtn(() => inp.value)); extras();
     } else if (s.type === "choice") {
       const multi = (s.answer.correct || []).length > 1, picked = new Set(), bs = [];
       if (multi) card.append(el("p", {class: "sm"}, t("multi")));
@@ -216,6 +219,15 @@ function run(l, nextL, code) {
 const NS = "http://www.w3.org/2000/svg";
 const sv = (tag, a = {}, ...k) => { const e = document.createElementNS(NS, tag); for (const [x, v] of Object.entries(a)) e.setAttribute(x, v); for (const c of k) if (c != null) e.append(c); return e; };
 const fmtN = n => String(Math.round(n * 1000) / 1000).replace(".", lang === "ro" ? "," : ".");
+// A number line for any numeric step whose key is a plain number: range inferred, never reveals the key beyond a coarse scale.
+function numAxis(ans) {
+  const v = Number(ans && ans.value); if (!isFinite(v) || Math.abs(v) > 1e6) return null;
+  const dec = Math.min(3, (String(v).split(".")[1] || "").length), step = Math.pow(10, -dec);
+  const nice = x => { const e = Math.pow(10, Math.floor(Math.log10(x))), m = x / e; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * e; };
+  const hi = v >= 0 ? nice(Math.max(2 * v, 10 * step * 10)) : nice(Math.max(Math.abs(v) / 2, 10)), lo = v >= 0 ? 0 : -nice(Math.max(2 * Math.abs(v), 10));
+  let st = step; while ((hi - lo) / st > 1000) { st *= 10; if (Math.abs(v / st - Math.round(v / st)) > 1e-9) return null; }
+  return {min: lo, max: hi, step: st, start: lo};
+}
 function wSlider(p, line, on) {
   const min = +p.min, max = +p.max, step = +(p.step || 1); let v = p.start != null ? +p.start : min;
   const out = el("output", {class: "big", "aria-live": "off"}), unit = p.unit ? " " + p.unit : "";
@@ -226,12 +238,12 @@ function wSlider(p, line, on) {
   const fill = sv("rect", {x: 5, y: 7.5, height: 3, rx: 1.5, class: "wf"}), dot = sv("circle", {cy: 9, r: 3.2, class: "wd"});
   if (!line) svg.append(fill); svg.append(dot);
   const draw = () => { out.textContent = fmtN(v) + unit; fill.setAttribute("width", Math.max(0, X(v) - 5)); dot.setAttribute("cx", X(v)); inp.value = v; inp.setAttribute("aria-valuetext", out.textContent); };
-  const set = x => { v = Math.min(max, Math.max(min, Math.round((x - min) / step) * step + min)); v = Math.round(v * 1e6) / 1e6; draw(); on(); };
+  const snap = x => { v = Math.min(max, Math.max(min, Math.round((x - min) / step) * step + min)); v = Math.round(v * 1e6) / 1e6; draw(); }, set = x => { snap(x); on(v); };
   inp.oninput = () => set(+inp.value);
   let dr = false; const at = e => { const r = svg.getBoundingClientRect(); return min + (max - min) * Math.min(1, Math.max(0, ((e.clientX - r.left) / r.width * 100 - 5) / 90)); };
   svg.onpointerdown = e => { dr = true; svg.setPointerCapture(e.pointerId); set(at(e)); }; svg.onpointermove = e => { if (dr) set(at(e)); }; svg.onpointerup = () => { dr = false; };
   draw();
-  return {node: el("div", {class: "widget"}, out, svg, inp), get: () => v};
+  return {node: el("div", {class: "widget"}, out, svg, inp), get: () => v, ext: snap};
 }
 function gridBox(p) {
   const x0 = +(p.xmin != null ? p.xmin : -5), x1 = +(p.xmax != null ? p.xmax : 5), y0 = +(p.ymin != null ? p.ymin : -5), y1 = +(p.ymax != null ? p.ymax : 5), u = 20, pad = 16;
