@@ -37,7 +37,14 @@
   if (canSpeak) panel.append(rd);
   panel.append(rs);
   function sync() { pc.textContent = st.fs + "%"; for (const k in tg) tg[k].setAttribute("aria-pressed", st[k] ? "true" : "false"); }
-  const setOpen = o => { panel.hidden = !o; open.setAttribute("aria-expanded", String(o)); if (o) dn.focus(); else open.focus(); };
+  function place() {
+    if (!panel.classList.contains("a11y-panel-top") || panel.hidden) return;
+    const r = open.getBoundingClientRect(), w = panel.offsetWidth, vw = document.documentElement.clientWidth;
+    panel.style.top = Math.round(r.bottom + 8) + "px"; panel.style.right = "auto";
+    panel.style.left = Math.round(Math.max(8, Math.min(r.left + r.width / 2 - w / 2, vw - w - 8))) + "px";
+  }
+  addEventListener("resize", place);
+  const setOpen = o => { panel.hidden = !o; place(); open.setAttribute("aria-expanded", String(o)); if (o) dn.focus(); else open.focus(); };
   open.onclick = () => setOpen(panel.hidden); x.onclick = () => setOpen(false);
   panel.addEventListener("keydown", ev => { if (ev.key === "Escape") setOpen(false); });
   const host = document.querySelector("header .tools, header .bar");
