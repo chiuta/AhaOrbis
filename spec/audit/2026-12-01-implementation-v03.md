@@ -1,0 +1,24 @@
+<!--
+SPDX-FileCopyrightText: 2026 AhaOrbis contributors
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+# v0.3 implementation: what exists, what does not
+
+Clean-room: ideas only from `2026-12-01-global-competitors-ideas.md`; no names, texts, banks or code from other products.
+
+## Implemented (tested in a local headless browser + engine tests)
+- Parametric exercises (`gen` blocks; 12 steps in 6 lessons) in practice mode, checked by engine tests and a sympy-based validator.
+- Answer-key audit (`tools/validate/audit_keys.py`); it found and fixed one real defect.
+- Hint ladder with "show solution" after 3 misses; "second wind" XP for steps solved after a miss.
+- Orbit scheduler (stability/difficulty), prerequisite-graph partial credit, earned rest days, deep-step streak, week-vs-best "ghost".
+- Search with diacritic folding; placement test per discipline; frontier/known orbit nodes; checkpoint mix.
+- Exam simulation (timer, no hints, answer key, per-lesson breakdown); pilot kit (deterministic pre/post, CSV).
+- Predict-then-see gate for widgets; free-play shelf (fraction bands, number-line hop, mystery balance, geoboard with Pick check).
+- Class pack without server: ECDSA P-256 signed result strings. **Tamper-evident only**: it does not stop a student from cheating inside the app, and a student can mint a new key.
+- Anki TSV export, printable worksheet with answer key, reviewer flag export (JSON), calm mode, little-ones mode.
+
+## Not done
+Code-step runner (C15), audio for little ones, Kolibri/SCORM export, optional local-model tutor (C10), story panels / wordless lessons (D13/D14).
+
+## Limits of verification
+Local Chrome only; no devices (APK/IPA), no screen reader or human accessibility audit; axe not re-run on the new screens. The key audit checks structure and consistency, not mathematical or pedagogical correctness. All lessons remain AI-drafted and unreviewed.

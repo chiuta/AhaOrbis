@@ -50,6 +50,7 @@ steps:
   prompt: Un triunghi dreptunghic are catetele de **6 cm** și **8 cm**. Cât măsoară ipotenuza, în cm?
   answer:
     value: 10
+  gen: {"prompt": "Un triunghi dreptunghic are catetele de **{a} cm** și **{b} cm**. Cât măsoară ipotenuza, în cm?", "vars": {"m": [2, 6], "n": [1, 5]}, "derive": {"a": "m^2-n^2", "b": "2*m*n", "c": "m^2+n^2"}, "where": ["n < m"], "value": "c", "wrong": [{"value": "a+b", "feedback": "Ai adunat catetele. Ipotenuza se află cu teorema lui Pitagora: $c^2 = a^2 + b^2$."}], "hints": ["Calculează {a}² + {b}².", "Ipotenuza este rădăcina pătrată a sumei."], "on_correct": "$\\sqrt{{a}^2+{b}^2} = {=}$ cm."}
   verify:
     sympy: sqrt(6**2+8**2)
   hints:
@@ -74,6 +75,7 @@ steps:
   prompt: Ipotenuza unui triunghi dreptunghic măsoară **13 cm**, iar o catetă **5 cm**. Cât măsoară cealaltă catetă, în cm?
   answer:
     value: 12
+  gen: {"prompt": "Ipotenuza unui triunghi dreptunghic măsoară **{c} cm**, iar o catetă **{a} cm**. Cât măsoară cealaltă catetă, în cm?", "vars": {"m": [2, 6], "n": [1, 5]}, "derive": {"a": "m^2-n^2", "b": "2*m*n", "c": "m^2+n^2"}, "where": ["n < m"], "value": "b", "wrong": [{"value": "c-a", "feedback": "Diferența lungimilor nu e răspunsul: scade pătratele, apoi extrage rădăcina."}], "hints": ["Ipotenuza e cea mai lungă: {c}² = {a}² + x².", "Află x² și extrage rădăcina."], "on_correct": "$x = \\sqrt{{c}^2-{a}^2} = {=}$ cm."}
   verify:
     sympy: sqrt(13**2-5**2)
   hints:

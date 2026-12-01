@@ -51,6 +51,7 @@ steps:
   prompt: Un produs costă **200 de lei**. Prețul crește cu **25%**, apoi scade cu **20%**. Care este prețul final, în lei?
   answer:
     value: 200
+  gen: {"prompt": "Un produs costă **{z} de lei**. Prețul crește cu **{x}%**, apoi scade cu **{y}%**. Care este prețul final, în lei?", "vars": {"m": [1, 10], "u": [1, 5], "w": [1, 5]}, "derive": {"z": "m*100", "x": "u*10", "y": "w*10"}, "value": "z*(1+x/100)*(1-y/100)", "wrong": [{"value": "z*(1+(x-y)/100)", "feedback": "+{x}% și −{y}% nu se compun ca {x}−{y}: al doilea procent se aplică pe prețul deja schimbat."}], "hints": ["Calculează prețul după creștere.", "Aplică scăderea pe acel preț nou."], "on_correct": "{z}·(1+{x}/100)·(1−{y}/100) = {=} lei."}
   verify:
     sympy: 200*(1+25/100)*(1-20/100)
   hints:

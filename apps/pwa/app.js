@@ -59,6 +59,7 @@ const rev = {
   get() { try { return JSON.parse(localStorage.getItem("ahaorbis.review") || "{}"); } catch (_) { return {}; } },
   set(o) { try { localStorage.setItem("ahaorbis.review", JSON.stringify(o)); } catch (_) {} },
   enroll(l) { const o = this.get(); let n = 0; l.steps.forEach(s => { const k = l.id + "#" + s.id; if (s.review_card && !o[k]) { o[k] = E.reviewNew(Date.now()); n++; } }); if (n) this.set(o); },
+  credit(pid, frac) { const o = this.get(); let n = 0; Object.keys(o).forEach(k => { if (k.startsWith(pid + "#")) { o[k] = E.schedCredit(o[k], frac, Date.now()); n++; } }); if (n) this.set(o); },
   grade(key, ok) { const o = this.get(); if (o[key]) { o[key] = E.reviewGrade(o[key], ok, Date.now()); this.set(o); } },
 };
 function clear() { document.body.classList.remove("playing"); if ("speechSynthesis" in window) speechSynthesis.cancel(); main.replaceChildren(); window.scrollTo(0, 0); main.focus(); }
@@ -69,7 +70,7 @@ async function load() { if (!idx) idx = await (await fetch("data/index.json")).j
 async function disc(code) { return cache[code] || (cache[code] = await (await fetch(`data/${code}.json`)).json()); }
 const doneCount = list => { const p = store.get(); return list.filter(l => p[l.id]).length; };
 
-const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.contains("a11y-rm");
+const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.contains("a11y-rm") || document.body.classList.contains("calm");
 function heroBlock(toList) {
   const cards = el("div", {class: "strip", "aria-hidden": "true"});
   for (let k = 1; k <= 7; k++) cards.append(el("div", {class: "tcard c" + k}, el("span", {}, t("cd" + k)), el("i", {class: "m" + k})));
@@ -78,15 +79,16 @@ function heroBlock(toList) {
 }
 const GOAL = 30;
 const prog = {
-  get() { try { const o = JSON.parse(localStorage.getItem("ahaorbis.prog") || "{}"); return {xp: o.xp || 0, days: o.days || {}, stars: o.stars || {}, reviews: o.reviews || 0, aces: o.aces || 0, seen: o.seen || []}; } catch (_) { return {xp: 0, days: {}, stars: {}, reviews: 0, aces: 0, seen: []}; } },
+  get() { try { const o = JSON.parse(localStorage.getItem("ahaorbis.prog") || "{}"); return {xp: o.xp || 0, days: o.days || {}, stars: o.stars || {}, reviews: o.reviews || 0, aces: o.aces || 0, seen: o.seen || [], deep: o.deep || {}, deepFrom: o.deepFrom || "", winds: o.winds || 0, gens: o.gens || 0, played: o.played || 0, ck: o.ck || 0}; } catch (_) { return {xp: 0, days: {}, stars: {}, reviews: 0, aces: 0, seen: [], deep: {}, deepFrom: "", winds: 0, gens: 0, played: 0, ck: 0}; } },
   set(o) { try { localStorage.setItem("ahaorbis.prog", JSON.stringify(o)); } catch (_) {} },
-  stat(o) { o = o || this.get(); return {xp: o.xp, streak: E.streak(o.days, Date.now()), lessons: Object.keys(store.get()).length, aces: o.aces, reviews: o.reviews}; },
+  stat(o) { o = o || this.get(); return {xp: o.xp, streak: E.streakPlus(o.days, o.deep, o.deepFrom, Date.now()).n, lessons: Object.keys(store.get()).length, aces: o.aces, reviews: o.reviews, winds: o.winds, gens: o.gens, played: o.played}; },
   // Adds xp for today; returns what changed so the end screen can show it.
   award(xp, extra) {
-    const o = this.get(), before = E.streak(o.days, Date.now()), k = E.dayKey(Date.now()), had = o.days[k] || 0;
-    o.xp += xp; o.days[k] = had + xp; if (extra) extra(o);
+    const o = this.get(), now = Date.now(), S = () => E.streakPlus(o.days, o.deep, o.deepFrom, now).n, before = S(), k = E.dayKey(now), had = o.days[k] || 0, gap = E.gapDays(o.days, now);
+    const comeback = gap >= 3 && gap < 999 && had === 0 ? 10 : 0; xp += comeback;
+    o.xp += xp; o.days[k] = had + xp; if (!o.deepFrom) o.deepFrom = k; if (extra) extra(o);
     const names = E.badges(this.stat(o)), fresh = names.filter(b => !o.seen.includes(b)); o.seen = o.seen.concat(fresh); this.set(o);
-    return {xp, before, after: E.streak(o.days, Date.now()), fresh, today: o.days[k], goalNow: had < GOAL && o.days[k] >= GOAL};
+    return {xp, before, after: S(), fresh, today: o.days[k], goalNow: had < GOAL && o.days[k] >= GOAL, comeback};
   }
 };
 const orbitSvg = (frac, n) => { const r = 34, c = 2 * Math.PI * r, g = el("div", {class: "orbit"}); const sv2 = document.createElementNS("http://www.w3.org/2000/svg", "svg"); sv2.setAttribute("viewBox", "0 0 80 80"); sv2.setAttribute("aria-hidden", "true"); const mk2 = (cls, o) => { const x = document.createElementNS("http://www.w3.org/2000/svg", "circle"); x.setAttribute("class", cls); x.setAttribute("cx", 40); x.setAttribute("cy", 40); x.setAttribute("r", r); for (const k in o) x.setAttribute(k, o[k]); return x; }; sv2.append(mk2("o-bg", {}), mk2("o-fg", {"stroke-dasharray": c, "stroke-dashoffset": c * (1 - Math.min(1, frac)), transform: "rotate(-90 40 40)"})); g.append(sv2, el("span", {class: "on"}, String(n))); return g; };
@@ -94,6 +96,7 @@ function statsCard() {
   const o = prog.get(), st = prog.stat(o), lv = E.level(o.xp), today = o.days[E.dayKey(Date.now())] || 0, bd = E.badges(st);
   const wk = el("div", {class: "week", role: "img", "aria-label": t("week")}); for (let b = 6; b >= 0; b--) { const d = new Date(Date.now()); d.setDate(d.getDate() - b); wk.append(el("span", {class: "wd" + (o.days[E.dayAt(Date.now(), b)] ? " on" : "")}, t("days")[d.getDay()])); }
   const card = el("div", {class: "card stats"}, el("div", {class: "srow"}, orbitSvg(today / GOAL, st.streak), el("div", {class: "sinfo"}, el("strong", {class: "sbig"}, `${st.streak} ${t("streakl")}`), el("span", {class: "sm"}, today >= GOAL ? t("goalDone") : `${t("goal")}: ${today}/${GOAL} ${t("xpl")}`)), el("div", {class: "slv"}, el("strong", {}, `${t("lvl")} ${lv.lv}`), el("progress", {max: lv.span, value: lv.into, "aria-label": `${t("lvl")} ${lv.lv}`}), el("span", {class: "sm"}, `${o.xp} ${t("xpl")}`))), wk);
+  { const sp = E.streakPlus(o.days, o.deep, o.deepFrom, Date.now()), gh = E.ghost(o.days, Date.now()); card.append(el("p", {class: "sm"}, `\u263E ${t("rest")}: ${sp.tokens} \u00b7 ${t("ghostl")}: ${gh.cur}/${gh.best || "\u2013"}${gh.ahead ? " \u2726" : ""}`)); if (o.deepFrom && (o.days[E.dayKey(Date.now())] || 0) > 0 && !sp.today) card.append(el("p", {class: "sm"}, t("needDeep"))); }
   if (bd.length) { const bs = el("div", {class: "bdg"}); bd.forEach(b => bs.append(el("span", {class: "bd", title: t("bn")[b]}, "✦ " + t("bn")[b]))); card.append(bs); }
   return card;
 }
@@ -184,13 +187,13 @@ async function home() {
     const v = q.value.trim().toLowerCase(); out.replaceChildren();
     if (!v) { list.hidden = false; return; }
     list.hidden = true;
-    const hits = idx.lessons.filter(l => (l.t + " " + l.id + " " + l.g).toLowerCase().includes(v));
+    const hits = (() => { const a = idx.lessons.filter(l => (l.t + " " + l.id + " " + l.g).toLowerCase().includes(v)); return a.length ? a : E.searchLessons(v, idx.lessons, 50); })();
     out.append(el("p", {class: "sm"}, t("results").replace("%n", hits.length) + (hits.length > 50 ? " · " + t("more") : "") + (hits.length ? "" : " " + t("empty"))));
     hits.slice(0, 50).forEach(l => out.append(lessonRow(l)));
   };
   q.oninput = render;
   const rv = rev.get(), total = Object.keys(rv).length, due = E.reviewDue(rv, Date.now()).length;
-  main.append(heroBlock(() => list.scrollIntoView({behavior: reduced() ? "auto" : "smooth"})), statsCard(), resumeCard(), dailyChallenge(), el("div", {class: "card corner"}, buddyNode(false), el("div", {}, el("h3", {}, t("corner")), el("p", {class: "sm"}, t("cornerD")), btn(t("start"), corner, "go"))), el("h2", {id: "disc"}, t("home")), el("div", {class: "card rev"}, el("h3", {}, t("review") + (total ? ` · ${total} ${t("cards")}` : "")), el("p", {class: "sm"}, total ? t("reviewDue").replace("%n", due) : t("reviewNone")), due ? btn(t("start"), startReview, "primary") : null), el("div", {class: "card"}, q), out, list);
+  main.append(heroBlock(() => list.scrollIntoView({behavior: reduced() ? "auto" : "smooth"})), statsCard(), resumeCard(), dailyChallenge(), el("div", {class: "card corner"}, buddyNode(false), el("div", {}, el("h3", {}, t("corner")), el("p", {class: "sm"}, t("cornerD")), btn(t("start"), corner, "go"))), typeof toolsCard === "function" ? toolsCard() : null, el("h2", {id: "disc"}, t("home")), el("div", {class: "card rev"}, el("h3", {}, t("review") + (total ? ` · ${total} ${t("cards")}` : "")), el("p", {class: "sm"}, total ? t("reviewDue").replace("%n", due) : t("reviewNone")), due ? btn(t("start"), startReview, "primary") : null), el("div", {class: "card"}, q), out, list);
   const p = store.get();
   idx.disciplines.slice().sort((a, b) => dname(a).localeCompare(dname(b), lang)).forEach(d => {
     const ls = idx.lessons.filter(l => l.d === d.code), n = ls.filter(l => p[l.id]).length;
@@ -217,7 +220,7 @@ function orbitMap(list) {
   const off = [0, 1, 2, 3, 2, 1, 0, -1, -2, -3, -2, -1];
   list.forEach((l, k) => {
     const done = !!p[l.id], st = pr.stars[l.id] || 0, isCur = k === cur;
-    const b = btn(done ? (st ? "★".repeat(st) : "✓") : String(k + 1), () => openLesson(l.d, l.id), "onode" + (done ? " done" : "") + (isCur ? " cur" : ""), {"aria-label": `${l.t}${done ? ", " + t("completed") : ""}`, title: l.t});
+    const b = btn(done ? (st ? "★".repeat(st) : "✓") : String(k + 1), () => openLesson(l.d, l.id), "onode" + (done ? " done" : "") + (isCur ? " cur" : "") + (typeof nodeCls === "function" ? nodeCls(l, done) : ""), {"aria-label": `${l.t}${done ? ", " + t("completed") : ""}`, title: l.t});
     const li = el("li", {class: "o" + (off[k % off.length] + 3)}, b, el("span", {class: "ol"}, l.t));
     if (isCur) li.setAttribute("aria-current", "step"); wrap.append(li);
   });
@@ -233,45 +236,60 @@ async function discipline(code) {
   };
   const tg = btn(t(map ? "asList" : "asMap"), () => { map = !map; try { localStorage.setItem("ahaorbis.map", map ? "1" : "0"); } catch (_) {} tg.textContent = t(map ? "asList" : "asMap"); draw(); }, "ghost");
   const jump = btn(t("resume"), () => { const n = box.querySelector(".onode.cur") || [...box.querySelectorAll(".card button.opt")].find(b => !/[✓★]/.test(b.textContent)); if (n) { n.scrollIntoView({block: "center", behavior: reduced() ? "auto" : "smooth"}); n.focus(); } }, "go");
-  main.append(btn("← " + t("back"), home, "ghost"), el("h2", {}, dname(d)), el("p", {class: "sm"}, `${doneCount(ls)}/${ls.length} ${t("completed")}`), el("div", {class: "row"}, jump, tg), box); draw();
+  main.append(btn("← " + t("back"), home, "ghost"), el("h2", {}, dname(d)), el("p", {class: "sm"}, `${doneCount(ls)}/${ls.length} ${t("completed")}`), el("div", {class: "row"}, jump, tg, typeof disciplineTools === "function" ? disciplineTools(code) : null), box); draw();
 }
 async function openLesson(code, id) {
   try { localStorage.setItem("ahaorbis.last", JSON.stringify({d: code, id})); } catch (_) {}
   const all = await disc(code), i = all.findIndex(l => l.id === id);
   run(all[i], all[i + 1], code);
 }
+let _graph = null; const graph = () => _graph || (_graph = E.prereqGraph(idx.lessons));
+function creditGraph(l, sc, tot) { if (!idx || !tot) return; const sh = E.creditShares(graph(), l.id); for (const p in sh) rev.credit(p, sh[p] * sc / tot); }
 function run(l, nextL, code) {
-  let i = 0, score = 0, graded = 0;
+  let i = 0, score = 0, graded = 0, winds = 0, deep = 0, gens = 0, tmr = null; const log = [], endAt = l.exam && l.exam.secs ? Date.now() + l.exam.secs * 1000 : 0;
+  const tick = () => { if (!document.body.classList.contains("playing")) { clearInterval(tmr); return; } const sp = main.querySelector(".spk"), left = Math.max(0, Math.round((endAt - Date.now()) / 1000)); if (sp) sp.textContent = "\u23F1 " + Math.floor(left / 60) + ":" + String(left % 60).padStart(2, "0"); if (!left) { clearInterval(tmr); i = l.steps.length; step(); } };
+  if (endAt) tmr = setInterval(tick, 1000);
   const step = () => {
     clear();
     if (i >= l.steps.length) {
+      if (tmr) clearInterval(tmr);
+      if (l.exam || l.placement) return (l.onEnd || (() => home()))({score, graded, log, total: l.steps.length});
       let aw = null, stn = 0;
-      if (l.mine) { aw = null; } else if (!l.review) { store.done(l.id, score, graded); rev.enroll(l); stn = E.stars(score, graded); aw = prog.award(E.lessonXp(score, graded), o => { if (stn === 3 && (o.stars[l.id] || 0) < 3) o.aces++; o.stars[l.id] = Math.max(o.stars[l.id] || 0, stn); }); }
-      else if (l.review && score) aw = prog.award(score * 2, o => { o.reviews = (o.reviews || 0) + score; });
+      const bump = o => { o.winds = (o.winds || 0) + winds; o.gens = (o.gens || 0) + gens; o.deep = o.deep || {}; const dk = E.dayKey(Date.now()); o.deep[dk] = (o.deep[dk] || 0) + deep; };
+      if (l.mine) { aw = null; } else if (l.practice) { if (score || winds) aw = prog.award(score * 3 + winds * 3, o => { bump(o); }); }
+      else if (!l.review) { store.done(l.id, score, graded); rev.enroll(l); creditGraph(l, score, graded); stn = E.stars(score, graded); aw = prog.award(E.lessonXp(score, graded) + winds * 3, o => { bump(o); if (stn === 3 && (o.stars[l.id] || 0) < 3) o.aces++; o.stars[l.id] = Math.max(o.stars[l.id] || 0, stn); }); }
+      else if (l.review && (score || winds)) aw = prog.award(score * 2 + winds * 3, o => { bump(o); o.reviews = (o.reviews || 0) + score; if (l.checkpoint) o.ck = o.xp; });
       const endc = el("div", {class: "card endc"}, el("h2", {}, t(l.review ? "reviewDone" : "done")), stn ? el("div", {class: "stars", role: "img", "aria-label": `${stn}/3 ${t("stl")}`}, "★".repeat(stn) + "☆".repeat(3 - stn)) : null, el("p", {}, `${t("score")}: ${score}/${graded}`));
       if (aw) { endc.append(el("p", {class: "gain"}, `+${aw.xp} ${t("xpl")} ${t("gained")}`)); if (aw.after > aw.before) endc.append(el("p", {}, `✦ ${aw.after} ${t("streakl")}`)); else endc.append(el("p", {class: "sm"}, t("keep"))); if (aw.goalNow) endc.append(el("p", {}, t("goalDone"))); aw.fresh.forEach(b => endc.append(el("p", {class: "newb"}, `✦ ${t("newb")}: ${t("bn")[b]}`))); }
+      if (winds && !l.mine) endc.append(el("p", {class: "gain"}, `\u2726 ${t("windl")} \u00d7${winds} (+${winds * 3} ${t("xpl")})`)); if (aw && aw.comeback) endc.append(el("p", {class: "gain"}, `\u2726 ${t("comeback")} +${aw.comeback} ${t("xpl")}`));
       main.append(endc);
+      if (typeof endExtras === "function") endExtras(endc, l);
       if (!matchMedia("(prefers-reduced-motion: reduce)").matches && !document.documentElement.classList.contains("a11y-rm") && !document.body.classList.contains("a11y-rm")) { const cf = el("div", {class: "confetti", "aria-hidden": "true"}); const cols = ["#13803a", "#4b3fb5", "#c2410c", "#a16207", "#0f766e", "#a21caf"]; for (let k = 0; k < 36; k++) { const c = el("i"); c.style.left = (Math.random() * 100) + "%"; c.style.background = cols[k % 6]; c.style.animationDelay = (Math.random() * .6) + "s"; c.style.setProperty("--dx", (Math.random() * 120 - 60) + "px"); cf.append(c); } document.body.append(cf); setTimeout(() => cf.remove(), 3200); }
       if (nextL) main.append(btn(t("nextLesson") + ": " + nextL.title, () => run(nextL, null, code), "primary"));
       main.append(btn(t("back"), () => code ? discipline(code) : home()));
       return;
     }
-    const s = l.steps[i], card = el("div", {class: "card", lang: s._lang || l.lang}), bub = el("div", {class: "bubble", role: "status", "aria-live": "polite", hidden: ""}), fb = bub;
+    const s0 = l.steps[i], s = (l.practice && s0.gen) ? (E.instantiate(s0, l.id + "|" + Date.now() + "|" + i) || s0) : s0, card = el("div", {class: "card", lang: s._lang || l.lang}), bub = el("div", {class: "bubble", role: "status", "aria-live": "polite", hidden: ""}), fb = bub;
     document.body.classList.add("playing");
     const foot = el("div", {class: "pfoot"});
     card.classList.add("pframe");
-    main.append(el("div", {class: "ptop"}, el("h1", {class: "sr"}, l.title), btn("\u2715", () => (code ? discipline(code) : home()), "ghost px", {"aria-label": t("exit"), title: t("exit")}), el("progress", {max: l.steps.length, value: i, "aria-label": `${l.title} ${i + 1}/${l.steps.length}`}), el("span", {class: "spk"}, `${score * 15} \u2726`)), card, foot, el("div", {class: "mascot", "aria-hidden": "true"}), bub);
+    main.append(el("div", {class: "ptop"}, el("h1", {class: "sr"}, l.title), btn("\u2715", () => (code ? discipline(code) : home()), "ghost px", {"aria-label": t("exit"), title: t("exit")}), el("progress", {max: l.steps.length, value: i, "aria-label": `${l.title} ${i + 1}/${l.steps.length}`}), typeof flagBtn === "function" ? flagBtn(l, s) : null, el("span", {class: "spk"}, endAt ? "" : `${score * 15} \u2726`)), card, foot, el("div", {class: "mascot", "aria-hidden": "true"}), bub);
     card.append(paras(s.prompt), s.type === "hotspot" ? "" : mediaBlock(s)); const lb = listenBtn(s, s._lang || l.lang); if (lb) card.append(lb);
-    let tried = false, hint = 0;
+    let tried = false, hint = 0, wrongs = 0, revealed = false;
     const go = () => { i++; step(); };
     const finish = r => {
-      if (!tried) { graded++; if (r.ok) score++; rev.grade((s._l || l.id) + "#" + s.id, r.ok); } tried = true;
-      fb.hidden = false; fb.className = "bubble " + (r.ok ? "ok" : "bad"); fb.replaceChildren(el("strong", {class: "bt"}, r.ok ? t("good") : t("no")), inl(r.ok ? s.on_correct || "" : r.feedback || "")); foot.prepend(fb); foot.classList.remove("ok", "bad"); foot.classList.add("res", r.ok ? "ok" : "bad"); if (r.ok) { const pgb = main.querySelector(".ptop progress"); if (pgb) pgb.value = i + 1; } card.classList.toggle("good", r.ok); card.classList.toggle("bad", !r.ok);
+      if (!tried) { graded++; if (r.ok) score++; log.push({s, ok: r.ok}); rev.grade((s._l || l.id) + "#" + s.id, r.ok); } tried = true;
+      if (r.ok && !revealed) { if (wrongs > 0) winds++; if ((s.difficulty || 1) >= 2 || s._gen) deep++; if (s._gen && wrongs === 0) gens++; }
+      if (!r.ok) wrongs++;
+      if (l.exam) { if (r.ok || wrongs) { go(); } return; }
+      const L = r.ok ? null : E.ladder(s, wrongs, r.feedback);
+      fb.hidden = false; fb.className = "bubble " + (r.ok ? "ok" : "bad"); fb.replaceChildren(el("strong", {class: "bt"}, r.ok ? t("good") : t("no")), inl(r.ok ? s.on_correct || "" : (L.text || r.feedback || ""))); foot.prepend(fb); foot.classList.remove("ok", "bad"); foot.classList.add("res", r.ok ? "ok" : "bad"); if (r.ok) { const pgb = main.querySelector(".ptop progress"); if (pgb) pgb.value = i + 1; } card.classList.toggle("good", r.ok); card.classList.toggle("bad", !r.ok);
+      if (!r.ok && L.canReveal && !foot.querySelector(".rvl")) foot.append(btn(t("reveal"), () => { revealed = true; fb.hidden = false; fb.className = "bubble ok"; fb.replaceChildren(el("strong", {class: "bt"}, t("answerIs")), el("span", {}, E.answerText(s) || "\u2014")); const b = btn(t("cont"), go, "go nxt"); foot.replaceChildren(fb, b); b.focus(); }, "gray rvl"));
       if (r.ok && !foot.querySelector(".nxt")) { const b = btn(t("cont"), go, "go nxt"); foot.replaceChildren(fb, b); b.focus(); }
     };
     const extras = () => {
-      if (s.hints && s.hints.length) { const hp = el("p", {class: "sm"}); card.append(hp); foot.prepend(btn(t("why"), () => { hp.replaceChildren(inl(s.hints[Math.min(hint++, s.hints.length - 1)])); }, "gray")); }
-      foot.append(btn(t("skip"), go, "ghost sk"));
+      if (!l.exam && s.hints && s.hints.length) { const hp = el("p", {class: "sm"}); card.append(hp); foot.prepend(btn(t("why"), () => { hp.replaceChildren(inl(s.hints[Math.min(hint++, s.hints.length - 1)])); }, "gray")); }
+      foot.append(btn(t("skip"), () => { if (l.exam && !tried) { graded++; log.push({s, ok: false}); } go(); }, "ghost sk"));
     };
     const checkBtn = (fn, after) => { const b = btn(t("check"), () => { const r = E.check(s, fn()); finish(r); if (after) after(r); }, "dark"); b.disabled = true; const arm = () => { b.disabled = false; }; card.addEventListener("input", arm); card.addEventListener("click", arm); card.addEventListener("pointerdown", arm); card.addEventListener("keydown", arm); return b; };
     if (s.type === "explain") {
@@ -335,8 +353,8 @@ function run(l, nextL, code) {
       const sel = new Set(); card.append(el("p", {class: "sm"}, t("tapreg")), hotspotNode(s, sel, id => { sel.has(id) ? sel.delete(id) : sel.add(id); }));
       foot.append(checkBtn(() => [...sel])); extras();
     } else if ((s.type === "manipulate" || s.type === "plot") && ["slider.number", "numberline.point", "graph.points", "graph.line"].includes(s.widget)) {
-      const w = widget(s, () => {}); card.append(w.node);
-      if ("answer" in s) { foot.append(checkBtn(() => w.get())); extras(); } else foot.append(btn(t("cont"), go, "go"));
+      const w = widget(s, () => {}), begin = () => { w.node.hidden = false; if ("answer" in s) { foot.append(checkBtn(() => w.get())); extras(); } else foot.append(btn(t("cont"), go, "go")); };
+      if (s.predict && typeof predictNode === "function") { w.node.hidden = true; card.append(predictNode(s.predict, begin), w.node); } else { card.append(w.node); begin(); }
     } else { foot.append(btn(t("cont"), go, "go")); }
   };
   step();

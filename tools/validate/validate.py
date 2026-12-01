@@ -268,9 +268,68 @@ def equivalent(a, b, seconds: int = 3) -> bool:
         signal.signal(signal.SIGALRM, old)
 
 # ---------------------------------------------------------------- lesson checks
+_CMP = re.compile(r"^(.+?)(<=|>=|!=|==|<|>)(.+)$")
+
+
+def check_gen(s: dict, rep, where) -> None:
+    """Parametric steps (`gen`): independent sympy check of the generator (the browser engine has its own JS evaluator and test).
+    Every placeholder must be defined, every expression must parse in the strict grammar, and random draws must give finite answers
+    that differ from every listed wrong answer. This proves the generator is well-formed, not that its pedagogy is right."""
+    import random
+    import sympy as sp
+    g = s["gen"]
+    names = list(g["vars"]) + list(g.get("derive", {}))
+    if len(set(names)) != len(names):
+        rep.err(where(s), "gen: variable names repeat between vars and derive"); return
+    texts = [g["prompt"], g.get("on_correct", "")] + list(g.get("hints", [])) + [w["feedback"] for w in g.get("wrong", [])]
+    for m in sorted({m for t in texts for m in re.findall(r"\{([a-z=])\}", t)}):
+        if m != "=" and m not in names:
+            rep.err(where(s), f"gen: placeholder {{{m}}} is not a variable")
+    for k in g["vars"]:
+        lo, hi = g["vars"][k]
+        if lo > hi:
+            rep.err(where(s), f"gen: empty range for {k}"); return
+    try:
+        derive = {k: safe_sympy(e, names) for k, e in g.get("derive", {}).items()}
+        value = safe_sympy(g["value"], names)
+        wrong = [safe_sympy(w["value"], names) for w in g.get("wrong", [])]
+        conds = []
+        for c in g.get("where", []):
+            m = _CMP.match(c)
+            if not m:
+                raise ValueError("bad where")
+            conds.append((safe_sympy(m.group(1), names), m.group(2), safe_sympy(m.group(3), names)))
+    except ValueError as e:
+        rep.err(where(s), f"gen: {e}"); return
+    rnd, ok = random.Random(7), 0
+    syms = [sp.Symbol(k) for k in names]
+    fn = lambda e: sp.lambdify(syms, e, "math")  # noqa: E731 - numeric evaluation only; e comes from safe_sympy
+    dfs = [fn(derive[k]) for k in g.get("derive", {})]
+    vf, wfs, cfs = fn(value), [fn(w) for w in wrong], [(fn(a), o, fn(b)) for a, o, b in conds]
+    ops = {"<": lambda a, b: a < b, ">": lambda a, b: a > b, "<=": lambda a, b: a <= b, ">=": lambda a, b: a >= b, "==": lambda a, b: a == b, "!=": lambda a, b: a != b}
+    nvars = len(g["vars"])
+    for _ in range(300):
+        vals = [rnd.randint(*g["vars"][k]) for k in g["vars"]] + [0] * len(dfs)
+        try:
+            for i, f in enumerate(dfs):
+                vals[nvars + i] = f(*vals)
+            if not all(ops[o](a(*vals), b(*vals)) for a, o, b in cfs):
+                continue
+            val = vf(*vals)
+            if not isinstance(val, (int, float)) or val != val or abs(val) == float("inf"):
+                raise ValueError
+            for w in wfs:
+                w(*vals)
+        except (ValueError, ZeroDivisionError, OverflowError):
+            rep.err(where(s), "gen: expression is not a finite number for some draw"); return
+        ok += 1
+    if ok < 20:
+        rep.err(where(s), f"gen: constraints leave almost no valid draws ({ok} of 300)")
+
+
 ALLOWED = {
     "explain": set(),
-    "numeric": {"answer"},
+    "numeric": {"answer", "gen"},
     "expression": {"answer"},
     "choice": {"options", "select", "answer"},
     "reorder": {"items", "answer"},
@@ -280,8 +339,8 @@ ALLOWED = {
     "text": {"answer"},
     "select-text": {"tokens", "answer"},
     "hotspot": {"image", "regions", "answer"},
-    "manipulate": {"widget", "props", "answer", "exploratory"},
-    "plot": {"widget", "props", "answer"},
+    "manipulate": {"widget", "props", "answer", "exploratory", "predict"},
+    "plot": {"widget", "props", "answer", "predict"},
     "code": {"language", "starter", "tests"},
     "reflect": {"rubric", "model_response"},
 }
@@ -341,6 +400,8 @@ def check_lesson(lesson, path, rep: Report, prog=None, registry_codes=None, all_
         extra = set(s) - COMMON - ALLOWED[t]
         if extra:
             rep.err(where(s), f"fields not allowed for type {t}: {sorted(extra)}")
+        if "gen" in s:
+            check_gen(s, rep, where)
         for k in ("answer",):
             if t in GRADED and t not in ("code",) and k not in s:
                 rep.err(where(s), "graded step needs an answer")

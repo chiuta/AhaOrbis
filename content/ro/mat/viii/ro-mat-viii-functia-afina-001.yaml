@@ -52,6 +52,7 @@ steps:
   prompt: Pentru $f(x) = 2x + 3$, calculează f(5).
   answer:
     value: 13
+  gen: {"prompt": "Pentru $f(x) = {a}x + {b}$, calculează f({c}).", "vars": {"a": [2, 9], "b": [1, 9], "c": [1, 9]}, "value": "a*c+b", "wrong": [{"value": "(a+b)*c", "feedback": "Ai înmulțit cu {c} și termenul liber. Înlocuiești doar x."}, {"value": "a+b+c", "feedback": "Între {a} și x este înmulțire, nu adunare."}], "hints": ["Înlocuiește x cu {c}.", "Calculează întâi produsul, apoi adaugă {b}."], "on_correct": "$f({c}) = {a}\\cdot {c} + {b} = {=}$."}
   verify:
     sympy: 2*5+3
   hints:
@@ -67,6 +68,7 @@ steps:
   prompt: Care este zeroul funcției $f(x) = 2x − 6$?
   answer:
     value: 3
+  gen: {"prompt": "Care este zeroul funcției $f(x) = {a}x - {b}$?", "vars": {"a": [2, 6], "m": [1, 9]}, "derive": {"b": "a*m"}, "value": "m", "wrong": [{"value": "b", "feedback": "{b} este termenul liber. Zeroul se află rezolvând {a}x − {b} = 0."}], "hints": ["Zeroul este valoarea lui x pentru care f(x) = 0.", "Rezolvă ecuația {a}x = {b}."], "on_correct": "{a}x = {b}, deci x = {b} : {a} = {=}."}
   verify:
     sympy: 6/2
   hints:
@@ -112,6 +114,7 @@ steps:
   prompt: Un taxi percepe 5 lei pornirea și 3 lei pe kilometru. Cât costă o cursă de 12 km, în lei?
   answer:
     value: 41
+  gen: {"prompt": "Un taxi percepe {a} lei pornirea și {b} lei pe kilometru. Cât costă o cursă de {c} km, în lei?", "vars": {"a": [3, 10], "b": [2, 6], "c": [5, 20]}, "value": "b*c+a", "wrong": [{"value": "(a+b)*c", "feedback": "Pornirea se plătește o singură dată, nu la fiecare kilometru."}, {"value": "b*c", "feedback": "Ai uitat pornirea de {a} lei."}], "hints": ["Ce se plătește o singură dată și ce se plătește la fiecare kilometru?"], "on_correct": "{b}·{c} + {a} = {=} lei."}
   verify:
     sympy: 3*12+5
   hints:
@@ -128,6 +131,7 @@ steps:
   - VIII.CS.4.3
   difficulty: 3
   widget: graph.line
+  predict: {"prompt": "Înainte să atingi cursoarele: dacă mărești panta m (de la 1 la 3), ce se întâmplă cu dreapta?", "options": [{"id": "mai-inclinata", "text": "Devine mai înclinată"}, {"id": "mai-plata", "text": "Devine mai plată"}, {"id": "la-fel", "text": "Rămâne la fel"}], "correct": "mai-inclinata", "reveal": "Panta arată cât urcă dreapta la fiecare pas spre dreapta."}
   props:
     xmin: -2
     xmax: 6

@@ -764,6 +764,148 @@
         "model_response": {
           "type": "string",
           "maxLength": 2000
+        },
+        "gen": {
+          "type": "object",
+          "required": [
+            "prompt",
+            "value",
+            "vars"
+          ],
+          "additionalProperties": false,
+          "description": "Parametric variant of a numeric step: integer variables drawn from ranges, derived values, constraints, answer expression. The concrete prompt/answer of the step stays as the fallback.",
+          "properties": {
+            "prompt": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 2000
+            },
+            "vars": {
+              "type": "object",
+              "minProperties": 1,
+              "maxProperties": 6,
+              "patternProperties": {
+                "^[a-z]$": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": -1000,
+                    "maximum": 1000
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              },
+              "additionalProperties": false
+            },
+            "derive": {
+              "type": "object",
+              "maxProperties": 6,
+              "patternProperties": {
+                "^[a-z]$": {
+                  "type": "string",
+                  "maxLength": 80
+                }
+              },
+              "additionalProperties": false
+            },
+            "where": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 60
+              },
+              "maxItems": 6
+            },
+            "value": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "wrong": {
+              "type": "array",
+              "maxItems": 6,
+              "items": {
+                "type": "object",
+                "required": [
+                  "value",
+                  "feedback"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "maxLength": 80
+                  },
+                  "feedback": {
+                    "type": "string",
+                    "maxLength": 600
+                  }
+                }
+              }
+            },
+            "hints": {
+              "type": "array",
+              "maxItems": 3,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400
+              }
+            },
+            "on_correct": {
+              "type": "string",
+              "maxLength": 600
+            }
+          }
+        },
+        "predict": {
+          "type": "object",
+          "required": [
+            "prompt",
+            "options",
+            "correct"
+          ],
+          "additionalProperties": false,
+          "description": "Ask for a prediction before a manipulate/plot step unlocks.",
+          "properties": {
+            "prompt": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "options": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 4,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "text"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  }
+                }
+              }
+            },
+            "correct": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "reveal": {
+              "type": "string",
+              "maxLength": 400
+            }
+          }
         }
       },
       "allOf": [

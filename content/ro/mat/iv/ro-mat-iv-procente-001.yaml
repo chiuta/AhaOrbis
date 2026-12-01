@@ -28,6 +28,7 @@ steps:
   prompt: Un tricou costă **80 de lei**. Reducerea este de **50%** din preț. Câți lei reprezintă reducerea?
   answer:
     value: 40
+  gen: {"prompt": "Un tricou costă **{n} de lei**. Reducerea este de **{p}%** din preț. Câți lei reprezintă reducerea?", "vars": {"q": [1, 9], "m": [2, 30]}, "derive": {"p": "q*10", "n": "m*10"}, "value": "p*n/100", "wrong": [{"value": "p", "feedback": "{p}% nu înseamnă {p} lei: înseamnă {p} din fiecare 100 de lei."}, {"value": "n-p*n/100", "feedback": "Asta e prețul după reducere. Întrebarea cere reducerea."}], "hints": ["Află cât înseamnă 10%: împarte prețul la 10.", "Apoi înmulțește cu câte zeci de procente ai."], "on_correct": "{p}% din {n} = {n} : 100 · {p} = {=} lei."}
   verify:
     sympy: 80/2
   hints:
@@ -46,6 +47,7 @@ steps:
   prompt: Cât reprezintă **25%** din **120**?
   answer:
     value: 30
+  gen: {"prompt": "Cât reprezintă **{p}%** din **{n}**?", "vars": {"q": [1, 19], "m": [1, 12]}, "derive": {"p": "q*5", "n": "m*20"}, "where": ["p < 100"], "value": "p*n/100", "wrong": [{"value": "p", "feedback": "{p}% din {n} nu este {p}: procentul se aplică numărului {n}."}], "hints": ["Împarte {n} la 100, apoi înmulțește cu {p}."], "on_correct": "{n} : 100 · {p} = {=}."}
   verify:
     sympy: 120/4
   hints:

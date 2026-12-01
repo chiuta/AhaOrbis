@@ -51,6 +51,7 @@ steps:
   prompt: $\frac{2}{5}$ din 30 = ?
   answer:
     value: 12
+  gen: {"prompt": "$\\frac{a}{b}$ din {n} = ?", "vars": {"b": [2, 9], "a": [1, 8], "m": [2, 12]}, "derive": {"n": "b*m"}, "where": ["a < b"], "value": "n/b*a", "wrong": [{"value": "n*a", "feedback": "Ai înmulțit {n} cu {a}; întâi împarte la {b}."}, {"value": "n/b", "feedback": "Ai aflat o singură parte ($\\frac{1}{b}$). Ai nevoie de {a} părți."}], "hints": ["Împarte {n} în {b} părți egale.", "Ia {a} dintre ele."], "on_correct": "{n} : {b} = {m}, apoi {m} · {a} = {=}."}
   verify:
     sympy: 30/5*2
   hints:
@@ -95,6 +96,7 @@ steps:
   prompt: O carte are 240 de pagini. Ioana a citit $\frac{5}{8}$ din carte. Câte pagini mai are de citit?
   answer:
     value: 90
+  gen: {"prompt": "O carte are {n} de pagini. Ioana a citit $\\frac{a}{b}$ din carte. Câte pagini mai are de citit?", "vars": {"b": [3, 8], "a": [1, 7], "m": [10, 40]}, "derive": {"n": "b*m"}, "where": ["a < b"], "value": "n-n/b*a", "wrong": [{"value": "n/b*a", "feedback": "Asta e partea citită. Întrebarea cere ce a rămas."}], "hints": ["Află întâi câte pagini a citit.", "Scade-le din total."], "on_correct": "A citit {m} · {a} pagini; rămân {n} − {m}·{a} = {=}."}
   verify:
     sympy: 240-240/8*5
   hints:

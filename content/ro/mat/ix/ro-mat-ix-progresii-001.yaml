@@ -44,6 +44,7 @@ steps:
 
     Câte locuri are **rândul 5**?
   answer: {value: 20}
+  gen: {"prompt": "Într-o sală de spectacole, primul rând are {a} locuri, iar fiecare rând următor are cu {r} locuri mai mult decât cel dinaintea lui.\n\nCâte locuri are **rândul {n}**?\n", "vars": {"a": [8, 20], "r": [2, 4], "n": [4, 12]}, "value": "a+(n-1)*r", "wrong": [{"value": "a+n*r", "feedback": "Între rândul 1 și rândul {n} sunt doar {n} − 1 salturi de câte {r} locuri."}, {"value": "n*r", "feedback": "Ai uitat cele {a} locuri de la primul rând."}], "hints": ["Câte salturi de câte {r} locuri sunt între rândul 1 și rândul {n}?"], "on_correct": "{a} + ({n} − 1) · {r} = {=}."}
   verify: {sympy: "12 + (5-1)*2"}
   hints:
   - "Cu câte locuri crește numărul de la un rând la următorul?"
@@ -118,6 +119,7 @@ steps:
   prompt: |
     Câte locuri are în total sala în primele **10 rânduri**?
   answer: {value: 210}
+  gen: {"prompt": "Primul rând al unei săli are {a} locuri, iar fiecare rând următor are cu {r} locuri mai mult. Câte locuri are sala în total, în primele **{n} rânduri**?\n", "vars": {"a": [8, 20], "r": [2, 4], "n": [4, 12]}, "value": "n*(2*a+(n-1)*r)/2", "wrong": [{"value": "n*a", "feedback": "Rândurile nu au toate {a} locuri: numărul crește cu {r} la fiecare rând."}], "hints": ["Adună primul și ultimul rând, apoi înmulțește cu jumătate din numărul de rânduri."], "on_correct": "Suma = {n} · (2·{a} + ({n}−1)·{r}) : 2 = {=}."}
   verify: {sympy: "10*(12 + (12+9*2))/2"}
   hints:
   - "Rândul 1 și rândul 10 au împreună $12 + 30$ locuri. Mai găsești perechi cu aceeași sumă?"
