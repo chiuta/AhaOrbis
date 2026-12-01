@@ -1,0 +1,122 @@
+"use strict";
+// AhaOrbis lesson engine (draft): pure functions, no DOM. Used by app.js and by the node self-test (apps/pwa/test-engine.mjs).
+(function (root) {
+  const SUB = {}, SUP = {};
+  "0123456789+-=()aeoxhklmnpst".split("").forEach((c, i) => SUB[c] = "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₐₑₒₓₕₖₗₘₙₚₛₜ"[i]);
+  "0123456789+-=()ni".split("").forEach((c, i) => SUP[c] = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱ"[i]);
+  const GREEK = {alpha: "α", beta: "β", gamma: "γ", delta: "δ", theta: "θ", mu: "μ", sigma: "σ", omega: "ω", Delta: "Δ", Omega: "Ω", varphi: "φ", phi: "φ", epsilon: "ε", varepsilon: "ε", rho: "ρ", tau: "τ", ne: "≠", neq: "≠", leq: "≤", geq: "≥", approx: "≈", circ: "°", ldots: "…", dots: "…", cdots: "…", mid: "|", sum: "Σ", prod: "Π", int: "∫", forall: "∀", exists: "∃", cup: "∪", cap: "∩", subset: "⊂", emptyset: "∅", equiv: "≡", perp: "⊥", parallel: "∥", angle: "∠", triangle: "△", degree: "°", quad: " ", qquad: "  ", lt: "<", gt: ">", cdot: "·", times: "×", le: "≤", ge: "≥", pm: "±", pi: "π", infty: "∞", Rightarrow: "⇒", rightarrow: "→", to: "→", in: "∈", left: "", right: ""};
+  const script = (g, tbl, mark) => [...g].every(c => c in tbl) ? [...g].map(c => tbl[c]).join("") : (g.length > 1 ? mark + "(" + g + ")" : mark + g);
+  // Light LaTeX-to-text so formulas are readable without a math renderer.
+  function tex(t) {
+    t = String(t == null ? "" : t).replace(/\$\$?/g, "");
+    for (let i = 0; i < 3; i++) t = t.replace(/\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}/g, "($1)/($2)");
+    t = t.replace(/\\sqrt\{([^{}]*)\}/g, "√($1)").replace(/\\(?:text|mathrm|mathbf|operatorname)\{([^{}]*)\}/g, "$1").replace(/\\displaystyle/g, "");
+    t = t.replace(/\\\\/g, " ").replace(/\\,/g, " ").replace(/\\%/g, "%");
+    t = t.replace(/\\([A-Za-z]+)/g, (m, k) => k in GREEK ? GREEK[k] : k);
+    t = t.replace(/_\{([^{}]*)\}|_([A-Za-z0-9])/g, (m, a, b) => script(a != null ? a : b, SUB, "_"));
+    t = t.replace(/\^\{([^{}]*)\}|\^([A-Za-z0-9])/g, (m, a, b) => script(a != null ? a : b, SUP, "^"));
+    return t.replace(/\\/g, "");
+  }
+  // ---- numbers ----
+  function parseNum(s) {
+    s = String(s).trim().replace(/\s+/g, "").replace(/,/g, ".").replace(/[−–]/g, "-");
+    if (/^[+-]?\d+(\.\d+)?$/.test(s)) return Number(s);
+    const m = s.match(/^([+-]?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/);
+    return m && Number(m[2]) !== 0 ? Number(m[1]) / Number(m[2]) : NaN;
+  }
+  const decimals = x => { const m = String(x).match(/\.(\d+)$/); return m ? m[1].length : 0; };
+  function numEq(got, want) {
+    if (!isFinite(got)) return false;
+    const tol = decimals(want) ? 0.5 * Math.pow(10, -decimals(want)) + 1e-9 : 1e-9 * Math.max(1, Math.abs(want));
+    return Math.abs(got - Number(want)) <= tol;
+  }
+  // ---- expressions: tiny parser (+ - * / ^, parentheses, sqrt, implicit multiplication) ----
+  function tokenize(s) {
+    const out = []; s = String(s).replace(/\s+/g, "").replace(/[−–]/g, "-").replace(/[×·]/g, "*").replace(/,/g, ".");
+    const re = /\d+(?:\.\d+)?|[A-Za-z]+|[-+*/^()]/g; let m, last = 0;
+    while ((m = re.exec(s))) { if (m.index !== last) return null; last = re.lastIndex; out.push(m[0]); }
+    return last === s.length ? out : null;
+  }
+  function parseExpr(s, vars) {
+    const tk = tokenize(s); if (!tk) return null;
+    const names = new Set(vars), tokens = [];
+    for (let i = 0; i < tk.length; i++) {   // split letter runs into single-letter variables when they are all variables
+      const t = tk[i];
+      if (/^[A-Za-z]+$/.test(t) && t !== "sqrt" && !names.has(t) && [...t].every(c => names.has(c))) [...t].forEach(c => tokens.push(c)); else tokens.push(t);
+    }
+    const isVal = t => t != null && (/^\d/.test(t) || names.has(t) || t === ")");
+    const toks = [];
+    tokens.forEach((t, i) => { const p = tokens[i - 1]; if (i && isVal(p) && (/^\d/.test(t) || names.has(t) || t === "(" || t === "sqrt")) toks.push("*"); toks.push(t); });
+    let pos = 0;
+    const peek = () => toks[pos], next = () => toks[pos++];
+    function prim() {
+      const t = next();
+      if (t === undefined) throw 0;
+      if (/^\d/.test(t)) return () => Number(t);
+      if (t === "(") { const e = add(); if (next() !== ")") throw 0; return e; }
+      if (t === "-") { const e = pow(); return v => -e(v); }
+      if (t === "+") return pow();
+      if (t === "sqrt") { const e = prim(); return v => Math.sqrt(e(v)); }
+      if (names.has(t)) return v => v[t];
+      throw 0;
+    }
+    function pow() { const b = prim(); if (peek() === "^") { next(); const e = pow(); return v => Math.pow(b(v), e(v)); } return b; }
+    function mul() { let l = pow(); while (peek() === "*" || peek() === "/") { const op = next(), r = pow(), a = l; l = op === "*" ? v => a(v) * r(v) : v => a(v) / r(v); } return l; }
+    function add() { let l = mul(); while (peek() === "+" || peek() === "-") { const op = next(), r = mul(), a = l; l = op === "+" ? v => a(v) + r(v) : v => a(v) - r(v); } return l; }
+    try { const e = add(); return pos === toks.length ? e : null; } catch (_) { return null; }
+  }
+  function exprEq(got, want, vars) {
+    const a = parseExpr(got, vars), b = parseExpr(want, vars); if (!a || !b) return false;
+    const pts = [[2, 3, 5, 7], [3, 5, 2, 1.5], [-2, 1, 4, 6], [5, 7, 3, 2], [1.5, 2.5, 3.5, 4.5]];
+    return pts.every(p => { const v = {}; vars.forEach((n, i) => v[n] = p[i % p.length] + Math.floor(i / p.length)); const x = a(v), y = b(v); return isFinite(x) && isFinite(y) ? Math.abs(x - y) <= 1e-7 * Math.max(1, Math.abs(y)) : false; });
+  }
+  // ---- step checking. Every checker returns {ok, feedback?} ----
+  const sameSet = (a, b) => a.length === b.length && a.every(x => b.includes(x));
+  function check(step, resp) {
+    const ans = step.answer || {};
+    switch (step.type) {
+      case "numeric": {
+        const g = parseNum(resp);
+        if (numEq(g, ans.value)) return {ok: true};
+        const w = (step.on_wrong || []).find(x => numEq(g, x.match));
+        return {ok: false, feedback: w ? w.feedback : ""};
+      }
+      case "expression": {
+        if (exprEq(resp, String(ans.value), ans.variables || [])) return {ok: true};
+        const w = (step.on_wrong || []).find(x => exprEq(resp, String(x.match), ans.variables || []));
+        return {ok: false, feedback: w ? w.feedback : ""};
+      }
+      case "choice": {
+        const sel = resp || [];
+        if (sameSet(sel, ans.correct || [])) return {ok: true};
+        const o = (step.options || []).find(x => sel.includes(x.id) && !(ans.correct || []).includes(x.id) && x.feedback);
+        return {ok: false, feedback: o ? o.feedback : ""};
+      }
+      case "reorder": return {ok: JSON.stringify(resp) === JSON.stringify(ans.order)};
+      case "categorize": return {ok: Object.keys(ans.assign || {}).every(k => resp && resp[k] === ans.assign[k])};
+      case "match": return {ok: (ans.pairs || []).every(p => resp && resp[p.left] === p.right)};
+      default: return {ok: true};
+    }
+  }
+  // The correct response of a step (used by the self-test).
+  function solve(step) {
+    const ans = step.answer || {};
+    switch (step.type) {
+      case "numeric": return String(ans.value);
+      case "expression": return String(ans.value);
+      case "choice": return ans.correct;
+      case "reorder": return ans.order;
+      case "categorize": return ans.assign;
+      case "match": { const m = {}; (ans.pairs || []).forEach(p => m[p.left] = p.right); return m; }
+      default: return null;
+    }
+  }
+  // Deterministic shuffle (so a reorder step is never shown already solved).
+  function shuffled(ids, seed) {
+    let h = 2166136261; for (const c of String(seed)) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
+    const a = ids.slice(); for (let i = a.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822519) >>> 0; const j = h % (i + 1); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+  root.AhaEngine = {tex, parseNum, numEq, exprEq, check, solve, shuffled};
+  if (typeof module !== "undefined") module.exports = root.AhaEngine;
+})(typeof self !== "undefined" ? self : globalThis);

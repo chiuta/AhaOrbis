@@ -10,6 +10,7 @@ Usage: mk_pages.py [--repo OWNER/NAME] [--branch main]
 import argparse
 import pathlib
 import re
+import shutil
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
@@ -29,8 +30,10 @@ def main():
         (out / src.name).write_text(html, encoding="utf-8")
     app = out / "app"   # the web app draft, served at <pages>/app/
     app.mkdir(exist_ok=True)
-    for f in ["index.html", "app.js", "style.css", "sw.js", "lessons.json", "manifest.webmanifest", "icon.svg", "icon.png"]:
+    for f in ["index.html", "app.js", "style.css", "sw.js", "manifest.webmanifest", "icon.svg", "icon.png", "engine.js"]:
         (app / f).write_bytes((ROOT / "apps/pwa" / f).read_bytes())
+    shutil.rmtree(app / "data", ignore_errors=True)
+    shutil.copytree(ROOT / "apps/pwa/data", app / "data")
     print("pages ok:", ", ".join(p.name for p in sorted(out.glob("*.html"))))
 
 

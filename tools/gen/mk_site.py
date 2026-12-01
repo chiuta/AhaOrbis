@@ -145,7 +145,7 @@ h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin:0 0 .6rem;letter
 .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.2rem 1.25rem}
 .card h3{margin:.1rem 0 .4rem;font:700 1.08rem system-ui,sans-serif}.card p{margin:0;color:var(--mute);font-size:1rem}
-.getapps{margin-bottom:1.4rem}.getapps .cta{display:flex;gap:.6rem;flex-wrap:wrap;margin:.6rem 0}.gsteps{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr))}.gstep{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem}.gstep figure{margin:0;flex:0 0 9rem}.gdark{margin:0;max-width:16rem}.gstep img,.gdark img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.6rem;display:block}.gstep figcaption,.gdark figcaption{font-size:.8rem;color:var(--mute);margin-top:.3rem}.gstep h3{margin:.1rem 0 .3rem}.gstep p{margin:0;color:var(--mute)}
+details.area-d{border-top:1px solid var(--line);padding:.2rem 0}details.area-d>summary{cursor:pointer;padding:.6rem 0;list-style:revert}details.area-d .area{display:inline;margin:0;font:700 1.05rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em}details.area-d[open]>summary{margin-bottom:.4rem}.getapps{margin-bottom:1.4rem}.getapps .cta{display:flex;gap:.6rem;flex-wrap:wrap;margin:.6rem 0}.gsteps{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr))}.gstep{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem}.gstep figure{margin:0;flex:0 0 9rem}.gdark{margin:0;max-width:16rem}.gstep img,.gdark img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.6rem;display:block}.gstep figcaption,.gdark figcaption{font-size:.8rem;color:var(--mute);margin-top:.3rem}.gstep h3{margin:.1rem 0 .3rem}.gstep p{margin:0;color:var(--mute)}
 .lesson{background:var(--card);border:1.5px solid var(--ink);border-radius:1rem;padding:1.4rem;max-width:40rem}
 .lesson p.q{font-size:1.15rem;margin-top:0}
 .row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}
@@ -184,29 +184,35 @@ GET = {
 "ro": ("Obține aplicațiile (ciorne)", "Aplicația web", "Deschide aplicația web", "Android (APK)", "Descarcă APK-ul", "iPhone (IPA)", "Descarcă IPA-ul", "Pagina de versiuni", "Aplicația web este versiunea de referință. APK-ul e semnat cu cheie de depanare, iar IPA-ul e nesemnat (trebuie re-semnat ca să se instaleze pe iPhone). Ambele sunt ciorne nerevizuite, construite de un workflow rulat manual și niciodată rulate pe un dispozitiv."),
 }
 GUIDE = {
-"en": dict(h="User guide", p="How to use the AhaOrbis apps. Everything below is a draft: the screenshots are captured from the web app (apps/pwa) in a phone-sized browser window. The Android and iOS apps wrap the same interface; they have not been built or run on a device yet.",
+"en": dict(h="User guide", p="How to use the AhaOrbis apps. Everything below is a draft: the screenshots are captured from the web app (apps/pwa) in a phone-sized browser window. The app contains all {lessons} seed lessons. The Android and iOS apps wrap the same interface; they have not been built or run on a device yet.",
  steps=[("1-list","Pick a lesson","The start screen lists the available lessons. Tap or press a lesson to open it. The button RO / EN switches the interface language."),
  ("2-numeric","Answer a step","Each lesson is a short series of steps. A numeric step asks for a number: type it and press Check. The bar at the top shows how far you are."),
  ("3-wrong","Wrong answer: learn from it","A wrong answer is never just \u201cwrong\u201d. If it matches a known misconception, the app says what went wrong and where to look."),
  ("4-hint","Ask for a hint","Press Hint for a nudge; each press shows the next hint, from gentle to more direct. Hints cost nothing."),
  ("5-correct","Correct answer","The app confirms and explains why it is right. Press Continue for the next step."),
- ("6-unsupported","Steps the draft cannot show yet","Some step types (expressions, ordering, drawing) are not in the draft yet; the app says so and lets you continue."),
+ ("6-expression","Expressions","For formulas, type the expression (for example 2n+10). Any equivalent form is accepted."),
  ("7-explain","Short explanations","Explanation steps introduce the idea you just discovered. Formulas are shown as plain text for now."),
  ("9-choice","Multiple choice","Select an option (it stays outlined) and press Check."),
- ("10-choice-ok","Result of a choice","Feedback appears under the buttons; Continue moves on. At the end of the lesson you see your score.")],
- tips_h="Good to know", tips=["Works offline after the first load; nothing is sent anywhere, no account, no tracking.","Keyboard: Tab to move, Enter or Space to press. A skip link at the top jumps to the content.","Dark mode follows the system setting; animations respect the reduced-motion setting.","Open the web app: serve the folder apps/pwa with any static web server and open it in a browser, or install it from the browser menu as an app.","Mobile: apps/mobile builds Android (debug APK) and iOS (unsigned) from the same interface; see its README. Not yet tested."],
+ ("10-choice-ok","Result of a choice","Feedback appears under the buttons; Continue moves on. At the end of the lesson you see your score and the next lesson.")  ,
+ ("11-reorder","Put in order","Move the items with the up and down arrows, then press Check."),
+ ("12-categorize","Sort into categories","Choose a category for every item from the menus, then press Check."),
+ ("13-match","Match pairs","Pick the matching item for each entry on the left, then press Check.")],
+ tips_h="Good to know", tips=["Search a lesson by title, id or grade, or browse by discipline and grade. Finished lessons are marked and your progress stays on this device (Reset progress clears it).","Works offline after the first load; nothing is sent anywhere, no account, no tracking.","Keyboard: Tab to move, Enter or Space to press. A skip link at the top jumps to the content.","Dark mode follows the system setting; animations respect the reduced-motion setting.","Open the web app: serve the folder apps/pwa with any static web server and open it in a browser, or install it from the browser menu as an app.","Mobile: apps/mobile builds Android (debug APK) and iOS (unsigned) from the same interface; see its README. Not yet tested."],
  dark="Dark mode", cap="Screenshot"),
-"ro": dict(h="Ghid de utilizare", p="Cum folosești aplicațiile AhaOrbis. Tot ce urmează este o ciornă: capturile sunt făcute din aplicația web (apps/pwa), într-o fereastră de browser de mărimea unui telefon. Aplicațiile Android și iOS împachetează aceeași interfață; nu au fost încă construite sau rulate pe un dispozitiv.",
+"ro": dict(h="Ghid de utilizare", p="Cum folosești aplicațiile AhaOrbis. Tot ce urmează este o ciornă: capturile sunt făcute din aplicația web (apps/pwa), într-o fereastră de browser de mărimea unui telefon. Aplicația conține toate cele {lessons} lecții-sămânță. Aplicațiile Android și iOS împachetează aceeași interfață; nu au fost încă construite sau rulate pe un dispozitiv.",
  steps=[("1-list","Alege o lecție","Ecranul de start listează lecțiile disponibile. Atinge sau apasă o lecție ca să o deschizi. Butonul RO / EN schimbă limba interfeței."),
  ("2-numeric","Răspunde la un pas","Fiecare lecție e o serie scurtă de pași. Un pas numeric cere un număr: scrie-l și apasă Verifică. Bara de sus arată cât ai parcurs."),
  ("3-wrong","Răspuns greșit: înveți din el","Un răspuns greșit nu e doar „greșit”. Dacă seamănă cu o neînțelegere cunoscută, aplicația spune ce s-a întâmplat și unde să te uiți."),
  ("4-hint","Cere un indiciu","Apasă Indiciu pentru un imbold; fiecare apăsare arată următorul indiciu, de la discret la mai direct. Indiciile nu costă nimic."),
  ("5-correct","Răspuns corect","Aplicația confirmă și explică de ce e corect. Apasă Continuă pentru pasul următor."),
- ("6-unsupported","Pași pe care ciorna nu îi poate arăta încă","Unele tipuri de pași (expresii, ordonare, desen) nu sunt încă în ciornă; aplicația spune asta și te lasă să continui."),
+ ("6-expression","Expresii","Pentru formule scrii expresia (de exemplu 2n+10). Orice formă echivalentă este acceptată."),
  ("7-explain","Explicații scurte","Pașii de explicație pun nume ideii pe care tocmai ai descoperit-o. Formulele apar deocamdată ca text simplu."),
  ("9-choice","Alegere multiplă","Selectează o variantă (rămâne conturată) și apasă Verifică."),
- ("10-choice-ok","Rezultatul unei alegeri","Răspunsul apare sub butoane; Continuă te duce mai departe. La finalul lecției vezi scorul."),],
- tips_h="Bine de știut", tips=["Funcționează offline după prima încărcare; nu se trimite nimic nicăieri, fără cont, fără urmărire.","Tastatură: Tab pentru a te muta, Enter sau Spațiu pentru a apăsa. O legătură de salt la început duce direct la conținut.","Modul întunecat urmează setarea sistemului; animațiile respectă setarea de mișcare redusă.","Deschide aplicația web: servește folderul apps/pwa cu orice server web static și deschide-l în browser, sau instalează-l din meniul browserului ca aplicație.","Mobil: apps/mobile construiește Android (APK de depanare) și iOS (nesemnat) din aceeași interfață; vezi README-ul. Netestat încă."],
+ ("10-choice-ok","Rezultatul unei alegeri","Răspunsul apare sub butoane; Continuă te duce mai departe. La finalul lecției vezi scorul și lecția următoare."),
+ ("11-reorder","Pune în ordine","Mută elementele cu săgețile sus și jos, apoi apasă Verifică."),
+ ("12-categorize","Sortează pe categorii","Alege din meniuri categoria fiecărui element, apoi apasă Verifică."),
+ ("13-match","Potrivește perechi","Alege perechea potrivită pentru fiecare element din stânga, apoi apasă Verifică.")],
+ tips_h="Bine de știut", tips=["Caută o lecție după titlu, id sau clasă, sau răsfoiește pe discipline și clase. Lecțiile terminate sunt marcate, iar progresul rămâne pe acest dispozitiv („Șterge progresul” îl golește).","Funcționează offline după prima încărcare; nu se trimite nimic nicăieri, fără cont, fără urmărire.","Tastatură: Tab pentru a te muta, Enter sau Spațiu pentru a apăsa. O legătură de salt la început duce direct la conținut.","Modul întunecat urmează setarea sistemului; animațiile respectă setarea de mișcare redusă.","Deschide aplicația web: servește folderul apps/pwa cu orice server web static și deschide-l în browser, sau instalează-l din meniul browserului ca aplicație.","Mobil: apps/mobile construiește Android (APK de depanare) și iOS (nesemnat) din aceeași interfață; vezi README-ul. Netestat încă."],
  dark="Mod întunecat", cap="Captură"),
 }
 def shot(name, alt):
@@ -222,7 +228,7 @@ def guide_html(code):
            f'<a class="btn s" href="{GH}releases/download/draft-latest/AhaOrbis-draft.apk">{e(k[4])}</a> '
            f'<a class="btn s" href="{GH}releases/download/draft-latest/AhaOrbis-draft.ipa">{e(k[6])}</a> '
            f'<a class="btn s" href="{GH}releases/tag/draft-latest">{e(k[7])}</a> <a class="btn s" href="{LP[code]["file"]}">{e(LP[code]["browse"].format(**N))}</a></p><p class="small">{e(k[8])}</p></div>')
-    return f'<section id="guide"><div class="wrap"><h2>{e(g["h"])}</h2><p class="sub">{e(g["p"])}</p>{get}<ol class="gsteps">{items}</ol><h3 class="area mt2">{e(g["tips_h"])}</h3><div class="two"><ul class="tick">{tips}</ul>{dark}</div></div></section>'
+    return f'<section id="guide"><div class="wrap"><h2>{e(g["h"])}</h2><p class="sub">{e(g["p"].format(**N))}</p>{get}<ol class="gsteps">{items}</ol><h3 class="area mt2">{e(g["tips_h"])}</h3><div class="two"><ul class="tick">{tips}</ul>{dark}</div></div></section>'
 
 LP = {
 "en": dict(file="lessons.html", nav="All lessons", browse="Browse all {lessons} seed lessons", title="AhaOrbis · All seed lessons", h="All seed lessons", back="Back to the presentation", home="index.html", other="lectii.html", other_name="Română", other_lang="ro",
@@ -389,7 +395,7 @@ def build(code):
     for aid,a in areas.items():
         items = [d for d in reg["disciplines"] if d["area"]==aid]
         chips = "".join(f'<li class="chip {d["status"]}">{disc_link(d, t, code)} <small>· {e(t["st"].get(d["status"], d["status"]))}</small></li>' for d in items)
-        disc += f'<h3 class="area">{e(a[t["aname"]])}</h3><ul class="chips">{chips}</ul>'
+        disc += f'<details class="area-d" name="areas"><summary><span class="area">{e(a[t["aname"]])}</span> <small>({len(items)})</small></summary><ul class="chips">{chips}</ul></details>'
     phases = "".join(f'<li><b>{e(h)}</b><span>{e(p)}</span></li>' for h,p in t["phases"])
     types = " ".join(f'<code class="t">{e(x)}</code>' for x in t["types"])
     done = "".join(f"<li>{e(x.format(**N))}</li>" for x in t["done"]); opn = "".join(f"<li>{e(x)}</li>" for x in t["open"])

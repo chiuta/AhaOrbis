@@ -31,3 +31,10 @@ path = ["DCO"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2004, 2006 The Linux Foundation and its contributors"
 SPDX-License-Identifier = "LicenseRef-DCO-1.1"
+
+# Bundled lesson data for the apps is derived from content/ and keeps its licence (CC BY-SA 4.0).
+[[annotations]]
+path = ["apps/pwa/data/**", "docs/app/data/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 AhaOrbis contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"

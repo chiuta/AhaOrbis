@@ -45,6 +45,11 @@ jobs:
         run: python3 -I tools/pack/pack.py --selftest
       - name: DCO self-test
         run: python3 -I tools/ci/check_dco.py --selftest
+      - name: "Web app bundled lessons are up to date and every step accepts its own answer"
+        run: |
+          python3 -I apps/pwa/build_lessons.py
+          test -z "$(git status --porcelain -- apps/pwa/data)" || { git status --short -- apps/pwa/data >&2; echo "apps/pwa/data is out of date: run apps/pwa/build_lessons.py and commit" >&2; exit 1; }
+          node apps/pwa/test-engine.mjs
       - name: Generated files are up to date
         run: |
           python3 -I tools/gen/mk_lesson_schema.py

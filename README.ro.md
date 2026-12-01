@@ -9,7 +9,7 @@ România**, pentru **toate disciplinele**.
 
 > **Aplicații (ciorne):** [aplicația web](https://chiuta.github.io/AhaOrbis/app/) · [APK Android](https://github.com/chiuta/AhaOrbis/releases/download/draft-latest/AhaOrbis-draft.apk) · [IPA iPhone, nesemnat](https://github.com/chiuta/AhaOrbis/releases/download/draft-latest/AhaOrbis-draft.ipa) · [versiuni](https://github.com/chiuta/AhaOrbis/releases/tag/draft-latest). Construite de workflow-ul manual `mobile-draft`; niciodată rulate pe un dispozitiv; IPA-ul e nesemnat.
 >
-> **Stadiu: specificație v0.3.** Nu există încă o aplicație finalizată; există doar ciorne: aplicație web offline (`apps/pwa`) și învelișuri mobile Tauri (`apps/mobile`), nerevizuite și netestate pe dispozitive. Există: o specificație completă (12
+> **Stadiu: specificație v0.3.** Nu există încă o aplicație finalizată; există doar ciorne: aplicație web offline (`apps/pwa`, toate lecțiile, toate tipurile de pași) și învelișuri mobile Tauri (`apps/mobile`), nerevizuite și netestate pe dispozitive. Există: o specificație completă (12
 > secțiuni, 13 decizii consemnate), un strat de date curriculare cu 908 programe (651 oficiale, 256 în consultare, 1 înlocuit; 607 dintre cele oficiale și 254 dintre proiectele din consultare au fost citite la nivel de text, restul la nivel de structură (unele copii, mai ales la Religie, nu au fost comparate cu Monitorul Oficial); primar, gimnaziu, liceu,
 > limbi ale minorităților și culte) și 1011 lecții-sămânță redactate cu AI, nerecenzate, un registru de 39 de discipline, un
 > format de lecții cu 15 tipuri de pași, un validator ale cărui fixturi negative (35) trebuie să pice fiecare din
