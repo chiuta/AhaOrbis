@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-Sr+n9IVwMi6z+nKEM2YLZBJuiZOl2kcvtXHzD35BnYQ='; script-src 'sha256-7lf6r+niHWImSb7WkOdH48lkMtY02mdNWBQQrBrYmMQ='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-PU85GlIGf8JjOSSjhBU7C4HA+R/hXqTxHbbELvZHcLI='; script-src 'sha256-akSzMiV5zzySEy1bkQS/8YKgJvg4rKbXwhfC+4GCFnw='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AhaOrbis · Digital media education (optional discipline, national offer) · Exercises</title>
 <style>@font-face{font-family:"Bricolage";src:url(fonts/bricolage-latin-ext.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Bricolage";src:url(fonts/bricolage-latin.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -146,13 +146,67 @@ ul.tick li::before{content:"";position:absolute;left:0;top:.5em;width:.9rem;heig
 footer{border-top:1px solid var(--line);padding:2.4rem 0 3.4rem;color:var(--mute);font:.95rem/1.6 var(--ui)}
 footer a{color:var(--mute)}
 .phone{margin:0}.map{margin-bottom:0}.cap{margin-top:.6rem}.rt{margin:0;font:700 1.2rem var(--ui)}.h3d{font:800 1.5rem var(--disp);font-stretch:85%}
-.plain{border-top:0}.ll{margin:.2rem 0 .8rem;padding-left:1.2rem;font:1rem system-ui,sans-serif}.ll li{margin:.15rem 0}.ll small{color:var(--mute)}details.disc{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.4rem .9rem;background:var(--card)}details.disc summary{cursor:pointer;font:600 1.05rem system-ui,sans-serif;padding:.3rem 0}h4{margin:.6rem 0 .1rem;font:700 .9rem system-ui,sans-serif;color:var(--mute)}input[type=search]{font:inherit;padding:.5rem .7rem;min-width:18rem;max-width:100%;border:1.5px solid var(--ink);border-radius:.5rem;background:var(--card);color:var(--ink)}[hidden]{display:none!important}.exl{list-style:none;padding:0;margin:.4rem 0}.ex{border-top:1px dashed var(--line);padding:.7rem 0;font:1rem/1.5 system-ui,sans-serif}.ex p{margin:.3rem 0;white-space:pre-line}.ty{display:inline-block;font:700 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--teal);margin-bottom:.2rem}.opts{margin:.3rem 0;padding-left:1.2rem}.opts li.good{font-weight:600}details.a{margin:.3rem 0 .3rem .6rem}details.a summary{cursor:pointer;color:var(--teal)}details.a div,details.a ol,details.a ul{margin:.3rem 0 .3rem 1rem}.sm{font-size:.9rem;color:var(--mute)}.two2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}details.lsn{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.3rem .9rem;background:var(--card)}details.lsn>summary{cursor:pointer;font:600 1.05rem system-ui,sans-serif;padding:.3rem 0}</style>
+.plain{border-top:0}.ll{margin:.2rem 0 .8rem;padding-left:1.2rem;font:1rem var(--ui)}.ll li{margin:.15rem 0}.ll small{color:var(--mute)}details.disc{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.4rem .9rem;background:var(--card)}details.disc summary{cursor:pointer;font:600 1.05rem var(--ui);padding:.3rem 0}h4{margin:.6rem 0 .1rem;font:700 .9rem var(--ui);color:var(--mute)}input[type=search]{font:inherit;padding:.5rem .7rem;min-width:18rem;max-width:100%;border:1.5px solid var(--ink);border-radius:.5rem;background:var(--card);color:var(--ink)}[hidden]{display:none!important}.exl{list-style:none;padding:0;margin:.4rem 0}.ex{border-top:1px dashed var(--line);padding:.7rem 0;font:1rem/1.5 var(--ui)}.ex p{margin:.3rem 0;white-space:pre-line}.ty{display:inline-block;font:700 .75rem var(--ui);text-transform:uppercase;letter-spacing:.04em;color:var(--teal);margin-bottom:.2rem}.opts{margin:.3rem 0;padding-left:1.2rem}.opts li.good{font-weight:600}details.a{margin:.3rem 0 .3rem .6rem}details.a summary{cursor:pointer;color:var(--teal)}details.a div,details.a ol,details.a ul{margin:.3rem 0 .3rem 1rem}.sm{font-size:.9rem;color:var(--mute)}.two2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}details.lsn{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.3rem .9rem;background:var(--card)}details.lsn>summary{cursor:pointer;font:600 1.05rem var(--ui);padding:.3rem 0}.plain{padding:2.4rem 0 4rem;background:radial-gradient(60rem 22rem at 85% -4rem,color-mix(in srgb,var(--teal) 16%,transparent),transparent 70%),var(--paper)}
+.plain h1{font:800 clamp(2.1rem,5vw,3.8rem)/1 var(--disp);font-stretch:85%;letter-spacing:-.025em;margin:.8rem 0 .9rem;max-width:24ch;text-wrap:balance}
+.plain h1 small{font:600 1rem var(--ui);color:var(--mute);letter-spacing:0}
+.plain h2{font:800 1.7rem/1 var(--disp);font-stretch:85%;margin:2rem 0 .6rem;max-width:none;border-left:6px solid var(--amber);padding-left:.7rem}
+.plain .sub{font:1.15rem/1.6 var(--body);color:var(--mute);max-width:60ch}
+.plain p>a:first-child{font:600 .95rem var(--ui);text-decoration:none;border-bottom:2px solid var(--amber)}
+details.disc,details.lsn{border:1.5px solid var(--line);border-radius:1rem;padding:.35rem 1.1rem;background:var(--card);transition:border-color .2s,box-shadow .2s,transform .2s}
+details.disc:hover,details.lsn:hover{border-color:var(--teal);box-shadow:0 10px 30px -14px color-mix(in srgb,var(--teal) 55%,transparent);transform:translateY(-1px)}
+details[open].disc,details[open].lsn{border-color:var(--teal);border-left:6px solid var(--teal)}
+details.disc summary,details.lsn summary{list-style:none;display:flex;align-items:baseline;gap:.5rem;min-height:2.75rem;align-items:center}
+details.disc summary::before,details.lsn summary::before{content:"";width:.6rem;height:.6rem;border-right:2.5px solid var(--amber);border-bottom:2.5px solid var(--amber);transform:rotate(-45deg);transition:transform .25s;flex:none;margin-right:.3rem}
+details[open]>summary::before{transform:rotate(45deg)}
+.ll a,.exl a{text-decoration:none;border-bottom:1.5px solid color-mix(in srgb,var(--teal) 45%,transparent)}.ll a:hover,.exl a:hover{background:var(--amber);color:#0d1634;border-color:transparent}
+.ex{font-family:var(--body)}.ty{color:var(--teal);font-family:var(--ui)}
+input[type=search]{border-radius:2rem;padding:.7rem 1.2rem;font-family:var(--ui)}
+@media (prefers-reduced-motion:no-preference){.plain .wrap>*{animation:rise .5s both}.plain .wrap>*:nth-child(2){animation-delay:.06s}.plain .wrap>*:nth-child(3){animation-delay:.12s}@keyframes rise{from{opacity:0;transform:translateY(10px)}}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">AhaOrbis</a></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a></div></header>
 <main id="main"><section class="plain"><div class="wrap"><p><a href="lessons.html#d-emd">&larr; All lessons</a></p><h1>Digital media education (optional discipline, national offer) · Exercises <small>(1)</small></h1><p class="sub">Answers are shown for reviewers. All lessons are AI-drafted and unreviewed.</p><h2>VI</h2><details class="lsn" id="ro-emd-vi-persuasiune-001"><summary>Tehnici de persuasiune în mesajele media <small>ro-emd-vi-persuasiune-001 · 4 steps</small></summary><p class="sm"><a href="../content/ro/emd/vi/ro-emd-vi-persuasiune-001.yaml">Lesson source (YAML)</a></p><ol class="exl" lang="ro"><li class="ex"><span class="ty">Multiple choice</span><p>Care dintre acestea este o tehnică de persuasiune?</p><ul class="opts"><li>Amprenta digitală</li><li>Libertatea de exprimare</li><li class="good">Repetiția <b>✓ correct</b></li></ul><details class="a"><summary>Explanation</summary><div>Repetiția este una dintre tehnicile de persuasiune din listă.</div></details></li><li class="ex"><span class="ty">Sort into categories</span><p>Tehnică de persuasiune sau obiectiv al transmiterii de informație? Așază elementele din programă.</p><p class="sm">Categories: <b>Tehnică de persuasiune</b> · <b>Obiectiv al transmiterii de informație</b></p><p class="sm">Items:</p><ul class="opts"><li>apelul la celebrități</li><li>oferta de nerefuzat</li><li>informarea</li><li>divertismentul</li></ul><details class="a"><summary>Answer</summary><div><ul><li>apelul la celebrități → <b>Tehnică de persuasiune</b></li><li>oferta de nerefuzat → <b>Tehnică de persuasiune</b></li><li>informarea → <b>Obiectiv al transmiterii de informație</b></li><li>divertismentul → <b>Obiectiv al transmiterii de informație</b></li></ul></div></details><details class="a"><summary>Explanation</summary><div>Apelul la celebrități și oferta de nerefuzat sunt tehnici de persuasiune; informarea și divertismentul sunt obiective ale transmiterii de informație.</div></details></li><li class="ex"><span class="ty">Explanation</span><p>Printre <strong>tehnicile de persuasiune</strong> se numără apelul la emoții, la celebrități, la experți, repetiția sau oferta de nerefuzat. Pentru a <strong>deconstrui un mesaj media</strong> se analizează autorul, formatul, conținutul, publicul și scopul.</p></li><li class="ex"><span class="ty">Multiple choice</span><p>Ce se analizează la deconstrucția unui mesaj media?</p><ul class="opts"><li class="good">Autorul, formatul, conținutul, publicul și scopul <b>✓ correct</b></li><li>Doar numărul de aprecieri și de distribuiri</li><li>Doar culorile și sunetul din mesaj</li></ul><details class="a"><summary>Explanation</summary><div>Mesajul se analizează după autor, format, conținut, public și scop.</div></details></li></ol></details></div></section></main>
 <script>
+// click effect: ring + star/dot burst at the pointer; links wait a moment so it is seen. Off under reduced motion.
+(function(){
+var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
+var COL=['#2036d8','#f2a900','#0aa89a','#d6246e','#7a3fd0','#e8532a','#3d9a24'];
+var layer=document.createElement('div');layer.setAttribute('aria-hidden','true');
+layer.style.cssText='position:fixed;left:0;top:0;width:0;height:0;pointer-events:none;z-index:999';
+document.body.appendChild(layer);
+function burst(x,y,big){
+ var ring=document.createElement('span'),s=ring.style;
+ s.cssText='position:absolute;border-radius:50%;border:3px solid '+COL[(Math.random()*COL.length)|0]+';left:'+(x-8)+'px;top:'+(y-8)+'px;width:16px;height:16px';
+ layer.appendChild(ring);
+ var a=ring.animate([{transform:'scale(1)',opacity:.9},{transform:'scale('+(big?16:9)+')',opacity:0}],{duration:620,easing:'cubic-bezier(.2,.7,.2,1)'});
+ a.onfinish=function(){ring.remove()};
+ var n=big?26:16;
+ for(var i=0;i<n;i++){
+  var p=document.createElement('span'),star=i%3===0,sz=star?12+Math.random()*10:5+Math.random()*6,ang=Math.PI*2*i/n+Math.random()*.5,d=(big?110:70)+Math.random()*(big?130:80);
+  p.style.cssText='position:absolute;left:'+(x-sz/2)+'px;top:'+(y-sz/2)+'px;width:'+sz+'px;height:'+sz+'px;background:'+COL[(Math.random()*COL.length)|0]+';'+(star?'clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)':'border-radius:50%');
+  layer.appendChild(p);
+  var dx=Math.cos(ang)*d,dy=Math.sin(ang)*d+40;
+  var an=p.animate([{transform:'translate(0,0) rotate(0) scale(1)',opacity:1},{transform:'translate('+dx+'px,'+dy+'px) rotate('+(Math.random()*540-270)+'deg) scale(.2)',opacity:0}],{duration:620+Math.random()*420,easing:'cubic-bezier(.15,.7,.3,1)'});
+  an.onfinish=(function(q){return function(){q.remove()}})(p);
+ }
+}
+document.addEventListener('click',function(ev){
+ if(mq.matches||ev.button)return;
+ var el=ev.target.closest&&ev.target.closest('a[href],button,summary,[role=button],.rail');
+ if(!el||el.disabled)return;
+ var r=el.getBoundingClientRect(),x=ev.clientX||r.left+r.width/2,y=ev.clientY||r.top+r.height/2;
+ burst(x,y,el.matches('.btn,.tile,.lang,a.brand'));
+ if(el.tagName==='A'&&!ev.defaultPrevented&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&!ev.altKey){
+  var h=el.getAttribute('href')||'',t=el.getAttribute('target');
+  if(h.charAt(0)!=='#'&&!el.hasAttribute('download')&&(!t||t==='_self')){
+   ev.preventDefault();var u=el.href;setTimeout(function(){location.href=u},330);
+  }
+ }
+},true);
+})();
+
 (function(){function go(){var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}window.addEventListener('hashchange',go);go()})();
 </script>
 </body></html>

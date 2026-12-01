@@ -271,6 +271,8 @@ def step_html(st, x):
     if st.get("hints"): extra += f'<details class="a"><summary>{x["hints"]}</summary><ol>' + "".join(f"<li>{_rich(h)}</li>" for h in st["hints"]) + "</ol></details>"
     if st.get("on_correct"): extra += f'<details class="a"><summary>{x["why"]}</summary><div>{_rich(st["on_correct"])}</div></details>'
     return f'<li class="ex"><span class="ty">{html.escape(x["type"].get(ty, ty or ""))}</span>{body}{extra}</li>'
+FX = (ROOT / "tools/gen/fx.js").read_text(encoding="utf-8")
+SUBCSS = (ROOT / "tools/gen/sub.css").read_text(encoding="utf-8")
 def exercises_page(code, disc):
     t, lp, x, e = T[code], LP[code], EX[code], html.escape
     names = {d["code"]: d[t["dname"]] for d in reg["disciplines"]}
@@ -288,18 +290,19 @@ def exercises_page(code, disc):
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
-<style>{CSS}{LCSS}{XCSS}</style>
+<style>{CSS}{LCSS}{XCSS}{SUBCSS}</style>
 </head>
 <body>
 <a class="skip" href="#main">{e(lp['skip'])}</a>
-<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}">AhaOrbis</a></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a></div></header>
 <main id="main"><section class="plain"><div class="wrap"><p><a href="{cfg_back}">&larr; {e(x['back'])}</a></p><h1>{e(names.get(disc, disc))} · {e(x['h'])} <small>({len(rows)})</small></h1><p class="sub">{e(x['note'])}</p>{out}</div></section></main>
 <script>
+{FX}
 (function(){{function go(){{var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){{d.open=true;d.scrollIntoView()}}}}window.addEventListener('hashchange',go);go()}})();
 </script>
 </body></html>
 """
-XCSS = ".exl{list-style:none;padding:0;margin:.4rem 0}.ex{border-top:1px dashed var(--line);padding:.7rem 0;font:1rem/1.5 system-ui,sans-serif}.ex p{margin:.3rem 0;white-space:pre-line}.ty{display:inline-block;font:700 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--teal);margin-bottom:.2rem}.opts{margin:.3rem 0;padding-left:1.2rem}.opts li.good{font-weight:600}details.a{margin:.3rem 0 .3rem .6rem}details.a summary{cursor:pointer;color:var(--teal)}details.a div,details.a ol,details.a ul{margin:.3rem 0 .3rem 1rem}.sm{font-size:.9rem;color:var(--mute)}.two2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}details.lsn{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.3rem .9rem;background:var(--card)}details.lsn>summary{cursor:pointer;font:600 1.05rem system-ui,sans-serif;padding:.3rem 0}"
+XCSS = ".exl{list-style:none;padding:0;margin:.4rem 0}.ex{border-top:1px dashed var(--line);padding:.7rem 0;font:1rem/1.5 var(--ui)}.ex p{margin:.3rem 0;white-space:pre-line}.ty{display:inline-block;font:700 .75rem var(--ui);text-transform:uppercase;letter-spacing:.04em;color:var(--teal);margin-bottom:.2rem}.opts{margin:.3rem 0;padding-left:1.2rem}.opts li.good{font-weight:600}details.a{margin:.3rem 0 .3rem .6rem}details.a summary{cursor:pointer;color:var(--teal)}details.a div,details.a ol,details.a ul{margin:.3rem 0 .3rem 1rem}.sm{font-size:.9rem;color:var(--mute)}.two2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}details.lsn{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.3rem .9rem;background:var(--card)}details.lsn>summary{cursor:pointer;font:600 1.05rem var(--ui);padding:.3rem 0}"
 
 def lessons_page(code):
     t, lp, e = T[code], LP[code], html.escape
@@ -326,15 +329,16 @@ def lessons_page(code):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(lp['title'])}</title>
 <link rel="alternate" hreflang="{lp['other_lang']}" href="{lp['other']}">
-<style>{CSS}{LCSS}</style>
+<style>{CSS}{LCSS}{SUBCSS}</style>
 </head>
 <body>
 <a class="skip" href="#main">{e(lp['skip'])}</a>
-<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}">AhaOrbis</a><a class="lang" href="{lp['other']}" hreflang="{lp['other_lang']}">{e(lp['other_name'])}</a></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a><a class="lang" href="{lp['other']}" hreflang="{lp['other_lang']}">{e(lp['other_name'])}</a></div></header>
 <main id="main"><section class="plain"><div class="wrap"><p><a href="{lp['home']}">&larr; {e(lp['back'])}</a></p><h1>{e(lp['h'])} <small>({total})</small></h1><p class="sub">{e(lp['p'])}</p>
 <p><label for="q">{e(lp['search'])}</label><br><input id="q" type="search" autocomplete="off"> <span id="n" role="status" aria-live="polite"></span></p>
 {blocks}<p id="none" hidden>{e(lp['none'])}</p></div></section></main>
 <script>
+{FX}
 (function(){{var C={cfg},q=document.getElementById('q'),n=document.getElementById('n'),no=document.getElementById('none'),L=[].slice.call(document.querySelectorAll('li[data-s]')),D=[].slice.call(document.querySelectorAll('details.disc'));
 function run(){{var v=q.value.trim().toLowerCase(),c=0;L.forEach(function(li){{var m=!v||li.getAttribute('data-s').indexOf(v)>-1;li.hidden=!m;if(m)c++}});
 D.forEach(function(d){{var any=d.querySelector('li:not([hidden])');d.hidden=!any;if(v)d.open=!!any;}});
@@ -344,7 +348,7 @@ q.addEventListener('input',run);run();function go(){{var h=location.hash.slice(1
 </script>
 </body></html>
 """
-LCSS = ".plain{border-top:0}.ll{margin:.2rem 0 .8rem;padding-left:1.2rem;font:1rem system-ui,sans-serif}.ll li{margin:.15rem 0}.ll small{color:var(--mute)}details.disc{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.4rem .9rem;background:var(--card)}details.disc summary{cursor:pointer;font:600 1.05rem system-ui,sans-serif;padding:.3rem 0}h4{margin:.6rem 0 .1rem;font:700 .9rem system-ui,sans-serif;color:var(--mute)}input[type=search]{font:inherit;padding:.5rem .7rem;min-width:18rem;max-width:100%;border:1.5px solid var(--ink);border-radius:.5rem;background:var(--card);color:var(--ink)}[hidden]{display:none!important}"
+LCSS = ".plain{border-top:0}.ll{margin:.2rem 0 .8rem;padding-left:1.2rem;font:1rem var(--ui)}.ll li{margin:.15rem 0}.ll small{color:var(--mute)}details.disc{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.4rem .9rem;background:var(--card)}details.disc summary{cursor:pointer;font:600 1.05rem var(--ui);padding:.3rem 0}h4{margin:.6rem 0 .1rem;font:700 .9rem var(--ui);color:var(--mute)}input[type=search]{font:inherit;padding:.5rem .7rem;min-width:18rem;max-width:100%;border:1.5px solid var(--ink);border-radius:.5rem;background:var(--card);color:var(--ink)}[hidden]{display:none!important}"
 DISC_N = {}
 for _f in (ROOT / "content").glob("*/*/*/*.yaml"):
     if "schema" not in _f.parts: DISC_N[_f.parts[-3]] = DISC_N.get(_f.parts[-3], 0) + 1
@@ -431,7 +435,7 @@ def build(code):
 </main>
 <footer><div class="wrap"><p>{e(t['foot'])}</p>
 <p>{e(t['repo'])}: <a href="{L('README.md')}">{e(t['readme'])}</a> &middot; <a href="{L('README.ro.md')}">README.ro</a> &middot; <a href="{L('spec/README.md')}">spec</a> &middot; <a href="{L('curriculum/disciplines.yaml')}">disciplines.yaml</a> &middot; <a href="{L('spec/audit/')}">audit</a></p></div></footer>
-<script>{JS}</script>
+<script>{FX}{JS}</script>
 </body></html>
 """
 import re
