@@ -127,3 +127,11 @@ button.opt.tile.no{border-color:#e5604c;background:color-mix(in srgb,#e5604c 13%
 .week{display:flex;gap:.4rem;justify-content:space-between}.wd{flex:1;text-align:center;padding:.4rem 0;border-radius:.7rem;background:var(--bg2);font:700 .8rem var(--ui);color:var(--mute)}.wd.on{background:var(--go);color:#fff}
 .bdg{display:flex;flex-wrap:wrap;gap:.4rem}.bd{font:600 .8rem var(--ui);padding:.3rem .65rem;border-radius:2rem;background:color-mix(in srgb,#f5b301 20%,var(--card));border:1.5px solid #f5b301}
 .daily{border:2px dashed var(--go)}.endc .stars{font-size:2.4rem;color:#f5b301;letter-spacing:.2rem}.endc .gain{font:800 1.3rem var(--ui);color:var(--go-d)}.endc .newb{font-weight:700;color:#a16207}
+/* orbit map */
+.omap{list-style:none;margin:.5rem auto 1.5rem;padding:0;max-width:26rem;position:relative}.omap li{position:relative;display:flex;align-items:center;gap:.8rem;height:5.2rem}
+.omap li.o0{padding-left:0}.omap li.o1{padding-left:3rem}.omap li.o2{padding-left:6rem}.omap li.o3{padding-left:9rem}.omap li.o4{padding-left:12rem}.omap li.o5{padding-left:15rem}.omap li.o6{padding-left:18rem}
+.onode{flex:none;width:3.6rem;height:3.6rem;border-radius:50%;border:3px solid var(--mute);background:var(--card);color:var(--fg);font:800 .95rem var(--ui);cursor:pointer;box-shadow:0 4px 0 var(--mute);z-index:1;padding:0;display:grid;place-items:center;min-height:0}
+.onode.done{background:var(--go);border-color:var(--go-d);color:#fff;box-shadow:0 4px 0 var(--go-d);font-size:.7rem;letter-spacing:-.05em}.onode.cur{background:#f5b301;border-color:#a16207;color:#2b1d00;box-shadow:0 4px 0 #a16207}
+@media (prefers-reduced-motion:no-preference){.onode.cur{animation:ping 1.8s infinite}@keyframes ping{0%{outline:0 solid rgba(245,179,1,.6)}100%{outline:14px solid rgba(245,179,1,0)}}}
+.onode:focus-visible{outline:3px solid #1d4ed8;outline-offset:3px}.omap .ol{font:600 .85rem/1.25 var(--ui);color:var(--fg);max-width:10rem;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+@media (max-width:30rem){.omap li.o4{padding-left:8rem}.omap li.o5{padding-left:10rem}.omap li.o6{padding-left:12rem}.omap li.o3{padding-left:6rem}.omap li.o2{padding-left:4rem}.omap .ol{max-width:7.5rem}}
