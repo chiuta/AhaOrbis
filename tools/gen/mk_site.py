@@ -277,6 +277,11 @@ def step_html(st, x):
 FX = (ROOT / "tools/gen/fx.js").read_text(encoding="utf-8") + "\n" + (ROOT / "apps/pwa/a11y.js").read_text(encoding="utf-8")
 SUBCSS = (ROOT / "tools/gen/sub.css").read_text(encoding="utf-8")
 THEME_L = {"en": ("Dark theme", "Light theme"), "ro": ("Temă întunecată", "Temă luminoasă")}
+def subnav(code, lp):
+    e = html.escape
+    lab = {"en": ("Presentation", "User guide", "Disciplines", "All lessons"), "ro": ("Prezentare", "Ghid de utilizare", "Discipline", "Toate lecțiile")}[code]
+    items = [(lp["home"], lab[0]), (lp["home"] + "#guide", lab[1]), (lp["home"] + "#disc", lab[2]), (lp["file"], lab[3])]
+    return '<nav aria-label="Main"><ul>' + "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in items) + '</ul></nav>'
 def tt(code):
     d, l = THEME_L[code]
     return f'<button class="tt" type="button" data-d="{d}" data-l="{l}"></button>'
@@ -301,7 +306,7 @@ def exercises_page(code, disc):
 </head>
 <body>
 <a class="skip" href="#main">{e(lp['skip'])}</a>
-<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a>{tt(code)}</div></header>
+<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a>{subnav(code, lp)}<span class="tools">{tt(code)}</span></div></header>
 <main id="main"><section class="plain"><div class="wrap"><p><a href="{cfg_back}">&larr; {e(x['back'])}</a></p><h1>{e(names.get(disc, disc))} · {e(x['h'])} <small>({len(rows)})</small></h1><p class="sub">{e(x['note'])}</p>{out}</div></section></main>
 <script>
 {FX}
@@ -340,7 +345,7 @@ def lessons_page(code):
 </head>
 <body>
 <a class="skip" href="#main">{e(lp['skip'])}</a>
-<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a><span class="tools">{tt(code)}<a class="lang" href="{lp['other']}" hreflang="{lp['other_lang']}">{e(lp['other_name'])}</a></span></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a>{subnav(code, lp)}<span class="tools">{tt(code)}<a class="lang" href="{lp['other']}" hreflang="{lp['other_lang']}">{e(lp['other_name'])}</a></span></div></header>
 <main id="main"><section class="plain"><div class="wrap"><p><a href="{lp['home']}">&larr; {e(lp['back'])}</a></p><h1>{e(lp['h'])} <small>({total})</small></h1><p class="sub">{e(lp['p'])}</p>
 <p><label for="q">{e(lp['search'])}</label><br><input id="q" type="search" autocomplete="off"> <span id="n" role="status" aria-live="polite"></span></p>
 {blocks}<p id="none" hidden>{e(lp['none'])}</p></div></section></main>
