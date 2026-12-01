@@ -306,7 +306,7 @@ def exercises_page(code, disc):
 </head>
 <body>
 <a class="skip" href="#main">{e(lp['skip'])}</a>
-<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a>{subnav(code, lp)}<span class="tools">{tt(code)}</span></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a>{subnav(code, lp)}<span class="tools">{tt(code)}<a class="lang" href="{EX[lp['other_lang']]['pre']}{disc}.html" hreflang="{lp['other_lang']}" lang="{lp['other_lang']}">{e(lp['other_name'])}</a></span></div></header>
 <main id="main"><section class="plain"><div class="wrap"><p><a href="{cfg_back}">&larr; {e(x['back'])}</a></p><h1>{e(names.get(disc, disc))} · {e(x['h'])} <small>({len(rows)})</small></h1><p class="sub">{e(x['note'])}</p>{out}</div></section></main>
 <script>
 {FX}
