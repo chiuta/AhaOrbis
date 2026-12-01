@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-militar-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-xi-alcani-militar-001
+title: 'Alcani: formula generală $\mathrm{C_nH_{2n+2}}$'
+concepts:
+- chi.xi-d1-1
+misconceptions:
+- id: alcan-2n
+  description: Elevul folosește formula $\mathrm{C_nH_{2n}}$ (cicloalcani/alchene) pentru alcani.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Combustibilii lichizi folosiți de tehnica militară (benzina, motorina) conțin în principal alcani aciclici. Ce formulă generală au acești alcani?
+  options:
+  - id: a
+    text: $\mathrm{C_nH_{2n+2}}$
+  - id: b
+    text: $\mathrm{C_nH_{2n}}$
+    feedback: Formula aceasta corespunde alchenelor și cicloalcanilor, hidrocarburi cu mai puțini atomi de hidrogen.
+    misconception: alcan-2n
+  - id: c
+    text: $\mathrm{C_nH_{2n-2}}$
+    feedback: Aceasta este formula alchinelor, nu a hidrocarburilor saturate din combustibili.
+    misconception: alcan-2n
+  answer:
+    correct:
+    - a
+  on_correct: 'Hidrocarburile saturate aciclice din combustibili respectă formula $\mathrm{C_nH_{2n+2}}$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Heptanul, folosit ca referință la testarea benzinei, are $16$ atomi de hidrogen în moleculă. Câți atomi de carbon are?
+  answer:
+    value: 7
+  verify:
+    sympy: (16-2)/2
+  hints:
+  - Scrie $2n+2=16$ și află $n$.
+  on_correct: $2n+2=16$, deci $n=7$ (heptan, $\mathrm{C_7H_{16}}$).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: Combustibilii pe bază de petrol conțin **alcani**, hidrocarburi saturate aciclice cu formula $\mathrm{C_nH_{2n+2}}$. Moleculele lor au numai legături simple $\mathrm{C-C}$ și $\mathrm{C-H}$; cu cât lanțul este mai lung (metan, butan, octan), cu atât substanța este mai puțin volatilă.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 2
+  prompt: Cetanul, alcan de referință pentru motorină, are $34$ de atomi de hidrogen. Câți atomi de carbon are?
+  answer:
+    value: 16
+  verify:
+    sympy: (34-2)/2
+  hints:
+  - Aplică formula $\mathrm{C_nH_{2n+2}}$ cu $2n+2=34$.
+  on_correct: $2n+2=34$, deci $n=16$ (hexadecan, $\mathrm{C_{16}H_{34}}$).
+serves:
+- XI.CS.1.1
+- XI.CS.3.1

@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-vii-rc-domenii-001
+title: 'Domeniile programei: Dumnezeu revelat omului ca iubire milostivă'
+lang: ro
+programme: ro-rel-rc-gimnaziu-vii
+grade: VII
+concepts:
+- rel.vii-d1-2
+- rel.vii-d2-3
+serves:
+- VII.CS.1.1
+- VII.CS.1.2
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: În programa de Religie, cultul romano-catolic de limba română, clasa a VII-a, tema „Cain și Abel” face parte din domeniul...
+  options:
+  - id: a
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+    feedback: 'Nu: tema nu face parte din domeniul „Răspunsul omului dat iubirii lui Dumnezeu”.'
+    misconception: domenii-confuzie
+  - id: b
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: c
+    text: Viața omului în Cristos
+    feedback: 'Nu: tema nu face parte din domeniul „Viața omului în Cristos”.'
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - b
+  on_correct: Tema aparține domeniului „Dumnezeu revelat omului ca iubire milostivă”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VII.CS.1.2
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Cain și Abel
+  - id: i2
+    text: Respectul față de viață
+  - id: i3
+    text: Profetul Isaia
+  - id: i4
+    text: Regăsirea lui Isus în Templu
+  categories:
+  - id: c1
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: c2
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Două teme țin de „Dumnezeu revelat omului ca iubire milostivă”, iar celelalte două de „Răspunsul omului dat iubirii lui Dumnezeu”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'În programa clasei, domeniul **Dumnezeu revelat omului ca iubire milostivă** cuprinde teme precum: Conștiința, glasul lui Dumnezeu în om; Cain și Abel; Dumnezeu lucrează în istoria poporului ales – Iosif și frații săi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.2
+  difficulty: 1
+  prompt: Care este domeniul din care face parte tema „Respectul față de viață”?
+  options:
+  - id: a
+    text: Dumnezeu revelat omului ca iubire milostivă
+    feedback: 'Nu: tema nu face parte din domeniul „Dumnezeu revelat omului ca iubire milostivă”.'
+    misconception: domenii-confuzie
+  - id: b
+    text: Viața omului în Cristos
+    feedback: 'Nu: tema nu face parte din domeniul „Viața omului în Cristos”.'
+    misconception: domenii-confuzie
+  - id: c
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Respectul față de viață” este în domeniul „Răspunsul omului dat iubirii lui Dumnezeu”.
+  review_card: true

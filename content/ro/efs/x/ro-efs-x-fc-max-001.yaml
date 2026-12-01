@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-efs-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-efs-x-fc-max-001
+title: 'Zone de efort: frecvența cardiacă maximă estimată'
+concepts:
+- efs.x-d2-1
+misconceptions:
+- id: fcmax-adunare
+  description: Elevul adună vârsta la 220 în loc să o scadă, sau tratează estimarea ca pe o valoare exactă pentru fiecare persoană.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: O estimare orientativă a frecvenței cardiace maxime este **220 minus vârsta**. Cum se schimbă ea când vârsta crește?
+  options:
+  - id: a
+    text: Crește
+    feedback: Vârsta se scade din 220, deci valoarea scade pe măsură ce vârsta crește.
+    misconception: fcmax-adunare
+  - id: b
+    text: Rămâne la fel
+    feedback: Formula depinde de vârstă.
+  - id: c
+    text: Scade
+  answer:
+    correct:
+    - c
+  on_correct: Cu cât vârsta e mai mare, cu atât estimarea este mai mică.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Un elev are **15 ani**. Frecvența cardiacă maximă estimată este $220-15=205$ bătăi/min. Cât reprezintă **80%** din ea?
+  answer:
+    value: 164
+  verify:
+    sympy: (220-15)*80/100
+  hints:
+  - Înmulțește 205 cu 0,8.
+  on_correct: $205\cdot 0{,}8 = 164$ bătăi pe minut.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: '**Frecvența cardiacă maximă** poate fi estimată orientativ ca $220$ minus vârsta. Intensitatea efortului se exprimă în procente din această valoare. Estimarea nu este exactă pentru fiecare persoană: în caz de dubii sau de probleme de sănătate, discută cu profesorul sau cu medicul.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Un elev are **16 ani**. Cât reprezintă **75%** din frecvența cardiacă maximă estimată ($220$ minus vârsta)?
+  answer:
+    value: 153
+  verify:
+    sympy: (220-16)*75/100
+  hints:
+  - Calculează mai întâi $220-16$.
+  on_correct: $204\cdot 0{,}75 = 153$ bătăi pe minut.
+  review_card: true
+serves:
+- X.CS.1.2

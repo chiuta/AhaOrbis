@@ -1,0 +1,79 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-iii-numere-preturi-001
+title: 'La magazin: cât costă?'
+misconceptions:
+- id: scade-in-loc-sa-adune
+  description: Elevul scade în loc să adune prețurile.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - III.CS.2.1
+  difficulty: 1
+  prompt: Un caiet costă **3 lei**, iar un creion costă **2 lei**. Cât costă împreună?
+  answer:
+    value: 5
+  verify:
+    sympy: 3+2
+  hints:
+  - Adună cele două prețuri.
+  on_correct: $3 + 2 = 5$ lei.
+  on_wrong:
+  - match: 1
+    feedback: Ai scăzut. Prețurile se adună.
+    misconception: scade-in-loc-sa-adune
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - III.CS.2.1
+  difficulty: 1
+  prompt: Un tricou costă **25 de lei**. Plătești cu **50 de lei**. Cât primești rest?
+  answer:
+    value: 25
+  verify:
+    sympy: 50-25
+  hints:
+  - Scade prețul din suma dată.
+  on_correct: $50 - 25 = 25$ lei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.1.2
+  prompt: La cumpărături întrebăm despre **preț** și **cantitate** în limba pe care o învățăm. Numerele și prețurile se exersează cu probleme scurte, ca acestea.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.2.1
+  difficulty: 2
+  prompt: Cumperi **3 caiete** a câte **4 lei**. Cât plătești?
+  answer:
+    value: 12
+  verify:
+    sympy: 3*4
+  hints:
+  - Adună 4 lei de trei ori.
+  on_correct: $3 \cdot 4 = 12$ lei.
+  review_card: true
+concepts:
+- lmo.iii-numere-preturi-ora
+serves:
+- III.CS.1.2
+- III.CS.2.1

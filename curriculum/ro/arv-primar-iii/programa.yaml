@@ -1,0 +1,144 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-arv-primar-iii
+  country: RO
+  lang: ro
+  discipline: arv
+  variant: primar
+  title: Arte vizuale și abilități practice, clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Arte vizuale și abilități practice, clasele a III-a și a IV-a
+    url: https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: omen-5003-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the mirror of annex 2 to OMEN 5003/02.12.2014 (school-inspectorate or ministry copy); diacritics normalised to comma-below. Hours per week as stated in the presentation note (III: 2). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Explorarea de mesaje exprimate în limbaj vizual într-o diversitate de contexte
+- id: CG.2
+  text: Realizarea de creații funcționale și/sau estetice folosind materiale și tehnici adecvate
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Recunoașterea unor mesaje comunicate prin imagini în contexte familiare
+- id: III.CS.1.2
+  cg: CG.1
+  text: Diferențierea caracteristicilor expresive ale elementelor de limbaj plastic în compoziții și în mediul înconjurător
+- id: III.CS.1.3
+  cg: CG.1
+  text: Manifestarea receptivității față de mesajele exprimate prin limbaj vizual
+- id: III.CS.2.1
+  cg: CG.2
+  text: Utilizarea în contexte variate a materialelor în funcție de proprietăți ale acestora și de tehnici de lucru adecvate
+- id: III.CS.2.2
+  cg: CG.2
+  text: Realizarea de creații funcționale în diverse tehnici pe diferite suporturi (hârtie, confecții textile, ceramică, sticlă etc.)
+- id: III.CS.2.3
+  cg: CG.2
+  text: Valorificarea elementelor de limbaj plastic în compoziții tematice
+- id: III.CS.2.4
+  cg: CG.2
+  text: Modificarea expresiei plastice inițiale prin remodelare
+- id: III.CS.2.5
+  cg: CG.2
+  text: Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
+domenii:
+- id: D1
+  area: Arte
+  title: Desen
+  items:
+  - Tehnici de trasare și hașurare; punct, linie, formă
+- id: D2
+  area: Arte
+  title: Pictură
+  items:
+  - Transparență și opacitate; amestecul culorilor
+  - 'Tehnici spontane: monotipie, suflare, picurare'
+- id: D3
+  area: Arte
+  title: Modelaj
+  items:
+  - Modelare liberă și presare; volum, plan, linie
+- id: D4
+  area: Arte
+  title: Machete și modele
+  items:
+  - 'Tehnici cu hârtie: origami, tangram, quilling, colaj'
+  - 'Tehnici textile: țesut, tăiere, coasere, lipire'
+- id: D5
+  area: Arte
+  title: Fotografie
+  items:
+  - 'Fotografia: formă, lumină, culoare'
+concepte:
+- id: arv.iii-desen
+  domain: D1
+  title: Tehnici de trasare și hașurare; punct, linie, formă
+  serves:
+  - III.CS.1.2
+  - III.CS.2.1
+  - III.CS.2.5
+  covers:
+  - D1.1
+- id: arv.iii-pictura-culori
+  domain: D2
+  title: Transparență și opacitate; amestecul culorilor
+  serves:
+  - III.CS.1.2
+  - III.CS.2.1
+  - III.CS.2.3
+  covers:
+  - D2.1
+- id: arv.iii-tehnici-spontane
+  domain: D2
+  title: 'Tehnici spontane: monotipie, suflare, picurare'
+  serves:
+  - III.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - arv.iii-pictura-culori
+- id: arv.iii-modelaj
+  domain: D3
+  title: Modelare liberă și presare; volum, plan, linie
+  serves:
+  - III.CS.2.4
+  covers:
+  - D3.1
+- id: arv.iii-hartie
+  domain: D4
+  title: 'Tehnici cu hârtie: origami, tangram, quilling, colaj'
+  serves:
+  - III.CS.2.2
+  covers:
+  - D4.1
+- id: arv.iii-textile
+  domain: D4
+  title: 'Tehnici textile: țesut, tăiere, coasere, lipire'
+  serves:
+  - III.CS.2.2
+  - III.CS.2.3
+  covers:
+  - D4.2
+  prerequisites:
+  - arv.iii-hartie
+- id: arv.iii-foto
+  domain: D5
+  title: 'Fotografia: formă, lumină, culoare'
+  serves:
+  - III.CS.1.1
+  - III.CS.1.3
+  covers:
+  - D5.1

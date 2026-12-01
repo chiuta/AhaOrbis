@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: de
+programme: ro-lmt-de-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-ringparabel-001
+title: Lessings Ringparabel
+concepts:
+- lmt.de-d2-4
+misconceptions:
+- id: ring-wahre-religion
+  description: Der Schüler glaubt, die Parabel erkläre eine bestimmte Religion zur wahren.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Wer schrieb das Drama „Nathan der Weise“?
+  options:
+  - id: a
+    text: Gotthold Ephraim Lessing
+  - id: b
+    text: Johann Wolfgang von Goethe
+    feedback: Goethe schrieb u. a. „Faust“.
+  - id: c
+    text: Franz Kafka
+    feedback: Kafka lebte im 20. Jahrhundert.
+  answer:
+    correct:
+    - a
+  on_correct: „Nathan der Weise“ stammt von Lessing.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: In der Ringparabel hat ein Vater drei Söhne und drei fast gleiche Ringe. Wofür stehen die Ringe?
+  options:
+  - id: a
+    text: für Judentum, Christentum und Islam
+  - id: b
+    text: für drei Städte
+    feedback: Die Ringe stehen für Religionen, nicht für Städte.
+  - id: c
+    text: für die drei Wahrheiten, von denen nur eine stimmt
+    feedback: 'Gerade das sagt die Parabel nicht: Keine Religion wird zur wahren erklärt.'
+    misconception: ring-wahre-religion
+  answer:
+    correct:
+    - a
+  on_correct: Die Ringe stehen für die drei monotheistischen Religionen.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: In der **Ringparabel** erzählt Nathan, dass ein Vater einen Ring vererbt, der seinen Träger beliebt macht. Er lässt zwei Kopien herstellen. Am Ende weiß niemand, welcher Ring der echte ist. Die Parabel ruft zu **Toleranz** und zu menschlichem Handeln auf. Lessing schrieb „Nathan der Weise“ 1779.
+- id: s4
+  type: match
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Ordne den Autor seinem Werk zu.
+  left:
+  - id: l1
+    text: Lessing
+  - id: l2
+    text: Siegfried Lenz
+  - id: l3
+    text: Robert Seethaler
+  - id: l4
+    text: Herta Müller
+  right:
+  - id: r1
+    text: Nathan der Weise
+  - id: r2
+    text: So zärtlich war Suleyken
+  - id: r3
+    text: Der Trafikant
+  - id: r4
+    text: Niederungen
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Das sind Werke der deutschsprachigen Literatur.
+  review_card: true
+serves:
+- IX.CS.2.2

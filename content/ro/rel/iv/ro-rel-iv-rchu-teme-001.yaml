@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-hu-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z11rchuiv-d1-4
+id: ro-rel-iv-rchu-teme-001
+title: 'Domeniile programei: Revelația divină și poporul ales'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul romano-catolic de limba maghiară, clasa a IV-a, tema „Chemarea lui Moise” face parte din domeniul...
+  options:
+  - id: a
+    text: Revelația divină și poporul ales
+  - id: b
+    text: Epoca regilor
+    feedback: Acesta este alt domeniu al programei.
+    misconception: domenii-confuzie
+  - id: c
+    text: Profeții și exilul babilonian
+    feedback: 'Acesta este alt domeniu al programei: „Chemarea lui Moise” nu se află aici.'
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema face parte din domeniul „Revelația divină și poporul ales”.
+  serves:
+  - IV.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Isac
+  - id: i2
+    text: Saul
+  - id: i3
+    text: Alianța
+  - id: i4
+    text: David
+  categories:
+  - id: c1
+    text: Revelația divină și poporul ales
+  - id: c2
+    text: Epoca regilor
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Isac” și „Alianța” țin de „Revelația divină și poporul ales”, iar „Saul” și „David” de „Epoca regilor”.
+  serves:
+  - IV.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Revelația divină și poporul ales** cuprinde teme precum: Abraham – părintele celor ce cred în Dumnezeu; Isac; Iacob – Iosif și frații lui.'
+  serves:
+  - IV.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Epoca regilor”?
+  options:
+  - id: a
+    text: Chemarea lui Moise
+    feedback: Aceasta aparține altui domeniu.
+  - id: b
+    text: Saul
+  - id: c
+    text: Isac
+    feedback: Tema „Isac” aparține domeniului „Revelația divină și poporul ales”.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Saul” este în domeniul „Epoca regilor”.
+  serves:
+  - IV.CS.3.2
+serves:
+- IV.CS.3.2

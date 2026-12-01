@@ -1,0 +1,122 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-tambal-321-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Țambal (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Țambal (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 321 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 321
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 321) and extracted by script. Domains are the left column of the content table and items its first-level bullets (10 + 4 + 4 items in 3 domains, re-checked on 2026-12-01 against the text of annex 321, class XII; one bullet per item; the source orthography frînte/frîntă is kept). Concept-to-CS links are the project's own layer (3 concepts, one per domain, each serving the CS its domain realises). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give 3 h Instrument principal and 2 h Instrument secundar (classes IX–XII; annex introduction). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    XII: 3
+competente_generale:
+- id: CG.1
+  text: Operează cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorifică potențialul creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Interpretează la prima vedere o partitură muzicală.
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Redă textului muzical corelat cu elemente de tehnică instrumentală, asigurând fluiditatea discursului muzical.
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Își însușește tehnicile interpretative indicate în partitură.
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Aprofundează expresivitatea artistică prin diverse procedee de emisie, atac și frazare.
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Își perfecționează capacitatea interpretativă muzicală coerentă în diferite stiluri și perioade muzicale.
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Prezintă expresiv repertoriul în fața publicului în vederea fixării atitudinii artistice.
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - Exerciții de îmbinare a tehnicii și expresivității instrumentale
+  - Stabilitatea emisiei sonore pe toate planurile dinamice
+  - Exerciții în atac și de relaxare pentru tremolo
+  - Antrenarea loviturilor duble, triple etc.
+  - Exerciții de însușire a formulelor de acompaniament
+  - Gamele cu toate semnele de alterație în terțe, sexte, octave, decime în diferite formule metro-ritmice (pe două sunete și în desfășurare)
+  - gamele frînte (terțe, sexte, octave, decime); arpegiile lor (simplu și frînt)
+  - gama cromatică în terțe, sexte, octave, decime și frîntă (terțe, sexte, decime mari și mici)
+  - gama micșorată în terțe, sexte, octave, decime și frînt; septacordurile de sensibilă (DVII)
+  - septacordurile de dominantă (simplu și frînt)
+- id: D2
+  area: Arte
+  title: Elemente de notație și cultură muzicală
+  items:
+  - Utilizarea simultană a mai multor elemente de limbaj muzical
+  - Stabilitatea tehnică și emoțională pe parcursul etapelor pregătirii lucrării
+  - Crearea de exerciții proprii pentru rezolvarea provocărilor repertoriului
+  - Interpretarea autentică a repertoriului propus
+- id: D3
+  area: Arte
+  title: 'Aspecte interpretative'
+  items:
+  - Redarea sensibilă și creativă a repertoriului
+  - Gestionarea eșecului și a succesului artistic
+  - Autoevaluare bazată pe criteriile de evaluare din standardul de performanță
+  - Modalități de manageriere a viitoarei cariere artistice
+concepte:
+- id: ins.tambal-321-xii-d1-1
+  domain: D1
+  title: Gamele cu toate semnele de alterație în terțe, sexte, octave, decime în diferite formule metro-ritmice (pe două sunete și în desfășurare)
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.1
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+  - D1.7
+  - D1.8
+  - D1.9
+  - D1.10
+- id: ins.tambal-321-xii-d2-1
+  domain: D2
+  title: Utilizarea simultană a mai multor elemente de limbaj muzical; stabilitatea tehnică și emoțională pe parcursul etapelor pregătirii lucrării; crearea de exerciții proprii pentru rezolvarea provocărilor repertoriului; interpretarea autentică a repertoriului propus
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.3
+  - XII.CS.2.2
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+- id: ins.tambal-321-xii-d3-1
+  domain: D3
+  title: Redarea sensibilă și creativă a repertoriului; gestionarea eșecului și a succesului artistic; autoevaluare bazată pe criteriile de evaluare din standardul de performanță; modalități de managerare a viitoarei cariere artistice
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4

@@ -1,0 +1,123 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-iv-transformari-unitati-001
+title: Transformări ale unităților de măsură
+concepts:
+- mat.iv-lungime-capacitate-masa
+misconceptions:
+- id: factor-zece-peste-tot
+  description: Elevul folosește factorul 10 sau 100 la toate transformările, fără să țină cont de unitate.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.4.1
+  difficulty: 1
+  prompt: Câți metri are 1 km?
+  options:
+  - id: a
+    text: 100 m
+    feedback: 100 cm = 1 m. Un kilometru are 1000 m.
+    misconception: factor-zece-peste-tot
+  - id: b
+    text: 10 m
+    feedback: 10 m este mult prea puțin pentru un kilometru.
+  - id: c
+    text: 1000 m
+  answer:
+    correct:
+    - c
+  on_correct: 1 km = 1000 m.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IV.CS.4.2
+  difficulty: 2
+  prompt: Transformă 3 km și 250 m în metri.
+  answer:
+    value: 3250
+  verify:
+    sympy: 3*1000+250
+  hints:
+  - Câți metri sunt în 3 km?
+  - Adaugă cei 250 m.
+  on_correct: 3 km = 3000 m, iar 3000 + 250 = 3250 m.
+  on_wrong:
+  - match: 550
+    feedback: Ai folosit 100 m pentru un kilometru. 1 km are 1000 m.
+    misconception: factor-zece-peste-tot
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - IV.CS.4.2
+  difficulty: 2
+  prompt: Transformă 2 kg și 40 g în grame.
+  answer:
+    value: 2040
+  verify:
+    sympy: 2*1000+40
+  hints:
+  - Câte grame are 1 kg?
+  - Adaugă cele 40 g.
+  on_correct: 2 kg = 2000 g, iar 2000 + 40 = 2040 g.
+  on_wrong:
+  - match: 240
+    feedback: Ai folosit 100 g pentru un kilogram. 1 kg = 1000 g.
+    misconception: factor-zece-peste-tot
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.4.1
+  - IV.CS.4.2
+  prompt: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml. Înainte de a calcula, aducem toate mărimile la aceeași unitate.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.4.2
+  difficulty: 2
+  prompt: Dintr-un bidon de 3 l se toarnă 750 ml. Câți mililitri rămân în bidon?
+  answer:
+    value: 2250
+  verify:
+    sympy: 3*1000-750
+  hints:
+  - Transformă litrii în mililitri.
+  - Scade cantitatea turnată.
+  on_correct: 3 l = 3000 ml, iar 3000 − 750 = 2250 ml.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.4.2
+  difficulty: 3
+  prompt: Ana merge 1 km și 200 m, apoi încă 850 m. Câți metri a mers în total?
+  answer:
+    value: 2050
+  verify:
+    sympy: 1000+200+850
+  hints:
+  - Transformă tot în metri.
+  - Adună cele trei distanțe.
+  on_correct: 1000 + 200 + 850 = 2050 m.
+serves:
+- IV.CS.4.1
+- IV.CS.4.2

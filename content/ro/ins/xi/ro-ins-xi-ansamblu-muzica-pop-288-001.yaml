@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-ansamblu-muzica-pop-288-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-ansamblu-muzica-pop-288-001
+title: 'Structura programei: Ansamblu muzică pop, clasa a XI-a'
+concepts:
+- ins.ansamblu-muzica-pop-288-xi-d1-2
+- ins.ansamblu-muzica-pop-288-xi-d1-4
+- ins.ansamblu-muzica-pop-288-xi-d1-7
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.2.1: «Analizează ritmico – melodic partiturile muzicale pentru a identifica detaliile interpretative»?'
+  options:
+  - id: a
+    text: Transferarea cunoștințelor și a tehnicilor de cânt în ansamblul orchestral în contextul situațiilor specifice, prin aplicarea cunoștințelor de tehnică instrumentală, de frazare și de echilibru sonor în contextul ansamblului
+  - id: b
+    text: Operarea cu elemente de limbaj specific ansamblului de muzică pop
+    feedback: Aceasta este CG.1; XI.CS.2.1 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea capacității de colaborare și sincronizare muzicală în cadrul formației de muzică jazz/pop
+    feedback: Aceasta este CG.3; XI.CS.2.1 se leagă de CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programa clasei a XI-a, XI.CS.2.1 se leagă de CG.2: «Transferarea cunoștințelor și a tehnicilor de cânt în ansamblul orchestral în contextul situațiilor specifice, prin aplicarea cunoștințelor de tehnică instrumentală, de frazare și de echilibru sonor în contextul ansamblului».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'Care dintre aceste competențe specifice din programa clasei a XI-a se leagă de CG.1: «Operarea cu elemente de limbaj specific ansamblului de muzică pop»?'
+  options:
+  - id: a
+    text: Aplicarea elementelor de tehnică instrumentală în condițiile specifice interpretării în grup
+    feedback: XI.CS.2.3 se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj muzical în vederea formării deprinderilor improvizatorice
+  - id: c
+    text: Manifestă atitudine responsabilă și deschisă în activitățile de grup și de ansamblu
+    feedback: XI.CS.3.2 se leagă de CG.3, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: XI.CS.1.2 («Operarea cu elemente de limbaj muzical în vederea formării deprinderilor improvizatorice») se leagă de CG.1 în programa de Ansamblu muzică pop.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.1
+  prompt: 'La **Ansamblu muzică pop**, clasa a XI-a, programa (anexa nr. 288) are 3 competențe generale și 9 competențe specifice. Disciplina are 3 ore pe săptămână în această clasă. Codul unei competențe specifice se citește pe segmente: în XI.CS.3.1 apar clasa (XI), numărul competenței generale (3, adică CG.3) și numărul de ordine al competenței în cadrul ei (1). Conținutul este grupat în 3 domenii, printre care «Noțiuni muzicale generale», «Limbajul muzical tonal și modal. Ritmul muzical», «Pattern-uri ritmice și meloritmice». Când pregătești o temă, încadrează întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: Câte ore pe săptămână are disciplina Ansamblu muzică pop în clasa a XI-a, potrivit programei?
+  options:
+  - id: a
+    text: '3'
+  - id: b
+    text: '2'
+    feedback: Programa și planul-cadru indică 3 ore, nu 2.
+  - id: c
+    text: '4'
+    feedback: Programa și planul-cadru indică 3 ore, nu 4.
+  answer:
+    correct:
+    - a
+  on_correct: În clasa a XI-a, Ansamblu muzică pop are 3 ore pe săptămână.
+  review_card: true
+serves:
+- XI.CS.1.2
+- XI.CS.2.1
+- XI.CS.3.1

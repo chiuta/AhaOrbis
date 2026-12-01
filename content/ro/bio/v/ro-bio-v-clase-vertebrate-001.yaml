@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-bio-v-clase-vertebrate-001
+title: Clasele de vertebrate
+lang: ro
+programme: ro-bio-gimnaziu-v
+grade: V
+concepts:
+- bio.v-d1-4
+serves:
+- V.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: delfin-peste
+  description: Elevul consideră delfinul pește.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.3.1
+  difficulty: 1
+  prompt: 'Delfinul face parte din clasa:'
+  options:
+  - id: a
+    text: pești
+    feedback: Delfinul respiră cu plămâni și alăptează.
+    misconception: delfin-peste
+  - id: b
+    text: mamifere
+  - id: c
+    text: reptile
+    feedback: Reptilele au solzi și nu alăptează; delfinul își alăptează puiul.
+  answer:
+    correct:
+    - b
+  on_correct: Mamiferele alăptează.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - V.CS.3.1
+  difficulty: 2
+  prompt: Potrivește animalul cu clasa.
+  left:
+  - id: l1
+    text: broasca
+  - id: l2
+    text: șopârla
+  - id: l3
+    text: rândunica
+  - id: l4
+    text: delfinul
+  right:
+  - id: r1
+    text: amfibieni
+  - id: r2
+    text: reptile
+  - id: r3
+    text: păsări
+  - id: r4
+    text: mamifere
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Clasificarea se face după trăsături.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.3.1
+  prompt: Vertebratele se împart în **pești, amfibieni, reptile, păsări și mamifere**. Mamiferele au corpul acoperit cu păr și își alăptează puii.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.3.1
+  difficulty: 2
+  prompt: Care trăsătură definește mamiferele?
+  options:
+  - id: a
+    text: depun ouă cu coaja tare
+    feedback: Ouăle cu coajă tare sunt depuse de păsări; mamiferele își nasc, de regulă, pui vii și îi alăptează.
+  - id: b
+    text: alăptează puii
+  - id: c
+    text: respiră prin branhii toată viața
+    feedback: Mamiferele respiră cu plămâni; branhii au peștii și larvele amfibienilor.
+  answer:
+    correct:
+    - b
+  on_correct: Mamiferele au glande mamare care produc lapte.
+  review_card: true

@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-uni-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10unii-d1-1
+id: ro-rel-i-uni-teme-001
+title: 'Domeniile programei: Omul, copilul lui Dumnezeu'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul unitarian, clasa I, tema „Omul ascultă cuvântul lui Dumnezeu” face parte din domeniul...
+  options:
+  - id: a
+    text: Obligațiile omului față de sine, față de semeni și față de lumea creată
+    feedback: Tema aparține altui domeniu al programei.
+    misconception: domenii-confuzie
+  - id: b
+    text: Omul, copilul lui Dumnezeu
+  - id: c
+    text: Relația omului cu Dumnezeu
+    misconception: domenii-confuzie
+    feedback: Tema aparține altui domeniu al programei.
+  answer:
+    correct:
+    - b
+  on_correct: Tema face parte din domeniul „Omul, copilul lui Dumnezeu”.
+  serves:
+  - I.CS.1.1
+  - I.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Omul ascultă cuvântul lui Dumnezeu
+  - id: i2
+    text: Familia mea
+  - id: i3
+    text: Omul se bucură de creația lui Dumnezeu
+  - id: i4
+    text: Comunitatea mea
+  categories:
+  - id: c1
+    text: Omul, copilul lui Dumnezeu
+  - id: c2
+    text: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Omul ascultă cuvântul lui Dumnezeu” și „Omul se bucură de creația lui Dumnezeu” țin de „Omul, copilul lui Dumnezeu”, iar „Familia mea” și „Comunitatea mea” de „Obligațiile omului față de sine, față de semeni și față de lumea creată”.
+  serves:
+  - I.CS.1.1
+  - I.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Omul, copilul lui Dumnezeu** cuprinde teme precum: Omul ascultă cuvântul lui Dumnezeu; Omul se bucură de creația lui Dumnezeu; Biblia ne vorbește despre lumea creată.'
+  serves:
+  - I.CS.1.1
+  - I.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Obligațiile omului față de sine, față de semeni și față de lumea creată”?
+  options:
+  - id: a
+    text: Comunitatea mea
+  - id: b
+    text: Omul ascultă cuvântul lui Dumnezeu
+    feedback: Aceasta aparține altui domeniu.
+    misconception: domenii-confuzie
+  - id: c
+    text: Omul vorbește cu Dumnezeu prin rugăciune
+    misconception: domenii-confuzie
+    feedback: Aceasta aparține domeniului „Relația omului cu Dumnezeu”.
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Comunitatea mea” este în domeniul „Obligațiile omului față de sine, față de semeni și față de lumea creată”.
+  serves:
+  - I.CS.1.1
+  - I.CS.3.2
+serves:
+- I.CS.1.1
+- I.CS.3.2

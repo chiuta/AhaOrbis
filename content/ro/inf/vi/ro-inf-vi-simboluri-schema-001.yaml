@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-vi-simboluri-schema-001
+title: Simboluri ale schemei logice
+lang: ro
+programme: ro-inf-gimnaziu-vi
+grade: VI
+concepts:
+- inf.d3-4
+serves:
+- VI.CS.2.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: simbol-confuz
+  description: Elevul confundă simbolul deciziei (romb) cu cel al operației (dreptunghi).
+steps:
+- id: s1
+  type: match
+  phase: hook
+  serves:
+  - VI.CS.2.3
+  difficulty: 2
+  prompt: Potrivește simbolul cu rolul.
+  left:
+  - id: l1
+    text: oval
+  - id: l2
+    text: dreptunghi
+  - id: l3
+    text: romb
+  - id: l4
+    text: paralelogram
+  right:
+  - id: r1
+    text: început sau sfârșit
+  - id: r2
+    text: operație de calcul
+  - id: r3
+    text: decizie (condiție)
+  - id: r4
+    text: citire sau scriere
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: 'Fiecare formă are un rol precis: oval, dreptunghi, romb, paralelogram.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.2.3
+  difficulty: 1
+  prompt: Ce simbol indică o ramificare după o condiție?
+  options:
+  - id: a
+    text: rombul
+  - id: b
+    text: dreptunghiul
+    feedback: Este pentru operații.
+    misconception: simbol-confuz
+  - id: c
+    text: ovalul
+    feedback: Este pentru început/sfârșit.
+  answer:
+    correct:
+    - a
+  on_correct: 'Rombul marchează decizia: ramificarea după o condiție.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.2.3
+  prompt: 'O **schemă logică** reprezintă grafic un algoritm: oval (început/sfârșit), dreptunghi (operație), romb (decizie), paralelogram (intrare/ieșire).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.2.3
+  difficulty: 2
+  prompt: Care simbol este potrivit pentru citirea unui număr?
+  options:
+  - id: a
+    text: paralelogram
+  - id: b
+    text: dreptunghi
+    feedback: Este pentru operații de calcul.
+  - id: c
+    text: oval
+    feedback: Este pentru început/sfârșit.
+  answer:
+    correct:
+    - a
+  on_correct: Paralelogramul se folosește pentru citire sau scriere (intrare/ieșire).
+  review_card: true

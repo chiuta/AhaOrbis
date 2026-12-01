@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-artelor-nonformal-063-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-planificare-activitate-063-001
+title: Planificarea unei activități artistice nonformale
+concepts:
+- ped.v3a063xi-d1-1
+misconceptions:
+- id: conf-planificare-activitate
+  description: Elevul reduce planificarea la elemente administrative sau evaluează atelierele nonformale prin teste cu notă ori comparații publice.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce include planificarea unei activități artistice nonformale?
+  options:
+  - id: a
+    text: Doar titlul activității și data desfășurării
+    feedback: 'Titlul și data nu sunt suficiente; planificarea include obiective, resurse, durată și evaluare.'
+    misconception: conf-planificare-activitate
+  - id: b
+    text: Doar lista participanților și a părinților lor
+    feedback: 'Lista participanților nu înlocuiește planificarea; aceasta include obiective, resurse și evaluare.'
+    misconception: conf-planificare-activitate
+  - id: c
+    text: Obiective, resurse, durată și mod de evaluare
+  answer:
+    correct:
+    - c
+  on_correct: 'Planificarea stabilește obiectivele, resursele, durata și modul de evaluare.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Obiectiv
+  - id: l2
+    text: Resurse
+  - id: l3
+    text: Indicator de progres
+  - id: l4
+    text: Feedback
+  right:
+  - id: r1
+    text: rezultatul urmărit
+  - id: r2
+    text: materiale, spațiu, timp
+  - id: r3
+    text: semn observabil că participantul a avansat
+  - id: r4
+    text: informare despre ce a mers bine și ce se poate îmbunătăți
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: '**Planificarea** stabilește obiectivele, resursele, durata și evaluarea. În activități nonformale se urmărește implicarea și progresul participanților, prin observare și **feedback**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce modalitate de evaluare e potrivită într-un atelier nonformal?
+  options:
+  - id: a
+    text: Un test scris cu notă pentru fiecare participant
+    feedback: 'Un test scris cu notă nu se potrivește unui atelier nonformal, unde se observă implicarea și se oferă feedback.'
+    misconception: conf-planificare-activitate
+  - id: b
+    text: Observarea implicării și feedbackul participanților
+  - id: c
+    text: Compararea publică a lucrărilor participanților
+    feedback: 'Compararea publică descurajează participarea; evaluarea urmărește progresul fiecăruia.'
+    misconception: conf-planificare-activitate
+  answer:
+    correct:
+    - b
+  on_correct: 'În atelierele nonformale se observă implicarea participanților și se oferă feedback.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

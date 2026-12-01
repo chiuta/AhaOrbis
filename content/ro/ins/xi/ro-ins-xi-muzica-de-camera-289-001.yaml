@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-muzica-de-camera-289-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-muzica-de-camera-289-001
+title: 'Structura programei: Muzică de cameră, clasa a XI-a'
+concepts:
+- ins.muzica-de-camera-289-xi-d1-1
+misconceptions:
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: La Muzică de cameră, clasa a XI-a, ce competență specifică se subordonează competenței generale CG.1?
+  options:
+  - id: a
+    text: Înțelegerea partiturilor camerale, din perspectiva formei, armoniei, polifoniei și relațiilor timbrale
+  - id: b
+    text: Dezvoltarea capacității de analiză muzicală de bază a partiturilor camerale
+    feedback: Aceasta este XI.CS.2.1, legată de CG.2.
+    misconception: cs-alt-cg
+  - id: c
+    text: Manifestarea atitudinii de responsabilitate și colaborare în activitatea de repetiție și în interpretarea publică
+    feedback: Aceasta este XI.CS.2.2, legată de CG.2.
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: răspunsul este XI.CS.1.1, din grupul lui CG.1.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a XI-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'XI.CS.1.2: Formarea abilității de ascultare activă și interactivă, pentru echilibru sonor și frazare comună'
+  - id: i2
+    text: 'XI.CS.1.1: Înțelegerea partiturilor camerale, din perspectiva formei, armoniei, polifoniei și relațiilor timbrale'
+  - id: i3
+    text: 'XI.CS.2.1: Dezvoltarea capacității de analiză muzicală de bază a partiturilor camerale'
+  - id: i4
+    text: 'XI.CS.2.2: Manifestarea atitudinii de responsabilitate și colaborare în activitatea de repetiție și în interpretarea publică'
+  categories:
+  - id: c1
+    text: 'CG.1: Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului'
+  - id: c2
+    text: 'CG.2: Cultivarea sensibilității estetice și a expresivității artistice'
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: XI.CS.1.2 la CG.1; XI.CS.1.1 la CG.1; XI.CS.2.1 la CG.2; XI.CS.2.2 la CG.2.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'La **Muzică de cameră**, clasa a XI-a, programa are 4 competențe specifice, împărțite pe competențe generale astfel: CG.1: 2, CG.2: 2. Disciplina se desfășoară 1 oră pe săptămână. Codul XI.CS.1.2 arată că aparține grupului 1, adică lui CG.1. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: În clasa a XI-a, cât este alocarea săptămânală a disciplinei Muzică de cameră în programa oficială?
+  options:
+  - id: a
+    text: 2 ore
+    feedback: 'Verifică tabelul de timp al programei: 1 oră.'
+    misconception: ore-confundate
+  - id: b
+    text: 3 ore
+    feedback: Programa clasei a XI-a prevede 1 oră pe săptămână, nu 3 ore.
+    misconception: ore-confundate
+  - id: c
+    text: 1 oră
+  answer:
+    correct:
+    - c
+  on_correct: Clasa a XI-a are 1 oră pe săptămână la această disciplină.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

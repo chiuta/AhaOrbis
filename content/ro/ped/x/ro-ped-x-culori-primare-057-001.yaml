@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-discipline-arte-057-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-culori-primare-057-001
+title: Culori primare și secundare
+concepts:
+- ped.v3a057x-d1-1
+misconceptions:
+- id: conf-culori-primare
+  description: Elevul confundă culorile primare cu cele secundare sau neutre ori greșește rezultatul amestecului de culori.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care sunt culorile primare?
+  options:
+  - id: a
+    text: Roșu, galben, albastru
+  - id: b
+    text: Verde, portocaliu, violet
+    feedback: 'Verde, portocaliu și violet sunt culori secundare, obținute prin amestec.'
+    misconception: conf-culori-primare
+  - id: c
+    text: Alb, negru, gri
+    feedback: 'Alb, negru și gri sunt culori neutre (acromatice), nu culori primare.'
+    misconception: conf-culori-primare
+  answer:
+    correct:
+    - a
+  on_correct: 'Roșu, galben și albastru sunt culorile primare: nu se obțin prin amestecul altor culori.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Culori calde
+  - id: l2
+    text: Culori reci
+  - id: l3
+    text: Culori primare
+  - id: l4
+    text: Culori secundare
+  right:
+  - id: r1
+    text: roșu, portocaliu, galben
+  - id: r2
+    text: albastru, verde, violet
+  - id: r3
+    text: roșu, galben, albastru
+  - id: r4
+    text: verde, portocaliu, violet
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Culorile se pot grupa după temperatura lor (calde și reci) și după felul în care se obțin (primare și secundare).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: Culorile **primare** (roșu, galben, albastru) nu se obțin prin amestec; din amestecul lor rezultă cele **secundare** (verde, portocaliu, violet). Culorile pot fi și **calde** (roșu, portocaliu, galben) sau **reci** (albastru, verde, violet).
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce culoare obții amestecând galben cu albastru?
+  options:
+  - id: a
+    text: Portocaliu
+    feedback: 'Portocaliul rezultă din amestecul roșului cu galbenul, nu al galbenului cu albastrul.'
+    misconception: conf-culori-primare
+  - id: b
+    text: Verde
+  - id: c
+    text: Violet
+    feedback: 'Violetul rezultă din amestecul roșului cu albastrul, nu al galbenului cu albastrul.'
+    misconception: conf-culori-primare
+  answer:
+    correct:
+    - b
+  on_correct: 'Galben cu albastru dă verde, o culoare secundară.'
+  review_card: true
+serves:
+- X.CS.1.1

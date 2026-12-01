@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-clasic-repertoriu-individual-170-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xii-prez-170-001
+title: Pașii pregătirii unei prezentări artistice
+concepts:
+- dan.cs-dans-clasic-repertoriu-individual-170-d1-1
+misconceptions:
+- id: interpretare-schimba-coregrafia
+  description: Elevul crede că interpretarea personală înseamnă modificarea textului coregrafic, nu adăugarea unei intenții proprii în limitele stabilite cu profesorul.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele pregătirii unei interpretări personale a unei fraze coregrafice.
+  items:
+  - id: e4
+    text: Repetiții înregistrate video pentru autoevaluare
+  - id: e6
+    text: Reflecție scrisă după prezentare
+  - id: e1
+    text: Alegerea frazei împreună cu profesorul
+  - id: e3
+    text: 'Formularea unei intenții personale: ce vreau să comunic'
+  - id: e5
+    text: Prezentarea
+  - id: e2
+    text: Analiza muzicii și a structurii frazei
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+    - e6
+  on_correct: Se alege fraza, se analizează, se formulează intenția, se repetă cu autoevaluare, se prezintă și se reflectează.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce rămâne fix și ce poate primi o notă personală, în limitele stabilite cu profesorul?
+  items:
+  - id: i1
+    text: Pașii și ordinea lor în frază
+  - id: i2
+    text: Traseul stabilit în spațiu
+  - id: i3
+    text: Intenția emoțională a frazei
+  - id: i4
+    text: Respirația și accentele dinamice ale frazei
+  categories:
+  - id: c1
+    text: rămâne fix
+  - id: c2
+    text: primește notă personală
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Textul coregrafic (pașii, ordinea, traseul) rămâne fix; interpretarea personală ține de intenție, respirație și accente.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Această lecție este o **schiță structurală**: nu predă tehnică de dans, ci organizarea pregătirii. Interpretarea personală se construiește pe textul coregrafic dat și se discută cu profesorul. Vizionarea propriilor înregistrări ajută la autoevaluare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce înseamnă o interpretare personală a unei fraze coregrafice?
+  options:
+  - id: a
+    text: Schimbarea pașilor care mi se par greu de executat
+    feedback: Textul coregrafic nu se modifică; dificultățile se discută cu profesorul.
+    misconception: interpretare-schimba-coregrafia
+  - id: b
+    text: Copierea exactă a unei înregistrări, fără nicio intenție proprie
+    feedback: Imitația exactă nu include o intenție personală de comunicare.
+  - id: c
+    text: Păstrarea textului coregrafic, cu o intenție expresivă proprie
+  answer:
+    correct:
+    - c
+  on_correct: Interpretarea personală păstrează coregrafia și adaugă o intenție expresivă proprie.
+  review_card: true
+serves:
+- XII.CS.1.1

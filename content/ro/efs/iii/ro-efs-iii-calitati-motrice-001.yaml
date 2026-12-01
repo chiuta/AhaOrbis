@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-efs-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-efs-iii-calitati-motrice-001
+title: Ce calitate motrică lucrăm?
+misconceptions:
+- id: viteza-rezistenta
+  description: Elevul confundă viteza cu rezistența.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.2.5
+  difficulty: 1
+  prompt: Care calitate motrică se dezvoltă prin alergare lungă, în ritm lent?
+  options:
+  - id: a
+    text: Rezistența
+  - id: b
+    text: Viteza
+    feedback: Viteza se dezvoltă prin alergări scurte, foarte rapide.
+    misconception: viteza-rezistenta
+  - id: c
+    text: Îndemânarea
+    feedback: Îndemânarea se dezvoltă prin exerciții de coordonare.
+  answer:
+    correct:
+    - a
+  on_correct: Alergarea lungă, în ritm lent, dezvoltă rezistența.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - III.CS.2.5
+  difficulty: 2
+  prompt: Potrivește calitatea motrică cu exercițiul.
+  left:
+  - id: l1
+    text: viteză
+  - id: l2
+    text: rezistență
+  - id: l3
+    text: îndemânare
+  right:
+  - id: r1
+    text: alergare de 30 m cu start rapid
+  - id: r2
+    text: alergare de durată, în ritm lent
+  - id: r3
+    text: slalom printre jaloane
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Fiecare exercițiu dezvoltă o calitate motrică diferită.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.2.5
+  prompt: Calitățile motrice de bază sunt **viteza**, **rezistența**, **forța** și **îndemânarea**. Fiecare se antrenează cu exerciții potrivite.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.2.5
+  difficulty: 2
+  prompt: După alergare, un elev numără **14 bătăi ale pulsului** în **10 secunde**. Câte bătăi ar fi într-un minut?
+  answer:
+    value: 84
+  verify:
+    sympy: 14*6
+  hints:
+  - Un minut are 60 de secunde.
+  on_correct: $14 \cdot 6 = 84$ de bătăi pe minut.
+  review_card: true
+concepts:
+- efs.iii-calitati-motrice
+serves:
+- III.CS.2.5

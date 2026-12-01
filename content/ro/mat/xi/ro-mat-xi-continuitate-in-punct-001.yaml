@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-continuitate-in-punct-001
+title: Continuitatea unei funcții într-un punct
+concepts:
+- mat.xi-d2-4
+misconceptions:
+- id: doar-definita
+  description: Elevul crede că o funcție este continuă în a dacă este definită în a.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.3
+  difficulty: 1
+  prompt: 'O funcție f este continuă în a dacă:'
+  options:
+  - id: a
+    text: f(a) există
+    feedback: 'Nu este suficient: limita trebuie să existe și să fie egală cu f(a).'
+    misconception: doar-definita
+  - id: b
+    text: $\lim_{x→a} f(x) = f(a)$
+  - id: c
+    text: limita în a există
+    feedback: Mai trebuie ca limita să fie egală cu f(a).
+  answer:
+    correct:
+    - b
+  on_correct: Continuitatea cere egalitatea limitei cu valoarea funcției.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.2.3
+  difficulty: 2
+  prompt: f(x) = x + 1 pentru x < 2 și f(x) = m pentru x ≥ 2. Pentru ce m este f continuă în 2?
+  answer:
+    value: 3
+  verify:
+    sympy: 2+1
+  hints:
+  - Limita la stânga în 2 trebuie să fie egală cu f(2) = m.
+  - Calculează $\lim_{x↗2}(x + 1)$.
+  on_correct: m = 3.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.2.3
+  difficulty: 2
+  prompt: f(x) = $x^2 − 1$ pentru x < 1 și f(x) = ax + 3 pentru x ≥ 1. Pentru ce a este f continuă în 1?
+  answer:
+    value: -3
+  verify:
+    sympy: 0-3
+  hints:
+  - Limita la stânga este 0.
+  - Impune $a + 3 = 0$.
+  on_correct: a = −3.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.3
+  prompt: 'Condiția de continuitate în a este $f(a^−) = f(a^+) = f(a)$: limitele laterale trebuie să fie egale între ele și egale cu f(a).'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.2.3
+  difficulty: 2
+  prompt: f(x) = $\frac{x^2 − 4}{x − 2}$ pentru x ≠ 2 și f(2) = m. Pentru ce m este f continuă în 2?
+  answer:
+    value: 4
+  verify:
+    sympy: 2+2
+  hints:
+  - Simplifică pentru x ≠ 2.
+  - Calculează limita în 2.
+  on_correct: $\frac{(x−2)(x+2)}{x−2} = x + 2 → 4$.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.2.3
+  difficulty: 3
+  prompt: f(x) = $x^2 + m$ pentru x ≤ 1 și f(x) = 2x + 1 pentru x > 1. Pentru ce m este f continuă în 1?
+  answer:
+    value: 2
+  verify:
+    sympy: 3-1
+  hints:
+  - Limita la dreapta este 3.
+  - Impune $1 + m = 3$.
+  on_correct: m = 2.
+serves:
+- XI.CS.2.3

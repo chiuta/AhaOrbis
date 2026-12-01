@@ -1,0 +1,121 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme, music education, specialised curriculum (CS), artistic profile (approved text, OMEC 3716/2026, MO 410 bis/14.V.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-cs-xi
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: cs
+  title: 'Educație muzicală, clasa a XI-a, curriculum de specialitate (profil artistic: coregrafie, arta actorului)'
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Educație muzicală, clasele a XI-a și a XII-a, CS, filiera vocațională, profil artistic – anexa nr. 290 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.V.2026, anexa nr. 290
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read from the approved text (OMEC 3716/2026, Monitorul Oficial 410 bis/14.V.2026), annex 290, class XI: presentation note, CG, CS, content table read in the full extract of the seven volumes published by edupedu.ro (the repertoire suggestions and bibliography are not modelled). CG, CS and content items are verbatim; learning-activity examples are not modelled. Repairs: wrapped lines joined, 'C.S.' label normalised, final ';' of content items stripped. Domain titles are the left column of the content table, joined across its two lines. Hours: 1 h/week in classes XI and XII (budget table). Annex 290 serves both specialisations (choreography and acting). 'XI.CS.x.y' codes and the concept-to-CS links (item n of domain d serves the n-th CS of CG d) are the project's own layer. The order's signing date was not found. Compare with the Monitorul Oficial front page before relying on it."
+competente_generale:
+- id: CG.1
+  text: Exprimarea ideilor și emoțiilor prin interpretarea muzicală
+- id: CG.2
+  text: Explorarea muzicii în relație cu dimensiunile sale istorice și culturale
+- id: CG.3
+  text: Aprecierea critică a muzicii prin audiție activă și exprimare creativă
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Utilizarea elementelor de limbaj muzical în interpretări proprii, ca formă de exprimare artistică și comunicare emoțională
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Analizarea elementelor de agogică și dinamică pentru înțelegerea și argumentarea expresivității interpretării muzicale
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Analizarea modului în care muzica susține expresia scenică și construcția emoțională în dans și teatru, în contexte istorice și culturale diferite Ͳ realizarea unui exercițiu interdisciplinar „Emoția în mișcare și sunet”, prin care elevii asociază un fragment muzical adecvat unei scene teatrale sau unui fragment coregrafic, argumentând cum ritmul, timbrul și textura muzicală amplifică emoția și intenția expresivă; Ͳ argumentarea unei poziții asupra efectului emoțional al interpretării, pe baza controlului expresiv în repetițiile individuale sau colective, prin redactarea unui scurt jurnal de repetiție, în care elevii notează modificările de tempo și intensitate care sporesc impacul emoțional aspura propriei performanțe interpretative.
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Interpretarea semnificațiilor culturale și simbolice ale muzicii în creații scenice moderne și contemporane, prin corelarea cu teme identitare, sociale și spirituale
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Analizarea expresivității muzicii în raport cu mișcarea scenică și intenția dramaturgică, prin audiție activă și reflecție critică
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Realizarea unor interpretări critice și produse artistice interdisciplinare care evidențiază rolul muzicii în comunicarea emoțională și simbolică a spectacolului contemporan.
+domenii:
+- id: D1
+  area: Arte
+  title: Limbaj muzical și interpretare expresivă
+  items:
+  - nuanțare expresivă și intenție artistică
+  - controlul agogicii și dinamicii în interpretare
+- id: D2
+  area: Arte
+  title: Muzica și contextul cultural-istoric
+  items:
+  - rolul muzicii în expresia scenică și transmiterea emoției
+  - valențe simbolice și culturale ale muzicii scenice contemporane
+- id: D3
+  area: Arte
+  title: Audiție muzicală, reflecție critică și creație artistică
+  items:
+  - corelații între muzică, mișcare scenică și intenție dramatică
+  - funcțiile expresive și simbolice ale muzicii în artele spectacolului contemporan
+concepte:
+- id: mus.cs-xi-d1-1
+  domain: D1
+  title: nuanțare expresivă și intenție artistică
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: mus.cs-xi-d1-2
+  domain: D1
+  title: controlul agogicii și dinamicii în interpretare
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.cs-xi-d1-1
+- id: mus.cs-xi-d2-1
+  domain: D2
+  title: rolul muzicii în expresia scenică și transmiterea emoției
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.1
+- id: mus.cs-xi-d2-2
+  domain: D2
+  title: valențe simbolice și culturale ale muzicii scenice contemporane
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.cs-xi-d2-1
+- id: mus.cs-xi-d3-1
+  domain: D3
+  title: corelații între muzică, mișcare scenică și intenție dramatică
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.1
+- id: mus.cs-xi-d3-2
+  domain: D3
+  title: funcțiile expresive și simbolice ale muzicii în artele spectacolului contemporan
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.cs-xi-d3-1

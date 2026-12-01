@@ -1,0 +1,207 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-primar-iii
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: primar
+  title: Muzică și mișcare, clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Muzică și mișcare, clasele a III-a și a IV-a (anexa nr. 2)
+    url: https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: omen-5003-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the mirror of annex 2 to OMEN 5003/02.12.2014 (school-inspectorate or ministry copy); diacritics normalised to comma-below. Hours per week as stated in the presentation note (III: 1). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Receptarea unor cântece pentru copii și a unor elemente simple de limbaj muzical
+- id: CG.2
+  text: Interpretarea de cântece pentru copii, cu mijloace specifice vârstei
+- id: CG.3
+  text: Exprimarea unor idei, sentimente și experiențe prin intermediul muzicii și mișcării, individual sau în grup
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Receptarea unor cântece din folclorul copiilor, colinde, a unor lucrări accesibile din patrimoniul cultural, cu sesizarea unor diferențe
+- id: III.CS.1.2
+  cg: CG.1
+  text: Sesizarea diferențelor de înălțime și durată între sunete, în audiția unor fragmente muzicale
+- id: III.CS.1.3
+  cg: CG.1
+  text: Corelarea înălțimilor de note cu notația muzicală
+- id: III.CS.2.1
+  cg: CG.2
+  text: Cântarea individuală, în mici grupuri, în colectiv, cu asocierea unor elemente de mișcare și a acompaniamentului instrumental
+- id: III.CS.2.2
+  cg: CG.2
+  text: Utilizarea notației înălțimilor sunetelor în însușirea unor cântece
+- id: III.CS.3.1
+  cg: CG.3
+  text: Manifestarea unor reacții, emoții, sentimente sugerate de fragmente muzicale
+- id: III.CS.3.2
+  cg: CG.3
+  text: Exprimarea prin mișcări corporale a unor lucrări/fragmente muzicale
+domenii:
+- id: D1
+  area: Arte
+  title: Cântarea vocală
+  items:
+  - Cântarea vocală individual, în grup și în colectiv
+  - Postură, emisie naturală, preluarea intonației, dicție, sincronizare cu colegii
+- id: D2
+  area: Arte
+  title: Interpretare instrumentală
+  items:
+  - Percuție corporală variată
+  - Instrumente de jucărie, până la nivelul orchestrei de jucării
+  - Cântare cu acompaniament realizat de învățător sau de copii
+- id: D3
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - 'Melodia: înălțimea sunetelor; portativ, cheia sol, note de la do1 la do2'
+  - 'Legătura text–melodie: strofă și refren'
+  - 'Ritmul: sunete lungi și scurte'
+  - 'Timbrul: sunete din mediu; sunete muzicale vocale și instrumentale'
+  - 'Dinamica: nuanțe'
+  - 'Genuri muzicale: folclor pentru copii, colinde, dansuri'
+- id: D4
+  area: Arte
+  title: Mișcare pe muzică
+  items:
+  - Dansuri populare
+  - Mișcări sugerate de ritm
+  - Mișcări libere
+concepte:
+- id: mus.iii-cantare
+  domain: D1
+  title: Cântarea vocală individual, în grup și în colectiv
+  serves:
+  - III.CS.2.1
+  covers:
+  - D1.1
+- id: mus.iii-emisie
+  domain: D1
+  title: Postură, emisie naturală, preluarea intonației, dicție, sincronizare cu colegii
+  serves:
+  - III.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.iii-cantare
+- id: mus.iii-percutie
+  domain: D2
+  title: Percuție corporală variată
+  serves:
+  - III.CS.2.1
+  covers:
+  - D2.1
+- id: mus.iii-instrumente
+  domain: D2
+  title: Instrumente de jucărie, până la nivelul orchestrei de jucării
+  serves:
+  - III.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.iii-percutie
+- id: mus.iii-acompaniament
+  domain: D2
+  title: Cântare cu acompaniament realizat de învățător sau de copii
+  serves:
+  - III.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - mus.iii-instrumente
+- id: mus.iii-melodie
+  domain: D3
+  title: 'Melodia: înălțimea sunetelor; portativ, cheia sol, note de la do1 la do2'
+  serves:
+  - III.CS.1.2
+  - III.CS.1.3
+  - III.CS.2.2
+  covers:
+  - D3.1
+- id: mus.iii-text-melodie
+  domain: D3
+  title: 'Legătura text–melodie: strofă și refren'
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.iii-melodie
+- id: mus.iii-ritm
+  domain: D3
+  title: 'Ritmul: sunete lungi și scurte'
+  serves:
+  - III.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - mus.iii-text-melodie
+- id: mus.iii-timbru
+  domain: D3
+  title: 'Timbrul: sunete din mediu; sunete muzicale vocale și instrumentale'
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.4
+  prerequisites:
+  - mus.iii-ritm
+- id: mus.iii-dinamica
+  domain: D3
+  title: 'Dinamica: nuanțe'
+  serves:
+  - III.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - mus.iii-timbru
+- id: mus.iii-genuri
+  domain: D3
+  title: 'Genuri muzicale: folclor pentru copii, colinde, dansuri'
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - mus.iii-dinamica
+- id: mus.iii-dansuri
+  domain: D4
+  title: Dansuri populare
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.1
+- id: mus.iii-miscari-ritm
+  domain: D4
+  title: Mișcări sugerate de ritm
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - mus.iii-dansuri
+- id: mus.iii-miscari-libere
+  domain: D4
+  title: Mișcări libere
+  serves:
+  - III.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - mus.iii-miscari-ritm

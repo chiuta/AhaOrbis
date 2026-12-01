@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-174-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-xii-rmm-174-001
+title: Structura unui argument
+concepts:
+- rmm.tc-174-d1-1
+misconceptions:
+- id: parere-argument
+  description: Elevul crede că apelul la popularitate, o generalizare dintr-un singur caz sau o afirmație fără legătură cu teza este un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Teza este: «Elevii ar trebui să evite ecranele seara, înainte de culcare.» Care enunț este un argument?'
+  options:
+  - id: a
+    text: Toată lumea folosește telefonul seara, deci nu poate fi o problemă pentru nimeni.
+    feedback: Faptul că „toți fac asta” nu arată că ceva este bun (apel la popularitate).
+    misconception: parere-argument
+  - id: b
+    text: Lumina ecranelor poate întârzia adormirea, iar somnul scurt scade atenția.
+  - id: c
+    text: Telefonul este al meu și fac cu el ce vreau, oricând și oricât.
+    feedback: Este o poziție personală, fără legătură cu teza.
+    misconception: parere-argument
+  answer:
+    correct:
+    - b
+  on_correct: Argumentul leagă teza de un motiv care poate fi verificat.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 3
+  prompt: Pune în ordine părțile unui text argumentativ care răspunde și unei păreri opuse.
+  items:
+  - id: e3
+    text: Contraargumentul (o părere opusă)
+  - id: e5
+    text: Concluzia
+  - id: e1
+    text: Teza
+  - id: e4
+    text: Răspunsul la contraargument
+  - id: e2
+    text: Argumentul cu exemplu
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Un text complex enunță teza, o susține, discută o părere opusă, îi răspunde și concluzionează.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Un text argumentativ are *teza*, *argumentele* cu exemple, adesea un *contraargument* urmat de un *răspuns* și *concluzia*. Evită erorile de raționament: **apelul la popularitate** („toți spun”) și **generalizarea pripită** (o concluzie generală dintr-un singur caz).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 3
+  prompt: 'Cineva scrie: «Am întârziat o dată după o noapte scurtă, deci somnul scurt strică întotdeauna notele.» Ce slăbiciune are raționamentul?'
+  options:
+  - id: a
+    text: Este prea lung și are prea multe cuvinte pentru un singur exemplu.
+    feedback: Lungimea nu este problema; problema este legătura dintre dovadă și concluzie.
+    misconception: parere-argument
+  - id: b
+    text: '„Întotdeauna” depășește dovada: un singur caz nu justifică regula.'
+  - id: c
+    text: Exemplul ar trebui înlocuit cu o glumă despre școală.
+    feedback: O glumă nu susține teza.
+    misconception: parere-argument
+  answer:
+    correct:
+    - b
+  on_correct: O generalizare cere mai multe cazuri sau date, nu un singur exemplu.
+  review_card: true
+serves:
+- XII.CS.1.1

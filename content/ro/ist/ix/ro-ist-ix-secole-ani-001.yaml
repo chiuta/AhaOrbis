@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-ix-secole-ani-001
+title: 'Secole și milenii: calcul cronologic'
+lang: ro
+programme: ro-ist-tc-ix
+grade: IX
+concepts:
+- ist.timp-spatiu
+serves:
+- IX.CS.1.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: secol-an
+  description: Elevul asociază anul 1453 cu secolul XIV.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Anul 1453 aparține secolului:'
+  options:
+  - id: a
+    text: al XIV-lea
+    feedback: Anii 1301–1400 formează secolul al XIV-lea.
+    misconception: secol-an
+  - id: b
+    text: al XV-lea
+  - id: c
+    text: al XVI-lea
+    feedback: Secolul al XVI-lea începe în 1501.
+  answer:
+    correct:
+    - b
+  on_correct: Secolul al XV-lea cuprinde anii 1401–1500.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: 'Anul 44 î.Hr. aparține secolului:'
+  options:
+  - id: a
+    text: al II-lea î.Hr.
+    feedback: Secolul I î.Hr. cuprinde anii 100–1 î.Hr.
+  - id: b
+    text: al I-lea î.Hr.
+  - id: c
+    text: al I-lea d.Hr.
+    feedback: Ne aflăm înainte de Hristos.
+  answer:
+    correct:
+    - b
+  on_correct: Anul 44 î.Hr. se află între 100 î.Hr. și 1 î.Hr., deci în secolul I î.Hr.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: Un **secol** are 100 de ani; secolul $n$ cuprinde anii de la $(n-1)\cdot 100 + 1$ la $n\cdot 100$. Pentru perioada **î.Hr.** anii scad spre eră nouă. Un **mileniu** are 1000 de ani.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: 'Anul 476 d.Hr. aparține secolului:'
+  options:
+  - id: a
+    text: al V-lea
+  - id: b
+    text: al IV-lea
+    feedback: Anii 301–400 aparțin secolului IV.
+  - id: c
+    text: al VI-lea
+    feedback: Secolul VI începe în 501.
+  answer:
+    correct:
+    - a
+  on_correct: 476 se află între 401 și 500.
+  review_card: true

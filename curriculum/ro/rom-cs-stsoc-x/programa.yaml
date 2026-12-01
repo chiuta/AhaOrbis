@@ -1,0 +1,134 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (not an approved text), Anexa nr. 172, 21 May 2026. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rom-cs-stsoc-x
+  country: RO
+  lang: ro
+  discipline: rom
+  variant: cs
+  title: Limba și literatura română, clasa a X-a, TC + CS, științe sociale
+  grades:
+  - X
+  hours_per_week:
+    X: 4
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 172: Programa școlară pentru disciplina Limba și literatura română, clasele a X-a – a XII-a, TC + CS, filiera teoretică, profil umanist, specializarea științe sociale (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_172_Limba_%C8%99i_literatura_rom%C3%A2n%C4%83_X_XII_TC_CS_%C8%98tiin%C8%9Be%20Sociale.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as plain text (pdftotext -layout of the rocnee.eu consultation PDF, Anexa nr. 172, 21 May 2026; no order number in the document), not through a summarising reader. This is a consultation project, not an approved text: it was not compared with any approved edition and may change. Read for class X: the three general competences, all CS (verbatim; extraction line breaks removed, cedilla letters normalised) and the content table (period or section titles, with forms and concepts condensed by the project and restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). Not extracted: the learning-activity examples and the methodological suggestions. Hours per week as stated in the presentation note: 3 ore TC + 1 oră CS. Hours: the TC hours plus the CS hours (3 TC + 1 CS = 4 in class X; 2 TC + 2 CS = 4 in XI and XII). Concept-to-CS links are the project's own layer. The lesson is an AI draft and has not been reviewed by a teacher."
+competente_generale:
+- id: CG.1
+  text: Interpretarea formelor literare în dinamica lor pentru dezvoltarea sensibilității și a exprimării culturale
+- id: CG.2
+  text: Integrarea fenomenelor literare românești în contexte socioculturale transnaționale pentru dezvoltarea reflexivității și a gândirii critice
+- id: CG.3
+  text: Valorificarea resurselor limbii și a variației formelor acesteia pentru receptarea, evaluarea și producerea mesajelor orale și scrise, prin raportare la intenția comunicativă, la contextul comunicării și la normă
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Compararea constantelor tematice, a viziunii despre lume și a dominantelor expresive pentru evidențierea sincronizării literaturii cu modele estetice europene
+- id: X.CS.1.2
+  cg: CG.1
+  text: Realizarea unor inferențe multiple, a unor comparații, precum și a analizei structurale și stilistice cu scopul de a evidenția particularitățile estetice ale textului literar
+- id: X.CS.1.3
+  cg: CG.1
+  text: Aplicarea unor strategii de interpretare a textelor literare pentru a evidenția modalitățile de reprezentare a condiției și a naturii umane specifice unei perioade
+- id: X.CS.2.1
+  cg: CG.2
+  text: Explicarea unor particularități ale perioadelor și ale curentelor literare prin observarea specificului estetic al textelor literare
+- id: X.CS.2.2
+  cg: CG.2
+  text: Compararea modului în care orientări literare românești se raportează la curente literare transnaționale, identificând elemente de convergență și de specificitate
+- id: X.CS.3.1
+  cg: CG.3
+  text: Analiza formelor de variație lingvistică socială și stilistică în relație cu intenția și situația de comunicare
+- id: X.CS.3.2
+  cg: CG.3
+  text: Analiza rolului elementelor de argumentare și a strategiilor retorice în diferite tipuri de discurs oral și scris
+- id: X.CS.3.3
+  cg: CG.3
+  text: Utilizarea elementelor de argumentare și a strategiilor retorice în elaborarea de mesaje clare, coerente și persuasive
+- id: X.CS.3.4
+  cg: CG.3
+  text: Compararea particularităților stilistice ale unor texte aparținând unor autori diferiți
+- id: X.CS.3.5
+  cg: CG.3
+  text: Utilizarea critică, responsabilă și etică a mediilor digitale și a inteligenței artificiale pentru documentare, cu evaluarea credibilității surselor și a informațiilor
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Literatură
+  items:
+  - 'Sfârșitul secolului al XIX-lea până la Primul Război Mondial: romantismul eminescian, postromantismul, simbolismul; idila, poemul romantic, poemul simbolist, nuvela'
+  - 'Secolul al XX-lea. Perioada interbelică (I): Gândirea, Sburătorul; realismul în romanul interbelic; modernismul și sincronismul; romanul rural, citadin, de dragoste'
+- id: D2
+  area: Limbă și comunicare
+  title: Limba română
+  items:
+  - 'Variație socială a limbii: sociolect, argou, jargon; registre formale și informale; atitudinea față de sociolecte, prejudecăți și stereotipuri'
+  - 'Elemente de stilistică pentru textul literar: figuri de stil (de sunet, de construcție, semantice și de gândire); elemente de versificație: măsură, ritm, rimă'
+  - 'Elemente de retorică și argumentare: situația retorică, teză și argument, contraargumentare, conectori argumentativi, erori de argumentare, persuasiune și manipulare'
+  - 'Comunicare scrisă și orală: rezumatul, punctul de vedere, eseul argumentativ; adaptarea discursului la audiență, dezbaterea, prezentarea orală, pledoaria'
+concepte:
+- id: rom.ssx-d1-1
+  domain: D1
+  title: 'Sfârșitul secolului al XIX-lea până la Primul Război Mondial: romantismul eminescian, postromantismul, simbolismul; idila, poemul romantic, poemul simbolist, nuvela'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D1.1
+- id: rom.ssx-d1-2
+  domain: D1
+  title: 'Secolul al XX-lea. Perioada interbelică (I): Gândirea, Sburătorul; realismul în romanul interbelic; modernismul și sincronismul; romanul rural, citadin, de dragoste'
+  serves:
+  - X.CS.1.2
+  - X.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rom.ssx-d1-1
+- id: rom.ssx-d2-1
+  domain: D2
+  title: 'Variație socială a limbii: sociolect, argou, jargon; registre formale și informale; atitudinea față de sociolecte, prejudecăți și stereotipuri'
+  serves:
+  - X.CS.3.1
+  - X.CS.3.5
+  covers:
+  - D2.1
+- id: rom.ssx-d2-2
+  domain: D2
+  title: 'Elemente de stilistică pentru textul literar: figuri de stil (de sunet, de construcție, semantice și de gândire); elemente de versificație: măsură, ritm, rimă'
+  serves:
+  - X.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rom.ssx-d2-1
+- id: rom.ssx-d2-3
+  domain: D2
+  title: 'Elemente de retorică și argumentare: situația retorică, teză și argument, contraargumentare, conectori argumentativi, erori de argumentare, persuasiune și manipulare'
+  serves:
+  - X.CS.3.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rom.ssx-d2-2
+- id: rom.ssx-d2-4
+  domain: D2
+  title: 'Comunicare scrisă și orală: rezumatul, punctul de vedere, eseul argumentativ; adaptarea discursului la audiență, dezbaterea, prezentarea orală, pledoaria'
+  serves:
+  - X.CS.3.4
+  covers:
+  - D2.4
+  prerequisites:
+  - rom.ssx-d2-3

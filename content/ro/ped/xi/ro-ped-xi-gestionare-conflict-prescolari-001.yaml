@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-management-grup-et-016-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-gestionare-conflict-prescolari-001
+title: Gestionarea unui conflict între preșcolari
+concepts:
+- ped.v1a016xi-d5-3
+misconceptions:
+- id: confuzie-gestionare
+  description: Elevul crede că un conflict între copii se rezolvă prin pedeapsă, ignorare sau lipsa regulilor, nu prin dialog și reguli stabilite împreună.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.5.3
+  difficulty: 1
+  prompt: Doi copii se ceartă pentru aceeași jucărie. Care este prima reacție potrivită a educatorului?
+  options:
+  - id: a
+    text: Îi pedepsește imediat pe amândoi
+    feedback: Pedeapsa nu învață rezolvarea conflictului.
+    misconception: confuzie-gestionare
+  - id: b
+    text: Ignoră situația și pleacă din sală
+    feedback: Conflictul poate escalada.
+    misconception: confuzie-gestionare
+  - id: c
+    text: Ajunge calm lângă ei și numește ce se întâmplă
+  answer:
+    correct:
+    - c
+  on_correct: Calmul și numirea emoțiilor deschid dialogul.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.5.3
+  difficulty: 2
+  prompt: Ordonează pașii de rezolvare a conflictului.
+  items:
+  - id: e1
+    text: oprirea calmă a situației
+  - id: e2
+    text: ascultarea fiecărui copil
+  - id: e3
+    text: căutarea împreună a unei soluții
+  - id: e4
+    text: aplicarea soluției și felicitarea
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Rezolvarea în pași îi învață pe copii să colaboreze.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.5.3
+  prompt: '**Managementul grupului** în educația timpurie presupune reguli simple, rutine și rezolvarea conflictelor prin dialog. Educatorul modelează comportamentul pe care îl dorește.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.5.3
+  difficulty: 2
+  prompt: Cum sprijini colaborarea într-un grup de preșcolari?
+  options:
+  - id: a
+    text: Cu amenințări și pedepse imediate
+    feedback: Amenințările generează teamă, nu colaborare.
+    misconception: confuzie-gestionare
+  - id: b
+    text: Fără nicio regulă stabilită
+    feedback: Copiii au nevoie de repere.
+    misconception: confuzie-gestionare
+  - id: c
+    text: Cu reguli simple, stabilite împreună
+  answer:
+    correct:
+    - c
+  on_correct: Regulile comune sprijină colaborarea.
+  review_card: true
+serves:
+- XI.CS.5.3

@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-textile-pielarie-96-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-096-fibre-textile-001
+title: Fibre naturale și fibre chimice
+concepts:
+- prf.096x-d1-5
+misconceptions:
+- id: fibre-naturale
+  description: 'Elevul încadrează greșit o fibră: o consideră chimică deși este naturală sau invers (de exemplu, poliesterul ca fibră naturală).'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Din ce categorie face parte bumbacul?
+  options:
+  - id: a
+    text: Fibre chimice sintetice
+    feedback: Bumbacul provine din planta de bumbac.
+    misconception: fibre-naturale
+  - id: b
+    text: Fibre naturale de origine animală
+    feedback: Fibrele animale sunt, de exemplu, lâna și mătasea.
+  - id: c
+    text: Fibre naturale de origine vegetală
+  answer:
+    correct:
+    - c
+  on_correct: Bumbacul este o fibră naturală vegetală.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Plasează fiecare fibră în categoria potrivită.
+  items:
+  - id: i1
+    text: bumbac
+  - id: i2
+    text: lână
+  - id: i3
+    text: poliester
+  - id: i4
+    text: poliamidă
+  categories:
+  - id: c1
+    text: Fibre naturale
+  - id: c2
+    text: Fibre chimice
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Bumbacul și lâna sunt naturale; poliesterul și poliamida sunt chimice (sintetice).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Fibrele naturale** provin din plante sau animale (bumbac, in, lână, mătase). **Fibrele chimice** se obțin industrial (poliester, poliamidă, viscoză). Alegerea materiei prime depinde de produsul dorit.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'Lâna provine de la:'
+  options:
+  - id: a
+    text: Animale (oi)
+  - id: b
+    text: Plante
+    feedback: Plantele dau bumbac, in sau cânepă.
+  - id: c
+    text: Sinteză chimică din petrol
+    feedback: Aceasta este caracteristică fibrelor sintetice.
+  answer:
+    correct:
+    - a
+  on_correct: Lâna este o fibră naturală animală.
+  review_card: true
+serves:
+- X.CS.1.1

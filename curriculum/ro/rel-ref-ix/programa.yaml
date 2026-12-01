@@ -1,0 +1,227 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (CG/CS verbatim from MO nr. 4 bis/8.I.2026).
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ref-ix
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul reformat și cultul evanghelic (limba română), clasele IX–XII, TC – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Reformat și Evanghelic-Lutheran, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 16
+  status: official
+  verification_note: "CG and the class IX CS read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 16); learning-activity examples omitted. Content domains and concept-to-CS links are the project's own layer and were not re-checked against the annex contents table. Audit 2026-12-01: the five domain titles and all 16 content items were compared with the class IX content table of annex 16 (MO 4 bis/8.I.2026, p. 465) and now follow its wording (several earlier items were paraphrases)."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Definirea elementelor care construiesc propria identitate religioasă.
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Explicarea semnificațiilor specifice care definesc învățătura de credință (fundamentele religiei creștine)
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Analizarea formelor de exprimare bazate pe respectul diversității religioase, cunoașterea și asumarea învățăturii de credință proprii
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Analizarea rolului valorilor religioase în luarea deciziilor din viața personală
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Integrarea valorilor religioase pentru realizarea și menținerea solidarității comunitare.
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Proiectarea unor activități și proiecte individuale și de grup, prin aplicarea valorilor religioase
+domenii:
+- id: D1
+  area: Om și societate
+  title: Poporul ales se bucură și Îl slăvește pe Dumnezeu Creatorul
+  items:
+  - Biblia mea și eu
+  - De la începutul lumii până la reînnoirea finală
+  - Viața greșită - căderea în păcat și consecințele ei
+- id: D2
+  area: Om și societate
+  title: Poporul legământului vestește promisiunea lui Dumnezeu.
+  items:
+  - Încheierea și reînnoirea legământului la patriarhi
+  - Dumnezeul eliberator în viața poporului din Vechiul Testament
+  - Poporul lui Dumnezeu în căutarea unei patrii
+- id: D3
+  area: Om și societate
+  title: Dumnezeu formează o comunitate – o împărăție din poporul lui Israel
+  items:
+  - Împărăția în învățătura lui Dumnezeu
+  - Viața regilor în Vechiul Testament
+  - Împărăția reînnoită după robia babiloniană
+- id: D4
+  area: Om și societate
+  title: Cei aleși se bucură în legea și în învățătura lui Dumnezeu
+  items:
+  - Manifestarea iubirii lui Dumnezeu în darea Legii
+  - Puterea rugăciunii în viața regilor și a profeților
+  - 'Înțelepciunea – ordonatoarea lumii: călăuzirea Duhului Sfânt în Vechiul Testament'
+  - Credincioșie și statornicie față de Dumnezeu în viața profeților
+  - Valorile religioase în lumea de azi
+- id: D5
+  area: Om și societate
+  title: Sfinții lui Dumnezeu sărbătoresc așteptându-l pe Cristos.
+  items:
+  - Cultul, formele închinării și sărbătorile în perioada Vechiului Testament
+  - Profețiile mesianice în Vechiul Testament
+concepte:
+- id: rel.ref-d1-1
+  domain: D1
+  title: Biblia mea și eu
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.1
+- id: rel.ref-d1-2
+  domain: D1
+  title: De la începutul lumii până la reînnoirea finală
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.ref-d1-1
+- id: rel.ref-d1-3
+  domain: D1
+  title: Viața greșită - căderea în păcat și consecințele ei
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.ref-d1-2
+- id: rel.ref-d2-1
+  domain: D2
+  title: Încheierea și reînnoirea legământului la patriarhi
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.1
+- id: rel.ref-d2-2
+  domain: D2
+  title: Dumnezeul eliberator în viața poporului din Vechiul Testament
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.ref-d2-1
+- id: rel.ref-d2-3
+  domain: D2
+  title: Poporul lui Dumnezeu în căutarea unei patrii
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.ref-d2-2
+- id: rel.ref-d3-1
+  domain: D3
+  title: Împărăția în învățătura lui Dumnezeu
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D3.1
+- id: rel.ref-d3-2
+  domain: D3
+  title: Viața regilor în Vechiul Testament
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.ref-d3-1
+- id: rel.ref-d3-3
+  domain: D3
+  title: Împărăția reînnoită după robia babiloniană
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.ref-d3-2
+- id: rel.ref-d4-1
+  domain: D4
+  title: Manifestarea iubirii lui Dumnezeu în darea Legii
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D4.1
+- id: rel.ref-d4-2
+  domain: D4
+  title: Puterea rugăciunii în viața regilor și a profeților
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.ref-d4-1
+- id: rel.ref-d4-3
+  domain: D4
+  title: 'Înțelepciunea – ordonatoarea lumii: călăuzirea Duhului Sfânt în Vechiul Testament'
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.ref-d4-2
+- id: rel.ref-d4-4
+  domain: D4
+  title: Credincioșie și statornicie față de Dumnezeu în viața profeților
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.ref-d4-3
+- id: rel.ref-d4-5
+  domain: D4
+  title: Valorile religioase în lumea de azi
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.ref-d4-4
+- id: rel.ref-d5-1
+  domain: D5
+  title: Cultul, formele închinării și sărbătorile în perioada Vechiului Testament
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D5.1
+- id: rel.ref-d5-2
+  domain: D5
+  title: Profețiile mesianice în Vechiul Testament
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.ref-d5-1

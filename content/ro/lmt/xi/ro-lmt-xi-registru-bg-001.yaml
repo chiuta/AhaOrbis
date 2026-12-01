@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-bulgara-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-registru-bg-001
+title: Structura unui argument
+concepts:
+- lmt.bulgara-d3-4
+misconceptions:
+- id: parere-argument
+  description: Elevul crede că o părere repetată sau reformulată, ori un enunț fără legătură cu teza, este un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.4
+  difficulty: 1
+  prompt: 'Teza este: «Limba bulgară merită învățată.» Care enunț o susține printr-un argument?'
+  options:
+  - id: a
+    text: Limba bulgară merită învățată, pentru că merită învățată.
+    feedback: Repetă teza, fără un motiv nou.
+    misconception: parere-argument
+  - id: b
+    text: Limba bulgară merită învățată, pentru că este limba unei țări vecine.
+  - id: c
+    text: Eu cred sincer, din toată inima, că bulgara merită învățată!
+    feedback: Insistența nu este un motiv.
+    misconception: parere-argument
+  answer:
+    correct:
+    - b
+  on_correct: Argumentul leagă teza de un motiv (*pentru că…*) pe care îl putem verifica.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.3.4
+  difficulty: 2
+  prompt: Pune în ordine părțile unui text argumentativ despre limba bulgară.
+  items:
+  - id: e1
+    text: 'Teza: limba bulgară este o punte spre o cultură vecină'
+  - id: e2
+    text: 'Argumentul 1: este limbă oficială în Bulgaria și în Uniunea Europeană'
+  - id: e3
+    text: 'Argumentul 2: unii scriitori bulgari au fost traduși și în română'
+  - id: e4
+    text: 'Concluzia: cunoașterea ei ne apropie de vecini'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Teza deschide textul, argumentele cu exemple o susțin, iar concluzia reia ideea cu alte cuvinte.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.4
+  prompt: '**Argumentul** are trei părți: *teza* (ce susții), *motivul* (de ce) și *exemplul* sau dovada. De pildă, bulgara este limbă oficială a Uniunii Europene din 2007, ceea ce poate fi verificat. O concluzie bună reia teza, fără să repete aceleași cuvinte.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.4
+  difficulty: 2
+  prompt: Ce completează cel mai bine teza «Traducerile din literatura bulgară ne apropie de o cultură vecină»?
+  options:
+  - id: a
+    text: încă o dată teza, cu alte cuvinte
+    feedback: Repetarea nu aduce un motiv nou.
+    misconception: parere-argument
+  - id: b
+    text: faptul că unui coleg îi place să citească
+    feedback: Gustul unei persoane nu dovedește teza.
+    misconception: parere-argument
+  - id: c
+    text: o listă de autori bulgari traduși în română, cu titlurile
+  answer:
+    correct:
+    - c
+  on_correct: Un exemplu verificabil, cu autori și titluri, susține teza.
+  review_card: true
+serves:
+- XI.CS.3.4

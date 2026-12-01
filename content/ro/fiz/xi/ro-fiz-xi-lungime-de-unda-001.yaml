@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-sn-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-xi-lungime-de-unda-001
+title: Viteza, frecvența și lungimea de undă
+concepts:
+- fiz.cssnxi-d1-9
+misconceptions:
+- id: undele-transporta-materie
+  description: Elevul crede că unda transportă materie odată cu energia.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.2
+  difficulty: 1
+  prompt: Ce se propagă efectiv într-o undă mecanică?
+  options:
+  - id: a
+    text: particulele mediului, de la sursă la receptor
+    feedback: Particulele mediului oscilează în jurul poziției de echilibru; nu călătoresc odată cu unda.
+    misconception: undele-transporta-materie
+  - id: b
+    text: doar masa mediului
+    feedback: Unda propagă perturbația, nu masa.
+    misconception: undele-transporta-materie
+  - id: c
+    text: perturbația (starea de oscilație), nu materia
+  answer:
+    correct:
+    - c
+  on_correct: Unda propagă starea de oscilație; particulele oscilează local.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.3
+  difficulty: 1
+  prompt: Un sunet are frecvența de **170 Hz** și se propagă în aer cu viteza **340 m/s**. Care este lungimea de undă, în m?
+  answer:
+    value: 2
+  verify:
+    sympy: 340/170
+  hints:
+  - $\lambda=v/f$.
+  on_correct: $\lambda=340/170=2$ m.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.4.1
+  prompt: Pentru orice undă periodică $v=\lambda f$. Frecvența este dată de sursă, viteza de mediu, iar lungimea de undă rezultă din ele.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.4
+  difficulty: 2
+  prompt: Aceeași undă ajunge într-un mediu în care viteza este **680 m/s**. Frecvența rămâne **170 Hz**. Care este noua lungime de undă, în m?
+  answer:
+    value: 4
+  verify:
+    sympy: 680/170
+  hints:
+  - La trecerea între medii frecvența se păstrează.
+  on_correct: '$\lambda=680/170=4$ m: viteza dublă dă lungime de undă dublă.'
+  review_card: true
+serves:
+- XI.CS.2.2
+- XI.CS.3.3
+- XI.CS.3.4
+- XI.CS.4.1

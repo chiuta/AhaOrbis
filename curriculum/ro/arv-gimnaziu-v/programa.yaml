@@ -1,0 +1,247 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-arv-gimnaziu-v
+  country: RO
+  lang: ro
+  discipline: arv
+  variant: gimnaziu
+  title: Educație plastică, clasa a V-a, gimnaziu
+  grades:
+  - V
+  hours_per_week:
+    V: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Educație plastică, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://isj.vs.edu.ro/download/Educatie-plastica-V-VIII-27.II_.2017.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class V are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note. Domain and item titles are the project's condensation of the content tables, not re-checked item by item; concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 5/5. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Receptarea cu sensibilitate și spirit critic a mesajelor artistic - vizuale în scopul formării culturii artistice de bază
+- id: CG.2
+  text: Utilizarea de instrumente și tehnici variate specifice artelor vizuale plastice și decorative
+- id: CG.3
+  text: Exprimarea ideilor, sentimentelor și a mesajelor, utilizând limbajul artistic - vizual în contexte variate
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Conștientizarea existenței unui mesaj transmis prin limbaj artistic
+- id: V.CS.1.2
+  cg: CG.1
+  text: Observarea elementelor de limbaj în lucrări de artă și în compoziții proprii
+- id: V.CS.1.3
+  cg: CG.1
+  text: Observarea diferențelor între forme de comunicare artistică, plastică și decorativă, care apar de-a lungul timpului, în diferite culturi
+- id: V.CS.2.1
+  cg: CG.2
+  text: Utilizarea adecvată a diferitelor instrumente, materiale și tehnici specifice artelor vizuale, plastice și decorative
+- id: V.CS.2.2
+  cg: CG.2
+  text: Explorarea registrului expresiv al limbajului plastic utilizând tehnici specifice
+- id: V.CS.3.1
+  cg: CG.3
+  text: Crearea de produse artistice
+- id: V.CS.3.2
+  cg: CG.3
+  text: Implicarea în evenimente culturale școlare și extrașcolare care valorifică artele vizuale
+domenii:
+- id: D1
+  area: Arte
+  title: Limbajul plastic
+  items:
+  - 'Domeniul artelor plastice: ramuri, genuri, spațiul plastic'
+  - 'Elementele de limbaj: punct, linie, pată, formă, culoare, valoare'
+  - Culorile spectrului; culori primare, binare, calde, reci, complementare
+  - Amestecuri cromatice și acromatice; efecte emoționale
+  - Contraste valorice între lumină și umbră
+- id: D2
+  area: Arte
+  title: Noțiuni de cultură artistică
+  items:
+  - Istoria artei universale, pe continente și milenii
+- id: D3
+  area: Arte
+  title: Tehnici specifice
+  items:
+  - Materiale și tehnici de-a lungul timpului
+  - Desen în creion și cărbune
+  - Pictură în culori de apă
+  - Modelaj în lut
+  - Experiențe cu materiale și tehnici diferite
+- id: D4
+  area: Arte
+  title: Compoziția plastică
+  items:
+  - Imaginea plană bidimensională; compoziția liberă
+  - Compoziții cu dominantă verticală, orizontală sau oblică
+  - Organizarea spațiului prin linie și pată; centrul de interes
+- id: D5
+  area: Arte
+  title: Proiecte și evenimente
+  items:
+  - Mapa de lucrări
+  - Vizite în atelierele unor artiști
+  - Comentariu de artă
+concepte:
+- id: arv.d1-1
+  domain: D1
+  title: 'Domeniul artelor plastice: ramuri, genuri, spațiul plastic'
+  serves:
+  - V.CS.1.1
+  - V.CS.1.2
+  covers:
+  - D1.1
+- id: arv.d1-2
+  domain: D1
+  title: 'Elementele de limbaj: punct, linie, pată, formă, culoare, valoare'
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - arv.d1-1
+- id: arv.d1-3
+  domain: D1
+  title: Culorile spectrului; culori primare, binare, calde, reci, complementare
+  serves:
+  - V.CS.1.2
+  - V.CS.2.2
+  covers:
+  - D1.3
+  prerequisites:
+  - arv.d1-2
+- id: arv.d1-4
+  domain: D1
+  title: Amestecuri cromatice și acromatice; efecte emoționale
+  serves:
+  - V.CS.2.2
+  - V.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - arv.d1-3
+- id: arv.d1-5
+  domain: D1
+  title: Contraste valorice între lumină și umbră
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.5
+  prerequisites:
+  - arv.d1-4
+- id: arv.d2-1
+  domain: D2
+  title: Istoria artei universale, pe continente și milenii
+  serves:
+  - V.CS.1.3
+  - V.CS.1.1
+  covers:
+  - D2.1
+- id: arv.d3-1
+  domain: D3
+  title: Materiale și tehnici de-a lungul timpului
+  serves:
+  - V.CS.2.1
+  - V.CS.1.3
+  covers:
+  - D3.1
+- id: arv.d3-2
+  domain: D3
+  title: Desen în creion și cărbune
+  serves:
+  - V.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - arv.d3-1
+- id: arv.d3-3
+  domain: D3
+  title: Pictură în culori de apă
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - arv.d3-2
+- id: arv.d3-4
+  domain: D3
+  title: Modelaj în lut
+  serves:
+  - V.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - arv.d3-3
+- id: arv.d3-5
+  domain: D3
+  title: Experiențe cu materiale și tehnici diferite
+  serves:
+  - V.CS.2.2
+  - V.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - arv.d3-4
+- id: arv.d4-1
+  domain: D4
+  title: Imaginea plană bidimensională; compoziția liberă
+  serves:
+  - V.CS.3.1
+  covers:
+  - D4.1
+- id: arv.d4-2
+  domain: D4
+  title: Compoziții cu dominantă verticală, orizontală sau oblică
+  serves:
+  - V.CS.1.2
+  - V.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - arv.d4-1
+- id: arv.d4-3
+  domain: D4
+  title: Organizarea spațiului prin linie și pată; centrul de interes
+  serves:
+  - V.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - arv.d4-2
+- id: arv.d5-1
+  domain: D5
+  title: Mapa de lucrări
+  serves:
+  - V.CS.3.1
+  - V.CS.3.2
+  covers:
+  - D5.1
+- id: arv.d5-2
+  domain: D5
+  title: Vizite în atelierele unor artiști
+  serves:
+  - V.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - arv.d5-1
+- id: arv.d5-3
+  domain: D5
+  title: Comentariu de artă
+  serves:
+  - V.CS.1.1
+  - V.CS.1.3
+  covers:
+  - D5.3
+  prerequisites:
+  - arv.d5-2

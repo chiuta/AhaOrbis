@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-x-rezolutie-imagine-001
+title: Rezoluția imaginilor digitale
+lang: ro
+programme: ro-inf-tc-x
+grade: X
+concepts:
+- inf.x-d2-3
+serves:
+- X.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: raster-vector-confuzie
+  description: Elevul confundă imaginile raster (pixeli) cu cele vectoriale (forme matematice).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: 'O imagine digitală raster este formată din:'
+  options:
+  - id: a
+    text: pixeli
+  - id: b
+    text: vectori
+    feedback: Imaginile vectoriale folosesc forme matematice.
+    misconception: raster-vector-confuzie
+  - id: c
+    text: litere
+    feedback: Nu este vorba de text.
+  answer:
+    correct:
+    - a
+  on_correct: Raster = grilă de pixeli.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Câți pixeli are o imagine de **1920 × 1080**?
+  answer:
+    value: 2073600
+  verify:
+    sympy: 1920*1080
+  hints:
+  - Înmulțește lățimea cu înălțimea.
+  on_correct: 1920 · 1080 = 2 073 600 pixeli.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.2
+  prompt: '**Rezoluția** unei imagini raster este numărul de pixeli pe lățime și înălțime. Mărirea excesivă a unei imagini cu puțini pixeli o face neclară. Imaginile **vectoriale** pot fi scalate fără pierdere.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Ce tip de imagine este potrivit pentru un logo care trebuie tipărit și pe afiș mare, și pe cărți de vizită?
+  options:
+  - id: a
+    text: imagine vectorială
+  - id: b
+    text: fotografie raster mică
+    feedback: Se pixelează la mărire.
+  - id: c
+    text: captură de ecran
+    feedback: Are rezoluție fixă și limitată.
+  answer:
+    correct:
+    - a
+  on_correct: Vectorialele se scalează fără pierdere.
+  review_card: true

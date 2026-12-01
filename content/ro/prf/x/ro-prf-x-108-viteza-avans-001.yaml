@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-mecanica-cnc-108-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-108-viteza-avans-001
+title: Viteza de avans la prelucrarea prin așchiere
+concepts:
+- prf.108x-d4-1
+misconceptions:
+- id: avans-confuzie
+  description: Elevul confundă viteza de avans cu alți parametri ai regimului de așchiere (turația, avansul pe rotație, adâncimea).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.4.1
+  difficulty: 1
+  prompt: Ce reprezintă viteza de avans la o mașină-unealtă?
+  options:
+  - id: a
+    text: Turația piesei sau a sculei, în rotații pe minut
+    feedback: Turația se măsoară în rotații pe minut, nu este viteza de avans.
+    misconception: avans-confuzie
+  - id: b
+    text: Adâncimea de așchiere a stratului de material
+    feedback: Adâncimea de așchiere este grosimea stratului îndepărtat.
+  - id: c
+    text: Deplasarea sculei față de piesă pe unitatea de timp
+  answer:
+    correct:
+    - c
+  on_correct: Viteza de avans este deplasarea pe unitatea de timp.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.4.1
+  difficulty: 2
+  prompt: Avansul este **0,2 mm/rot**, iar turația **500 rot/min**. Care este viteza de avans, în **mm/min**?
+  answer:
+    value: 100
+  verify:
+    sympy: Rational(1,5)*500
+  hints:
+  - $v_f = f \cdot n$.
+  on_correct: $0{,}2\cdot 500 = 100$ mm/min.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.4.1
+  prompt: '**Viteza de avans** $v_f = f \cdot n$ ($f$ = avans pe rotație, $n$ = turație). Mașinile-unelte se folosesc numai după instruire și sub supraveghere, cu protecțiile montate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.4.1
+  difficulty: 2
+  prompt: Dacă turația crește, iar avansul pe rotație rămâne același, ce se întâmplă cu viteza de avans?
+  options:
+  - id: a
+    text: Crește
+  - id: b
+    text: Scade
+    feedback: Viteza de avans este produsul $f \cdot n$.
+  - id: c
+    text: Rămâne constantă
+    feedback: Crește turația, deci crește produsul.
+  answer:
+    correct:
+    - a
+  on_correct: Cu avansul pe rotație constant, viteza de avans crește odată cu turația.
+  review_card: true
+serves:
+- X.CS.4.1

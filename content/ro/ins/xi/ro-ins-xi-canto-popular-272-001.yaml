@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-canto-popular-272-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-canto-popular-272-001
+title: 'Omogenizarea registrelor, ambitusul și cântul declamat'
+concepts:
+- ins.canto-popular-272-xi-d1-1
+- ins.canto-popular-272-xi-d1-2
+- ins.canto-popular-272-xi-d1-3
+misconceptions:
+- id: registre-egale
+  description: Elevul crede că omogenizarea registrelor înseamnă să cânte la fel de tare în toate registrele.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Ce urmărești prin vocalizele de omogenizare a registrelor?
+  options:
+  - id: a
+    text: un timbru egal la trecerea dintre grav, mediu și acut
+  - id: b
+    text: aceeași intensitate în tot ambitusul
+    feedback: Omogenizarea urmărește uniformitatea timbrului, nu o intensitate constantă.
+    misconception: registre-egale
+  - id: c
+    text: limitarea ambitusului la o octavă
+    feedback: Scopul este extinderea ambitusului, nu limitarea lui.
+    misconception: registre-egale
+  answer:
+    correct:
+    - a
+  on_correct: Fără „spărturi” între registre, vocea sună unitar.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Sortează situațiile după felul în care se cântă.
+  items:
+  - id: i1
+    text: doină cu ritm liber, după expresia textului
+  - id: i2
+    text: melodie de horă cu pulsație regulată
+  - id: i3
+    text: frază lăsată liber de interpret pe cuvintele-cheie
+  - id: i4
+    text: refren cântat pe tactul orchestrei
+  categories:
+  - id: c1
+    text: cânt declamat (parlando-rubato)
+  - id: c2
+    text: ritm măsurat, în tempo
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Doina și frazele libere aparțin cântului declamat; hora și acompaniamentul orchestral cer pulsație regulată.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  prompt: În clasa a XI-a se extinde **ambitusul** vocal (distanța dintre cel mai grav și cel mai acut sunet, măsurată în semitonuri sau octave) și se continuă omogenizarea registrelor cu vocalize complexe. **Cântul declamat** din doină are ritm liber, ghidat de expresia textului, iar **ornamentele** (trilul, mordentul, grupetul) cer lejeritate. Cântul cu acompaniament orchestral cere coordonare cu dirijorul.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: O voce cântă de la Do3 până la Sol4. Care este ambitusul, în semitonuri?
+  answer:
+    value: 19
+  verify:
+    sympy: 12+7
+  hints:
+  - De la Do3 la Do4 sunt 12 semitonuri.
+  on_correct: 'Do3–Do4 are 12 semitonuri, iar Do4–Sol4 are 7: în total 19.'
+  review_card: true
+serves:
+- XI.CS.1.2
+- XI.CS.1.1

@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-hugram-pip-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-hu-radacina-001
+title: 'Rădăcină și sufixe: házakban'
+concepts:
+- lmt.hugram-pip-d1-6
+misconceptions:
+- id: radacina-intreg
+  description: Elevul consideră că rădăcina este întregul cuvânt, cu sufixe cu tot.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: Care este rădăcina cuvântului *házakban* («în case»)?
+  options:
+  - id: a
+    text: ház
+  - id: b
+    text: házak
+    feedback: '*-ak* este sufixul pluralului, nu face parte din rădăcină.'
+    misconception: radacina-intreg
+  - id: c
+    text: házakban
+    feedback: Acesta este cuvântul întreg, cu sufixe.
+    misconception: radacina-intreg
+  answer:
+    correct:
+    - a
+  on_correct: ház + -ak (plural) + -ban («în»).
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - IX.CS.2.4
+  difficulty: 2
+  prompt: Așază părțile cuvântului în ordinea corectă.
+  items:
+  - id: e1
+    text: ház
+  - id: e2
+    text: -ak
+  - id: e3
+    text: -ban
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Rădăcina vine întâi, apoi sufixul pluralului, apoi sufixul de relație.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.4
+  prompt: 'Cuvântul maghiar se construiește din **rădăcină** + **sufixe**. Fiecare sufix are o funcție: formarea cuvintelor, schimbarea sensului sau indicarea relației sintactice.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.4
+  difficulty: 2
+  prompt: Care este rădăcina cuvântului *könyvekben* («în cărți»)?
+  options:
+  - id: a
+    text: könyvek
+    feedback: '*-ek* este sufixul pluralului.'
+    misconception: radacina-intreg
+  - id: b
+    text: könyv
+  - id: c
+    text: ben
+    feedback: '*-ben* este sufix, nu rădăcină.'
+  answer:
+    correct:
+    - b
+  on_correct: könyv + -ek + -ben.
+  review_card: true
+serves:
+- IX.CS.2.4

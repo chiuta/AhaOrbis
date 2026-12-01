@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-ix-surse-istorice-001
+title: Cine a scris asta, când și de ce? Surse istorice
+lang: ro
+programme: ro-ist-tc-ix
+grade: IX
+concepts:
+- ist.surse
+serves:
+- IX.CS.2.1
+- IX.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: vechi-egal-adevarat
+  description: Elevul crede că o sursă veche este automat mai adevărată sau mai obiectivă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Un istoric studiază Imperiul Roman. Care dintre aceste surse a fost produsă **în epoca studiată**?
+  options:
+  - id: a
+    text: un manual de istorie din 2026
+    feedback: Manualul este scris mult mai târziu, pe baza altor surse.
+  - id: b
+    text: un documentar realizat în 2020
+    feedback: Documentarul a fost realizat mult mai târziu, pe baza altor surse, deci nu a fost produs în epoca studiată.
+  - id: c
+    text: o inscripție romană pe o piatră funerară
+  answer:
+    correct:
+    - c
+  on_correct: Inscripția a fost produsă în epoca studiată, deci este o sursă primară.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Sursă primară sau secundară?
+  items:
+  - id: i1
+    text: Codul de legi al lui Hammurabi, gravat pe o stelă
+  - id: i2
+    text: O enciclopedie online despre Mesopotamia
+  - id: i3
+    text: Scrisoarea unui martor al evenimentului, scrisă atunci
+  - id: i4
+    text: Un documentar despre Roma antică
+  categories:
+  - id: c1
+    text: sursă primară (din epoca studiată)
+  - id: c2
+    text: sursă secundară (scrisă ulterior)
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Sursele primare sunt produse în epoca studiată; cele secundare le interpretează mai târziu.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: 'Orice sursă se judecă cu întrebări: **cine** a produs-o, **când**, **de ce** și **pentru cine**. O sursă veche nu este automat adevărată; o sursă nouă poate folosi și ea surse vechi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Care întrebare ajută cel mai mult la evaluarea unei cronici medievale?
+  options:
+  - id: a
+    text: Este foarte veche, deci sigur are dreptate?
+    feedback: Vechimea nu garantează adevărul.
+    misconception: vechi-egal-adevarat
+  - id: b
+    text: Cine a scris-o, când și în folosul cui?
+  - id: c
+    text: Are o copertă frumoasă și multe ilustrații?
+    feedback: Aspectul unei lucrări nu arată cât de credibilă este ca sursă istorică.
+  answer:
+    correct:
+    - b
+  on_correct: Autorul, momentul și scopul arată perspectiva sursei.
+  review_card: true

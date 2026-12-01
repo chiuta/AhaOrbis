@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-elemente-de-improvizatie-instrumentala-270-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-elemente-de-improvizatie-instrumentala-270-001
+title: 'Improvizație instrumentală, clasa a XI-a: pulsație, pentatonică și cadențe'
+concepts:
+- ins.elemente-de-improvizatie-instrumentala-270-xi-d1-1
+- ins.elemente-de-improvizatie-instrumentala-270-xi-d2-1
+- ins.elemente-de-improvizatie-instrumentala-270-xi-d3-1
+misconceptions:
+- id: pulsatie-gresita
+  description: Elevul confundă pulsația binară cu cea ternară sau crede că improvizația nu are legătură cu armonia pe care se cântă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Într-o piesă de jazz swing, cum se împart timpii?
+  options:
+  - id: a
+    text: ternar (triolet cu primele două optimi legate)
+  - id: b
+    text: binar, în două optimi egale
+    feedback: Împărțirea în două optimi egale este binară, specifică multor piese pop și rock.
+    misconception: pulsatie-gresita
+  - id: c
+    text: în patru șaisprezecimi egale, fără nuanță de swing
+    feedback: Aceasta este o subdiviziune binară, nu feelingul de swing.
+    misconception: pulsatie-gresita
+  answer:
+    correct:
+    - a
+  on_correct: Swingul se bazează pe pulsația ternară.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Sortează sunetele după gama pe care o formează în La.
+  items:
+  - id: i1
+    text: La
+  - id: i2
+    text: Do
+  - id: i3
+    text: Mi
+  - id: i4
+    text: Si
+  categories:
+  - id: c1
+    text: pentatonică minoră în La
+  - id: c2
+    text: nu aparțin pentatonicii minore în La
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c1
+      i4: c2
+  on_correct: Pentatonica minoră în La este La–Do–Re–Mi–Sol; Si nu face parte din ea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.3
+  prompt: 'Improvizația pe o armonie dată se sprijină pe **relațiile fundamentale** I–IV–V și pe cadențe cu trepte secundare, precum **II–V–I** (în Do major: Re minor, Sol, Do). Melodia improvizată se adaptează acordului curent: **pentatonica**, gama majoră sau minoră și modul blues sunt materiale uzuale.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Ce acorduri formează cadența II–V–I în Do major?
+  options:
+  - id: a
+    text: Do – Fa – Sol
+    feedback: Aceasta este cadența I–IV–V, nu II–V–I.
+    misconception: pulsatie-gresita
+  - id: b
+    text: Re minor – Sol – Do
+  - id: c
+    text: Mi minor – La – Re minor
+    feedback: Acestea sunt alte trepte, nu II–V–I în Do major.
+    misconception: pulsatie-gresita
+  answer:
+    correct:
+    - b
+  on_correct: 'II–V–I în Do major: Re minor, Sol, Do.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

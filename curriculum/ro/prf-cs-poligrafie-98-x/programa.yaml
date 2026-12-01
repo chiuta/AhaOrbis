@@ -1,0 +1,454 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-poligrafie-98-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Tehnici poligrafice, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 98: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Tehnici poligrafice (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_098_Tehnici%20poligrafice_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 98 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (42 content headings in 3 module domains, extracted automatically from the text layer, sub-items, resource lists and methodological suggestions dropped, items cut at about 170 characters; the assignment of headings to modules follows the order of the tables and may be imperfect). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision. Re-audited on 2026-12-01: two running-footer fragments ('Clasa a X a') removed from D2 and D3 items and concepts."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 2: Utilizarea culorii în poligrafie'
+- id: CG.2
+  text: 'URÎ 4: Pregătirea formelor de tipar'
+- id: CG.3
+  text: 'URÎ 6: Proiectarea produselor poligrafice'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Culoarea în poligrafie (78 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Forme de tipar (130 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Proiectarea produselor poligrafice (52 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Culoarea în poligrafie'
+  items:
+  - Noțiuni generale de teorie a culorii
+  - Compoziția cromatică a luminii albe
+  - Perceperea culorilor
+  - Teoria tricromatică a vederii
+  - Culoarea corpurilor colorate
+  - Sinteza culorilor
+  - Sinteza aditivă
+  - Sinteza substractivă
+  - Sinteza autotipiilor
+  - Reprezentarea culorilor
+  - Cercul culorilor
+  - Triunghiul culorilor
+  - Conul culorilor
+  - Tipuri de culori
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Forme de tipar'
+  items:
+  - Forme de tipar serigrafice
+  - Principiile serigrafiei
+  - Sitele serigrafice (ecranele)
+  - Ramele ecranului și tensionarea ecranului
+  - Forme serigrafice cu elemente liniare obținute prin metode manuale
+  - Metode fotochimice utilizate pentru obținerea formelor serigrafice cu elemente liniare fine și de raster
+  - Gravarea electronică a sitelor serigrafice
+  - Procedeul „Computer to screen’’
+  - Mașini serigrafice
+  - Defecțiuni ale formelor de imprimare pentru serigrafie
+  - Metode de remediere ale defecțiunilor formelor de imprimare pentru serigrafie
+  - Metode pentru controlul formelor serigrafice
+  - Forme de tipar tampografice
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Proiectarea produselor poligrafice'
+  items:
+  - Caietul de sarcini pentru produsele poligrafice
+  - Tipul lucrării (carte, revistă, ziar, lucrare de accidență)
+  - Formate finite
+  - Numărul de culori pentru interior și pentru copertă
+  - Tipuri de copertă
+  - Materiale
+  - Costuri pentru materiale
+  - Modalități de pregătire a formei, imprimare, asamblare, înnobilare și operații speciale
+  - Operații efectuate la alte unități
+  - Pierderi tehnologice
+  - Prisoase de imprimare
+  - Prisoase pentru legătorie
+  - Unități de măsură și calcul pentru stabilirea prețului lucrărilor poligrafice
+concepte:
+- id: prf.098x-d1-1
+  domain: D1
+  title: Noțiuni generale de teorie a culorii
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+  prerequisites: []
+- id: prf.098x-d1-2
+  domain: D1
+  title: Compoziția cromatică a luminii albe
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.098x-d1-1
+- id: prf.098x-d1-3
+  domain: D1
+  title: Perceperea culorilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.098x-d1-2
+- id: prf.098x-d1-4
+  domain: D1
+  title: Teoria tricromatică a vederii
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.098x-d1-3
+- id: prf.098x-d1-5
+  domain: D1
+  title: Culoarea corpurilor colorate
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.098x-d1-4
+- id: prf.098x-d1-6
+  domain: D1
+  title: Sinteza culorilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.098x-d1-5
+- id: prf.098x-d1-7
+  domain: D1
+  title: Sinteza aditivă
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.098x-d1-6
+- id: prf.098x-d1-8
+  domain: D1
+  title: Sinteza substractivă
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.098x-d1-7
+- id: prf.098x-d1-9
+  domain: D1
+  title: Sinteza autotipiilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.098x-d1-8
+- id: prf.098x-d1-10
+  domain: D1
+  title: Reprezentarea culorilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - prf.098x-d1-9
+- id: prf.098x-d1-11
+  domain: D1
+  title: Cercul culorilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.11
+  prerequisites:
+  - prf.098x-d1-10
+- id: prf.098x-d1-12
+  domain: D1
+  title: Triunghiul culorilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.12
+  prerequisites:
+  - prf.098x-d1-11
+- id: prf.098x-d1-13
+  domain: D1
+  title: Conul culorilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.13
+  prerequisites:
+  - prf.098x-d1-12
+- id: prf.098x-d1-14
+  domain: D1
+  title: Tipuri de culori
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.14
+  prerequisites:
+  - prf.098x-d1-13
+- id: prf.098x-d2-1
+  domain: D2
+  title: Forme de tipar serigrafice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+  prerequisites: []
+- id: prf.098x-d2-2
+  domain: D2
+  title: Principiile serigrafiei
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.098x-d2-1
+- id: prf.098x-d2-3
+  domain: D2
+  title: Sitele serigrafice (ecranele)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.098x-d2-2
+- id: prf.098x-d2-4
+  domain: D2
+  title: Ramele ecranului și tensionarea ecranului
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.098x-d2-3
+- id: prf.098x-d2-5
+  domain: D2
+  title: Forme serigrafice cu elemente liniare obținute prin metode manuale
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.098x-d2-4
+- id: prf.098x-d2-6
+  domain: D2
+  title: Metode fotochimice utilizate pentru obținerea formelor serigrafice cu elemente liniare fine și de raster
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.098x-d2-5
+- id: prf.098x-d2-7
+  domain: D2
+  title: Gravarea electronică a sitelor serigrafice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.098x-d2-6
+- id: prf.098x-d2-8
+  domain: D2
+  title: Procedeul „Computer to screen’’
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.8
+  prerequisites:
+  - prf.098x-d2-7
+- id: prf.098x-d2-9
+  domain: D2
+  title: Mașini serigrafice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.9
+  prerequisites:
+  - prf.098x-d2-8
+- id: prf.098x-d2-10
+  domain: D2
+  title: Defecțiuni ale formelor de imprimare pentru serigrafie
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.10
+  prerequisites:
+  - prf.098x-d2-9
+- id: prf.098x-d2-11
+  domain: D2
+  title: Metode de remediere ale defecțiunilor formelor de imprimare pentru serigrafie
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.11
+  prerequisites:
+  - prf.098x-d2-10
+- id: prf.098x-d2-12
+  domain: D2
+  title: Metode pentru controlul formelor serigrafice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.12
+  prerequisites:
+  - prf.098x-d2-11
+- id: prf.098x-d2-14
+  domain: D2
+  title: Forme de tipar tampografice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.13
+  prerequisites:
+  - prf.098x-d2-12
+- id: prf.098x-d3-1
+  domain: D3
+  title: Caietul de sarcini pentru produsele poligrafice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+  prerequisites: []
+- id: prf.098x-d3-2
+  domain: D3
+  title: Tipul lucrării (carte, revistă, ziar, lucrare de accidență)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.098x-d3-1
+- id: prf.098x-d3-3
+  domain: D3
+  title: Formate finite
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.098x-d3-2
+- id: prf.098x-d3-4
+  domain: D3
+  title: Numărul de culori pentru interior și pentru copertă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.098x-d3-3
+- id: prf.098x-d3-5
+  domain: D3
+  title: Tipuri de copertă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.098x-d3-4
+- id: prf.098x-d3-6
+  domain: D3
+  title: Materiale
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.098x-d3-5
+- id: prf.098x-d3-7
+  domain: D3
+  title: Costuri pentru materiale
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.098x-d3-6
+- id: prf.098x-d3-8
+  domain: D3
+  title: Modalități de pregătire a formei, imprimare, asamblare, înnobilare și operații speciale
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.098x-d3-7
+- id: prf.098x-d3-9
+  domain: D3
+  title: Operații efectuate la alte unități
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.098x-d3-8
+- id: prf.098x-d3-10
+  domain: D3
+  title: Pierderi tehnologice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.098x-d3-9
+- id: prf.098x-d3-11
+  domain: D3
+  title: Prisoase de imprimare
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.11
+  prerequisites:
+  - prf.098x-d3-10
+- id: prf.098x-d3-12
+  domain: D3
+  title: Prisoase pentru legătorie
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.12
+  prerequisites:
+  - prf.098x-d3-11
+- id: prf.098x-d3-14
+  domain: D3
+  title: Unități de măsură și calcul pentru stabilirea prețului lucrărilor poligrafice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.13
+  prerequisites:
+  - prf.098x-d3-12

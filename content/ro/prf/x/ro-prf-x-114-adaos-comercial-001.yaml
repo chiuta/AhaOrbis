@@ -1,0 +1,86 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-comert-114-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-114-adaos-comercial-001
+title: Adaosul comercial și prețul de vânzare
+concepts:
+- prf.114x-d2-1
+misconceptions:
+- id: adaos-scazut
+  description: Elevul confundă adaosul comercial cu o taxă sau cu prețul de achiziție ori îl raportează greșit la prețul de vânzare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Ce reprezintă adaosul comercial?
+  options:
+  - id: a
+    text: Taxa plătită de client în plus la casă, către stat
+    feedback: Adaosul este parte din prețul de vânzare, nu taxă.
+    misconception: adaos-scazut
+  - id: b
+    text: Prețul de achiziție al mărfii de la furnizor
+    feedback: Adaosul se adaugă peste prețul de achiziție.
+    misconception: adaos-scazut
+  - id: c
+    text: Suma adăugată la prețul de achiziție pentru a forma prețul de vânzare
+  answer:
+    correct:
+    - c
+  on_correct: Adaosul se adaugă peste prețul de achiziție.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Prețul de achiziție este **50 lei**, iar adaosul comercial **20%** din acesta. Care este prețul de vânzare, în **lei**?
+  answer:
+    value: 60
+  verify:
+    sympy: 50*Rational(120,100)
+  hints:
+  - Adaosul este $50 \cdot 0{,}2 = 10$ lei.
+  on_correct: $50 + 10 = 60$ lei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: '**Preț de vânzare = preț de achiziție + adaos comercial**. Adaosul se poate exprima în lei sau ca procent din prețul de achiziție.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Un produs se cumpără cu **80 lei** și se vinde cu **100 lei**. Care este adaosul comercial, în **lei**?
+  answer:
+    value: 20
+  verify:
+    sympy: 100-80
+  hints:
+  - Adaosul este diferența dintre prețul de vânzare și cel de achiziție.
+  on_correct: $100 - 80 = 20$ lei.
+  on_wrong:
+  - match: 80
+    feedback: 80 lei este prețul de achiziție, nu adaosul. Adaosul este diferența dintre cele două prețuri.
+    misconception: adaos-scazut
+  review_card: true
+serves:
+- X.CS.2.1

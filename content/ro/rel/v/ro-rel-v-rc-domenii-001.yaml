@@ -1,0 +1,120 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-v-rc-domenii-001
+title: 'Domeniile programei: Dumnezeu revelat omului ca iubire milostivă'
+lang: ro
+programme: ro-rel-rc-gimnaziu-v
+grade: V
+concepts:
+- rel.v-d3-1
+- rel.v-d1-5
+- rel.v-d2-2
+- rel.v-d4-3
+- rel.v-d3-2
+- rel.v-d4-1
+- rel.v-d1-6
+serves:
+- V.CS.1.2
+- V.CS.2.1
+- V.CS.2.2
+- V.CS.2.3
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: Care este domeniul din care face parte tema «Botezul» în programa clasei a V-a (cultul romano-catolic de limba română)?
+  options:
+  - id: a
+    text: Omul creștin în mijlocul Semenilor
+    feedback: 'Nu: «Botezul» nu este în domeniul «Omul creștin în mijlocul Semenilor». Caută-l în «Viața omului în Cristos».'
+    misconception: domenii-confuzie
+  - id: b
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+    feedback: 'Nu: «Botezul» nu este în domeniul «Răspunsul omului dat iubirii lui Dumnezeu». Caută-l în «Viața omului în Cristos».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Viața omului în Cristos
+  answer:
+    correct:
+    - c
+  on_correct: Programa așază «Botezul» în domeniul «Viața omului în Cristos».
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - V.CS.1.2
+  - V.CS.2.1
+  - V.CS.2.3
+  - V.CS.2.2
+  difficulty: 2
+  prompt: Sortează temele după domeniile programei de Religie, clasa a V-a.
+  items:
+  - id: i1
+    text: Dumnezeu vestește Noul Legământ – Profetul Ieremia
+  - id: i2
+    text: Porunca iubirii față de Dumnezeu și față de aproapele
+  - id: i3
+    text: Persecuțiile împotriva creștinilor
+  - id: i4
+    text: Mirul
+  categories:
+  - id: c1
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: c2
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  - id: c3
+    text: Omul creștin în mijlocul Semenilor
+  - id: c4
+    text: Viața omului în Cristos
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: «Dumnezeu vestește Noul Legământ – Profetul Ieremia» → «Dumnezeu revelat omului ca iubire milostivă»; «Porunca iubirii față de Dumnezeu și față de aproapele» → «Răspunsul omului dat iubirii lui Dumnezeu»; «Persecuțiile împotriva creștinilor» → «Omul creștin în mijlocul Semenilor»; «Mirul» → «Viața omului în Cristos».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.3
+  prompt: 'În programa de Religie (cultul romano-catolic de limba română) pentru clasa a V-a, domeniul **Omul creștin în mijlocul Semenilor** cuprinde 8 teme, începând cu «Nașterea Bisericii» și încheind cu «Elemente de artă sacră». Domeniile clasei, în ordinea programei, sunt: «Dumnezeu revelat omului ca iubire milostivă», «Răspunsul omului dat iubirii lui Dumnezeu», «Viața omului în Cristos», «Omul creștin în mijlocul Semenilor».'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.2
+  difficulty: 3
+  prompt: Alege tema pe care programa de Religie (cultul romano-catolic de limba română, clasa a V-a) o încadrează în domeniul «Dumnezeu revelat omului ca iubire milostivă».
+  options:
+  - id: a
+    text: Respectul față de numele lui Dumnezeu
+    feedback: 'Nu: «Respectul față de numele lui Dumnezeu» este în «Răspunsul omului dat iubirii lui Dumnezeu», nu în «Dumnezeu revelat omului ca iubire milostivă».'
+    misconception: domenii-confuzie
+  - id: b
+    text: Nașterea Bisericii
+    feedback: 'Nu: «Nașterea Bisericii» este în «Omul creștin în mijlocul Semenilor», nu în «Dumnezeu revelat omului ca iubire milostivă».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Cristos, împlinirea Legământului
+  answer:
+    correct:
+    - c
+  on_correct: Tema «Cristos, împlinirea Legământului» este în domeniul «Dumnezeu revelat omului ca iubire milostivă».
+  review_card: true

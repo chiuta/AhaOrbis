@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-arhitectura-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xii-arie-maxima-001
+title: Dreptunghiul de arie maximă la perimetru fix
+concepts:
+- mat.arh-xii-d2-1
+misconceptions:
+- id: perimetru-arie
+  description: Elevul crede că aria maximă se obține pentru un dreptunghi foarte lung, nu pentru pătrat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: 'Printre dreptunghiurile cu **același perimetru**, cea mai mare arie are:'
+  options:
+  - id: a
+    text: pătratul
+  - id: b
+    text: dreptunghiul foarte lung și îngust
+    feedback: Un dreptunghi foarte alungit are arie mică.
+    misconception: perimetru-arie
+  - id: c
+    text: toate dreptunghiurile, la fel
+    feedback: Aria diferă de la un dreptunghi la altul.
+  answer:
+    correct:
+    - a
+  on_correct: Aria $x(p-x)$, cu $p$ semiperimetrul, este maximă la jumătatea intervalului, adică pentru pătrat.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.3.2
+  difficulty: 2
+  prompt: Un dreptunghi are perimetrul **20 m**, deci laturile $x$ și $10-x$. Care este aria maximă, în m²?
+  answer:
+    value: 25
+  verify:
+    sympy: 5*(10-5)
+  hints:
+  - Maximul parabolei $x(10-x)$ este la $x=5$.
+  on_correct: 'Pentru $x=5$: $5\cdot 5=25$ m².'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.2
+  prompt: Aria este $A(x)=x(10-x)=-x^2+10x$, o parabolă cu ramurile în jos. Maximul este în vârf, la $x=\frac{10}{2}=5$. Același raționament se aplică la dimensionarea unei suprafețe vitrate sau a unei curți.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.3.2
+  difficulty: 2
+  prompt: Un dreptunghi are perimetrul **36 m**, deci laturile $x$ și $18-x$. Care este aria maximă, în m²?
+  answer:
+    value: 81
+  verify:
+    sympy: 9*(18-9)
+  hints:
+  - Maximul este la $x=9$.
+  on_correct: 'Pentru $x=9$: $9\cdot 9=81$ m².'
+  review_card: true
+serves:
+- XII.CS.2.2
+- XII.CS.3.2

@@ -1,0 +1,294 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted, written in Romanian (no unreviewed minority-language text); a teacher must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rmm-tc-cs-filologie-176-x
+  country: RO
+  lang: ro
+  discipline: rmm
+  variant: minoritati
+  title: Limba și literatura română pentru minorități (TC+CS filologie), clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 176: Programa școlară Limba și literatura română pentru elevii aparținând minorităților naționale, TC+CS (filologie) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_176_Limba_si_literatura_romana_minor_TC_CS_teoretic_filologie.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the consultation PDF published on rocnee.eu on 21 May 2026 (Anexa nr. 176); it is a project with no order number, so the status stays draft-consultation and the text was not compared with any approved edition. Taken over: the general competences and all specific competences of the grade (verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired). The content domains are the project's grouping by general competence (each domain lists the specific competences of that competence); the 'Conținuturi' tables, activity examples, methodological suggestions and any text lists were not itemised. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this subject. Weekly hours (X: 5) set on 2026-11-30 by interpretation: TC 3 + CS 2 of the filologie profile (plan 1.4 of OMEC 6932/2025 (Monitorul Oficial 5 bis/8.I.2026), Anexa 1, cadre plans 1.1–1.23 for liceu teaching in minority languages; TC 3/3/2/2, CS 2/2/2/2). Profiles without CS take the TC part only (3); the plan gives CS rows only to filologie, științe sociale and the pedagogic profiles. This matches the sums recorded for the Romanian programmes `rom-cs-filologie-*` and `rom-cs-stsoc-*`. Not checked against the Monitorul Oficial page images."
+  hours_per_week:
+    X: 5
+competente_generale:
+- id: CG.1
+  text: Înțelege mesaje orale și scrise în diverse contexte, activând strategii de receptare adaptate scopului comunicativ.
+- id: CG.2
+  text: Produce mesaje orale și scrise adecvate contextelor de comunicare, pentru a exprima idei, atitudini și opinii personale.
+- id: CG.3
+  text: Interacționează eficient, oral și în scris, pentru a schimba informații, a susține puncte de vedere și a coopera în diverse contexte de comunicare.
+- id: CG.4
+  text: Mediază concepte, texte și perspective culturale pentru a facilita înțelegerea reciprocă și dialogul în contexte plurilingve și pluriculturale.
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Înțelege global mesajul oral sau scris, formulat într-un limbaj standard sau colocvial, întâlnit în mod normal în viața personală, socială sau profesională.
+- id: X.CS.1.2
+  cg: CG.1
+  text: Identifică informații esențiale dintr-un discurs oral sau scris extins, pe teme de interes personal sau profesional.
+- id: X.CS.1.3
+  cg: CG.1
+  text: Sesizează deosebirea dintre ambiguitate și claritate într-un mesaj oral sau scris.
+- id: X.CS.1.4
+  cg: CG.1
+  text: Recunoaște diferitele structuri discursive dintr-un mesaj oral sau scris.
+- id: X.CS.1.5
+  cg: CG.1
+  text: Realizează lectura unor texte literare/nonliterare pe teme actuale, ca activitate independentă.
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Susține un monolog: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere, pe teme diverse.'
+- id: X.CS.2.2
+  cg: CG.2
+  text: 'Susține un discurs public, pe teme diverse: anunțul și expunerea adresate unui auditoriu.'
+- id: X.CS.2.3
+  cg: CG.2
+  text: 'Produce diverse tipuri de texte scrise: scrierea creativă (relatarea unor experiențe) și redactarea de eseuri sau rapoarte pe teme diverse*.'
+- id: X.CS.2.4
+  cg: CG.2
+  text: Utilizează eficient strategiile de producere a mesajelor orale și scrise.
+- id: X.CS.3.1
+  cg: CG.3
+  text: Participă la interacțiuni orale, în varii situații de viață sau pornind de la textele citite.
+- id: X.CS.3.2
+  cg: CG.3
+  text: Participă la interacțiuni scrise, în diverse situații de viață sau pornind de la textele citite.
+- id: X.CS.3.3
+  cg: CG.3
+  text: Utilizează eficient strategiile de interacțiune orală și scrisă.
+- id: X.CS.4.1
+  cg: CG.4
+  text: Facilitează înțelegerea raportului dintre mesajul global și informațiile detaliate, legate de situații concrete de viață sau desprinse din texte literare/nonliterare, prin realizarea unor prezentări orale/scrise.
+- id: X.CS.4.2
+  cg: CG.4
+  text: Prezintă oral sau scris raportul dintre informațiile explicite și implicite identificate într-un text literar/nonliterar, transpunând informațiile dintr-un tip de comunicare în altul.
+- id: X.CS.4.3
+  cg: CG.4
+  text: Formulează argumentat asemănările și deosebirile dintre mesajele unor texte literare și nonliterare, în vederea comparării propriului punct de vedere cu cel al colegilor.
+- id: X.CS.4.4
+  cg: CG.4
+  text: Stabilește legături între experiența de lectură și experiența de viață, pentru compararea propriilor principii și valori cu principiile și valorile celuilalt.
+- id: X.CS.4.5
+  cg: CG.4
+  text: Stimulează dialogul intercultural, prin exprimarea înțelegerii și a aprecierii față de sentimentele și opiniile celuilalt.
+- id: X.CS.4.6
+  cg: CG.4
+  text: Facilitează comunicarea, prin formularea unor întrebări deschise și neutre, pentru a minimaliza efectele neînțelegerilor dintre participanții la interacțiunea verbală.
+- id: X.CS.4.7
+  cg: CG.4
+  text: Manifestă sensibilitate, toleranță și respect față de alteritate, în scopul acceptării și al valorizării diversității culturale.
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Înțelege mesaje orale și scrise în diverse contexte, activând strategii de receptare adaptate scopului comunic
+  items:
+  - Înțelege global mesajul oral sau scris, formulat într-un limbaj standard sau colocvial, întâlnit în mod normal în viața personală, socială sau profesională.
+  - Identifică informații esențiale dintr-un discurs oral sau scris extins, pe teme de interes personal sau profesional.
+  - Sesizează deosebirea dintre ambiguitate și claritate într-un mesaj oral sau scris.
+  - Recunoaște diferitele structuri discursive dintr-un mesaj oral sau scris.
+  - Realizează lectura unor texte literare/nonliterare pe teme actuale, ca activitate independentă.
+- id: D2
+  area: Limbă și comunicare
+  title: 'Produce mesaje orale și scrise adecvate contextelor de comunicare, pentru a exprima idei, atitudini și opinii'
+  items:
+  - 'Susține un monolog: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere, pe teme diverse.'
+  - 'Susține un discurs public, pe teme diverse: anunțul și expunerea adresate unui auditoriu.'
+  - 'Produce diverse tipuri de texte scrise: scrierea creativă (relatarea unor experiențe) și redactarea de eseuri sau rapoarte pe teme diverse*.'
+  - Utilizează eficient strategiile de producere a mesajelor orale și scrise.
+- id: D3
+  area: Limbă și comunicare
+  title: Interacționează eficient, oral și în scris, pentru a schimba informații, a susține puncte de vedere și a coope
+  items:
+  - Participă la interacțiuni orale, în varii situații de viață sau pornind de la textele citite.
+  - Participă la interacțiuni scrise, în diverse situații de viață sau pornind de la textele citite.
+  - Utilizează eficient strategiile de interacțiune orală și scrisă.
+- id: D4
+  area: Limbă și comunicare
+  title: Mediază concepte, texte și perspective culturale pentru a facilita înțelegerea reciprocă și dialogul în contex
+  items:
+  - Facilitează înțelegerea raportului dintre mesajul global și informațiile detaliate, legate de situații concrete de viață sau desprinse din texte literare/nonliterare, prin realizarea unor prezentări orale/scrise.
+  - Prezintă oral sau scris raportul dintre informațiile explicite și implicite identificate într-un text literar/nonliterar, transpunând informațiile dintr-un tip de comunicare în altul.
+  - Formulează argumentat asemănările și deosebirile dintre mesajele unor texte literare și nonliterare, în vederea comparării propriului punct de vedere cu cel al colegilor.
+  - Stabilește legături între experiența de lectură și experiența de viață, pentru compararea propriilor principii și valori cu principiile și valorile celuilalt.
+  - Stimulează dialogul intercultural, prin exprimarea înțelegerii și a aprecierii față de sentimentele și opiniile celuilalt.
+  - Facilitează comunicarea, prin formularea unor întrebări deschise și neutre, pentru a minimaliza efectele neînțelegerilor dintre participanții la interacțiunea verbală.
+  - Manifestă sensibilitate, toleranță și respect față de alteritate, în scopul acceptării și al valorizării diversității culturale.
+concepte:
+- id: rmm.tc-cs-filologie-176-d1-1
+  domain: D1
+  title: Înțelege global mesajul oral sau scris, formulat într-un limbaj standard sau colocvial, întâlnit în mod normal în viața personală, socială sau profesională.
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: rmm.tc-cs-filologie-176-d1-2
+  domain: D1
+  title: Identifică informații esențiale dintr-un discurs oral sau scris extins, pe teme de interes personal sau profesional.
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d1-1
+- id: rmm.tc-cs-filologie-176-d1-3
+  domain: D1
+  title: Sesizează deosebirea dintre ambiguitate și claritate într-un mesaj oral sau scris.
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d1-2
+- id: rmm.tc-cs-filologie-176-d1-4
+  domain: D1
+  title: Recunoaște diferitele structuri discursive dintr-un mesaj oral sau scris.
+  serves:
+  - X.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d1-3
+- id: rmm.tc-cs-filologie-176-d1-5
+  domain: D1
+  title: Realizează lectura unor texte literare/nonliterare pe teme actuale, ca activitate independentă.
+  serves:
+  - X.CS.1.5
+  covers:
+  - D1.5
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d1-4
+- id: rmm.tc-cs-filologie-176-d2-1
+  domain: D2
+  title: 'Susține un monolog: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere, pe teme diverse.'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: rmm.tc-cs-filologie-176-d2-2
+  domain: D2
+  title: 'Susține un discurs public, pe teme diverse: anunțul și expunerea adresate unui auditoriu.'
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d2-1
+- id: rmm.tc-cs-filologie-176-d2-3
+  domain: D2
+  title: 'Produce diverse tipuri de texte scrise: scrierea creativă (relatarea unor experiențe) și redactarea de eseuri sau rapoarte pe teme diverse*.'
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d2-2
+- id: rmm.tc-cs-filologie-176-d2-4
+  domain: D2
+  title: Utilizează eficient strategiile de producere a mesajelor orale și scrise.
+  serves:
+  - X.CS.2.4
+  covers:
+  - D2.4
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d2-3
+- id: rmm.tc-cs-filologie-176-d3-1
+  domain: D3
+  title: Participă la interacțiuni orale, în varii situații de viață sau pornind de la textele citite.
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: rmm.tc-cs-filologie-176-d3-2
+  domain: D3
+  title: Participă la interacțiuni scrise, în diverse situații de viață sau pornind de la textele citite.
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d3-1
+- id: rmm.tc-cs-filologie-176-d3-3
+  domain: D3
+  title: Utilizează eficient strategiile de interacțiune orală și scrisă.
+  serves:
+  - X.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d3-2
+- id: rmm.tc-cs-filologie-176-d4-1
+  domain: D4
+  title: Facilitează înțelegerea raportului dintre mesajul global și informațiile detaliate, legate de situații concrete de viață sau desprinse din texte literare/nonliterare, prin realizarea unor prezentări orale/scrise.
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.1
+- id: rmm.tc-cs-filologie-176-d4-2
+  domain: D4
+  title: Prezintă oral sau scris raportul dintre informațiile explicite și implicite identificate într-un text literar/nonliterar, transpunând informațiile dintr-un tip de comunicare în altul.
+  serves:
+  - X.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d4-1
+- id: rmm.tc-cs-filologie-176-d4-3
+  domain: D4
+  title: Formulează argumentat asemănările și deosebirile dintre mesajele unor texte literare și nonliterare, în vederea comparării propriului punct de vedere cu cel al colegilor.
+  serves:
+  - X.CS.4.3
+  covers:
+  - D4.3
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d4-2
+- id: rmm.tc-cs-filologie-176-d4-4
+  domain: D4
+  title: Stabilește legături între experiența de lectură și experiența de viață, pentru compararea propriilor principii și valori cu principiile și valorile celuilalt.
+  serves:
+  - X.CS.4.4
+  covers:
+  - D4.4
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d4-3
+- id: rmm.tc-cs-filologie-176-d4-5
+  domain: D4
+  title: Stimulează dialogul intercultural, prin exprimarea înțelegerii și a aprecierii față de sentimentele și opiniile celuilalt.
+  serves:
+  - X.CS.4.5
+  covers:
+  - D4.5
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d4-4
+- id: rmm.tc-cs-filologie-176-d4-6
+  domain: D4
+  title: Facilitează comunicarea, prin formularea unor întrebări deschise și neutre, pentru a minimaliza efectele neînțelegerilor dintre participanții la interacțiunea verbală.
+  serves:
+  - X.CS.4.6
+  covers:
+  - D4.6
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d4-5
+- id: rmm.tc-cs-filologie-176-d4-7
+  domain: D4
+  title: Manifestă sensibilitate, toleranță și respect față de alteritate, în scopul acceptării și al valorizării diversității culturale.
+  serves:
+  - X.CS.4.7
+  covers:
+  - D4.7
+  prerequisites:
+  - rmm.tc-cs-filologie-176-d4-6

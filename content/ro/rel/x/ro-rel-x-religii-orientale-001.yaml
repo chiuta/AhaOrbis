@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-religii-orientale-001
+title: Unde au apărut religiile orientale?
+concepts:
+- rel.x-d4-1
+misconceptions:
+- id: origine-religii
+  description: Elevul crede că hinduismul, budismul și confucianismul au aceeași origine geografică sau le confundă cu alte tradiții.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Care dintre aceste tradiții religioase și filosofice a apărut în **China**?
+  options:
+  - id: a
+    text: Hinduismul
+    feedback: Hinduismul are origini în subcontinentul indian.
+    misconception: origine-religii
+  - id: b
+    text: Budismul
+    feedback: Budismul a apărut în India.
+    misconception: origine-religii
+  - id: c
+    text: Confucianismul
+  answer:
+    correct:
+    - c
+  on_correct: Confucianismul își are originea în China.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Împarte tradițiile după regiunea în care au apărut.
+  items:
+  - id: i1
+    text: Hinduismul
+  - id: i2
+    text: Budismul
+  - id: i3
+    text: Confucianismul
+  categories:
+  - id: c1
+    text: India
+  - id: c2
+    text: China
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+  on_correct: Hinduismul și budismul au apărut în India, confucianismul în China.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: '**Hinduismul**, **budismul** și **confucianismul** sunt religii și tradiții orientale studiate în programă. Primele două au apărut în **India**, iar confucianismul în **China**. Cunoașterea originilor ajută la înțelegerea valorilor comune, precum armonia și compasiunea, și la dialogul respectuos între tradiții.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Într-o prezentare, un coleg spune că budismul a apărut în China. Ce îi răspunzi?
+  options:
+  - id: a
+    text: Ai dreptate, în China
+    feedback: Confucianismul, nu budismul, a apărut în China.
+    misconception: origine-religii
+  - id: b
+    text: Budismul a apărut în India
+  - id: c
+    text: Nu contează unde a apărut
+    feedback: Originea geografică ajută la înțelegerea valorilor și a istoriei unei tradiții; nu este lipsită de importanță.
+  answer:
+    correct:
+    - b
+  on_correct: Budismul și hinduismul au apărut în India.
+  review_card: true
+serves:
+- X.CS.2.1

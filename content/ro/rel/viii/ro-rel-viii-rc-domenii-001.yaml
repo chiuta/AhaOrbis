@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-viii-rc-domenii-001
+title: 'Domeniile programei de Religie (romano-catolic de limba română), clasa a VIII-a: unde se așază temele'
+lang: ro
+programme: ro-rel-rc-gimnaziu-viii
+grade: VIII
+concepts:
+- rel.viii-d1-1
+- rel.viii-d1-2
+- rel.viii-d3-1
+serves:
+- VIII.CS.1.1
+- VIII.CS.2.2
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: În programa de Religie (cultul romano-catolic de limba română, clasa a VIII-a), tema „Omul, creat bărbat și femeie” face parte din domeniul...
+  options:
+  - id: a
+    text: Viața omului în Cristos
+    feedback: 'Nu: în domeniul „Viața omului în Cristos” se află, de exemplu, „Preoția - celebrarea și roadele Sacramentului Preoției”; tema „Omul, creat bărbat și femeie” este în „Dumnezeu revelat omului ca iubire milostivă”.'
+    misconception: amestec-domenii
+  - id: b
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: c
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+    feedback: 'Nu: în domeniul „Răspunsul omului dat iubirii lui Dumnezeu” se află, de exemplu, „Predica de pe munte – Fericirile”; tema „Omul, creat bărbat și femeie” este în „Dumnezeu revelat omului ca iubire milostivă”.'
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - b
+  on_correct: „Omul, creat bărbat și femeie” este o temă din domeniul „Dumnezeu revelat omului ca iubire milostivă”, primul domeniu al programei clasei.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VIII.CS.1.1
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Adorarea lui Dumnezeu
+  - id: i2
+    text: Predica de pe munte – Fericirile
+  - id: i3
+    text: Istoria lui Tobia
+  - id: i4
+    text: Istoria lui Rut
+  categories:
+  - id: c1
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: c2
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  answer:
+    assign:
+      i1: c2
+      i2: c2
+      i3: c1
+      i4: c1
+  on_correct: '„Dumnezeu revelat omului ca iubire milostivă”: Istoria lui Rut; Istoria lui Tobia. „Răspunsul omului dat iubirii lui Dumnezeu”: Predica de pe munte – Fericirile; Adorarea lui Dumnezeu.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.2.2
+  prompt: 'Programa de Religie (cultul romano-catolic de limba română, clasa a VIII-a) are 4 domenii de conținut, în ordine: „Dumnezeu revelat omului ca iubire milostivă” (6 teme); „Răspunsul omului dat iubirii lui Dumnezeu” (5 teme); „Viața omului în Cristos” (2 teme); „Omul creștin în mijlocul Semenilor” (7 teme). Domeniul „Viața omului în Cristos” începe cu tema „Preoția - celebrarea și roadele Sacramentului Preoției” și se încheie cu tema „Căsătoria – celebrarea și roadele Sacramentului Căsătoriei”. Când planifici o lecție, încadrează mai întâi tema în domeniul ei.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.2.2
+  difficulty: 2
+  prompt: Care dintre aceste teme aparține domeniului „Viața omului în Cristos”?
+  options:
+  - id: a
+    text: Începuturile creștinismului în spațiul românesc
+    feedback: Tema „Începuturile creștinismului în spațiul românesc” este în domeniul „Omul creștin în mijlocul Semenilor”, nu în „Viața omului în Cristos”.
+    misconception: amestec-domenii
+  - id: b
+    text: Preoția - celebrarea și roadele Sacramentului Preoției
+  - id: c
+    text: Dumnezeu pregătește Noul Popor – Sfântul Ioan Botezătorul
+    feedback: Tema „Dumnezeu pregătește Noul Popor – Sfântul Ioan Botezătorul” este în domeniul „Dumnezeu revelat omului ca iubire milostivă”, nu în „Viața omului în Cristos”.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - b
+  on_correct: „Preoția - celebrarea și roadele Sacramentului Preoției” este o temă a domeniului „Viața omului în Cristos”, al treilea domeniu din programă.

@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-ix-concentratie-procentuala-001
+title: Concentrația procentuală a soluțiilor
+lang: ro
+programme: ro-chi-tc-ix
+grade: IX
+concepts:
+- chi.solutii
+serves:
+- IX.CS.3.5
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: masa-solvent
+  description: Elevul folosește masa solventului în loc de masa soluției.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.5
+  difficulty: 1
+  prompt: Dizolvi 20 g de sare în 180 g de apă. Care este masa soluției?
+  options:
+  - id: a
+    text: 180 g
+    feedback: Masa soluției include și substanța dizolvată.
+    misconception: masa-solvent
+  - id: b
+    text: 200 g
+  - id: c
+    text: 20 g
+    feedback: Aceasta este masa substanței dizolvate.
+  answer:
+    correct:
+    - b
+  on_correct: ms = md + masa solventului.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.5
+  difficulty: 1
+  prompt: Care este concentrația procentuală a soluției din exemplul anterior (**20 g** sare în **180 g** apă), în %?
+  answer:
+    value: 10
+  verify:
+    sympy: 20/200*100
+  hints:
+  - Raportează la masa soluției.
+  on_correct: $c = m_d/m_s\cdot 100 = 20/200\cdot 100 = 10\%$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.5
+  prompt: '**Concentrația procentuală de masă**: $c = \frac{m_d}{m_s}\cdot 100$, unde $m_s = m_d + m_{solvent}$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.5
+  difficulty: 2
+  prompt: Ce masă de substanță dizolvată, în grame, se află în **250 g** soluție de concentrație **8%**?
+  answer:
+    value: 20
+  verify:
+    sympy: 250*8/100
+  hints:
+  - Scoate $m_d$ din formula concentrației.
+  on_correct: $m_d = c\cdot m_s/100 = 8\cdot 250/100 = 20$ g.
+  review_card: true

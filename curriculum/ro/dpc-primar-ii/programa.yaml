@@ -1,0 +1,146 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dpc-primar-ii
+  country: RO
+  lang: ro
+  discipline: dpc
+  variant: primar
+  title: Dezvoltare personală, clasa a II-a
+  grades:
+  - II
+  hours_per_week:
+    II: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Dezvoltare personală, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013, București, 2013
+    url: https://www.edums.ro/invprimar/55_Dezvoltare%20personala_CP_II_OMEN.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext, layout and raw) from the PDF hosted on the edums.ro site, whose first line reads Anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013 and whose cover says 'Aprobată prin ordin al ministrului Nr. 3418/19.03.2013'; not compared with the Monitorul Oficial page itself. General competences (3) and specific competences (8 per class) are from the programme text, with spelling normalised to comma-below diacritics; the CP column of the competence table mixes in the example-activity bullets, so the CP wording was set by hand from the layout text. Hours per week as in the presentation note (CP: 2, I and II: 1). Domain and item titles are the project's condensation of the content table; concept-to-CS links are the project's design layer. The 2013 text may have been replaced by a later programme."
+competente_generale:
+- id: CG.1
+  text: Manifestarea interesului pentru autocunoaștere și a atitudinii pozitive față de sine și față de ceilalți
+- id: CG.2
+  text: Exprimarea adecvată a emoțiilor în interacțiunea cu copii și adulți cunoscuți
+- id: CG.3
+  text: Utilizarea abilităților și a atitudinilor specifice învățării în context școlar
+competente_specifice:
+- id: II.CS.1.1
+  cg: CG.1
+  text: Stabilirea unor asemănări și deosebiri între sine și ceilalți, după criterii simple
+- id: II.CS.1.3
+  cg: CG.1
+  text: Respectarea unor reguli de igienă personală
+- id: II.CS.2.1
+  cg: CG.2
+  text: Exprimarea emoțiilor de bază în situații variate
+- id: II.CS.2.2
+  cg: CG.2
+  text: Utilizarea unor elemente de ascultare activă
+- id: II.CS.2.3
+  cg: CG.2
+  text: Explorarea abilităților de relaționare cu ceilalți
+- id: II.CS.3.1
+  cg: CG.3
+  text: Realizarea unui program zilnic de activități, cu sprijinul adulților
+- id: II.CS.3.2
+  cg: CG.3
+  text: Prezentarea condițiilor (instrumente, persoane, contexte) care fac învățarea ușoară sau dificilă
+- id: II.CS.3.3
+  cg: CG.3
+  text: Prezentarea utilității unor meserii/profesii cunoscute
+domenii:
+- id: D1
+  area: Consiliere și orientare
+  title: Autocunoaștere și stil de viață sănătos
+  items:
+  - Asemănări și deosebiri dintre sine și ceilalți
+  - Norme de igienă în contexte variate
+- id: D2
+  area: Consiliere și orientare
+  title: Dezvoltare emoțională și socială
+  items:
+  - Emoții de bază exprimate în comportamente
+  - Ascultarea activă
+  - Respectul în relațiile cu ceilalți
+- id: D3
+  area: Consiliere și orientare
+  title: Organizarea învățării și pregătirea pentru viață
+  items:
+  - Cum folosim timpul? Program zilnic de lucru
+  - Condițiile învățării
+  - La ce folosesc meseriile?
+concepte:
+- id: dpc.ii-asemanari
+  domain: D1
+  title: Asemănări și deosebiri dintre sine și ceilalți
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.1
+- id: dpc.ii-igiena
+  domain: D1
+  title: Norme de igienă în contexte variate
+  serves:
+  - II.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - dpc.ii-asemanari
+- id: dpc.ii-emotii
+  domain: D2
+  title: Emoții de bază exprimate în comportamente
+  serves:
+  - II.CS.2.1
+  covers:
+  - D2.1
+- id: dpc.ii-ascultare
+  domain: D2
+  title: Ascultarea activă
+  serves:
+  - II.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - dpc.ii-emotii
+- id: dpc.ii-respect
+  domain: D2
+  title: Respectul în relațiile cu ceilalți
+  serves:
+  - II.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - dpc.ii-ascultare
+- id: dpc.ii-timp
+  domain: D3
+  title: Cum folosim timpul? Program zilnic de lucru
+  serves:
+  - II.CS.3.1
+  covers:
+  - D3.1
+- id: dpc.ii-conditii
+  domain: D3
+  title: Condițiile învățării
+  serves:
+  - II.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - dpc.ii-timp
+- id: dpc.ii-meserii
+  domain: D3
+  title: La ce folosesc meseriile?
+  serves:
+  - II.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - dpc.ii-conditii

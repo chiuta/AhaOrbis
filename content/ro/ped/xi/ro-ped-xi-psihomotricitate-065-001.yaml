@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-psihomotricitate-timpurie-065-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-psihomotricitate-065-001
+title: Ce este psihomotricitatea
+concepts:
+- ped.v3a065xi-d1-1
+misconceptions:
+- id: conf-psihomotricitate
+  description: Confuzie frecventă între noțiunile de bază ale disciplinei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce este psihomotricitatea?
+  options:
+  - id: a
+    text: Doar forța fizică a copilului la sport
+    feedback: 'Psihomotricitatea nu înseamnă doar forță fizică; leagă mișcarea de procesele psihice.'
+    misconception: conf-psihomotricitate
+  - id: b
+    text: Doar memoria de lungă durată a copilului
+    feedback: 'Memoria este un proces psihic; psihomotricitatea leagă procesele psihice de mișcare.'
+    misconception: conf-psihomotricitate
+  - id: c
+    text: Legătura dintre activitatea psihică și mișcare
+  answer:
+    correct:
+    - c
+  on_correct: 'Psihomotricitatea este legătura dintre activitatea psihică și mișcare.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Schemă corporală
+  - id: l2
+    text: Lateralitate
+  - id: l3
+    text: Orientare spațială
+  - id: l4
+    text: Echilibru
+  right:
+  - id: r1
+    text: imaginea pe care copilul o are despre propriul corp
+  - id: r2
+    text: preferința pentru partea dreaptă sau stângă a corpului
+  - id: r3
+    text: raportarea la poziția față de obiecte și persoane
+  - id: r4
+    text: menținerea poziției corpului
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: '**Psihomotricitatea** leagă mișcarea de procesele psihice. La vârste mici se dezvoltă schema corporală, lateralitatea, echilibrul și orientarea în spațiu, prin jocuri adaptate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Un copil învață diferența dintre dreapta și stânga. Ce componentă psihomotrică exersează?
+  options:
+  - id: a
+    text: Memoria auditivă
+    feedback: 'Memoria auditivă nu are legătură cu deosebirea dintre dreapta și stânga.'
+    misconception: conf-psihomotricitate
+  - id: b
+    text: Ritmul cardiac
+    feedback: 'Ritmul cardiac este o funcție a organismului, nu o componentă psihomotrică legată de dreapta și stânga.'
+    misconception: conf-psihomotricitate
+  - id: c
+    text: Lateralitatea
+  answer:
+    correct:
+    - c
+  on_correct: 'Diferența dintre dreapta și stânga ține de lateralitate.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

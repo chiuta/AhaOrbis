@@ -1,0 +1,369 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-electronica-automatizari-100-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Electronică și automatizări, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 100: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Electronică și automatizări (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_100_Electronic%C4%83_automatiz%C4%83ri_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 100 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (35 content items in 3 module domains, extracted automatically from the text layer, the assignment of headings to modules follows the order of the tables and may be imperfect). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision. Second-pass re-verification (2026-12-01): the content domains previously contained methodological-suggestion text (teaching strategies, evaluation tools, equipment list) instead of module content; they were rebuilt from the 'Conținuturile învățării' tables of the three modules (first-level headings and bullets, sub-items condensed in parentheses; the repeated SSM/PSI bullets are not listed). CG.2 now names URÎ 4 and URÎ 7 (both belong to module II). Counts after the 2026-12-01 re-verification: 3 domains, 35 content items, 35 concepts, 3 specific competences."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 3: Realizarea circuitelor electronice simple cu componente analogice discrete'
+- id: CG.2
+  text: 'URÎ 4: Realizarea circuitelor logice combinaționale cu circuite integrate digitale; URÎ 7: Realizarea echipamentelor electronice analogice și digitale'
+- id: CG.3
+  text: 'URÎ 8: Evaluarea stării de funcționare a circuitelor și echipamentelor electronice'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Electronică analogică (130 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Electronică digitală (78 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Măsurări electronice (52 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Electronică analogică'
+  items:
+  - Tehnologii de realizare a circuitelor electronice
+  - Tehnologia de realizare a circuitelor electronice cablate cu fire (wire wrapping)
+  - Tehnologia de realizare a circuitelor electronice în regim de prototip pe plăci de tip breadboard
+  - Tehnologia de realizare a circuitelor electronice pe plăci cablaj imprimat – PCB
+  - Tehnologii de evacuare a căldurii în circuitele electronice
+  - 'Materiale semiconductoare (definiție; proprietăți; tipuri: cu conductivitate intrinsecă și extrinsecă)'
+  - Joncțiunea pn (definiție; comportare la polarizare directă / inversă; comportare în regim dinamic; circuite echivalente)
+  - Diode (redresoare, detectoare, stabilizatoare, varicap)
+  - Tranzistoare (bipolare, cu efect de câmp - TECJ/ TECMOS)
+  - Dispozitive optoelectronice (fotorezistorul, fotodioda, fototranzistorul, dioda electroluminiscentă, optocuplorul)
+  - Circuite electronice simple realizate cu componente electronice analogice discrete
+  - Surse de alimentare (transformator, redresor monoalternanță și bialternanță, stabilizator parametric, filtru)
+  - Amplificatoare cu tranzistoare bipolare
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Electronică digitală'
+  items:
+  - Bazele algebrei logice
+  - Proprietățile algebrei logice
+  - Funcții logice
+  - Moduri de exprimare a funcțiilor logice (tabel de adevăr, forma canonică normal disjunctivă/ conjunctivă, forma elementară/ neelementară, diagrame Veitch-Karnaugh)
+  - Minimizarea funcțiilor logice (metoda algebrică sau diagramele Veitch-Karnaugh)
+  - 'Porți logice – generalități: tipuri de circuite integrate logice (TTL, MOS, CMOS); tipuri de capsule/ dispunere pini; parametri; domenii de utilizare; utilizarea cataloagelor de circuite integrate digitale'
+  - Tipuri de porți logice (ȘI, SAU, NU, ȘI-NU, SAU-NU, SAU-EXCLUSIV)
+  - Verificarea funcționalității porților logice și identificarea defectelor prin măsurarea parametrilor cu aparate de măsură și control și compararea rezultatelor cu tabelul de adevăr
+  - Implementarea funcțiilor logice cu porți logice (funcții de 3, 4 variabile date în forma canonică și elementară)
+  - 'Circuite logice combinaționale: tipuri (decodificatoare, codificatoare, demultiplexoare, multiplexoare)'
+  - Tipuri de defecte – identificare cu ajutorul aparatelor de măsură și control și a tabelei de adevăr și remedierea lor
+  - 'Circuite basculante: tipuri (astabile, monostabile, bistabile: RS, RS - Master Slave, JK, JK – Master Slave, T, D)'
+  - Realizarea circuitelor basculante; verificarea funcționalității circuitelor cu ajutorul sondelor logice
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Măsurări electronice'
+  items:
+  - 'Aparate de măsură digitale: schema bloc generală, principiul de funcționare, tipuri (ampermetrul, voltmetrul, impedanțmetrul, capacimetrul, inductanțmetrul, frecvențmetrul, multimetrul)'
+  - Verificarea stării de funcționare a aparatelor de măsură digitale
+  - Măsurarea mărimilor electrice și a parametrilor circuitelor cu ajutorul aparatelor de măsură digitale (tensiunea electrică, intensitatea curentului electric, rezistența electrică și capacitatea electrică)
+  - 'Generatoare de semnal: definiție, tipuri (sinusoidale și dreptunghiulare), schema bloc generală, principiul de funcționare, panoul frontal, funcții'
+  - Utilizarea generatoarelor de semnal în evaluarea stării de funcționare a echipamentelor
+  - 'Osciloscopul: tipuri (analogice, digitale), schema bloc generală, principiul de funcționare, panoul frontal, sonde de măsură, funcții'
+  - Vizualizarea semnalelor electrice și a parametrilor circuitelor cu ajutorul osciloscopului în vederea evaluării stării de funcționare a echipamentelor
+  - Măsurarea mărimilor electrice și a parametrilor circuitelor cu ajutorul osciloscopului (amplitudine, defazaj, frecvență)
+  - Interpretarea rezultatelor măsurătorilor
+concepte:
+- id: prf.100x-d1-1
+  domain: D1
+  title: Tehnologii de realizare a circuitelor electronice
+  serves: &id001
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.100x-d1-2
+  domain: D1
+  title: Tehnologia de realizare a circuitelor electronice cablate cu fire (wire wrapping)
+  serves: *id001
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.100x-d1-1
+- id: prf.100x-d1-3
+  domain: D1
+  title: Tehnologia de realizare a circuitelor electronice în regim de prototip pe plăci de tip breadboard
+  serves: *id001
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.100x-d1-2
+- id: prf.100x-d1-4
+  domain: D1
+  title: Tehnologia de realizare a circuitelor electronice pe plăci cablaj imprimat – PCB
+  serves: *id001
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.100x-d1-3
+- id: prf.100x-d1-5
+  domain: D1
+  title: Tehnologii de evacuare a căldurii în circuitele electronice
+  serves: *id001
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.100x-d1-4
+- id: prf.100x-d1-6
+  domain: D1
+  title: 'Materiale semiconductoare (definiție; proprietăți; tipuri: cu conductivitate intrinsecă și extrinsecă)'
+  serves: *id001
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.100x-d1-5
+- id: prf.100x-d1-7
+  domain: D1
+  title: Joncțiunea pn (definiție; comportare la polarizare directă / inversă; comportare în regim dinamic; circuite echivalente)
+  serves: *id001
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.100x-d1-6
+- id: prf.100x-d1-8
+  domain: D1
+  title: 'Diode (redresoare, detectoare, stabilizatoare, varicap)'
+  serves: *id001
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.100x-d1-7
+- id: prf.100x-d1-9
+  domain: D1
+  title: Tranzistoare (bipolare, cu efect de câmp - TECJ/ TECMOS)
+  serves: *id001
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.100x-d1-8
+- id: prf.100x-d1-10
+  domain: D1
+  title: Dispozitive optoelectronice (fotorezistorul, fotodioda, fototranzistorul, dioda electroluminiscentă, optocuplorul)
+  serves: *id001
+  covers:
+  - D1.10
+  prerequisites:
+  - prf.100x-d1-9
+- id: prf.100x-d1-11
+  domain: D1
+  title: Circuite electronice simple realizate cu componente electronice analogice discrete
+  serves: *id001
+  covers:
+  - D1.11
+  prerequisites:
+  - prf.100x-d1-10
+- id: prf.100x-d1-12
+  domain: D1
+  title: Surse de alimentare (transformator, redresor monoalternanță și bialternanță, stabilizator parametric, filtru)
+  serves: *id001
+  covers:
+  - D1.12
+  prerequisites:
+  - prf.100x-d1-11
+- id: prf.100x-d1-13
+  domain: D1
+  title: Amplificatoare cu tranzistoare bipolare
+  serves: *id001
+  covers:
+  - D1.13
+  prerequisites:
+  - prf.100x-d1-12
+- id: prf.100x-d2-1
+  domain: D2
+  title: Bazele algebrei logice
+  serves: &id002
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.100x-d2-2
+  domain: D2
+  title: Proprietățile algebrei logice
+  serves: *id002
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.100x-d2-1
+- id: prf.100x-d2-3
+  domain: D2
+  title: Funcții logice
+  serves: *id002
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.100x-d2-2
+- id: prf.100x-d2-4
+  domain: D2
+  title: Moduri de exprimare a funcțiilor logice (tabel de adevăr, forma canonică normal disjunctivă/ conjunctivă, forma elementară/ neelementară, diagrame Veitch-Karnaugh)
+  serves: *id002
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.100x-d2-3
+- id: prf.100x-d2-5
+  domain: D2
+  title: Minimizarea funcțiilor logice (metoda algebrică sau diagramele Veitch-Karnaugh)
+  serves: *id002
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.100x-d2-4
+- id: prf.100x-d2-6
+  domain: D2
+  title: 'Porți logice – generalități: tipuri de circuite integrate logice (TTL, MOS, CMOS); tipuri de capsule/ dispunere pini; parametri; domenii de utilizare; utilizarea cataloagelor de circuite integrate digitale'
+  serves: *id002
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.100x-d2-5
+- id: prf.100x-d2-7
+  domain: D2
+  title: 'Tipuri de porți logice (ȘI, SAU, NU, ȘI-NU, SAU-NU, SAU-EXCLUSIV)'
+  serves: *id002
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.100x-d2-6
+- id: prf.100x-d2-8
+  domain: D2
+  title: Verificarea funcționalității porților logice și identificarea defectelor prin măsurarea parametrilor cu aparate de măsură și control și compararea rezultatelor cu tabelul de adevăr
+  serves: *id002
+  covers:
+  - D2.8
+  prerequisites:
+  - prf.100x-d2-7
+- id: prf.100x-d2-9
+  domain: D2
+  title: Implementarea funcțiilor logice cu porți logice (funcții de 3, 4 variabile date în forma canonică și elementară)
+  serves: *id002
+  covers:
+  - D2.9
+  prerequisites:
+  - prf.100x-d2-8
+- id: prf.100x-d2-10
+  domain: D2
+  title: 'Circuite logice combinaționale: tipuri (decodificatoare, codificatoare, demultiplexoare, multiplexoare)'
+  serves: *id002
+  covers:
+  - D2.10
+  prerequisites:
+  - prf.100x-d2-9
+- id: prf.100x-d2-11
+  domain: D2
+  title: Tipuri de defecte – identificare cu ajutorul aparatelor de măsură și control și a tabelei de adevăr și remedierea lor
+  serves: *id002
+  covers:
+  - D2.11
+  prerequisites:
+  - prf.100x-d2-10
+- id: prf.100x-d2-12
+  domain: D2
+  title: 'Circuite basculante: tipuri (astabile, monostabile, bistabile: RS, RS - Master Slave, JK, JK – Master Slave, T, D)'
+  serves: *id002
+  covers:
+  - D2.12
+  prerequisites:
+  - prf.100x-d2-11
+- id: prf.100x-d2-13
+  domain: D2
+  title: Realizarea circuitelor basculante; verificarea funcționalității circuitelor cu ajutorul sondelor logice
+  serves: *id002
+  covers:
+  - D2.13
+  prerequisites:
+  - prf.100x-d2-12
+- id: prf.100x-d3-1
+  domain: D3
+  title: 'Aparate de măsură digitale: schema bloc generală, principiul de funcționare, tipuri (ampermetrul, voltmetrul, impedanțmetrul, capacimetrul, inductanțmetrul, frecvențmetrul, multimetrul)'
+  serves: &id003
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.100x-d3-2
+  domain: D3
+  title: Verificarea stării de funcționare a aparatelor de măsură digitale
+  serves: *id003
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.100x-d3-1
+- id: prf.100x-d3-3
+  domain: D3
+  title: Măsurarea mărimilor electrice și a parametrilor circuitelor cu ajutorul aparatelor de măsură digitale (tensiunea electrică, intensitatea curentului electric, rezistența electrică și capacitatea electrică)
+  serves: *id003
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.100x-d3-2
+- id: prf.100x-d3-4
+  domain: D3
+  title: 'Generatoare de semnal: definiție, tipuri (sinusoidale și dreptunghiulare), schema bloc generală, principiul de funcționare, panoul frontal, funcții'
+  serves: *id003
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.100x-d3-3
+- id: prf.100x-d3-5
+  domain: D3
+  title: Utilizarea generatoarelor de semnal în evaluarea stării de funcționare a echipamentelor
+  serves: *id003
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.100x-d3-4
+- id: prf.100x-d3-6
+  domain: D3
+  title: 'Osciloscopul: tipuri (analogice, digitale), schema bloc generală, principiul de funcționare, panoul frontal, sonde de măsură, funcții'
+  serves: *id003
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.100x-d3-5
+- id: prf.100x-d3-7
+  domain: D3
+  title: Vizualizarea semnalelor electrice și a parametrilor circuitelor cu ajutorul osciloscopului în vederea evaluării stării de funcționare a echipamentelor
+  serves: *id003
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.100x-d3-6
+- id: prf.100x-d3-8
+  domain: D3
+  title: Măsurarea mărimilor electrice și a parametrilor circuitelor cu ajutorul osciloscopului (amplitudine, defazaj, frecvență)
+  serves: *id003
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.100x-d3-7
+- id: prf.100x-d3-9
+  domain: D3
+  title: Interpretarea rezultatelor măsurătorilor
+  serves: *id003
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.100x-d3-8

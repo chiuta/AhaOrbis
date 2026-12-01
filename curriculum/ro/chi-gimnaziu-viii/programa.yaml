@@ -1,0 +1,218 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (approved annex), read in full as text from a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-chi-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: chi
+  variant: gimnaziu
+  title: Chimie, clasa a VIII-a, gimnaziu
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: 'Programa școlară pentru Chimie, clasele a VII-a – a VIII-a (anexă la OMEN 3393/28.02.2017; antetul copiei de pe lego.rdsor.ro: „Anexa nr. 2 la ordinul … nr. 3393 / 28.02.2017”)'
+    url: http://www.lego.rdsor.ro/Programe_Gimnaziu/26-Chimie.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of the 2017 gimnaziu programme for Chimie hosted on lego.rdsor.ro (a third-party copy; the PDF header reads 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393 / 28.02.2017', the document itself carries no Monitorul Oficial reference). Read: the 4 general competences, all 11 specific competences of class VIII (wording as in the text, extraction spacing and cedilla letters normalised), hours per week (VIII: 2, from the presentation note) and the content table (3 domains, 12 content headings; bullet points kept inside the heading in brackets, items condensed by the project and cut at about 170 characters). Not extracted: the learning-activity examples, the list of practical work and the methodological suggestions. Not compared with the Monitorul Oficial; not checked whether a later order replaced this programme. 'x.CS.n.m' codes and concept-to-CS links are the project's own layer. Content items were transcribed by hand from the content table (the two-column layout does not extract automatically). The lesson(s) are AI drafts and need a teacher's review."
+competente_generale:
+- id: CG.1
+  text: Explorarea unor fenomene și proprietăți ale substanțelor întâlnite în activitatea cotidiană
+- id: CG.2
+  text: Interpretarea unor date și informații obținute în cadrul unui demers investigativ
+- id: CG.3
+  text: Rezolvarea de probleme în situații concrete, utilizând algoritmi și instrumente specifice chimiei
+- id: CG.4
+  text: Evaluarea consecințelor proceselor și acțiunii substanțelor chimice asupra propriei persoane și asupra mediului înconjurător Chimie – clasele a VII-a – a VIII-a 3
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Investigarea unor reacții chimice în contexte cunoscute
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Interpretarea caracteristicilor specifice diferitelor fenomene/procese în contexte diverse
+- id: VIII.CS.1.3
+  cg: CG.1
+  text: Utilizarea simbolurilor și a terminologiei specifice chimiei pentru reprezentarea elementelor, substanțelor simple/compuse și a ecuațiilor reacțiilor chimice
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Formularea unor ipoteze cu privire la caracteristicile substanțelor și a relațiilor dintre acestea
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Elaborarea unui plan pentru testarea ipotezelor formulate
+- id: VIII.CS.2.3
+  cg: CG.2
+  text: Aplicarea planului propus pentru efectuarea unei investigații
+- id: VIII.CS.2.4
+  cg: CG.2
+  text: Formularea de concluzii pe baza rezultatelor investigației proprii
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Aplicarea unor relații pentru efectuarea calculelor pe baza ecuațiilor reacțiilor chimice
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Rezolvarea de probleme cu caracter practic, teoretic și aplicativ
+- id: VIII.CS.4.1
+  cg: CG.4
+  text: Identificarea avantajelor utilizării unor substanțe/procese chimice studiate sau/și a factorilor de risc asociați utilizării unora dintre acestea
+- id: VIII.CS.4.2
+  cg: CG.4
+  text: Evaluarea impactului substanțelor chimice asupra organismului și asupra mediului înconjurător
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Transformări chimice ale substanțelor
+  items:
+  - 'Reacții chimice. Ecuații chimice: ecuația reacției chimice, legea conservării masei substanțelor și a numărului de atomi, stabilirea coeficienților'
+  - 'Reacția de combinare: arderea metalelor și nemetalelor, metale cu clorul, nemetale (Cl2, O2, S, N2) cu hidrogenul, oxizi bazici și oxizi acizi (CO2, SO2, SO3) cu apa'
+  - 'Reacția de descompunere: carbonați, hidroxizi, clorat de potasiu; apa oxigenată în prezența și absența dioxidului de mangan (catalizator)'
+  - 'Reacția de substituție: seria activității metalelor, metale cu apa, acizi, săruri; aluminotermia – metodă de obținere a unor metale'
+  - 'Reacția de schimb: neutralizarea (acid + bază, oxid acid + bază, oxid bazic + acid); reacții cu formare de precipitat, importanța pentru identificarea unor ioni'
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Calcule stoechiometrice pe baza ecuațiilor reacțiilor chimice
+  items:
+  - Calcule stoechiometrice pe baza ecuațiilor reacțiilor chimice (folosind puritatea, excesul unui reactant, randamentul și concentrația procentuală de masă)
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Importanța chimiei în viața noastră
+  items:
+  - Combustibili (hidrogen, cărbuni de pământ, petrol și gaze naturale); arderea – proces exoterm (a hidrogenului, carbonului, metanului, glucozei)
+  - Impactul produșilor de ardere asupra mediului și asupra organismului uman
+  - Materiale de construcții; descompunerea carbonatului de calciu – proces endoterm
+  - 'Aplicații ale reacțiilor de neutralizare: medicamente antiacide, ameliorarea solurilor'
+  - Importanța ionilor metalici în organismele vii; acțiunea toxică a unor ioni metalici
+  - Îngrășăminte chimice. Reciclarea deșeurilor
+concepte:
+- id: chi.viii-d1-1
+  domain: D1
+  title: 'Reacții chimice. Ecuații chimice: ecuația reacției chimice, legea conservării masei substanțelor și a numărului de atomi, stabilirea coeficienților'
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.3
+  - VIII.CS.4.2
+  covers:
+  - D1.1
+- id: chi.viii-d1-2
+  domain: D1
+  title: 'Reacția de combinare: arderea metalelor și nemetalelor, metale cu clorul, nemetale (Cl2, O2, S, N2) cu hidrogenul, oxizi bazici și oxizi acizi (CO2, SO2, SO3) cu apa'
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.2.4
+  covers:
+  - D1.2
+  prerequisites:
+  - chi.viii-d1-1
+- id: chi.viii-d1-3
+  domain: D1
+  title: 'Reacția de descompunere: carbonați, hidroxizi, clorat de potasiu; apa oxigenată în prezența și absența dioxidului de mangan (catalizator)'
+  serves:
+  - VIII.CS.1.3
+  - VIII.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - chi.viii-d1-2
+- id: chi.viii-d1-4
+  domain: D1
+  title: 'Reacția de substituție: seria activității metalelor, metale cu apa, acizi, săruri; aluminotermia – metodă de obținere a unor metale'
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - chi.viii-d1-3
+- id: chi.viii-d1-5
+  domain: D1
+  title: 'Reacția de schimb: neutralizarea (acid + bază, oxid acid + bază, oxid bazic + acid); reacții cu formare de precipitat, importanța pentru identificarea unor ioni'
+  serves:
+  - VIII.CS.2.2
+  - VIII.CS.4.1
+  covers:
+  - D1.5
+  prerequisites:
+  - chi.viii-d1-4
+- id: chi.viii-d2-1
+  domain: D2
+  title: Calcule stoechiometrice pe baza ecuațiilor reacțiilor chimice (folosind puritatea, excesul unui reactant, randamentul și concentrația procentuală de masă)
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  - VIII.CS.1.3
+  - VIII.CS.2.1
+  - VIII.CS.2.2
+  - VIII.CS.2.3
+  - VIII.CS.2.4
+  - VIII.CS.3.1
+  - VIII.CS.3.2
+  - VIII.CS.4.1
+  - VIII.CS.4.2
+  covers:
+  - D2.1
+- id: chi.viii-d3-1
+  domain: D3
+  title: Combustibili (hidrogen, cărbuni de pământ, petrol și gaze naturale); arderea – proces exoterm (a hidrogenului, carbonului, metanului, glucozei)
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.4
+  covers:
+  - D3.1
+- id: chi.viii-d3-2
+  domain: D3
+  title: Impactul produșilor de ardere asupra mediului și asupra organismului uman
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - chi.viii-d3-1
+- id: chi.viii-d3-3
+  domain: D3
+  title: Materiale de construcții; descompunerea carbonatului de calciu – proces endoterm
+  serves:
+  - VIII.CS.1.3
+  - VIII.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - chi.viii-d3-2
+- id: chi.viii-d3-4
+  domain: D3
+  title: 'Aplicații ale reacțiilor de neutralizare: medicamente antiacide, ameliorarea solurilor'
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.4.1
+  covers:
+  - D3.4
+  prerequisites:
+  - chi.viii-d3-3
+- id: chi.viii-d3-5
+  domain: D3
+  title: Importanța ionilor metalici în organismele vii; acțiunea toxică a unor ioni metalici
+  serves:
+  - VIII.CS.2.2
+  - VIII.CS.4.2
+  covers:
+  - D3.5
+  prerequisites:
+  - chi.viii-d3-4
+- id: chi.viii-d3-6
+  domain: D3
+  title: Îngrășăminte chimice. Reciclarea deșeurilor
+  serves:
+  - VIII.CS.2.3
+  covers:
+  - D3.6
+  prerequisites:
+  - chi.viii-d3-5

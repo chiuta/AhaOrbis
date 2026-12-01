@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-educatie-aer-liber-034-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-siguranta-outdoor-034-001
+title: Siguranța în activitățile în aer liber
+concepts:
+- ped.v2a034xi-d2-4
+misconceptions:
+- id: siguranta
+  description: Elevul nu leagă siguranța activității de identificarea pericolelor, de evaluarea prealabilă a riscurilor și de responsabilitatea adultului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.2
+  difficulty: 1
+  prompt: Care este primul pas în pregătirea unei activități în aer liber?
+  options:
+  - id: a
+    text: Începerea activității fără pregătire
+    feedback: Fără identificarea pericolelor, măsurile de siguranță nu pot fi alese potrivit.
+    misconception: siguranta
+  - id: b
+    text: Identificarea pericolelor posibile
+  - id: c
+    text: Evaluarea participanților la final
+    feedback: Evaluarea finală nu pregătește siguranța activității.
+    misconception: siguranta
+  answer:
+    correct:
+    - b
+  on_correct: Gestionarea riscurilor începe cu identificarea pericolelor.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: Ordonează pașii planificării în siguranță.
+  items:
+  - id: e1
+    text: Identific pericolele posibile
+  - id: e2
+    text: Evaluez riscurile
+  - id: e3
+    text: Stabilesc măsuri de prevenire
+  - id: e4
+    text: Informez participanții despre reguli
+  - id: e5
+    text: Supraveghez activitatea
+  - id: e6
+    text: Analizez activitatea după desfășurare
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+    - e6
+  on_correct: Planificarea sigură urmează un traseu logic, repetat la fiecare activitate.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  prompt: 'Siguranța unei activități **outdoor** se construiește prin pași: identificarea **pericolelor**, **evaluarea riscurilor**, stabilirea măsurilor de prevenire, **informarea participanților**, **supravegherea** și analiza după activitate. Cadrul didactic rămâne responsabil.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: Înainte de o drumeție cu elevii, profesorul verifică traseul, vremea și echipamentul. Ce face prin aceasta?
+  options:
+  - id: a
+    text: Încarcă inutil activitatea cu formalități
+    feedback: Verificările reduc riscurile și protejează participanții.
+    misconception: siguranta
+  - id: b
+    text: Evaluează riscurile și stabilește măsuri de prevenire
+  - id: c
+    text: Lasă siguranța exclusiv în sarcina elevilor
+    feedback: Responsabilitatea principală îi revine adultului care conduce activitatea.
+    misconception: siguranta
+  answer:
+    correct:
+    - b
+  on_correct: Verificarea traseului, vremii și echipamentului face parte din evaluarea riscurilor.
+  review_card: true
+serves:
+- XI.CS.2.2

@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-materiale-constructii-102-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-102-clincher-calcar-001
+title: Calcarul, arderea și clincherul de ciment
+concepts:
+- prf.102x-d3-1
+misconceptions:
+- id: calcar-ciment
+  description: Elevul nu cunoaște materiile prime ale clincherului și le confundă cu componentele mortarului (nisip, apă) sau cu alți lianți.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Din ce amestec se obține clincherul folosit la fabricarea cimentului Portland?
+  options:
+  - id: a
+    text: Nisip și apă, uscate la soare
+    feedback: Acesta este un amestec pentru mortar, nu pentru clincher.
+    misconception: calcar-ciment
+  - id: b
+    text: Ipsos și var stins, amestecate la rece
+    feedback: Ipsosul se adaugă ulterior, la măcinare, în cantitate mică, pentru reglarea prizei.
+    misconception: calcar-ciment
+  - id: c
+    text: Calcar și argilă, arse la temperatură ridicată
+  answer:
+    correct:
+    - c
+  on_correct: Clincherul se obține prin arderea calcarului cu argilă.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Care este masa molară a carbonatului de calciu $CaCO_3$, în **g/mol**? ($A_{Ca}=40$, $A_C=12$, $A_O=16$)
+  answer:
+    value: 100
+  verify:
+    sympy: 40+12+3*16
+  hints:
+  - Adună masele atomice ale atomilor din formulă.
+  on_correct: $40 + 12 + 3\cdot 16 = 100$ g/mol.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: 'Prin **ardere**, calcarul ($CaCO_3$) se descompune în oxid de calciu (var nestins) și dioxid de carbon: $CaCO_3 \to CaO + CO_2$. Cuptoarele și produsele fierbinți se folosesc numai sub supraveghere.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Ce se degajă la arderea calcarului?
+  options:
+  - id: a
+    text: Oxigen
+    feedback: Oxigenul nu rezultă din descompunerea carbonatului de calciu.
+  - id: b
+    text: Dioxid de carbon
+  - id: c
+    text: Hidrogen
+    feedback: În formulă nu există hidrogen.
+  answer:
+    correct:
+    - b
+  on_correct: La ardere se degajă $CO_2$.
+  review_card: true
+serves:
+- X.CS.2.1

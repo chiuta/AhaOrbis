@@ -1,0 +1,285 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie adventist de ziua a șaptea, clasa a II-a; OMEN 3418/2013, copy from rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-adv-primar-ii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul adventist de ziua a șaptea, clasa a II-a
+  grades:
+  - II
+  hours_per_week:
+    II: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul adventist de ziua a șaptea, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013 (copie publicată pe rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%203418_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file 'OMEN 3418_RELIGII.pdf' published on rocnee.eu (Programe școlare – Învățământ primar), received from the user. The file holds the text of order 3418/19.03.2013 and, as annex 2, the programmes for all cults; the title page of the cult's programme says 'Aprobată prin ordin al ministrului Nr. 3418/19.03.2013', hence status official; the copy was NOT compared with the Monitorul Oficial. 1 hour per week (stated in the presentation note). Read for clasa a II-a: the three general competences, the seven specific competences of this class (own column of the three-column table), and the topic titles of the content table, transcribed by hand from the raw text (bold topic headings and main bullets; text in parentheses and sub-points cut; domain assignment of a row follows the table layout). Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în contexte de viață uzuale
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: II.CS.1.1
+  cg: CG.1
+  text: Explicarea unor aspecte specifice propriei credințe religioase
+- id: II.CS.1.2
+  cg: CG.1
+  text: Evidențierea caracteristicilor comportamentale ale unor modele de credință
+- id: II.CS.1.3
+  cg: CG.1
+  text: Aplicarea în mod autonom a unor reguli de comportament moral-creștin în diferite contexte de viață reale sau imaginare
+- id: II.CS.2.1
+  cg: CG.2
+  text: Asumarea în mod explicit a unor responsabilități în cadrul grupurilor din care face parte
+- id: II.CS.2.2
+  cg: CG.2
+  text: Descrierea unor elemente de diversitate în cadrul diferitelor grupuri
+- id: II.CS.3.1
+  cg: CG.3
+  text: Explicarea importanței unor evenimente religioase din viața comunității și a societății
+- id: II.CS.3.2
+  cg: CG.3
+  text: Explicarea rolului diferitelor sărbători și evenimente cu conținuturi și semnificații religioase, cu incidență asupra vieții familiei și comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu – Părintele nostru Creator și Eliberator
+  items:
+  - Dumnezeu – Eliberator și Salvator
+  - Biblia – un „Mărgăritar” care ilustrează marile virtuți
+  - Moise – un slujitor credincios al eliberării
+  - Eliberarea din robia egipteană
+  - Călătoria poporului lui Dumnezeu prin pustie
+- id: D2
+  area: om-societate
+  title: Personajele biblice – experiențe minunate alături de Dumnezeu
+  items:
+  - Principii de viață personală, familială și socială
+  - Principii de guvernare divină
+  - Principii pentru viața personală și de familie
+  - Închinare falsă și închinare adevărată
+- id: D3
+  area: om-societate
+  title: Prezența lui Dumnezeu în mijlocul poporului Său
+  items:
+  - Un Dumnezeu prezent și implicat în viața familiei și societății
+  - Dumnezeu în mijlocul poporului Său – Templul din pustie
+  - Închinarea la Templu – lecția iubirii și a iertării
+  - Evenimente din pustie – încercări și ridicare
+  - Istoria poporului lui Israel – Biserica în pustie
+  - Împlinirea unei făgăduințe
+  - Biruitori prin credință
+- id: D4
+  area: om-societate
+  title: Relația cu semenii – Domnul Iisus Hristos, Modelul suprem
+  items:
+  - Domnul Iisus Hristos – ajutorul și Învățătorul nostru
+  - Învățături prin pilde și povestiri
+  - Iubire și iertare
+  - Rugăciune și închinare
+  - Daruri și responsabilitate
+  - Isus – exemplul nostru
+concepte:
+- id: rel.z10advii-d1-1
+  domain: D1
+  title: Dumnezeu – Eliberator și Salvator
+  serves:
+  - II.CS.1.3
+  covers:
+  - D1.1
+- id: rel.z10advii-d1-2
+  domain: D1
+  title: Biblia – un „Mărgăritar” care ilustrează marile virtuți
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10advii-d1-1
+- id: rel.z10advii-d1-3
+  domain: D1
+  title: Moise – un slujitor credincios al eliberării
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10advii-d1-2
+- id: rel.z10advii-d1-4
+  domain: D1
+  title: Eliberarea din robia egipteană
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10advii-d1-3
+- id: rel.z10advii-d1-5
+  domain: D1
+  title: Călătoria poporului lui Dumnezeu prin pustie
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10advii-d1-4
+- id: rel.z10advii-d2-1
+  domain: D2
+  title: Principii de viață personală, familială și socială
+  serves:
+  - II.CS.2.2
+  covers:
+  - D2.1
+- id: rel.z10advii-d2-2
+  domain: D2
+  title: Principii de guvernare divină
+  serves:
+  - II.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10advii-d2-1
+- id: rel.z10advii-d2-3
+  domain: D2
+  title: Principii pentru viața personală și de familie
+  serves:
+  - II.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10advii-d2-2
+- id: rel.z10advii-d2-4
+  domain: D2
+  title: Închinare falsă și închinare adevărată
+  serves:
+  - II.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10advii-d2-3
+- id: rel.z10advii-d3-1
+  domain: D3
+  title: Un Dumnezeu prezent și implicat în viața familiei și societății
+  serves:
+  - II.CS.3.1
+  covers:
+  - D3.1
+- id: rel.z10advii-d3-2
+  domain: D3
+  title: Dumnezeu în mijlocul poporului Său – Templul din pustie
+  serves:
+  - II.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10advii-d3-1
+- id: rel.z10advii-d3-3
+  domain: D3
+  title: Închinarea la Templu – lecția iubirii și a iertării
+  serves:
+  - II.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10advii-d3-2
+- id: rel.z10advii-d3-4
+  domain: D3
+  title: Evenimente din pustie – încercări și ridicare
+  serves:
+  - II.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10advii-d3-3
+- id: rel.z10advii-d3-5
+  domain: D3
+  title: Istoria poporului lui Israel – Biserica în pustie
+  serves:
+  - II.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10advii-d3-4
+- id: rel.z10advii-d3-6
+  domain: D3
+  title: Împlinirea unei făgăduințe
+  serves:
+  - II.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z10advii-d3-5
+- id: rel.z10advii-d3-7
+  domain: D3
+  title: Biruitori prin credință
+  serves:
+  - II.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.z10advii-d3-6
+- id: rel.z10advii-d4-1
+  domain: D4
+  title: Domnul Iisus Hristos – ajutorul și Învățătorul nostru
+  serves:
+  - II.CS.1.2
+  covers:
+  - D4.1
+- id: rel.z10advii-d4-2
+  domain: D4
+  title: Învățături prin pilde și povestiri
+  serves:
+  - II.CS.1.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10advii-d4-1
+- id: rel.z10advii-d4-3
+  domain: D4
+  title: Iubire și iertare
+  serves:
+  - II.CS.1.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10advii-d4-2
+- id: rel.z10advii-d4-4
+  domain: D4
+  title: Rugăciune și închinare
+  serves:
+  - II.CS.1.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10advii-d4-3
+- id: rel.z10advii-d4-5
+  domain: D4
+  title: Daruri și responsabilitate
+  serves:
+  - II.CS.2.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z10advii-d4-4
+- id: rel.z10advii-d4-6
+  domain: D4
+  title: Isus – exemplul nostru
+  serves:
+  - II.CS.1.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.z10advii-d4-5

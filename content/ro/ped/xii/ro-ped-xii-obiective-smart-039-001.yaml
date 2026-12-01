@@ -1,0 +1,118 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-educatie-nonformala-039-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-obiective-smart-039-001
+title: Obiective SMART pentru activități nonformale
+concepts:
+- ped.v2a039xii-d3-3
+misconceptions:
+- id: smart
+  description: Elevul crede că orice obiectiv bine intenționat este SMART.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.3.1
+  difficulty: 1
+  prompt: Care obiectiv respectă criteriile SMART?
+  options:
+  - id: a
+    text: Elevii vor ști mai multe lucruri despre reciclare
+    feedback: Obiectivul este vag și nu are termen.
+    misconception: smart
+  - id: b
+    text: Vom face o activitate frumoasă și utilă pentru toți
+    feedback: Nu este specific și nu poate fi măsurat.
+    misconception: smart
+  - id: c
+    text: Până vineri, 15 elevi vor realiza fiecare un afiș despre reciclare
+  answer:
+    correct:
+    - c
+  on_correct: Obiectivul precizează ținta, numărul, produsul și termenul.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Potrivește litera SMART cu sensul ei.
+  left:
+  - id: l1
+    text: S
+  - id: l2
+    text: M
+  - id: l3
+    text: A
+  - id: l4
+    text: R
+  - id: l5
+    text: T
+  right:
+  - id: r1
+    text: specific
+  - id: r2
+    text: măsurabil
+  - id: r3
+    text: abordabil (realizabil)
+  - id: r4
+    text: relevant
+  - id: r5
+    text: încadrat în timp
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+    - left: l5
+      right: r5
+  on_correct: Criteriile SMART ajută la formularea obiectivelor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.1
+  prompt: Un obiectiv **SMART** este **specific**, **măsurabil**, **abordabil**, **relevant** și **încadrat în timp**. Folosit la proiectarea unei activități nonformale, el face posibilă evaluarea la final.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Ce îi lipsește obiectivului „Participanții vor lucra mai bine în echipă”?
+  options:
+  - id: a
+    text: Specificitatea, măsurabilitatea și termenul
+  - id: b
+    text: Nimic, este perfect formulat și clar
+    feedback: Nu precizează cum se măsoară sau până când.
+    misconception: smart
+  - id: c
+    text: Doar semnul de punctuație la final
+    feedback: Problema nu este de punctuație.
+    misconception: smart
+  answer:
+    correct:
+    - a
+  on_correct: Formularea este vagă și nu poate fi evaluată.
+  review_card: true
+serves:
+- XII.CS.3.1

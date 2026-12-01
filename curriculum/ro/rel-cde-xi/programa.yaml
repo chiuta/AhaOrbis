@@ -1,0 +1,274 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-cde-xi
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul creștin după Evanghelie, clasele IX–XII, trunchi comun (TC) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Creștin după Evanghelie, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 8
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 9 CS of class XI were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 8); weekly hours (TC 1 h) from the presentation note. The 20 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Descrierea componentelor identității religioase, la nivel individual și al comunității, în diferite contexte din viață (11)
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Identificarea unor elemente de natură religioasă în creațiile culturale
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Compararea unor elemente interdisciplinare care contribuie la exprimarea identității religioase
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Aplicarea principiilor eticii din religiile lumii în abordarea unor probleme actuale și universale (11)
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Identificarea valorilor universale din religiile lumii și a modalităților specifice de exprimare a acestora
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Argumentarea învățăturilor desprinse din viețile personajelor biblice și a altor persoane marcante din istoria creștinismului, ca modele și repere demne de urmat (11)
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Evidențierea necesității virtuților în relațiile interpersonale și comunitare ale tinerilor
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Dezvoltarea contextelor de coeziune socială prin perspectiva promovării unor modele creștine (11)
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Evaluarea modurilor în care provocările actuale influențează viața religioasă a persoanei și a comunității
+domenii:
+- id: D1
+  area: Religie
+  title: I. Isus Hristos, modelul desăvârșit de trăire
+  items:
+  - Dumnezeirea lui Isus Hristos
+  - Isus Hristos – lucrarea de mântuire
+  - Formarea Bisericii și premisele dezvoltării
+  - Rolul ucenicilor în Biserică și în societate ca urmași ai lui Hristos
+  - Creștinismul după modelul lăsat de Isus Hristos
+- id: D2
+  area: Religie
+  title: II. Identitatea, apartenența și rolul credinciosului în Biserică și în societate
+  items:
+  - Cunoașterea atributelor lui Dumnezeu, modalitatea de a avea valori personale solide
+  - Relațiile din Trinitate ca model de raportare la semeni
+  - Dumnezeu, inițiatorul reconcilierii cu omul, un model de reconciliere interumană
+  - Asumarea propriei identități ca urmare a cunoașterii lui Dumnezeu
+- id: D3
+  area: Religie
+  title: III. Creștinismul în raport cu alte concepții despre lume și viață
+  items:
+  - Asemănări și diferențe între creștinism și alte religii monoteiste
+  - Înțelegerea creației ca mod de a-l descoperi pe Dumnezeu
+  - Interacțiuni cu străinii în revelația scrisă, Biblia
+  - Concepția creștină despre lume și viață în disonanță cu alte concepții
+- id: D4
+  area: Religie
+  title: "IV. Alegeri și responsabilități ale credinciosului în fața provocărilor contemporane"
+  items:
+  - Virtuțile creștine descoperite și asumate la nivel personal
+  - Promovarea normelor moral-religioase în societate
+  - Menținerea echilibrului emoțional și spiritual în mijlocul presiunilor sociale sau a discriminării pe teme religioase
+  - Slujirea aproapelui
+  - Cum îmi manifest dragostea față de Dumnezeu și de aproape
+  - Personalități care au modelat lumea prin norme religioase
+  - Asumarea rolurilor în familie, în biserică și în societate
+concepte:
+- id: rel.xi-d1-1
+  domain: D1
+  title: Dumnezeirea lui Isus Hristos
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: rel.xi-d1-2
+  domain: D1
+  title: Isus Hristos – lucrarea de mântuire
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.xi-d1-1
+- id: rel.xi-d1-3
+  domain: D1
+  title: Formarea Bisericii și premisele dezvoltării
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.xi-d1-2
+- id: rel.xi-d1-4
+  domain: D1
+  title: Rolul ucenicilor în Biserică și în societate ca urmași ai lui Hristos
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.xi-d1-3
+- id: rel.xi-d1-5
+  domain: D1
+  title: Creștinismul după modelul lăsat de Isus Hristos
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.xi-d1-4
+- id: rel.xi-d2-1
+  domain: D2
+  title: Cunoașterea atributelor lui Dumnezeu, modalitatea de a avea valori personale solide
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D2.1
+- id: rel.xi-d2-2
+  domain: D2
+  title: Relațiile din Trinitate ca model de raportare la semeni
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xi-d2-1
+- id: rel.xi-d2-3
+  domain: D2
+  title: Dumnezeu, inițiatorul reconcilierii cu omul, un model de reconciliere interumană
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.xi-d2-2
+- id: rel.xi-d2-4
+  domain: D2
+  title: Asumarea propriei identități ca urmare a cunoașterii lui Dumnezeu
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.xi-d2-3
+- id: rel.xi-d3-1
+  domain: D3
+  title: Asemănări și diferențe între creștinism și alte religii monoteiste
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.1
+- id: rel.xi-d3-2
+  domain: D3
+  title: Înțelegerea creației ca mod de a-l descoperi pe Dumnezeu
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xi-d3-1
+- id: rel.xi-d3-3
+  domain: D3
+  title: Interacțiuni cu străinii în revelația scrisă, Biblia
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.xi-d3-2
+- id: rel.xi-d3-4
+  domain: D3
+  title: Concepția creștină despre lume și viață în disonanță cu alte concepții
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.xi-d3-3
+- id: rel.xi-d4-1
+  domain: D4
+  title: Virtuțile creștine descoperite și asumate la nivel personal
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D4.1
+- id: rel.xi-d4-2
+  domain: D4
+  title: Promovarea normelor moral-religioase în societate
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xi-d4-1
+- id: rel.xi-d4-3
+  domain: D4
+  title: Menținerea echilibrului emoțional și spiritual în mijlocul presiunilor sociale sau a discriminării pe teme religioase
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.xi-d4-2
+- id: rel.xi-d4-4
+  domain: D4
+  title: Slujirea aproapelui
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.xi-d4-3
+- id: rel.xi-d4-5
+  domain: D4
+  title: Cum îmi manifest dragostea față de Dumnezeu și de aproape
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.xi-d4-4
+- id: rel.xi-d4-6
+  domain: D4
+  title: Personalități care au modelat lumea prin norme religioase
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.xi-d4-5
+- id: rel.xi-d4-7
+  domain: D4
+  title: Asumarea rolurilor în familie, în biserică și în societate
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.xi-d4-6

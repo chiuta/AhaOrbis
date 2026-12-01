@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ppv-other-v
+grade: V
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- ppv.z17v-d1-2
+id: ro-ppv-v-prietenie-001
+title: Valori ale unei prietenii sănătoase
+misconceptions:
+- id: prietenie
+  description: Elevul confundă valorile prieteniei cu atitudinile de risc.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care este o valoare care fundamentează o prietenie sănătoasă, după programa clasei a V-a?
+  options:
+  - id: a
+    text: Respectarea promisiunilor făcute
+  - id: b
+    text: Gelozia
+    feedback: Gelozia este o atitudine de risc în relațiile de prietenie.
+    misconception: prietenie
+  - id: c
+    text: Monopolizarea prietenilor
+    feedback: Monopolizarea prietenilor este o atitudine de risc.
+    misconception: prietenie
+  answer:
+    correct:
+    - a
+  on_correct: Respectarea promisiunilor, acceptarea diferenței, dreptatea și respectul fundamentează prietenia sănătoasă.
+  serves:
+  - V.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Valoare a prieteniei sau atitudine de risc? Așază exemplele din programă.
+  items:
+  - id: i1
+    text: acceptarea diferenței
+  - id: i2
+    text: dreptate și respect
+  - id: i3
+    text: gelozia
+  - id: i4
+    text: monopolizarea prietenilor
+  categories:
+  - id: c1
+    text: Valoare a prieteniei sănătoase
+  - id: c2
+    text: Atitudine de risc
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două sunt valori; ultimele două sunt atitudini de risc.
+  serves:
+  - V.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La clasa a V-a, **prietenia sănătoasă** se sprijină pe **acceptarea diferenței, dreptate și respect, respectarea promisiunilor**. **Atitudini de risc** sunt, de exemplu, **monopolizarea prietenilor** și **gelozia**; conflictele se rezolvă prin împăcare.
+  serves:
+  - V.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Cum trebuie tratate conflictele din prietenie, după programă?
+  options:
+  - id: a
+    text: Prin ignorarea celuilalt
+    feedback: Programa vorbește despre rezolvarea conflictelor și împăcare.
+  - id: b
+    text: Prin rezolvare și împăcare
+  - id: c
+    text: Prin răspândirea zvonurilor despre celălalt
+    misconception: prietenie
+    feedback: Zvonurile agravează conflictul; programa cere rezolvare și împăcare.
+  answer:
+    correct:
+    - b
+  on_correct: Rezolvarea conflictelor și împăcarea sunt cerute în programă.
+  serves:
+  - V.CS.1.2
+serves:
+- V.CS.1.2

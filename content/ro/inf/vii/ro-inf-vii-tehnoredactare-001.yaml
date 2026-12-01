@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-vii-tehnoredactare-001
+title: Reguli de tehnoredactare
+lang: ro
+programme: ro-inf-gimnaziu-vii
+grade: VII
+concepts:
+- inf.vii-d1-7
+serves:
+- VII.CS.1.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: spatiu-punctuatie
+  description: Elevul pune spațiu înaintea virgulei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Care enunț este scris corect?
+  options:
+  - id: a
+    text: Am venit , am văzut , am învins.
+    feedback: Nu se pune spațiu înainte de virgulă.
+    misconception: spatiu-punctuatie
+  - id: b
+    text: Am venit, am văzut, am învins.
+  - id: c
+    text: Am venit,am văzut,am învins.
+    feedback: După virgulă se pune spațiu.
+  answer:
+    correct:
+    - b
+  on_correct: Spațiu după virgulă.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Cum se separă paragrafele?
+  options:
+  - id: a
+    text: cu multe spații
+    feedback: Spațiile multiple nu aliniază corect textul; alinierea se face din formatare.
+  - id: b
+    text: cu o singură apăsare de Enter
+  - id: c
+    text: cu mai multe Enter
+    feedback: Folosește formatarea paragrafelor.
+  answer:
+    correct:
+    - b
+  on_correct: Un Enter încheie paragraful; distanța dintre paragrafe se reglează din formatarea paragrafului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.1
+  prompt: '**Tehnoredactarea**: un singur spațiu între cuvinte, spațiu după semnele de punctuație, nu înainte; alinierea și spațierea se fac din formatare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.1
+  difficulty: 2
+  prompt: Cum aliniezi un titlu la centru?
+  options:
+  - id: a
+    text: adăugând spații
+    feedback: Spațiile adăugate manual nu centrează corect titlul și se strică la modificări.
+  - id: b
+    text: cu tab-uri multiple
+    feedback: Tab-urile multiple nu centrează corect titlul; folosește alinierea.
+  - id: c
+    text: folosind aliniere centrată
+  answer:
+    correct:
+    - c
+  on_correct: Alinierea centrată din formatare menține titlul centrat chiar dacă textul se modifică.
+  review_card: true

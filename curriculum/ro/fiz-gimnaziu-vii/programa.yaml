@@ -1,0 +1,460 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-fiz-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: fiz
+  variant: gimnaziu
+  title: Fizică, clasa a VII-a, gimnaziu
+  grades:
+  - VII
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Fizică, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: http://www.isjbacau.ro/compartiment-curriculum/fizica/arhiva/an-scolar-2018-2019/programa-scolara-pentru-disciplina-fizica-clasa-a-vi-a/programa-scolara-pentru-disciplina-fizica-clasele-a-vi-a-a-vii-a-si-a-viii-a/at_download/file
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or forum, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VII are verbatim (spelling normalised to comma-below diacritics); hours per week: 2 (as stated in the presentation note). Domains and items are the left-column domains and the topic lines of the 'Conținuturi' table for class VII (re-read on 2026-12-01; group headings above the topic lines and the mention of the mechanism-simple topics, which the source lists under 'Echilibrul corpurilor', are reflected accordingly). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+  hours_per_week:
+    VII: 2
+competente_generale:
+- id: CG.1
+  text: Investigarea științifică structurată, în principal experimentală, a unor fenomene fizice simple, perceptibile
+- id: CG.2
+  text: Explicarea științifică a unor fenomene fizice simple și a unor aplicații tehnice ale acestora
+- id: CG.3
+  text: Interpretarea unor date și informații, obținute experimental sau din alte surse, privind fenomene fizice simple și aplicații tehnice ale acestora
+- id: CG.4
+  text: Rezolvarea de probleme/situații problemă prin metode specifice fizicii
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Explorarea proprietăților și fenomenelor fizice în cadrul unor investigații simple proiectate dirijat
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Utilizarea unor metode simple de înregistrare, de organizare și prelucrare a datelor experimentale și teoretice
+- id: VII.CS.1.3
+  cg: CG.1
+  text: Formularea unor concluzii argumentate pe baza dovezilor obținute în investigația științifică
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Încadrarea în clasele de fenomene fizice studiate a fenomenelor fizice simple identificate în natură și în diferite aplicații tehnice
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Explicarea calitativă și cantitativă, utilizând limbajul științific adecvat, a unor fenomene fizice simple identificate în natură și în diferite aplicații tehnice
+- id: VII.CS.2.3
+  cg: CG.2
+  text: Identificarea independentă a riscurilor pentru propria persoană, pentru ceilalți și pentru mediu asociate utilizării diferitelor instrumente, aparate, dispozitive
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Extragerea de date și informații științifice relevante din observații proprii și/sau surse bibliografice recomandate
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Organizarea datelor experimentale/științifice în forme simple de prezentare
+- id: VII.CS.3.3
+  cg: CG.3
+  text: Evaluarea critică a datelor obținute și a evoluției propriei experiențe de învățare
+- id: VII.CS.4.1
+  cg: CG.4
+  text: Utilizarea unor mărimi și a unor principii, teoreme, legi, modele fizice pentru a răspunde la întrebări/probleme de aplicare
+- id: VII.CS.4.2
+  cg: CG.4
+  text: Folosirea unor modele simple în rezolvarea de probleme/situații problemă experimentale/teoretice
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Concepte și modele matematice de studiu în fizică
+  items:
+  - Mărimi și fenomene fizice studiate
+  - Etapele realizării unui experiment
+  - 'Extindere: Studiul experimental al relațiilor metrice în triunghiul dreptunghic'
+  - Mărimi fizice scalare. Identificarea mărimilor fizice scalare (ex. timpul, masa, volumul, densitatea, temperatura)
+  - 'Mărimi fizice vectoriale. Identificarea mărimilor fizice vectoriale (de exemplu: viteza, accelerația, forța)'
+- id: D2
+  area: Matematică și științe ale naturii
+  title: 'Fenomene mecanice. Interacțiuni'
+  items:
+  - Interacțiunea. Efectele interacțiunii (static, dinamic). Interacțiuni prin contact și prin influență
+  - Forța - măsură a interacțiunii. Forțe de contact și de acțiune la distanță
+  - Principiul inerției
+  - Principiul acțiunii și reacțiunii
+  - 'Exemple de forțe: greutatea, forța de apăsare normală, forța de frecare, tensiunea în fir, forța elastică'
+  - Măsurarea forțelor. Dinamometrul
+  - Compunerea forțelor. Regula paralelogramului
+  - 'Extindere: Regula poligonului pentru compunerea mai multor vectori'
+  - Mișcarea unui corp pe plan înclinat
+  - Descompunerea unei forțe după două direcții reciproc perpendiculare
+- id: D3
+  area: Matematică și științe ale naturii
+  title: 'Fenomene mecanice. Lucrul mecanic. Energie'
+  items:
+  - Lucru mecanic efectuat de forțe constante. Unitate de măsură
+  - Puterea mecanică. Unități de măsură ale puterii. Randamentul
+  - Energia cinetică
+  - 'Energia potențială gravitațională. Extindere: Energia potențială elastică'
+  - Energia mecanică
+  - Conservarea energiei mecanice
+  - 'Extindere: Metode de conversie a energiei mecanice'
+- id: D4
+  area: Matematică și științe ale naturii
+  title: 'Fenomene mecanice. Echilibrul corpurilor'
+  items:
+  - Echilibrul de translație
+  - Momentul forței. Unitate de măsură. Echilibrul de rotație
+  - Pârghia (tratare interdisciplinară – pârghii în sistemul locomotor)
+  - Scripetele
+  - Centrul de greutate
+  - Echilibrul corpurilor și energia potențială
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Fenomene mecanice. Statica fluidelor
+  items:
+  - Presiunea. Presiunea hidrostatică
+  - Presiunea atmosferică (abordare interdisciplinară – geografie)
+  - Legea lui Pascal. Aplicații
+  - Legea lui Arhimede. Aplicații
+- id: D6
+  area: Matematică și științe ale naturii
+  title: Fenomene mecanice. Unde mecanice - sunetul
+  items:
+  - 'Unde mecanice (abordare interdisciplinară - Geografie: unde seismice, valuri)'
+  - Producerea și percepția sunetelor (abordare interdisciplinară Biologie – sistemul auditiv)
+  - Propagarea sunetelor. Ecoul
+  - Caracteristici ale sunetului (abordare calitativă interdisciplinară - Muzică)
+concepte:
+- id: fiz.d1-1
+  domain: D1
+  title: Mărimi și fenomene fizice studiate
+  serves:
+  - VII.CS.1.3
+  - VII.CS.2.1
+  - VII.CS.3.1
+  covers:
+  - D1.1
+- id: fiz.d1-2
+  domain: D1
+  title: Etapele realizării unui experiment
+  serves:
+  - VII.CS.1.2
+  - VII.CS.3.2
+  - VII.CS.3.3
+  - VII.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - fiz.d1-1
+- id: fiz.d1-3
+  domain: D1
+  title: 'Extindere: Studiul experimental al relațiilor metrice în triunghiul dreptunghic'
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - fiz.d1-2
+- id: fiz.d1-4
+  domain: D1
+  title: Mărimi fizice scalare. Identificarea mărimilor fizice scalare (ex. timpul, masa, volumul, densitatea, temperatura)
+  serves:
+  - VII.CS.2.3
+  - VII.CS.4.1
+  covers:
+  - D1.4
+  prerequisites:
+  - fiz.d1-3
+- id: fiz.d1-5
+  domain: D1
+  title: 'Mărimi fizice vectoriale. Identificarea mărimilor fizice vectoriale (de exemplu: viteza, accelerația, forța)'
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D1.5
+  prerequisites:
+  - fiz.d1-4
+- id: fiz.d2-1
+  domain: D2
+  title: Interacțiunea. Efectele interacțiunii (static, dinamic). Interacțiuni prin contact și prin influență
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D2.1
+- id: fiz.d2-2
+  domain: D2
+  title: Forța - măsură a interacțiunii. Forțe de contact și de acțiune la distanță
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D2.2
+  prerequisites:
+  - fiz.d2-1
+- id: fiz.d2-3
+  domain: D2
+  title: Principiul inerției
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - fiz.d2-2
+- id: fiz.d2-4
+  domain: D2
+  title: Principiul acțiunii și reacțiunii
+  serves:
+  - VII.CS.1.3
+  - VII.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - fiz.d2-3
+- id: fiz.d2-5
+  domain: D2
+  title: 'Exemple de forțe: greutatea, forța de apăsare normală, forța de frecare, tensiunea în fir, forța elastică'
+  serves:
+  - VII.CS.1.2
+  - VII.CS.4.1
+  covers:
+  - D2.5
+  prerequisites:
+  - fiz.d2-4
+- id: fiz.d2-6
+  domain: D2
+  title: Măsurarea forțelor. Dinamometrul
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D2.6
+  prerequisites:
+  - fiz.d2-5
+- id: fiz.d2-7
+  domain: D2
+  title: Compunerea forțelor. Regula paralelogramului
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D2.7
+  prerequisites:
+  - fiz.d2-6
+- id: fiz.d2-8
+  domain: D2
+  title: 'Extindere: Regula poligonului pentru compunerea mai multor vectori'
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D2.8
+  prerequisites:
+  - fiz.d2-7
+- id: fiz.d2-9
+  domain: D2
+  title: Mișcarea unui corp pe plan înclinat
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D2.9
+  prerequisites:
+  - fiz.d2-8
+- id: fiz.d2-10
+  domain: D2
+  title: Descompunerea unei forțe după două direcții reciproc perpendiculare
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D2.10
+  prerequisites:
+  - fiz.d2-9
+- id: fiz.d3-1
+  domain: D3
+  title: Lucru mecanic efectuat de forțe constante. Unitate de măsură
+  serves:
+  - VII.CS.4.1
+  - VII.CS.4.2
+  covers:
+  - D3.1
+- id: fiz.d3-2
+  domain: D3
+  title: Puterea mecanică. Unități de măsură ale puterii. Randamentul
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - fiz.d3-1
+- id: fiz.d3-3
+  domain: D3
+  title: Energia cinetică
+  serves:
+  - VII.CS.2.2
+  - VII.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - fiz.d3-2
+- id: fiz.d3-4
+  domain: D3
+  title: 'Energia potențială gravitațională. Extindere: Energia potențială elastică'
+  serves:
+  - VII.CS.2.2
+  - VII.CS.4.2
+  covers:
+  - D3.4
+  prerequisites:
+  - fiz.d3-3
+- id: fiz.d3-5
+  domain: D3
+  title: Energia mecanică
+  serves:
+  - VII.CS.4.2
+  covers:
+  - D3.5
+  prerequisites:
+  - fiz.d3-4
+- id: fiz.d3-6
+  domain: D3
+  title: Conservarea energiei mecanice
+  serves:
+  - VII.CS.4.2
+  covers:
+  - D3.6
+  prerequisites:
+  - fiz.d3-5
+- id: fiz.d3-7
+  domain: D3
+  title: 'Extindere: Metode de conversie a energiei mecanice'
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D3.7
+  prerequisites:
+  - fiz.d3-6
+- id: fiz.d4-1
+  domain: D4
+  title: Echilibrul de translație
+  serves:
+  - VII.CS.1.1
+  - VII.CS.4.2
+  covers:
+  - D4.1
+- id: fiz.d4-2
+  domain: D4
+  title: Momentul forței. Unitate de măsură. Echilibrul de rotație
+  serves:
+  - VII.CS.1.1
+  - VII.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - fiz.d4-1
+- id: fiz.d4-3
+  domain: D4
+  title: Pârghia (tratare interdisciplinară – pârghii în sistemul locomotor)
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D4.3
+  prerequisites:
+  - fiz.d4-2
+- id: fiz.d4-4
+  domain: D4
+  title: Scripetele
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D4.4
+  prerequisites:
+  - fiz.d4-3
+- id: fiz.d4-5
+  domain: D4
+  title: Centrul de greutate
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.5
+  prerequisites:
+  - fiz.d4-4
+- id: fiz.d4-6
+  domain: D4
+  title: Echilibrul corpurilor și energia potențială
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D4.6
+  prerequisites:
+  - fiz.d4-5
+- id: fiz.d5-1
+  domain: D5
+  title: Presiunea. Presiunea hidrostatică
+  serves:
+  - VII.CS.2.1
+  - VII.CS.2.2
+  covers:
+  - D5.1
+- id: fiz.d5-2
+  domain: D5
+  title: Presiunea atmosferică (abordare interdisciplinară – geografie)
+  serves:
+  - VII.CS.2.1
+  - VII.CS.2.2
+  covers:
+  - D5.2
+  prerequisites:
+  - fiz.d5-1
+- id: fiz.d5-3
+  domain: D5
+  title: Legea lui Pascal. Aplicații
+  serves:
+  - VII.CS.2.1
+  - VII.CS.2.2
+  covers:
+  - D5.3
+  prerequisites:
+  - fiz.d5-2
+- id: fiz.d5-4
+  domain: D5
+  title: Legea lui Arhimede. Aplicații
+  serves:
+  - VII.CS.2.1
+  - VII.CS.2.2
+  covers:
+  - D5.4
+  prerequisites:
+  - fiz.d5-3
+- id: fiz.d6-1
+  domain: D6
+  title: 'Unde mecanice (abordare interdisciplinară - Geografie: unde seismice, valuri)'
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D6.1
+- id: fiz.d6-2
+  domain: D6
+  title: Producerea și percepția sunetelor (abordare interdisciplinară Biologie – sistemul auditiv)
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D6.2
+  prerequisites:
+  - fiz.d6-1
+- id: fiz.d6-3
+  domain: D6
+  title: Propagarea sunetelor. Ecoul
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D6.3
+  prerequisites:
+  - fiz.d6-2
+- id: fiz.d6-4
+  domain: D6
+  title: Caracteristici ale sunetului (abordare calitativă interdisciplinară - Muzică)
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D6.4
+  prerequisites:
+  - fiz.d6-3

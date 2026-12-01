@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-incluziva-ces-primar-046-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-colaborare-familie-046-001
+title: Colaborarea învățătorului cu familia
+concepts:
+- ped.v2a046xii-d6-1
+- ped.v2a046xii-d7-3
+misconceptions:
+- id: colaborare
+  description: Elevul crede că familia trebuie informată doar despre problemele copilului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.5.1
+  difficulty: 1
+  prompt: Cum colaborează eficient învățătorul cu familia unui elev cu cerințe educaționale speciale?
+  options:
+  - id: a
+    text: Comunică regulat despre progrese și dificultăți
+  - id: b
+    text: Contactează familia doar atunci când apar probleme
+    feedback: Comunicarea trebuie să cuprindă și progresele.
+    misconception: colaborare
+  - id: c
+    text: Evită orice contact cu familia elevului
+    feedback: Colaborarea cu familia este o condiție a sprijinului eficient.
+    misconception: colaborare
+  answer:
+    correct:
+    - a
+  on_correct: Comunicarea regulată și ascultarea familiei susțin elevul.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.5.1
+  difficulty: 2
+  prompt: Așază fiecare acțiune în categoria potrivită.
+  items:
+  - id: i1
+    text: Învățătorul trimite periodic informații despre progrese
+  - id: i2
+    text: Familia este informată doar la sfârșitul anului
+  - id: i3
+    text: Se stabilesc împreună obiective pentru elev
+  - id: i4
+    text: Familia nu este consultată
+  categories:
+  - id: c1
+    text: Colaborare eficientă
+  - id: c2
+    text: Colaborare ineficientă
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Colaborarea reală este regulată și bidirecțională.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.5.1
+  prompt: '**Colaborarea** cu familia înseamnă comunicare **regulată** și **respectuoasă**, în ambele sensuri: învățătorul informează despre progrese și dificultăți, iar familia oferă informații despre copil. Obiectivele se stabilesc împreună.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.5.1
+  difficulty: 2
+  prompt: Învățătorul organizează o întâlnire cu părinții unui elev cu CES pentru a stabili împreună obiectivele. Ce urmărește?
+  options:
+  - id: a
+    text: Colaborarea și sprijinul comun
+  - id: b
+    text: Transferul responsabilității către familie
+    feedback: Responsabilitatea este împărțită, nu transferată.
+    misconception: colaborare
+  - id: c
+    text: Evaluarea părinților
+    feedback: Scopul nu este să fie evaluați părinții.
+    misconception: colaborare
+  answer:
+    correct:
+    - a
+  on_correct: Obiectivele stabilite împreună sprijină elevul.
+  review_card: true
+serves:
+- XII.CS.5.1

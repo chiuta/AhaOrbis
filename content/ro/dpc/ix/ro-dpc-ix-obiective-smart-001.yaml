@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-dpc-ix-obiective-smart-001
+title: Obiective de învățare clare
+lang: ro
+programme: ro-dpc-tc-ix
+grade: IX
+concepts:
+- dpc.d2-1
+serves:
+- IX.CS.2.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: obiectiv-vag
+  description: Elevul formulează obiective prea generale.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care obiectiv este mai clar?
+  options:
+  - id: a
+    text: Vreau să învăț mai mult în acest an.
+    feedback: Nu are criteriu de verificare.
+    misconception: obiectiv-vag
+  - id: b
+    text: Să fiu un elev mai bun la școală, în general.
+    feedback: Este prea general.
+    misconception: obiectiv-vag
+  - id: c
+    text: Rezolv zilnic câte 3 probleme de matematică timp de două săptămâni.
+  answer:
+    correct:
+    - c
+  on_correct: Un obiectiv bun este specific și măsurabil.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Ordonează pașii planificării învățării.
+  items:
+  - id: e1
+    text: Stabilești un obiectiv concret
+  - id: e2
+    text: Alegi resursele și timpul
+  - id: e3
+    text: Aplici planul
+  - id: e4
+    text: Evaluezi rezultatele
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Evaluarea închide ciclul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: Un obiectiv **SMART** este specific, măsurabil, realizabil, relevant și limitat în timp. Planul se ajustează după evaluare.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Care element lipsește din „Vreau să citesc mai mult”?
+  options:
+  - id: a
+    text: un criteriu măsurabil și un termen
+  - id: b
+    text: o motivație puternică și clară
+    feedback: Obiectivul poate fi motivat, dar nu este măsurabil.
+  - id: c
+    text: titlul unei cărți alese dinainte
+    feedback: Titlul nu este singurul element lipsă.
+  answer:
+    correct:
+    - a
+  on_correct: Fără măsură și termen nu poți evalua.
+  review_card: true

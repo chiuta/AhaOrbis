@@ -1,0 +1,304 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-teoria-muzicii-275-ix
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Teoria muzicii (nivel mediu), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Teoria muzicii (nivel mediu), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 275 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 275
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 275) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (assigned by lexical overlap between each concept and each CS with its learning-activity examples, so that every CS is served; not an official link). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex states 2 hours per week for secția instrumentală (corzi grave, suflat, percuție), nivel mediu (annex 275, introduction). Assumption: the value applies to every class IX–XII. Re-audited 2026-12-01: domain, item and concept layer re-extracted from the page layout of the annex and compared with the rendered page; items are the bullets of the content table (repertoire suggestions as one domain per category, one item per work); concept-to-CS links are lexical, not official."
+  hours_per_week:
+    IX: 2
+competente_generale:
+- id: CG.1
+  text: Identificarea elementelor de limbaj muzical în creațiile abordate
+- id: CG.2
+  text: Operarea cu elemente de limbaj muzical
+- id: CG.3
+  text: Valorificarea creativă a elementelor de limbaj muzical
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Sistematizarea unor elemente de limbaj muzical, de ordin melodic și armonic, în context tonal și modal
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Sistematizarea unor elemente de limbaj muzical, de ordin metro-ritmic
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Reflectarea imaginii sonore a unui fragment muzical într-o expresie grafică
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Interpretarea expresivă a unui text muzical complex
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Aplicarea unor elemente acustico-matematice a materiei sonore
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Integrarea unor elemente de limbaj muzical în compoziții proprii
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Realizarea unor piese muzicale de mici dimensiuni, cu forme bipartite sau tripartite, utilizând tipare armonice modulatorii prestabilite
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de notație muzicală
+  items:
+  - apogiatura
+  - mordentul
+  - grupetul
+  - trilul
+- id: D2
+  area: Arte
+  title: Organizarea materialului sonor
+  items:
+  - scara generală sonoră
+  - registre sonore
+  - sistemul octavelor
+- id: D3
+  area: Arte
+  title: Intervale și acorduri
+  items:
+  - clasificări ale intervalelor muzicale simple și compuse
+  - trisonuri consonante și disonante
+  - poziții mixte ale trisonurilor
+  - înlănțuiri armonice cu acordurile treptelor principale
+- id: D4
+  area: Arte
+  title: Tonalitate
+  items:
+  - modulația de gradele 1, 2 și la omonimă între tonalitățile cu 0-5 alterații constitutive
+  - înrudirea tonalităților prin armură și tonică
+  - cromatizarea tonalităților majore și minore studiate
+  - 'formulele melodice (note ornamentale): întârzierea/apogiatura'
+- id: D5
+  area: Arte
+  title: Problematică metro-ritmică
+  items:
+  - clasificarea măsurilor
+  - diviziuni excepționale în diverse contexte metrice
+  - formule metro-ritmice în diverse contexte metrice
+- id: D6
+  area: Arte
+  title: Sistemul modal
+  items:
+  - 'scări modale: bitonii, bicordii, tricordii, tritonii, tetratonii și tetracordii'
+  - clasificarea scărilor modale de 2-7 sunete
+- id: D7
+  area: Arte
+  title: Problematica metro-ritmică
+  items:
+  - elemente constitutive ale ritmului muzical
+  - diviziunea normală și excepțională a valorilor binare
+  - măsurile de 5 și 7 timpi
+  - sincopa simetrică și asimetrică, sincopa falsă
+  - contratimpul
+  - anacruza
+concepte:
+- id: tmz.teoria-muzicii-275-ix-d1-1
+  domain: D1
+  title: apogiatura
+  serves:
+  - IX.CS.2.2
+  - IX.CS.3.1
+  covers:
+  - D1.1
+- id: tmz.teoria-muzicii-275-ix-d1-2
+  domain: D1
+  title: mordentul
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - tmz.teoria-muzicii-275-ix-d1-1
+- id: tmz.teoria-muzicii-275-ix-d1-3
+  domain: D1
+  title: grupetul
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.3
+- id: tmz.teoria-muzicii-275-ix-d1-4
+  domain: D1
+  title: trilul
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.4
+- id: tmz.teoria-muzicii-275-ix-d2-1
+  domain: D2
+  title: scara generală sonoră
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D2.1
+- id: tmz.teoria-muzicii-275-ix-d2-2
+  domain: D2
+  title: registre sonore
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D2.2
+- id: tmz.teoria-muzicii-275-ix-d2-3
+  domain: D2
+  title: sistemul octavelor
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  covers:
+  - D2.3
+- id: tmz.teoria-muzicii-275-ix-d3-1
+  domain: D3
+  title: clasificări ale intervalelor muzicale simple și compuse
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.2
+  covers:
+  - D3.1
+- id: tmz.teoria-muzicii-275-ix-d3-2
+  domain: D3
+  title: trisonuri consonante și disonante
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.3
+  covers:
+  - D3.2
+- id: tmz.teoria-muzicii-275-ix-d3-3
+  domain: D3
+  title: poziții mixte ale trisonurilor
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.3
+- id: tmz.teoria-muzicii-275-ix-d3-4
+  domain: D3
+  title: înlănțuiri armonice cu acordurile treptelor principale
+  serves:
+  - IX.CS.1.1
+  - IX.CS.3.2
+  covers:
+  - D3.4
+- id: tmz.teoria-muzicii-275-ix-d4-1
+  domain: D4
+  title: modulația de gradele 1, 2 și la omonimă între tonalitățile cu 0-5 alterații constitutive
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.1
+- id: tmz.teoria-muzicii-275-ix-d4-2
+  domain: D4
+  title: înrudirea tonalităților prin armură și tonică
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.2
+- id: tmz.teoria-muzicii-275-ix-d4-3
+  domain: D4
+  title: cromatizarea tonalităților majore și minore studiate
+  serves:
+  - IX.CS.1.1
+  - IX.CS.3.2
+  covers:
+  - D4.3
+- id: tmz.teoria-muzicii-275-ix-d4-4
+  domain: D4
+  title: 'formulele melodice (note ornamentale): întârzierea/apogiatura'
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D4.4
+- id: tmz.teoria-muzicii-275-ix-d5-1
+  domain: D5
+  title: clasificarea măsurilor
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D5.1
+- id: tmz.teoria-muzicii-275-ix-d5-2
+  domain: D5
+  title: diviziuni excepționale în diverse contexte metrice
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D5.2
+- id: tmz.teoria-muzicii-275-ix-d5-3
+  domain: D5
+  title: formule metro-ritmice în diverse contexte metrice
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D5.3
+- id: tmz.teoria-muzicii-275-ix-d6-1
+  domain: D6
+  title: 'scări modale: bitonii, bicordii, tricordii, tritonii, tetratonii și tetracordii'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D6.1
+- id: tmz.teoria-muzicii-275-ix-d6-2
+  domain: D6
+  title: clasificarea scărilor modale de 2-7 sunete
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D6.2
+- id: tmz.teoria-muzicii-275-ix-d7-1
+  domain: D7
+  title: elemente constitutive ale ritmului muzical
+  serves:
+  - IX.CS.1.1
+  - IX.CS.3.1
+  covers:
+  - D7.1
+- id: tmz.teoria-muzicii-275-ix-d7-2
+  domain: D7
+  title: diviziunea normală și excepțională a valorilor binare
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.2
+- id: tmz.teoria-muzicii-275-ix-d7-3
+  domain: D7
+  title: măsurile de 5 și 7 timpi
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D7.3
+- id: tmz.teoria-muzicii-275-ix-d7-4
+  domain: D7
+  title: sincopa simetrică și asimetrică, sincopa falsă
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.4
+- id: tmz.teoria-muzicii-275-ix-d7-5
+  domain: D7
+  title: contratimpul
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D7.5
+- id: tmz.teoria-muzicii-275-ix-d7-6
+  domain: D7
+  title: anacruza
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.6

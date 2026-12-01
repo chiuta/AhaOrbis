@@ -1,0 +1,266 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: gimnaziu
+  title: Educație muzicală, clasa a VIII-a, gimnaziu
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Educație muzicală, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://isj.vs.edu.ro/download/1-Educatie-muzicala.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VIII are verbatim (spelling normalised to comma-below diacritics); hours per week: 1 per week. Domain and item titles come from the content table of the copy (automatic extraction, light clean-up; sub-items omitted). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Exprimarea unor idei, sentimente, atitudini prin interpretarea unor lucrări muzicale
+- id: CG.2
+  text: Operarea cu elemente de scris-citit și limbaj muzical
+- id: CG.3
+  text: Aprecierea lucrărilor muzicale, inclusiv a conținutului lor afectiv, atitudinal și ideatic
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Interpretarea vocal – instrumentală a unor lucrări in genuri diverse, controlând schimbările dinamice, agogice și de tempo
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Interpretarea instrumentală a unor lucrări*
+- id: VIII.CS.1.3
+  cg: CG.1
+  text: Realizarea unor momente sincretice, ce combină limbajul muzical cu cel verbal, mișcarea scenică, elemente de decor și costume
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Utilizarea unor tonalități cu mai multe alterații constitutive și a unor moduri cu 6 și 7 sunete
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Utilizarea unor elemente de construcție muzicală
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Aprecierea valorii creației și interpretării unei lucrări muzicale, din perspectiva elementelor de limbaj muzical și a celor de natură afectivă
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Explorarea contribuției muzicii la identitatea personală și de grup
+- id: VIII.CS.3.3
+  cg: CG.3
+  text: Compararea unor genuri ale muzicii de divertisment
+domenii:
+- id: D1
+  area: Arte
+  title: Cânt vocal și instrumental
+  items:
+  - Respirație, emisie vocală, dicție, controlul intonației, precizie ritmică, frazare
+  - Gesturi dirijorale (tactarea măsurii, pregătirea intrărilor, urmărirea intrărilor succesive, închideri, diferențe dinamice și agogice)
+  - Conceperea unor aranjamente/acompaniamente ritmice/melodice pentru anumite cântece/audiții muzicale
+  - Elemente de tehnică instrumentală* - emisie, acuratețea intonației, diferențieri timbrale și dinamice, precizie ritmică
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - Tonalități cu 2 alterații constitutive
+  - Modurile diatonice de 6 și 7 sunete
+  - Măsuri compuse eterogene (mixte)
+  - Elemente de structură formală (forma de rondo)
+  - Elemente de structură în genurile Concertului, Simfoniei și Operei
+  - Procedee variaționale ritmice și/sau melodice (sincopare, ritm punctat, ornamentare etc.)
+- id: D3
+  area: Arte
+  title: Aspecte culturale eteronomice și interdisciplinare
+  items:
+  - Evoluții in context socio-politic ale muzicii
+  - Elemente de folclor (tradiții, obiceiuri, dansuri din diverse zone geografice)
+  - Elemente structurale în genul operei (organizarea discursului în acte, tablouri, arii, duete, momente de ansamblu, recitative etc.)
+  - 'Aspecte ale muzicii în societatea de astăzi: jazz, pop, rock etc.'
+- id: D4
+  area: Arte
+  title: F. Mendelssohn - Marșul nupțial
+  items:
+  - F. Mendelssohn - Marșul nupțial din Visul unei nopți de vară
+- id: D5
+  area: Arte
+  title: P. Constantinescu - Oratoriul de Crăciun
+  items:
+  - P. Constantinescu – fragment din Oratoriul de Crăciun
+- id: D6
+  area: Arte
+  title: Ch. Gounod - Ave Maria
+  items:
+  - Ch. Gounod - Ave Maria (de comparat cu preludiul in Do major din Clavecinul bine temperat de J. S. Bach)
+- id: D7
+  area: Arte
+  title: F. Chopin - Nocturne și Studii
+  items:
+  - F. Chopin - Nocturne; Studiul op.10 nr.3 - Tristețe, Studiul op. 25 nr. 3 - Călărețul
+- id: D8
+  area: Arte
+  title: R. Schumann - Kinderszenen
+  items:
+  - R. Schumann - Kinderszenen, piese din Album pt tineret
+concepte:
+- id: mus.viii-d1-1
+  domain: D1
+  title: Respirație, emisie vocală, dicție, controlul intonației, precizie ritmică, frazare
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.1
+- id: mus.viii-d1-2
+  domain: D1
+  title: Gesturi dirijorale (tactarea măsurii, pregătirea intrărilor, urmărirea intrărilor succesive, închideri, diferențe dinamice și agogice)
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.viii-d1-1
+- id: mus.viii-d1-3
+  domain: D1
+  title: Conceperea unor aranjamente/acompaniamente ritmice/melodice pentru anumite cântece/audiții muzicale
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mus.viii-d1-2
+- id: mus.viii-d1-4
+  domain: D1
+  title: Elemente de tehnică instrumentală* - emisie, acuratețea intonației, diferențieri timbrale și dinamice, precizie ritmică
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - mus.viii-d1-3
+- id: mus.viii-d2-1
+  domain: D2
+  title: Tonalități cu 2 alterații constitutive
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D2.1
+- id: mus.viii-d2-2
+  domain: D2
+  title: Modurile diatonice de 6 și 7 sunete
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.viii-d2-1
+- id: mus.viii-d2-3
+  domain: D2
+  title: Măsuri compuse eterogene (mixte)
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - mus.viii-d2-2
+- id: mus.viii-d2-4
+  domain: D2
+  title: Elemente de structură formală (forma de rondo)
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D2.4
+  prerequisites:
+  - mus.viii-d2-3
+- id: mus.viii-d2-5
+  domain: D2
+  title: Elemente de structură în genurile Concertului, Simfoniei și Operei
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - mus.viii-d2-4
+- id: mus.viii-d2-6
+  domain: D2
+  title: Procedee variaționale ritmice și/sau melodice (sincopare, ritm punctat, ornamentare etc.)
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - mus.viii-d2-5
+- id: mus.viii-d3-1
+  domain: D3
+  title: Evoluții in context socio-politic ale muzicii
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D3.1
+- id: mus.viii-d3-2
+  domain: D3
+  title: Elemente de folclor (tradiții, obiceiuri, dansuri din diverse zone geografice)
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.viii-d3-1
+- id: mus.viii-d3-3
+  domain: D3
+  title: Elemente structurale în genul operei (organizarea discursului în acte, tablouri, arii, duete, momente de ansamblu, recitative etc.)
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - mus.viii-d3-2
+- id: mus.viii-d3-4
+  domain: D3
+  title: 'Aspecte ale muzicii în societatea de astăzi: jazz, pop, rock etc.'
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - mus.viii-d3-3
+- id: mus.viii-d4-1
+  domain: D4
+  title: F. Mendelssohn - Marșul nupțial din Visul unei nopți de vară
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D4.1
+- id: mus.viii-d5-1
+  domain: D5
+  title: P. Constantinescu – fragment din Oratoriul de Crăciun
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D5.1
+- id: mus.viii-d6-1
+  domain: D6
+  title: Ch. Gounod - Ave Maria (de comparat cu preludiul in Do major din Clavecinul bine temperat de J. S. Bach)
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D6.1
+- id: mus.viii-d7-1
+  domain: D7
+  title: F. Chopin - Nocturne; Studiul op.10 nr.3 - Tristețe, Studiul op. 25 nr. 3 - Călărețul
+  serves:
+  - VIII.CS.3.3
+  covers:
+  - D7.1
+- id: mus.viii-d8-1
+  domain: D8
+  title: R. Schumann - Kinderszenen, piese din Album pt tineret
+  serves:
+  - VIII.CS.3.3
+  covers:
+  - D8.1

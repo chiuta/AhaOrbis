@@ -1,0 +1,125 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-x-aranjamente-si-combinari-001
+title: Aranjamente, combinări și permutări
+concepts:
+- mat.x-d2-2
+misconceptions:
+- id: ordine-numarata
+  description: Elevul numără și ordinea atunci când ea nu contează.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Din 5 elevi alegem 2 pentru o echipă (ordinea nu contează). Câte echipe se pot forma?
+  options:
+  - id: a
+    text: '20'
+    feedback: 20 numără și ordinea (A→B și B→A separat). Pentru o echipă contează doar cine face parte.
+    misconception: ordine-numarata
+  - id: b
+    text: '25'
+    feedback: 25 ar permite același elev de două ori.
+  - id: c
+    text: '10'
+  answer:
+    correct:
+    - c
+  on_correct: $C_5^2 = \frac{5 · 4}{2} = 10$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Câte numere de 3 cifre distincte se pot forma cu cifrele 1, 2, 3, 4?
+  answer:
+    value: 24
+  verify:
+    sympy: 4*3*2
+  hints:
+  - Ordinea contează.
+  - Alege prima cifră, apoi a doua dintre rămase.
+  on_correct: $A_4^3 = 4 · 3 · 2 = 24$.
+  on_wrong:
+  - match: 64
+    feedback: 64 permite repetarea cifrelor, dar acestea trebuie să fie distincte.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Din 6 cărți alegi 3 pentru excursie (ordinea nu contează). În câte moduri?
+  answer:
+    value: 20
+  verify:
+    sympy: binomial(6,3)
+  hints:
+  - Ordinea nu contează, deci este combinare.
+  - $C_6^3 = \frac{6 · 5 · 4}{3 · 2 · 1}$.
+  on_correct: $C_6^3 = 20$.
+  on_wrong:
+  - match: 120
+    feedback: 120 = $A_6^3$ și numără ordinea.
+    misconception: ordine-numarata
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.2
+  prompt: Dacă ordinea contează folosim aranjamente $A_n^k = \frac{n!}{(n−k)!}$. Dacă nu contează folosim combinări $C_n^k = \frac{n!}{k!(n−k)!}$. Permutările sunt $P_n = n!$.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Câte anagrame distincte are cuvântul „MAMA”?
+  answer:
+    value: 6
+  verify:
+    sympy: factorial(4)/(factorial(2)*factorial(2))
+  hints:
+  - 'Cele 4 litere nu sunt distincte: M apare de 2 ori, A de 2 ori.'
+  - Împarte $4!$ la permutările literelor care se repetă.
+  on_correct: $\frac{24}{4} = 6$.
+  on_wrong:
+  - match: 24
+    feedback: 24 = 4! ar fi pentru litere distincte.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  difficulty: 3
+  prompt: Dintr-un grup de 4 fete și 5 băieți se alege un comitet de 3 persoane cu cel puțin o fată. Câte comitete sunt posibile?
+  answer:
+    value: 74
+  verify:
+    sympy: binomial(9,3)-binomial(5,3)
+  hints:
+  - Numără toate comitetele posibile.
+  - Scade comitetele formate numai din băieți.
+  on_correct: $C_9^3 − C_5^3 = 84 − 10 = 74$.
+serves:
+- X.CS.2.2
+- X.CS.3.2

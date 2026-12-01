@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-arta-actorului-309-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-ix-arta-actorului-309-001
+title: 'Structura programei: Arta actorului (309), clasa a IX-a'
+concepts:
+- tea.arta-actorului-309-ix-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'În programa de Arta actorului (309) (clasa a IX-a), competența specifică IX.CS.1.1 este formulată astfel: «Înțelegerea principiilor de funcționare ale jocului teatral exersând lucrul în echipă – element esențial în arta teatrală». Cu ce competență generală se leagă?'
+  options:
+  - id: a
+    text: Experimentarea rolului (prin prisma conceptului „Actor = Om”) obținând comportamente scenice justificate, coerente, autentice
+    feedback: Aceasta este formularea lui CG.2, dar IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Exersarea principiilor de bază ale comportamentului scenic în mod conștient și autentic
+  - id: c
+    text: Dezvoltarea mijloacelor de expresie specifice artei actorului în situații scenice diverse
+    feedback: Aceasta este formularea lui CG.3, dar IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programa de Arta actorului (309), IX.CS.1.1 aparține CG.1, adică «Exersarea principiilor de bază ale comportamentului scenic în mod conștient și autentic».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Care dintre competențele specifice ale programei de Arta actorului (309) (clasa a IX-a) se leagă de CG.1: «Exersarea principiilor de bază ale comportamentului scenic în mod conștient și autentic»?'
+  options:
+  - id: a
+    text: Aplicarea principiilor de orientare și conștientizare spațială pentru a dezvolta o prezență scenică activă
+  - id: b
+    text: Participarea activă și responsabilă la activitățile teatrale de grup, respectând sarcinile și regulile de lucru
+    feedback: Aceasta este IX.CS.4.1, care se leagă de CG.4, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Descoperirea mijloacelor proprii de expresie corporală, utilizându-le în toate contextele de învățare
+    feedback: Aceasta este IX.CS.3.2, care se leagă de CG.3, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: IX.CS.1.2 se leagă de CG.1. Împreună cu IX.CS.1.2, aceeași competență generală mai cuprinde: IX.CS.1.1, IX.CS.1.3, IX.CS.1.4.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: 'Programa disciplinei **Arta actorului (309)**, clasa a IX-a, are patru competențe generale și nouă competențe specifice. Disciplina are 4 ore pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (4 competențe specifice: IX.CS.1.1–IX.CS.1.4); CG.2 (2 competențe specifice: IX.CS.2.1–IX.CS.2.2); CG.3 (2 competențe specifice: IX.CS.3.1–IX.CS.3.2); CG.4 (IX.CS.4.1). Conținutul este organizat în șase domenii: **Fundamentele comportamentului scenic**; **Logica acțiunii scenice**; **Expresivitatea comportamentală**; **Relația scenică și colaborarea arti**; **Analiza dramatică**; **Etica procesului artistic**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: În programa de Arta actorului (309) pentru clasa a IX-a, IX.CS.1.3 se leagă de CG.1. Câte competențe specifice se leagă în total de CG.1?
+  options:
+  - id: a
+    text: patru
+  - id: b
+    text: cinci
+    feedback: Programa are patru competențe specifice sub CG.1, nu cinci.
+  - id: c
+    text: trei
+    feedback: Programa are patru competențe specifice sub CG.1, nu trei.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: CG.1 cuprinde patru competențe specifice, printre care IX.CS.1.3.'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

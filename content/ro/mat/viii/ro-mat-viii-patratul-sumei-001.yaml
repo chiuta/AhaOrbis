@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-viii
+grade: VIII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-viii-patratul-sumei-001
+title: 'Pătratul sumei: de ce nu este a² + b²?'
+concepts:
+- mat.d2-2
+misconceptions:
+- id: patrat-suma
+  description: Elevul scrie (a + b)² = a² + b², omițând dublul produsului 2ab.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.3.2
+  difficulty: 1
+  prompt: Care este dezvoltarea corectă a lui $(a+b)^2$?
+  options:
+  - id: a
+    text: $a^2+b^2$
+    feedback: 'Lipsește termenul $2ab$. Încearcă $a=1$, $b=1$: $(1+1)^2=4$, dar $1+1=2$.'
+    misconception: patrat-suma
+  - id: b
+    text: $a^2+2ab+b^2$
+  - id: c
+    text: $a^2+ab+b^2$
+    feedback: Produsul $ab$ apare de două ori, deci coeficientul este 2.
+  answer:
+    correct:
+    - b
+  on_correct: $(a+b)^2=a^2+2ab+b^2$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.3.2
+  difficulty: 2
+  prompt: Calculează $51^2$ folosind $(50+1)^2$.
+  answer:
+    value: 2601
+  verify:
+    sympy: (50+1)**2
+  hints:
+  - Folosește $a^2+2ab+b^2$ cu $a=50$, $b=1$.
+  on_correct: $2500+100+1=2601$.
+  on_wrong:
+  - match: 2501
+    feedback: Ai calculat $50^2+1^2$ și ai omis dublul produsului $2\cdot 50\cdot 1$.
+    misconception: patrat-suma
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.3.2
+  prompt: '**Formulele de calcul prescurtat:** $(a+b)^2=a^2+2ab+b^2$, $(a-b)^2=a^2-2ab+b^2$, $a^2-b^2=(a-b)(a+b)$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.3.2
+  difficulty: 2
+  prompt: Calculează $49^2$ folosind $(50-1)^2$.
+  answer:
+    value: 2401
+  verify:
+    sympy: (50-1)**2
+  hints:
+  - Folosește $(a-b)^2=a^2-2ab+b^2$.
+  on_correct: $2500-100+1=2401$.
+  review_card: true
+serves:
+- VIII.CS.3.2

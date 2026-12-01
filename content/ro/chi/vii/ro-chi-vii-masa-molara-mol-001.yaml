@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-vii-masa-molara-mol-001
+title: Masa molară și numărul de moli
+lang: ro
+programme: ro-chi-gimnaziu-vii
+grade: VII
+concepts:
+- chi.vii-d3-1
+- chi.vii-d3-2
+serves:
+- VII.CS.3.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: h-numarat-o-data
+  description: Elevul numără o singură dată hidrogenul când adună masele atomice din formula apei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.3.2
+  difficulty: 1
+  prompt: Care este masa molară a apei (H₂O), știind **A(H)=1** și **A(O)=16**?
+  options:
+  - id: a
+    text: 17 g/mol
+    feedback: Hidrogenul trebuie numărat de două ori (indicele 2), deci 2·1 + 16 = 18.
+    misconception: h-numarat-o-data
+  - id: b
+    text: 16 g/mol
+    feedback: Se omit atomii de hidrogen.
+  - id: c
+    text: 18 g/mol
+  answer:
+    correct:
+    - c
+  on_correct: M = 2·1 + 16 = 18.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.3.2
+  difficulty: 1
+  prompt: Câți moli reprezintă **36 g** de apă (**M = 18 g/mol**)?
+  answer:
+    value: 2
+  verify:
+    sympy: 36/18
+  hints:
+  - n = m/M.
+  on_correct: n = 36/18 = 2 mol.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.3.2
+  prompt: '**Masa molară** M (g/mol) este masa unui mol de substanță și coincide numeric cu masa moleculară. $n = m/M$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.3.2
+  difficulty: 2
+  prompt: Ce masă, în grame, au **3 mol** de apă (**M = 18 g/mol**)?
+  answer:
+    value: 54
+  verify:
+    sympy: 3*18
+  hints:
+  - m = n·M.
+  on_correct: 3 · 18 = 54 g.
+  review_card: true

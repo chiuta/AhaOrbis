@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-educatie-nonformala-053-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-proiectare-activitate-053-001
+title: Proiectarea unei activități nonformale
+concepts:
+- ped.v3a053xii-d2-2
+misconceptions:
+- id: conf-proiectare-activitate
+  description: Elevul încurcă ordinea pașilor în proiectarea unei activități (obiective, desfășurare, evaluare) sau dă prioritate detaliilor de aspect.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.4.2
+  difficulty: 1
+  prompt: Care este primul pas în proiectarea unei activități nonformale?
+  options:
+  - id: a
+    text: Alegerea culorii și fontului afișului
+    feedback: 'Aspectul afișului este un detaliu; proiectarea începe cu obiectivele și grupul țintă.'
+    misconception: conf-proiectare-activitate
+  - id: b
+    text: Stabilirea obiectivelor și a grupului țintă
+  - id: c
+    text: Evaluarea finală a activității
+    feedback: 'Evaluarea finală are loc după desfășurarea activității, nu la început.'
+    misconception: conf-proiectare-activitate
+  answer:
+    correct:
+    - b
+  on_correct: 'Proiectarea începe cu stabilirea obiectivelor și a grupului țintă.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.4.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Obiectiv
+  - id: l2
+    text: Grup țintă
+  - id: l3
+    text: Resurse
+  - id: l4
+    text: Evaluare
+  right:
+  - id: r1
+    text: ce urmărim să realizăm
+  - id: r2
+    text: participanții cărora li se adresează activitatea
+  - id: r3
+    text: materialele, timpul, spațiul și oamenii necesari
+  - id: r4
+    text: aprecierea măsurii în care s-au atins obiectivele
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.6.1
+  prompt: 'Proiectarea parcurge pași logici: **obiective**, **grup țintă**, **resurse**, desfășurare, apoi **evaluare** și feedback pentru îmbunătățire.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.6.1
+  difficulty: 1
+  prompt: Ce faci după ce activitatea s-a încheiat?
+  options:
+  - id: a
+    text: Arunc materialele fără să analizez
+    feedback: 'Fără analiză nu poți învăța din experiență; după activitate se evaluează rezultatele.'
+    misconception: conf-proiectare-activitate
+  - id: b
+    text: Evaluez rezultatele și strâng feedback
+  - id: c
+    text: Încep o activitate cu totul diferită
+    feedback: 'Înainte de o nouă activitate este necesară evaluarea celei încheiate.'
+    misconception: conf-proiectare-activitate
+  answer:
+    correct:
+    - b
+  on_correct: 'După activitate se evaluează rezultatele și se strânge feedback, pentru îmbunătățire.'
+  review_card: true
+serves:
+- XII.CS.4.2
+- XII.CS.6.1

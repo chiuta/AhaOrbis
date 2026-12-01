@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-viii-gc-domenii-001
+title: Domeniile programei de Religie, clasa a VIII-a
+lang: ro
+programme: ro-rel-gc-gimnaziu-viii
+grade: VIII
+concepts:
+- rel.viii-d1-1
+serves:
+- VIII.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: În programa clasei a VIII-a, care este ultimul domeniu?
+  options:
+  - id: a
+    text: Dumnezeu revelat omului ca iubire milostivă
+    feedback: Acesta este primul domeniu, nu ultimul.
+    misconception: ordine
+  - id: b
+    text: Omul creștin în mijlocul semenilor
+  - id: c
+    text: Viața omului în Cristos
+    feedback: Acesta este al treilea domeniu, nu ultimul.
+    misconception: ordine
+  answer:
+    correct:
+    - b
+  on_correct: Ultimul domeniu este „Omul creștin în mijlocul semenilor”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VIII.CS.1.1
+  difficulty: 2
+  prompt: Așază temele clasei a VIII-a în domeniul lor.
+  items:
+  - id: i1
+    text: Istoria lui Rut
+  - id: i2
+    text: Sfânta Familie din Nazaret
+  - id: i3
+    text: Predica de pe munte – Fericirile
+  - id: i4
+    text: Respectul față de bunurile aproapelui
+  categories:
+  - id: c1
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: c2
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Rut și Sfânta Familie țin de revelare; Fericirile și respectul bunurilor sunt răspunsul omului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.1.1
+  prompt: 'Clasa a VIII-a: **Dumnezeu revelat omului ca iubire milostivă** (Rut, Tobia, Sfânta Familie, Isus Cristos); **Răspunsul omului dat iubirii lui Dumnezeu** (Fericirile, adorarea lui Dumnezeu, respectul bunurilor aproapelui, trăirea în adevăr); **Viața omului în Cristos** (Preoția și Căsătoria); **Omul creștin în mijlocul semenilor** (creștinismul în spațiul românesc, martirii Bisericii).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.1.1
+  difficulty: 2
+  prompt: La care domeniu se află tema „Căsătoria – celebrarea și roadele Sacramentului Căsătoriei”?
+  options:
+  - id: a
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+    feedback: 'Nu: acela cuprinde Fericirile, adorarea și respectul bunurilor.'
+    misconception: domeniu
+  - id: b
+    text: Omul creștin în mijlocul semenilor
+    feedback: 'Nu: acela cuprinde temele din istoria Bisericii.'
+    misconception: domeniu
+  - id: c
+    text: Viața omului în Cristos
+  answer:
+    correct:
+    - c
+  on_correct: Căsătoria este în „Viața omului în Cristos”.
+  review_card: true

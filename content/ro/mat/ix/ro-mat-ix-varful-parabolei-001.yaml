@@ -1,0 +1,128 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-ix-varful-parabolei-001
+title: 'Funcția de gradul al doilea: vârful parabolei'
+concepts:
+- fn.gradul-doi
+- fn.modelare
+misconceptions:
+- id: semn-varf-gresit
+  description: Elevul ia abscisa vârfului $b/(2a)$ în loc de $−b/(2a)$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.4
+  difficulty: 1
+  prompt: Care este abscisa vârfului parabolei $f(x) = x^2 − 6x + 5$?
+  options:
+  - id: a
+    text: '3'
+  - id: b
+    text: −3
+    feedback: Formula este $−\frac{b}{2a}$, iar aici b = −6.
+    misconception: semn-varf-gresit
+  - id: c
+    text: '6'
+    feedback: 6 este −b, înainte de împărțirea la 2a.
+  answer:
+    correct:
+    - a
+  on_correct: $−\frac{−6}{2} = 3$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.4
+  difficulty: 2
+  prompt: Care este abscisa vârfului parabolei $f(x) = x^2 − 4x + 1$?
+  answer:
+    value: 2
+  verify:
+    sympy: 4/2
+  hints:
+  - Folosește $x_V = −\frac{b}{2a}$.
+  - Aici a = 1 și b = −4.
+  on_correct: $x_V = \frac{4}{2} = 2$.
+  on_wrong:
+  - match: -2
+    feedback: 'Atenție la semn: b = −4, deci −b = 4.'
+    misconception: semn-varf-gresit
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.4
+  difficulty: 2
+  prompt: Care este valoarea minimă a lui $f(x) = x^2 − 4x + 1$?
+  answer:
+    value: -3
+  verify:
+    sympy: 2**2-4*2+1
+  hints:
+  - Valoarea minimă se atinge în vârf.
+  - Calculează f(2).
+  on_correct: f(2) = 4 − 8 + 1 = −3.
+  on_wrong:
+  - match: 1
+    feedback: 1 este f(0), nu valoarea minimă.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.4
+  - IX.CS.5.4
+  prompt: Pentru $f(x) = ax^2 + bx + c$, vârful are abscisa $−\frac{b}{2a}$. Dacă a > 0 există un minim, iar dacă a < 0 există un maxim, ambele în vârf.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.4
+  - IX.CS.5.4
+  difficulty: 2
+  prompt: Care este valoarea maximă a lui $f(x) = −x^2 + 6x − 5$?
+  answer:
+    value: 4
+  verify:
+    sympy: -1*3**2+6*3-5
+  hints:
+  - Abscisa vârfului este 3.
+  - Calculează f(3).
+  on_correct: f(3) = −9 + 18 − 5 = 4.
+  on_wrong:
+  - match: 3
+    feedback: 3 este abscisa vârfului, nu valoarea maximă.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.6.4
+  difficulty: 3
+  prompt: Un teren dreptunghiular se îngrădește cu 40 m de gard. Care este aria maximă, în m²?
+  answer:
+    value: 100
+  verify:
+    sympy: 10*(20-10)
+  hints:
+  - Dacă o latură este x, cealaltă este 20 − x.
+  - Aria $x(20 − x)$ este maximă în vârf.
+  on_correct: x = 10, aria 10 · 10 = 100.
+serves:
+- IX.CS.3.4
+- IX.CS.5.4
+- IX.CS.6.4

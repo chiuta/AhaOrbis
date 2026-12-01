@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-x-formula-generala-001
+title: 'Formule generale: alcani și alchene'
+lang: ro
+programme: ro-chi-tc-x
+grade: X
+concepts:
+- chi.x-d2-2
+- chi.x-d2-3
+serves:
+- X.CS.2.2
+- X.CS.3.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: formula-alcan-alchena
+  description: Elevul confundă formula generală a alcanilor cu cea a alchenelor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.2
+  difficulty: 1
+  prompt: Care este formula generală a alcanilor?
+  options:
+  - id: a
+    text: CₙH₂ₙ
+    feedback: Aceasta este formula alchenelor.
+    misconception: formula-alcan-alchena
+  - id: b
+    text: CₙH₂ₙ₊₂
+  - id: c
+    text: CₙH₂ₙ₋₂
+    feedback: Aceasta este formula alchinelor.
+  answer:
+    correct:
+    - b
+  on_correct: Alcanii sunt hidrocarburi saturate aciclice.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Câți atomi de hidrogen are un alcan cu **5** atomi de carbon?
+  answer:
+    value: 12
+  verify:
+    sympy: 2*5+2
+  hints:
+  - Aplică formula CₙH₂ₙ₊₂.
+  on_correct: C₅H₁₂.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.2
+  prompt: '**Alcani**: CₙH₂ₙ₊₂ (legături simple). **Alchene**: CₙH₂ₙ (o dublă legătură). **Alchine**: CₙH₂ₙ₋₂ (o triplă legătură).'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.3.2
+  difficulty: 2
+  prompt: Câți atomi de hidrogen are o alchenă cu **4** atomi de carbon?
+  answer:
+    value: 8
+  verify:
+    sympy: 2*4
+  hints:
+  - Folosește formula alchenelor.
+  on_correct: C₄H₈.
+  review_card: true

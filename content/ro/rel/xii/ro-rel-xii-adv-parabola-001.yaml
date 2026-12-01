@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-adv-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-adv-parabola-001
+title: Adevărul și felul în care văd lumea
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: adevar-doar-opinie
+  description: Elevul crede că adevărul este doar o părere personală, fără legătură cu felul în care ne purtăm.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Cine L-a întrebat pe Isus „Ce este adevărul?” (Ioan 18:38)?
+  options:
+  - id: a
+    text: Toma, ucenicul care a vrut să vadă urmele cuielor
+    feedback: Toma a întrebat, în Ioan 14:5, cum pot cunoaște calea; întrebarea despre adevăr aparține altcuiva.
+  - id: b
+    text: Pilat, guvernatorul roman
+  - id: c
+    text: Nicodim, conducătorul iudeu care a venit noaptea la Isus
+    feedback: Nicodim a venit la Isus noaptea (Ioan 3), dar nu a pus această întrebare.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Pilat a pus întrebarea în procesul lui Isus.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce spune Isus în Ioan 8:32 despre adevăr?
+  options:
+  - id: a
+    text: că adevărul rămâne ascuns, fiind accesibil doar unor puțini aleși
+    feedback: 'Textul spune contrariul: adevărul poate fi cunoscut.'
+  - id: b
+    text: că „veți cunoaște adevărul și adevărul vă va face liberi”
+  - id: c
+    text: că fiecare își poate alege propriul adevăr după cum îi convine
+    feedback: Versetul nu vorbește despre un adevăr ales după plac.
+    misconception: adevar-doar-opinie
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în Ioan 8:32 adevărul este legat de eliberare.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Fiecare om privește viața printr-o **perspectivă asupra lumii** (o viziune de ansamblu despre Dumnezeu, om și sensul vieții). În credința adventistă de ziua a șaptea, Biblia este privită ca reper pentru adevăr, iar ce credem despre adevăr se vede în **etică**, adică în alegerile și în felul în care ne purtăm cu ceilalți.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Care afirmație leagă corect credința, adevărul și etica?
+  options:
+  - id: a
+    text: Ce consider adevăr se vede în deciziile și în purtarea mea față de ceilalți
+  - id: b
+    text: Adevărul nu contează, atâta timp cât mă simt bine cu mine și cu ceilalți
+    feedback: Dacă adevărul nu contează, nu mai există un reper pentru etică.
+    misconception: adevar-doar-opinie
+  - id: c
+    text: Etica este cu totul independentă de orice convingere despre lume și credință
+    feedback: Convingerile despre lume influențează valorile și deciziile.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: convingerile despre adevăr se văd în fapte.'
+  review_card: true
+serves:
+- XII.CS.1.1

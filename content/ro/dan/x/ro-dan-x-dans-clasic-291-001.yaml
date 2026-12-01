@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-clasic-291-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-x-dans-clasic-291-001
+title: 'Structura programei: Dans clasic, clasa a X-a'
+concepts:
+- dan.dans-clasic-291-x-d1-1
+- dan.dans-clasic-291-x-d2-1
+- dan.dans-clasic-291-x-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: 'Pregătești anul final de studiu la Dans clasic (clasa a X-a) și verifici cum se leagă X.CS.1.2 («Perfecționarea elementelor de limbaj coregrafic pentru redarea formei scenice a mișcării») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: 'CG.3: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic'
+    feedback: CG.3 este o altă competență generală a programei de Dans clasic; X.CS.1.2 rămâne legată de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.2: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu'
+    feedback: CG.2 este o altă competență generală a programei de Dans clasic; X.CS.1.2 rămâne legată de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.1: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu'
+  answer:
+    correct:
+    - c
+  on_correct: 'La Dans clasic, în clasa a X-a, X.CS.1.2 este legată de CG.1, adică «Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.3
+  difficulty: 2
+  prompt: 'În programa de Dans clasic pentru clasa a X-a, competența specifică X.CS.1.3 are textul «Dezvoltarea creativității și a imaginației în mișcare». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: 'CG.1: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu'
+  - id: b
+    text: 'CG.3: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic'
+    feedback: Acesta este textul lui CG.3; în programa de Dans clasic, X.CS.1.3 nu se leagă de CG.3, ci de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.2: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu'
+    feedback: Acesta este textul lui CG.2; în programa de Dans clasic, X.CS.1.3 nu se leagă de CG.2, ci de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programa de Dans clasic pentru clasa a X-a, X.CS.1.3 se leagă de CG.1, «Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: '**Dans clasic**, clasa a X-a, este organizată în 3 competențe generale, 8 competențe specifice și 3 domenii de conținut (D1–D3). O competență specifică precum X.CS.2.1 («Dezvoltarea conștientizării corporale») nu stă singură, ci se leagă de CG.2. Folosește această structură când alegi tema și competențele de exersat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 3
+  prompt: 'La planificarea unei teme de Dans clasic pentru clasa a X-a, trebuie precizată competența generală vizată de X.CS.2.1: «Dezvoltarea conștientizării corporale». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: 'CG.1: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu'
+    feedback: Textul indică CG.1, dar în programa clasei a X-a competența X.CS.2.1 aparține lui CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.3: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic'
+    feedback: Textul indică CG.3, dar în programa clasei a X-a competența X.CS.2.1 aparține lui CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.2: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu'
+  answer:
+    correct:
+    - c
+  on_correct: 'Pentru Dans clasic, clasa a X-a, X.CS.2.1 contribuie la CG.2: «Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu».'
+  review_card: true
+serves:
+- X.CS.1.2
+- X.CS.1.3
+- X.CS.2.1

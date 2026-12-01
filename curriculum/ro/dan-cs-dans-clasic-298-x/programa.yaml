@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-dans-clasic-298-x
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Dans clasic, filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Dans clasic, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 298 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 298
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 9 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 298) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours read from the presentation table. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Audit 2026-12-01: domain titles D2/D3 completed (they were cut off by the page layout) and concept titles set to the domain titles (they were fragments of the item text)."
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj corporal specifice dansului clasic, în abordarea partiturii coregrafice
+- id: CG.2
+  text: Utilizarea vocabularului dansului clasic, în situații de comunicare verbală
+- id: CG.3
+  text: Utilizarea variabilelor spațiale și temporale în limbajul specific dansului clasic
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Identificarea elementelor coregrafice care influențează adoptarea unui plasament corporal corect
+- id: X.CS.1.2
+  cg: CG.1
+  text: Dobândirea capacității de cunoaștere a corpului și de gestionare a limitelor corporale în cadrul efortului fizic și intelectual specific dansului clasic
+- id: X.CS.1.3
+  cg: CG.1
+  text: Utilizarea forței gravitaționale. Echilibrul în dansul clasic
+- id: X.CS.2.1
+  cg: CG.2
+  text: Identificarea noțiunilor fundamentale ale dansului clasic
+- id: X.CS.2.2
+  cg: CG.2
+  text: Utilizarea conceptului de mișcare en dehors a limbajului corporal
+- id: X.CS.2.3
+  cg: CG.2
+  text: Consolidarea legăturii între execuția tehnică și comunicarea verbală
+- id: X.CS.3.1
+  cg: CG.3
+  text: Identificarea și aprofundarea elementelor spațiale (direcții, dimensiuni, nivele) în structuri de mișcare individuale sau de grup
+- id: X.CS.3.2
+  cg: CG.3
+  text: Utilizarea variabilelor temporale (durată, ritm, viteză, intensitate) în sisteme motrice
+- id: X.CS.3.3
+  cg: CG.3
+  text: Aplicarea unor informații de specialitate identificate cu ajutorul mijloacelor electronice
+domenii:
+- id: D1
+  area: Arte
+  title: Plasamentul corporal specific dansului clasic
+  items:
+  - dezvoltarea forței fizice, a flexibilității și a echilibrului; repetarea, memorarea, aprofundarea, remedierea unor secvențe de mișcare (simple și complexe); structuri coregrafice simple (linie, cerc); impulsul mișcării în funcție de caracter și funcționalitate; coerență expresivă în perfecționarea execuției elementelor dobândite; coordonare motrică; turații specifice (dreapta, stânga); Allegro (sărituri) - cu aterizare în forme diverse
+- id: D2
+  area: Arte
+  title: Limbajul dansului clasic
+  items:
+  - 'BARA: Plié și Battement tendu cu forme complexe și utilizarea cambre-urilor și a preparațiilor pentru piruete; Battement jeté cu flic-flac și pointé; Rond de jambe par terre cu demi-lié și pe demi-pointe; Battemnt fondu simple și double; Battement frappé simple și double, cu tombé; Grand battement jeté piquée și par developé; Rond de jambe en l''air simple și double; Battement developé și mișcări de Adagio – cu utilizarea diverselor poze mari; MIJLOC: mișcările învățate la Bară se vor executa la centrul sălii; în îmbinarea elementelor se folosesc pași de legătură'
+- id: D3
+  area: Arte
+  title: Coordonarea plastic-expresivă și muzicalitatea în execuția mișcărilor
+  items:
+  - 'legătura între fluxul respirator și execuția artistică; expresivitatea corporală ca mijloc de comunicare a intenției artistice; caracteristici specifice (tempo, caracter, ritm) care pot influența modalitatea tehnică și expresivă de interpretare coregrafică; coordonarea dimensiunilor spațiale și temporale ale mișcării; Controlul energiei și al calității mișcării în raport cu ritmul și direcția: alternanțe și contraste spațio-temporale; relația dintre respirație, expresie și fluxul energiei; explorarea posibilăților motrico-expresive prin relația cu muzica'
+concepte:
+- id: dan.dans-clasic-298-x-d1-1
+  domain: D1
+  title: Plasamentul corporal specific dansului clasic
+  serves:
+  - X.CS.1.1
+  - X.CS.2.3
+  - X.CS.3.3
+  covers:
+  - D1.1
+- id: dan.dans-clasic-298-x-d2-1
+  domain: D2
+  title: 'Limbajul dansului clasic'
+  serves:
+  - X.CS.1.2
+  - X.CS.2.2
+  - X.CS.3.2
+  covers:
+  - D2.1
+- id: dan.dans-clasic-298-x-d3-1
+  domain: D3
+  title: 'Coordonarea plastic-expresivă și muzicalitatea în execuția mișcărilor'
+  serves:
+  - X.CS.1.3
+  - X.CS.2.1
+  - X.CS.3.1
+  covers:
+  - D3.1

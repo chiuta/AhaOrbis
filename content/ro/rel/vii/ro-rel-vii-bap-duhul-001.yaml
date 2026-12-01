@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-vii-bap-duhul-001
+title: Duhul Sfânt în conținuturile clasei a VII-a
+lang: ro
+programme: ro-rel-bap-gimnaziu-vii
+grade: VII
+concepts:
+- rel.vii-d1-3
+serves:
+- VII.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: clase
+  description: Elevul amestecă temele claselor diferite.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Ce eveniment legat de Duhul Sfânt apare în conținuturile clasei a VII-a?
+  options:
+  - id: a
+    text: Pogorârea Duhului Sfânt la Cincizecime
+  - id: b
+    text: Caracteristicile Bisericii primare
+    feedback: Aceasta este o temă din alt domeniu al programei, nu un eveniment legat de Duhul Sfânt.
+  - id: c
+    text: Nașterea și copilăria lui Isus Hristos
+    feedback: Aceasta este o temă a clasei a VI-a.
+    misconception: clase
+  answer:
+    correct:
+    - a
+  on_correct: Programa include pogorârea Duhului Sfânt la Cincizecime.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VII.CS.1.1
+  difficulty: 2
+  prompt: Potrivește tema cu completarea din programă.
+  left:
+  - id: l1
+    text: Lucrarea Duhului Sfânt
+  - id: l2
+    text: Pogorârea Duhului Sfânt
+  - id: l3
+    text: Rolul Duhului Sfânt
+  right:
+  - id: r1
+    text: în Vechiul Testament
+  - id: r2
+    text: la Cincizecime
+  - id: r3
+    text: în convertire
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Primul domeniu urmărește lucrarea Duhului Sfânt.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.1
+  prompt: 'Primul domeniu al clasei a VII-a vorbește în mare parte despre **Duhul Sfânt**: lucrarea în Vechiul Testament, Cincizecimea, convertirea, viața credinciosului, roada și darurile.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Care temă este despre Duhul Sfânt în viața credinciosului?
+  options:
+  - id: a
+    text: Țara Sfântă în vremea Domnului Isus
+    feedback: Aceasta este o temă a clasei a VI-a.
+    misconception: clase
+  - id: b
+    text: Duhul Sfânt în viața credinciosului
+  - id: c
+    text: Biserica în istorie
+    feedback: 'Aceasta este o temă din alt domeniu al programei: nu privește Duhul Sfânt în viața credinciosului.'
+  answer:
+    correct:
+    - b
+  on_correct: Tema apare în primul domeniu al clasei a VII-a.
+  review_card: true

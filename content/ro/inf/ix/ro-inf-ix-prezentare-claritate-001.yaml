@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-ix-prezentare-claritate-001
+title: Prezentări digitale clare
+lang: ro
+programme: ro-inf-tc-ix
+grade: IX
+concepts:
+- inf.ix-d2-2
+serves:
+- IX.CS.2.3
+- IX.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: slide-text
+  description: Elevul încarcă diapozitivul cu text integral.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: Care diapozitiv este mai ușor de urmărit în fața clasei?
+  options:
+  - id: a
+    text: unul cu un paragraf întreg
+    feedback: Un diapozitiv cu un paragraf întreg este greu de citit și de urmărit de către public.
+    misconception: slide-text
+  - id: b
+    text: unul cu un titlu și trei idei scurte
+  - id: c
+    text: unul cu zece imagini
+    feedback: Prea multe elemente distrag atenția.
+  answer:
+    correct:
+    - b
+  on_correct: Un diapozitiv susține vorbitorul, nu îl înlocuiește.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - IX.CS.4.2
+  difficulty: 2
+  prompt: Ordonează etapele realizării unei prezentări.
+  items:
+  - id: e1
+    text: Stabilești scopul și publicul
+  - id: e2
+    text: Structurezi ideile pe diapozitive
+  - id: e3
+    text: Alegi imagini și culori lizibile
+  - id: e4
+    text: Exersezi prezentarea
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Planificarea precede designul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.3
+  prompt: O prezentare bună are **scop clar**, structură logică, **text scurt**, contrast suficient între text și fundal, imagini relevante și surse indicate pentru materialele folosite.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.3
+  difficulty: 2
+  prompt: Ce contrast de culori este mai potrivit?
+  options:
+  - id: a
+    text: text galben pe fundal alb
+    feedback: Contrastul este prea slab.
+  - id: b
+    text: text roșu pe fundal verde
+    feedback: Combinația este greu de citit.
+  - id: c
+    text: text închis pe fundal deschis
+  answer:
+    correct:
+    - c
+  on_correct: Contrastul mare ajută lizibilitatea.
+  review_card: true

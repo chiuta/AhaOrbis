@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-mus-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-cuvinte-arabe-001
+title: 'Cuvinte care au călătorit: aportul civilizației islamice'
+concepts:
+- rel.mus-d3-1
+misconceptions:
+- id: cifre-arabe
+  description: Elevul crede că cifrele 0–9 au fost inventate de arabi; ele au apărut în India și au ajuns în Europa prin lumea arabă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Cuvântul **algoritm** provine din numele unui savant din Bagdad, din secolul al IX-lea. Care este numele lui?
+  options:
+  - id: a
+    text: Euclid
+    feedback: Euclid a trăit în Grecia antică, cu mult mai devreme.
+  - id: b
+    text: Al-Khwarizmi
+  - id: c
+    text: Arhimede
+    feedback: Arhimede a trăit în Siracuza, în Antichitate.
+  answer:
+    correct:
+    - b
+  on_correct: Al-Khwarizmi a scris și o lucrare din al cărei titlu vine cuvântul *algebră*.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Potrivește cuvântul cu originea lui.
+  left:
+  - id: l1
+    text: algebră
+  - id: l2
+    text: algoritm
+  - id: l3
+    text: cifră
+  - id: l4
+    text: alcool
+  right:
+  - id: r1
+    text: arabul *al-jabr*, din titlul unei lucrări de matematică
+  - id: r2
+    text: numele savantului Al-Khwarizmi
+  - id: r3
+    text: arabul *sifr*
+  - id: r4
+    text: arabul *al-kuhl*
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Multe cuvinte științifice europene vin din arabă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: În Evul Mediu, savanții din lumea islamică au tradus, comentat și dezvoltat lucrări din mai multe civilizații. Prin ei au ajuns în Europa idei și cuvinte precum *algebră* și *algoritm*. **Cifrele** 0–9 au apărut în India și au fost răspândite spre Europa prin lumea arabă.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Unde au apărut mai întâi cifrele 0–9 folosite astăzi?
+  options:
+  - id: a
+    text: În Arabia
+    feedback: Ele au ajuns în Europa prin lumea arabă, dar au apărut în India.
+    misconception: cifre-arabe
+  - id: b
+    text: În Grecia antică
+    feedback: Grecii foloseau alt sistem de scriere a numerelor.
+  - id: c
+    text: În India
+  answer:
+    correct:
+    - c
+  on_correct: Cifrele au apărut în India și s-au răspândit prin lumea arabă.
+  review_card: true
+serves:
+- IX.CS.2.2

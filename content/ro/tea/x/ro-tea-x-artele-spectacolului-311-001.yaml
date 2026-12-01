@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-artele-spectacolului-311-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-x-artele-spectacolului-311-001
+title: 'Structura programei: Artele spectacolului, clasa a X-a'
+concepts:
+- tea.artele-spectacolului-311-x-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'La Artele spectacolului, clasa a X-a, programa leagă fiecare competență specifică de una generală. Pentru X.CS.1.1: «Identificarea elementelor de expresie scenică (voce, gest, mișcare, ritm, spațiu)», care este competența generală?'
+  options:
+  - id: a
+    text: Dezvoltarea capacității de analiză și interpretarea diferitelor forme de spectacol
+    feedback: Aceasta este formularea lui CG.3, dar X.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate
+  - id: c
+    text: Stimularea exprimării creative și a inițiativei artistice
+    feedback: Aceasta este formularea lui CG.4, dar X.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programa de Artele spectacolului, X.CS.1.1 aparține CG.1, adică «Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: În programa de Artele spectacolului, clasa a X-a, CG.1 este «Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate». Care competență specifică îi aparține?
+  options:
+  - id: a
+    text: Analizarea reprezentației scenice, urmărind comunicarea teatrală scenă-sală
+    feedback: Aceasta este X.CS.2.1, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Analizarea relației dintre actor, spațiu și public în structura actului scenic
+  - id: c
+    text: Exersarea limbajului artistic în activități de reflecție și dialog estetic
+    feedback: Aceasta este X.CS.2.2, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: X.CS.1.2 se leagă de CG.1. Împreună cu X.CS.1.2, aceeași competență generală mai cuprinde: X.CS.1.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: 'Programa disciplinei **Artele spectacolului**, clasa a X-a, are cinci competențe generale și unsprezece competențe specifice. Disciplina are 1 oră pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (2 competențe specifice: X.CS.1.1–X.CS.1.2); CG.2 (2 competențe specifice: X.CS.2.1–X.CS.2.2); CG.3 (2 competențe specifice: X.CS.3.1–X.CS.3.2); CG.4 (2 competențe specifice: X.CS.4.1–X.CS.4.2); CG.5 (3 competențe specifice: X.CS.5.1–X.CS.5.4). Conținutul este organizat în șase domenii: **Elemente de analiză a spectacolului**; **Joc și spectacol**; **Forme și formulele de spectacol în lume**; **Dialogul scenic și relația dintre personaje**; **Interpretare și lectură scenică de text dramatic**; **Elemente de analiză critică a unui spectacol vizionat sau a unei producții proprii**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 3
+  prompt: Elementul «Dialogul – nucleul conceptual al teatrului (Definiri)» apare în programa de Artele spectacolului pentru clasa a X-a și contribuie la X.CS.2.1. Cărui domeniu de conținut îi aparține?
+  options:
+  - id: a
+    text: Dialogul scenic și relația dintre personaje
+  - id: b
+    text: Interpretare și lectură scenică de text dramatic
+    feedback: Domeniul «Interpretare și lectură scenică de text dramatic» cuprinde alte elemente (de exemplu «Lectura expresivă a textului dramatic – intonație, accent, pauză, ritm»); «Dialogul – nucleul conceptual al teatrului (Definiri)» este în «Dialogul scenic și relația dintre personaje».
+  - id: c
+    text: Elemente de analiză a spectacolului
+    feedback: Domeniul «Elemente de analiză a spectacolului» cuprinde alte elemente (de exemplu «Analiza textului dramatic»); «Dialogul – nucleul conceptual al teatrului (Definiri)» este în «Dialogul scenic și relația dintre personaje».
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: «Dialogul – nucleul conceptual al teatrului (Definiri)» face parte din domeniul «Dialogul scenic și relația dintre personaje».'
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.2.1

@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-bio-cs-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-bio-xii-dovezi-anatomice-001
+title: Organe omoloage și analoage
+concepts:
+- bio.xii-cs-d1-1
+misconceptions:
+- id: omolog-analog
+  description: Elevul confundă organele analoage (funcție asemănătoare) cu cele omoloage (origine comună).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: Aripa liliacului și brațul omului au aceeași schemă osoasă de bază. Ce tip de dovadă a evoluției este aceasta?
+  options:
+  - id: a
+    text: 'Dovadă paleontologică: organisme fosilizate'
+    feedback: Dovezile paleontologice provin din fosile.
+  - id: b
+    text: 'Dovadă anatomică: organe omoloage'
+  - id: c
+    text: 'Dovadă biochimică: molecule comune'
+    feedback: Cele biochimice compară molecule (de exemplu proteine, ADN).
+  answer:
+    correct:
+    - b
+  on_correct: Organele omoloage au origine comună, chiar dacă funcțiile diferă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.2.2
+  difficulty: 2
+  prompt: Omoloage sau analoage?
+  items:
+  - id: i1
+    text: aripa liliacului și brațul uman
+  - id: i2
+    text: aripa insectei și aripa păsării
+  - id: i3
+    text: înotătoarea delfinului și membrul anterior al câinelui
+  - id: i4
+    text: ochiul caracatiței și ochiul vertebratelor
+  categories:
+  - id: c1
+    text: Omoloage
+  - id: c2
+    text: Analoage
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: 'Omoloage: origine comună. Analoage: funcție similară, origini diferite (evoluție convergentă).'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: '**Organe omoloage** – aceeași origine, funcții posibile diferite (evoluție divergentă). **Organe analoage** – funcție asemănătoare, origini diferite (evoluție convergentă).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.2
+  difficulty: 2
+  prompt: 'Înotătoarea rechinului și înotătoarea delfinului au funcție asemănătoare, dar origini evolutive diferite. Cum se numesc aceste organe?'
+  options:
+  - id: a
+    text: Analoage
+  - id: b
+    text: Omoloage
+    feedback: Organele omoloage au origine comună; înotătoarea rechinului și cea a delfinului au origini diferite.
+    misconception: omolog-analog
+  - id: c
+    text: Rudimentare
+    feedback: Organele rudimentare și-au pierdut în mare parte funcția; aici ambele organe sunt funcționale.
+  answer:
+    correct:
+    - a
+  on_correct: Organele analoage au funcție asemănătoare, dar origini diferite (evoluție convergentă).
+  review_card: true
+serves:
+- XII.CS.2.1
+- XII.CS.2.2

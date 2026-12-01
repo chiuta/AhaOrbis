@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-tehnologic-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-xii-ph-tehnologic-001
+title: pH-ul soluțiilor de acizi tari
+concepts:
+- chi.xii-d3-1
+- chi.xii-d1-9
+misconceptions:
+- id: ph-concentratie
+  description: Elevul confundă pH-ul cu concentrația ionilor de hidroniu și citește valoarea pH ca pe o concentrație în mol/L.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.4
+  difficulty: 1
+  prompt: Un efluent industrial acid, conținând un acid tare monoprotic, are pH $4$. Care este concentrația ionilor $\mathrm{H_3O^+}$?
+  options:
+  - id: a
+    text: $4\ \text{mol/L}$
+    feedback: Valoarea $4$ este pH-ul, nu concentrația; concentrația este $10^{-\mathrm{pH}}$.
+    misconception: ph-concentratie
+  - id: b
+    text: $10^{4}\ \text{mol/L}$
+    feedback: 'Semnul exponentului este greșit: $[\mathrm{H_3O^+}]=10^{-\mathrm{pH}}$.'
+  - id: c
+    text: $10^{-4}\ \text{mol/L}$
+  answer:
+    correct:
+    - c
+  on_correct: $[\mathrm{H_3O^+}]=10^{-\mathrm{pH}}=10^{-4}\ \text{mol/L}$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.6.4
+  difficulty: 1
+  prompt: O baie de decapare conține acid clorhidric $0{,}1\ \text{mol/L}$ (acid tare). Care este pH-ul băii?
+  answer:
+    value: 1
+  verify:
+    sympy: -log(Rational(1,10),10)
+  hints:
+  - Concentrația ionilor $\mathrm{H_3O^+}$ este egală cu cea a acidului.
+  on_correct: $\mathrm{pH}=-\lg10^{-1}=1$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.4
+  prompt: 'Controlul pH-ului este uzual în tehnologie: băi de decapare, ape uzate, soluții de curățare. Relațiile utile sunt $\mathrm{pH}=-\lg[\mathrm{H_3O^+}]$ și $[\mathrm{H_3O^+}]=10^{-\mathrm{pH}}$. Neutralizarea unui acid tare cu o bază este o reacție exotermă, de aceea se face treptat, cu amestecare.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.6.4
+  difficulty: 2
+  prompt: Un volum de $10\ \text{m}^3$ de efluent acid (acid azotic, acid tare) are pH $3$. Câți moli de ioni $\mathrm{H_3O^+}$ conține? ($1\ \text{m}^3=1000\ \text{L}$)
+  answer:
+    value: 10
+  verify:
+    sympy: 10000*Rational(1,1000)
+  hints:
+  - Află concentrația din pH, apoi înmulțește cu volumul în litri.
+  on_correct: $c=10^{-3}\ \text{mol/L}$, iar $n=c\cdot V=10^{-3}\cdot10^4=10\ \text{mol}$.
+serves:
+- XII.CS.2.4
+- XII.CS.6.4

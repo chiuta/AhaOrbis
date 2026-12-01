@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-gimnaziu-viii
+grade: VIII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-viii-argument-001
+title: 'Teză și argument: ce susțin și cu ce dovedesc?'
+concepts:
+- rom.d1-1
+misconceptions:
+- id: teza-exemplu
+  description: Elevul confundă teza (poziția susținută) cu exemplul sau cu argumentul care o susține.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.3
+  difficulty: 1
+  prompt: 'Într-un text argumentativ, **teza** este:'
+  options:
+  - id: a
+    text: un exemplu dat pentru a convinge
+    feedback: Exemplul susține teza, nu o înlocuiește.
+    misconception: teza-exemplu
+  - id: b
+    text: o întrebare adresată publicului
+    feedback: Întrebarea poate introduce tema, dar nu este teza.
+  - id: c
+    text: poziția pe care o susține autorul
+  answer:
+    correct:
+    - c
+  on_correct: Teza este ideea pe care vrei s-o dovedești.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.1.3
+  difficulty: 2
+  prompt: 'Teza: „Elevii ar trebui să citească zilnic.” Care enunț este un **argument bazat pe fapte**?'
+  options:
+  - id: a
+    text: Studiile arată că lectura zilnică îmbunătățește vocabularul.
+  - id: b
+    text: Lectura este minunată și foarte plăcută pentru toți.
+    feedback: Este o apreciere, nu o dovadă.
+  - id: c
+    text: Eu citesc în fiecare seară, înainte de culcare.
+    feedback: Un caz personal poate fi exemplu, dar nu dovedește singur teza.
+    misconception: teza-exemplu
+  answer:
+    correct:
+    - a
+  on_correct: Un argument bazat pe fapte invocă o dovadă verificabilă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.1.3
+  prompt: '**Structura argumentării:** teză (ce susții), argumente (de ce, cu fapte, exemple, dovezi), concluzie. Poți convinge prin rațiune (fapte), emoție sau valori.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.1.3
+  difficulty: 2
+  prompt: Care enunț este **teza** unui text?
+  options:
+  - id: a
+    text: Somnul insuficient scade atenția.
+    feedback: Este un argument în favoarea tezei.
+    misconception: teza-exemplu
+  - id: b
+    text: Școala ar trebui să înceapă mai târziu dimineața.
+  - id: c
+    text: De exemplu, mulți elevi adorm la prima oră.
+    feedback: Este un exemplu.
+  answer:
+    correct:
+    - b
+  on_correct: Teza este poziția susținută.
+  review_card: true
+serves:
+- VIII.CS.1.3

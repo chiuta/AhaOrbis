@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-vii-aplicatii-colaborative-001
+title: Aplicații colaborative
+lang: ro
+programme: ro-inf-gimnaziu-vii
+grade: VII
+concepts:
+- inf.vii-d3-1
+- inf.vii-d3-6
+serves:
+- VII.CS.1.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: colaborare-fisier
+  description: Elevul crede că documentul partajat nu poate fi modificat în comun sau că există doar pe un singur calculator.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.3
+  difficulty: 1
+  prompt: Care este avantajul unui document colaborativ?
+  options:
+  - id: a
+    text: mai mulți utilizatori îl pot edita simultan
+  - id: b
+    text: nu poate fi modificat de nimeni
+    feedback: Poate fi modificat.
+    misconception: colaborare-fisier
+  - id: c
+    text: este disponibil doar offline, pe un calculator
+    feedback: Funcționează online.
+    misconception: colaborare-fisier
+  answer:
+    correct:
+    - a
+  on_correct: Într-un document colaborativ mai mulți utilizatori lucrează simultan la același fișier.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.1.3
+  difficulty: 1
+  prompt: Ce permite istoricul versiunilor?
+  options:
+  - id: a
+    text: ștergerea documentului pentru toți
+    feedback: Nu are acest scop.
+  - id: b
+    text: revenirea la o versiune anterioară
+  - id: c
+    text: blocarea internetului
+    feedback: Nu are legătură.
+  answer:
+    correct:
+    - b
+  on_correct: Istoricul versiunilor permite revenirea la o versiune anterioară a documentului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.3
+  prompt: Aplicațiile **colaborative** permit lucrul în echipă pe același document, cu **comentarii**, **drepturi de acces** și **istoric al versiunilor**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.3
+  difficulty: 2
+  prompt: Cui oferi drept de editare?
+  options:
+  - id: a
+    text: oricui are linkul, fără nicio verificare
+    feedback: Oricine primește linkul ar putea modifica documentul; riscul de modificări nedorite este mare.
+  - id: b
+    text: niciodată nimănui, nici colaboratorilor
+    feedback: Colaborarea ar fi imposibilă.
+  - id: c
+    text: doar persoanelor care lucrează efectiv la document
+  answer:
+    correct:
+    - c
+  on_correct: Dreptul de editare se oferă doar celor care lucrează efectiv la document; ceilalți pot doar comenta sau citi.
+  review_card: true

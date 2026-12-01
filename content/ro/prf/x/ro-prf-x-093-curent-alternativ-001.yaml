@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-electric-93-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-093-curent-alternativ-001
+title: Tensiunea efectivă și legea lui Ohm în curent alternativ
+concepts:
+- prf.093x-d1-1
+misconceptions:
+- id: ohm-amestec
+  description: Elevul amestecă unitățile (V, A, Ω) sau împarte rezistența la tensiune în loc de tensiune la rezistență.
+- id: efectiv-varf
+  description: Elevul confundă valoarea efectivă a tensiunii alternative cu valoarea maximă (de vârf).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care sunt valorile nominale uzuale ale tensiunii și frecvenței rețelei monofazate din România?
+  options:
+  - id: a
+    text: 230 V și 50 Hz
+  - id: b
+    text: 110 V și 60 Hz
+    feedback: Aceste valori sunt folosite în alte țări, nu în rețeaua de joasă tensiune din România.
+  - id: c
+    text: 12 V și 100 Hz
+    feedback: 12 V este o tensiune joasă de alimentare a unor aparate, nu valoarea rețelei.
+  answer:
+    correct:
+    - a
+  on_correct: Rețeaua monofazată are 230 V și 50 Hz.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Un rezistor de **46 Ω** este alimentat la **230 V** (valoare efectivă). Ce curent, în **A**, circulă?
+  answer:
+    value: 5
+  verify:
+    sympy: 230/46
+  hints:
+  - Folosește $I = U / R$.
+  on_correct: $I = 230/46 = 5$ A.
+  on_wrong:
+  - match: 0.2
+    feedback: 0,2 se obține împărțind rezistența la tensiune. Legea lui Ohm este $I = U / R$, deci tensiunea se împarte la rezistență.
+    misconception: ohm-amestec
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Legea lui Ohm** pentru un rezistor: $I = U/R$. Aparatele de măsură în curent alternativ indică, de regulă, **valoarea efectivă**. Exercițiile practice se fac numai în atelier/laborator, sub supravegherea profesorului. Tensiunea rețelei este periculoasă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce mărime indică un voltmetru obișnuit de curent alternativ?
+  options:
+  - id: a
+    text: Valoarea maximă (de vârf) a tensiunii
+    feedback: Valoarea de vârf este mai mare decât cea efectivă; aparatele obișnuite sunt etalonate în valori efective.
+    misconception: efectiv-varf
+  - id: b
+    text: Valoarea tensiunii la momentul inițial
+    feedback: Aparatul nu măsoară o valoare la un moment dat, ci o valoare efectivă.
+  - id: c
+    text: Valoarea efectivă a tensiunii
+  answer:
+    correct:
+    - c
+  on_correct: Voltmetrele obișnuite indică valoarea efectivă.
+  review_card: true
+serves:
+- X.CS.1.1

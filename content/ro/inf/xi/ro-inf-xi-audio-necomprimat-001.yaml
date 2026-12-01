@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-inf-tc-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-inf-xi-audio-necomprimat-001
+title: Cât ocupă un sunet necomprimat?
+concepts:
+- inf.xi-d2-1
+misconceptions:
+- id: esantion-octeti
+  description: Elevul confundă rata de eșantionare (eșantioane pe secundă) cu dimensiunea în octeți sau uită canalele și durata.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Ce înseamnă o **rată de eșantionare** de 44100 Hz la un sunet digital?
+  options:
+  - id: a
+    text: 44100 de octeți pe fișier
+    feedback: Rata de eșantionare nu este o dimensiune de fișier.
+    misconception: esantion-octeti
+  - id: b
+    text: 44100 de canale audio
+    feedback: 'Canalele sunt altceva: mono are unul, stereo are două.'
+    misconception: esantion-octeti
+  - id: c
+    text: 44100 de eșantioane pe secundă
+  answer:
+    correct:
+    - c
+  on_correct: Semnalul este măsurat de 44100 de ori pe secundă.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.2
+  difficulty: 2
+  prompt: 'Sunet necomprimat: **44100** de eșantioane pe secundă, **2 octeți** pe eșantion, **2 canale** (stereo), **10 secunde**. Câți octeți ocupă?'
+  answer:
+    value: 1764000
+  verify:
+    sympy: 44100*2*2*10
+  hints:
+  - Înmulțește rata, octeții pe eșantion, canalele și durata.
+  on_correct: $44100\cdot 2\cdot 2\cdot 10 = 1764000$ octeți.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  prompt: Dimensiunea unui sunet necomprimat = rata de eșantionare × octeți pe eșantion × canale × durată. Formatele cu compresie o reduc, uneori cu pierdere de calitate.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.5.2
+  difficulty: 2
+  prompt: 'Sunet necomprimat: **8000** de eșantioane pe secundă, **1 octet** pe eșantion, **1 canal** (mono), **5 secunde**. Câți octeți?'
+  answer:
+    value: 40000
+  verify:
+    sympy: 8000*1*1*5
+  hints:
+  - Aceeași formulă, cu valorile noi.
+  on_correct: $8000\cdot 1\cdot 1\cdot 5 = 40000$ octeți.
+  review_card: true
+serves:
+- XI.CS.1.2
+- XI.CS.2.2
+- XI.CS.3.2
+- XI.CS.5.2

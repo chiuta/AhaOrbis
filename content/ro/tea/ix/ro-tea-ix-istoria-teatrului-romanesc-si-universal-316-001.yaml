@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-istoria-teatrului-romanesc-si-universal-316-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-ix-istoria-teatrului-romanesc-si-universal-316-001
+title: 'Structura programei: Istoria teatrului românesc și universal, clasa a IX-a'
+concepts:
+- tea.istoria-teatrului-romanesc-si-universal-316-ix-d1-1
+- tea.istoria-teatrului-romanesc-si-universal-316-ix-d1-2
+- tea.istoria-teatrului-romanesc-si-universal-316-ix-d1-3
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'În programa de Istoria teatrului românesc și universal pentru clasa a IX-a, competența specifică IX.CS.1.1 are textul «Explicarea termenilor istorici specifici artei teatrale referitori la epoca studiată». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: Participarea la activități ce presupun responsabilitate în luarea deciziilor, contribuind la dezvoltarea personală
+    feedback: 'Acesta este textul lui CG.3; în programa de Istoria teatrului românesc și universal, IX.CS.1.1 nu se leagă de CG.3, ci de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare
+  - id: c
+    text: Interpretarea critică a unor informații utilizând achiziții specifice domeniului teatral
+    feedback: 'Acesta este textul lui CG.2; în programa de Istoria teatrului românesc și universal, IX.CS.1.1 nu se leagă de CG.2, ci de CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programa de Istoria teatrului românesc și universal pentru clasa a IX-a, IX.CS.1.1 se leagă de CG.1, «Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Programa de Istoria teatrului românesc și universal (clasa a IX-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează IX.CS.1.2, «Utilizarea adecvată și creativă a limbajului teatral în analiza, interpretarea și prezentarea evoluției teatrului, prin corelarea informațiilor istorice, artistice și estetice»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare
+  - id: b
+    text: Interpretarea critică a unor informații utilizând achiziții specifice domeniului teatral
+    feedback: 'CG.2 acoperă alt aspect al pregătirii la Istoria teatrului românesc și universal; competența «Utilizarea adecvată și creativă a limbajului teatral în analiza, interpretarea și prezentarea evoluției teatrului, prin corelarea informațiilor istorice, artistice și estetice» este sub CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: Participarea la activități ce presupun responsabilitate în luarea deciziilor, contribuind la dezvoltarea personală
+    feedback: 'CG.3 acoperă alt aspect al pregătirii la Istoria teatrului românesc și universal; competența «Utilizarea adecvată și creativă a limbajului teatral în analiza, interpretarea și prezentarea evoluției teatrului, prin corelarea informațiilor istorice, artistice și estetice» este sub CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'IX.CS.1.2 se află sub CG.1, «Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare», în programa de Istoria teatrului românesc și universal a clasei a IX-a.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: '**Istoria teatrului românesc și universal**, clasa a IX-a: programa are 3 competențe generale și 11 competențe specifice, iar conținutul este împărțit în 4 domenii de conținut (D1–D4). Fiecare competență specifică se leagă de o competență generală; de exemplu, IX.CS.1.3 («Descrierea evenimentelor schimbării și evoluției tehnicilor, mijloacelor de expresie și formelor de organizare a prezentărilor teatrale, ca artă a spectacolului») se leagă de CG.1. Când pregătești o temă, încadreaz-o întâi în domeniul ei, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: 'Pregătești anul final de studiu la Istoria teatrului românesc și universal (clasa a IX-a) și verifici cum se leagă IX.CS.1.3 («Descrierea evenimentelor schimbării și evoluției tehnicilor, mijloacelor de expresie și formelor de organizare a prezentărilor teatrale, ca artă a spectacolului») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: Participarea la activități ce presupun responsabilitate în luarea deciziilor, contribuind la dezvoltarea personală
+    feedback: 'CG.3 este o altă competență generală a programei de Istoria teatrului românesc și universal; IX.CS.1.3 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Interpretarea critică a unor informații utilizând achiziții specifice domeniului teatral
+    feedback: 'CG.2 este o altă competență generală a programei de Istoria teatrului românesc și universal; IX.CS.1.3 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare
+  answer:
+    correct:
+    - c
+  on_correct: 'La Istoria teatrului românesc și universal, în clasa a IX-a, IX.CS.1.3 este legată de CG.1, adică «Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare».'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-tehnici-comunicare-hu-121-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-verbal-nonverbal-121-001
+title: Comunicarea verbală și nonverbală
+concepts:
+- ped.a121-d1-1
+misconceptions:
+- id: comunicare-doar-cuvinte
+  description: Se comunică doar prin cuvinte.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: În timp ce explici, un elev dă din cap aprobator. Ce tip de comunicare este gestul?
+  options:
+  - id: a
+    text: Comunicare verbală
+    feedback: Gestul nu folosește cuvinte.
+    misconception: comunicare-doar-cuvinte
+  - id: b
+    text: Comunicare nonverbală
+  - id: c
+    text: Nu este comunicare
+    feedback: Gesturile transmit mesaje.
+    misconception: comunicare-doar-cuvinte
+  answer:
+    correct:
+    - b
+  on_correct: 'Gesturile transmit mesaje fără cuvinte: comunicare nonverbală.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Sortează după tipul de comunicare.
+  items:
+  - id: i1
+    text: o explicație rostită
+  - id: i2
+    text: un e-mail către profesor
+  - id: i3
+    text: o ridicare din umeri
+  - id: i4
+    text: zâmbetul
+  categories:
+  - id: c1
+    text: comunicare verbală (cu cuvinte)
+  - id: c2
+    text: comunicare nonverbală
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Cuvintele (rostite sau scrise) aparțin comunicării verbale; gesturile și mimica, celei nonverbale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Comunicarea poate fi **verbală** (prin cuvinte, orală sau scrisă) și **nonverbală** (gesturi, mimică, postură). În clasă, cele două se completează: un mesaj clar are cuvinte potrivite și un limbaj corporal care nu le contrazice.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Un profesor spune „Sunt foarte atent” și privește telefonul. Ce se întâmplă?
+  options:
+  - id: a
+    text: Mesajul este perfect clar și coerent.
+    feedback: Gestul contrazice cuvintele.
+    misconception: comunicare-doar-cuvinte
+  - id: b
+    text: Nu se comunică absolut nimic.
+    feedback: Atitudinea transmite un mesaj.
+    misconception: comunicare-doar-cuvinte
+  - id: c
+    text: Mesajul nonverbal contrazice mesajul verbal.
+  answer:
+    correct:
+    - c
+  on_correct: Când verbalul și nonverbalul se contrazic, mesajul devine confuz.
+  review_card: true
+serves:
+- XI.CS.1.1

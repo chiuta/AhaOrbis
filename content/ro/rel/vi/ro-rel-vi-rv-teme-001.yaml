@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rv-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z13rvvi-d4-2
+- rel.z13rvvi-d4-1
+- rel.z13rvvi-d2-1
+- rel.z13rvvi-d2-3
+id: ro-rel-vi-rv-teme-001
+title: 'Domeniile programei de Religie (ortodox de rit vechi), clasa a VI-a: unde se așază temele'
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.3.2
+  difficulty: 1
+  prompt: Profesorul de Religie pregătește lecția „Pelerinaje și procesiuni creștine” (cultul ortodox de rit vechi, clasa a VI-a). Sub ce domeniu al programei o trece în planificare?
+  options:
+  - id: a
+    text: Viața comunității și sărbătorile creștine
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Aici se grupează teme precum „Efortul pentru schimbarea vieții”; domeniul „Iubirea lui Dumnezeu și răspunsul omului” nu este cel căutat.
+    misconception: amestec-domenii
+  - id: c
+    text: Dumnezeu se face cunoscut omului
+    feedback: Aici se grupează teme precum „Iisus Hristos, Mântuitorul lumii”; domeniul „Dumnezeu se face cunoscut omului” nu este cel căutat.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Pelerinaje și procesiuni creștine” se planifică în domeniul „Viața comunității și sărbătorile creștine” (al patrulea din 4).
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VI.CS.3.1
+  - VI.CS.3.3
+  difficulty: 2
+  prompt: Fiecare temă din programa de Religie (cultul ortodox de rit vechi, clasa a VI-a) aparține unui singur domeniu. Alege domeniul potrivit pentru fiecare temă.
+  items:
+  - id: i1
+    text: Pelerinaje și procesiuni creștine
+  - id: i2
+    text: Înălțarea Domnului Iisus Hristos
+  - id: i3
+    text: Iisus Hristos, Mântuitorul lumii
+  - id: i4
+    text: Tradiții de Crăciun; tradiții de Paști
+  categories:
+  - id: c1
+    text: Viața comunității și sărbătorile creștine
+  - id: c2
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c1
+  on_correct: Domeniul „Viața comunității și sărbătorile creștine” cuprinde aici „Tradiții de Crăciun; tradiții de Paști” și „Pelerinaje și procesiuni creștine”; domeniul „Dumnezeu se face cunoscut omului” cuprinde „Iisus Hristos, Mântuitorul lumii” și „Înălțarea Domnului Iisus Hristos”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.2.1
+  - VI.CS.3.3
+  prompt: 'Pentru clasa a VI-a (cultul ortodox de rit vechi), programa de Religie grupează cele 16 teme în 4 domenii: „Dumnezeu se face cunoscut omului” (6 teme); „Iubirea lui Dumnezeu și răspunsul omului” (4 teme); „Viața creștinului împreună cu semenii” (4 teme); „Viața comunității și sărbătorile creștine” (2 teme). Reține un reper: în domeniul „Iubirea lui Dumnezeu și răspunsul omului” prima temă este „Mărturii despre ajutorul primit de la Dumnezeu”, iar ultima „Mărturisirea credinței în Iisus Hristos”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.3.1
+  difficulty: 2
+  prompt: Pentru domeniul „Iubirea lui Dumnezeu și răspunsul omului” (clasa a VI-a, cultul ortodox de rit vechi), ce temă poate fi inclusă în planificare?
+  options:
+  - id: a
+    text: Efortul pentru schimbarea vieții
+  - id: b
+    text: Tradiții de Crăciun; tradiții de Paști
+    feedback: Tema „Tradiții de Crăciun; tradiții de Paști” este în domeniul „Viața comunității și sărbătorile creștine”, nu în „Iubirea lui Dumnezeu și răspunsul omului”.
+    misconception: amestec-domenii
+  - id: c
+    text: Rugăciunea „Tatăl nostru”
+    feedback: Tema „Rugăciunea „Tatăl nostru”” este în domeniul „Viața creștinului împreună cu semenii”, nu în „Iubirea lui Dumnezeu și răspunsul omului”.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: „Efortul pentru schimbarea vieții” este o temă a domeniului „Iubirea lui Dumnezeu și răspunsul omului”, al doilea domeniu din programă.
+serves:
+- VI.CS.2.1
+- VI.CS.3.1
+- VI.CS.3.2
+- VI.CS.3.3

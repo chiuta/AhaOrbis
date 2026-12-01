@@ -1,0 +1,323 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie romano-catolic RO, III–IV, OMEN 5001/2014 annex 3). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-rc-primar-iv
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul romano-catolic de limba română, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul romano-catolic de limba română, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu, fișierul OMEN 5001_RELIGII.pdf)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) and, for the content tables, from page images, from the ministry-published PDF compilation of the approved programmes (OMEN 5001_RELIGII.pdf, hosted on rocnee.eu, the site of the național curriculum and assessment centre). The title page of the cult's programme says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5001 / 02.12.2014', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a IV-a: the three general competences, the specific competences of this class (own column of the table, spelling normalised to comma-below diacritics) and the topic titles of the content table (three domains; the dash-marked topic lines of this class column, without the bold sub-headings). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the explanatory parentheses of topics, prayers, biblical texts, methodological suggestions. Concept-to-CS links and the domain-to-competence mapping are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Analizarea comportamentului propriu sau al altor persoane în diferite situații, din perspectiva valorilor religioase
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Descoperirea roadelor Duhului Sfânt în comportamentul diferitelor persoane
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Analizarea unor noțiuni de vocabular referitoare la colaborarea umană
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Caracterizarea diferitelor tipuri de relații umane, din perspectiva virtuților creștine
+- id: IV.CS.2.3
+  cg: CG.2
+  text: Structurarea unui regulament bazat pe practicarea virtuților umane și teologale, în scopul bunei colaborări sociale
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Analizarea diferitelor roade ale Duhului Sfânt, manifestate prin atitudini și comportamente ale semenilor
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Analiza modului de manifestare a Duhului Sfânt în celebrările Bisericii
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu revelat omului ca iubire milostivă
+  items:
+  - Chemarea omului la fericire
+  - Fericirea creștină
+  - Libertate și responsabilitate
+  - Harul sfințitor
+  - Harul lucrător
+  - Păcatul și diversitatea sa
+- id: D2
+  area: om-societate
+  title: Răspunsul omului dat iubirii lui Dumnezeu
+  items:
+  - Virtutea Credinței
+  - Virtutea Speranței
+  - Virtutea Iubirii
+  - Virtutea Prudenței
+  - Virtutea Dreptății
+  - Virtutea Tăriei
+  - Virtutea Cumpătării
+- id: D3
+  area: om-societate
+  title: Omul în mijlocul semenilor săi
+  items:
+  - Bunătatea
+  - Smerenia
+  - Răbdarea
+  - Pacea
+  - Blândețea
+  - Bucuria
+  - Altruismul
+  - Sinceritatea
+  - Hărnicia
+  - Generozitatea
+  - Modestia
+  - Fidelitatea
+  - Ascultarea
+concepte:
+- id: rel.z11rciv-d1-1
+  domain: D1
+  title: Chemarea omului la fericire
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z11rciv-d1-2
+  domain: D1
+  title: Fericirea creștină
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z11rciv-d1-1
+- id: rel.z11rciv-d1-3
+  domain: D1
+  title: Libertate și responsabilitate
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z11rciv-d1-2
+- id: rel.z11rciv-d1-4
+  domain: D1
+  title: Harul sfințitor
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z11rciv-d1-3
+- id: rel.z11rciv-d1-5
+  domain: D1
+  title: Harul lucrător
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z11rciv-d1-4
+- id: rel.z11rciv-d1-6
+  domain: D1
+  title: Păcatul și diversitatea sa
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z11rciv-d1-5
+- id: rel.z11rciv-d2-1
+  domain: D2
+  title: Virtutea Credinței
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z11rciv-d2-2
+  domain: D2
+  title: Virtutea Speranței
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z11rciv-d2-1
+- id: rel.z11rciv-d2-3
+  domain: D2
+  title: Virtutea Iubirii
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z11rciv-d2-2
+- id: rel.z11rciv-d2-4
+  domain: D2
+  title: Virtutea Prudenței
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z11rciv-d2-3
+- id: rel.z11rciv-d2-5
+  domain: D2
+  title: Virtutea Dreptății
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z11rciv-d2-4
+- id: rel.z11rciv-d2-6
+  domain: D2
+  title: Virtutea Tăriei
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z11rciv-d2-5
+- id: rel.z11rciv-d2-7
+  domain: D2
+  title: Virtutea Cumpătării
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.z11rciv-d2-6
+- id: rel.z11rciv-d3-1
+  domain: D3
+  title: Bunătatea
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z11rciv-d3-2
+  domain: D3
+  title: Smerenia
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z11rciv-d3-1
+- id: rel.z11rciv-d3-3
+  domain: D3
+  title: Răbdarea
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z11rciv-d3-2
+- id: rel.z11rciv-d3-4
+  domain: D3
+  title: Pacea
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z11rciv-d3-3
+- id: rel.z11rciv-d3-5
+  domain: D3
+  title: Blândețea
+  serves:
+  - IV.CS.2.3
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z11rciv-d3-4
+- id: rel.z11rciv-d3-6
+  domain: D3
+  title: Bucuria
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z11rciv-d3-5
+- id: rel.z11rciv-d3-7
+  domain: D3
+  title: Altruismul
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.z11rciv-d3-6
+- id: rel.z11rciv-d3-8
+  domain: D3
+  title: Sinceritatea
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.8
+  prerequisites:
+  - rel.z11rciv-d3-7
+- id: rel.z11rciv-d3-9
+  domain: D3
+  title: Hărnicia
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.9
+  prerequisites:
+  - rel.z11rciv-d3-8
+- id: rel.z11rciv-d3-10
+  domain: D3
+  title: Generozitatea
+  serves:
+  - IV.CS.2.3
+  covers:
+  - D3.10
+  prerequisites:
+  - rel.z11rciv-d3-9
+- id: rel.z11rciv-d3-11
+  domain: D3
+  title: Modestia
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.11
+  prerequisites:
+  - rel.z11rciv-d3-10
+- id: rel.z11rciv-d3-12
+  domain: D3
+  title: Fidelitatea
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.12
+  prerequisites:
+  - rel.z11rciv-d3-11
+- id: rel.z11rciv-d3-13
+  domain: D3
+  title: Ascultarea
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.13
+  prerequisites:
+  - rel.z11rciv-d3-12

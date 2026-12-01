@@ -1,0 +1,123 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-v-operatii-zecimale-001
+title: Operații cu fracții zecimale
+concepts:
+- mat.d4-2
+misconceptions:
+- id: virgula-ignorata
+  description: Elevul ignoră virgula la aliniere sau la înmulțire.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: Cât este 0,7 + 0,25?
+  options:
+  - id: a
+    text: 0,32
+    feedback: '7 + 25 = 32 înseamnă că ai aliniat cifrele la dreapta. Virgulele se aliniază una sub alta: 0,70 + 0,25.'
+    misconception: virgula-ignorata
+  - id: b
+    text: 0,725
+    feedback: Nu se scriu cifrele una lângă alta.
+  - id: c
+    text: 0,95
+  answer:
+    correct:
+    - c
+  on_correct: 0,70 + 0,25 = 0,95.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.2.2
+  difficulty: 2
+  prompt: Calculează 3,6 − 1,45.
+  answer:
+    value: 2.15
+  verify:
+    sympy: 36/10-145/100
+  hints:
+  - Scrie 3,6 ca 3,60 și aliniază virgulele.
+  - Scade ca la numerele naturale, apoi pune virgula.
+  on_correct: 3,60 − 1,45 = 2,15.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.2.2
+  difficulty: 2
+  prompt: Calculează 2,4 · 0,5.
+  answer:
+    value: 1.2
+  verify:
+    sympy: 24/10*5/10
+  hints:
+  - Înmulțește 24 cu 5, ca și cum nu ar fi virgule.
+  - Numără zecimalele celor doi factori.
+  on_correct: '24 · 5 = 120, cu două zecimale: 1,20 = 1,2.'
+  on_wrong:
+  - match: 12
+    feedback: 12 ar fi 2,4 · 5. Numără zecimalele celor doi factori.
+    misconception: virgula-ignorata
+  - match: 0.12
+    feedback: 'Ai pus prea multe zecimale: produsul are 2 zecimale, adică 1,20.'
+    misconception: virgula-ignorata
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.2
+  prompt: La adunare și scădere aliniem virgulele. La înmulțire înmulțim ca la numerele naturale, apoi numărăm zecimalele ambilor factori și le punem în produs.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.2.2
+  - V.CS.6.2
+  difficulty: 2
+  prompt: Un caiet costă 3,75 lei. Cât costă 4 caiete, în lei?
+  answer:
+    value: 15
+  verify:
+    sympy: 375/100*4
+  hints:
+  - Înmulțește 3,75 cu 4.
+  - 375 · 4 și apoi 2 zecimale.
+  on_correct: 3,75 · 4 = 15,00 lei.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.2.2
+  - V.CS.6.2
+  difficulty: 3
+  prompt: Ana plătește cu 50 de lei trei cărți de câte 12,4 lei. Cât primește rest, în lei?
+  answer:
+    value: 12.8
+  verify:
+    sympy: 50-3*124/10
+  hints:
+  - Află mai întâi cât costă cele trei cărți.
+  - Scade costul din 50.
+  on_correct: 3 · 12,4 = 37,2 lei, iar 50 − 37,2 = 12,8 lei.
+serves:
+- V.CS.2.2
+- V.CS.6.2

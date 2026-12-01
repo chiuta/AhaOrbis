@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-istoria-baletului-169-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-x-prez-169-001
+title: Pașii pregătirii unei prezentări artistice
+concepts:
+- dan.cs-istoria-baletului-169-d1-1
+misconceptions:
+- id: cronologie-neglijata
+  description: Elevul crede că, într-o prezentare despre istoria baletului, ordinea cronologică a evenimentelor nu contează.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele pregătirii unei prezentări despre istoria baletului din secolele al XVII-lea–al XIX-lea.
+  items:
+  - id: e3
+    text: Organizarea ideilor în ordine cronologică
+  - id: e5
+    text: Susținerea prezentării în fața clasei
+  - id: e1
+    text: Alegerea temei și a întrebării de pornire
+  - id: e4
+    text: Repetarea expunerii, cu cronometrul
+  - id: e2
+    text: 'Căutarea surselor: cărți, înregistrări, programe de spectacol'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Pregătirea pornește de la temă, continuă cu documentarea și organizarea cronologică, apoi cu repetiția și susținerea.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Așază evenimentele din istoria baletului în secolul lor.
+  items:
+  - id: i1
+    text: Înființarea Academiei Regale de Dans la Paris (1661)
+  - id: i2
+    text: Premiera baletului Giselle la Paris (1841)
+  - id: i3
+    text: Ludovic al XIV-lea dansează în Ballet royal de la nuit (1653)
+  - id: i4
+    text: Premiera baletului Lacul lebedelor la Moscova (1877)
+  categories:
+  - id: c1
+    text: secolul al XVII-lea
+  - id: c2
+    text: secolul al XIX-lea
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Academia (1661) și Ballet royal de la nuit (1653) aparțin secolului al XVII-lea; Giselle (1841) și Lacul lebedelor (1877), secolului al XIX-lea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Într-o prezentare de istorie a baletului contează datele, numele și termenii specifici (academie, balet de curte, balet romantic). Aranjarea lor în ordine cronologică ajută publicul să urmărească evoluția.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: De ce verifici datele (de exemplu 1661 sau 1841) înainte de prezentare?
+  options:
+  - id: a
+    text: Pentru că publicul oricum nu reține datele, deci nu contează
+    feedback: Datele fixează evenimentele în timp; fără ele ordinea evoluției devine neclară.
+    misconception: cronologie-neglijata
+  - id: b
+    text: Ca ordinea evenimentelor să fie corectă și verificabilă
+  - id: c
+    text: Pentru ca prezentarea să dureze mai mult
+    feedback: Durata nu este un scop; contează corectitudinea și claritatea.
+  answer:
+    correct:
+    - b
+  on_correct: Datele verificate fac cronologia corectă, iar afirmațiile pot fi controlate de ceilalți.
+  review_card: true
+serves:
+- X.CS.1.1

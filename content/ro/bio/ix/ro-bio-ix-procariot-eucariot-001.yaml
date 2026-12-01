@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-bio-ix-procariot-eucariot-001
+title: Celula procariotă și celula eucariotă
+lang: ro
+programme: ro-bio-tc-ix
+grade: IX
+concepts:
+- bio.celula
+serves:
+- IX.CS.2.1
+- IX.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: bacterie-nucleu
+  description: Elevul crede că bacteriile au nucleu delimitat de membrană.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care este diferența principală dintre o bacterie și o celulă de plantă?
+  options:
+  - id: a
+    text: bacteria are nucleu delimitat de membrană, iar planta nu
+    feedback: Bacteria nu are nucleu delimitat; celula de plantă, în schimb, are.
+    misconception: bacterie-nucleu
+  - id: b
+    text: bacteria nu are nucleu delimitat de membrană
+  - id: c
+    text: planta nu are membrană celulară
+    feedback: Toate celulele au membrană celulară.
+  - id: d
+    text: bacteria nu are ADN
+    feedback: Bacteria are ADN, dar nu într-un nucleu delimitat de membrană.
+  answer:
+    correct:
+    - b
+  on_correct: Celula procariotă are materialul genetic în citoplasmă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Clasifică organismele după tipul de celulă.
+  items:
+  - id: i1
+    text: bacterie
+  - id: i2
+    text: drojdie
+  - id: i3
+    text: celulă de frunză
+  - id: i4
+    text: celulă musculară
+  categories:
+  - id: c1
+    text: procariotă
+  - id: c2
+    text: eucariotă
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c2
+  on_correct: Bacteriile sunt procariote; fungii, plantele și animalele sunt eucariote.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: '**Procariotele** (bacterii, arhee) nu au nucleu și organite delimitate de membrană. **Eucariotele** (protiste, fungi, plante, animale) au nucleu și organite membranare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: 'Drojdia de bere este:'
+  options:
+  - id: a
+    text: o bacterie procariotă, fără nucleu delimitat
+    feedback: Drojdia este o ciupercă.
+  - id: b
+    text: un virus care infectează celulele plantelor
+    feedback: Virusurile nu au structură celulară.
+  - id: c
+    text: un organism eucariot unicelular
+  answer:
+    correct:
+    - c
+  on_correct: Drojdiile sunt fungi unicelulari.
+  review_card: true

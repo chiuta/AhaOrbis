@@ -1,0 +1,238 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rom-primar-iii
+  country: RO
+  lang: ro
+  discipline: rom
+  variant: primar
+  title: Limba și literatura română, clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 5
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Limba și literatura română, clasele a III-a și a IV-a (anexa nr. 2)
+    url: https://www.liis.ro/Documents/download/Programa_limba_si_literatura_romana_pentru_clasa_a_IV-a.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: omen-5003-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is taken from the full text of the programme, extracted as plain text from a mirror; diacritics normalised to comma-below. The text was read as two class columns by page layout; one trailing stray letter from the neighbouring column was removed from III.CS.1.5. Hours per week (III: 5) as in the presentation note. Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Receptarea de mesaje orale în diverse contexte de comunicare
+- id: CG.2
+  text: Exprimarea de mesaje orale în diverse situații de comunicare
+- id: CG.3
+  text: Receptarea de mesaje scrise în diverse contexte de comunicare
+- id: CG.4
+  text: Redactarea de mesaje în diverse situații de comunicare
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Extragerea unor informații de detaliu dintr-un text informativ sau literar accesibil
+- id: III.CS.1.2
+  cg: CG.1
+  text: Deducerea sensului unui cuvânt prin raportare la mesajul audiat în contexte de comunicare familiare
+- id: III.CS.1.3
+  cg: CG.1
+  text: Sesizarea unor regularități ale limbii prin raportare la mesaje audiate
+- id: III.CS.1.4
+  cg: CG.1
+  text: Manifestarea curiozității față de diverse tipuri de mesaje în contexte familiare
+- id: III.CS.1.5
+  cg: CG.1
+  text: Manifestarea unei atitudini deschise față de comunicare în condițiile neînțelegerii mesajului audiat
+- id: III.CS.2.1
+  cg: CG.2
+  text: Descrierea unui obiect/ unei ființe din universul apropiat pe baza unui plan simplu
+- id: III.CS.2.2
+  cg: CG.2
+  text: Povestirea unei întâmplări cunoscute pe baza unui suport adecvat din partea profesorului
+- id: III.CS.2.3
+  cg: CG.2
+  text: Prezentarea unei activități realizate individual sau în grup
+- id: III.CS.2.4
+  cg: CG.2
+  text: Participarea la interacțiuni pentru găsirea de soluții la probleme
+- id: III.CS.2.5
+  cg: CG.2
+  text: Adaptarea vorbirii la diferite situații de comunicare în funcție de partenerul de dialog
+- id: III.CS.3.1
+  cg: CG.3
+  text: Extragerea unor informații de detaliu din texte informative sau literare
+- id: III.CS.3.2
+  cg: CG.3
+  text: Formularea unui răspuns emoțional față de textul literar citit
+- id: III.CS.3.3
+  cg: CG.3
+  text: Formularea unei păreri despre o povestire/personajele acesteia
+- id: III.CS.3.4
+  cg: CG.3
+  text: Evaluarea conținutului unui text pentru a evidenția cuvinte-cheie și alte aspecte importante ale acestuia
+- id: III.CS.3.5
+  cg: CG.3
+  text: Sesizarea unor regularități ale limbii pe baza textului citit
+- id: III.CS.3.6
+  cg: CG.3
+  text: Aprecierea valorii cărților
+- id: III.CS.4.1
+  cg: CG.4
+  text: Aplicarea regulilor de despărțire în silabe la capăt de rând, de ortografie și de punctuație în redactarea de text
+- id: III.CS.4.2
+  cg: CG.4
+  text: Redactarea unor texte funcționale simple care conțin limbaj vizual și verbal
+- id: III.CS.4.3
+  cg: CG.4
+  text: Realizarea unei scurte descrieri ale unor elemente din mediul apropiat pornind de la întrebări de sprijin
+- id: III.CS.4.4
+  cg: CG.4
+  text: Povestirea pe scurt a unei întâmplări imaginate/ trăite
+- id: III.CS.4.5
+  cg: CG.4
+  text: Manifestarea disponibilității pentru transmiterea în scris a unor idei
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Receptarea mesajelor orale
+  items:
+  - 'Ascultarea textelor: informații de detaliu, sensul cuvintelor, curiozitate'
+  - Regularități ale limbii în mesaje audiate
+  - Atitudinea deschisă la neînțelegerea mesajului
+- id: D2
+  area: Limbă și comunicare
+  title: Exprimarea orală
+  items:
+  - Descrierea unui obiect sau a unei ființe după un plan
+  - Povestirea și prezentarea unei activități
+  - Interacțiunea pentru soluții și adaptarea vorbirii
+- id: D3
+  area: Limbă și comunicare
+  title: Receptarea mesajelor scrise
+  items:
+  - Informații de detaliu și cuvinte-cheie în texte
+  - Răspuns emoțional, păreri despre personaje, valoarea cărților
+  - 'Clase morfologice: substantiv, adjectiv, verb'
+- id: D4
+  area: Limbă și comunicare
+  title: Redactarea mesajelor
+  items:
+  - Despărțirea în silabe, ortografie și punctuație
+  - Texte funcționale cu limbaj vizual și verbal
+  - Descriere și povestire scrisă; disponibilitate pentru scris
+concepte:
+- id: rom.iii-ascultare
+  domain: D1
+  title: 'Ascultarea textelor: informații de detaliu, sensul cuvintelor, curiozitate'
+  serves:
+  - III.CS.1.1
+  - III.CS.1.2
+  - III.CS.1.4
+  covers:
+  - D1.1
+- id: rom.iii-regularitati-audiate
+  domain: D1
+  title: Regularități ale limbii în mesaje audiate
+  serves:
+  - III.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - rom.iii-ascultare
+- id: rom.iii-neintelegere
+  domain: D1
+  title: Atitudinea deschisă la neînțelegerea mesajului
+  serves:
+  - III.CS.1.5
+  covers:
+  - D1.3
+  prerequisites:
+  - rom.iii-regularitati-audiate
+- id: rom.iii-descriere-orala
+  domain: D2
+  title: Descrierea unui obiect sau a unei ființe după un plan
+  serves:
+  - III.CS.2.1
+  covers:
+  - D2.1
+- id: rom.iii-povestire-prezentare
+  domain: D2
+  title: Povestirea și prezentarea unei activități
+  serves:
+  - III.CS.2.2
+  - III.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - rom.iii-descriere-orala
+- id: rom.iii-interactiune
+  domain: D2
+  title: Interacțiunea pentru soluții și adaptarea vorbirii
+  serves:
+  - III.CS.2.4
+  - III.CS.2.5
+  covers:
+  - D2.3
+  prerequisites:
+  - rom.iii-povestire-prezentare
+- id: rom.iii-informatii-text
+  domain: D3
+  title: Informații de detaliu și cuvinte-cheie în texte
+  serves:
+  - III.CS.3.1
+  - III.CS.3.4
+  covers:
+  - D3.1
+- id: rom.iii-raspuns-literar
+  domain: D3
+  title: Răspuns emoțional, păreri despre personaje, valoarea cărților
+  serves:
+  - III.CS.3.2
+  - III.CS.3.3
+  - III.CS.3.6
+  covers:
+  - D3.2
+  prerequisites:
+  - rom.iii-informatii-text
+- id: rom.iii-clase-morfologice
+  domain: D3
+  title: 'Clase morfologice: substantiv, adjectiv, verb'
+  serves:
+  - III.CS.3.5
+  covers:
+  - D3.3
+  prerequisites:
+  - rom.iii-raspuns-literar
+- id: rom.iii-ortografie
+  domain: D4
+  title: Despărțirea în silabe, ortografie și punctuație
+  serves:
+  - III.CS.4.1
+  covers:
+  - D4.1
+- id: rom.iii-text-functional
+  domain: D4
+  title: Texte funcționale cu limbaj vizual și verbal
+  serves:
+  - III.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rom.iii-ortografie
+- id: rom.iii-descriere-povestire-scrisa
+  domain: D4
+  title: Descriere și povestire scrisă; disponibilitate pentru scris
+  serves:
+  - III.CS.4.3
+  - III.CS.4.4
+  - III.CS.4.5
+  covers:
+  - D4.3
+  prerequisites:
+  - rom.iii-text-functional

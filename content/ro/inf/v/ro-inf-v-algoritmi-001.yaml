@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-inf-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-inf-v-algoritmi-001
+title: 'Algoritm secvențial: ce valoare se afișează?'
+concepts:
+- inf.d7-3
+misconceptions:
+- id: var-fixa
+  description: Elevul crede că o variabilă își păstrează valoarea inițială și nu se modifică prin atribuire.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: 'O **variabilă** dintr-un algoritm este:'
+  options:
+  - id: a
+    text: o dată a cărei valoare se poate modifica pe parcurs
+  - id: b
+    text: o dată care nu se schimbă niciodată
+    feedback: Aceea este o constantă. Valoarea unei variabile se poate modifica prin atribuire.
+    misconception: var-fixa
+  - id: c
+    text: o instrucțiune de afișare
+    feedback: Afișarea este o operație, nu o dată.
+  answer:
+    correct:
+    - a
+  on_correct: Variabila stochează o valoare care poate fi modificată.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.2.3
+  difficulty: 2
+  prompt: 'Algoritm: citește $a$; calculează $b = a \cdot 2 + 3$; afișează $b$. Dacă $a = 5$, ce valoare se afișează?'
+  answer:
+    value: 13
+  verify:
+    sympy: 5*2+3
+  hints:
+  - Înlocuiește $a$ cu 5 în expresia lui $b$.
+  on_correct: $b=5\cdot 2+3=13$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.3
+  prompt: '**Structura secvențială:** instrucțiunile se execută una după alta, în ordinea în care sunt scrise. Un algoritm are date de intrare, prelucrări și date de ieșire.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.2.3
+  difficulty: 2
+  prompt: Același algoritm ($b = a \cdot 2 + 3$) pentru $a = 7$. Ce valoare se afișează?
+  answer:
+    value: 17
+  verify:
+    sympy: 7*2+3
+  hints:
+  - Înlocuiește $a$ cu 7.
+  on_correct: $7\cdot 2+3=17$.
+  review_card: true
+serves:
+- V.CS.2.2
+- V.CS.2.3

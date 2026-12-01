@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-elemente-de-improvizatie-instrumentala-270-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Elemente de improvizație instrumentală, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Elemente de improvizație instrumentală, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 270 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 270
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 270) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Audit 2026-12-01: CS 1.1-1.3 now contain only the competence statement (activity text had been merged into them); domains (ritmic, melodic, armonic) and their first-level bullets re-read from the page text; the repertory suggestions are not modelled as a domain; concept-to-CS links re-derived by content."
+  hours_per_week:
+    XI: 1
+competente_generale:
+- id: CG.1
+  text: Formarea abilității de a crea, adapta și varia materiale muzicale (ritmice, melodice și armonice) în funcție de genul, factura și forma unei piese sau a unei teme
+- id: CG.2
+  text: Dezvoltarea autonomiei și creativității în procesul de interpretare și improvizație, prin colaborare în cadrul ansamblurilor și prin manifestarea propriei personalități muzicale
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Conștientizarea particularităților ritmice caracteristice genurilor jazz, pop și rock, prin distingerea pulsației binare și ternare și prin familiarizarea cu utilizarea sincopelor și contratimpilor
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Conștientizarea particularităților melodice caracteristice genurilor jazz, pop și rock
+- id: XI.CS.1.3
+  cg: CG.1
+  text: 'Conștientizarea particularităților armonice caracteristice genurilor jazz, pop și rock'
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Dezvoltarea capacității de exprimare personală în cadrul procesului improvizatoric
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Dezvoltarea capacității de colaborare și interacțiune muzicală în cadrul ansamblului
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Dezvoltarea autonomiei și responsabilității în actul interpretativ
+domenii:
+- id: D1
+  area: Arte
+  title: Domeniul ritmic
+  items:
+  - pulsația binară și ternară în genurile jazz, pop, rock - audiții și reproducere după auz
+  - ritmul celulei ritmice specifice specifice pulsației ternare, triolet cu primele două optimi legate, relația dintre subdiviziune și accentuare - accentuarea părților slabe de timp, în percepția și asigurarea pulsației ternare și binare, așa- numitul swing feel / straight feel
+  - formule de acompaniament ritmic tipice pentru genurile swing, bossa nova, samba, funk, soul, blues, rock’n roll binar și ternar
+  - pattern-uri scurte, de 1 - 2 măsuri, exersarea aplicării lor în cotextul metric
+  - abordări de bază pentru improvizația colectivă - call & response, dialoguri ritmice
+  - forme muzicale uzuale - forma tipică de blues de 12 măsuri (12-bar blues) - frazele de 8 măsuri - (8-bar)
+- id: D2
+  area: Arte
+  title: Domeniul melodic
+  items:
+  - improvizația melodică pe game majore și minore
+  - improvizația melodică pe pentatonia minoră și majoră
+  - improvizația melodică pe variantele modului blues
+  - linia de bas de tip ”walking bass” simple, peste o armonie dată, folosind fundamentalele, cvintele și terțele acordurilor și note de pasaj/apogiaturi diatonice (pentru contrabasiști/chitariști bas și pianiști - mâna stângă)
+- id: D3
+  area: Arte
+  title: Domeniul armonic
+  items:
+  - relații armonice fundamentale în tonalitate majoră și minoră (I–IV–V, II–V–I, I–VI–II–V). Audiții, recunoașterea acestor cadențe auditiv. În cazul instrumentelor polifonice aceste cadențe vor fi cântate ca succesiuni de acorduri, în tonalitățile cu până la 4 alterații, în cazul instrumentelor monodice se vor cânta arpegiat acordurile din cadență
+  - acompaniamente funcționale pe baza notației cifrate a armoniei -notația literală americană în armonia tonală
+  - îmbogățirea unei armonii date simple, formate din trisonuri, cu note adăugate trisonurilor, în context tonal - exerciții de recunoaștere auditivă; elevii de la instrumentele polifonice vor îngloba aceste note în arcordurile interpretate, cei de la intrumentele monodice vor ad[uga aceste note la trisonurile interpretate de profesor
+concepte:
+- id: ins.elemente-de-improvizatie-instrumentala-270-xi-d1-1
+  domain: D1
+  title: Domeniul ritmic
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+- id: ins.elemente-de-improvizatie-instrumentala-270-xi-d2-1
+  domain: D2
+  title: Domeniul melodic
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+- id: ins.elemente-de-improvizatie-instrumentala-270-xi-d3-1
+  domain: D3
+  title: Domeniul armonic
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3

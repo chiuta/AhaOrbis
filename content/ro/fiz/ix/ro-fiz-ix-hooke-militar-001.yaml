@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-militar-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-ix-hooke-militar-001
+title: Legea lui Hooke și forța elastică
+concepts:
+- fiz.forta-elastica
+misconceptions:
+- id: hooke-invers
+  description: Elevul crede că forța elastică scade când alungirea crește.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Resortul de recuperare al unui mecanism de armă este comprimat cu $\Delta\ell$. Cum depinde forța elastică $F$ cu care el revine, pentru deformări elastice mici?
+  options:
+  - id: a
+    text: $F$ este invers proporțională cu $\Delta\ell$
+    feedback: Forța crește odată cu deformarea; raportul $F/\Delta\ell$ este constanta $k$, nu inversul.
+    misconception: hooke-invers
+  - id: b
+    text: $F$ este direct proporțională cu $\Delta\ell$
+  - id: c
+    text: $F$ este constantă, indiferent de $\Delta\ell$
+    feedback: 'Forța elastică variază cu deformarea: dublând $\Delta\ell$, se dublează și $F$.'
+  answer:
+    correct:
+    - b
+  on_correct: 'Legea lui Hooke: $F=k\,\Delta\ell$, forța elastică este direct proporțională cu deformarea.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.3
+  difficulty: 1
+  prompt: Un resort de amortizare al unui vehicul militar are constanta elastică $k=40\,000\ \text{N/m}$ și este comprimat cu $\Delta\ell=0{,}02\ \text{m}$. Cât este modulul forței elastice, în newtoni?
+  answer:
+    value: 800
+  verify:
+    sympy: 40000*0.02
+  hints:
+  - Aplică $F=k\,\Delta\ell$, cu toate mărimile în unități SI.
+  on_correct: $F=40\,000\cdot0{,}02=800\ \text{N}$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: '**Legea lui Hooke** pentru resorturi din echipamente tehnice: la deformări elastice mici, modulul forței elastice este proporțional cu deformarea, $F=k\,\Delta\ell$. Constanta $k$ (în $\text{N/m}$) arată cât de rigid este resortul: un resort mai rigid dă o forță mai mare la aceeași deformare. Atenție: peste limita de elasticitate resortul rămâne deformat și legea nu se mai aplică.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Un resort de siguranță cu $k=1\,500\ \text{N/m}$ trebuie să dezvolte o forță de $60\ \text{N}$. Cu câți metri trebuie comprimat?
+  answer:
+    value: 0.04
+  verify:
+    sympy: 60/1500
+  hints:
+  - Din $F=k\,\Delta\ell$ rezultă $\Delta\ell=F/k$.
+  on_correct: $\Delta\ell=F/k=60/1500=0{,}04\ \text{m}$.
+serves:
+- IX.CS.2.2
+- IX.CS.3.3

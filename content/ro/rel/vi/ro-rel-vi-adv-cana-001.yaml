@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-vi-adv-cana-001
+title: Nunta din Cana și nevoile oamenilor
+lang: ro
+programme: ro-rel-adv-gimnaziu-vi
+grade: VI
+concepts:
+- rel.vi-d1-2
+- rel.vi-d1-3
+- rel.vi-d2-1
+serves:
+- VI.CS.1.1
+- VI.CS.1.2
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: teme
+  description: Elevul amestecă temele conținuturilor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: 'La tema „Împlinirea nevoilor oamenilor”, programa clasei a VI-a menționează:'
+  options:
+  - id: a
+    text: Cina cea de taină
+    feedback: Cina cea de taină apare la „Momente finale ale trăirii pe pământ”.
+    misconception: teme
+  - id: b
+    text: Botezul lui Isus
+    feedback: Botezul apare la „Pregătirea pentru lucrare”.
+    misconception: teme
+  - id: c
+    text: Nunta din Cana
+  answer:
+    correct:
+    - c
+  on_correct: Nunta din Cana este exemplul menționat la această temă.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VI.CS.1.1
+  - VI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește episodul cu tema din programă.
+  left:
+  - id: l1
+    text: Nunta din Cana
+  - id: l2
+    text: Ispitirile
+  - id: l3
+    text: Intrarea în Ierusalim
+  right:
+  - id: r1
+    text: Împlinirea nevoilor oamenilor
+  - id: r2
+    text: Pregătirea pentru lucrare
+  - id: r3
+    text: Momente finale ale trăirii pe pământ
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Temele urmează viața și lucrarea Domnului Isus.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.1
+  - VI.CS.1.2
+  prompt: 'Programa clasei a VI-a urmărește viața Domnului Isus: **pregătirea pentru lucrare** (botezul, ispitirile, primii ucenici) și **împlinirea nevoilor oamenilor** (nunta din Cana, femeia samariteană, fericirile).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Unde apare „botezul lui Isus” în conținuturi?
+  options:
+  - id: a
+    text: Împlinirea nevoilor oamenilor
+    feedback: Aceasta cuprinde nunta din Cana, întâlnirea cu femeia samariteană și fericirile.
+    misconception: teme
+  - id: b
+    text: Momente finale ale trăirii pe pământ
+    feedback: Aceasta cuprinde intrarea în Ierusalim, Cina cea de taină și judecata lui Hristos.
+    misconception: teme
+  - id: c
+    text: Pregătirea pentru lucrare
+  answer:
+    correct:
+    - c
+  on_correct: Botezul este la „Pregătirea pentru lucrare”.
+  review_card: true

@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-etnografie-si-folclor-280-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-xii-etnografie-si-folclor-280-001
+title: 'Structura programei: Etnografie și folclor, clasa a XII-a'
+concepts:
+- tmz.etnografie-si-folclor-280-xii-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'În programa de Etnografie și folclor pentru clasa a XII-a, competența specifică XII.CS.1.1 are textul «Este familiarizat cu principiile științifice și conceptele disciplinelor folcloristică, etnografie, culturologie». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: 'Corelează analitic și practic cunoștințele despre cultura tradițională cu performarea repertoriului folcloric'
+    feedback: 'Acesta este textul lui CG.2; în programa de Etnografie și folclor, XII.CS.1.1 nu se leagă de CG.2, ci de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Competența specifică nu se leagă de nicio competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: c
+    text: 'Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică'
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: în programa de Etnografie și folclor pentru clasa a XII-a, XII.CS.1.1 se leagă de CG.1, «Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: 'Programa de Etnografie și folclor (clasa a XII-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează XII.CS.1.2, «Determină/deduce valoarea identitară a culturii tradiționale»?'
+  options:
+  - id: a
+    text: 'Corelează analitic și practic cunoștințele despre cultura tradițională cu performarea repertoriului folcloric'
+    feedback: 'CG.2 acoperă alt aspect al pregătirii la Etnografie și folclor; competența «Determină/deduce valoarea identitară a culturii tradiționale» este sub CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Competența specifică nu se leagă de nicio competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: c
+    text: 'Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică'
+  answer:
+    correct:
+    - c
+  on_correct: 'XII.CS.1.2 se află sub CG.1, «Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică», în programa de Etnografie și folclor a clasei a XII-a.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: '**Etnografie și folclor**, clasa a XII-a: programa are 2 competențe generale și 4 competențe specifice, iar conținutul este împărțit în 2 domenii de conținut (D1–D2). Fiecare competență specifică se leagă de o competență generală; de exemplu, XII.CS.2.1 («Operează în performare/interpretare cu racordurile creațiilor poetico-muzicale la contextele genuine specifice») se leagă de CG.2. Când pregătești o temă, încadreaz-o întâi în domeniul ei, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 3
+  prompt: 'Pregătești anul final de studiu la Etnografie și folclor (clasa a XII-a) și verifici cum se leagă XII.CS.2.1 («Operează în performare/interpretare cu racordurile creațiilor poetico-muzicale la contextele genuine specifice») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: Competența specifică nu se leagă de nicio competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: b
+    text: 'Corelează analitic și practic cunoștințele despre cultura tradițională cu performarea repertoriului folcloric'
+  - id: c
+    text: 'Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică'
+    feedback: 'CG.1 este o altă competență generală a programei de Etnografie și folclor; XII.CS.2.1 rămâne legată de CG.2.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'La Etnografie și folclor, în clasa a XII-a, XII.CS.2.1 este legată de CG.2, adică «Corelează analitic și practic cunoștințele despre cultura tradițională cu performarea repertoriului folcloric».'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.2.1

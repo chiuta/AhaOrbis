@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-cde-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10cdecp-d2-1
+id: ro-rel-cp-cde-domenii-001
+title: 'Domeniile programei, clasa pregătitoare: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie (cultul creștin după evanghelie, clasa pregătitoare), tema „Dumnezeu este întotdeauna cu noi – Prezența atotprezentă” face parte din domeniul...
+  options:
+  - id: a
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Dumnezeu ne-a creat din iubire și vrea să-L iubim pe El”.
+    misconception: domeniu-confuz
+  - id: b
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Dumnezeu ne învață să ne iubim și să ne ajutăm unii pe alții”.
+  - id: c
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Dumnezeu este întotdeauna cu noi – Prezența atotprezentă” apare în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: 'La clasa pregătitoare, așază fiecare temă în domeniul programei de Religie din care face parte: „Iubirea lui Dumnezeu și răspunsul omului” sau „Viața creștinului împreună cu semenii”.'
+  items:
+  - id: i1
+    text: Dumnezeu ne-a creat din iubire și vrea să-L iubim pe El
+  - id: i2
+    text: Dumnezeu este Creatorul și Stăpânul Universului
+  - id: i3
+    text: Dumnezeu ne învață să ne iubim și să ne ajutăm unii pe alții
+  - id: i4
+    text: Dumnezeu a creat familia, locul unde învățăm să iubim
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Viața creștinului împreună cu semenii
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Dumnezeu ne-a creat din iubire și vrea să-L iubim pe El” și „Dumnezeu este Creatorul și Stăpânul Universului” țin de domeniul „Iubirea lui Dumnezeu și răspunsul omului”; „Dumnezeu ne învață să ne iubim și să ne ajutăm unii pe alții” și „Dumnezeu a creat familia, locul unde învățăm să iubim” țin de domeniul „Viața creștinului împreună cu semenii”.
+  serves:
+  - CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În clasa pregătitoare, programa de Religie (cultul creștin după evanghelie) are 27 teme, împărțite în patru domenii: „Iubirea lui Dumnezeu și răspunsul omului” – 5 teme; „Dumnezeu se face cunoscut omului” – 6 teme; „Viața creștinului împreună cu semenii” – 12 teme; „Mari sărbători creștine” – 4 teme. Prima temă a programei este „Dumnezeu ne-a creat din iubire și vrea să-L iubim pe El”, iar ultima este „Ziua Învierii, motiv de bucurie și speranță”. Orice temă o poți așeza căutând mai întâi domeniul în care apare.'
+  serves:
+  - CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: La clasa pregătitoare, în care dintre cele patru domenii ale programei de Religie se află tema „Ziua Învierii, motiv de bucurie și speranță”?
+  options:
+  - id: a
+    text: Mari sărbători creștine
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Dumnezeu ne-a creat din iubire și vrea să-L iubim pe El”.
+  - id: c
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Dumnezeu ne învață să ne iubim și să ne ajutăm unii pe alții”.
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Ziua Învierii, motiv de bucurie și speranță” încheie programa din clasa pregătitoare, în domeniul „Mari sărbători creștine”.
+  serves:
+  - CS.3.1
+serves:
+- CS.3.1

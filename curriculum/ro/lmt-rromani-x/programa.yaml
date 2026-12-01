@@ -1,0 +1,605 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted; a teacher / native speaker of the language must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-rromani-x
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: tc+cs
+  title: Limba și literatura rromani maternă, clasa a X-a (TC+CS)
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 152: Programa școlară Limba și literatura rromani maternă, clasa a X-a (TC+CS) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_152_Limba_rromani_materna_TC_CS_X-XII.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the copy of the project published on rocnee.eu on 21 May 2026 (Anexa nr. 152); it is a consultation draft with no order number, so the status stays draft-consultation and it was not compared with any approved text. Taken over: the general competences, all specific competences (17 CS; spelling normalised to comma-below diacritics, extraction spacing repaired) and the content domains as the project's condensation (domain names and item titles restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); each dash bullet of the 'Conținuturi' table is an item, the lettered sub-headings (a) fonetic, b) morfosintactic ...) being prefixed to their first bullet; the specialisation (CS) column and the deepening activities were not extracted). Not extracted: the activity examples, the methodological suggestions and the references. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The annex covers classes X–XII in one file; the content of XI–XII is the project's condensation of the 'Teme' and 'Concepte' table. The lesson is AI-drafted, written in Romanian, and needs review by a teacher of this programme. Weekly hours (X: 5) set on 2026-11-30 by interpretation: TC 3 + CS 2 of the filologie profile (plan 1.4 of OMEC 6932/2025 (Monitorul Oficial 5 bis/8.I.2026), Anexa 1, cadre plans 1.1–1.23 for liceu teaching in minority languages; TC 3/3/2/2, CS 2/2/2/2). Profiles without CS take the TC part only (3); the plan gives CS rows only to filologie, științe sociale and the pedagogic profiles. This matches the sums recorded for the Romanian programmes `rom-cs-filologie-*` and `rom-cs-stsoc-*`. Content table of class X re-checked on the rendered pages of the rocnee.eu PDF (re-verification 2026-12-01): domain boundaries confirmed, the items previously omitted (registrele limbii; epice și lirice; nonverbal și paraverbal; B) Receptarea diverselor tipuri de mesaje; C) Texte recomandate) added to domain 3 (Elemente de construcție a comunicării), and the misplaced pronunțarea corectă moved there."
+  hours_per_week:
+    X: 5
+competente_generale:
+- id: CG.1
+  text: Receptarea mesajului oral și scris în diferite situații de comunicare
+- id: CG.2
+  text: Producerea mesajului oral și scris în diferite situații de comunicare
+- id: CG.3
+  text: Interacțiunea orală și scrisă
+- id: CG.4
+  text: Medierea culturală în context plurilingv și pluricurricular
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Înțelegerea globală a mesajului oral sau scris, formulat într-un limbaj standard sau colocvial, întâlnit în mod normal în viața personală, socială sau profesională
+- id: X.CS.1.2
+  cg: CG.1
+  text: Identificarea unor informații esențiale dintr-un discurs oral sau scris extins, pe teme de interes personal sau profesional
+- id: X.CS.1.3
+  cg: CG.1
+  text: Sesizarea deosebirii dintre ambiguitate și claritate într-un mesaj oral sau scris
+- id: X.CS.1.4
+  cg: CG.1
+  text: Recunoașterea diferitelor structuri discursive dintr-un mesaj oral sau scris
+- id: X.CS.1.5
+  cg: CG.1
+  text: Realizarea lecturii unor texte literare/nonliterare pe teme actuale, ca activitate independentă
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Susținerea unui monolog: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere, pe teme diverse'
+- id: X.CS.2.2
+  cg: CG.2
+  text: 'Susținerea unui discurs public, pe teme diverse: anunțul și expunerea adresate unui auditoriu'
+- id: X.CS.2.3
+  cg: CG.2
+  text: 'Producerea unui text scris: scrierea creativă (relatarea unor experiențe) și redactarea de eseuri sau rapoarte pe teme diverse'
+- id: X.CS.2.4
+  cg: CG.2
+  text: Utilizarea strategiilor de producere orală și scrisă
+- id: X.CS.3.1
+  cg: CG.3
+  text: Participarea la interacțiuni orale, în varii situații de viață sau pornind de la textele citite
+- id: X.CS.3.2
+  cg: CG.3
+  text: Participarea la interacțiuni scrise, în diferite situații de viață sau pornind de la textele citite
+- id: X.CS.3.3
+  cg: CG.3
+  text: Utilizarea eficientă a strategiilor de interacțiune orală și scrisă
+- id: X.CS.4.1
+  cg: CG.4
+  text: Facilitarea înțelegerii raportului dintre mesajul global și informațiile detaliate, legate de situații concrete de viață sau desprinse din texte literare/nonliterare, prin realizarea unor prezentări orale/scrise
+- id: X.CS.4.2
+  cg: CG.4
+  text: Prezentarea orală sau scrisă a raportului dintre informațiile explicite și implicite identificate într-un text literar/nonliterar, transpunând informațiile dintr-un tip de comunicare în altul.
+- id: X.CS.4.3
+  cg: CG.4
+  text: Formularea argumentată a asemănărilor și a deosebirilor dintre mesajele unor texte literare /nonliterare, în vederea comparării propriului punct de vedere cu cel al colegilor
+- id: X.CS.4.4
+  cg: CG.4
+  text: Stabilirea unor legături între experiența de lectură și experiența de viață, pentru compararea propriilor principii și valori cu principiile și valorile celuilalt
+- id: X.CS.4.5
+  cg: CG.4
+  text: Stimularea dialogului intercultural, prin exprimarea înțelegerii și a aprecierii față de sentimentele și opiniile celuilalt
+domenii:
+- id: D1
+  area: limba-comunicare
+  title: Comunicare orală
+  items:
+  - 'tipuri: dezbaterea; interviul de angajare'
+  - actualizarea regulilor, a tehnicilor și a structurii dialogului
+  - 'tipuri: monolog argumentativ'
+  - actualizarea regulilor, a tehnicilor și a structurii monologului
+  - conținutul discursului (adecvarea la tema expunerii, a dialogului; pertinența intervențiilor, claritatea ideilor, înlănțuirea logică a acestora)
+  - 'componenta verbală (utilizarea corectă a aspectelor de ordin fonetic, lexical, a aspectelor de sintaxă a propoziției și a frazei; utilizarea adecvată a regulilor și procedeelor care asigură organizarea generală a unui text: legătura între fraze, coerența între părți, structura textuală narativă, descriptivă, argumentativă, utilizarea regulilor și procedeelor care determină folosirea limbii în context: utilizarea registrelor limbii, a normelor de interacțiune verbală, adaptarea la parametrii situației de comunicare etc.)'
+  - 'componenta nonverbală (elemente chinestezice: privire, atitudini corporale, mișcări, gesturi, expresia feței; poziția locutorilor etc.) și componenta paraverbală (vocea: calitate, debit, inflexiuni, intonație, pauze etc.)'
+- id: D2
+  area: limba-comunicare
+  title: Receptarea și producerea textului scris
+  items:
+  - 'Compuneri școlare: referat, comentariu, analiză, proiecte'
+  - 'Texte de tip funcțional: cerere, proces-verbal, curriculum vitae, scrisoare.'
+  - 'Niveluri de constituire a mesajului: fonetic, ortografic și de punctuație'
+- id: D3
+  area: limba-comunicare
+  title: Elemente de construcție a comunicării
+  items:
+  - pronunțarea corectă (pronunțarea și scrierea corectă a numelor proprii, pronunții hipercorecte)
+  - pronunțarea nuanțată (ton, pauză, intonație)
+  - norme ortografice și de punctuație
+  - 'morfosintactic: folosirea corectă a formelor flexionare (forme flexionare ale verbului, adjective cu grade de comparație, numerale, pronume, etc.)'
+  - utilizarea corectă a elementelor de relație (prepoziții, conjuncții, pronume relative, interjecții, pronume relative etc.)
+  - 'lexico-semantic: utilizarea variantelor lexicale literare'
+  - utilizarea corectă a unităților frazeologice
+  - sens denotativ, sensuri conotative
+  - 'stilistico-textual: calitățile generale ale stilului: claritate, specificitate, precizie, corectitudine, variație stilistică, simetrie, naturalețe, cursivitate'
+  - stil direct și stil indirect
+  - stilurile funcționale
+  - folosirea registrelor limbii (arhaic, popular, regional, argou, jargon)
+  - 'tipuri de texte și structura acestora: epice și lirice'
+  - 'nonverbal și paraverbal: rolul elementelor nonverbale și paraverbale: privire, gestică, mimică, spațiul dintre persoanele care comunică, tonalitate, ritmul vorbirii etc.'
+  - 'Receptarea diverselor tipuri de mesaje: informația verbală în mass media audio-vizuale (știri radio, știri TV)'
+  - 'Niveluri ale receptării: fonetic, ortografic și de punctuație: dificultăți de înțelegere a mesajului cauzate de forme incorecte de pronunțare'
+  - rolul semnelor ortografice și de punctuație în înțelegerea mesajelor scrise
+  - 'morfosintactic: ambiguități morfosintactice care îngreunează înțelegerea mesajului'
+  - 'lexico-semantic: interpretarea sensului cuvintelor în context'
+  - rolul câmpurilor semantice în interpretarea mesajelor scrise și orale
+  - 'stilistico-textual: rolul figurilor de stil'
+  - rolul elementelor arhaice și regionale în receptarea mesajelor
+  - receptarea în funcție de tipurile de texte (ficționale și nonficționale)
+  - receptarea în raport cu genurile și speciile literare în care se încadrează textele respective
+  - 'tipuri de texte și structura acestora: narativ, descriptiv, informativ, argumentativ'
+  - 'nonverbal și paraverbal: influența elementelor nonverbale și paraverbale asupra înțelegerii mesajului oral'
+  - 'Texte recomandate din literatura rromă și cea universală: Basme rrome culese de Barbu Constantinescu; Întâmplări din viața mea (Mothovimata andar murro ʒivipen), Isabela Bănică; Faraonii, Ion Agârbiceanu; Izgoniții, Katarina Taikon; Seară la bâlci, Katarina Taikon; Povești ursărești, C.S. Nicolaescu-Plopsor; Rromane paramića, Petre Copoiu; Nika de pe len, Alexandru Ruja-Gríbussy; Povestiri rrome, Irina Zrínyi-Gábor; Prețul libertății, Ursitoarele, A șaptea fiică – Mateo Maximoff; Te urasc Europa. Memoriile unui țigan al secolului XX, Vasile Ionescu; Țiganiada, Ion Budai Deleanu; Legile șatrei, Valerică Stănescu; Furtul cailor, Cântec de demult, Rromane taxtaja, Costică Bățălan; Pe-l droma, Bikinav tumenqe mirre asva Mateo Maximoff; O jertisaripen, Nina Vinkova; O angluno la phuveako, Luminița Mihai Cioabă; Miro barvalipen, Santino Spinelli; Bi kheresqo bi limoresqo, Rajko Djuric; Avela o dives amaro, Disoran Zekir'
+- id: D4
+  area: limba-comunicare
+  title: Elemente de interculturalitate
+  items:
+  - Tradiții, obiceiuri și sărbători ale comunității rrome
+  - Rolul simbolurilor, personalităților rrome.
+  - Elemente de cultură și civilizație rromă (viață cotidiană, educație, artă, gastronomie)
+  - Activități de promovare a diversității culturale prin proiecte școlare, campanii sau expoziții tematice.
+  - Compararea valorilor culturale rrome și românești.
+  - 'Analiza textelor multimodale: articole, afișe, materiale video, reclame.'
+  - Tradiții și obiceiuri rrome, trăsăturile culturii rromani reflectate în textele studiate sau în alte texte
+  - Proiecte privind formele actuale de manifestare a culturii rromani
+  - Literatura rromani din diferite țări
+concepte:
+- id: lmt.rromx-d1-1
+  domain: D1
+  title: 'tipuri: dezbaterea; interviul de angajare'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D1.1
+- id: lmt.rromx-d1-2
+  domain: D1
+  title: actualizarea regulilor, a tehnicilor și a structurii dialogului
+  serves:
+  - X.CS.3.1
+  - X.CS.3.3
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.rromx-d1-1
+- id: lmt.rromx-d1-3
+  domain: D1
+  title: 'tipuri: monolog argumentativ'
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D1.3
+  prerequisites:
+  - lmt.rromx-d1-2
+- id: lmt.rromx-d1-4
+  domain: D1
+  title: actualizarea regulilor, a tehnicilor și a structurii monologului
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  - X.CS.2.4
+  covers:
+  - D1.4
+  prerequisites:
+  - lmt.rromx-d1-3
+- id: lmt.rromx-d1-5
+  domain: D1
+  title: conținutul discursului (adecvarea la tema expunerii, a dialogului; pertinența intervențiilor, claritatea ideilor, înlănțuirea logică a acestora)
+  serves:
+  - X.CS.1.2
+  - X.CS.2.4
+  covers:
+  - D1.5
+  prerequisites:
+  - lmt.rromx-d1-4
+- id: lmt.rromx-d1-6
+  domain: D1
+  title: 'componenta verbală (utilizarea corectă a aspectelor de ordin fonetic, lexical, a aspectelor de sintaxă a propoziției și a frazei; utilizarea adecvată a regulilor și procedeelor care asigură organizarea generală a unui text: legătura între fraze, coerența între părți, structura textuală narativă, descriptivă, argumentativă, utilizarea regulilor și procedeelor care determină folosirea limbii în context: utilizarea registrelor limbii, a normelor de interacțiune verbală, adaptarea la parametrii situației de comunicare etc.)'
+  serves:
+  - X.CS.1.4
+  - X.CS.2.4
+  covers:
+  - D1.6
+  prerequisites:
+  - lmt.rromx-d1-5
+- id: lmt.rromx-d1-7
+  domain: D1
+  title: 'componenta nonverbală (elemente chinestezice: privire, atitudini corporale, mișcări, gesturi, expresia feței; poziția locutorilor etc.) și componenta paraverbală (vocea: calitate, debit, inflexiuni, intonație, pauze etc.)'
+  serves:
+  - X.CS.1.1
+  - X.CS.3.3
+  covers:
+  - D1.7
+  prerequisites:
+  - lmt.rromx-d1-6
+- id: lmt.rromx-d2-1
+  domain: D2
+  title: 'Compuneri școlare: referat, comentariu, analiză, proiecte'
+  serves:
+  - X.CS.2.3
+  - X.CS.2.4
+  covers:
+  - D2.1
+- id: lmt.rromx-d2-2
+  domain: D2
+  title: 'Texte de tip funcțional: cerere, proces-verbal, curriculum vitae, scrisoare.'
+  serves:
+  - X.CS.2.3
+  - X.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.rromx-d2-1
+- id: lmt.rromx-d2-3
+  domain: D2
+  title: 'Niveluri de constituire a mesajului: fonetic, ortografic și de punctuație'
+  serves:
+  - X.CS.2.3
+  - X.CS.2.4
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.rromx-d2-2
+- id: lmt.rromx-d3-1
+  domain: D3
+  title: pronunțarea corectă (pronunțarea și scrierea corectă a numelor proprii, pronunții hipercorecte)
+  serves:
+  - X.CS.2.4
+  - X.CS.3.3
+  covers:
+  - D3.1
+- id: lmt.rromx-d3-2
+  domain: D3
+  title: pronunțarea nuanțată (ton, pauză, intonație)
+  serves:
+  - X.CS.2.1
+  - X.CS.2.4
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.rromx-d3-1
+- id: lmt.rromx-d3-3
+  domain: D3
+  title: norme ortografice și de punctuație
+  serves:
+  - X.CS.2.3
+  - X.CS.2.4
+  covers:
+  - D3.3
+  prerequisites:
+  - lmt.rromx-d3-2
+- id: lmt.rromx-d3-4
+  domain: D3
+  title: 'morfosintactic: folosirea corectă a formelor flexionare (forme flexionare ale verbului, adjective cu grade de comparație, numerale, pronume, etc.)'
+  serves:
+  - X.CS.2.3
+  - X.CS.2.4
+  covers:
+  - D3.4
+  prerequisites:
+  - lmt.rromx-d3-3
+- id: lmt.rromx-d3-5
+  domain: D3
+  title: utilizarea corectă a elementelor de relație (prepoziții, conjuncții, pronume relative, interjecții, pronume relative etc.)
+  serves:
+  - X.CS.1.4
+  - X.CS.2.3
+  covers:
+  - D3.5
+  prerequisites:
+  - lmt.rromx-d3-4
+- id: lmt.rromx-d3-6
+  domain: D3
+  title: 'lexico-semantic: utilizarea variantelor lexicale literare'
+  serves:
+  - X.CS.2.3
+  - X.CS.2.4
+  covers:
+  - D3.6
+  prerequisites:
+  - lmt.rromx-d3-5
+- id: lmt.rromx-d3-7
+  domain: D3
+  title: utilizarea corectă a unităților frazeologice
+  serves:
+  - X.CS.2.3
+  - X.CS.2.4
+  covers:
+  - D3.7
+  prerequisites:
+  - lmt.rromx-d3-6
+- id: lmt.rromx-d3-8
+  domain: D3
+  title: sens denotativ, sensuri conotative
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  covers:
+  - D3.8
+  prerequisites:
+  - lmt.rromx-d3-7
+- id: lmt.rromx-d3-9
+  domain: D3
+  title: 'stilistico-textual: calitățile generale ale stilului: claritate, specificitate, precizie, corectitudine, variație stilistică, simetrie, naturalețe, cursivitate'
+  serves:
+  - X.CS.2.3
+  - X.CS.2.4
+  covers:
+  - D3.9
+  prerequisites:
+  - lmt.rromx-d3-8
+- id: lmt.rromx-d3-10
+  domain: D3
+  title: stil direct și stil indirect
+  serves:
+  - X.CS.2.3
+  - X.CS.4.2
+  covers:
+  - D3.10
+  prerequisites:
+  - lmt.rromx-d3-9
+- id: lmt.rromx-d3-11
+  domain: D3
+  title: stilurile funcționale
+  serves:
+  - X.CS.1.4
+  - X.CS.2.3
+  covers:
+  - D3.11
+  prerequisites:
+  - lmt.rromx-d3-10
+- id: lmt.rromx-d3-12
+  domain: D3
+  title: folosirea registrelor limbii (arhaic, popular, regional, argou, jargon)
+  serves:
+  - X.CS.2.2
+  - X.CS.3.3
+  covers:
+  - D3.12
+  prerequisites:
+  - lmt.rromx-d3-11
+- id: lmt.rromx-d3-13
+  domain: D3
+  title: 'tipuri de texte și structura acestora: epice și lirice'
+  serves:
+  - X.CS.1.4
+  - X.CS.1.5
+  covers:
+  - D3.13
+  prerequisites:
+  - lmt.rromx-d3-12
+- id: lmt.rromx-d3-14
+  domain: D3
+  title: 'nonverbal și paraverbal: rolul elementelor nonverbale și paraverbale: privire, gestică, mimică, spațiul dintre persoanele care comunică, tonalitate, ritmul vorbirii etc.'
+  serves:
+  - X.CS.1.1
+  - X.CS.3.3
+  covers:
+  - D3.14
+  prerequisites:
+  - lmt.rromx-d3-13
+- id: lmt.rromx-d3-15
+  domain: D3
+  title: 'Receptarea diverselor tipuri de mesaje: informația verbală în mass media audio-vizuale (știri radio, știri TV)'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  covers:
+  - D3.15
+  prerequisites:
+  - lmt.rromx-d3-14
+- id: lmt.rromx-d3-16
+  domain: D3
+  title: 'Niveluri ale receptării: fonetic, ortografic și de punctuație: dificultăți de înțelegere a mesajului cauzate de forme incorecte de pronunțare'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  covers:
+  - D3.16
+  prerequisites:
+  - lmt.rromx-d3-15
+- id: lmt.rromx-d3-17
+  domain: D3
+  title: rolul semnelor ortografice și de punctuație în înțelegerea mesajelor scrise
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  covers:
+  - D3.17
+  prerequisites:
+  - lmt.rromx-d3-16
+- id: lmt.rromx-d3-18
+  domain: D3
+  title: 'morfosintactic: ambiguități morfosintactice care îngreunează înțelegerea mesajului'
+  serves:
+  - X.CS.1.3
+  covers:
+  - D3.18
+  prerequisites:
+  - lmt.rromx-d3-17
+- id: lmt.rromx-d3-19
+  domain: D3
+  title: 'lexico-semantic: interpretarea sensului cuvintelor în context'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  covers:
+  - D3.19
+  prerequisites:
+  - lmt.rromx-d3-18
+- id: lmt.rromx-d3-20
+  domain: D3
+  title: rolul câmpurilor semantice în interpretarea mesajelor scrise și orale
+  serves:
+  - X.CS.1.3
+  covers:
+  - D3.20
+  prerequisites:
+  - lmt.rromx-d3-19
+- id: lmt.rromx-d3-21
+  domain: D3
+  title: 'stilistico-textual: rolul figurilor de stil'
+  serves:
+  - X.CS.1.4
+  - X.CS.4.2
+  covers:
+  - D3.21
+  prerequisites:
+  - lmt.rromx-d3-20
+- id: lmt.rromx-d3-22
+  domain: D3
+  title: rolul elementelor arhaice și regionale în receptarea mesajelor
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  covers:
+  - D3.22
+  prerequisites:
+  - lmt.rromx-d3-21
+- id: lmt.rromx-d3-23
+  domain: D3
+  title: receptarea în funcție de tipurile de texte (ficționale și nonficționale)
+  serves:
+  - X.CS.1.4
+  - X.CS.1.5
+  covers:
+  - D3.23
+  prerequisites:
+  - lmt.rromx-d3-22
+- id: lmt.rromx-d3-24
+  domain: D3
+  title: receptarea în raport cu genurile și speciile literare în care se încadrează textele respective
+  serves:
+  - X.CS.1.4
+  - X.CS.4.3
+  covers:
+  - D3.24
+  prerequisites:
+  - lmt.rromx-d3-23
+- id: lmt.rromx-d3-25
+  domain: D3
+  title: 'tipuri de texte și structura acestora: narativ, descriptiv, informativ, argumentativ'
+  serves:
+  - X.CS.1.4
+  - X.CS.1.5
+  covers:
+  - D3.25
+  prerequisites:
+  - lmt.rromx-d3-24
+- id: lmt.rromx-d3-26
+  domain: D3
+  title: 'nonverbal și paraverbal: influența elementelor nonverbale și paraverbale asupra înțelegerii mesajului oral'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  covers:
+  - D3.26
+  prerequisites:
+  - lmt.rromx-d3-25
+- id: lmt.rromx-d3-27
+  domain: D3
+  title: 'Texte recomandate din literatura rromă și cea universală: Basme rrome culese de Barbu Constantinescu; Întâmplări din viața mea (Mothovimata andar murro ʒivipen), Isabela Bănică; Faraonii, Ion Agârbiceanu; Izgoniții, Katarina Taikon; Seară la bâlci, Katarina Taikon; Povești ursărești, C.S. Nicolaescu-Plopsor; Rromane paramića, Petre Copoiu; Nika de pe len, Alexandru Ruja-Gríbussy; Povestiri rrome, Irina Zrínyi-Gábor; Prețul libertății, Ursitoarele, A șaptea fiică – Mateo Maximoff; Te urasc Europa. Memoriile unui țigan al secolului XX, Vasile Ionescu; Țiganiada, Ion Budai Deleanu; Legile șatrei, Valerică Stănescu; Furtul cailor, Cântec de demult, Rromane taxtaja, Costică Bățălan; Pe-l droma, Bikinav tumenqe mirre asva Mateo Maximoff; O jertisaripen, Nina Vinkova; O angluno la phuveako, Luminița Mihai Cioabă; Miro barvalipen, Santino Spinelli; Bi kheresqo bi limoresqo, Rajko Djuric; Avela o dives amaro, Disoran Zekir'
+  serves:
+  - X.CS.1.5
+  - X.CS.4.4
+  covers:
+  - D3.27
+  prerequisites:
+  - lmt.rromx-d3-26
+- id: lmt.rromx-d4-1
+  domain: D4
+  title: Tradiții, obiceiuri și sărbători ale comunității rrome
+  serves:
+  - X.CS.4.4
+  - X.CS.4.5
+  covers:
+  - D4.1
+- id: lmt.rromx-d4-2
+  domain: D4
+  title: Rolul simbolurilor, personalităților rrome.
+  serves:
+  - X.CS.4.4
+  - X.CS.4.5
+  covers:
+  - D4.2
+  prerequisites:
+  - lmt.rromx-d4-1
+- id: lmt.rromx-d4-3
+  domain: D4
+  title: Elemente de cultură și civilizație rromă (viață cotidiană, educație, artă, gastronomie)
+  serves:
+  - X.CS.4.1
+  - X.CS.4.5
+  covers:
+  - D4.3
+  prerequisites:
+  - lmt.rromx-d4-2
+- id: lmt.rromx-d4-4
+  domain: D4
+  title: Activități de promovare a diversității culturale prin proiecte școlare, campanii sau expoziții tematice.
+  serves:
+  - X.CS.2.2
+  - X.CS.4.1
+  - X.CS.4.5
+  covers:
+  - D4.4
+  prerequisites:
+  - lmt.rromx-d4-3
+- id: lmt.rromx-d4-5
+  domain: D4
+  title: Compararea valorilor culturale rrome și românești.
+  serves:
+  - X.CS.4.3
+  - X.CS.4.4
+  - X.CS.4.5
+  covers:
+  - D4.5
+  prerequisites:
+  - lmt.rromx-d4-4
+- id: lmt.rromx-d4-6
+  domain: D4
+  title: 'Analiza textelor multimodale: articole, afișe, materiale video, reclame.'
+  serves:
+  - X.CS.4.1
+  - X.CS.4.2
+  covers:
+  - D4.6
+  prerequisites:
+  - lmt.rromx-d4-5
+- id: lmt.rromx-d4-7
+  domain: D4
+  title: Tradiții și obiceiuri rrome, trăsăturile culturii rromani reflectate în textele studiate sau în alte texte
+  serves:
+  - X.CS.4.2
+  - X.CS.4.4
+  covers:
+  - D4.7
+  prerequisites:
+  - lmt.rromx-d4-6
+- id: lmt.rromx-d4-8
+  domain: D4
+  title: Proiecte privind formele actuale de manifestare a culturii rromani
+  serves:
+  - X.CS.4.1
+  - X.CS.4.5
+  covers:
+  - D4.8
+  prerequisites:
+  - lmt.rromx-d4-7
+- id: lmt.rromx-d4-9
+  domain: D4
+  title: Literatura rromani din diferite țări
+  serves:
+  - X.CS.1.5
+  - X.CS.4.3
+  - X.CS.4.4
+  covers:
+  - D4.9
+  prerequisites:
+  - lmt.rromx-d4-8

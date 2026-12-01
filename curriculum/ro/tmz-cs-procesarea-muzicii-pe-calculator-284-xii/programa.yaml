@@ -1,0 +1,166 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-procesarea-muzicii-pe-calculator-284-xii
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Procesarea muzicii pe calculator, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Procesarea muzicii pe calculator, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 284 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 284
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 9 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 284) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared with the page layout. Weekly hours (1) read from the budget-of-time table of the annex. Reviewer needed: a specialty teacher of this discipline. Re-audited on 2026-12-01 against the page layout of the source: domains are the printed content-table rows and items their first-level bullets (5 domains, 24 items; page headers, specialisation-column text and the repertoire tables are not content); concept-to-CS links are assigned by theme (project layer), no longer a rotation."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Identificarea elementelor fundamentale ale procesării muzicii cu ajutorul computerului
+- id: CG.2
+  text: Operarea echipamentelor și software-ului dedicate producției muzicale
+- id: CG.3
+  text: Valorificarea creativă a tehnologiilor digitale în realizarea de produse muzicale
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Recunoașterea principalelor componente ale lanțului electroacustic
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Descrierea noțiunilor de bază de acustică și a modului în care acestea influențează înregistrarea și redarea sunetului (amplitudine, frecvență, fază, spectru)
+- id: XII.CS.1.3
+  cg: CG.1
+  text: 'Explicarea rolului și modului de funcționare al formatelor și fișierelor audio digitale (WAV, MP3, AIFF, FLAC) și al protocolului MIDI. Parametri specifici: rată de eșantionare, bitrate'
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Utilizarea unui Digital Audio Workstation (DAW) pentru înregistrare, editare și mixaj de materiale sonore
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Aplicarea funcțiilor de bază ale efectelor audio (egalizare, compresie, reverberație, delay) în scopul obținerii unui sunet echilibrat
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Configurarea și integrarea perifericelor hardware (interfață audio, controler MIDI, microfon) într-un sistem de lucru funcțional
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Elaborarea unor mini-proiecte muzicale originale prin combinarea sunetelor acustice și electronice
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Experimentarea cu tehnici de sampling, sintetiză sonoră și aranjament muzical digital
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Prezentarea și argumentarea estetică a propriilor creații în contexte educaționale sau publice (portofolii, audiții, expoziții sonore)
+domenii:
+- id: D1
+  area: Arte
+  title: Noțiuni introductive de tehnologie muzicală
+  items:
+  - 'lanțul electroacustic: componente și funcționare (microfon, interfață audio, convertor AD-DA, boxe, căști, software)'
+  - tipuri de semnale și conexiuni (analogice și digitale)
+  - 'formate de fișiere audio: WAV, MP3, AIFF, FLAC – caracteristici, conversii, utilizări'
+  - 'noțiuni introductive despre protocolul MIDI: rol, mesaje, canale, controlere'
+  - 'elemente de acustică de bază: frecvență, amplitudine, fază, timbru, spectru'
+  - noțiuni despre percepția auditivă și calitatea sunetului
+- id: D2
+  area: Arte
+  title: Lucrul în mediul Digital Audio Workstation (DAW)
+  items:
+  - Interfața și funcțiile de bază ale unui DAW (piste, mixer, timeline, editare)
+  - 'înregistrarea audio: setări, nivele, monitorizare, export'
+  - 'editarea sunetului: tăiere, lipire, crossfade, normalizare'
+  - 'principii de mixaj: echilibru, panoramare, volum, spațialitate'
+  - 'efecte audio de bază: egalizare (EQ), compresie, reverberație, delay'
+  - organizarea fișierelor de proiect și fluxul de lucru digital
+- id: D3
+  area: Arte
+  title: Sinteză, sampling și procesare creativă a sunetului
+  items:
+  - 'principii de bază ale sintezei sonore: aditivă, substractivă, FM, granulară'
+  - 'sampling și resampling: import, editare, mapare, redare'
+  - 'manipularea sunetului: pitch shifting, time stretching, filtrare'
+  - utilizarea samplerelor și sintetizatoarelor virtuale
+- id: D4
+  area: Arte
+  title: Proiect muzical și expresie artistică digitală
+  items:
+  - etapele realizării unui proiect muzical digital (concept, planificare, producție, post-producție)
+  - tehnici de fuziune între sunet acustic și electronic
+  - criterii de apreciere estetică și funcțională a unei creații muzicale
+  - drepturi de autor și utilizare etică a resurselor audio
+- id: D5
+  area: Arte
+  title: Reflecție, evaluare și dezvoltare personală
+  items:
+  - evaluarea procesului de învățare și a progresului tehnic și artistic
+  - autoevaluare și reflecție asupra procesului creativ
+  - atitudini de colaborare, perseverență și receptivitate la feedback
+  - valorificarea tehnologiei ca mijloc de expresie și nu ca scop în sine
+concepte:
+- id: tmz.procesarea-muzicii-pe-calculator-284-xii-d1-1
+  domain: D1
+  title: Noțiuni introductive de tehnologie muzicală
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  - XII.CS.1.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+- id: tmz.procesarea-muzicii-pe-calculator-284-xii-d2-1
+  domain: D2
+  title: Lucrul în mediul Digital Audio Workstation (DAW)
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  - D2.6
+- id: tmz.procesarea-muzicii-pe-calculator-284-xii-d3-1
+  domain: D3
+  title: Sinteză, sampling și procesare creativă a sunetului
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+- id: tmz.procesarea-muzicii-pe-calculator-284-xii-d4-1
+  domain: D4
+  title: Proiect muzical și expresie artistică digitală
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+- id: tmz.procesarea-muzicii-pe-calculator-284-xii-d5-1
+  domain: D5
+  title: Reflecție, evaluare și dezvoltare personală
+  serves:
+  - XII.CS.3.3
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4

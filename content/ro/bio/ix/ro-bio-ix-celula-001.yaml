@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Not releasable until reviewers are registered (spec 08, ADR 0013).
+schema: heurion/lesson@0.2
+id: ro-bio-ix-celula-001
+title: Ce are planta și animalul nu?
+lang: ro
+programme: ro-bio-tc-ix
+grade: IX
+concepts:
+- bio.celula
+serves:
+- IX.CS.1.1
+- IX.CS.2.1
+- IX.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: nucleu-doar-animal
+  description: Elevul crede că doar celulele animale au nucleu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: O celulă din frunză are un perete rigid în jurul membranei, iar o celulă din țesutul muscular al unui animal nu. Ce arată asta?
+  options:
+  - id: a
+    text: Celula animală nu are nucleu
+    feedback: Ambele tipuri sunt eucariote și au nucleu.
+    misconception: nucleu-doar-animal
+  - id: b
+    text: Peretele celular apare în celula vegetală
+  - id: c
+    text: Celula vegetală nu are membrană celulară
+    feedback: Toate celulele au membrană celulară.
+  answer:
+    correct:
+    - b
+  on_correct: Peretele celular este caracteristic celulei vegetale.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Unde se găsește fiecare structură?
+  items:
+  - id: i1
+    text: perete celular
+  - id: i2
+    text: cloroplaste
+  - id: i3
+    text: nucleu
+  - id: i4
+    text: membrană celulară
+  - id: i5
+    text: mitocondrii
+  categories:
+  - id: c1
+    text: doar în celula vegetală
+  - id: c2
+    text: în ambele tipuri de celule
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+      i5: c2
+  on_correct: Peretele celular și cloroplastele lipsesc din celula animală.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: '**Cloroplastele** conțin clorofila și fac fotosinteza; **peretele celular** dă formă și sprijin. **Nucleul**, **membrana** și **mitocondriile** apar în ambele tipuri.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Ce structură permite celulei vegetale să facă fotosinteză?
+  options:
+  - id: a
+    text: peretele celular
+    feedback: Peretele sprijină celula, dar nu face fotosinteza.
+  - id: b
+    text: mitocondria
+    feedback: Mitocondria produce energie din substanțe organice (respirație).
+  - id: c
+    text: cloroplastul
+  answer:
+    correct:
+    - c
+  on_correct: În cloroplaste se află clorofila.
+  review_card: true

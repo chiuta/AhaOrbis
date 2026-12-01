@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-muzica-de-camera-289-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-muzica-de-camera-289-001
+title: 'Structura programei: Muzică de cameră, clasa a X-a'
+concepts:
+- ins.muzica-de-camera-289-x-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică X.CS.1.1: «Dezvoltarea capacității de a cânta în ansamblu coordonând intonația, ritmul și expresia muzicală cu ceilalți membri ai formației»?'
+  options:
+  - id: a
+    text: Cultivarea sensibilității estetice și a expresivității artistice
+    feedback: Această competență generală este alta; verifică legătura din programă.
+    misconception: cg-confundata
+  - id: b
+    text: Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, X.CS.1.1 se leagă de CG.1: «Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică X.CS.1.2: «Respectarea stilului și caracterului lucrărilor camerale din diferite perioade și genuri muzicale»?'
+  options:
+  - id: a
+    text: Cultivarea sensibilității estetice și a expresivității artistice
+    feedback: Această competență generală este alta; verifică legătura din programă.
+    misconception: cg-confundata
+  - id: b
+    text: Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, X.CS.1.2 se leagă de CG.1: «Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: Programa disciplinei **Muzică de cameră**, clasa a X-a, organizează conținutul pe domenii de conținut, iar fiecare competență specifică se leagă de o competență generală. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 3
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică X.CS.2.1: «Participarea activă și responsabilă la repetiții și la interpretările publice»?'
+  options:
+  - id: a
+    text: Cultivarea sensibilității estetice și a expresivității artistice
+  - id: b
+    text: Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului
+    feedback: Această competență generală este alta; verifică legătura din programă.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, X.CS.2.1 se leagă de CG.2: «Cultivarea sensibilității estetice și a expresivității artistice».'
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.2.1

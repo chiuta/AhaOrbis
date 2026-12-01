@@ -1,0 +1,265 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie evanghelic C.A., clasa a IV-a; OMEN 5001/2014, copy from rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-evca-primar-iv
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul evanghelic C.A., clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul evanghelic C.A., clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file 'OMEN 5001_RELIGII.pdf' published on rocnee.eu (Programe școlare – Învățământ primar), received from the user. The file begins with the text of order 5001/02.12.2014, whose Art. 3 approves the III–IV programmes of annex 3, hence status official; the copy was NOT compared with the Monitorul Oficial. 1 hour per week (stated in the presentation note). Read for clasa a IV-a: the three general competences, the seven specific competences of this class (own column of the two-column table) and the topic titles of the content table (headings and main bullets; Biblical references, parentheses and sub-points cut; domain assignment of a row follows the table layout). The cult's content table is given in German and in a Romanian translation ('traducere în limba română'); titles come from the Romanian translation. Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Compararea unor opinii cu semnificație religioasă, exprimate în raport cu diferite situații de viață
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Sintetizarea principalelor îndatoriri ale unui creștin, pe baza valorificării unor situații din viața cotidiană și a exemplelor unor persoane din Biblie
+- id: IV.CS.1.3
+  cg: CG.1
+  text: Analizarea modului în care sunt aplicate reguli de comportament creștin, în diferite contexte de viață familiare
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Descrierea comportamentelor relaționale din cadrul grupurilor de apartenență, prin raportare la valorile religioase
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Analizarea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Analiza semnificației unor evenimente religioase din viața comunității și a societății
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu conținuturi și semnificații creștine, din viața creștinilor
+domenii:
+- id: D1
+  area: om-societate
+  title: Omul, copilul lui Dumnezeu
+  items:
+  - Darurile lui Dumnezeu
+  - Dumnezeu este tatăl nostru dăruitor
+  - Obișnuința libertății
+  - Poporul Israel în Egipt și Moise
+  - Eliberarea Israelului
+  - A trăi cu poruncile lui Dumnezeu
+- id: D2
+  area: om-societate
+  title: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  items:
+  - Responsabilitățile omului față de sine, față de semeni și față de lumea creată
+  - Prin Iisus căpătăm speranță pentru această viață. Fericirile
+- id: D3
+  area: om-societate
+  title: Relația omului cu Dumnezeu
+  items:
+  - Omul este fidel față de Dumnezeu
+  - Ce unește și ce desparte Bisericile?
+  - Creștinii evanghelici, catolici și ortodocși au multe în comun
+  - 'Moartea: viața omului este limitată'
+  - Viziuni ale speranței și ale mângâierii
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Sărbătorim Crăciunul
+  - Îngerii, vestitorii păcii
+  - 'Pacea: dar dumnezeiesc și îndatorire umană'
+  - Răspândirea Evangheliei
+  - Rusaliile – un început nou
+  - Apostolul Pavel
+  - Și astăzi creștinii găsesc puterea de a-și mărturisi credința
+concepte:
+- id: rel.z10evcaiv-d1-1
+  domain: D1
+  title: Darurile lui Dumnezeu
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10evcaiv-d1-2
+  domain: D1
+  title: Dumnezeu este tatăl nostru dăruitor
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10evcaiv-d1-1
+- id: rel.z10evcaiv-d1-3
+  domain: D1
+  title: Obișnuința libertății
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10evcaiv-d1-2
+- id: rel.z10evcaiv-d1-4
+  domain: D1
+  title: Poporul Israel în Egipt și Moise
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10evcaiv-d1-3
+- id: rel.z10evcaiv-d1-5
+  domain: D1
+  title: Eliberarea Israelului
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10evcaiv-d1-4
+- id: rel.z10evcaiv-d1-6
+  domain: D1
+  title: A trăi cu poruncile lui Dumnezeu
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z10evcaiv-d1-5
+- id: rel.z10evcaiv-d2-1
+  domain: D2
+  title: Responsabilitățile omului față de sine, față de semeni și față de lumea creată
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10evcaiv-d2-2
+  domain: D2
+  title: Prin Iisus căpătăm speranță pentru această viață. Fericirile
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10evcaiv-d2-1
+- id: rel.z10evcaiv-d3-1
+  domain: D3
+  title: Omul este fidel față de Dumnezeu
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z10evcaiv-d3-2
+  domain: D3
+  title: Ce unește și ce desparte Bisericile?
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10evcaiv-d3-1
+- id: rel.z10evcaiv-d3-3
+  domain: D3
+  title: Creștinii evanghelici, catolici și ortodocși au multe în comun
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10evcaiv-d3-2
+- id: rel.z10evcaiv-d3-4
+  domain: D3
+  title: 'Moartea: viața omului este limitată'
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10evcaiv-d3-3
+- id: rel.z10evcaiv-d3-5
+  domain: D3
+  title: Viziuni ale speranței și ale mângâierii
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10evcaiv-d3-4
+- id: rel.z10evcaiv-d4-1
+  domain: D4
+  title: Sărbătorim Crăciunul
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10evcaiv-d4-2
+  domain: D4
+  title: Îngerii, vestitorii păcii
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10evcaiv-d4-1
+- id: rel.z10evcaiv-d4-3
+  domain: D4
+  title: 'Pacea: dar dumnezeiesc și îndatorire umană'
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10evcaiv-d4-2
+- id: rel.z10evcaiv-d4-4
+  domain: D4
+  title: Răspândirea Evangheliei
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10evcaiv-d4-3
+- id: rel.z10evcaiv-d4-5
+  domain: D4
+  title: Rusaliile – un început nou
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z10evcaiv-d4-4
+- id: rel.z10evcaiv-d4-6
+  domain: D4
+  title: Apostolul Pavel
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.z10evcaiv-d4-5
+- id: rel.z10evcaiv-d4-7
+  domain: D4
+  title: Și astăzi creștinii găsesc puterea de a-și mărturisi credința
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.z10evcaiv-d4-6

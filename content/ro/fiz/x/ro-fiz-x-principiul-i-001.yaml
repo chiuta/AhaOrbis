@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-sn-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-x-principiul-i-001
+title: 'Principiul I al termodinamicii: bilanțul energetic'
+concepts:
+- fiz.cssnx-d1-10
+misconceptions:
+- id: semn-lucru-mecanic
+  description: Elevul greșește semnele căldurii și lucrului mecanic în $\Delta U=Q-L$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Un gaz primește căldura $Q$ și efectuează lucrul mecanic $L$. Cum se scrie principiul I?
+  options:
+  - id: a
+    text: $\Delta U=Q-L$
+  - id: b
+    text: $\Delta U=Q+L$
+    feedback: 'Cu convenția programei, lucrul efectuat de gaz scade energia internă: $\Delta U=Q-L$.'
+    misconception: semn-lucru-mecanic
+  - id: c
+    text: $\Delta U=L-Q$
+    feedback: Căldura primită mărește energia internă; semnul lui $Q$ este plus.
+    misconception: semn-lucru-mecanic
+  answer:
+    correct:
+    - a
+  on_correct: $\Delta U=Q-L$ când $L$ este lucrul efectuat de gaz.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.3
+  difficulty: 1
+  prompt: Un gaz primește **500 J** sub formă de căldură și efectuează un lucru mecanic de **200 J**. Cu cât variază energia internă, în J?
+  answer:
+    value: 300
+  verify:
+    sympy: 500-200
+  hints:
+  - $\Delta U=Q-L$.
+  on_correct: '$\Delta U=500-200=300$ J: energia internă crește.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.4.1
+  prompt: '**Principiul I** este bilanțul energiei: $\Delta U=Q-L$. La o transformare **izocoră** $L=0$, deci $\Delta U=Q$; la una **izotermă** a gazului ideal $\Delta U=0$, deci $Q=L$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.3.4
+  difficulty: 2
+  prompt: La o destindere izotermă a gazului ideal, gazul efectuează **150 J**. Ce căldură primește, în J?
+  answer:
+    value: 150
+  verify:
+    sympy: '150'
+  hints:
+  - 'Izoterm la gaz ideal: $\Delta U=0$.'
+  on_correct: $\Delta U=0\Rightarrow Q=L=150$ J.
+  review_card: true
+serves:
+- X.CS.2.2
+- X.CS.3.3
+- X.CS.3.4
+- X.CS.4.1

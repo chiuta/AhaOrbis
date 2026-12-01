@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-tec-vi-proprietati-materiale-001
+title: Din ce facem cablul și din ce facem izolația?
+lang: ro
+programme: ro-tec-gimnaziu-vi
+grade: VI
+concepts:
+- tec.proprietati-materiale
+serves:
+- VI.CS.1.1
+- VI.CS.2.1
+estimated_minutes: 7
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: toate-conduc
+  description: Elevul crede că toate materialele conduc electricitatea.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Un cablu electric are miez metalic și înveliș de plastic. De ce?
+  options:
+  - id: a
+    text: amândouă conduc la fel
+    feedback: Plasticul este izolator electric.
+    misconception: toate-conduc
+  - id: b
+    text: metalul conduce curentul, plasticul izolează
+  - id: c
+    text: plasticul conduce curentul, iar metalul îl oprește
+    feedback: 'Este invers: metalul conduce curentul, iar plasticul este izolator.'
+    misconception: toate-conduc
+  answer:
+    correct:
+    - b
+  on_correct: Conductor la miez, izolator la exterior.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VI.CS.1.1
+  difficulty: 2
+  prompt: Potrivește materialul cu proprietatea lui.
+  left:
+  - id: l1
+    text: cupru
+  - id: l2
+    text: sticlă
+  - id: l3
+    text: cauciuc
+  - id: l4
+    text: lemn
+  right:
+  - id: r1
+    text: conduce bine electricitatea
+  - id: r2
+    text: transparentă
+  - id: r3
+    text: elastic, izolator electric
+  - id: r4
+    text: se prelucrează ușor (se taie, se rindeluiește)
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Alegem materialul după proprietăți.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.1
+  prompt: Alegem materialele după **proprietăți** (conductibilitate, rezistență, aspect, preț), nu doar după aspect.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.2.1
+  difficulty: 2
+  prompt: Care material este potrivit pentru mânerul unei șurubelnițe pentru electricieni?
+  options:
+  - id: a
+    text: oțel inoxidabil
+    feedback: Oțelul inoxidabil conduce curentul.
+    misconception: toate-conduc
+  - id: b
+    text: cupru electrolitic
+    feedback: Cuprul conduce foarte bine curentul; nu este potrivit pentru un mâner izolator.
+    misconception: toate-conduc
+  - id: c
+    text: plastic rezistent
+  answer:
+    correct:
+    - c
+  on_correct: Mânerul trebuie să fie izolator.
+  review_card: true

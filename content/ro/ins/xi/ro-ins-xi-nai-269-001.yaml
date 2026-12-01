@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-nai-269-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-nai-269-001
+title: 'Structura programei: Nai, clasa a XI-a'
+concepts:
+- ins.nai-269-xi-d1-3
+- ins.nai-269-xi-d1-4
+- ins.nai-269-xi-d2-3
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: În tabelul competențelor din programa de Nai (clasa a XI-a), rândul XI.CS.2.1 — «Consolidarea expresivității artistice, prin diverse procedee de emisie, atac și frazare» — este plasat sub care competență generală?
+  options:
+  - id: a
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: b
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+    feedback: Aceasta este CG.1; XI.CS.2.1 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+  answer:
+    correct:
+    - c
+  on_correct: 'Rândul XI.CS.2.1 este sub CG.2: «Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.1: «Redarea la prima vedere a unei partituri muzicale»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+  - id: b
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: c
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+    feedback: Aceasta este CG.2; XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programa clasei a XI-a, XI.CS.1.1 se leagă de CG.1: «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.3
+  prompt: 'Pe scurt, despre programa de **Nai** din clasa a XI-a (anexa nr. 269): 2 competențe generale, 6 competențe specifice, 6 domenii de conținut. Codul XI.CS.2.3 se descompune așa: XI = clasa, CS = competență specifică, 2 = grupul (CG.2), 3 = poziția în grup. Înainte de orice exercițiu, spune în ce domeniu stă tema, apoi care competență specifică o acoperă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: Din ce domeniu de conținut al programei de Nai, clasa a XI-a, face parte «tehnica instrumentală de virtuozitate»?
+  options:
+  - id: a
+    text: Elemente de tehnică instrumentală
+  - id: b
+    text: Elemente de notație și cultură muzicală
+    feedback: «tehnica instrumentală de virtuozitate» nu se află în domeniul «Elemente de notație și cultură muzicală»; caută-l în «Elemente de tehnică instrumentală».
+  - id: c
+    text: Aspecte interpretative
+    feedback: «tehnica instrumentală de virtuozitate» nu se află în domeniul «Aspecte interpretative»; caută-l în «Elemente de tehnică instrumentală».
+  answer:
+    correct:
+    - a
+  on_correct: «tehnica instrumentală de virtuozitate» face parte din domeniul «Elemente de tehnică instrumentală».
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.2.1
+- XI.CS.2.3

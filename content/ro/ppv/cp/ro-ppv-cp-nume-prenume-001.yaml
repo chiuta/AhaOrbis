@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ppv-other-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- ppv.z17cp-d2-1
+id: ro-ppv-cp-nume-prenume-001
+title: Prenume și nume de familie
+misconceptions:
+- id: nume-prenume
+  description: Elevul confundă prenumele cu numele de familie.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Ce este numele de familie?
+  options:
+  - id: a
+    text: Numele pe care ți-l spun prietenii
+    feedback: Numele de familie nu este o poreclă; el este diferit de prenume.
+  - id: b
+    text: Primul nume, cu care ești strigat acasă
+    feedback: Aceasta este descrierea prenumelui, nu a numelui de familie.
+    misconception: nume-prenume
+  - id: c
+    text: Numele pe care îl poartă întreaga familie
+  answer:
+    correct:
+    - c
+  on_correct: Numele de familie este numele pe care îl poartă întreaga familie.
+  serves:
+  - CS.1.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Trăsătură fizică sau preferință? Așază asemănările și diferențele dintre colegi.
+  items:
+  - id: i1
+    text: culoarea părului
+  - id: i2
+    text: înălțimea
+  - id: i3
+    text: jocul preferat
+  - id: i4
+    text: mâncarea preferată
+  categories:
+  - id: c1
+    text: Trăsătură fizică
+  - id: c2
+    text: Preferință
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Programa grupează asemănările și diferențele în trăsături fizice, preferințe și comportamente.
+  serves:
+  - CS.1.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'La clasa pregătitoare vorbim despre **identitatea personală**: importanța **prenumelui și numelui** și diferența dintre **prenume** și **numele de familie**. Un copil se aseamănă și se deosebește de colegi prin **trăsături fizice, preferințe și comportamente**.'
+  serves:
+  - CS.1.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Care este o preferință, nu o trăsătură fizică?
+  options:
+  - id: a
+    text: Culoarea preferată
+  - id: b
+    text: Înălțimea
+    feedback: Înălțimea este o trăsătură fizică, nu o preferință.
+  - id: c
+    text: Culoarea ochilor
+    feedback: Culoarea ochilor este o trăsătură fizică.
+  answer:
+    correct:
+    - a
+  on_correct: Preferințele țin de ce ne place; trăsăturile fizice țin de felul în care arătăm.
+  serves:
+  - CS.1.1
+serves:
+- CS.1.1

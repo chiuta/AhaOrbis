@@ -1,0 +1,80 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-cp-adunare-001
+title: Câte mere sunt în total?
+misconceptions:
+- id: scade-in-loc-sa-adune
+  description: Elevul scade când ar trebui să adune.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - CS.1.4
+  difficulty: 1
+  prompt: În coș sunt **8 mere**. Mai pui **3 mere**. Câte mere sunt acum?
+  answer:
+    value: 11
+  verify:
+    sympy: 8+3
+  hints:
+  - Pornește de la 8 și numără încă 3.
+  on_correct: $8 + 3 = 11$.
+  on_wrong:
+  - match: 5
+    feedback: Ai scăzut. Merele s-au adăugat.
+    misconception: scade-in-loc-sa-adune
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - CS.1.5
+  difficulty: 1
+  prompt: 'Ai 3 cutii cu câte **5 bomboane** fiecare. Adună: $5 + 5 + 5$.'
+  answer:
+    value: 15
+  verify:
+    sympy: 5+5+5
+  hints:
+  - 'Adună pe rând: 5 și 5, apoi încă 5.'
+  on_correct: $5 + 5 + 5 = 15$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - CS.1.6
+  prompt: 'Rezultatul unei adunări se numește **sumă** sau **total**. Rezultatul unei scăderi se numește **diferență**. Semnele: **+**, **−**, **=**.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - CS.1.4
+  difficulty: 1
+  prompt: Ai **12 baloane**. Se sparg **4**. Câte baloane rămân?
+  answer:
+    value: 8
+  verify:
+    sympy: 12-4
+  hints:
+  - Pornește de la 12 și numără înapoi 4.
+  on_correct: $12 - 4 = 8$.
+  review_card: true
+concepts:
+- mem.cp-adunare-scadere-31
+serves:
+- CS.1.4
+- CS.1.5
+- CS.1.6

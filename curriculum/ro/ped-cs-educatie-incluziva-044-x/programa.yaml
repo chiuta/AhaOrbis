@@ -1,0 +1,364 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-educatie-incluziva-044-x
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Educație incluzivă, clasa a X-a (CS, profil pedagogic)
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 044: Programa școlară pentru disciplina Educație incluzivă, clasa a X-a (CS, filiera vocațională, profilul pedagogic, mediere școlară și pedagogie generală) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_044_Educatie_%20incluziv%C4%83_cl%20X_CS_Pedagogic_Pedagogie_%20generala_%20si_%20Mediere_%20%C8%99colar.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 044 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu (profil pedagogic, mediere școlară și pedagogie generală); it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos left as in the annex; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (sub-points are folded into the item, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). 'x.CS.n.m' codes, the domain-to-competence links and the concept-to-CS links are the project's own layer. The lesson is AI-drafted and unreviewed; a teacher-training practitioner must review it. Weekly hours read on 2026-11-30 from the 'Precizări privind curriculumul de specialitate (CS)' table of the cadre plan for filiera vocațională, profil pedagogic, OMEC 4350/20.06.2025 (annexes 20 and 21, row Educație incluzivă, class X: 1). On 2026-11-30 the text of some CS that had absorbed the learning-activity examples (bulleted lines) and the start of the next CS during extraction was cut back to the competence sentence itself."
+  hours_per_week:
+    X: 1
+competente_generale:
+- id: CG.1
+  text: Analizează concepte, teorii și modele pedagogice pentru a interpreta rolul educației în dezvoltarea umană.
+- id: CG.2
+  text: Proiectează activități educaționale implementându-le pentru diferite categorii de educabili, conform nevoilor de învățare ale acestora.
+- id: CG.3
+  text: Evaluează activități educaționale derulate, pentru diferite categorii de educabili.
+- id: CG.4
+  text: Utilizează critic și responsabil resurse educaționale variate, pentru învățare și dezvoltare.
+- id: CG.5
+  text: Comunică eficient cu beneficiarii, părinții și alți factori interesați, pentru construirea unui mediu de învățare sigur și incluziv.
+- id: CG.6
+  text: Analizează critic cariera în domeniul educației, din perspectiva eticii profesionale.
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Definește conceptele fundamentale ale educației incluzive (incluziune, echitate, educație pentru toți) -Identificarea cuvintelor și expresiilor asociate educației incluzive prin activități digitale de brainstorming colaborativ (ex. Jamboard, Padlet)
+- id: X.CS.1.2
+  cg: CG.1
+  text: Analizează implicațiile educației incluzive la nivel microși macroeducațional
+- id: X.CS.2.1
+  cg: CG.2
+  text: Analizează documente de proiectare a activităților instructiv-educative incluzive, stabilind corelații între componentele acestora
+- id: X.CS.2.2
+  cg: CG.2
+  text: Identifică nevoile de învățare ale diferitelor categorii de copii/elevi
+- id: X.CS.3.1
+  cg: CG.3
+  text: Utilizează instrumente și criterii simple pentru a evalua impactul activităților de educație incluzivă
+- id: X.CS.3.2
+  cg: CG.3
+  text: Analizează eficiența activităților de educație incluzivă în raport cu nevoile și caracteristicile diverselor categorii de elevi.
+- id: X.CS.4.1
+  cg: CG.4
+  text: Selectează critic resurse educaționale în funcție de criterii de accesibilitate, diferențiere curriculară și relevanță pentru elevi cu cerințe educaționale speciale și nevoi diverse
+- id: X.CS.4.2
+  cg: CG.4
+  text: Adaptează etic și responsabil resursele educaționale în activitățile de educație incluzivă
+- id: X.CS.5.1
+  cg: CG.5
+  text: Aplică strategii de comunicare eficientă și empatică în contexte educaționale incluzive
+- id: X.CS.5.2
+  cg: CG.5
+  text: Identifică rolul și funcțiile fiecărui mediu educațional incluziv (familie, școală, organizații nonguvernamentale) în dezvoltarea personalității, în vederea colaborării eficiente între partenerii educaționali
+- id: X.CS.6.1
+  cg: CG.6
+  text: Descrie trăsături ale profesiei didactice și codul etic al cadrului didactic adaptate contextului educației incluzive
+- id: X.CS.6.2
+  cg: CG.6
+  text: Identifică propria motivație și aspirațiile profesionale în domeniul educației incluzive
+domenii:
+- id: D1
+  area: om-societate
+  title: 'Educația incluzivă: delimitări conceptuale'
+  items:
+  - Problematica educației incluzive-cadrul conceptual
+  - Incluziunea din perspectivă psihologică, pedagogică și sociologică
+  - Școala incluzivă sau școala pentru diversitate
+- id: D2
+  area: om-societate
+  title: Politici incluzive. Documente naționale și internaționale
+  items:
+  - Documente de educație incluzivă la nivel național
+  - Documente de educație incluzivă la nivel internațional
+- id: D3
+  area: om-societate
+  title: Instrumente de intervenție specifice educației incluzive
+  items:
+  - Planul de servicii personalizat (PSP)
+  - Plan educativ personalizat (PEP)
+  - Programul de intervenție personalizat (PIP)
+  - Curriculum adaptat
+- id: D4
+  area: om-societate
+  title: 'Parteneriatul de educație incluzivă: școală – familie – comunitate'
+  items:
+  - Parteneriatul educațional incluziv-premisa unui învățământ de calitate
+  - Conceptul de parteneriat educațional
+  - Parteneriatul școală-familie-comunitate
+  - Colaborarea între medii educaționale – condiție a succesului școlar
+  - Forme de implicare a părinților în activitățile școlare și responsabilități comune în sprijinirea elevilor
+  - Exemple de parteneriate eficiente între familie, școală și ONG-uri
+- id: D5
+  area: om-societate
+  title: Managementul claselor incluzive
+  items:
+  - Organizarea unei săli de clasă incluzive
+  - Crearea unui climat incluziv pozitiv
+  - Mediul social și fizic incluziv
+- id: D6
+  area: om-societate
+  title: Resurse și promovarea educației incluzive
+  items:
+  - 'Tipuri de resurse educaționale incluzive: materiale creative, jocuri educative, resurse multimedia, spații comunitare'
+  - 'Utilizarea responsabilă a resurselor: adaptare la grupul țintă, respectarea diversității, sustenabilitate'
+  - Strategii de promovare a activităților incluzive
+  - Rolul educației incluzive în dezvoltarea personalității elevilor
+  - Scopul și rolul evaluării în educația incluzivă
+- id: D7
+  area: om-societate
+  title: Evaluarea în educația incluzivă pedagogie generală
+  items:
+  - Instrumente și criterii de evaluare în contextul educației incluzive
+  - Valori și principii etice ale personalului implicat în educația incluzivă
+- id: D8
+  area: om-societate
+  title: Etica și vocația în educația incluzivă
+  items:
+  - Responsabilitatea și imaginea publică a educatorului incluziv
+  - Reflecția asupra propriei cariere în domeniul educației incluzive
+concepte:
+- id: ped.v2a044x-d1-1
+  domain: D1
+  title: Problematica educației incluzive-cadrul conceptual
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: ped.v2a044x-d1-2
+  domain: D1
+  title: Incluziunea din perspectivă psihologică, pedagogică și sociologică
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v2a044x-d1-1
+- id: ped.v2a044x-d1-3
+  domain: D1
+  title: Școala incluzivă sau școala pentru diversitate
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v2a044x-d1-2
+- id: ped.v2a044x-d2-1
+  domain: D2
+  title: Documente de educație incluzivă la nivel național
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: ped.v2a044x-d2-2
+  domain: D2
+  title: Documente de educație incluzivă la nivel internațional
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v2a044x-d2-1
+- id: ped.v2a044x-d3-1
+  domain: D3
+  title: Planul de servicii personalizat (PSP)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: ped.v2a044x-d3-2
+  domain: D3
+  title: Plan educativ personalizat (PEP)
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v2a044x-d3-1
+- id: ped.v2a044x-d3-3
+  domain: D3
+  title: Programul de intervenție personalizat (PIP)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v2a044x-d3-2
+- id: ped.v2a044x-d3-4
+  domain: D3
+  title: Curriculum adaptat
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v2a044x-d3-3
+- id: ped.v2a044x-d4-1
+  domain: D4
+  title: Parteneriatul educațional incluziv-premisa unui învățământ de calitate
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.1
+- id: ped.v2a044x-d4-2
+  domain: D4
+  title: Conceptul de parteneriat educațional
+  serves:
+  - X.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v2a044x-d4-1
+- id: ped.v2a044x-d4-3
+  domain: D4
+  title: Parteneriatul școală-familie-comunitate
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v2a044x-d4-2
+- id: ped.v2a044x-d4-4
+  domain: D4
+  title: Colaborarea între medii educaționale – condiție a succesului școlar
+  serves:
+  - X.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v2a044x-d4-3
+- id: ped.v2a044x-d4-5
+  domain: D4
+  title: Forme de implicare a părinților în activitățile școlare și responsabilități comune în sprijinirea elevilor
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.5
+  prerequisites:
+  - ped.v2a044x-d4-4
+- id: ped.v2a044x-d4-6
+  domain: D4
+  title: Exemple de parteneriate eficiente între familie, școală și ONG-uri
+  serves:
+  - X.CS.4.2
+  covers:
+  - D4.6
+  prerequisites:
+  - ped.v2a044x-d4-5
+- id: ped.v2a044x-d5-1
+  domain: D5
+  title: Organizarea unei săli de clasă incluzive
+  serves:
+  - X.CS.5.1
+  covers:
+  - D5.1
+- id: ped.v2a044x-d5-2
+  domain: D5
+  title: Crearea unui climat incluziv pozitiv
+  serves:
+  - X.CS.5.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v2a044x-d5-1
+- id: ped.v2a044x-d5-3
+  domain: D5
+  title: Mediul social și fizic incluziv
+  serves:
+  - X.CS.5.1
+  covers:
+  - D5.3
+  prerequisites:
+  - ped.v2a044x-d5-2
+- id: ped.v2a044x-d6-1
+  domain: D6
+  title: 'Tipuri de resurse educaționale incluzive: materiale creative, jocuri educative, resurse multimedia, spații comunitare'
+  serves:
+  - X.CS.6.1
+  covers:
+  - D6.1
+- id: ped.v2a044x-d6-2
+  domain: D6
+  title: 'Utilizarea responsabilă a resurselor: adaptare la grupul țintă, respectarea diversității, sustenabilitate'
+  serves:
+  - X.CS.6.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ped.v2a044x-d6-1
+- id: ped.v2a044x-d6-3
+  domain: D6
+  title: Strategii de promovare a activităților incluzive
+  serves:
+  - X.CS.6.1
+  covers:
+  - D6.3
+  prerequisites:
+  - ped.v2a044x-d6-2
+- id: ped.v2a044x-d6-4
+  domain: D6
+  title: Rolul educației incluzive în dezvoltarea personalității elevilor
+  serves:
+  - X.CS.6.2
+  covers:
+  - D6.4
+  prerequisites:
+  - ped.v2a044x-d6-3
+- id: ped.v2a044x-d6-5
+  domain: D6
+  title: Scopul și rolul evaluării în educația incluzivă
+  serves:
+  - X.CS.6.1
+  covers:
+  - D6.5
+  prerequisites:
+  - ped.v2a044x-d6-4
+- id: ped.v2a044x-d7-1
+  domain: D7
+  title: Instrumente și criterii de evaluare în contextul educației incluzive
+  serves:
+  - X.CS.1.1
+  covers:
+  - D7.1
+- id: ped.v2a044x-d7-2
+  domain: D7
+  title: Valori și principii etice ale personalului implicat în educația incluzivă
+  serves:
+  - X.CS.1.2
+  covers:
+  - D7.2
+  prerequisites:
+  - ped.v2a044x-d7-1
+- id: ped.v2a044x-d8-1
+  domain: D8
+  title: Responsabilitatea și imaginea publică a educatorului incluziv
+  serves:
+  - X.CS.2.1
+  covers:
+  - D8.1
+- id: ped.v2a044x-d8-2
+  domain: D8
+  title: Reflecția asupra propriei cariere în domeniul educației incluzive
+  serves:
+  - X.CS.2.2
+  covers:
+  - D8.2
+  prerequisites:
+  - ped.v2a044x-d8-1

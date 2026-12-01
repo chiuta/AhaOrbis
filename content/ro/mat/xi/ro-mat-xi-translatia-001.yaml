@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-arhitectura-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-translatia-001
+title: Translația unui punct
+concepts:
+- mat.arh-xi-d1-1
+misconceptions:
+- id: transf-distante
+  description: Elevul crede că orice transformare păstrează distanțele.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Care dintre aceste transformări **nu** păstrează distanțele dintre puncte?
+  options:
+  - id: a
+    text: translația
+    feedback: Translația este o izometrie.
+    misconception: transf-distante
+  - id: b
+    text: rotația
+    feedback: Rotația este o izometrie.
+    misconception: transf-distante
+  - id: c
+    text: omotetia de raport 2
+  answer:
+    correct:
+    - c
+  on_correct: Omotetia de raport 2 dublează toate distanțele.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Punctul $A(2, 3)$ este translatat cu vectorul $(4, -1)$. Care este abscisa noului punct?
+  answer:
+    value: 6
+  verify:
+    sympy: 2+4
+  hints:
+  - Adună prima coordonată a vectorului la abscisa lui $A$.
+  on_correct: Noua abscisă este $2+4=6$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: Translația cu vectorul $(p, q)$ duce punctul $(x, y)$ în $(x+p,\,y+q)$. Translația, rotația și simetria păstrează distanțele și unghiurile (izometrii); omotetia păstrează forma, dar nu distanțele.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Punctul $B(-1, 5)$ este translatat cu vectorul $(3, 2)$. Care este abscisa noului punct?
+  answer:
+    value: 2
+  verify:
+    sympy: -1+3
+  hints:
+  - Adună 3 la $-1$.
+  on_correct: Noua abscisă este $-1+3=2$.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.2.1
+- XI.CS.3.1

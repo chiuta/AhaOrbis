@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-turca-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-folclor-divan-001
+title: Literatură populară sau literatură cultă? (Halk Edebiyatı / Divan Edebiyatı)
+concepts:
+- lmt.tuxi-d3-1
+misconceptions:
+- id: toate-aceeasi
+  description: Elevul consideră că toată literatura turcă veche aparține aceluiași tip.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.3
+  difficulty: 1
+  prompt: Gazelul (gazel) este o formă a literaturii…
+  options:
+  - id: a
+    text: populare, orale (Halk Edebiyatı)
+    feedback: Gazelul aparține tradiției de curte, scrise (Divan).
+    misconception: toate-aceeasi
+  - id: b
+    text: culte, de curte (Divan Edebiyatı)
+  - id: c
+    text: moderne, din secolul XX
+    feedback: Este o formă veche, clasică.
+    misconception: toate-aceeasi
+  answer:
+    correct:
+    - b
+  on_correct: Gazelul este o formă centrală a poeziei de Divan.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.3.3
+  difficulty: 2
+  prompt: Încadrează autorii în tipul de literatură.
+  items:
+  - id: i1
+    text: Köroğlu
+  - id: i2
+    text: Karacaoğlan
+  - id: i3
+    text: Fuzuli
+  - id: i4
+    text: Baki
+  categories:
+  - id: c1
+    text: literatura populară (Halk)
+  - id: c2
+    text: literatura de Divan
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Köroğlu și Karacaoğlan țin de tradiția populară a așiciilor; Fuzuli și Baki, de poezia de Divan.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.3
+  prompt: '**Halk Edebiyatı** (literatura populară) provine din tradiția orală și a poeților-lăutari; **Divan Edebiyatı** este literatura scrisă, de curte, cu forme precum gazelul. Încadrarea unui text în epocă și în tipul de literatură ajută la interpretarea temei și a limbajului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.3
+  difficulty: 1
+  prompt: Un text transmis oral, de un poet-lăutar, aparține mai degrabă…
+  options:
+  - id: a
+    text: literaturii populare
+  - id: b
+    text: literaturii de Divan
+    feedback: Divan e literatură scrisă, de curte.
+    misconception: toate-aceeasi
+  - id: c
+    text: literaturii moderne, de autor
+    feedback: Un text transmis oral de poeți-lăutari ține de tradiția populară, nu de literatura modernă de autor.
+  answer:
+    correct:
+    - a
+  on_correct: Transmiterea orală indică literatura populară.
+  review_card: true
+serves:
+- XI.CS.3.3

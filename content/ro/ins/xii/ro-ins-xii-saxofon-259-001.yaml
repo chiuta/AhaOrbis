@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-saxofon-259-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xii-saxofon-259-001
+title: 'Structura programei: Saxofon, clasa a XII-a'
+concepts:
+- ins.saxofon-259-xii-d1-1
+- ins.saxofon-259-xii-d2-1
+- ins.saxofon-259-xii-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: Pregătești o fișă de lucru la Saxofon și vrei s-o legi de competența specifică «Dezvoltarea competențelor de prezentare scenică și de gestionare a emoțiilor în context performativ». Pe care competență generală din programa clasei a XII-a se sprijină ea (XII.CS.2.2)?
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+  - id: b
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: c
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+    feedback: Aceasta este CG.1; XII.CS.2.2 se leagă de CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: Da, programa așază XII.CS.2.2 la CG.2 — «Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale».
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: 'Care dintre aceste competențe specifice din programa clasei a XII-a se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale»?'
+  options:
+  - id: a
+    text: Dezvoltarea autonomiei artistice și a capacității de prezentare interpretativă
+    feedback: XII.CS.2.3 se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Aplicarea autonomă a mijloacelor tehnico-expresive pentru redarea conținutului muzical
+  - id: c
+    text: Aplicarea expresivității personale în interpretarea lucrărilor solistice și camerale
+    feedback: XII.CS.2.1 se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: XII.CS.1.1 («Aplicarea autonomă a mijloacelor tehnico-expresive pentru redarea conținutului muzical») se leagă de CG.1 în programa de Saxofon.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: 'Ca să te orientezi în programa de **Saxofon**, clasa a XII-a (anexa nr. 259), ține minte două lucruri. Primul: cele 6 competențe specifice sunt împărțite între 2 competențe generale, iar cifra din mijlocul codului arată grupul (de pildă XII.CS.2.1 aparține de CG.2). Al doilea: conținutul are 3 domenii, între care «Elemente de tehnică instrumentală Elemente de limbaj muzical», în care îți încadrezi fiecare temă înainte să alegi competența pe care o exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 3
+  prompt: Câte competențe specifice din programa clasei a XII-a la Saxofon se leagă de CG.1?
+  options:
+  - id: a
+    text: '4'
+    feedback: 'Numără din nou în programă: sub CG.1 sunt 3 competențe specifice, nu 4.'
+  - id: b
+    text: '3'
+  - id: c
+    text: '2'
+    feedback: 'Numără din nou în programă: sub CG.1 sunt 3 competențe specifice, nu 2.'
+  answer:
+    correct:
+    - b
+  on_correct: Sub CG.1 programa grupează 3 competențe specifice (din totalul de 6).
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.2.1
+- XII.CS.2.2

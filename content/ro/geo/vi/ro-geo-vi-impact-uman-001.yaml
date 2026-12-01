@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-vi-impact-uman-001
+title: Impactul uman asupra mediului
+lang: ro
+programme: ro-geo-gimnaziu-vi
+grade: VI
+concepts:
+- geo.vi-d2-5
+serves:
+- VI.CS.1.2
+- VI.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: impact-uman
+  description: Elevul nu recunoaște activitățile care poluează aerul (de exemplu arderea deșeurilor).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: Care activitate poate reduce poluarea aerului?
+  options:
+  - id: a
+    text: folosirea transportului public sau a bicicletei
+  - id: b
+    text: arderea deșeurilor în aer liber
+    feedback: Arderea deșeurilor eliberează fum și substanțe toxice, deci crește poluarea aerului.
+    misconception: impact-uman
+  - id: c
+    text: defrișările masive din zonele urbane
+    feedback: Defrișările reduc numărul copacilor care rețin praful și produc oxigen.
+  answer:
+    correct:
+    - a
+  on_correct: Transportul public și bicicleta reduc emisiile de gaze și de particule din aer.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VI.CS.4.2
+  difficulty: 2
+  prompt: Sortează acțiunile.
+  items:
+  - id: i1
+    text: reciclarea hârtiei
+  - id: i2
+    text: plantarea copacilor
+  - id: i3
+    text: aruncarea deșeurilor în râu
+  - id: i4
+    text: defrișarea ilegală
+  categories:
+  - id: c1
+    text: protejează mediul
+  - id: c2
+    text: dăunează mediului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Reciclarea și plantarea copacilor protejează mediul; deșeurile aruncate în râu și defrișările ilegale dăunează mediului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.2
+  prompt: Activitățile umane pot modifica mediul prin **poluare**, **defrișări** și **epuizarea resurselor**. Măsurile de protecție includ reciclarea și energia regenerabilă.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.4.2
+  difficulty: 2
+  prompt: Care este o sursă regenerabilă de energie?
+  options:
+  - id: a
+    text: cărbunele extras din mine
+    feedback: Este combustibil fosil.
+  - id: b
+    text: petrolul extras din sonde
+    feedback: Este combustibil fosil.
+  - id: c
+    text: energia solară
+  answer:
+    correct:
+    - c
+  on_correct: 'Energia solară este regenerabilă: se reface permanent, spre deosebire de cărbune și petrol.'
+  review_card: true

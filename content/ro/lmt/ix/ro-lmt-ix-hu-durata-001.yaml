@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-hugram-et-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-hu-durata-001
+title: 'Durata vocalelor maghiare: kor sau kór?'
+concepts:
+- lmt.hugram-et-d1-5
+misconceptions:
+- id: durata-nu-conteaza
+  description: Elevul crede că lungimea vocalei nu schimbă sensul cuvântului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: Cuvântul maghiar *kór* (cu ó lung) înseamnă «boală». Ce înseamnă *kor* (cu o scurt)?
+  options:
+  - id: a
+    text: «epocă, vârstă»
+  - id: b
+    text: tot «boală»
+    feedback: 'Durata vocalei schimbă sensul: *kor* și *kór* sunt cuvinte diferite.'
+    misconception: durata-nu-conteaza
+  - id: c
+    text: nu există ca cuvânt
+    feedback: '*kor* există și înseamnă «epocă, vârstă».'
+    misconception: durata-nu-conteaza
+  answer:
+    correct:
+    - a
+  on_correct: '*kor* = epocă, vârstă; *kór* = boală.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.3
+  difficulty: 2
+  prompt: Sortează cuvintele după durata primei vocale (ö/ő, ü/ű).
+  items:
+  - id: i1
+    text: tör
+  - id: i2
+    text: tőr
+  - id: i3
+    text: ül
+  - id: i4
+    text: űr
+  categories:
+  - id: c1
+    text: vocală scurtă
+  - id: c2
+    text: vocală lungă
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Vocalele ö, ü sunt scurte; ő, ű sunt lungi (semnul dublu).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.3
+  prompt: 'În maghiară durata vocalei are **rol distinctiv**: perechile *tör* / *tőr*, *ül* / *űr* se deosebesc doar prin lungimea vocalei și au sensuri diferite.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.3
+  difficulty: 2
+  prompt: Care pereche se deosebește doar prin durata unei vocale?
+  options:
+  - id: a
+    text: ház – kert
+    feedback: Cuvinte complet diferite.
+    misconception: durata-nu-conteaza
+  - id: b
+    text: tör – tőr
+  - id: c
+    text: asztal – szék
+    feedback: Cuvinte complet diferite.
+    misconception: durata-nu-conteaza
+  answer:
+    correct:
+    - b
+  on_correct: '*tör* (a rupe) și *tőr* (pumnal) diferă doar prin ö/ő.'
+  review_card: true
+serves:
+- IX.CS.2.3

@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-contemporan-292-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-x-dans-contemporan-292-001
+title: 'Structura programei: Dans contemporan, clasa a X-a'
+concepts:
+- dan.dans-contemporan-292-x-d3-1
+- dan.dans-contemporan-292-x-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: 'Competența generală CG.2 din programa clasei a X-a la Dans contemporan sună astfel: «Utilizarea conținutului semantic caracteristic dansului contemporan, în situații de comunicare verbală». Care cod de competență specifică din clasa a X-a se leagă de ea?'
+  options:
+  - id: a
+    text: X.CS.1.3
+    feedback: Codul acesta aparține lui CG.1 («Utilizarea forței gravitaționale ca partener de dans»), nu lui CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: X.CS.2.1
+  - id: c
+    text: X.CS.1.1
+    feedback: Codul acesta aparține lui CG.1 («Identificarea elementelor coregrafice care influențează adoptarea unui plasament corporal corect»), nu lui CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: X.CS.2.1 («Identificarea noțiunilor fundamentale ale dansului contemporan») se subordonează CG.2, alături de celelalte competențe specifice cu același prim număr.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.3
+  difficulty: 2
+  prompt: La Dans contemporan, în clasa a X-a, câte competențe specifice trebuie urmărite pe parcursul anului?
+  options:
+  - id: a
+    text: '6'
+  - id: b
+    text: '7'
+    feedback: Aduni 3 + 3 și obții 6, nu 7.
+  - id: c
+    text: '5'
+    feedback: Aduni 3 + 3 și obții 6, nu 5.
+  answer:
+    correct:
+    - a
+  on_correct: Programa clasei a X-a are 6 competențe specifice (3 + 3), repartizate pe 2 competențe generale cu competențe specifice.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: 'Programa de **Dans contemporan** pentru clasa a X-a leagă fiecare competență specifică de o singură competență generală. În total sunt 2 competențe generale și 6 competențe specifice. Cheia este codul: în X.CS.1.3, „1” arată CG.1, iar „3” este numărul de ordine în interiorul ei. Disciplina are 1 ore pe săptămână în clasa a X-a.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.3
+  difficulty: 3
+  prompt: 'La Dans contemporan, în clasa a X-a, unei competențe specifice i se atribuie codul X.CS.2.3: «Consolidarea legăturii între execuția tehnică și comunicarea verbală». Cărei competențe generale îi aparține?'
+  options:
+  - id: a
+    text: Utilizarea conținutului semantic caracteristic dansului contemporan, în situații de comunicare verbală
+  - id: b
+    text: Operarea cu elemente de limbaj corporal specifice dansului contemporan, în abordarea modalităților de exprimare tehnică și artistică
+    feedback: Aceasta este CG.1; X.CS.2.3 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Nu se leagă de nicio competență generală
+    feedback: Fiecare competență specifică din programă este legată de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, X.CS.2.3 se leagă de CG.2: «Utilizarea conținutului semantic caracteristic dansului contemporan, în situații de comunicare verbală».'
+  review_card: true
+serves:
+- X.CS.1.3
+- X.CS.2.1
+- X.CS.2.3

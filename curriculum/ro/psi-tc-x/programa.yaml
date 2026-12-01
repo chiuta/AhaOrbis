@@ -1,0 +1,304 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-psi-tc-x
+  country: RO
+  lang: ro
+  discipline: psi
+  variant: tc
+  title: Psihologie, clasa a X-a (TC)
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 086: Programa școlară pentru disciplina Psihologie, clasa a X-a (TC), clasa a XI-a (CS fix, Filologie) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_086_Psihologie_TC_CS_X_XI.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 086 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table. 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. (*) = competence marked as CS fix in the annex; the TC programme keeps only the unmarked competences. Only the TC column of the content table is used; the CS (Științe sociale, class X) hours are not modelled. Lessons are AI-drafted and unreviewed.
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice disciplinelor socio-umane pentru organizarea demersurilor de cunoaștere și explicare a unor fapte, evenimente, procese din viața personală și comunitară
+- id: CG.2
+  text: Raportarea critică la fapte, evenimente, idei, procese din viața personală și a diferitelor grupuri și comunități, prin utilizarea unor achiziții specifice domeniului social
+- id: CG.3
+  text: Aplicarea cunoștințelor specifice disciplinelor socio-umane în rezolvarea unor probleme teoretice și practice, atât în mod individual cât și prin cooperarea cu ceilalți
+- id: CG.4
+  text: Manifestarea unui comportament social, civic și economic activ și responsabil, adecvat unei lumi în schimbare
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Identificarea unor concepte specifice psihologiei în vederea descrierii comportamentelor individuale și colective în contexte variate
+- id: X.CS.1.2
+  cg: CG.1
+  text: Analizarea relațiilor dintre diferite procese psihice în vederea explicării modului în care acestea influențează viața cotidiană
+- id: X.CS.1.3
+  cg: CG.1
+  text: Utilizarea conceptelor specifice psihologiei în vederea adaptării propriei conduite la situații concrete din viața personală și comunitară
+- id: X.CS.2.1
+  cg: CG.2
+  text: Recunoașterea principalelor dimensiuni ale personalității în scopul înțelegerii diferențelor individuale în contexte diverse
+- id: X.CS.2.2
+  cg: CG.2
+  text: Analizarea critică, din perspectivă psihologică, a validității și obiectivității diferitelor surse de informare referitoare la fapte și opinii
+- id: X.CS.2.3
+  cg: CG.2
+  text: Compararea diferitelor perspective psihologice în vederea înțelegerii complexității psihicului uman
+- id: X.CS.3.1
+  cg: CG.3
+  text: Explicarea influenței fenomenelor sociale și/sau culturale în dezvoltarea personalității
+- id: X.CS.3.2
+  cg: CG.3
+  text: Utilizarea unor strategii, bazate pe principii psihologice, pentru optimizarea relațiilor interpersonale și a activității de învățare
+- id: X.CS.3.3
+  cg: CG.3
+  text: Aplicarea, prin cooperare cu ceilalți, a cunoștințelor de psihologie, în vederea propunerii de soluții pentru rezolvarea unor situații problematice sau conflictuale
+- id: X.CS.4.1
+  cg: CG.4
+  text: Exemplificarea unor comportamente empatice și asertive în contexte variate de viață
+- id: X.CS.4.2
+  cg: CG.4
+  text: Aplicarea unor strategii psihologice pentru adoptarea unui comportament responsabil și sănătos
+- id: X.CS.4.3
+  cg: CG.4
+  text: Dezvoltarea autonomiei personale și adaptarea comportamentului la provocările complexe ale societății contemporane
+domenii:
+- id: D1
+  area: om-societate
+  title: Psihologia. Fundamente și metode de cercetare
+  items:
+  - 'Psihologia ca știință: obiect de studiu, statut interdisciplinar, abordarea bio-psiho-socială a comportamentului uman'
+  - 'Perspective majore în psihologia contemporană: psihanaliză, behaviorism, umanism, cognitivism, neuroștiințe'
+  - Metode cantitative și calitative; delimitarea psihologiei de pseudoștiințe
+- id: D2
+  area: om-societate
+  title: Procese cognitive
+  items:
+  - 'Senzații și percepții: rol, procesări top-down și bottom-up, iluzii perceptive'
+  - 'Atenția și conștiința: calități, tipuri, niveluri, stări naturale și alterate de conștiință'
+  - 'Reprezentări mentale: cod imagistic, cod verbal, scheme cognitive'
+  - 'Memoria: procese mnezice, tipuri (senzorială, pe termen scurt, de lungă durată, de lucru), limite și strategii de îmbunătățire'
+  - 'Gândirea: operațiile gândirii, raționamentul, rezolvarea de probleme și luarea deciziilor'
+- id: D3
+  area: om-societate
+  title: Procese afectiv-motivaționale
+  items:
+  - 'Emoțiile: rol, componente (fiziologic, cognitiv, comportamental, subiectiv), emoții de bază și complexe'
+  - Dispoziții afective, emoții, sentimente; reglarea emoțională (modelul procesual)
+  - 'Motivația: trebuințe și teoria autodeterminării; mentalitate (mindset), locus of control, autodisciplină'
+- id: D4
+  area: om-societate
+  title: Personalitate și inteligență
+  items:
+  - 'Personalitatea: rolul predispozițiilor înnăscute, al socializării și al experiențelor de viață; trăsături de personalitate'
+  - 'Modele contemporane: Big Five, HEXACO, modelul celor trei niveluri ale personalității'
+  - 'Sinele: imaginea de sine, stima de sine, idealul de sine, surse ale formării sinelui'
+  - Aptitudini; inteligența generală și inteligențele multiple
+  - Inteligența emoțională și socială; dezvoltarea inteligenței emoționale
+- id: D5
+  area: om-societate
+  title: Psihologia dezvoltării
+  items:
+  - Etapele dezvoltării (copilărie, adolescență, maturitate, senectute); crizele psihosociale
+  - Atașament și relații timpurii; tipuri de atașament și impactul lor la vârsta adultă
+- id: D6
+  area: om-societate
+  title: Elemente de psihopatologie
+  items:
+  - Sănătatea psihică; normalitate și anormalitate psihică
+  - Probleme emoționale sau comportamentale frecvente (anxietate, depresie, fobii, adicții); prevenție, reziliență, când cerem ajutor
+concepte:
+- id: psi.u5psix-d1-1
+  domain: D1
+  title: 'Psihologia ca știință: obiect de studiu, statut interdisciplinar, abordarea bio-psiho-socială a comportamentului uman'
+  serves:
+  - X.CS.2.2
+  - X.CS.2.3
+  covers:
+  - D1.1
+- id: psi.u5psix-d1-2
+  domain: D1
+  title: 'Perspective majore în psihologia contemporană: psihanaliză, behaviorism, umanism, cognitivism, neuroștiințe'
+  serves:
+  - X.CS.2.2
+  - X.CS.2.3
+  covers:
+  - D1.2
+  prerequisites:
+  - psi.u5psix-d1-1
+- id: psi.u5psix-d1-3
+  domain: D1
+  title: Metode cantitative și calitative; delimitarea psihologiei de pseudoștiințe
+  serves:
+  - X.CS.1.1
+  - X.CS.2.2
+  covers:
+  - D1.3
+  prerequisites:
+  - psi.u5psix-d1-2
+- id: psi.u5psix-d2-1
+  domain: D2
+  title: 'Senzații și percepții: rol, procesări top-down și bottom-up, iluzii perceptive'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: psi.u5psix-d2-2
+  domain: D2
+  title: 'Atenția și conștiința: calități, tipuri, niveluri, stări naturale și alterate de conștiință'
+  serves:
+  - X.CS.1.2
+  - X.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - psi.u5psix-d2-1
+- id: psi.u5psix-d2-3
+  domain: D2
+  title: 'Reprezentări mentale: cod imagistic, cod verbal, scheme cognitive'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - psi.u5psix-d2-2
+- id: psi.u5psix-d2-4
+  domain: D2
+  title: 'Memoria: procese mnezice, tipuri (senzorială, pe termen scurt, de lungă durată, de lucru), limite și strategii de îmbunătățire'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - psi.u5psix-d2-3
+- id: psi.u5psix-d2-5
+  domain: D2
+  title: 'Gândirea: operațiile gândirii, raționamentul, rezolvarea de probleme și luarea deciziilor'
+  serves:
+  - X.CS.1.2
+  - X.CS.1.3
+  covers:
+  - D2.5
+  prerequisites:
+  - psi.u5psix-d2-4
+- id: psi.u5psix-d3-1
+  domain: D3
+  title: 'Emoțiile: rol, componente (fiziologic, cognitiv, comportamental, subiectiv), emoții de bază și complexe'
+  serves:
+  - X.CS.4.1
+  - X.CS.4.2
+  covers:
+  - D3.1
+- id: psi.u5psix-d3-2
+  domain: D3
+  title: Dispoziții afective, emoții, sentimente; reglarea emoțională (modelul procesual)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - psi.u5psix-d3-1
+- id: psi.u5psix-d3-3
+  domain: D3
+  title: 'Motivația: trebuințe și teoria autodeterminării; mentalitate (mindset), locus of control, autodisciplină'
+  serves:
+  - X.CS.1.2
+  - X.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - psi.u5psix-d3-2
+- id: psi.u5psix-d4-1
+  domain: D4
+  title: 'Personalitatea: rolul predispozițiilor înnăscute, al socializării și al experiențelor de viață; trăsături de personalitate'
+  serves:
+  - X.CS.2.1
+  - X.CS.4.3
+  covers:
+  - D4.1
+- id: psi.u5psix-d4-2
+  domain: D4
+  title: 'Modele contemporane: Big Five, HEXACO, modelul celor trei niveluri ale personalității'
+  serves:
+  - X.CS.2.1
+  - X.CS.4.3
+  covers:
+  - D4.2
+  prerequisites:
+  - psi.u5psix-d4-1
+- id: psi.u5psix-d4-3
+  domain: D4
+  title: 'Sinele: imaginea de sine, stima de sine, idealul de sine, surse ale formării sinelui'
+  serves:
+  - X.CS.2.1
+  - X.CS.4.3
+  covers:
+  - D4.3
+  prerequisites:
+  - psi.u5psix-d4-2
+- id: psi.u5psix-d4-4
+  domain: D4
+  title: Aptitudini; inteligența generală și inteligențele multiple
+  serves:
+  - X.CS.2.1
+  - X.CS.2.3
+  covers:
+  - D4.4
+  prerequisites:
+  - psi.u5psix-d4-3
+- id: psi.u5psix-d4-5
+  domain: D4
+  title: Inteligența emoțională și socială; dezvoltarea inteligenței emoționale
+  serves:
+  - X.CS.2.1
+  - X.CS.2.3
+  covers:
+  - D4.5
+  prerequisites:
+  - psi.u5psix-d4-4
+- id: psi.u5psix-d5-1
+  domain: D5
+  title: Etapele dezvoltării (copilărie, adolescență, maturitate, senectute); crizele psihosociale
+  serves:
+  - X.CS.1.3
+  - X.CS.3.1
+  - X.CS.4.3
+  covers:
+  - D5.1
+- id: psi.u5psix-d5-2
+  domain: D5
+  title: Atașament și relații timpurii; tipuri de atașament și impactul lor la vârsta adultă
+  serves:
+  - X.CS.4.3
+  covers:
+  - D5.2
+  prerequisites:
+  - psi.u5psix-d5-1
+- id: psi.u5psix-d6-1
+  domain: D6
+  title: Sănătatea psihică; normalitate și anormalitate psihică
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  - X.CS.4.2
+  covers:
+  - D6.1
+- id: psi.u5psix-d6-2
+  domain: D6
+  title: Probleme emoționale sau comportamentale frecvente (anxietate, depresie, fobii, adicții); prevenție, reziliență, când cerem ajutor
+  serves:
+  - X.CS.3.3
+  - X.CS.4.2
+  covers:
+  - D6.2
+  prerequisites:
+  - psi.u5psix-d6-1

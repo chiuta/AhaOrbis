@@ -1,0 +1,350 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted; a teacher of this programme / a native speaker must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-literatura-comparata-hu-119-x
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Limba și literatura maghiară (maternă) – Literatură comparată, pedagogia educației nonformale, clasa a X-a (CS)
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 119: Programa școlară pentru disciplina Limba și literatura maghiară (maternă) – Literatură comparată, clasa a X-a, curriculum de specialitate (CS), profil pedagogic, pedagogia educației nonformale (versiunea în limba română) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_119A_Limba_si_literatura_maghiara_materna_CS_Literatura_comparata_Ed_nonformala_X_LRO.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as plain text (pdftotext -layout) from the copy of the project published on rocnee.eu on 21 May 2026 (Anexa nr. 119A, the Romanian version; B = Hungarian original). It is a consultation draft with no order number, so the status stays draft-consultation and it was not compared with any approved text. Taken over: 3 general competences and all 6 specific competences (wording verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired), and the content table as 7 domains of items (the project's condensation; restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). Not extracted: the examples of learning activities, the methodological suggestions, the bibliography. 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this specialisation. Weekly hours read on 2026-11-30 from art. 3 of the notes of the cadre plans for liceu with teaching in minority languages (OMEC 6932/2025, MO 5 bis/8.I.2026), which fix the specialisation-specific maternal-language disciplines at 1 hour/week. Specialisation: pedagogia educației nonformale, 'Literatură comparată', class X. Audit 2026-12-01: Domain titles D5 and D7 cleaned of the profile/specialisation text of the page footer."
+  hours_per_week:
+    X: 1
+competente_generale:
+- id: CG.1
+  text: Analizează comparativ textele literare și nonliterare din culturi, epoci și curente diferite, pentru construirea de semnificații diverse asupra aceleiași teme
+- id: CG.2
+  text: Aplică gândirea critică și reflexivă în interpretarea temelor, motivelor și tipologiilor universale, pentru a dezvolta capacitatea de analiză și evaluare a mesajelor textelor
+- id: CG.3
+  text: Realizează conexiuni între literatură și alte arte sau medii culturale, prin proiecte interdisciplinare, pentru a stabili legături culturale între opere, contexte istorice, medii digitale și fenomene contemporane
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Identifică elementele comune și distincte între texte literare aparținând unor culturi și epoci diferite
+- id: X.CS.1.2
+  cg: CG.1
+  text: Interpretează relațiile dintre text, context și autor
+- id: X.CS.2.1
+  cg: CG.2
+  text: Formulează interpretări personale argumentate asupra temelor și simbolurilor
+- id: X.CS.2.2
+  cg: CG.2
+  text: Analizează critic limbajul, structurile narative și viziunea asupra lumii
+- id: X.CS.3.1
+  cg: CG.3
+  text: Corelează textul literar cu alte forme de artă (film, muzică, pictură, teatru. Sinergii)
+- id: X.CS.3.2
+  cg: CG.3
+  text: Creează un produs cultural original, inspirat dintr-un text literar contemporan (în limba română sau într-o limbă străină)
+domenii:
+- id: D1
+  area: om-societate
+  title: Introducere în literatura comparată
+  items:
+  - Definirea domeniului și a metodelor comparatiste
+  - Relația dintre text, context și intertext
+  - Noțiuni de analogie, influență, paralelism, receptare și traducere culturală
+  - Literatura comparată ca instrument de cunoaștere interculturală și reflexivă
+- id: D2
+  area: om-societate
+  title: Arhetipuri și teme universale
+  items:
+  - Mituri și modele culturale recurente (eroul, labirintul, călătoria, moartea, iubirea)
+  - 'Arhetipuri literare în tradiții diferite: Prometeu, Antigona, Don Quijote, Faust'
+  - 'Reprezentări ale conflictului universal: individ – societate, libertate – autoritate, rațiune – sentiment'
+  - Transformarea temelor clasice în literatura modernă și contemporană
+- id: D3
+  area: om-societate
+  title: Curente și dialoguri culturale
+  items:
+  - Clasicismul, romantismul, realismul, modernismul și postmodernismul din perspectivă comparată
+  - 'Modele culturale europene și non-europene: influențe reciproce și diferențe de viziune'
+  - Exemple de corespondențe tematice și stilistice între autori din culturi diferite
+  - 'Literatură și context istoric: reflecția epocii în textul literar.'
+- id: D4
+  area: om-societate
+  title: Literatura și celelalte arte
+  items:
+  - 'Relația dintre literatură și teatru: textul dramatic ca formă de comunicare artistică'
+  - 'Relația literatură – film: adaptare, transpunere și reinterpretare'
+  - 'Relația literatură – muzică: structuri poetice, ritm, tematică'
+  - 'Literatura vizuală: de la cartea ilustrată la banda desenată și romanul grafic'
+  - Textul literar în dialog cu artele vizuale contemporane
+- id: D5
+  area: om-societate
+  title: Texte și contexte contemporane
+  items:
+  - 'Literatura globalizată și diversitatea culturală: autori, voci și spații emergente'
+  - Literatura digitală și noile forme narative (hypertext, storytelling interactiv)
+  - Lectura participativă și cultura colaborativă (fanfiction, bloguri literare, spoken word)
+  - Reprezentări ale identității, genului și alterității în literatura contemporană e, varianta în limba română
+  - 'Ecocritica și literatura: natura, orașul și mediul în imaginarul comparat'
+- id: D6
+  area: om-societate
+  title: Reflecția și evaluarea comparativă
+  items:
+  - Observarea procesului de interpretare și formularea propriilor ipoteze critice
+  - Elaborarea jurnalului de lectură și a fișei comparate de analiză
+  - Feedback colegial și reflecție comună asupra modului de abordare a textelor
+  - Redactarea eseului critic și a portofoliului comparativ
+  - Prezentarea publică a rezultatelor în formate variate (oral, digital, vizual)
+- id: D7
+  area: om-societate
+  title: Atelier de interpretare textuală
+  items:
+  - '7. ECOUL MITURILOR FUNDAMENTALE ÎN LITERATURĂ (Cerință minimă: 6 narațiuni fundamentale din mitologie, 4 opere literare asociabile) 1. Opere literare din epocile studiate'
+concepte:
+- id: ped.a119-d1-1
+  domain: D1
+  title: Definirea domeniului și a metodelor comparatiste
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: ped.a119-d1-2
+  domain: D1
+  title: Relația dintre text, context și intertext
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.a119-d1-1
+- id: ped.a119-d1-3
+  domain: D1
+  title: Noțiuni de analogie, influență, paralelism, receptare și traducere culturală
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.a119-d1-2
+- id: ped.a119-d1-4
+  domain: D1
+  title: Literatura comparată ca instrument de cunoaștere interculturală și reflexivă
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.a119-d1-3
+- id: ped.a119-d2-1
+  domain: D2
+  title: Mituri și modele culturale recurente (eroul, labirintul, călătoria, moartea, iubirea)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: ped.a119-d2-2
+  domain: D2
+  title: 'Arhetipuri literare în tradiții diferite: Prometeu, Antigona, Don Quijote, Faust'
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.a119-d2-1
+- id: ped.a119-d2-3
+  domain: D2
+  title: 'Reprezentări ale conflictului universal: individ – societate, libertate – autoritate, rațiune – sentiment'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.a119-d2-2
+- id: ped.a119-d2-4
+  domain: D2
+  title: Transformarea temelor clasice în literatura modernă și contemporană
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.a119-d2-3
+- id: ped.a119-d3-1
+  domain: D3
+  title: Clasicismul, romantismul, realismul, modernismul și postmodernismul din perspectivă comparată
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: ped.a119-d3-2
+  domain: D3
+  title: 'Modele culturale europene și non-europene: influențe reciproce și diferențe de viziune'
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.a119-d3-1
+- id: ped.a119-d3-3
+  domain: D3
+  title: Exemple de corespondențe tematice și stilistice între autori din culturi diferite
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.a119-d3-2
+- id: ped.a119-d3-4
+  domain: D3
+  title: 'Literatură și context istoric: reflecția epocii în textul literar.'
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.a119-d3-3
+- id: ped.a119-d4-1
+  domain: D4
+  title: 'Relația dintre literatură și teatru: textul dramatic ca formă de comunicare artistică'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.1
+- id: ped.a119-d4-2
+  domain: D4
+  title: 'Relația literatură – film: adaptare, transpunere și reinterpretare'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.a119-d4-1
+- id: ped.a119-d4-3
+  domain: D4
+  title: 'Relația literatură – muzică: structuri poetice, ritm, tematică'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.a119-d4-2
+- id: ped.a119-d4-4
+  domain: D4
+  title: 'Literatura vizuală: de la cartea ilustrată la banda desenată și romanul grafic'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.a119-d4-3
+- id: ped.a119-d4-5
+  domain: D4
+  title: Textul literar în dialog cu artele vizuale contemporane
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.5
+  prerequisites:
+  - ped.a119-d4-4
+- id: ped.a119-d5-1
+  domain: D5
+  title: 'Literatura globalizată și diversitatea culturală: autori, voci și spații emergente'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D5.1
+- id: ped.a119-d5-2
+  domain: D5
+  title: Literatura digitală și noile forme narative (hypertext, storytelling interactiv)
+  serves:
+  - X.CS.2.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.a119-d5-1
+- id: ped.a119-d5-3
+  domain: D5
+  title: Lectura participativă și cultura colaborativă (fanfiction, bloguri literare, spoken word)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D5.3
+  prerequisites:
+  - ped.a119-d5-2
+- id: ped.a119-d5-4
+  domain: D5
+  title: Reprezentări ale identității, genului și alterității în literatura contemporană e, varianta în limba română
+  serves:
+  - X.CS.2.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ped.a119-d5-3
+- id: ped.a119-d5-5
+  domain: D5
+  title: 'Ecocritica și literatura: natura, orașul și mediul în imaginarul comparat'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D5.5
+  prerequisites:
+  - ped.a119-d5-4
+- id: ped.a119-d6-1
+  domain: D6
+  title: Observarea procesului de interpretare și formularea propriilor ipoteze critice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D6.1
+- id: ped.a119-d6-2
+  domain: D6
+  title: Elaborarea jurnalului de lectură și a fișei comparate de analiză
+  serves:
+  - X.CS.3.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ped.a119-d6-1
+- id: ped.a119-d6-3
+  domain: D6
+  title: Feedback colegial și reflecție comună asupra modului de abordare a textelor
+  serves:
+  - X.CS.3.1
+  covers:
+  - D6.3
+  prerequisites:
+  - ped.a119-d6-2
+- id: ped.a119-d6-4
+  domain: D6
+  title: Redactarea eseului critic și a portofoliului comparativ
+  serves:
+  - X.CS.3.2
+  covers:
+  - D6.4
+  prerequisites:
+  - ped.a119-d6-3
+- id: ped.a119-d6-5
+  domain: D6
+  title: Prezentarea publică a rezultatelor în formate variate (oral, digital, vizual)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D6.5
+  prerequisites:
+  - ped.a119-d6-4
+- id: ped.a119-d7-1
+  domain: D7
+  title: '7. ECOUL MITURILOR FUNDAMENTALE ÎN LITERATURĂ (Cerință minimă: 6 narațiuni fundamentale din mitologie, 4 opere literare asociabile) 1. Opere literare din epocile studiate'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  covers:
+  - D7.1

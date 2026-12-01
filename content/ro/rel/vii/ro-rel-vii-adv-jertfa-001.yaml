@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-vii-adv-jertfa-001
+title: Jertfa de păcat, simbol al jertfei lui Hristos
+lang: ro
+programme: ro-rel-adv-gimnaziu-vii
+grade: VII
+concepts:
+- rel.vii-d2-2
+serves:
+- VII.CS.1.3
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: teme
+  description: Elevul amestecă temele domeniilor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.3
+  difficulty: 1
+  prompt: Ce simbolizează „jertfa de păcat” în conținuturile clasei a VII-a?
+  options:
+  - id: a
+    text: Jertfa lui Hristos
+  - id: b
+    text: Zilele creațiunii
+    feedback: Zilele creațiunii sunt o temă din primul domeniu.
+    misconception: teme
+  - id: c
+    text: Viața de rugăciune
+    feedback: Viața de rugăciune este o temă din al treilea domeniu al clasei, nu simbolul legat de jertfa de păcat.
+    misconception: teme
+  answer:
+    correct:
+    - a
+  on_correct: Programa o numește simbol al jertfei lui Hristos.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VII.CS.1.3
+  difficulty: 2
+  prompt: Potrivește elementul din programă cu completarea lui.
+  left:
+  - id: l1
+    text: Căderea în păcat
+  - id: l2
+    text: Jertfa de păcat
+  - id: l3
+    text: Titlul celui de-al doilea domeniu al clasei
+  right:
+  - id: r1
+    text: consecințe
+  - id: r2
+    text: simbol al jertfei lui Hristos
+  - id: r3
+    text: Planul lui Dumnezeu de Salvare a omului
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Al doilea domeniu urmărește planul lui Dumnezeu de salvare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.3
+  prompt: În al doilea domeniu al clasei a VII-a, **jertfa de păcat** este prezentată, în învățătura adventistă, ca **simbol al jertfei lui Hristos**, care oferă **un nou început**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.3
+  difficulty: 1
+  prompt: Ce urmează după „Căderea în păcat – consecințe” în același domeniu?
+  options:
+  - id: a
+    text: Jertfa de păcat
+  - id: b
+    text: Dăruirea creștină
+    feedback: Aceasta este în al patrulea domeniu.
+    misconception: teme
+  - id: c
+    text: Zilele creațiunii
+    feedback: Aceasta este o temă din primul domeniu.
+    misconception: teme
+  answer:
+    correct:
+    - a
+  on_correct: Șirul continuă cu jertfa de păcat.
+  review_card: true

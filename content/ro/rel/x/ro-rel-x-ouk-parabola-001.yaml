@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ouk-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-ouk-parabola-001
+title: 'Învățătorul desăvârșit: învățare directă și indirectă'
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: doar-invatatura-directa
+  description: Elevul crede că Isus a învățat doar prin porunci directe, nu și prin povestiri.
+- id: samaritean-evitat
+  description: Elevul crede că parabola Samariteanului îndeamnă la evitarea străinilor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care este un exemplu de învățare directă a lui Isus?
+  options:
+  - id: a
+    text: Parabola Samariteanului milostiv
+    feedback: Aceasta este învățare indirectă, prin povestire.
+    misconception: doar-invatatura-directa
+  - id: b
+    text: „Iubiți pe vrăjmașii voștri” (Matei 5:44)
+  - id: c
+    text: Parabola fiului risipitor
+    feedback: Și aceasta este învățare indirectă, prin povestire.
+    misconception: doar-invatatura-directa
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: porunca din Predica de pe Munte este o învățare directă.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce întrebare îl face pe Isus să spună parabola Samariteanului milostiv (Luca 10:29)?
+  options:
+  - id: a
+    text: Cine mă poate vindeca?
+    feedback: Întrebarea din text este alta.
+  - id: b
+    text: Ce trebuie să fac ca să moștenesc viața veșnică?
+    feedback: Aceasta este întrebarea de la început (Luca 10:25); parabola răspunde întrebării următoare, despre aproapele (Luca 10:29).
+  - id: c
+    text: Și cine este aproapele meu?
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: întrebarea „cine este aproapele meu?” declanșează parabola.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Potrivit Evangheliilor, Isus, numit **Învățător desăvârșit**, învață în două feluri. **Direct**, prin porunci și îndemnuri, de pildă în Predica de pe Munte. **Indirect**, prin povestiri-parabole, în care ascultătorul își dă singur seama de învățătură. În **Luca 10:25-37**, în loc să definească „aproapele”, Isus spune povestea unui om căzut între tâlhari: preotul și levitul trec pe alături, iar un samaritean, om disprețuit de iudei în acea vreme, are milă de el. Isus încheie: „Mergi și fă și tu la fel”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Cine se arată aproapele celui căzut între tâlhari?
+  options:
+  - id: a
+    text: Preotul care a trecut pe alături
+    feedback: Preotul a trecut pe cealaltă parte a drumului.
+  - id: b
+    text: Levitul care a trecut și el pe același drum
+    feedback: Levitul a trecut și el pe alături, fără să ajute.
+  - id: c
+    text: Samariteanul, care a avut milă
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: aproapele este cel care are milă.'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce element de morală creștină ilustrează parabola?
+  options:
+  - id: a
+    text: Evitarea străinilor, pentru a rămâne curat
+    feedback: 'Parabola arată contrariul: ajutorul dat unui om în nevoie, fără deosebire de neam.'
+    misconception: samaritean-evitat
+  - id: b
+    text: Milostivirea față de oricine are nevoie
+  - id: c
+    text: Respectarea strictă a regulilor de sâmbătă
+    feedback: Parabola nu vorbește despre sâmbătă, ci despre milă.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: iubirea de aproapele se arată prin fapte de milă.'
+  review_card: true
+serves:
+- X.CS.1.1

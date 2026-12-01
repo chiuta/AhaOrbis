@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-stiinte-natura-et-010-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-sortare-selectiva-001
+title: Colectarea selectivă a deșeurilor
+concepts:
+- ped.v1a010xii-d4-3
+- ped.v1a010xii-d4-1
+- ped.v1a010xii-d3-5
+misconceptions:
+- id: confuzie-sortare
+  description: Elevul confundă materialele din care se fac deșeurile și containerele potrivite, sau alege soluții de reducere a deșeurilor care poluează.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.4.3
+  difficulty: 1
+  prompt: În ce tip de container se aruncă, de regulă, sticlele de plastic?
+  options:
+  - id: a
+    text: În containerul pentru plastic și metal
+  - id: b
+    text: În containerul pentru hârtie
+    feedback: Hârtia se colectează separat.
+    misconception: confuzie-sortare
+  - id: c
+    text: În containerul pentru sticlă
+    feedback: Sticla este un alt material.
+    misconception: confuzie-sortare
+  answer:
+    correct:
+    - a
+  on_correct: Plasticul se colectează separat, cu metalul.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.4.3
+  difficulty: 2
+  prompt: Potrivește deșeul cu materialul în care se colectează.
+  left:
+  - id: l1
+    text: Ziar
+  - id: l2
+    text: Borcan de sticlă
+  - id: l3
+    text: Sticlă PET
+  right:
+  - id: r1
+    text: hârtie
+  - id: r2
+    text: sticlă
+  - id: r3
+    text: plastic
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Sortarea la sursă ușurează reciclarea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.4.2
+  - XII.CS.4.3
+  prompt: '**Colectarea selectivă** separă deșeurile după material (hârtie, plastic și metal, sticlă) ca să poată fi reciclate. Reducerea consumului și reutilizarea contează tot atât de mult ca reciclarea.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.4.2
+  difficulty: 2
+  prompt: Care este cel mai bun mod de a reduce deșeurile de ambalaje?
+  options:
+  - id: a
+    text: Să le aruncăm laolaltă cu restul gunoiului
+    feedback: Amestecarea împiedică reciclarea.
+    misconception: confuzie-sortare
+  - id: b
+    text: Să refolosim sau să evităm ambalajele inutile
+  - id: c
+    text: Să le ardem acasă, în curte, la sfârșitul zilei
+    feedback: Arderea poluează aerul.
+    misconception: confuzie-sortare
+  answer:
+    correct:
+    - b
+  on_correct: Reducerea și reutilizarea vin înaintea reciclării.
+  review_card: true
+serves:
+- XII.CS.4.2
+- XII.CS.4.3

@@ -1,0 +1,121 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted, written in Romanian (no unreviewed minority-language text); a teacher must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-stia-cs-nonformal-168-xi
+  country: RO
+  lang: ro
+  discipline: stia
+  variant: cs
+  title: ȘTIAM (mediere, pedagogie, educație nonformală), clasa a XI-a (CS)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 168: Programa școlară ȘTIAM, CS, profil pedagogic (mediere școlară, pedagogie, educație nonformală) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_168_STIAM_CS_PEDAGOGIC_med_ped_nonf-f_finala.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the consultation PDF published on rocnee.eu on 21 May 2026 (Anexa nr. 168); it is a project with no order number, so the status stays draft-consultation and the text was not compared with any approved edition. Taken over: the general competences and all specific competences of the grade (verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired). The content domains are the project's grouping by general competence (each domain lists the specific competences of that competence); the 'Conținuturi' tables, activity examples, methodological suggestions and any text lists were not itemised. Hours: 1 h/week (stated in the presentation note). The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this subject."
+competente_generale:
+- id: CG.1
+  text: Analizarea activităților educaționale interdisciplinare, adaptate nevoilor de învățare ale diferitelor categorii de educabili, pentru a asigura fundamentul didactic și logic al învățării.
+- id: CG.2
+  text: Utilizarea critică și responsabilă a resurselor educaționale și a tehnologiilor, pentru digitalizare, alfabetizare tehnologică și facilitarea învățării prin experiență directă.
+- id: CG.3
+  text: Evaluarea activităților educaționale derulate pentru validarea învățării interdisciplinare, orientate spre dezvoltarea gândirii logice, creative și investigative.
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Explorarea relațiilor dintre știință, tehnologie, inginerie, artă și matematică în contexte educaționale creative.
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Analizarea modului în care activitățile creative și experimentale contribuie la dezvoltarea gândirii critice și imaginative.
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Realizarea unor activități educaționale interdisciplinare bazate pe explorare, proiectare și construcție de modele și machete simple.
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Integrarea resurselor digitale și a materialelor experimentale în activități de învățare colaborativă.
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Aplicarea unor instrumente de evaluare pentru aprecierea rezultatelor activităților educaționale interdisciplinare
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Formularea unor concluzii argumentate privind eficiența activităților desfășurate, pornind de la datele colectate
+domenii:
+- id: D1
+  area: Humans and society
+  title: Analizarea activităților educaționale interdisciplinare, adaptate nevoilor de învățare ale diferitelor categor
+  items:
+  - Explorarea relațiilor dintre știință, tehnologie, inginerie, artă și matematică în contexte educaționale creative.
+  - Analizarea modului în care activitățile creative și experimentale contribuie la dezvoltarea gândirii critice și imaginative.
+- id: D2
+  area: Humans and society
+  title: Utilizarea critică și responsabilă a resurselor educaționale și a tehnologiilor, pentru digitalizare, alfabeti
+  items:
+  - Realizarea unor activități educaționale interdisciplinare bazate pe explorare, proiectare și construcție de modele și machete simple.
+  - Integrarea resurselor digitale și a materialelor experimentale în activități de învățare colaborativă.
+- id: D3
+  area: Humans and society
+  title: Evaluarea activităților educaționale derulate pentru validarea învățării interdisciplinare, orientate spre dez
+  items:
+  - Aplicarea unor instrumente de evaluare pentru aprecierea rezultatelor activităților educaționale interdisciplinare
+  - Formularea unor concluzii argumentate privind eficiența activităților desfășurate, pornind de la datele colectate
+concepte:
+- id: stia.cs-nonformal-168-d1-1
+  domain: D1
+  title: Explorarea relațiilor dintre știință, tehnologie, inginerie, artă și matematică în contexte educaționale creative.
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: stia.cs-nonformal-168-d1-2
+  domain: D1
+  title: Analizarea modului în care activitățile creative și experimentale contribuie la dezvoltarea gândirii critice și imaginative.
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - stia.cs-nonformal-168-d1-1
+- id: stia.cs-nonformal-168-d2-1
+  domain: D2
+  title: Realizarea unor activități educaționale interdisciplinare bazate pe explorare, proiectare și construcție de modele și machete simple.
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.1
+- id: stia.cs-nonformal-168-d2-2
+  domain: D2
+  title: Integrarea resurselor digitale și a materialelor experimentale în activități de învățare colaborativă.
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - stia.cs-nonformal-168-d2-1
+- id: stia.cs-nonformal-168-d3-1
+  domain: D3
+  title: Aplicarea unor instrumente de evaluare pentru aprecierea rezultatelor activităților educaționale interdisciplinare
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.1
+- id: stia.cs-nonformal-168-d3-2
+  domain: D3
+  title: Formularea unor concluzii argumentate privind eficiența activităților desfășurate, pornind de la datele colectate
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - stia.cs-nonformal-168-d3-1

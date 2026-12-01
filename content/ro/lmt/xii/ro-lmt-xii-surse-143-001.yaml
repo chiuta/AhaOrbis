@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-filologie-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-surse-143-001
+title: Lectura critică a discursului public și interpretarea personală (ucraineană)
+concepts:
+- lmt.uk143-d2-1
+- lmt.uk143-d2-5
+misconceptions:
+- id: discurs-neutru
+  description: Elevul crede că un discurs public este neutru și nu observă poziționarea vorbitorului sau strategiile de persuasiune folosite.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: 'Un politician spune: „Doar eu vă pot salva de criză.” Ce strategie persuasivă observi?'
+  options:
+  - id: a
+    text: prezentare neutră a unor date statistice
+    feedback: Enunțul nu conține date, ci o promisiune.
+    misconception: discurs-neutru
+  - id: b
+    text: apelul la încredere personală și simplificarea problemei
+  - id: c
+    text: relatare obiectivă a unui eveniment
+    feedback: Nu relatează un eveniment; urmărește să convingă.
+    misconception: discurs-neutru
+  answer:
+    correct:
+    - b
+  on_correct: Lectura critică identifică intenția și strategia, nu doar conținutul.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Sortează enunțurile după rolul lor într-un discurs public.
+  items:
+  - id: i1
+    text: Dacă nu votați, vă vor fi luate drepturile!
+  - id: i2
+    text: Toți oamenii cinstiți sunt de acord cu mine.
+  - id: i3
+    text: Rata șomajului a scăzut de la 8% la 5% în doi ani, conform institutului de statistică.
+  - id: i4
+    text: Conform legii, bugetul educației crește cu 10%.
+  categories:
+  - id: c1
+    text: strategie persuasivă
+  - id: c2
+    text: argument verificabil
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Intenția și poziționarea se deduc din felul în care discursul combină emoția cu dovezile.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: La **lectura critică a discursului public** identifici **intenția** vorbitorului, **poziționarea** lui și **strategiile persuasive** (apel la emoții, la autoritate, generalizări, presiune). Apoi îți construiești o **interpretare personală**, asumată și susținută prin argumente și exemple din discurs, în enunțuri clare și corecte, adaptate interlocutorului.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 3
+  prompt: Care formulare ucraineană exprimă o interpretare personală susținută de exemplu?
+  options:
+  - id: a
+    text: '„Вважаю, що промова маніпулює, бо повторює страх: «катастрофа» з’являється тричі.” (Cred că discursul manipulează, deoarece repetă frica: „catastrofă” apare de trei ori.)'
+  - id: b
+    text: „Промова була довга.” (Discursul a fost lung.)
+    feedback: Constată un fapt, fără interpretare.
+    misconception: discurs-neutru
+  - id: c
+    text: „Мені просто не подобається цей політик.” (Pur și simplu nu-mi place acest politician.)
+    feedback: Este o preferință, fără argument din text.
+    misconception: discurs-neutru
+  answer:
+    correct:
+    - a
+  on_correct: Interpretarea asumată leagă o concluzie de un exemplu concret din discurs.
+  review_card: true
+serves:
+- XII.CS.2.1

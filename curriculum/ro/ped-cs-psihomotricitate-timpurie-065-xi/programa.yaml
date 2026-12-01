@@ -1,0 +1,383 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-psihomotricitate-timpurie-065-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Didactica activităților psihomotrice (educație timpurie), clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 065: Programa școlară pentru disciplina Didactica activităților psihomotrice (educație timpurie), clasa a XI-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_065_Didactica_%20activit%C4%83%C8%9Bilor_psihomotrice_CS__Cl%20XI_%20Educa%C8%9Bie_timpurie.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 065 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them. Audit 2026-12-01: the three general competences, which had been cut by the extraction, were completed from the text above the CS table (the CG table of the presentation words CG 2 slightly differently: \"Utilizarea activitățiilor ... în contexte variate\")."
+competente_generale:
+- id: CG.1
+  text: Proiectarea activităților de educație psihomotrică la diferite grupe de vârstă, ținând cont de particularitățile de dezvoltare ale copiilor din învățământul antepreșcolar și preșcolar
+- id: CG.2
+  text: Desfășurarea activităților de educație psihomotrică, adaptate nivelului de motricitate al copiilor din învățământul antepreșcolar și preșcolar
+- id: CG.3
+  text: Aplicarea unor probe de evaluare relevante pentru evidențierea nivelului de manifestare a componentelor psihomotricității
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Descrierea componentelor psihomotricității și caracteristicile manifestării acestora la vârsta antepreșcolară și preșcolară.
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Selectarea mijloacelor de instruire pentru educație psihomotrică, în relație cu componentele psihomotricității.
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Elaborarea documentor de planificare pentru activitățile de educație psihomotrică
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Valorificarea resurselor materiale și echipamentelor adecvate pentru organizarea activităților psihomotrice la copii antepreșcolari și preșcolari.
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Coordonarea efortului fizic al copiilor antepreșcolari și preșcolari, adaptând activitățile la nivelul lor de dezvoltare fizică, psihomotorie și emoțională.
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Utilizarea mijloacelor și materialelor didactice adecvate pentru organizarea activităților psihomotrice la copii antepreșcolari și preșcolari.
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Aplicarea unor probe de pentru evaluarea componentelor psihomotricității
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Evaluarea gradului de satisfacție și de atractivitate a activităților de educație psihomotrică
+domenii:
+- id: D1
+  area: om-societate
+  title: Psihomotricitatea educație timpurie
+  items:
+  - 'acestea:'
+  - 'cap: aplecare înainte - extensie, aplecare laterală;'
+  - 'membre superioare: ridicare - coborâre, flexie - extensie, arcuire; rotarea pumnilor, antebrațelor, brațelor;'
+  - 'trunchi: aplecare, îndoire, răsucire, extensie;'
+  - 'membre inferioare: flexie-extensie, genuflexiune, balansări.'
+  - trasee aplicative psihomotrice (succesiuni de obstacole și sarcini motrice);
+  - jocuri de localizare în spațiu și de succesiune temporală a mișcărilor (urmează, repetă, anticipează).
+  - 'Deprinderile motrice fundamentale:'
+  - 'locomoție: mers, alergare, târâre, cățărare, escaladare, săritură;'
+  - 'manevrare: prindere-aruncare, rostogolire;'
+  - 'stabilitate: balansări, răsuciri, aplecare, îndoire;'
+  - 'trasee aplicativ-utilitare (Transportul obiectelor: copilul transportă mingi mici, cuburi sau jucării ușoare de la un punct la altul fără să le scape)'
+- id: D2
+  area: om-societate
+  title: Educația psihomotrică
+  items:
+  - Observarea execuției colegilor;
+  - Metode de corectare a greșelilor de execuție (intervenția verbală, intervenția prin gesturi și semne, intervenția nemijlocită asupra copilului în timpul execuției);
+  - Metode de asigurare și sprijin (asistarea copiilor în timpul execuției, ajutorul și sprijinul);
+  - 'Lecția de educație psihomotrică:'
+  - Temele și obiectivele lecției;
+  - 'Structura lecție de educație psihomotrică: partea pregătitoare (organizarea grupei, pregătirea organismului pentru efort)'
+  - 'Etapele proiectării didactice: stabilirea obiectivelor, analiza resurselor,'
+- id: D3
+  area: om-societate
+  title: Proiectarea și planificarea activităților psihomotrice în educația timpurie
+  items:
+  - selectarea mijloacelor de instruire și a celor de evaluare.
+  - 'Planul anual: componente, metodologia elaborării.'
+  - 'Proiectul unității tematice: componente, metodologia elaborării'
+  - 'Proiectul de activitate psihomotrică: conținut, metodologia elaborării.'
+  - 'Exercițiul fizic: conținut, formă, criterii de selecție, volumul, intensitatea, complexitatea.'
+  - Formații de organizare și de lucru; cerc, careu, linie pe un rând, linie pe două rânduri; coloană;
+  - Stilul de predare direct (comanda, demonstrație, exersarea frontală, metoda analitică, formularea sarcinilor motrice)
+- id: D4
+  area: om-societate
+  title: Algoritmul conducerii activităților de educație psihomotrică. educație timpurie
+  items:
+  - stilul de predare indirect (explorare liberă, descoperire ghidată, problematizare, învățare prin colaborare)
+  - 'Categoriile de deprinderi motrice de bază, jocuri dinamice, parcurs aplicativ și metodologia predării: formații de lucru, variante de exersare, greșeli frecvente'
+  - 'Activități psihomotrice extracurriculare:'
+  - caracteristicile, formele și variantele de organizare a activităților psihomotrice extracurriculare (turistice) cu copiii.
+  - Activitățile psihomotrice care facilitează educația olimpică organizate în învățământul preșcolar, de tip ”Ziua Olimpică”.
+concepte:
+- id: ped.v3a065xi-d1-1
+  domain: D1
+  title: 'acestea:'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: ped.v3a065xi-d1-2
+  domain: D1
+  title: 'cap: aplecare înainte - extensie, aplecare laterală;'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a065xi-d1-1
+- id: ped.v3a065xi-d1-3
+  domain: D1
+  title: 'membre superioare: ridicare - coborâre, flexie - extensie, arcuire; rotarea pumnilor, antebrațelor, brațelor;'
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a065xi-d1-2
+- id: ped.v3a065xi-d1-4
+  domain: D1
+  title: 'trunchi: aplecare, îndoire, răsucire, extensie;'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v3a065xi-d1-3
+- id: ped.v3a065xi-d1-5
+  domain: D1
+  title: 'membre inferioare: flexie-extensie, genuflexiune, balansări.'
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - ped.v3a065xi-d1-4
+- id: ped.v3a065xi-d1-6
+  domain: D1
+  title: trasee aplicative psihomotrice (succesiuni de obstacole și sarcini motrice);
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D1.6
+  prerequisites:
+  - ped.v3a065xi-d1-5
+- id: ped.v3a065xi-d1-7
+  domain: D1
+  title: jocuri de localizare în spațiu și de succesiune temporală a mișcărilor (urmează, repetă, anticipează).
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D1.7
+  prerequisites:
+  - ped.v3a065xi-d1-6
+- id: ped.v3a065xi-d1-8
+  domain: D1
+  title: 'Deprinderile motrice fundamentale:'
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D1.8
+  prerequisites:
+  - ped.v3a065xi-d1-7
+- id: ped.v3a065xi-d1-9
+  domain: D1
+  title: 'locomoție: mers, alergare, târâre, cățărare, escaladare, săritură;'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - ped.v3a065xi-d1-8
+- id: ped.v3a065xi-d1-10
+  domain: D1
+  title: 'manevrare: prindere-aruncare, rostogolire;'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.10
+  prerequisites:
+  - ped.v3a065xi-d1-9
+- id: ped.v3a065xi-d1-11
+  domain: D1
+  title: 'stabilitate: balansări, răsuciri, aplecare, îndoire;'
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.11
+  prerequisites:
+  - ped.v3a065xi-d1-10
+- id: ped.v3a065xi-d1-12
+  domain: D1
+  title: 'trasee aplicativ-utilitare (Transportul obiectelor: copilul transportă mingi mici, cuburi sau jucării ușoare de la un punct la altul fără să le scape; Poduri și linii: m'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.12
+  prerequisites:
+  - ped.v3a065xi-d1-11
+- id: ped.v3a065xi-d2-1
+  domain: D2
+  title: Observarea execuției colegilor;
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.2
+  covers:
+  - D2.1
+- id: ped.v3a065xi-d2-2
+  domain: D2
+  title: Metode de corectare a greșelilor de execuție (intervenția verbală, intervenția prin gesturi și semne, intervenția nemijlocită asupra copilului în timpul execuției);
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a065xi-d2-1
+- id: ped.v3a065xi-d2-3
+  domain: D2
+  title: Metode de asigurare și sprijin (asistarea copiilor în timpul execuției, ajutorul și sprijinul);
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v3a065xi-d2-2
+- id: ped.v3a065xi-d2-4
+  domain: D2
+  title: 'Lecția de educație psihomotrică:'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v3a065xi-d2-3
+- id: ped.v3a065xi-d2-5
+  domain: D2
+  title: Temele și obiectivele lecției;
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - ped.v3a065xi-d2-4
+- id: ped.v3a065xi-d2-6
+  domain: D2
+  title: 'Structura lecție de educație psihomotrică: partea pregătitoare (organizarea grupei, pregătirea organismului pentru efort); partea fundamentală (exerciții fizice pentru de'
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D2.6
+  prerequisites:
+  - ped.v3a065xi-d2-5
+- id: ped.v3a065xi-d2-7
+  domain: D2
+  title: 'Etapele proiectării didactice: stabilirea obiectivelor, analiza resurselor,'
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - ped.v3a065xi-d2-6
+- id: ped.v3a065xi-d3-1
+  domain: D3
+  title: selectarea mijloacelor de instruire și a celor de evaluare.
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.2
+  covers:
+  - D3.1
+- id: ped.v3a065xi-d3-2
+  domain: D3
+  title: 'Planul anual: componente, metodologia elaborării.'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a065xi-d3-1
+- id: ped.v3a065xi-d3-3
+  domain: D3
+  title: 'Proiectul unității tematice: componente, metodologia elaborării'
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v3a065xi-d3-2
+- id: ped.v3a065xi-d3-4
+  domain: D3
+  title: 'Proiectul de activitate psihomotrică: conținut, metodologia elaborării.'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v3a065xi-d3-3
+- id: ped.v3a065xi-d3-5
+  domain: D3
+  title: 'Exercițiul fizic: conținut, formă, criterii de selecție, volumul, intensitatea, complexitatea.'
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ped.v3a065xi-d3-4
+- id: ped.v3a065xi-d3-6
+  domain: D3
+  title: Formații de organizare și de lucru; cerc, careu, linie pe un rând, linie pe două rânduri; coloană;
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.6
+  prerequisites:
+  - ped.v3a065xi-d3-5
+- id: ped.v3a065xi-d3-7
+  domain: D3
+  title: Stilul de predare direct (comanda, demonstrație, exersarea frontală, metoda analitică, formularea sarcinilor motrice), stilul de predare indirect (explorare liberă,
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - ped.v3a065xi-d3-6
+- id: ped.v3a065xi-d4-1
+  domain: D4
+  title: descoperire ghidată, problematizare, învățare prin colaborare)
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.3
+  covers:
+  - D4.1
+- id: ped.v3a065xi-d4-2
+  domain: D4
+  title: 'Categoriile de deprinderi motrice de bază, jocuri dinamice, parcurs aplicativ și metodologia predării: formații de lucru, variante de exersare, greșeli frecvente și corec'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v3a065xi-d4-1
+- id: ped.v3a065xi-d4-3
+  domain: D4
+  title: 'Activități psihomotrice extracurriculare:'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v3a065xi-d4-2
+- id: ped.v3a065xi-d4-4
+  domain: D4
+  title: caracteristicile, formele și variantele de organizare a activităților psihomotrice extracurriculare (turistice) cu copiii.
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v3a065xi-d4-3
+- id: ped.v3a065xi-d4-5
+  domain: D4
+  title: Activitățile psihomotrice care facilitează educația olimpică organizate în învățământul preșcolar, de tip ”Ziua Olimpică”. .6
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D4.5
+  prerequisites:
+  - ped.v3a065xi-d4-4

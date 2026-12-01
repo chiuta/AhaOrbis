@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-bio-ix-experiment-control-001
+title: Variabile și grup de control într-un experiment
+lang: ro
+programme: ro-bio-tc-ix
+grade: IX
+concepts:
+- bio.stiinta-proces
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: control-lipsa
+  description: Elevul schimbă mai multe variabile deodată și nu mai poate lega efectul de o singură cauză.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Vrei să testezi dacă lumina influențează creșterea fasolei. Ce trebuie să schimbi între grupuri?
+  options:
+  - id: a
+    text: lumina și cantitatea de apă
+    feedback: Dacă schimbi mai multe variabile, nu știi care a produs efectul.
+    misconception: control-lipsa
+  - id: b
+    text: nimic
+    feedback: Fără o diferență controlată nu poți compara.
+  - id: c
+    text: doar cantitatea de lumină
+  answer:
+    correct:
+    - c
+  on_correct: Se modifică o singură variabilă.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Potrivește termenul cu rolul lui.
+  left:
+  - id: l1
+    text: variabilă independentă
+  - id: l2
+    text: variabilă dependentă
+  - id: l3
+    text: grup de control
+  - id: l4
+    text: ipoteză
+  right:
+  - id: r1
+    text: factorul pe care îl modifici
+  - id: r2
+    text: ceea ce măsori
+  - id: r3
+    text: grup fără factorul testat
+  - id: r4
+    text: răspuns propus, care poate fi testat
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Un experiment bun separă aceste roluri.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: Într-un **experiment controlat** se modifică o singură **variabilă independentă**, se măsoară **variabila dependentă**, se păstrează constante celelalte condiții și se compară cu un **grup de control**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Pentru a testa efectul unui îngrășământ, ce grup de control este potrivit?
+  options:
+  - id: a
+    text: plante identice, fără îngrășământ
+  - id: b
+    text: plante diferite, cu îngrășământ
+    feedback: Controlul nu primește factorul testat.
+  - id: c
+    text: nicio plantă
+    feedback: Fără grup de comparație nu există control.
+  answer:
+    correct:
+    - a
+  on_correct: Controlul diferă doar prin factorul testat.
+  review_card: true

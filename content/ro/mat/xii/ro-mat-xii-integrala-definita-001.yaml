@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xii-integrala-definita-001
+title: Formula Leibniz-Newton
+concepts:
+- mat.xii-d4-4
+misconceptions:
+- id: primitiva-fara-impartire
+  description: Elevul confundă $x^3$ cu o primitivă a lui $x^2$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.5.4
+  difficulty: 1
+  prompt: Care este o primitivă a funcției $f(x)=x^2$?
+  options:
+  - id: a
+    text: $2x$
+    feedback: $2x$ este derivata lui $x^2$, nu o primitivă.
+  - id: b
+    text: $x^3$
+    feedback: Derivata lui $x^3$ este $3x^2$, nu $x^2$.
+    misconception: primitiva-fara-impartire
+  - id: c
+    text: $x^3/3$
+  answer:
+    correct:
+    - c
+  on_correct: $(x^3/3)'=x^2$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.3.4
+  difficulty: 2
+  prompt: Cât este $\int_0^3 x^2\,dx$?
+  answer:
+    value: 9
+  verify:
+    sympy: 3**3/3-0**3/3
+  hints:
+  - 'Formula Leibniz-Newton: $F(3)-F(0)$.'
+  - $F(x)=x^3/3$.
+  on_correct: $F(3)-F(0)=27/3-0=9$. Constanta $C$ se anulează.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.4
+  prompt: '**Formula Leibniz-Newton:** dacă $F$ este o primitivă a lui $f$ pe $[a,b]$, atunci $\int_a^b f(x)\,dx=F(b)-F(a)$. Constanta de integrare nu influențează rezultatul.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.4.4
+  difficulty: 3
+  prompt: Cât este aria subgraficului lui $f(x)=x^3$ pe $[0,2]$, adică $\int_0^2 x^3\,dx$?
+  answer:
+    value: 4
+  verify:
+    sympy: 2**4/4-0**4/4
+  hints:
+  - Calculează $F(2)-F(0)$ cu o primitivă a lui $x^3$.
+  on_correct: $2^4/4-0=4$.
+  review_card: true
+serves:
+- XII.CS.5.4
+- XII.CS.3.4
+- XII.CS.4.4

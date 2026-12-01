@@ -1,0 +1,80 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-matinfo-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-xii-ph-matinfo-001
+title: pH-ul soluțiilor de acizi tari
+concepts:
+- chi.xii-d4-2
+misconceptions:
+- id: ph-concentratie
+  description: Elevul confundă pH-ul cu concentrația ionilor de hidroniu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.4.4
+  difficulty: 1
+  prompt: Cum se definește pH-ul unei soluții?
+  options:
+  - id: a
+    text: $\mathrm{pH}=-\lg[\mathrm{H_3O^+}]$
+  - id: b
+    text: $\mathrm{pH}=[\mathrm{H_3O^+}]$
+    feedback: pH-ul este logaritmul zecimal cu semn schimbat, nu concentrația însăși.
+    misconception: ph-concentratie
+  - id: c
+    text: $\mathrm{pH}=\lg[\mathrm{HO^-}]$
+    feedback: Aceasta ține de concentrația ionilor hidroxid (pOH = −lg[HO⁻]), nu de pH.
+  answer:
+    correct:
+    - a
+  on_correct: $\mathrm{pH}=-\lg[\mathrm{H_3O^+}]$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.4.4
+  difficulty: 2
+  prompt: Care este pH-ul unei soluții de acid clorhidric $10^{-3}\ \text{mol/L}$ (acid tare monoprotic)?
+  answer:
+    value: 3
+  verify:
+    sympy: -log(10**-3,10)
+  hints:
+  - Acidul tare este ionizat total, deci concentrația ionilor de hidroniu este egală cu cea a acidului.
+  on_correct: $\mathrm{pH}=-\lg10^{-3}=3$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.4.4
+  prompt: Pentru un acid tare monoprotic, ionizat total, $[\mathrm{H_3O^+}]=c_{\text{acid}}$. Atunci $\mathrm{pH}=-\lg c$. Soluțiile cu $\mathrm{pH}<7$ sunt acide, la $25\ ^\circ\mathrm{C}$.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.4.4
+  difficulty: 2
+  prompt: Care este pH-ul unei soluții de acid clorhidric $10^{-2}\ \text{mol/L}$?
+  answer:
+    value: 2
+  verify:
+    sympy: -log(10**-2,10)
+  hints:
+  - Aplică $\mathrm{pH}=-\lg[\mathrm{H_3O^+}]$ cu concentrația dată.
+  on_correct: $\mathrm{pH}=-\lg10^{-2}=2$.
+serves:
+- XII.CS.4.4

@@ -1,0 +1,207 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-teorie-solfegiu-dicteu-277-xi
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Teorie – Solfegiu – Dicteu, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Teorie – Solfegiu – Dicteu, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 277 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 277
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 277) and extracted by script. Domains are the left column of the content table and items all of its bullets (continuation lines joined; second-level markers kept as part of the item), re-extracted by script on 2026-12-01 from the same text layer after the earlier extraction was found to hold only fragments of the bullets; every item was matched against the annex text after normalising whitespace, case and diacritics, and ambiguous table layouts were checked on rendered pages. Weekly hours (3) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Teorie–solfegiu–dicteu (main discipline of section III) = 3 in every grade. Concept-to-CS links are the project's own layer (each concept serves the CS whose wording and learning-activity examples share the most vocabulary with it, and every CS is served). Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Identificarea elementelor de limbaj muzical în creațiile abordate
+- id: CG.2
+  text: Operarea cu elemente de limbaj muzical
+- id: CG.3
+  text: Valorificarea creativă a elementelor de limbaj muzical
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Sistematizarea unor elemente de limbaj muzical
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Descifrarea exemplelor muzicale, asocierea semnului cu sunetul
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Recunoașterea auditivă a elementelor de limbaj
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Reprezentarea grafică a elementelor de limbaj
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Aplicarea cunoștințelor de limbaj muzical
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Recunoașterea în creații muzicale a elementelor de limbaj muzical
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Corelarea elementelor de limbaj în compoziții originale
+domenii:
+- id: D1
+  area: Arte
+  title: Sunetul muzical
+  items:
+  - raportul între sunetul acustic și cel electronic. Influența mediului și a tehnologiei asupra percepției sonore.
+- id: D2
+  area: Arte
+  title: Elemente de notație muzicală
+  items:
+  - notația contemporană
+- id: D3
+  area: Arte
+  title: Intervale
+  items:
+  - tonalitățile și variantele în care se găsesc intervalele perfecte, mari și mici
+  - tonalitățile și variantele în care se găsesc intervalele mărite și micșorate.
+- id: D4
+  area: Arte
+  title: Sistemul tonal-funcțional
+  items:
+  - 'funcțiile armonice în tonalitate: funcția de subdominantă reprezentată prin acordurile treptelor IV și II; funcția de tonică reprezentată prin acordurile treptelor I și VI'
+  - 'cadențe tonale: cadența întreruptă (evitată) și cadența dramatică'
+  - răsturnările tetrasonului
+  - rezolvarea tetrasonurilor în stare directă
+  - modulația diatonică și cromatică.
+- id: D5
+  area: Arte
+  title: Sistemul modal
+  items:
+  - modurile populare heptacordice diatonice
+- id: D6
+  area: Arte
+  title: Problematica metro-ritmică
+  items:
+  - corespondența măsurilor
+  - procedee de dezvoltare a ritmului
+  - hemiola.
+- id: D7
+  area: Arte
+  title: Transpoziția
+  items:
+  - transpoziția scrisă și orală
+concepte:
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d1-1
+  domain: D1
+  title: raportul între sunetul acustic și cel electronic. Influența mediului și a tehnologiei asupra percepției sonore.
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.1
+  covers:
+  - D1.1
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d2-1
+  domain: D2
+  title: notația contemporană
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.1
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d3-1
+  domain: D3
+  title: tonalitățile și variantele în care se găsesc intervalele perfecte, mari și mici
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.3
+  covers:
+  - D3.1
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d3-2
+  domain: D3
+  title: tonalitățile și variantele în care se găsesc intervalele mărite și micșorate.
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.3
+  covers:
+  - D3.2
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d4-1
+  domain: D4
+  title: 'funcțiile armonice în tonalitate: funcția de subdominantă reprezentată prin acordurile treptelor IV și II; funcția de tonică reprezentată prin acordurile treptelor I și VI'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.3
+  - XI.CS.3.2
+  covers:
+  - D4.1
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d4-2
+  domain: D4
+  title: 'cadențe tonale: cadența întreruptă (evitată) și cadența dramatică'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.3
+  covers:
+  - D4.2
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d4-3
+  domain: D4
+  title: răsturnările tetrasonului
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.3
+  covers:
+  - D4.3
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d4-4
+  domain: D4
+  title: rezolvarea tetrasonurilor în stare directă
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.3
+  covers:
+  - D4.4
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d4-5
+  domain: D4
+  title: modulația diatonică și cromatică.
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.3
+  covers:
+  - D4.5
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d5-1
+  domain: D5
+  title: modurile populare heptacordice diatonice
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D5.1
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d6-1
+  domain: D6
+  title: corespondența măsurilor
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D6.1
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d6-2
+  domain: D6
+  title: procedee de dezvoltare a ritmului
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D6.2
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d6-3
+  domain: D6
+  title: hemiola.
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D6.3
+- id: tmz.teorie-solfegiu-dicteu-277-xi-d7-1
+  domain: D7
+  title: transpoziția scrisă și orală
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D7.1

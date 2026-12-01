@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-economic-115-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-115-bilant-capital-001
+title: 'Bilanțul simplu: active, datorii și capital'
+concepts:
+- prf.115x-d2-1
+misconceptions:
+- id: bilant-semn2
+  description: Elevul adună activele cu datoriile pentru a afla capitalul propriu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Cum se calculează capitalul propriu cunoscând activele și datoriile?
+  options:
+  - id: a
+    text: Capital propriu = Active − Datorii
+  - id: b
+    text: Capital propriu = Active + Datorii
+    feedback: Datoriile se scad din active pentru a obține capitalul propriu.
+    misconception: bilant-semn2
+  - id: c
+    text: Capital propriu = Datorii − Active
+    feedback: Ordinea este inversată.
+  answer:
+    correct:
+    - a
+  on_correct: $CP = A - D$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: O firmă are active de **800 lei** și datorii de **300 lei**. Cât este capitalul propriu, în **lei**?
+  answer:
+    value: 500
+  verify:
+    sympy: 800-300
+  hints:
+  - $CP = A - D$.
+  on_correct: $800 - 300 = 500$ lei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: '**Bilanțul** respectă egalitatea **Active = Datorii + Capitaluri proprii**. Documentele justificative stau la baza înregistrărilor contabile.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Ce rol au documentele justificative în contabilitate?
+  options:
+  - id: a
+    text: Servesc doar ca decor în dosare
+    feedback: Ele sunt probele operațiilor.
+  - id: b
+    text: Dovedesc operațiile economice înregistrate
+  - id: c
+    text: Înlocuiesc bilanțul contabil anual
+    feedback: Bilanțul este un document de sinteză, diferit de documentele justificative.
+  answer:
+    correct:
+    - b
+  on_correct: Documentele justificative probează operațiile.
+  review_card: true
+serves:
+- X.CS.2.1

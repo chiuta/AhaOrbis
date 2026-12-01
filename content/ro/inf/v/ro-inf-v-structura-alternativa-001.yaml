@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-v-structura-alternativa-001
+title: Structura alternativă
+lang: ro
+programme: ro-inf-gimnaziu-v
+grade: V
+concepts:
+- inf.d9-1
+serves:
+- V.CS.2.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: conditie-ambele
+  description: Elevul crede că ambele ramuri se execută.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.2.3
+  difficulty: 1
+  prompt: Într-o structură alternativă, câte ramuri se execută dintr-o execuție?
+  options:
+  - id: a
+    text: una singură
+  - id: b
+    text: ambele
+    feedback: Se alege una.
+    misconception: conditie-ambele
+  - id: c
+    text: niciuna
+    feedback: Dacă alegi o ramură, cealaltă nu se mai execută; se execută întotdeauna una.
+  answer:
+    correct:
+    - a
+  on_correct: Se execută o singură ramură, aleasă în funcție de condiție.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - V.CS.2.3
+  difficulty: 1
+  prompt: 'Dacă x = 12, ce afișează: dacă x > 10 afișează „mare”, altfel afișează „mic”?'
+  options:
+  - id: a
+    text: mare
+  - id: b
+    text: mic
+    feedback: Condiția 12 > 10 este adevărată, deci se execută ramura „mare”.
+  - id: c
+    text: mare și mic
+    feedback: Se execută o singură ramură.
+  answer:
+    correct:
+    - a
+  on_correct: Condiția 12 > 10 este adevărată, deci se afișează „mare”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.3
+  prompt: '**Structura alternativă** alege între două ramuri în funcție de o **condiție**: dacă este adevărată se execută o ramură, altfel cealaltă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.2.3
+  difficulty: 2
+  prompt: 'Pentru a afișa „pozitiv” doar dacă x > 0, ai nevoie de:'
+  options:
+  - id: a
+    text: o condiție x > 0
+  - id: b
+    text: o buclă infinită
+    feedback: O buclă infinită nu este necesară; pentru o alegere folosești o condiție.
+  - id: c
+    text: doar o atribuire
+    feedback: O atribuire nu poate decide dacă afișarea are loc; este nevoie de o condiție.
+  answer:
+    correct:
+    - a
+  on_correct: Afișarea „pozitiv” depinde de condiția x > 0, deci ai nevoie de o structură alternativă cu această condiție.
+  review_card: true

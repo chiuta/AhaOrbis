@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-174-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-ix-rmm-174-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- rmm.tc-174-d1-1
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru, cel de zi cu zi, se potrivește în orice mesaj.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Citești un mesaj: „Stimați părinți, vă invităm la ședința cu părinții din 12 octombrie.” Ce fel de mesaj este?'
+  options:
+  - id: a
+    text: Un mesaj între colegi, scris în pauză
+    feedback: Mesajul se adresează părinților prin formulă oficială, nu între colegi.
+    misconception: registru-unic
+  - id: b
+    text: Un anunț oficial al școlii, adresat părinților
+  - id: c
+    text: O glumă trimisă pe un grup de prieteni
+    feedback: Invitația are scop practic și ton formal, deci nu e o glumă.
+    misconception: registru-unic
+  answer:
+    correct:
+    - b
+  on_correct: Adresarea „Stimați părinți” și scopul clar arată un anunț oficial.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Recunoaște registrul formulărilor întâlnite în mesajele citite.
+  items:
+  - id: i1
+    text: Vă rugăm să confirmați prezența.
+  - id: i2
+    text: Cu deosebită considerație,
+  - id: i3
+    text: Hai, vii și tu mâine?
+  - id: i4
+    text: Pe curând, pup!
+  categories:
+  - id: c1
+    text: formal
+  - id: c2
+    text: informal
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Vă rugăm” și formulele de încheiere respectuoase indică registrul formal; invitațiile scurte și „pup” indică registrul informal.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Ca să înțelegi global un mesaj pe o temă familiară, afli cine îl scrie, cui se adresează și ce urmărește. **Registrul** te ajută: pronumele de politețe (*dumneavoastră*, *vă rugăm*), formula de încheiere și lungimea mesajului arată dacă este formal sau informal.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Un coleg îți trimite: „Băă, ai notițele de la mate? Pa!”. Ce poți deduce despre mesaj?'
+  options:
+  - id: a
+    text: Este un mesaj informal, scris de un apropiat
+  - id: b
+    text: Este un anunț oficial al conducerii școlii
+    feedback: Un anunț oficial nu folosește interjecții și salut colocvial.
+    misconception: registru-unic
+  - id: c
+    text: Este o cerere oficială adresată unui profesor
+    feedback: O cerere oficială are adresare și formule politicoase, ceea ce aici lipsește.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: Interjecția, întrebarea directă și „Pa!” indică un registru informal.
+  review_card: true
+serves:
+- IX.CS.1.1

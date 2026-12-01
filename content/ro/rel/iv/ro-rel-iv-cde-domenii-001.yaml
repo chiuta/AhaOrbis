@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-cde-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10cdeiv-d2-1
+id: ro-rel-iv-cde-domenii-001
+title: 'Domeniile programei, clasa a IV-a: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie (cultul creștin după evanghelie, clasa a IV-a), tema „Sfințirea prin Isus Hristos” face parte din domeniul...
+  options:
+  - id: a
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Cu Dumnezeu pe calea vieții”.
+    misconception: domeniu-confuz
+  - id: b
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Respectul”.
+  - id: c
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Sfințirea prin Isus Hristos” apare în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - IV.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: 'La clasa a IV-a, așază fiecare temă în domeniul programei de Religie din care face parte: „Iubirea lui Dumnezeu și răspunsul omului” sau „Viața creștinului împreună cu semenii”.'
+  items:
+  - id: i1
+    text: Cu Dumnezeu pe calea vieții
+  - id: i2
+    text: Isus și copiii
+  - id: i3
+    text: Respectul
+  - id: i4
+    text: Respectul față de persoane cu convingeri religioase diferite
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Viața creștinului împreună cu semenii
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Cu Dumnezeu pe calea vieții” și „Isus și copiii” țin de domeniul „Iubirea lui Dumnezeu și răspunsul omului”; „Respectul” și „Respectul față de persoane cu convingeri religioase diferite” țin de domeniul „Viața creștinului împreună cu semenii”.
+  serves:
+  - IV.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În clasa a IV-a, programa de Religie (cultul creștin după evanghelie) are 39 teme, împărțite în patru domenii: „Iubirea lui Dumnezeu și răspunsul omului” – 2 teme; „Dumnezeu se face cunoscut omului” – 8 teme; „Viața creștinului împreună cu semenii” – 25 teme; „Mari sărbători creștine” – 4 teme. Prima temă a programei este „Cu Dumnezeu pe calea vieții”, iar ultima este „Cincizecimea – Rusalii”. Orice temă o poți așeza căutând mai întâi domeniul în care apare.'
+  serves:
+  - IV.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: La clasa a IV-a, în care dintre cele patru domenii ale programei de Religie se află tema „Cincizecimea – Rusalii”?
+  options:
+  - id: a
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Cu Dumnezeu pe calea vieții”.
+  - id: b
+    text: Mari sărbători creștine
+  - id: c
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Respectul”.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Cincizecimea – Rusalii” încheie programa din clasa a IV-a, în domeniul „Mari sărbători creștine”.
+  serves:
+  - IV.CS.3.1
+serves:
+- IV.CS.3.1

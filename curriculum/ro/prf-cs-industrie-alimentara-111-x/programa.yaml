@@ -1,0 +1,341 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-industrie-alimentara-111-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Industrie alimentară, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 111: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Industrie alimentară (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_111_Industrie%20alimentara_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 111 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (29 content headings in 3 module domains, extracted automatically from the text layer, sub-items, resource lists and methodological suggestions dropped, items cut at about 170 characters; the assignment of headings to modules follows the order of the tables and may be imperfect). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: Rezultatele învățării din standardul de pregătire profesională (SPP) asociate modulului, fără unitatea (URÎ) extrasă din text
+- id: CG.2
+  text: 'URÎ 7: Executarea analizelor specifice de laborator în industria alimentară'
+- id: CG.3
+  text: 'URÎ 5: Asigurarea calității produselor alimentare'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Operații și utilaje în industria alimentară (104 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Tehnici de laborator în industria alimentară (104 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Asigurarea calității produselor alimentare (52 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Operații și utilaje în industria alimentară'
+  items:
+  - Mijloace didactice
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Tehnici de laborator în industria alimentară'
+  items:
+  - Soluții folosite în volumetrie
+  - Soluții procentuale
+  - Soluții normale
+  - Soluții molare
+  - 'Prepararea soluțiilor folosite în volumetrie: titru, titrarea, factor de corecție'
+  - Acidimetrie
+  - Alcalimetrie
+  - Metode de determinare a caracteristicilor fizicochimice a materiilor prime/semifabricatelor/ produselor finite din industria alimentară
+  - Metode de analize biochimice și microbiologice ale materiilor prime/semifabricatelor/produselor finite din industria alimentară
+  - Mijloace didactice
+  - 'Pentru asigurarea cadrului optim de formare a competențelor specifice domeniului analizelor de laborator în industria alimentară, sunt necesare următoarele resurse didactice: - materiale video demonstrative privind tehnici și metode de analiză;'
+  - Vase și ustensile de laborator
+  - Aparatură pentru încălzire și control termic
+  - Reactivi chimici
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Asigurarea calității produselor alimentare'
+  items:
+  - Evoluția noțiunii de calitate
+  - Noțiuni privind conceptul de calitate
+  - Politica privind calitatea
+  - Funcțiile managementului calității la fabricarea produselor alimentare
+  - Standardele ISO 9000
+  - Standardele ISO 22000, Sistem de management al siguranței alimentului
+  - Elementele sistemului calității la fabricarea produselor alimentare (terminologie, standarde românești, europene și internaționale)
+  - Documentația sistemului calității specifice locului de muncă
+  - Auditul calității (terminologie tipuri de audit/documente de audit)
+  - Costuri referitoare la calitatea produselor alimentare
+  - Legislația în vigoare privind protecția consumatorului
+  - Mijloace didactice
+  - Legislație specifică domeniului calității și siguranței alimentare (reglementări naționale și europene, standarde ISO, ghiduri HACCP, norme sanitar-veterinare)
+  - 'Pentru desfășurarea activităților de instruire și aplicare practică în domeniul managementului calității produselor alimentare sunt necesare următoarele resurse materiale și tehnice: - Calculator/laptop cu acces la internet, utilizat pentru documentare, elaborarea și redactarea documentelor sistemului calității, precum și pentru procesarea datelor.'
+concepte:
+- id: prf.111x-d1-1
+  domain: D1
+  title: Mijloace didactice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.111x-d2-1
+  domain: D2
+  title: Soluții folosite în volumetrie
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.111x-d2-2
+  domain: D2
+  title: Soluții procentuale
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.111x-d2-1
+- id: prf.111x-d2-3
+  domain: D2
+  title: Soluții normale
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.111x-d2-2
+- id: prf.111x-d2-4
+  domain: D2
+  title: Soluții molare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.111x-d2-3
+- id: prf.111x-d2-5
+  domain: D2
+  title: 'Prepararea soluțiilor folosite în volumetrie: titru, titrarea, factor de corecție'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.111x-d2-4
+- id: prf.111x-d2-6
+  domain: D2
+  title: Acidimetrie
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.111x-d2-5
+- id: prf.111x-d2-7
+  domain: D2
+  title: Alcalimetrie
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.111x-d2-6
+- id: prf.111x-d2-8
+  domain: D2
+  title: Metode de determinare a caracteristicilor fizicochimice a materiilor prime/semifabricatelor/ produselor finite din industria alimentară
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.8
+  prerequisites:
+  - prf.111x-d2-7
+- id: prf.111x-d2-9
+  domain: D2
+  title: Metode de analize biochimice și microbiologice ale materiilor prime/semifabricatelor/produselor finite din industria alimentară
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.9
+  prerequisites:
+  - prf.111x-d2-8
+- id: prf.111x-d2-10
+  domain: D2
+  title: Mijloace didactice (2)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.10
+  prerequisites:
+  - prf.111x-d2-9
+- id: prf.111x-d2-11
+  domain: D2
+  title: 'Pentru asigurarea cadrului optim de formare a competențelor specifice domeniului analizelor de laborator în industria alimentară, sunt necesare următoarele resurse didactice: - materiale video demonstrative privind tehnici și metode de analiză;'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.11
+  prerequisites:
+  - prf.111x-d2-10
+- id: prf.111x-d2-12
+  domain: D2
+  title: Vase și ustensile de laborator
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.12
+  prerequisites:
+  - prf.111x-d2-11
+- id: prf.111x-d2-13
+  domain: D2
+  title: Aparatură pentru încălzire și control termic
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.13
+  prerequisites:
+  - prf.111x-d2-12
+- id: prf.111x-d2-14
+  domain: D2
+  title: Reactivi chimici
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.14
+  prerequisites:
+  - prf.111x-d2-13
+- id: prf.111x-d3-1
+  domain: D3
+  title: Evoluția noțiunii de calitate
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.111x-d3-2
+  domain: D3
+  title: Noțiuni privind conceptul de calitate
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.111x-d3-1
+- id: prf.111x-d3-3
+  domain: D3
+  title: Politica privind calitatea
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.111x-d3-2
+- id: prf.111x-d3-4
+  domain: D3
+  title: Funcțiile managementului calității la fabricarea produselor alimentare
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.111x-d3-3
+- id: prf.111x-d3-5
+  domain: D3
+  title: Standardele ISO 9000
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.111x-d3-4
+- id: prf.111x-d3-6
+  domain: D3
+  title: Standardele ISO 22000, Sistem de management al siguranței alimentului
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.111x-d3-5
+- id: prf.111x-d3-7
+  domain: D3
+  title: Elementele sistemului calității la fabricarea produselor alimentare (terminologie, standarde românești, europene și internaționale)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.111x-d3-6
+- id: prf.111x-d3-8
+  domain: D3
+  title: Documentația sistemului calității specifice locului de muncă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.111x-d3-7
+- id: prf.111x-d3-9
+  domain: D3
+  title: Auditul calității (terminologie tipuri de audit/documente de audit)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.111x-d3-8
+- id: prf.111x-d3-10
+  domain: D3
+  title: Costuri referitoare la calitatea produselor alimentare
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.111x-d3-9
+- id: prf.111x-d3-11
+  domain: D3
+  title: Legislația în vigoare privind protecția consumatorului
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.11
+  prerequisites:
+  - prf.111x-d3-10
+- id: prf.111x-d3-12
+  domain: D3
+  title: Mijloace didactice (3)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.12
+  prerequisites:
+  - prf.111x-d3-11
+- id: prf.111x-d3-13
+  domain: D3
+  title: Legislație specifică domeniului calității și siguranței alimentare (reglementări naționale și europene, standarde ISO, ghiduri HACCP, norme sanitar-veterinare)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.13
+  prerequisites:
+  - prf.111x-d3-12
+- id: prf.111x-d3-14
+  domain: D3
+  title: 'Pentru desfășurarea activităților de instruire și aplicare practică în domeniul managementului calității produselor alimentare sunt necesare următoarele resurse materiale și tehnice: - Calculator/laptop cu acces la internet, utilizat pentru documentare, elaborarea și redactarea documentelor sistemului calității, precum și pentru procesarea datelor.'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.14
+  prerequisites:
+  - prf.111x-d3-13

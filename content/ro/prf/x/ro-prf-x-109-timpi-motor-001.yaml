@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-mecanica-auto-109-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-109-timpi-motor-001
+title: Raportul de transmitere și cei patru timpi ai motorului
+concepts:
+- prf.109x-d3-7
+- prf.109x-d4-1
+misconceptions:
+- id: transmitere-inversa
+  description: Elevul înmulțește turația cu raportul de transmitere în loc să o împartă (inversează relația dintre turații).
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - X.CS.4.1
+  difficulty: 2
+  prompt: Ordonează cei patru timpi ai motorului cu ardere internă.
+  items:
+  - id: e1
+    text: Admisie
+  - id: e2
+    text: Comprimare
+  - id: e3
+    text: Ardere și destindere
+  - id: e4
+    text: Evacuare
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: 'Ordinea este: admisie, comprimare, ardere și destindere, evacuare.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: O roată dințată cu **20** de dinți antrenează una cu **40** de dinți. Care este raportul de transmitere $i = z_2/z_1$?
+  answer:
+    value: 2
+  verify:
+    sympy: 40/20
+  hints:
+  - Împarte numărul de dinți ai roții conduse la cel al roții conducătoare.
+  on_correct: $i = 40/20 = 2$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.1
+  - X.CS.4.1
+  prompt: 'Motorul în **patru timpi** parcurge: **admisie, comprimare, ardere-destindere, evacuare**. **Raportul de transmitere** $i = z_2/z_1$ arată cu cât se modifică turația: turația condusă este turația conducătoare împărțită la $i$. Exercițiile practice se fac numai în atelier/laborator, sub supravegherea profesorului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: 'Dacă $i = 2$ și roata conducătoare face 1000 rot/min, roata condusă face:'
+  options:
+  - id: a
+    text: 2000 rot/min
+    feedback: Turația condusă scade când $i > 1$.
+    misconception: transmitere-inversa
+  - id: b
+    text: 500 rot/min
+  - id: c
+    text: 1000 rot/min
+    feedback: Turația se modifică, dacă $i \neq 1$.
+  answer:
+    correct:
+    - b
+  on_correct: $n_2 = n_1/i = 500$ rot/min.
+  review_card: true
+serves:
+- X.CS.4.1
+- X.CS.3.1

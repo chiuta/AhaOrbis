@@ -1,0 +1,185 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie unitarian, clasa a VIII-a, OMEN 3393/2017). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-uni-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul unitarian, clasa a VIII-a
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul unitarian, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/2017; copie publicată pe rocnee.eu, fișierul 3393_RELIGII MINORITĂȚI.pdf)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/gimnazial/21102024/3393_RELIGII%20MINORIT%C4%82%C8%9AI.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017, anexa nr. 2
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the ministry-published PDF compilation of the Religie programmes for the minority cults (3393_RELIGII MINORITĂȚI.pdf, hosted on rocnee.eu, the site of the național curriculum and assessment centre). The cult's section opens with 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a VIII-a: the three general competences, all specific competences of this class (verbatim, spelling normalised to comma-below diacritics) and the topic titles of the content table in its four domains (the bullet lines; the bracketed sub-points and the confessional details were not transcribed, the titles were restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities and the methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor în viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Realizarea de comparații referitoare la codurile religioase specifice diverselor culte
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Compararea modurilor în care poate fi exprimat un mesaj religios (text biblic, științific, literar)
+- id: VIII.CS.1.3
+  cg: CG.1
+  text: Analizarea relației dintre valorile transcendentale și cele omenești
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Evaluarea importanței idealurilor în viața unui creștin
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Susținerea importanței asumării consecințelor deciziilor personale, în plan personal și social
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Prezentarea argumentată a unor situații de acceptare a regulilor moral-creștine
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Asumarea de responsabilități specifice în contexte școlare și extrașcolare de colaborare cu ceilalți, respectând diversitatea grupului, inclusiv cea religioasă
+domenii:
+- id: D1
+  area: om-societate
+  title: Modalitățile de cunoaștere a lui Dumnezeu
+  items:
+  - Porunca divină din Geneză
+  - Responsabilitățile omului față de Dumnezeu
+  - Pilda tânărului bogat
+  - Adevărul etern – adevărul omului
+  - Pilda lucrătorilor viei
+- id: D2
+  area: om-societate
+  title: Importanța Bibliei în cunoașterea lui Dumnezeu
+  items:
+  - Crezul și fidelitatea din perspectiva învățăturilor biblice - Exemple biblice
+- id: D3
+  area: om-societate
+  title: Atitudinea omului creat față de Dumnezeu și față de semeni
+  items:
+  - Personaje biblice ca idealuri
+  - Înaintașii ca idealuri
+  - Starurile lumii moderne
+  - Analiza propriilor idealuri
+- id: D4
+  area: om-societate
+  title: Viața comunității unitariene
+  items:
+  - Suferință și bucurie
+  - Nașterea, moartea și viața eternă
+concepte:
+- id: rel.viii-d1-1
+  domain: D1
+  title: Porunca divină din Geneză
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.viii-d1-2
+  domain: D1
+  title: Responsabilitățile omului față de Dumnezeu
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.viii-d1-1
+- id: rel.viii-d1-3
+  domain: D1
+  title: Pilda tânărului bogat
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.viii-d1-2
+- id: rel.viii-d1-4
+  domain: D1
+  title: Adevărul etern – adevărul omului
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.viii-d1-3
+- id: rel.viii-d1-5
+  domain: D1
+  title: Pilda lucrătorilor viei
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.viii-d1-4
+- id: rel.viii-d2-1
+  domain: D2
+  title: Crezul și fidelitatea din perspectiva învățăturilor biblice - Exemple biblice
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D2.1
+- id: rel.viii-d3-1
+  domain: D3
+  title: Personaje biblice ca idealuri
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D3.1
+- id: rel.viii-d3-2
+  domain: D3
+  title: Înaintașii ca idealuri
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.viii-d3-1
+- id: rel.viii-d3-3
+  domain: D3
+  title: Starurile lumii moderne
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.viii-d3-2
+- id: rel.viii-d3-4
+  domain: D3
+  title: Analiza propriilor idealuri
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.viii-d3-3
+- id: rel.viii-d4-1
+  domain: D4
+  title: Suferință și bucurie
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D4.1
+- id: rel.viii-d4-2
+  domain: D4
+  title: Nașterea, moartea și viața eternă
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.viii-d4-1

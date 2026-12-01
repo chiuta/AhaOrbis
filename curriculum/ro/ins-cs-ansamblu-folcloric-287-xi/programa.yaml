@@ -1,0 +1,194 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), annexes 247 and 285-288 (ensembles, opera studio). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-ansamblu-folcloric-287-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Ansamblu folcloric, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 3
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Ansamblu folcloric, curriculum de specialitate (CS), filiera vocațională, profilul artistic, specializarea muzică – anexa nr. 287 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 287
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Annex 287 read in full (general competences, all 7 specific competences with their learning-activity examples, the content table, the repertoire list and the methodological notes) from the Monitorul Oficial text (nr. 410 bis/14.V.2026), extracted by script and checked by hand against the layout. The text is common to classes ix–xii (one programme per class is built from the same text); competence codes are prefixed with the class by the project. Domains are the left column of the content table, items its bullets. The repertoire list and the learning-activity examples are not itemised. Weekly hours read from the presentation note (3 per week). Concept-to-CS links are the project's own layer. Reviewer needed: a music teacher (vocal or instrumental ensemble); the lesson is structural only and teaches no performance technique. Re-audited on 2026-12-01 against the page layout of the source: domains are the printed content-table rows and items their first-level bullets (3 domains, 13 items; page headers, specialisation-column text and the repertoire tables are not content); concept-to-CS links are assigned by theme (project layer), no longer a rotation."
+competente_generale:
+- id: CG.1
+  text: Formează și dezvoltă deprinderile tehnico-interpretative
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Cunoaște și execută corect elementele specifice de limbaj muzical, corelate cu noțiuni fundamentale de tehnică instrumentală și vocală
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Dezvoltă deprinderile de bază, corelate cu tehnica instrumentală și vocală
+- id: XI.CS.1.3
+  cg: CG.1
+  text: "Deprinde și asimilează noțiuni elementare de transcriere muzicală"
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Sincronizează și omogenizează cântul instrumental și vocal în ansamblu folcloric
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Dezvoltă gândirea critică muzicală, capacitatea de sesizare a valorilor estetice, gustului artistic
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Optimizează interpretarea pe baza analizei reacției publicului
+- id: XI.CS.2.4
+  cg: CG.2
+  text: Diferențiază și interpretează lucrări care fac parte din zone diferite
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală și vocală specifică
+  items:
+  - 'executarea precisă a ornamentelor și melismelor ornamentale: mordentul (simplu, dublu, superior, inferior), apogiaturi (simple, duple, triple, superioare, inferioare), grupetto, trilul și trilul-vibrato, glissando(lung, scurt, glissanndo-apogiatură, glissando-echapée)'
+  - exerciții melodice, armonice, ritmice, realizate individual, pe partide și în ansamblu
+  - 'exerciții specifice: dozajul, alternanța de nuațe, de formule ritmice'
+- id: D2
+  area: Arte
+  title: Elemente de notație/cultură muzicală
+  items:
+  - valorificarea noțiunilor de ritm, măsură, tempo și dinamică în scop expresiv
+  - interpretarea corectă a structurilor melodice tradiționale și a formulelor ritmice specifice genului
+  - înțelegerea relației dintre linia melodică, text și gest scenic
+  - aplicarea principiilor de frazare și agogică
+- id: D3
+  area: Arte
+  title: Aspecte interpretative și interdisciplinare
+  items:
+  - comunicarea interactivă în cadrul grupului
+  - asumarea și conștientizarea relatiei interpret-scena-public
+  - atitudine propice desfășurării unui act artistic de calitate
+  - colaborarea în asigurarea reușitei, conștiința contribuției individuale la actul artistic colectiv
+  - 'genuri muzicale reprezentative zonelor etnofolclorice: doină, horă lentă, horă mișcată, sârbă, brâu, brează, învârtită, de doi, jiană hațegană, geampara, corăghească, rustem, etc'
+  - 'modurile populare utilizate în repertoriul folcloric: ionic, doric, frigic, lidic, mixolidic, locric, eolic'
+concepte:
+- id: ins.ansamblu-folcloric-287-xi-d1-1
+  domain: D1
+  title: 'executarea precisă a ornamentelor și melismelor ornamentale: mordentul (simplu, dublu, superior, inferior), apogiaturi (simple, duple, triple, superioare, inferioare), grupetto, trilul și trilul-vibrato, glissando(lung, scurt, glissanndo-apogiatură, glissando-echapée)'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: ins.ansamblu-folcloric-287-xi-d1-2
+  domain: D1
+  title: exerciții melodice, armonice, ritmice, realizate individual, pe partide și în ansamblu
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d1-1
+- id: ins.ansamblu-folcloric-287-xi-d1-3
+  domain: D1
+  title: 'exerciții specifice: dozajul, alternanța de nuațe, de formule ritmice'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d1-2
+- id: ins.ansamblu-folcloric-287-xi-d2-1
+  domain: D2
+  title: valorificarea noțiunilor de ritm, măsură, tempo și dinamică în scop expresiv
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.2
+  covers:
+  - D2.1
+- id: ins.ansamblu-folcloric-287-xi-d2-2
+  domain: D2
+  title: interpretarea corectă a structurilor melodice tradiționale și a formulelor ritmice specifice genului
+  serves:
+  - XI.CS.2.4
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d2-1
+- id: ins.ansamblu-folcloric-287-xi-d2-3
+  domain: D2
+  title: înțelegerea relației dintre linia melodică, text și gest scenic
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d2-2
+- id: ins.ansamblu-folcloric-287-xi-d2-4
+  domain: D2
+  title: aplicarea principiilor de frazare și agogică
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.4
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d2-3
+- id: ins.ansamblu-folcloric-287-xi-d3-1
+  domain: D3
+  title: comunicarea interactivă în cadrul grupului
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.1
+- id: ins.ansamblu-folcloric-287-xi-d3-2
+  domain: D3
+  title: asumarea și conștientizarea relatiei interpret-scena-public
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d3-1
+- id: ins.ansamblu-folcloric-287-xi-d3-3
+  domain: D3
+  title: atitudine propice desfășurării unui act artistic de calitate
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d3-2
+- id: ins.ansamblu-folcloric-287-xi-d3-4
+  domain: D3
+  title: colaborarea în asigurarea reușitei, conștiința contribuției individuale la actul artistic colectiv
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d3-3
+- id: ins.ansamblu-folcloric-287-xi-d3-5
+  domain: D3
+  title: 'genuri muzicale reprezentative zonelor etnofolclorice: doină, horă lentă, horă mișcată, sârbă, brâu, brează, învârtită, de doi, jiană hațegană, geampara, corăghească, rustem, etc'
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.5
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d3-4
+- id: ins.ansamblu-folcloric-287-xi-d3-6
+  domain: D3
+  title: 'modurile populare utilizate în repertoriul folcloric: ionic, doric, frigic, lidic, mixolidic, locric, eolic'
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.6
+  prerequisites:
+  - ins.ansamblu-folcloric-287-xi-d3-5

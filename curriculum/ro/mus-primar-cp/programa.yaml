@@ -1,0 +1,176 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-primar-cp
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: primar
+  title: Muzică și mișcare, clasa pregătitoare
+  grades:
+  - CP
+  hours_per_week:
+    CP: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Muzică și mișcare, clasa pregătitoare, clasa I și clasa a II-a
+    url: https://media.hotnews.ro/media_server1/document-2013-04-25-14689279-0-programa-muzica-miscare.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: Read as plain text from a mirror of a three-column PDF; the CS wording is mostly as in the source but some entries wrap across columns (CP 3.3 and I and II 3.3 were assigned by hand, II.CS.1.4 is cut off in the source text). Annex number not verified. Hours per week checked on 2026-11-30 against the cadre plan Annex 1 to OMEN 3371/2013, row Muzică și mișcare (CP 2, I 2, II 2, III 1, IV 1). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme.
+competente_generale:
+- id: CG.1
+  text: Receptarea unor cântece pentru copii și a unor elemente simple de limbaj muzical
+- id: CG.2
+  text: Interpretarea de cântece pentru copii, cu mijloace specifice vârstei
+- id: CG.3
+  text: Exprimarea unor idei, sentimente experiențe prin intermediul muzicii mișcării, individual sau în grup
+competente_specifice:
+- id: CS.1.1
+  cg: CG.1
+  text: Receptarea unor sunete din mediul înconjurător, cu durate și intensități contrastante
+- id: CS.1.2
+  cg: CG.1
+  text: Diferențierea sunetelor vorbite sau cântate
+- id: CS.1.3
+  cg: CG.1
+  text: Receptarea sunetelor emise de jucăriile muzicale și percuția corporală
+- id: CS.1.4
+  cg: CG.1
+  text: Receptarea cântecelor cu un ambitus cuprins între DO1-La, cu o structură ritmico-melodică asemănătoare cântecelor din folclorul copiilor
+- id: CS.2.1
+  cg: CG.2
+  text: Cântarea în colectiv, asociind mișcarea sugerată de text
+- id: CS.2.2
+  cg: CG.2
+  text: Cântarea în colectiv, asociind acompaniamentul liber
+- id: CS.2.3
+  cg: CG.2
+  text: Emiterea unor onomatopee asemănătoare cu sunetele din mediul înconjurător, cu durate și intensități diferite
+- id: CS.3.1
+  cg: CG.3
+  text: Manifestarea liberă, adecvată, pe muzică, apelând la diverse forme de exprimare
+- id: CS.3.2
+  cg: CG.3
+  text: Executarea unui dans cu mișcare repetată, pe un cântec simplu, din folclorul copiilor
+- id: CS.3.3
+  cg: CG.3
+  text: Descoperirea și selectarea unor sonorități din mediul înconjurător, pentru acompanierea cântecelor
+- id: CS.3.4
+  cg: CG.3
+  text: Improvizarea a unei combinații ritmice asemănătoare celor din folclorul copiilor și asocierea acesteia cu mișcări adecvate
+domenii:
+- id: D1
+  area: Arte
+  title: Receptare
+  items:
+  - Sunete din mediu; diferențierea sunetelor vorbite, cântate, instrumentale
+  - Jucării muzicale, percuție corporală, instrumente
+  - Receptarea cântecelor
+- id: D2
+  area: Arte
+  title: Interpretare
+  items:
+  - Cântarea cu mișcare
+  - Cântarea cu acompaniament
+  - Onomatopee și semne pentru calitățile sunetelor
+- id: D3
+  area: Arte
+  title: Mișcare și creație
+  items:
+  - Manifestare liberă pe muzică
+  - Dansul pe cântec sau audiție
+  - Sonorități și jucării muzicale
+  - Improvizarea unor combinații ritmice sau melodice cu mișcări
+concepte:
+- id: mus.cp-sunete
+  domain: D1
+  title: Sunete din mediu; diferențierea sunetelor vorbite, cântate, instrumentale
+  serves:
+  - CS.1.1
+  - CS.1.2
+  covers:
+  - D1.1
+- id: mus.cp-instrumente
+  domain: D1
+  title: Jucării muzicale, percuție corporală, instrumente
+  serves:
+  - CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.cp-sunete
+- id: mus.cp-cantece-receptie
+  domain: D1
+  title: Receptarea cântecelor
+  serves:
+  - CS.1.4
+  covers:
+  - D1.3
+  prerequisites:
+  - mus.cp-instrumente
+- id: mus.cp-cantare-miscare
+  domain: D2
+  title: Cântarea cu mișcare
+  serves:
+  - CS.2.1
+  covers:
+  - D2.1
+- id: mus.cp-acompaniament
+  domain: D2
+  title: Cântarea cu acompaniament
+  serves:
+  - CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.cp-cantare-miscare
+- id: mus.cp-sunete-expresie
+  domain: D2
+  title: Onomatopee și semne pentru calitățile sunetelor
+  serves:
+  - CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - mus.cp-acompaniament
+- id: mus.cp-miscare-libera
+  domain: D3
+  title: Manifestare liberă pe muzică
+  serves:
+  - CS.3.1
+  covers:
+  - D3.1
+- id: mus.cp-dans
+  domain: D3
+  title: Dansul pe cântec sau audiție
+  serves:
+  - CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.cp-miscare-libera
+- id: mus.cp-sonoritati
+  domain: D3
+  title: Sonorități și jucării muzicale
+  serves:
+  - CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - mus.cp-dans
+- id: mus.cp-improvizatie
+  domain: D3
+  title: Improvizarea unor combinații ritmice sau melodice cu mișcări
+  serves:
+  - CS.3.4
+  covers:
+  - D3.4
+  prerequisites:
+  - mus.cp-sonoritati

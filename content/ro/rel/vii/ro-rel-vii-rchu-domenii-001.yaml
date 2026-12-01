@@ -1,0 +1,119 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-vii-rchu-domenii-001
+title: 'Domeniile programei: Dumnezeu revelat omului ca iubire milostivă'
+lang: ro
+programme: ro-rel-rc-hu-gimnaziu-vii
+grade: VII
+concepts:
+- rel.vii-d4-2
+- rel.vii-d1-6
+- rel.vii-d2-2
+- rel.vii-d3-3
+- rel.vii-d4-5
+- rel.vii-d4-1
+- rel.vii-d3-2
+serves:
+- VII.CS.1.2
+- VII.CS.2.1
+- VII.CS.3.1
+- VII.CS.3.2
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.3.1
+  difficulty: 1
+  prompt: Tema «Don Bosco» apare în programa clasei a VII-a la Religie (cultul romano-catolic de limba maghiară) sub domeniul...
+  options:
+  - id: a
+    text: Omul creștin în mijlocul semenilor
+  - id: b
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+    feedback: 'Nu: «Don Bosco» nu este în domeniul «Răspunsul omului dat iubirii lui Dumnezeu». Caută-l în «Omul creștin în mijlocul semenilor».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Dumnezeu revelat omului ca iubire milostivă
+    feedback: 'Nu: «Don Bosco» nu este în domeniul «Dumnezeu revelat omului ca iubire milostivă». Caută-l în «Omul creștin în mijlocul semenilor».'
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema «Don Bosco» aparține domeniului «Omul creștin în mijlocul semenilor».
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VII.CS.1.2
+  - VII.CS.3.1
+  - VII.CS.3.2
+  difficulty: 2
+  prompt: Așază fiecare temă în domeniul din programă căruia îi aparține.
+  items:
+  - id: i1
+    text: Maica Fecioară – revelația universală, revelația privată
+  - id: i2
+    text: Sfântul Paul
+  - id: i3
+    text: Sacramentul Reconcilierii
+  - id: i4
+    text: Un Cristos, mai multe Biserici? – Schisma
+  categories:
+  - id: c1
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: c2
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  - id: c3
+    text: Viața omului în Cristos
+  - id: c4
+    text: Omul creștin în mijlocul semenilor
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: «Maica Fecioară – revelația universală, revelația privată» → «Dumnezeu revelat omului ca iubire milostivă»; «Sfântul Paul» → «Răspunsul omului dat iubirii lui Dumnezeu»; «Sacramentul Reconcilierii» → «Viața omului în Cristos»; «Un Cristos, mai multe Biserici? – Schisma» → «Omul creștin în mijlocul semenilor».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.3.1
+  prompt: 'Ține minte structura programei de Religie (cultul romano-catolic de limba maghiară, clasa a VII-a): domeniile sunt «Dumnezeu revelat omului ca iubire milostivă», «Răspunsul omului dat iubirii lui Dumnezeu», «Viața omului în Cristos», «Omul creștin în mijlocul semenilor». Sub **Omul creștin în mijlocul semenilor** stau 9 teme, între care Înțelepciunea Părinților din deșert – nașterea pustniciei și a monahismului; Don Bosco; Papa Leon cel Mare – Popoarele migratoare, Europa devine creștină; Sfinții maghiari – Sfântul István și Sfântul László....'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.2.1
+  difficulty: 3
+  prompt: Care dintre aceste teme face parte din domeniul «Viața omului în Cristos» din programa clasei a VII-a (cultul romano-catolic de limba maghiară)?
+  options:
+  - id: a
+    text: „Luați, mâncați!”
+  - id: b
+    text: Lumea văzută și nevăzută
+    feedback: 'Nu: «Lumea văzută și nevăzută» este în «Dumnezeu revelat omului ca iubire milostivă», nu în «Viața omului în Cristos».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Boboteaza
+    feedback: 'Nu: «Boboteaza» este în «Răspunsul omului dat iubirii lui Dumnezeu», nu în «Viața omului în Cristos».'
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema «„Luați, mâncați!”» este în domeniul «Viața omului în Cristos».
+  review_card: true

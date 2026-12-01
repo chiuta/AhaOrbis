@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-efs-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-efs-iv-fair-play-001
+title: Fair-play în joc
+misconceptions:
+- id: castig-oricum
+  description: Elevul crede că important este doar să câștigi, oricum.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.3.1
+  difficulty: 1
+  prompt: În timpul unui meci, adversarul cade. Ce faci, ca să respecți fair-play-ul?
+  options:
+  - id: a
+    text: Mă opresc și îl ajut să se ridice
+  - id: b
+    text: Continui să joc, ca să marchez
+    feedback: Fair-play înseamnă respect față de adversar, nu doar victorie.
+    misconception: castig-oricum
+  - id: c
+    text: Râd de el
+    feedback: Batjocura nu are loc într-un joc corect.
+  answer:
+    correct:
+    - a
+  on_correct: Fair-play înseamnă respectarea adversarului și a regulilor.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IV.CS.3.2
+  difficulty: 1
+  prompt: Într-o echipă, un coleg a fost ales căpitan. Cum te comporți ca membru al echipei?
+  options:
+  - id: a
+    text: Ignor ce spune
+    feedback: Un rol de conducere se respectă, pentru buna desfășurare a jocului.
+  - id: b
+    text: Respect rolul lui și colaborez
+  - id: c
+    text: Fac pe căpitanul eu
+    feedback: Fiecare își asumă rolul primit.
+  answer:
+    correct:
+    - b
+  on_correct: Fiecare își asumă rolul de conducere sau de subordonare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.3.3
+  prompt: Comportamentul **asertiv** înseamnă să-ți spui părerea politicos și ferm, fără să jignești. Împreună cu **fair-play-ul**, ajută echipa.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IV.CS.3.1
+  difficulty: 2
+  prompt: Arbitrul a dat o decizie cu care nu ești de acord. Ce alegi?
+  options:
+  - id: a
+    text: Rămân calm și o accept
+  - id: b
+    text: Strig la arbitru
+    feedback: Respectul față de arbitru face parte din fair-play.
+  - id: c
+    text: Părăsesc terenul
+    feedback: Echipa are nevoie de tine; accepți decizia.
+  answer:
+    correct:
+    - a
+  on_correct: Acceptarea deciziei arbitrului este fair-play.
+  review_card: true
+concepts:
+- efs.iv-fair-play-roluri
+serves:
+- IV.CS.3.1
+- IV.CS.3.2
+- IV.CS.3.3

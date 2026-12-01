@@ -1,0 +1,154 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-tc-x
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: tc
+  title: Educație muzicală, clasele IX–X, trunchi comun (TC) – clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 0.5
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Educație muzicală, clasele a IX-a și a X-a, trunchi comun (TC); curriculum de specialitate (CS), filiera vocațională, profilul artistic, specializarea coregrafie și specializarea arta actorului – anexa nr. 40
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 40
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: All 3 CG (as in the class IX programme), all 7 CS of class X, the weekly hours (0.5 h for the theoretical and technological tracks, from the table in the presentation note) and the content table of class X were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 40). Items are the bullets of the 'Conținuturi' column (sub-bullets appended); the assignment of items to domains follows the table layout (domain labels are vertically placed against their blocks) and may be off by an item (for Educație vizuală the five domains and their items were keyed in by hand from the printed table, which is short). The listening suggestions and methodological notes are not modelled. Concept-to-CS links are the project's own layer. Source is the edupedu.ro copy of the Monitorul Oficial. The artistic-profile CS hours (1 h) differ and are not modelled.
+competente_generale:
+- id: CG.1
+  text: Exprimarea ideilor și emoțiilor prin interpretarea muzicală
+- id: CG.2
+  text: Explorarea muzicii în relație cu dimensiunile sale istorice și culturale
+- id: CG.3
+  text: Aprecierea critică a muzicii prin audiție activă și exprimare creativă
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Interpretarea vocală/instrumentală la nivel funcțional a unor fragmente muzicale din genuri moderne (jazz, pop, rock, electronic), cu exprimarea intenției artistice și a mesajului emoțional
+- id: X.CS.1.2
+  cg: CG.1
+  text: Utilizarea mijloacelor tehnologice simple, unde contextul permite (loop-uri, aplicații digitale, efecte sonore) pentru acompaniament și improvizație, în vederea susținerii unei interpretări muzicale personale
+- id: X.CS.2.1
+  cg: CG.2
+  text: Identificarea relațiilor dintre muzica secolului XX și genurile muzicale de actualitate (jazz, pop, rock, muzică electronică), prin raportare la temele expresive și mesajele acestora
+- id: X.CS.2.2
+  cg: CG.2
+  text: Conștientizarea funcțiilor muzicii în media (film, publicitate, jocuri video, social media), prin analiza modului în care muzica influențează comportamente, valori și percepții culturale
+- id: X.CS.2.3
+  cg: CG.2
+  text: Evaluarea patrimoniului muzical românesc prin raportare la evoluțiile globale și la reinterpretările din genurile contemporane
+- id: X.CS.3.1
+  cg: CG.3
+  text: Formularea de opinii argumentate oral sau în scris despre mesajele și emoțiile transmise de muzica actuală, prin dezbatere, reflecție și analiză comparativă
+- id: X.CS.3.2
+  cg: CG.3
+  text: Aplicarea elementelor de limbaj muzical la nivel funcțional pentru redarea expresivă a emoțiilor și ideilor, ca răspuns personal la lucrările audiate
+domenii:
+- id: D1
+  area: Arte
+  title: Limbaj muzical și interpretare expresivă
+  items:
+  - genuri moderne
+  - tehnici de interpretare vocală/instrumentală
+  - producție muzicală digitală și efecte sonore expresive.
+- id: D2
+  area: Arte
+  title: Muzica și contextul cultural-istoric
+  items:
+  - patrimoniul muzical românesc
+  - compoziții celebre în reinterpretări contemporane
+  - muzica secolelor XX–XXI și exprimarea identității colective (generație, grup social sau cultural)
+- id: D3
+  area: Arte
+  title: Audiție muzicală, reflecție critică și creație artistică
+  items:
+  - funcțiile muzicii în media și cultura digitală
+  - analiza critică a mesajelor sociale și emoționale din muzica actuală
+  - creația muzicală digitală și etica utilizării conținuturilor
+concepte:
+- id: mus.x-d1-1
+  domain: D1
+  title: genuri moderne
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: mus.x-d1-2
+  domain: D1
+  title: tehnici de interpretare vocală/instrumentală
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.x-d1-1
+- id: mus.x-d1-3
+  domain: D1
+  title: producție muzicală digitală și efecte sonore expresive.
+  serves:
+  - X.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mus.x-d1-2
+- id: mus.x-d2-1
+  domain: D2
+  title: patrimoniul muzical românesc
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.1
+- id: mus.x-d2-2
+  domain: D2
+  title: compoziții celebre în reinterpretări contemporane
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.x-d2-1
+- id: mus.x-d2-3
+  domain: D2
+  title: muzica secolelor XX–XXI și exprimarea identității colective (generație, grup social sau cultural)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - mus.x-d2-2
+- id: mus.x-d3-1
+  domain: D3
+  title: funcțiile muzicii în media și cultura digitală
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.1
+- id: mus.x-d3-2
+  domain: D3
+  title: analiza critică a mesajelor sociale și emoționale din muzica actuală
+  serves:
+  - X.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.x-d3-1
+- id: mus.x-d3-3
+  domain: D3
+  title: creația muzicală digitală și etica utilizării conținuturilor
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - mus.x-d3-2

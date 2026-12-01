@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-v-izvoare-tipuri-001
+title: Tipuri de izvoare istorice
+lang: ro
+programme: ro-ist-gimnaziu-v
+grade: V
+concepts:
+- ist.v-d1-1
+serves:
+- V.CS.1.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: izvor-doar-scris
+  description: Elevul crede că izvoarele sunt doar documente scrise.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: 'O monedă veche este un izvor:'
+  options:
+  - id: a
+    text: scris
+    feedback: Moneda este un obiect, deși poate avea inscripții.
+    misconception: izvor-doar-scris
+  - id: b
+    text: material
+  - id: c
+    text: oral
+    feedback: Nu este transmis prin vorbire.
+  answer:
+    correct:
+    - b
+  on_correct: Moneda este un izvor material, adică un obiect păstrat din trecut.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - V.CS.1.1
+  difficulty: 2
+  prompt: Clasifică izvoarele.
+  items:
+  - id: i1
+    text: unealtă din piatră
+  - id: i2
+    text: cronică
+  - id: i3
+    text: legendă transmisă din generație în generație
+  - id: i4
+    text: monedă
+  categories:
+  - id: c1
+    text: materiale
+  - id: c2
+    text: scrise
+  - id: c3
+    text: orale
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c1
+  on_correct: Izvoarele se clasifică după forma în care s-au păstrat.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.1
+  prompt: Izvoarele istorice pot fi **materiale**, **scrise**, **orale** și **vizuale**. Istoricul le compară pentru a reconstitui trecutul.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: 'O fotografie de arhivă este un izvor:'
+  options:
+  - id: a
+    text: vizual
+  - id: b
+    text: oral
+    feedback: Nu este vorbire.
+  - id: c
+    text: scris
+    feedback: Nu este text.
+  answer:
+    correct:
+    - a
+  on_correct: Fotografia este un izvor vizual.
+  review_card: true

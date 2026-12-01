@@ -1,0 +1,89 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-lmo-vi-preturi-ora-001
+title: 'La magazin: prețuri și ora (exemple în engleză)'
+lang: ro
+programme: ro-lmo-lm2-gimnaziu-vi
+grade: VI
+concepts:
+- lmo.vi-d2-8
+serves:
+- VI.CS.1.2
+- VI.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: aduna-in-loc-de-inmulti
+  description: Elevul adună numărul de obiecte cu prețul.
+- id: ora
+  description: Elevul interpretează greșit expresiile pentru oră (confundă „half past” cu „a quarter to” sau cu ora precedentă).
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: 'Auzi: *Two notebooks, four lei each.* Cât plătești în total, în lei?'
+  answer:
+    value: 8
+  verify:
+    sympy: 2*4
+  hints:
+  - Înmulțește numărul de caiete cu prețul unuia.
+  on_correct: $2\cdot 4 = 8$ lei.
+  on_wrong:
+  - match: 6
+    feedback: Ai adunat 2 + 4; prețul se înmulțește cu numărul de caiete.
+    misconception: aduna-in-loc-de-inmulti
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: 'Auzi: *It is half past three.* Ce oră este?'
+  options:
+  - id: a
+    text: 15:45
+    feedback: Half past = și jumătate; 45 ar fi „a quarter to”.
+    misconception: ora
+  - id: b
+    text: 15:30
+  - id: c
+    text: 14:30
+    feedback: „Half past three” este trei și jumătate (3:30), nu 2:30.
+    misconception: ora
+  answer:
+    correct:
+    - b
+  on_correct: half past three = 3:30.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.2.2
+  prompt: Cerem prețul cu *How much is it?* și răspundem *It is five lei.* Ora o cerem cu *What time is it?*
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.2.2
+  difficulty: 1
+  prompt: Cumperi 3 pixuri a câte 5 lei și plătești cu o bancnotă de 20 de lei. Câți lei primești rest?
+  answer:
+    value: 5
+  verify:
+    sympy: 20-3*5
+  hints:
+  - Calculează întâi cât costă cele 3 pixuri.
+  on_correct: $20 - 3\cdot 5 = 5$ lei.
+  review_card: true

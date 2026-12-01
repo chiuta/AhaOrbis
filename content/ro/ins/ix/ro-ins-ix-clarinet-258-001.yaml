@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-clarinet-258-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-clarinet-258-001
+title: 'Structura programei: Clarinet, clasa a IX-a'
+concepts:
+- ins.clarinet-258-ix-d1-1
+- ins.clarinet-258-ix-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.2.3: «Dezvoltă interpretări personale, păstrând fidelitatea față de textul muzical și caracterul piesei»?'
+  options:
+  - id: a
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: b
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+    feedback: Aceasta este CG.1; IX.CS.2.3 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+  answer:
+    correct:
+    - c
+  on_correct: 'În programa clasei a IX-a, IX.CS.2.3 se leagă de CG.2: «Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: 'Care dintre aceste competențe specifice din programa clasei a IX-a se leagă de CG.1: «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale»?'
+  options:
+  - id: a
+    text: Aplică elementele fundamentale de tehnică instrumentală (emisie, articulație, respirație, poziție) în interpretarea lucrărilor simple pentru clarinet
+  - id: b
+    text: Utilizează terminologia muzicală de specialitate pentru a exprima corect intențiile interpretative
+    feedback: IX.CS.2.2 se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Manifestă creativitate în interpretarea lucrărilor prin varierea intențiilor expresive (tempo, dinamica, articulație)
+    feedback: IX.CS.2.1 se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: IX.CS.1.1 («Aplică elementele fundamentale de tehnică instrumentală (emisie, articulație, respirație, poziție) în interpretarea lucrărilor simple pentru clarinet») se leagă de CG.1 în programa de Clarinet.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: 'La **Clarinet**, clasa a IX-a, programa (anexa nr. 258) are 2 competențe generale și 6 competențe specifice. Codul unei competențe specifice se citește pe segmente: în IX.CS.2.1 apar clasa (IX), numărul competenței generale (2, adică CG.2) și numărul de ordine al competenței în cadrul ei (1). Conținutul este grupat în 3 domenii, printre care «Elemente de tehnică instrumentală», «Elemente de limbaj muzical Aspecte culturale muzicale și interdisciplinare». Când pregătești o temă, încadrează întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 3
+  prompt: Câte competențe specifice din programa clasei a IX-a la Clarinet se leagă de CG.1?
+  options:
+  - id: a
+    text: '4'
+    feedback: 'Numără din nou în programă: sub CG.1 sunt 3 competențe specifice, nu 4.'
+  - id: b
+    text: '2'
+    feedback: 'Numără din nou în programă: sub CG.1 sunt 3 competențe specifice, nu 2.'
+  - id: c
+    text: '3'
+  answer:
+    correct:
+    - c
+  on_correct: Sub CG.1 programa grupează 3 competențe specifice (din totalul de 6).
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.2.1
+- IX.CS.2.3

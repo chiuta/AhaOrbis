@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: hu
+programme: ro-lmt-hu-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-iv-mondatfajtak-001
+title: Mondatfajták és a beszédcél
+concepts:
+- lmt.huiv-d4-3
+misconceptions:
+- id: vegjel-mondatfaj
+  description: A tanuló a mondat fajtáját csak a mondatvégi írásjelből állapítja meg.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.2.3
+  difficulty: 1
+  prompt: „Megmondanád, hány óra van?” Mit akar a beszélő?
+  options:
+  - id: a
+    text: Kérést fogalmaz meg udvariasan
+  - id: b
+    text: Csak általánosan állít valamit
+    feedback: A mondat kérdő alakú, de a beszélő információt kér.
+    misconception: vegjel-mondatfaj
+  answer:
+    correct:
+    - a
+  on_correct: Információt kér, kérdő mondattal.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IV.CS.2.3
+  difficulty: 2
+  prompt: Milyen mondatfajta?
+  items:
+  - id: i1
+    text: Süt a nap.
+  - id: i2
+    text: Hány óra van?
+  - id: i3
+    text: Gyere ide!
+  - id: i4
+    text: Milyen szép nap van!
+  categories:
+  - id: c1
+    text: kijelentő
+  - id: c2
+    text: kérdő
+  - id: c3
+    text: felszólító
+  - id: c4
+    text: felkiáltó
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: A mondatfajtát a szándék és a hanglejtés is jelzi.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.2.3
+  prompt: 'A **kijelentő** mondat állít, a **kérdő** kérdez, a **felszólító** kér vagy parancsol, a **felkiáltó** érzelmet fejez ki. A mondat szándéka nem mindig egyezik az alakjával: *Megmondanád, hány óra van?* kérdő alakú, de kérés.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IV.CS.2.3
+  difficulty: 1
+  prompt: Melyik mondat felszólító?
+  options:
+  - id: a
+    text: Becsukod az ajtót?
+    feedback: Ez kérdő alakú, bár kérés is lehet.
+    misconception: vegjel-mondatfaj
+  - id: b
+    text: Csukd be az ajtót!
+  answer:
+    correct:
+    - b
+  on_correct: A felszólító mondat parancsot vagy kérést fejez ki.
+  review_card: true
+serves:
+- IV.CS.2.3

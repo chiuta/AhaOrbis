@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-bap-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10bapi-d4-1
+- rel.z10bapi-d4-2
+- rel.z10bapi-d2-1
+id: ro-rel-i-bap-domenii-001
+title: 'Domeniile programei de Religie (baptist), clasa I: unde se așază temele'
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - I.CS.3.1
+  difficulty: 1
+  prompt: În programa de Religie (cultul baptist, clasa I), tema „Nașterea Domnului, în vers și în cântec” face parte din domeniul...
+  options:
+  - id: a
+    text: Mari sărbători creștine
+  - id: b
+    text: Învățături despre Dumnezeu
+    feedback: 'Nu: în domeniul „Învățături despre Dumnezeu” se află, de exemplu, „Omul este ființa care Îl caută pe Dumnezeu”; tema „Nașterea Domnului, în vers și în cântec” este în „Mari sărbători creștine”.'
+    misconception: amestec-domenii
+  - id: c
+    text: Învățături despre om
+    feedback: 'Nu: în domeniul „Învățături despre om” se află, de exemplu, „Omul este ființa care se roagă lui Dumnezeu”; tema „Nașterea Domnului, în vers și în cântec” este în „Mari sărbători creștine”.'
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: „Nașterea Domnului, în vers și în cântec” este o temă din domeniul „Mari sărbători creștine”, al patrulea domeniu al programei clasei.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - I.CS.3.2
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Despre colind
+  - id: i2
+    text: Omul este ființa care Îl caută pe Dumnezeu
+  - id: i3
+    text: O poezie despre Nașterea Domnului
+  - id: i4
+    text: Omul ascultă cuvântul lui Dumnezeu
+  categories:
+  - id: c1
+    text: Mari sărbători creștine
+  - id: c2
+    text: Învățături despre Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: '„Mari sărbători creștine”: Despre colind; O poezie despre Nașterea Domnului. „Învățături despre Dumnezeu”: Omul este ființa care Îl caută pe Dumnezeu; Omul ascultă cuvântul lui Dumnezeu.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - I.CS.3.1
+  prompt: 'Programa de Religie (cultul baptist, clasa I) are 4 domenii de conținut, în ordine: „Învățături despre Dumnezeu” (7 teme); „Învățături despre om” (8 teme); „Trăirea omului cu Dumnezeu” (7 teme); „Mari sărbători creștine” (6 teme). Domeniul „Învățături despre om” începe cu tema „Omul este ființa care se roagă lui Dumnezeu” și se încheie cu tema „Binefacerile rugăciunii”. Când planifici o lecție, încadrează mai întâi tema în domeniul ei.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - I.CS.3.1
+  difficulty: 2
+  prompt: Care dintre aceste teme aparține domeniului „Învățături despre om”?
+  options:
+  - id: a
+    text: Omul Îl poate întâlni și cunoaște pe Dumnezeu
+    feedback: Tema „Omul Îl poate întâlni și cunoaște pe Dumnezeu” este în domeniul „Trăirea omului cu Dumnezeu”, nu în „Învățături despre om”.
+    misconception: amestec-domenii
+  - id: b
+    text: Învierea Domnului, în vers și în cântec
+    feedback: Tema „Învierea Domnului, în vers și în cântec” este în domeniul „Mari sărbători creștine”, nu în „Învățături despre om”.
+    misconception: amestec-domenii
+  - id: c
+    text: Omul este ființa care se roagă lui Dumnezeu
+  answer:
+    correct:
+    - c
+  on_correct: „Omul este ființa care se roagă lui Dumnezeu” este o temă a domeniului „Învățături despre om”, al doilea domeniu din programă.
+serves:
+- I.CS.3.1
+- I.CS.3.2

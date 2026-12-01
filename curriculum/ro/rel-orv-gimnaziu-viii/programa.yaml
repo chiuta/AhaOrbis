@@ -1,0 +1,188 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (Religie ortodox, 2017 project copy, order blank). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-orv-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul ortodox, clasa a VIII-a
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul ortodox, București, 2017 (proiect; exemplar fără număr de ordin)
+    url: https://media.hotnews.ro/media_server1/document-2017-01-31-21570050-0-religie.pdf
+    order: ''
+    edition_label: project-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from a school-inspectorate copy of the January 2017 project (heading: Anexa nr. ….. la ordinul … / …….2017, order number blank), so the status stays draft-consultation; the approved text (OMEN 3393/2017 annex) was not found and not compared. Read for this class: the three general competences, all CS (verbatim, spelling normalised to comma-below diacritics) and the content table of the Orthodox cult (domain and item titles; the bracketed sub-themes are restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). Not extracted: the methodological suggestions. 1 hour per week (stated in the presentation note). Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Argumentarea importanței asumării modelului de iubire trinitară pentru împlinirea personală și a comunității
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Formularea de argumente pentru susținerea importanței unor idei, fapte, evenimente cu relevanță moral-religioasă, în plan individual și social
+- id: VIII.CS.1.3
+  cg: CG.1
+  text: Compararea modurilor în care un mesaj religios poate fi exprimat prin forme de comunicare diferite
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Evidențierea implicațiilor moral-religioase pe care modelele urmate le pot avea în viața personală și socială
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Asumarea de responsabilități specifice în contexte școlare și extrașcolare de colaborare cu ceilalți, respectând diversitatea grupului, inclusiv cea religioasă
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Susținerea rolului valorilor spirituale comune ale oamenilor, ca factor de promovare a comuniunii și ca sursă de rezolvare a problemelor ce apar în viața cotidiană
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Analizarea calităților personale care susțin etapele propriei deveniri, în relație cu valorile moral-religioase
+- id: VIII.CS.3.3
+  cg: CG.3
+  text: Implicarea în activități și proiecte individuale și de grup, centrate pe nevoi și aspecte de viață spirituală a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Iubirea, temeiul vieții (Dumnezeu este iubire; crearea, mântuirea și sfințirea lumii din iubire; „Imnul iubirii”)
+  - Descoperirea Sfintei Treimi în istoria biblică (caracterul personal și întreit al lui Dumnezeu; descoperirea lui Dumnezeu în Vechiul Testament și în Noul Testament)
+  - Mărturisirea Sfintei Treimi în „Simbolul de credință” („Crezul”, sinteza învățăturii creștine; învățături despre Persoanele Sfintei Treimi, desprinse din „Crez”; analogii ale unor elemente din creație cu Sfânta Treime)
+  - Sfânta Treime în Sfânta Liturghie și în viața Bisericii (Sfânta Treime în Sfânta Liturghie; rugăciuni și cântări închinate Sfintei Treimi; cinstirea Sfintei Treimi prin semnul crucii; icoana Sfintei Treimi)
+- id: D2
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Cuvântul lui Dumnezeu, lumină pentru oameni (inspirația Scripturii; actualitatea mesajului biblic; împlinirea cuvântului lui Dumnezeu; Pilda semănătorului)
+  - Domnul Iisus Hristos, Lumina lumii (învățătura Mântuitorului, lumină a lumii; minunea vindecării orbului din naștere)
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Libertate și responsabilitate în viață (deciziile în viață; nevoia de argumentare și asumare a propriilor decizii; contexte și criterii de alegere a valorilor, a principiilor, a prietenilor, a profesiei, a drumului vieții; Pilda întoarcerii fiului risipitor)
+  - Optimismul și stăruința în viața omului (optimismul în textele biblice – Dreptul Iov; optimism și provocări în viața tinerilor; adolescența și devenirea spirituală; contexte și scopuri ale stăruinței sau motivației; perseverența și continuitatea în învățare)
+  - Provocări ale lumii contemporane și atitudinea creștinilor (provocări și probleme ale societății actuale; implicarea creștinilor în prevenirea și rezolvarea conflictelor; Pilda samarineanului milostiv)
+- id: D4
+  area: om-societate
+  title: Viața comunității și sărbătorile creștine
+  items:
+  - Rolul muzicii în viața omului (asemănări și deosebiri între muzica laică, muzica religioasă și cântarea liturgică; sfinți melozi; exemple de cântări liturgice specifice marilor sărbători)
+  - Literatura religioasă și viața creștină (specificul textelor religioase; exemple de texte din literatura română și universală pe teme cu semnificație moral-religioasă și în relație cu sărbătorile creștine; exemple biblice și din viețile sfinților)
+  - Arta religioasă și viața creștină (arhitectură, pictură, sculptură religioasă; exemple din cultura românească și universală, din arta clasică și din arta modernă; exemple din viețile sfinților)
+concepte:
+- id: rel.viii-d1-1
+  domain: D1
+  title: Iubirea, temeiul vieții (Dumnezeu este iubire; crearea, mântuirea și sfințirea lumii din iubire; „Imnul iubirii”)
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.viii-d1-2
+  domain: D1
+  title: Descoperirea Sfintei Treimi în istoria biblică (caracterul personal și întreit al lui Dumnezeu; descoperirea lui Dumnezeu în Vechiul Testament și în Noul Testament)
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.viii-d1-1
+- id: rel.viii-d1-3
+  domain: D1
+  title: Mărturisirea Sfintei Treimi în „Simbolul de credință” („Crezul”, sinteza învățăturii creștine; învățături despre Persoanele Sfintei Treimi, desprinse din „Crez”; analogii ale unor elemente din creație cu Sfânta Treime)
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.viii-d1-2
+- id: rel.viii-d1-4
+  domain: D1
+  title: Sfânta Treime în Sfânta Liturghie și în viața Bisericii (Sfânta Treime în Sfânta Liturghie; rugăciuni și cântări închinate Sfintei Treimi; cinstirea Sfintei Treimi prin semnul crucii; icoana Sfintei Treimi)
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.viii-d1-3
+- id: rel.viii-d2-1
+  domain: D2
+  title: Cuvântul lui Dumnezeu, lumină pentru oameni (inspirația Scripturii; actualitatea mesajului biblic; împlinirea cuvântului lui Dumnezeu; Pilda semănătorului)
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D2.1
+- id: rel.viii-d2-2
+  domain: D2
+  title: Domnul Iisus Hristos, Lumina lumii (învățătura Mântuitorului, lumină a lumii; minunea vindecării orbului din naștere)
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.viii-d2-1
+- id: rel.viii-d3-1
+  domain: D3
+  title: Libertate și responsabilitate în viață (deciziile în viață; nevoia de argumentare și asumare a propriilor decizii; contexte și criterii de alegere a valorilor, a principiilor, a prietenilor, a profesiei, a drumului vieții; Pilda întoarcerii fiului risipitor)
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D3.1
+- id: rel.viii-d3-2
+  domain: D3
+  title: Optimismul și stăruința în viața omului (optimismul în textele biblice – Dreptul Iov; optimism și provocări în viața tinerilor; adolescența și devenirea spirituală; contexte și scopuri ale stăruinței sau motivației; perseverența și continuitatea în învățare)
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.viii-d3-1
+- id: rel.viii-d3-3
+  domain: D3
+  title: Provocări ale lumii contemporane și atitudinea creștinilor (provocări și probleme ale societății actuale; implicarea creștinilor în prevenirea și rezolvarea conflictelor; Pilda samarineanului milostiv)
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.viii-d3-2
+- id: rel.viii-d4-1
+  domain: D4
+  title: Rolul muzicii în viața omului (asemănări și deosebiri între muzica laică, muzica religioasă și cântarea liturgică; sfinți melozi; exemple de cântări liturgice specifice marilor sărbători)
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D4.1
+- id: rel.viii-d4-2
+  domain: D4
+  title: Literatura religioasă și viața creștină (specificul textelor religioase; exemple de texte din literatura română și universală pe teme cu semnificație moral-religioasă și în relație cu sărbătorile creștine; exemple biblice și din viețile sfinților)
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.viii-d4-1
+- id: rel.viii-d4-3
+  domain: D4
+  title: Arta religioasă și viața creștină (arhitectură, pictură, sculptură religioasă; exemple din cultura românească și universală, din arta clasică și din arta modernă; exemple din viețile sfinților)
+  serves:
+  - VIII.CS.3.3
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.viii-d4-2

@@ -1,0 +1,118 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-cde-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-cde-parabola-001
+title: 'Vița și mlădițele: Hristos în mijlocul Bisericii'
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: mladite-autonome
+  description: Elevul crede că mlădițele pot rodi de sine stătător, fără a rămâne în Hristos.
+- id: imagine-literala
+  description: Elevul ia imaginea viței ca pe o descriere literală de agricultură, nu ca pe o comparație despre relația cu Hristos.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Cum Se numește Isus în Ioan 15:1?
+  options:
+  - id: a
+    text: Păstorul cel bun
+    feedback: Aceasta este altă imagine, din Ioan 10.
+  - id: b
+    text: Piatra din capul unghiului
+    feedback: Această imagine apare în alte pasaje; în Ioan 15 este vorba despre vie.
+  - id: c
+    text: Adevărata vie
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: „Eu sunt adevărata vie” (Ioan 15:1).'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce se întâmplă cu mlădița separată de vie (Ioan 15:4-6)?
+  options:
+  - id: a
+    text: Nu mai poate aduce rod și se usucă
+  - id: b
+    text: Rodește și mai mult, fiind liberă
+    feedback: Textul spune că mlădița nu poate rodi fără vie.
+    misconception: mladite-autonome
+  - id: c
+    text: Devine ea însăși o vie independentă
+    feedback: Textul nu prezintă această idee; fără vie, mlădița nu are viață.
+    misconception: mladite-autonome
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: roadele depind de rămânerea în Hristos.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'În **Ioan 15:1-8**, Isus folosește imaginea viei: El este via, Tatăl este lucrătorul, iar ucenicii sunt mlădițele care rămân în El și aduc rod. Nu este o povestire cu personaje, ci o **comparație extinsă**, care vorbește despre legătura vie cu Hristos. Prin ea înțelegem ce înseamnă că Hristos este **Capul Bisericii**: viața și direcția comunității vin din comuniunea cu El, iar Biserica răspunde prin ascultare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Cine este lucrătorul viei în Ioan 15:1?
+  options:
+  - id: a
+    text: Mlădițele, adică ucenicii
+    feedback: Ucenicii sunt mlădițele; nu ei lucrează via.
+  - id: b
+    text: Isus, care este via
+    feedback: Isus Se numește „via”; lucrătorul este o altă persoană din imagine.
+  - id: c
+    text: Tatăl ceresc, numit lucrătorul viei
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: „Tatăl Meu este lucrătorul” (Ioan 15:1).'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Care este rolul credincioșilor în imaginea viei?
+  options:
+  - id: a
+    text: Să rodească independent, imitându-L din depărtare pe Hristos
+    feedback: Textul cere „rămâneți în Mine”, nu o imitare de la distanță.
+    misconception: mladite-autonome
+  - id: b
+    text: Să rămână în Hristos și să aducă rod
+  - id: c
+    text: Să taie via și să o înlocuiască cu alta
+    feedback: Imaginea nu are legătură cu înlocuirea viei; ea vorbește despre legătura cu Hristos.
+    misconception: imagine-literala
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Biserica trăiește prin legătura cu Capul ei, Hristos.'
+  review_card: true
+serves:
+- X.CS.1.1

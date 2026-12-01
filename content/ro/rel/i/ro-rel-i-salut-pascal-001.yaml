@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-orv-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z1orvi-d4-3
+id: ro-rel-i-salut-pascal-001
+title: Salutul creștinilor la Sfintele Paști
+misconceptions:
+- id: salut-general
+  description: Elevul crede că salutul pascal este o urare obișnuită, valabilă tot anul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care este salutul creștinilor din perioada pascală?
+  options:
+  - id: a
+    text: „La mulți ani!”
+    feedback: Aceasta este o urare generală, nu salutul pascal.
+    misconception: salut-general
+  - id: b
+    text: „Hristos a înviat!”
+  - id: c
+    text: „Bună dimineața!”
+    feedback: Aceasta este un salut de zi cu zi.
+  answer:
+    correct:
+    - b
+  on_correct: Salutul pascal este „Hristos a înviat!”.
+  serves:
+  - I.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Crăciun sau Paști? Așază fiecare element din programa clasei I.
+  items:
+  - id: i1
+    text: colindele
+  - id: i2
+    text: poezia despre Nașterea Domnului
+  - id: i3
+    text: salutul „Hristos a înviat!”
+  - id: i4
+    text: poezia despre Învierea Domnului
+  categories:
+  - id: c1
+    text: Crăciun
+  - id: c2
+    text: Paști
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Colindele și poezia despre Nașterea Domnului țin de Crăciun; salutul și poezia despre Înviere țin de Paști.
+  serves:
+  - I.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Programa clasei I are două teme: **Nașterea Domnului** (colinde, poezie creștină românească) și **Învierea Domnului** (salutul creștinilor la Sfintele Paști, poezie creștină românească).'
+  serves:
+  - I.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Despre ce sărbătoare vorbește o poezie despre Învierea Domnului?
+  options:
+  - id: a
+    text: Despre Crăciun
+    feedback: Crăciunul sărbătorește Nașterea Domnului.
+  - id: b
+    text: Despre Bobotează
+    feedback: Boboteaza sărbătorește Botezul Domnului, nu Învierea.
+  - id: c
+    text: Despre Paști
+  answer:
+    correct:
+    - c
+  on_correct: Învierea Domnului se sărbătorește la Paști.
+  serves:
+  - I.CS.3.1
+serves:
+- I.CS.3.1

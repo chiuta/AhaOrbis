@@ -1,0 +1,127 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-v-puteri-reguli-001
+title: Puteri cu exponent natural
+concepts:
+- mat.d1-3
+misconceptions:
+- id: baza-ori-exponent
+  description: Elevul înmulțește baza cu exponentul în loc să înmulțească baza cu ea însăși de n ori.
+- id: exponenti-inmultiti
+  description: Elevul adună exponenții când trebuie să îi înmulțească (sau invers) la puteri de puteri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.3.1
+  difficulty: 1
+  prompt: Cât este $2^4$?
+  options:
+  - id: a
+    text: '8'
+    feedback: '2 × 4 = 8 este un produs. $2^4$ înseamnă 4 factori egali cu 2: 2 · 2 · 2 · 2.'
+    misconception: baza-ori-exponent
+  - id: b
+    text: '6'
+    feedback: 6 este 2 + 4. Puterea nu este o adunare.
+  - id: c
+    text: '16'
+  answer:
+    correct:
+    - c
+  on_correct: $2^4 = 2·2·2·2 = 16$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.3.1
+  difficulty: 2
+  prompt: Calculează $3^3$.
+  answer:
+    value: 27
+  verify:
+    sympy: 3^3
+  hints:
+  - Scrie 3 ca factor de trei ori.
+  - Calculează 3 · 3 și apoi înmulțește cu încă un 3.
+  on_correct: 3 · 3 · 3 = 27.
+  on_wrong:
+  - match: 9
+    feedback: '9 = 3 · 3 este produsul bazei cu exponentul. $3^3$ înseamnă trei factori egali cu 3: 3 · 3 · 3.'
+    misconception: baza-ori-exponent
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.3.1
+  difficulty: 2
+  prompt: $2^3 · 2^4 = 2^n$. Cât este n?
+  answer:
+    value: 7
+  verify:
+    sympy: 3+4
+  hints:
+  - Scrie fiecare putere ca produs de factori egali.
+  - Numără câți factori de 2 sunt în total.
+  on_correct: 'La înmulțirea puterilor cu aceeași bază exponenții se adună: 3 + 4 = 7.'
+  on_wrong:
+  - match: 12
+    feedback: 12 este 3 · 4. La produsul puterilor cu aceeași bază exponenții se adună.
+    misconception: exponenti-inmultiti
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.3.1
+  prompt: 'Regulile: $a^m · a^n = a^{m+n}$, $a^m : a^n = a^{m-n}$ și $(a^m)^n = a^{m·n}$. Puterea $a^n$ înseamnă n factori egali cu a.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.3.1
+  difficulty: 2
+  prompt: $(5^2)^3 = 5^n$. Cât este n?
+  answer:
+    value: 6
+  verify:
+    sympy: 2*3
+  hints:
+  - Scrie $(5^2)^3$ ca $5^2 · 5^2 · 5^2$.
+  - Câți factori de 5 sunt în total?
+  on_correct: $(5^2)^3 = 5^{2·3} = 5^6$.
+  on_wrong:
+  - match: 5
+    feedback: 5 este 2 + 3. La puterea unei puteri exponenții se înmulțesc.
+    misconception: exponenti-inmultiti
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.3.1
+  difficulty: 3
+  prompt: Calculează $10^3 + 2^3 · 3^2$.
+  answer:
+    value: 1072
+  verify:
+    sympy: 10^3+2^3*3^2
+  hints:
+  - Calculează fiecare putere separat.
+  - 'Respectă ordinea operațiilor: puterile, apoi înmulțirea, apoi adunarea.'
+  on_correct: 1000 + 8 · 9 = 1000 + 72 = 1072.
+serves:
+- V.CS.3.1

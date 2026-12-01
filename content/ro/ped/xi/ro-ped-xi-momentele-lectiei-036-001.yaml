@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-invatamant-primar-036-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-momentele-lectiei-036-001
+title: Etapele unei lecții
+concepts:
+- ped.v2a036xi-d3-1
+misconceptions:
+- id: etape-lectie
+  description: Elevul crede că o lecție începe direct cu predarea.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Cu ce începe, de regulă, o lecție bine structurată?
+  options:
+  - id: a
+    text: Captarea atenției și anunțarea obiectivelor
+  - id: b
+    text: Evaluarea finală a cunoștințelor elevilor
+    feedback: Evaluarea finală apare spre sfârșitul lecției.
+  - id: c
+    text: Tema pentru acasă și încheierea lecției
+    feedback: Tema pentru acasă se dă spre sfârșit.
+  answer:
+    correct:
+    - a
+  on_correct: Lecția pornește de obicei cu captarea atenției și anunțarea obiectivelor.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.3.1
+  difficulty: 2
+  prompt: Ordonează etapele unei lecții.
+  items:
+  - id: e1
+    text: Captarea atenției
+  - id: e2
+    text: Anunțarea obiectivelor
+  - id: e3
+    text: Prezentarea conținutului
+  - id: e4
+    text: Dirijarea învățării / exersare
+  - id: e5
+    text: Evaluarea
+  - id: e6
+    text: Încheierea și tema
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+    - e6
+  on_correct: Ordinea poate fi adaptată, dar etapele dau structură lecției.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.1
+  prompt: 'O lecție este organizată în etape: **captarea atenției**, **anunțarea obiectivelor**, **prezentarea conținutului**, **dirijarea învățării** (exersare), **evaluarea** și **încheierea**. Ordinea se adaptează la obiective și la clasă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 2
+  prompt: Învățătoarea cere elevilor să rezolve câteva exerciții pe caiete, urmărindu-i și ajutându-i. Ce etapă este?
+  options:
+  - id: a
+    text: Captarea atenției elevilor
+    feedback: Captarea atenției se face la început.
+    misconception: etape-lectie
+  - id: b
+    text: Încheierea lecției cu tema
+    feedback: Încheierea sintetizează și dă tema, nu presupune exersare ghidată.
+    misconception: etape-lectie
+  - id: c
+    text: Dirijarea învățării / exersarea
+  answer:
+    correct:
+    - c
+  on_correct: Exersarea cu sprijin este etapa de dirijare a învățării.
+  review_card: true
+serves:
+- XI.CS.3.1

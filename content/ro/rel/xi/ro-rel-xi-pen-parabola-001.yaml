@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-pen-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-pen-parabola-001
+title: 'Prefigurări ale lui Hristos: Mielul Pascal și șarpele de aramă'
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: vt-fara-hristos
+  description: Elevul crede că Vechiul Testament nu are nicio legătură cu Isus Hristos.
+- id: prefigurare-identica
+  description: Elevul crede că prefigurarea înseamnă că personajul sau obiectul din Vechiul Testament este identic cu Isus.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Tradiția creștină vede în vorbele lui Ioan Botezătorul despre Isus, „Iată Mielul lui Dumnezeu” (Ioan 1:29), o trimitere la o imagine din Vechiul Testament. La care?
+  options:
+  - id: a
+    text: La nicio imagine din Vechiul Testament sau din Lege
+    feedback: Ioan folosește un limbaj legat de jertfele și de Paștile din Vechiul Testament.
+    misconception: vt-fara-hristos
+  - id: b
+    text: La mielul pascal din Ieșirea 12, cu sângele pe uși
+  - id: c
+    text: La mana căzută din cer în pustie
+    feedback: Mana este asociată în Ioan 6 cu Pâinea vieții, nu cu Mielul.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Isus este numit Mielul lui Dumnezeu, iar tradiția creștină vede aici o trimitere la mielul pascal.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce legătură face Ioan 3:14 între Isus și șarpele de aramă din Numeri 21?
+  options:
+  - id: a
+    text: Cine privea șarpele trăia; cine crede are viață
+  - id: b
+    text: Șarpele de aramă și Isus sunt același lucru, fără deosebire
+    feedback: 'Este o prefigurare: o asemănare de model, nu o identitate.'
+    misconception: prefigurare-identica
+  - id: c
+    text: Isus compară șarpele de aramă cu un pericol de care oamenii trebuie să se ferească
+    feedback: În Ioan 3:14 înălțarea șarpelui este comparată cu înălțarea Fiului Omului, ca semn de viață, nu de pericol.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în lectura creștină, înălțarea șarpelui anticipează înălțarea lui Hristos pe cruce.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Isus le spune ucenicilor că „în toate Scripturile” se vorbește despre El (Luca 24:27). Creștinii citesc astfel în Vechiul Testament **prefigurări**: Isaac, fiul iubit dus spre jertfă (Facere 22); mielul pascal (Ieșirea 12); șarpele de aramă (Numeri 21); Marele Preot, văzut în Isus ca Mare Preot (Evrei 4:14). În tradiția penticostală, aceste legături arată unitatea Scripturii. O prefigurare este o anticipare, nu o identitate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Care pereche este corect legată?
+  options:
+  - id: a
+    text: Marele Preot – Moise, conducătorul lui Israel
+    feedback: Epistola către Evrei îl numește pe Isus Mare Preot.
+  - id: b
+    text: Șarpele de aramă – Duhul Sfânt, pogorât la Rusalii
+    feedback: Ioan 3:14 leagă șarpele de înălțarea lui Isus.
+  - id: c
+    text: Mielul pascal – Isus Hristos
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: în lectura creștină, mielul pascal anticipează jertfa lui Hristos.'
+  review_card: true
+serves:
+- XI.CS.1.1

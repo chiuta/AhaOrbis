@@ -1,0 +1,341 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-textile-pielarie-96-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Industrie textilă și pielărie, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 96: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Industrie textilă și pielărie (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_096_Industrie%20textila%20si%20pielarie_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 96 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (29 content headings in 3 module domains, extracted automatically from the text layer, sub-items, resource lists and methodological suggestions dropped, items cut at about 170 characters; the assignment of headings to modules follows the order of the tables and may be imperfect). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 7: Efectuarea analizelor de laborator pentru materii prime și materiale'
+- id: CG.2
+  text: Rezultatele învățării din standardul de pregătire profesională (SPP) asociate modulului, fără unitatea (URÎ) extrasă din text
+- id: CG.3
+  text: 'URÎ 8: Planificarea și organizarea producției'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Materii prime în industria textilă și pielărie (104 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Operații tehnologice în industria textilă și pielărie (78 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Planificarea și organizarea activităților de producție (78 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Materii prime în industria textilă și pielărie'
+  items:
+  - I. Norme de Securitatea și sănătatea în muncă
+  - Prevenirea și stingerea incendiilor specifice laboratoarelor de analiză a materiilor prime din textile și pielărie
+  - II. Metode de analiză specifice materiilor prime din textile și pielărie
+  - Principiul selectării eșantionului pentru analiză, responsabilități privind prelevarea probelor
+  - III. Fibre textile. Fibre naturale și fibre chimice
+  - IV. Fire textile
+  - V. Țesături și tricoturi
+  - VI. Piei și înlocuitori de piele
+  - VII. Materiale auxiliare pentru industria textilă și pentru industria pielăriei
+  - ÎNVĂȚĂRII (existente în școală sau la operatorul economic)
+  - Internet, baze de date, cataloage digitale, fișe de lucru, buletine de analiză, formulare tipizate
+  - Noțiuni generale privind procesele tehnologice din industria textilă și pielărie
+  - Procese tehnologice de filare
+  - Fluxuri tehnologice în filatură
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Operații tehnologice în industria textilă și pielărie'
+  items:
+  - Operații tehnologice în industria textilă și pielărie
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Planificarea și organizarea activităților de producție'
+  items:
+  - Planificarea activității proprii
+  - Acțiunile specifice pentru planificarea activității proprii desfășurate individual și în cadrul echipei de lucru
+  - Ergonomia locului de muncă
+  - Principii ergonomice generale
+  - Aprovizionarea locului de muncă
+  - Curățarea și ungerea a utilajelor de la locul de muncă
+  - Sarcini proprii în cadrul echipei pentru curățarea, ungerea utilajelor de la locul de muncă
+  - Conceptul de proces de producție
+  - Componentele procesului de producție
+  - Criterii de clasificare a proceselor de producție
+  - 'Tipuri de producție: individuală, de serie, de masă'
+  - Caracterizare, factori determinanți
+  - Metode de organizare a producției
+  - Tendințe actuale și de perspectivă
+concepte:
+- id: prf.096x-d1-1
+  domain: D1
+  title: I. Norme de Securitatea și sănătatea în muncă
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.096x-d1-2
+  domain: D1
+  title: Prevenirea și stingerea incendiilor specifice laboratoarelor de analiză a materiilor prime din textile și pielărie
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.096x-d1-1
+- id: prf.096x-d1-3
+  domain: D1
+  title: II. Metode de analiză specifice materiilor prime din textile și pielărie
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.096x-d1-2
+- id: prf.096x-d1-4
+  domain: D1
+  title: Principiul selectării eșantionului pentru analiză, responsabilități privind prelevarea probelor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.096x-d1-3
+- id: prf.096x-d1-5
+  domain: D1
+  title: III. Fibre textile. Fibre naturale și fibre chimice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.096x-d1-4
+- id: prf.096x-d1-6
+  domain: D1
+  title: IV. Fire textile
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.096x-d1-5
+- id: prf.096x-d1-7
+  domain: D1
+  title: V. Țesături și tricoturi
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.096x-d1-6
+- id: prf.096x-d1-8
+  domain: D1
+  title: VI. Piei și înlocuitori de piele
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.096x-d1-7
+- id: prf.096x-d1-9
+  domain: D1
+  title: VII. Materiale auxiliare pentru industria textilă și pentru industria pielăriei
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.096x-d1-8
+- id: prf.096x-d1-10
+  domain: D1
+  title: ÎNVĂȚĂRII (existente în școală sau la operatorul economic)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - prf.096x-d1-9
+- id: prf.096x-d1-11
+  domain: D1
+  title: Internet, baze de date, cataloage digitale, fișe de lucru, buletine de analiză, formulare tipizate
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.11
+  prerequisites:
+  - prf.096x-d1-10
+- id: prf.096x-d1-12
+  domain: D1
+  title: Noțiuni generale privind procesele tehnologice din industria textilă și pielărie
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.12
+  prerequisites:
+  - prf.096x-d1-11
+- id: prf.096x-d1-13
+  domain: D1
+  title: Procese tehnologice de filare
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.13
+  prerequisites:
+  - prf.096x-d1-12
+- id: prf.096x-d1-14
+  domain: D1
+  title: Fluxuri tehnologice în filatură
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.14
+  prerequisites:
+  - prf.096x-d1-13
+- id: prf.096x-d2-1
+  domain: D2
+  title: Operații tehnologice în industria textilă și pielărie
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.096x-d3-1
+  domain: D3
+  title: Planificarea activității proprii
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.096x-d3-2
+  domain: D3
+  title: Acțiunile specifice pentru planificarea activității proprii desfășurate individual și în cadrul echipei de lucru
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.096x-d3-1
+- id: prf.096x-d3-3
+  domain: D3
+  title: Ergonomia locului de muncă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.096x-d3-2
+- id: prf.096x-d3-4
+  domain: D3
+  title: Principii ergonomice generale
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.096x-d3-3
+- id: prf.096x-d3-5
+  domain: D3
+  title: Aprovizionarea locului de muncă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.096x-d3-4
+- id: prf.096x-d3-6
+  domain: D3
+  title: Curățarea și ungerea a utilajelor de la locul de muncă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.096x-d3-5
+- id: prf.096x-d3-7
+  domain: D3
+  title: Sarcini proprii în cadrul echipei pentru curățarea, ungerea utilajelor de la locul de muncă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.096x-d3-6
+- id: prf.096x-d3-8
+  domain: D3
+  title: Conceptul de proces de producție
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.096x-d3-7
+- id: prf.096x-d3-9
+  domain: D3
+  title: Componentele procesului de producție
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.096x-d3-8
+- id: prf.096x-d3-10
+  domain: D3
+  title: Criterii de clasificare a proceselor de producție
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.096x-d3-9
+- id: prf.096x-d3-11
+  domain: D3
+  title: 'Tipuri de producție: individuală, de serie, de masă'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.11
+  prerequisites:
+  - prf.096x-d3-10
+- id: prf.096x-d3-12
+  domain: D3
+  title: Caracterizare, factori determinanți
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.12
+  prerequisites:
+  - prf.096x-d3-11
+- id: prf.096x-d3-13
+  domain: D3
+  title: Metode de organizare a producției
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.13
+  prerequisites:
+  - prf.096x-d3-12
+- id: prf.096x-d3-14
+  domain: D3
+  title: Tendințe actuale și de perspectivă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.14
+  prerequisites:
+  - prf.096x-d3-13

@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-duet-clasic-294-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-duet-clasic-294-001
+title: 'Axul comun și piruetele incomplete în duetul clasic'
+concepts:
+- dan.duet-clasic-294-xi-d1-1
+misconceptions:
+- id: echilibru-forta
+  description: Elevul crede că echilibrul în duet se obține prin forța partenerului, nu prin alinierea axelor celor doi dansatori.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Partenerul își ține mâinile pe talia partenerei într-un relevé. Ce urmăresc cei doi pentru a păstra echilibrul?
+  options:
+  - id: a
+    text: un ax comun, cu greutatea deasupra piciorului de sprijin
+  - id: b
+    text: ca partenerul să susțină toată greutatea cu brațele
+    feedback: Echilibrul stă în axa dansatoarei; partenerul ghidează, nu ține toată greutatea.
+    misconception: echilibru-forta
+  - id: c
+    text: o înclinare a trunchiului spre partener
+    feedback: Înclinarea scoate axa din aliniere și strică echilibrul.
+    misconception: echilibru-forta
+  answer:
+    correct:
+    - a
+  on_correct: Punctul de echilibru (axul comun) apare când ambii dansatori își mențin postura și aliniamentul corporal.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Sortează mișcările după amploare, așa cum apar în programa clasei a XI-a.
+  items:
+  - id: i1
+    text: relevé
+  - id: i2
+    text: développé
+  - id: i3
+    text: penchée
+  - id: i4
+    text: arabesque
+  categories:
+  - id: c1
+    text: mișcare mică
+  - id: c2
+    text: mișcare mare
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c2
+  on_correct: Relevé este o mișcare mică; développé, penchée și arabesque sunt mișcări mari, cu pârghii lungi și echilibru mai pretențios.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  prompt: 'În duet, echilibrul se caută mai întâi **împreună**, cu două mâini pe talie: partenerul nu ridică, ci ajută dansatoarea să își găsească **axul**. Se exersează apoi piruetele **incomplete** (1/4, 1/2, 3/4 de rotație), ca pregătire pentru piruetele complete, și pozițiile de **cădere** și **revenire**, cu o priză corectă și suport clar din poziția a V-a sau din pointe.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: O piruetă incompletă de 3/4 de rotație înseamnă câte grade?
+  answer:
+    value: 270
+  verify:
+    sympy: 360*3/4
+  hints:
+  - O rotație completă are $360^\circ$.
+  on_correct: $\dfrac{3}{4}\cdot360^\circ=270^\circ$.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

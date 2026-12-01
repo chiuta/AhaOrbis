@@ -1,0 +1,89 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or by the competent church authority.
+schema: heurion/lesson@0.2
+lang: ro
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-reforma-rchu-001
+title: Reforma protestantă și Conciliul din Trient
+concepts:
+- rel.rchu-d2-1
+misconceptions:
+- id: reforma-data
+  description: Elevul confundă Reforma protestantă cu Marea Schismă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: Cine a făcut publice cele 95 de teze la Wittenberg în 1517?
+  options:
+  - id: a
+    text: Ioan Calvin
+    feedback: Calvin a fost un alt reformator, activ mai ales la Geneva.
+  - id: b
+    text: Papa Leon al X-lea
+    feedback: Papa Leon al X-lea a fost papa din acea vreme.
+  - id: c
+    text: Martin Luther
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Martin Luther a făcut publice cele 95 de teze în 1517.'
+- id: s2
+  type: choice
+  phase: discover
+  serves: *id001
+  difficulty: 1
+  prompt: Care dintre aceste evenimente a avut loc în 1054 și nu trebuie confundat cu Reforma?
+  options:
+  - id: a
+    text: Conciliul din Trient
+    feedback: Conciliul din Trient a avut loc în secolul XVI.
+  - id: b
+    text: Marea Schismă
+  - id: c
+    text: Reforma protestantă
+    feedback: Aceasta este Reforma însăși.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Marea Schismă (1054) este despărțirea dintre Răsărit și Apus, nu Reforma din secolul XVI.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: '**Reforma protestantă** a început în 1517 prin Martin Luther. Biserica Catolică a răspuns prin **Conciliul din Trient** (1545–1563), care a clarificat doctrina și a reînnoit viața Bisericii.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: 'Conciliul din Trient s-a desfășurat în secolul:'
+  options:
+  - id: a
+    text: XVI
+  - id: b
+    text: XI
+    feedback: Secolul XI este cel al Marii Schisme.
+    misconception: reforma-data
+  - id: c
+    text: XX
+    feedback: Secolul XX este cel al Conciliului Vatican II.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Conciliul din Trient s-a desfășurat în secolul XVI (1545–1563).'
+programme: ro-rel-rc-hu-xii
+grade: XII
+serves:
+- XII.CS.2.1

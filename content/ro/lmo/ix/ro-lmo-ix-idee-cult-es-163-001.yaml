@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-bilingv-es-cultura-163-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-idee-cult-es-163-001
+title: Ideea principală și detaliile unui text
+concepts:
+- lmo.bilingv-es-cultura-163-d1-1
+misconceptions:
+- id: detaliu-idee
+  description: Elevul reține un detaliu al unui text care relatează evenimente (ora, locul, ordinea) în loc de ce s-a întâmplat în ansamblu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Text: «În Pamplona, Fiestas de San Fermín încep pe 6 iulie, la prânz, și se încheie pe 14 iulie.» Care este informația principală?'
+  options:
+  - id: a
+    text: Festivitățile încep la prânz.
+    feedback: Este un detaliu despre momentul deschiderii.
+    misconception: detaliu-idee
+  - id: b
+    text: Festivitățile din Pamplona au loc între 6 și 14 iulie.
+  - id: c
+    text: Textul vorbește despre un oraș din Spania.
+    feedback: 'Este prea general: nu spune ce se întâmplă acolo și când.'
+    misconception: detaliu-idee
+  answer:
+    correct:
+    - b
+  on_correct: 'Ideea principală spune ce are loc și când: San Fermín, între 6 și 14 iulie.'
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Elevii unei școli din Sevilla își relatează excursia (text imaginar). Pune evenimentele în ordinea în care s-au petrecut.
+  items:
+  - id: e3
+    text: După-amiaza, au văzut un spectacol de flamenco
+  - id: e1
+    text: Dimineața, au vizitat Alcázar-ul
+  - id: e4
+    text: Seara, s-au întors la hotel
+  - id: e2
+    text: La prânz, au luat masa într-un restaurant
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: 'Un text care relatează evenimente se citește ca o înșiruire în timp: dimineață, prânz, după-amiază, seară.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: Într-un text care relatează evenimente, găsește mai întâi **ce s-a întâmplat** (ideea principală), apoi **când, unde, cine** (detaliile). Cuvintele de legătură temporale (*mai întâi, apoi, după aceea, în final*) arată ordinea faptelor.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Cum verifici dacă ai înțeles un text care relatează un eveniment?
+  options:
+  - id: a
+    text: Repet primele două propoziții.
+    feedback: Primele propoziții pot conține doar începutul; nu arată că ai înțeles întregul text.
+    misconception: detaliu-idee
+  - id: b
+    text: Spun pe scurt cine a făcut ce, când și unde.
+  - id: c
+    text: Reiau textul cuvânt cu cuvânt.
+    feedback: Repetarea nu arată înțelegerea; contează să poți reformula ideea.
+    misconception: detaliu-idee
+  answer:
+    correct:
+    - b
+  on_correct: Rezumatul în câteva propoziții arată că ai prins ideea principală.
+  review_card: true
+serves:
+- IX.CS.1.1

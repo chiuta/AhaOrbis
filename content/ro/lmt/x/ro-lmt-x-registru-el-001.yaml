@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-neogreaca-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registru-el-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- lmt.neogreaca-d1-1
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru, cel de zi cu zi, se potrivește în orice mesaj.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Primești un e-mail în limba neogreacă, încheiat cu Με εκτίμηση, (Cu stimă,). Ce fel de mesaj este, probabil?
+  options:
+  - id: a
+    text: Un mesaj oficial, scris cu respect față de destinatar
+  - id: b
+    text: Un mesaj între prieteni apropiați
+    feedback: Între prieteni se încheie mai degrabă cu Φιλιά (Pupici).
+    misconception: registru-unic
+  - id: c
+    text: Un mesaj scris în grabă, fără destinatar
+    feedback: Formula de încheiere arată că destinatarul contează, deci mesajul nu e unul grăbit și anonim.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: Formula Με εκτίμηση marchează un mesaj oficial.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: 'Sortează formulele grecești după forma de adresare: politețe (εσείς) sau familiară (εσύ).'
+  items:
+  - id: i1
+    text: Πώς είστε; (Cum sunteți?)
+  - id: i2
+    text: Σας ευχαριστώ πολύ. (Vă mulțumesc foarte mult.)
+  - id: i3
+    text: Πώς είσαι; (Ce mai faci?)
+  - id: i4
+    text: Ευχαριστώ, φιλιά! (Mulțumesc, pupici!)
+  categories:
+  - id: c1
+    text: formal
+  - id: c2
+    text: informal
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Είστε” și „σας” aparțin adresării de politețe; „είσαι” și „φιλιά” apar între apropiați.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'În limba neogreacă, registrul se vede în **adresare**: persoanei respectate i te adresezi cu *εσείς* (verbul la persoana a doua plural: *είστε*, pronumele *σας*), iar apropiaților cu *εσύ* (*είσαι*, *σου*). Mesajele oficiale se încheie cu *Με εκτίμηση,*, iar cele familiare cu *Φιλιά*.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce pronume folosești în greacă pentru a te adresa unui profesor necunoscut?
+  options:
+  - id: a
+    text: εσείς (pronumele de politețe)
+  - id: b
+    text: εσύ (pronumele familiar)
+    feedback: Este forma folosită între prieteni sau în familie.
+    misconception: registru-unic
+  - id: c
+    text: αυτός (el)
+    feedback: Înseamnă „el” și nu este o formă de adresare directă.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: Persoanei necunoscute sau respectate i te adresezi cu εσείς.
+  review_card: true
+serves:
+- X.CS.1.1

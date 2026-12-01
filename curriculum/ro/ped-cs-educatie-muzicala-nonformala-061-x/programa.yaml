@@ -1,0 +1,153 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-educatie-muzicala-nonformala-061-x
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: 'Discipline din domeniul arte: muzică (educație nonformală), clasa a X-a (CS, profil pedagogic)'
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 061: Programa școlară pentru disciplina Discipline din domeniul arte: muzică (educație nonformală), clasa a X-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_061_Discipline_din_domeniul_arte%20_muzic%C4%83%20_CL_X_CS_%20Pedagogic_Pedagogia_educa%C8%9Biei_nonformale.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 061 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them. Hours per week added from the annex presentation note: time budget of 1 hour/week in class X."
+competente_generale:
+- id: CG.1
+  text: Identificarea fenomenelor muzicale în contexte culturale diverse în vederea stimulării și conștientizării acestei laturi artistice
+- id: CG.2
+  text: Aprecierea expresivității artistice prin interpretare și creație muzicală
+- id: CG.3
+  text: Evaluarea experiențelor muzicale pentru dezvoltarea comunicării și cooperării în grup.
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Analizarea în urma receptării a elementelor de limbaj muzical în diverse genuri și stiluri, promovând valorile culturale locale, naționale și internaționale.
+- id: X.CS.1.2
+  cg: CG.1
+  text: Identificarea valorilor culturale și educative din repertoriul audiat în vederea integrării lor în activități nonformale.
+- id: X.CS.2.1
+  cg: CG.2
+  text: (11) Utilizarea originală a vocii și/sau a instrumentelor muzicale și resurselor digitale în contexte informale (jocuri muzicale, improvizație, activități de grup) pentru a diversifica experiențele muzicale.
+- id: X.CS.2.2
+  cg: CG.2
+  text: Adaptarea expresiei muzicale la situații spontane (activități în aer liber, ateliere tematice, momente artistice).
+- id: X.CS.3.1
+  cg: CG.3
+  text: Participarea la proiecte muzicale de grup (cor, ansamblu vocal-instrumental, cerc de percuție exerciții ritmice colective) în contexte informale.
+- id: X.CS.3.2
+  cg: CG.3
+  text: Aplicarea tehnicilor de comunicare și colaborare în cadrul activităților muzicale (conducerea grupului, feedback colegial).
+domenii:
+- id: D1
+  area: om-societate
+  title: Muzica – expresie a valorilor culturale și educative pentru activități nonformale
+  items:
+  - 'Elemente ale limbajului muzical: ritm, melodie, armonie, dinamică, tempo, timbru'
+  - Muzică tradițională, cultă, modernă, pentru copii; analiza structurii muzicale
+  - Valorile culturale transmise prin muzică; folclor muzical; muzica ca mediu de incluziune socială
+- id: D2
+  area: om-societate
+  title: Interpretare și creație muzicală în contexte nonformale
+  items:
+  - Exprimarea emoțiilor prin voce, ritm și mișcare; jocuri muzicale
+  - Improvizație vocală și ritmică; structuri ritmice, melodice și sonore simple
+  - Instrumente neconvenționale; colaje sonore și peisaje acustice
+- id: D3
+  area: om-societate
+  title: Dezvoltarea comunicării și colaborării prin activități muzicale
+  items:
+  - 'Forme de organizare: cor, ansambluri ritmice, cerc de percuție'
+  - Roluri în grupul muzical; coordonare ritmică în grup
+  - Proiecte muzicale colaborative; feedback colegial; abilități interpersonale prin muzică
+concepte:
+- id: ped.v3a061x-d1-1
+  domain: D1
+  title: 'Elemente ale limbajului muzical: ritm, melodie, armonie, dinamică, tempo, timbru'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: ped.v3a061x-d1-2
+  domain: D1
+  title: Muzică tradițională, cultă, modernă, pentru copii; analiza structurii muzicale
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a061x-d1-1
+- id: ped.v3a061x-d1-3
+  domain: D1
+  title: Valorile culturale transmise prin muzică; folclor muzical; muzica ca mediu de incluziune socială
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a061x-d1-2
+- id: ped.v3a061x-d2-1
+  domain: D2
+  title: Exprimarea emoțiilor prin voce, ritm și mișcare; jocuri muzicale
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D2.1
+- id: ped.v3a061x-d2-2
+  domain: D2
+  title: Improvizație vocală și ritmică; structuri ritmice, melodice și sonore simple
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a061x-d2-1
+- id: ped.v3a061x-d2-3
+  domain: D2
+  title: Instrumente neconvenționale; colaje sonore și peisaje acustice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v3a061x-d2-2
+- id: ped.v3a061x-d3-1
+  domain: D3
+  title: 'Forme de organizare: cor, ansambluri ritmice, cerc de percuție'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: ped.v3a061x-d3-2
+  domain: D3
+  title: Roluri în grupul muzical; coordonare ritmică în grup
+  serves:
+  - X.CS.3.1
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a061x-d3-1
+- id: ped.v3a061x-d3-3
+  domain: D3
+  title: Proiecte muzicale colaborative; feedback colegial; abilități interpersonale prin muzică
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v3a061x-d3-2

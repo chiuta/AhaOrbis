@@ -1,0 +1,197 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ref-xii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul reformat și cultul evanghelic (limba română), clasele IX–XII, TC – clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Reformat și Evanghelic-Lutheran, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 16
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 6 CS of class XII were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 16); weekly hours (TC 1 h) from the presentation note. The 13 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Prezentarea situației Bisericii ca trup al lui Hristos prin exemple din diferite epoci istorice în oglinda identității religioase personale
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Interpretarea critică a rolului identității religioase în contextul evenimentelor istorice
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Compararea elementelor definitorii ale religiilor antice și a rolurilor acestora în plan istoric, social și cultural
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Argumentarea unor alegeri în situații problematice din viața personală și a comunității, prin valorificarea învățăturilor de credință ca surse de reziliență
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Sintetizarea propriilor convingeri, atitudini și valori religioase, manifestate în diferite contexte ale vieții
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Elaborarea, în calitate de cetățean responsabil a unor activități care promovează respectarea valorilor religioase
+domenii:
+- id: D1
+  area: Religie
+  title: O lume în așteptarea Mântuitorului și formele căutării
+  items:
+  - Baza bisericii este Cuvântul - Evanghelia în lumea păgână
+- id: D2
+  area: Religie
+  title: Cei care îl urmează pe Cristos, răspânditori devotați ai Evangheliei.
+  items:
+  - Creștinismul de la Imperiul Roman la Evul Mediu
+  - Adoptarea creștinismului și fondarea statului
+  - Istoria Bisericii maghiare medievale
+  - 'Reformația germană și elvețiană: Luther Márton și Kálvin János'
+- id: D3
+  area: Religie
+  title: Viața bazată pe valorile creștine presupune reînnoirea.
+  items:
+  - 'Reformatorii maghiari: Dévay Bíró Mátyás, Szegedi Kis István'
+  - 'Traduceri ale Bibliei în maghiară și mărturisiri de credință: Károli Gáspár, Szenczi Molnár Albert'
+  - Principi-păzitori
+  - 'Istoria și bazele budismului: Kőrösi Csoma Sándor'
+- id: D4
+  area: Religie
+  title: A rămâne în prezența lui Cristos.
+  items:
+  - Reformații în Bazinul Carpatic, în plină modernizare
+  - Secolul XX, o epocă a încercărilor și a vieților exemplare
+- id: D5
+  area: Religie
+  title: Modalitățile de celebrare a comuniunii cu Cristos.
+  items:
+  - Modalitățile de celebrare a comuniunii cu Cristos
+  - Lumea hinduismului, budismului și a religiilor din Extremul Orient
+concepte:
+- id: rel.xii-d1-1
+  domain: D1
+  title: Baza bisericii este Cuvântul - Evanghelia în lumea păgână
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.xii-d2-1
+  domain: D2
+  title: Creștinismul de la Imperiul Roman la Evul Mediu
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D2.1
+- id: rel.xii-d2-2
+  domain: D2
+  title: Adoptarea creștinismului și fondarea statului
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xii-d2-1
+- id: rel.xii-d2-3
+  domain: D2
+  title: Istoria Bisericii maghiare medievale
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.xii-d2-2
+- id: rel.xii-d2-4
+  domain: D2
+  title: 'Reformația germană și elvețiană: Luther Márton și Kálvin János'
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.xii-d2-3
+- id: rel.xii-d3-1
+  domain: D3
+  title: 'Reformatorii maghiari: Dévay Bíró Mátyás, Szegedi Kis István'
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D3.1
+- id: rel.xii-d3-2
+  domain: D3
+  title: 'Traduceri ale Bibliei în maghiară și mărturisiri de credință: Károli Gáspár, Szenczi Molnár Albert'
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xii-d3-1
+- id: rel.xii-d3-3
+  domain: D3
+  title: Principi-păzitori
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.xii-d3-2
+- id: rel.xii-d3-4
+  domain: D3
+  title: 'Istoria și bazele budismului: Kőrösi Csoma Sándor'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.xii-d3-3
+- id: rel.xii-d4-1
+  domain: D4
+  title: Reformații în Bazinul Carpatic, în plină modernizare
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D4.1
+- id: rel.xii-d4-2
+  domain: D4
+  title: Secolul XX, o epocă a încercărilor și a vieților exemplare
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xii-d4-1
+- id: rel.xii-d5-1
+  domain: D5
+  title: Modalitățile de celebrare a comuniunii cu Cristos
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D5.1
+- id: rel.xii-d5-2
+  domain: D5
+  title: Lumea hinduismului, budismului și a religiilor din Extremul Orient
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.xii-d5-1

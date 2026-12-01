@@ -1,0 +1,119 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# EXAMPLE LESSON: illustrates the lesson format (see spec/04-content-format.md).
+# It is NOT releasable: no reviewer, not piloted.
+# It is a draft written to exercise the schema and has NOT been teacher-reviewed.
+schema: heurion/lesson@0.2
+id: ro-mat-ix-progresii-001
+title: "Rânduri într-o sală: de la model la termenul general"
+lang: ro
+programme: ro-mat-tc-ix
+grade: IX
+concepts: [progresii.aritmetice-termen]   # the sum (s6) is only a teaser; its own lesson will teach progresii.aritmetice-suma
+serves: [IX.CS.1.2, IX.CS.2.2, IX.CS.3.2, IX.CS.4.2]
+estimated_minutes: 12
+status: draft
+authors:
+- {name: "Exemplu (schiță)", role: "autor"}
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+
+misconceptions:
+- id: off-by-one-n
+  description: "Elevul folosește a₁ + n·r în loc de a₁ + (n−1)·r (numără rația de n ori, nu de n−1 ori)."
+- id: sum-last-times-n
+  description: "Elevul calculează suma ca n·aₙ, tratând toți termenii ca fiind egali cu ultimul."
+
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves: [IX.CS.1.2]
+  difficulty: 1
+  prompt: |
+    Într-o sală de spectacole, primul rând are 12 locuri, iar fiecare rând următor are cu 2 locuri mai mult decât cel dinaintea lui.
+
+    Câte locuri are **rândul 5**?
+  answer: {value: 20}
+  verify: {sympy: "12 + (5-1)*2"}
+  hints:
+  - "Cu câte locuri crește numărul de la un rând la următorul?"
+  - "Scrie primele cinci rânduri unul sub altul: 12, 14, …"
+  on_correct: "Exact. Ai adăugat de patru ori câte 2 locuri la cele 12 din primul rând."
+  on_wrong:
+  - {match: 22, misconception: off-by-one-n, feedback: "22 ar fi rândul 6. Între rândul 1 și rândul 5 sunt doar 4 salturi de câte 2 locuri. Numără-le pe un desen."}
+  - {match: 10, feedback: "10 = 5 · 2 ignoră cele 12 locuri de la început. Pornești de la 12, nu de la 0."}
+
+- id: s2
+  type: numeric
+  phase: discover
+  serves: [IX.CS.2.2]
+  difficulty: 2
+  prompt: |
+    Acum, **rândul 10**. Nu scrie toate rândurile: găsește o scurtătură.
+  answer: {value: 30}
+  verify: {sympy: "12 + (10-1)*2"}
+  hints:
+  - "Câte salturi de câte 2 locuri sunt între rândul 1 și rândul 10?"
+  on_correct: "9 salturi de câte 2 locuri: $12 + 9 \\cdot 2 = 30$."
+  on_wrong:
+  - {match: 32, misconception: off-by-one-n, feedback: "Ai numărat 10 salturi. Între rândul 1 și rândul 10 sunt 9."}
+
+- id: s3
+  type: expression
+  phase: discover
+  serves: [IX.CS.4.2]
+  difficulty: 3
+  prompt: |
+    Scrie numărul de locuri al rândului $n$ ca expresie în $n$.
+  answer: {value: "2*n + 10", variables: [n], check: equivalent}
+  verify: {sympy: "12 + (n-1)*2"}
+  hints:
+  - "Câte salturi de câte 2 locuri sunt între rândul 1 și rândul $n$?"
+  on_correct: "$12 + (n-1)\\cdot 2 = 2n + 10$. Orice formă echivalentă este corectă."
+  on_wrong:
+  - {match: "2*n + 12", misconception: off-by-one-n, feedback: "Verifică pentru $n = 1$: formula ta dă 14, dar primul rând are 12 locuri."}
+
+- id: s4
+  type: explain
+  phase: formalize
+  serves: [IX.CS.3.2]
+  prompt: |
+    Ce ai descoperit se numește **progresie aritmetică**: un șir în care fiecare termen se obține din precedentul adăugând aceeași **rație** $r$.
+
+    $$a_n = a_1 + (n-1)\cdot r$$
+
+    În sală: $a_1 = 12$, $r = 2$, deci $a_n = 12 + (n-1)\cdot 2$.
+
+- id: s5
+  type: choice
+  phase: transfer
+  serves: [IX.CS.3.2]
+  difficulty: 2
+  review_card: true
+  prompt: |
+    O progresie aritmetică are $a_1 = 5$ și rația $r = 3$. Cât este $a_{20}$?
+  options:
+  - {id: a, text: "65", misconception: off-by-one-n, feedback: "Ai calculat $5 + 20 \\cdot 3$. Formula folosește $(n-1)$ salturi."}
+  - {id: b, text: "62"}
+  - {id: c, text: "60", feedback: "$20 \\cdot 3$ ignoră primul termen, 5."}
+  answer: {correct: [b]}
+  on_correct: "$a_{20} = 5 + 19 \\cdot 3 = 62$."
+
+- id: s6
+  type: numeric
+  phase: transfer
+  serves: [IX.CS.2.2]
+  difficulty: 3
+  review_card: true
+  prompt: |
+    Câte locuri are în total sala în primele **10 rânduri**?
+  answer: {value: 210}
+  verify: {sympy: "10*(12 + (12+9*2))/2"}
+  hints:
+  - "Rândul 1 și rândul 10 au împreună $12 + 30$ locuri. Mai găsești perechi cu aceeași sumă?"
+  - "Rândurile 2 și 9? 3 și 8? Câte perechi se formează?"
+  on_correct: "5 perechi, fiecare cu 42 de locuri: $5 \\cdot 42 = 210$, adică $S_n = \\dfrac{n(a_1 + a_n)}{2}$."
+  on_wrong:
+  - {match: 300, misconception: sum-last-times-n, feedback: "$10 \\cdot 30$ ar fi dacă toate rândurile ar avea 30 de locuri. Primele rânduri au mai puține."}

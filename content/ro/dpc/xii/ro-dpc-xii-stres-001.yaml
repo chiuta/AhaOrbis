@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-tc-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dpc-xii-stres-001
+title: Eustres sau distres?
+concepts:
+- dpc.xii-d1-8
+misconceptions:
+- id: orice-stres-rau
+  description: Elevul crede că orice formă de stres este dăunătoare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: 'Emoția plăcută dinaintea unui examen important, care te ajută să te concentrezi, se numește:'
+  options:
+  - id: a
+    text: distres
+    feedback: Distresul este stresul care copleșește și scade performanța.
+    misconception: orice-stres-rau
+  - id: b
+    text: eustres
+  - id: c
+    text: burnout
+    feedback: Burnout-ul este epuizare prelungită, nu o emoție de moment.
+  answer:
+    correct:
+    - b
+  on_correct: '**Eustresul** este stresul care mobilizează.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Care semn indică mai degrabă **distres**?
+  options:
+  - id: a
+    text: Ești puțin tensionat înainte de o prezentare, dar te pregătești
+    feedback: Aceasta este o tensiune mobilizatoare.
+    misconception: orice-stres-rau
+  - id: b
+    text: Nu mai poți dormi și nu te mai poți concentra, zile la rând
+  - id: c
+    text: Simți entuziasm înainte de o provocare
+    feedback: Entuziasmul nu este distres.
+  answer:
+    correct:
+    - b
+  on_correct: Distresul persistă și scade funcționarea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  prompt: '**Eustresul** este o tensiune moderată, care mobilizează resursele. **Distresul** este o tensiune prea mare sau prea lungă, care epuizează. Același eveniment (un examen) poate produce ambele, în funcție de resurse, pregătire și sprijin.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Care strategie ajută la menținerea echilibrului emoțional în perioada examenelor?
+  options:
+  - id: a
+    text: Somn regulat, pauze și cererea de sprijin
+  - id: b
+    text: Renunțarea la somn pentru a învăța mai mult
+    feedback: Lipsa somnului crește riscul de distres.
+  - id: c
+    text: Evitarea oricărei discuții despre examen
+    feedback: Evitarea totală nu rezolvă tensiunea; sprijinul ajută.
+  answer:
+    correct:
+    - a
+  on_correct: Rutina, odihna și sprijinul reduc distresul.
+  review_card: true
+serves:
+- XII.CS.1.2

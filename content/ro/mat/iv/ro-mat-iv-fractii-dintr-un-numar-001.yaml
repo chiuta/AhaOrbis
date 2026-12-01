@@ -1,0 +1,124 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-iv-fractii-dintr-un-numar-001
+title: Fracții dintr-un număr
+concepts:
+- mat.iv-fractii
+misconceptions:
+- id: numarator-ignorat
+  description: Elevul calculează doar o parte (împarte la numitor) și uită să înmulțească cu numărătorul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.2.2
+  difficulty: 1
+  prompt: Care dintre fracții este supraunitară?
+  options:
+  - id: a
+    text: $\frac{3}{8}$
+    feedback: Numărătorul este mai mic decât numitorul, deci este subunitară.
+  - id: b
+    text: $\frac{7}{4}$
+  - id: c
+    text: $\frac{5}{5}$
+    feedback: Numărătorul este egal cu numitorul, deci este echiunitară.
+  answer:
+    correct:
+    - b
+  on_correct: Supraunitară înseamnă numărător mai mare decât numitor.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IV.CS.2.4
+  difficulty: 2
+  prompt: $\frac{2}{5}$ din 30 = ?
+  answer:
+    value: 12
+  verify:
+    sympy: 30/5*2
+  hints:
+  - Află cât este o cincime din 30.
+  - Apoi ia două astfel de părți.
+  on_correct: '30 : 5 = 6, iar 6 × 2 = 12.'
+  on_wrong:
+  - match: 6
+    feedback: 6 este doar o cincime. Fracția cere două cincimi.
+    misconception: numarator-ignorat
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - IV.CS.2.4
+  difficulty: 2
+  prompt: $\frac{3}{4}$ din 48 = ?
+  answer:
+    value: 36
+  verify:
+    sympy: 48/4*3
+  hints:
+  - Împarte 48 la numitor.
+  - Înmulțește rezultatul cu numărătorul.
+  on_correct: '48 : 4 = 12, iar 12 × 3 = 36.'
+  on_wrong:
+  - match: 12
+    feedback: 12 este doar o pătrime. Fracția cere trei pătrimi.
+    misconception: numarator-ignorat
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.2.4
+  prompt: Pentru a afla o fracție dintr-un număr, împărțim numărul la numitor și înmulțim rezultatul cu numărătorul.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.2.4
+  difficulty: 2
+  prompt: O carte are 240 de pagini. Ioana a citit $\frac{5}{8}$ din carte. Câte pagini mai are de citit?
+  answer:
+    value: 90
+  verify:
+    sympy: 240-240/8*5
+  hints:
+  - Află mai întâi câte pagini a citit.
+  - Scade paginile citite din total.
+  on_correct: '240 : 8 = 30, 30 × 5 = 150 citite; 240 − 150 = 90.'
+  on_wrong:
+  - match: 150
+    feedback: 150 este câte a citit. Întrebarea cere câte mai are de citit.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.2.4
+  difficulty: 3
+  prompt: Un rezervor de 360 l este plin pe $\frac{2}{3}$. Se mai adaugă $\frac{1}{6}$ din capacitatea totală. Câți litri sunt acum în rezervor?
+  answer:
+    value: 300
+  verify:
+    sympy: 360/3*2+360/6
+  hints:
+  - Calculează fiecare cantitate din capacitatea totală.
+  - Adună cele două cantități.
+  on_correct: 240 + 60 = 300 l.
+serves:
+- IV.CS.2.2
+- IV.CS.2.4

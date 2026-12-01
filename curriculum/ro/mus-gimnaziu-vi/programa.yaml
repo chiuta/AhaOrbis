@@ -1,0 +1,259 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: gimnaziu
+  title: Educație muzicală, clasa a VI-a, gimnaziu
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Educație muzicală, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://isj.vs.edu.ro/download/1-Educatie-muzicala.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VI are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note (the copy states 1 per week). Domain and item titles come from the content table of the copy for class VI (lines kept as printed, spelling normalised; sub-items omitted); concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 3/3. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Exprimarea unor idei, sentimente, atitudini, prin interpretarea unor lucrări muzicale
+- id: CG.2
+  text: Operarea cu elemente de scris-citit și limbaj muzical
+- id: CG.3
+  text: Aprecierea lucrărilor muzicale, inclusiv a conținutului lor afectiv, atitudinal și ideatic
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Interpretarea vocală a unor piese monodice și pe 2 voci
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Interpretarea unor piese simple instrumentale *)
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Asocierea structurii și mesajului muzical cu gesturi și imagini adecvate
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Operarea cu intervalele simple
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Utilizarea unor tonalități și a unor moduri
+- id: VI.CS.2.3
+  cg: CG.2
+  text: Operarea cu diverse formule ritmice
+- id: VI.CS.2.4
+  cg: CG.2
+  text: Observarea unor procedee componistice
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Perceperea unor noțiuni muzicale prin audiție direcționată
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Explorarea relației muzicii cu celelalte arte
+domenii:
+- id: D1
+  area: Arte
+  title: Cânt vocal și instrumental
+  items:
+  - Respirație, emisie vocală, intonație
+  - Păstrarea unei pulsații constante
+  - Gesturi dirijorale (tactare, pregătirea intrării, închideri de frază, diferențe dinamice)
+  - Elemente de tehnică instrumentală – emisie, intonație, coordonare ritmică
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - Intervale simple (1p – 8p)
+  - Diezul, bemolul și becarul
+  - Structura gamelor majore (varianta naturală)
+  - Structura gamelor minore (natural, armonic și melodic)
+  - Arpegiul major și minor pe tonică
+  - Armura
+  - Tonalități cu 1 alterație constitutivă
+  - Moduri de 2-5 sunete
+  - Anacruza, sincopa, contratimpul
+  - Procedee componistice simple (repetiția/schimbarea, varierea discursului)
+  - Elemente de forme muzicale - construcțiile mono-, bi-, tri-partitite (schema formală A, AB, ABA), genuri - Suita, Miniatura instrumentală
+- id: D3
+  area: Arte
+  title: Aspecte culturale eteronomice și interdisciplinare
+  items:
+  - Elemente de contextualizare istorică și geografică a unor lucrări
+  - Elemente de muzică religioasă și folclor (tradiții, obiceiuri, dansuri din diverse zone geografice)
+  - Elemente de interconectare între limbajul muzical și cel literar (accente metrice, ritmuri poetice)
+  - Elemente de tehnologia informației (utilizarea unor softuri digitale pentru înregistrări audio/audio-video și pentru testarea și dezvoltarea auzului muzical)
+concepte:
+- id: mus.d1-1
+  domain: D1
+  title: Respirație, emisie vocală, intonație
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.1
+- id: mus.d1-2
+  domain: D1
+  title: Păstrarea unei pulsații constante
+  serves:
+  - VI.CS.1.1
+  - VI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.d1-1
+- id: mus.d1-3
+  domain: D1
+  title: Gesturi dirijorale (tactare, pregătirea intrării, închideri de frază, diferențe dinamice)
+  serves:
+  - VI.CS.1.1
+  - VI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - mus.d1-2
+- id: mus.d1-4
+  domain: D1
+  title: Elemente de tehnică instrumentală – emisie, intonație, coordonare ritmică
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - mus.d1-2
+- id: mus.d2-1
+  domain: D2
+  title: Intervale simple (1p – 8p)
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.1
+- id: mus.d2-2
+  domain: D2
+  title: Diezul, bemolul și becarul
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.d2-1
+- id: mus.d2-3
+  domain: D2
+  title: Structura gamelor majore (varianta naturală)
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mus.d2-2
+- id: mus.d2-4
+  domain: D2
+  title: Structura gamelor minore (natural, armonic și melodic)
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - mus.d2-3
+- id: mus.d2-5
+  domain: D2
+  title: Arpegiul major și minor pe tonică
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - mus.d2-3
+- id: mus.d2-6
+  domain: D2
+  title: Armura
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.6
+  prerequisites:
+  - mus.d2-2
+- id: mus.d2-7
+  domain: D2
+  title: Tonalități cu 1 alterație constitutivă
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.7
+  prerequisites:
+  - mus.d2-6
+- id: mus.d2-8
+  domain: D2
+  title: Moduri de 2-5 sunete
+  serves:
+  - VI.CS.2.2
+  - VI.CS.3.1
+  covers:
+  - D2.8
+  prerequisites:
+  - mus.d2-1
+- id: mus.d2-9
+  domain: D2
+  title: Anacruza, sincopa, contratimpul
+  serves:
+  - VI.CS.2.3
+  covers:
+  - D2.9
+- id: mus.d2-10
+  domain: D2
+  title: Procedee componistice simple (repetiția/schimbarea, varierea discursului)
+  serves:
+  - VI.CS.2.4
+  covers:
+  - D2.10
+- id: mus.d2-11
+  domain: D2
+  title: Elemente de forme muzicale - construcțiile mono-, bi-, tri-partitite (schema formală A, AB, ABA), genuri - Suita, Miniatura instrumentală
+  serves:
+  - VI.CS.2.4
+  - VI.CS.3.1
+  covers:
+  - D2.11
+  prerequisites:
+  - mus.d2-10
+- id: mus.d3-1
+  domain: D3
+  title: Elemente de contextualizare istorică și geografică a unor lucrări
+  serves:
+  - VI.CS.3.1
+  - VI.CS.3.2
+  covers:
+  - D3.1
+- id: mus.d3-2
+  domain: D3
+  title: Elemente de muzică religioasă și folclor (tradiții, obiceiuri, dansuri din diverse zone geografice)
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.d3-1
+- id: mus.d3-3
+  domain: D3
+  title: Elemente de interconectare între limbajul muzical și cel literar (accente metrice, ritmuri poetice)
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - mus.d3-1
+- id: mus.d3-4
+  domain: D3
+  title: Elemente de tehnologia informației (utilizarea unor softuri digitale pentru înregistrări audio/audio-video și pentru testarea și dezvoltarea auzului muzical)
+  serves:
+  - VI.CS.1.3
+  - VI.CS.2.1
+  covers:
+  - D3.4

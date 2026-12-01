@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-management-cariera-023-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-tipuri-holland-001
+title: Tipurile de personalitate vocațională Holland
+concepts:
+- ped.v1a023xii-d1-1
+misconceptions:
+- id: confuzie-tipuri
+  description: Elevul confundă tipurile Holland între ele sau crede că orientarea în carieră înseamnă a alege în locul elevului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Cine preferă activități de ajutorare a oamenilor, în modelul lui Holland?
+  options:
+  - id: a
+    text: Tipul social
+  - id: b
+    text: Tipul realist
+    feedback: Tipul realist preferă activități practice cu obiecte.
+    misconception: confuzie-tipuri
+  - id: c
+    text: Tipul convențional
+    feedback: Tipul convențional preferă sarcini organizate, cu reguli.
+    misconception: confuzie-tipuri
+  answer:
+    correct:
+    - a
+  on_correct: Tipul social se orientează spre relații de ajutor.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Potrivește tipul Holland cu preferința lui.
+  left:
+  - id: l1
+    text: Investigativ
+  - id: l2
+    text: Artistic
+  - id: l3
+    text: Întreprinzător
+  right:
+  - id: r1
+    text: cercetare și analiză
+  - id: r2
+    text: creație și exprimare
+  - id: r3
+    text: inițiativă, conducere, persuasiune
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Modelul lui Holland descrie șase tipuri vocaționale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  prompt: 'Modelul lui **Holland** descrie șase tipuri vocaționale: realist, investigativ, artistic, social, întreprinzător, convențional. Consilierea în carieră ajută elevul să-și cunoască interesele, nu să aleagă în locul lui.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Un elev nu știe ce profesie să aleagă. Ce faci ca profesionist?
+  options:
+  - id: a
+    text: Aleg eu profesia potrivită în locul lui, fără să-l întreb
+    feedback: Decizia aparține elevului.
+    misconception: confuzie-tipuri
+  - id: b
+    text: Îl ajut să-și exploreze interesele și să informeze decizia
+  - id: c
+    text: Îi spun să renunțe la orice alegere de profesie
+    feedback: Nu este o intervenție de consiliere.
+    misconception: confuzie-tipuri
+  answer:
+    correct:
+    - b
+  on_correct: Consilierea sprijină alegerea informată.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.2.1

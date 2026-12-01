@@ -1,0 +1,134 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-violoncel-252-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Violoncel (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Violoncel (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 252 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 252
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 252) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Audit 2026-12-01: D1-D3 are the three domains of the class X content table with all 22 bullets as items (earlier only the first bullet, with the REPERTORIU (SUGESTII) list mis-parsed into five further domains, now removed); wording as printed, including its misprints."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Aplicarea semnelor de expresie, tempo, articulație și dinamică în interpretarea repertoriului
+- id: X.CS.1.2
+  cg: CG.1
+  text: Perfecționarea tehnicilor de mână stângă și mână dreaptă, în contexte muzicale variate
+- id: X.CS.1.3
+  cg: CG.1
+  text: Aplicarea conștientă a structurilor de frazare în interpretare
+- id: X.CS.2.1
+  cg: CG.2
+  text: Exprimarea intențiilor muzicale prin controlul frazării, dinamicii și calității sunetului
+- id: X.CS.2.2
+  cg: CG.2
+  text: Utilizarea tehnicilor de vibrato, legato și controlul arcușului pentru dezvoltarea expresivității
+- id: X.CS.2.3
+  cg: CG.2
+  text: Pregătirea repertoriului în vederea prezentării în fața publicului a lucrărilor studiate
+domenii:
+- id: D1
+  area: Arte
+  title: Dezvoltarea și consolidarea tehnicii instrumentale
+  items:
+  - consolidarea pozițiilor și a intonației
+  - game și arpegii în 3/4 octave (tonalități cu până la 4-5 alterații)
+  - intonația în intervale mari și glisando-ul expresiv versus tehnic
+  - 'tehnici de detasare: grand détaché, martelé în diferite zone ale arcușului'
+  - 'tehnici de săritură: perfecționarea spiccato-ului (la mijlocul arcușului) și sautillé'
+  - controlul punctului de contact (lângă cordar pentru intensitate, spre tastieră pentru flautando)
+- id: D2
+  area: Arte
+  title: Aplicarea limbajului muzical în interpretare
+  items:
+  - 'gradarea volumului: crescendo și diminuendo pe sunete lungi și în pasaje tehnice'
+  - 'termeni de tempo și variații: Ritardando, Accelerando, A tempo, Rubato controlat'
+  - legato pe mai multe note (până la o întreagă frază)
+  - portato și staccato pe același arcuș
+  - identificarea și marcarea punctelor de culminație în frază
+  - vibrato continuu între notele legate
+  - variația vitezei și amplitudinii vibrato-ului în funcție de stil (Baroc vs. Romantic)
+  - analizarea formelor muzicale și analizarea stilistică
+  - forma de Sonată (expoziție, dezvoltare, repriză) și Rondo
+  - recunoașterea simetriei frazelor (antecedent/consecvent)
+  - interpretarea pe epoci stilistice
+- id: D3
+  area: Arte
+  title: Creativitate și identitate interpretativă
+  items:
+  - interpretarea partiturii ca act artistic personal
+  - luarea unor decizii personale în utilizarea indicațiilor de tempo, dinamică și expresie
+  - consolidarea experieneței scenice cu ajutorul acusticii sălii, energiei publicului și a propriei stări emoționale
+  - creearea propriei identități artistice combinând tradiția interpretativă, studiul marilor interpreți, propria sensibilitate, imaginatie și sinceritate artistică
+  - 'colaborarea cu pianul: echilibrul sonor și sincronizarea atacurilor'
+concepte:
+- id: ins.violoncel-252-x-d1-1
+  domain: D1
+  title: Dezvoltarea și consolidarea tehnicii instrumentale
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+- id: ins.violoncel-252-x-d2-1
+  domain: D2
+  title: Aplicarea limbajului muzical în interpretare
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  - D2.6
+  - D2.7
+  - D2.8
+  - D2.9
+  - D2.10
+  - D2.11
+  prerequisites:
+  - ins.violoncel-252-x-d1-1
+- id: ins.violoncel-252-x-d3-1
+  domain: D3
+  title: Creativitate și identitate interpretativă
+  serves:
+  - X.CS.2.1
+  - X.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  - D3.5
+  prerequisites:
+  - ins.violoncel-252-x-d2-1

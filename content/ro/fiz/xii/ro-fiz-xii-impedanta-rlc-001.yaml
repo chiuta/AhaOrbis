@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-tehnic-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-xii-impedanta-rlc-001
+title: Impedanța circuitului RLC serie
+concepts:
+- fiz.cstehnicxii-d1-4
+misconceptions:
+- id: impedanta-suma
+  description: 'Elevul nu folosește relația pitagoreică dintre R și reactanța totală: adună algebric sau omite reactanțele.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: Cum se calculează impedanța unui circuit RLC serie?
+  options:
+  - id: a
+    text: $Z=R+X_L+X_C$
+    feedback: Reactanțele sunt defazate cu 90° față de rezistență; nu se adună aritmetic.
+    misconception: impedanta-suma
+  - id: b
+    text: $Z=R$
+    feedback: Impedanța include și reactanțele.
+    misconception: impedanta-suma
+  - id: c
+    text: $Z=\sqrt{R^2+(X_L-X_C)^2}$
+  answer:
+    correct:
+    - c
+  on_correct: Impedanța se obține ca modul al sumei fazoriale.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: Într-un circuit RLC serie $R=30\ \Omega$, $X_L=70\ \Omega$ și $X_C=30\ \Omega$. Care este impedanța, în Ω?
+  answer:
+    value: 50
+  verify:
+    sympy: sqrt(30**2+(70-30)**2)
+  hints:
+  - Mai întâi $X_L-X_C=40$ Ω.
+  on_correct: $Z=\sqrt{30^2+40^2}=50$ Ω.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.2
+  prompt: La rezonanță $X_L=X_C$, deci $Z=R$ și curentul este maxim pentru o tensiune dată; defazajul dintre tensiune și curent este zero.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.2.2
+  difficulty: 2
+  prompt: Același circuit ($R=30\ \Omega$, $X_L=70\ \Omega$, $X_C=30\ \Omega$) este alimentat la tensiunea efectivă de **100 V**. Care este intensitatea efectivă a curentului, în A?
+  answer:
+    value: 2
+  verify:
+    sympy: 100/50
+  hints:
+  - $I=U/Z$.
+  on_correct: $I=100/50=2$ A.
+  review_card: true
+serves:
+- XII.CS.2.2

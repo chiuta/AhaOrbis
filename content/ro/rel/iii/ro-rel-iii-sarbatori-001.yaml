@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Not releasable until reviewers are registered (spec 08, ADR 0013).
+schema: heurion/lesson@0.2
+id: ro-rel-iii-sarbatori-001
+title: Sărbători care au aceeași dată în fiecare an și sărbători mobile
+lang: ro
+programme: ro-rel-other-iii
+grade: III
+concepts:
+- rel.y3rel3-d4-3
+serves:
+- III.CS.3.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: toate-fixe
+  description: Elevul crede că toate sărbătorile cad în aceeași zi a anului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.3.1
+  difficulty: 1
+  prompt: Crăciunul cade mereu pe 25 decembrie. Paștele cade mereu pe aceeași dată?
+  options:
+  - id: a
+    text: Da
+    feedback: 'Paștele este o sărbătoare mobilă: data lui se schimbă de la an la an.'
+    misconception: toate-fixe
+  - id: b
+    text: Da, cade mereu în prima duminică a lunii aprilie
+    feedback: Data Paștelui se schimbă de la an la an și nu este fixată la o duminică anume din aprilie.
+    misconception: toate-fixe
+  - id: c
+    text: Nu
+  answer:
+    correct:
+    - c
+  on_correct: Paștele este sărbătoare mobilă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - III.CS.3.1
+  difficulty: 2
+  prompt: Sărbătoare cu dată fixă sau mobilă?
+  items:
+  - id: i1
+    text: Nașterea Domnului (25 decembrie)
+  - id: i2
+    text: Paștele
+  - id: i3
+    text: Botezul Domnului (6 ianuarie)
+  - id: i4
+    text: Înălțarea Domnului
+  categories:
+  - id: c1
+    text: dată fixă
+  - id: c2
+    text: dată mobilă
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Sărbătorile mobile depind de data Paștelui.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.3.1
+  prompt: 'Unele sărbători au **dată fixă** (25 decembrie, 6 ianuarie). Altele sunt **mobile**: se calculează în funcție de data Paștelui.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.3.1
+  difficulty: 2
+  prompt: Câte zile sunt de la 25 decembrie până la 6 ianuarie (anul următor)?
+  answer:
+    value: 12
+  verify:
+    sympy: 6+(31-25)
+  hints:
+  - Numără zilele rămase din decembrie, apoi adaugă zilele din ianuarie.
+  on_correct: '6 zile până la 31 decembrie, plus 6 în ianuarie: $6 + 6 = 12$.'
+  review_card: true

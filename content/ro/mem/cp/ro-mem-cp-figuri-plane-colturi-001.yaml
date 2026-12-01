@@ -1,0 +1,136 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-cp-figuri-plane-colturi-001
+title: 'Figuri plane: laturi și colțuri'
+concepts:
+- mem.cp-figuri-plane
+misconceptions:
+- id: orientare-schimba-figura
+  description: Copilul crede că o figură întoarsă sau rotită devine altă figură.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.2.2
+  difficulty: 1
+  prompt: Care figură are 3 laturi?
+  options:
+  - id: a
+    text: Pătratul
+    feedback: Pătratul are 4 laturi.
+  - id: b
+    text: Cercul
+    feedback: Cercul nu are laturi, este rotund.
+  - id: c
+    text: Triunghiul
+  answer:
+    correct:
+    - c
+  on_correct: Triunghiul are 3 laturi și 3 colțuri.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - CS.2.2
+  difficulty: 2
+  prompt: Un pătrat are 4 laturi. Câte laturi au împreună 2 pătrate?
+  answer:
+    value: 8
+  verify:
+    sympy: 2*4
+  hints:
+  - Câte laturi are un pătrat?
+  - Adună numărul de laturi de la fiecare pătrat.
+  on_correct: 4 + 4 = 8 laturi.
+  on_wrong:
+  - match: 4
+    feedback: Ai numărat laturile unui singur pătrat.
+- id: s3
+  type: categorize
+  phase: discover
+  serves:
+  - CS.2.2
+  difficulty: 2
+  prompt: Pune fiecare figură în grupa potrivită.
+  items:
+  - id: i1
+    text: pătratul
+  - id: i2
+    text: cercul
+  - id: i3
+    text: triunghiul
+  - id: i4
+    text: dreptunghiul
+  categories:
+  - id: c1
+    text: Are colțuri
+  - id: c2
+    text: Nu are colțuri
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c1
+  on_correct: Cercul este singurul fără colțuri.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - CS.2.2
+  prompt: Triunghiul are 3 laturi, pătratul și dreptunghiul au 4, iar cercul nu are laturi. Dacă întorci o figură, ea rămâne aceeași figură.
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - CS.2.2
+  difficulty: 2
+  prompt: Un triunghi este desenat cu vârful în jos. Ce figură este?
+  options:
+  - id: a
+    text: Altă figură, pentru că este întors
+    feedback: Figura are tot 3 laturi și 3 colțuri, deci rămâne triunghi.
+    misconception: orientare-schimba-figura
+  - id: b
+    text: Triunghi
+  - id: c
+    text: Pătrat
+    feedback: Pătratul are 4 laturi, iar figura are 3.
+  answer:
+    correct:
+    - b
+  on_correct: 'Poziția nu schimbă figura: tot 3 laturi.'
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - CS.2.2
+  - CS.1.6
+  difficulty: 3
+  prompt: Un triunghi are 3 colțuri, iar un pătrat și un dreptunghi au câte 4 colțuri. Câte colțuri au toate trei figurile împreună?
+  answer:
+    value: 11
+  verify:
+    sympy: 3+4+4
+  hints:
+  - Scrie câte colțuri are fiecare figură.
+  - Adună cele trei numere.
+  on_correct: 3 + 4 + 4 = 11 colțuri.
+serves:
+- CS.1.6
+- CS.2.2

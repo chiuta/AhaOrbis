@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-arv-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-arv-iv-contrast-tonal-001
+title: De la deschis la închis
+misconceptions:
+- id: valoare-culoare
+  description: Elevul confundă valoarea (cât de deschis sau închis este un ton) cu alt element de limbaj plastic, precum linia sau punctul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.1.2
+  difficulty: 1
+  prompt: Ce element de limbaj plastic arată cât de **deschisă** sau **închisă** este o culoare?
+  options:
+  - id: a
+    text: Valoarea
+  - id: b
+    text: Linia
+    feedback: Linia este o urmă continuă, nu arată cât de deschisă e culoarea.
+    misconception: valoare-culoare
+  - id: c
+    text: Punctul
+    feedback: Punctul este cea mai mică urmă lăsată de un instrument; nu arată cât de deschisă este o culoare.
+    misconception: valoare-culoare
+  answer:
+    correct:
+    - a
+  on_correct: Valoarea arată luminozitatea unei culori sau a unui ton.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - IV.CS.1.2
+  difficulty: 1
+  prompt: Aranjează tonurile de la cel mai deschis la cel mai închis.
+  items:
+  - id: e1
+    text: alb
+  - id: e2
+    text: gri deschis
+  - id: e3
+    text: gri închis
+  - id: e4
+    text: negru
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: De la alb la negru, tonurile devin tot mai închise.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.1.2
+  prompt: '**Valoarea** este gradul de luminozitate al unui ton. **Contrastul tonal** apare când alături sunt zone foarte deschise și zone foarte închise.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IV.CS.1.2
+  difficulty: 2
+  prompt: Un desen în creion are zone foarte albe și zone foarte negre, una lângă alta. Ce efect apare?
+  options:
+  - id: a
+    text: Contrast tonal slab
+    feedback: Tonurile foarte diferite dau un contrast puternic.
+  - id: b
+    text: Contrast tonal puternic
+  - id: c
+    text: Nu există contrast
+    feedback: Diferența dintre alb și negru creează contrast.
+  answer:
+    correct:
+    - b
+  on_correct: Tonurile foarte diferite dau un contrast puternic.
+  review_card: true
+concepts:
+- arv.iv-valoare-contrast
+serves:
+- IV.CS.1.2

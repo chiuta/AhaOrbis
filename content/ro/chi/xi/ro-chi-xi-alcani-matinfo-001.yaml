@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-matinfo-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-xi-alcani-matinfo-001
+title: 'Alcani: formula generală $\mathrm{C_nH_{2n+2}}$'
+concepts:
+- chi.xi-d1-1
+misconceptions:
+- id: alcan-2n
+  description: Elevul folosește formula $\mathrm{C_nH_{2n}}$ (cicloalcani/alchene) pentru alcani.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care este formula generală a alcanilor aciclici?
+  options:
+  - id: a
+    text: $\mathrm{C_nH_{2n}}$
+    feedback: Aceasta este formula alchenelor și a cicloalcanilor.
+    misconception: alcan-2n
+  - id: b
+    text: $\mathrm{C_nH_{2n-2}}$
+    feedback: Aceasta este formula alchinelor.
+  - id: c
+    text: $\mathrm{C_nH_{2n+2}}$
+  answer:
+    correct:
+    - c
+  on_correct: 'Alcanii aciclici saturați: $\mathrm{C_nH_{2n+2}}$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Câți atomi de carbon are alcanul cu $12$ atomi de hidrogen?
+  answer:
+    value: 5
+  verify:
+    sympy: (12-2)/2
+  hints:
+  - Egalează $2n+2$ cu numărul de atomi de hidrogen.
+  on_correct: $2n+2=12$, deci $n=5$ (pentan).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Alcanii aciclici sunt hidrocarburi saturate. Numărul de atomi de hidrogen depinde de numărul $n$ de atomi de carbon: $\mathrm{C_nH_{2n+2}}$, așadar $n$ se poate calcula algoritmic din numărul de atomi de $\mathrm{H}$ ($n=(H-2)/2$). Fiecare atom de carbon formează patru legături simple, iar seria începe cu metanul, $\mathrm{CH_4}$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 2
+  prompt: Câți atomi de carbon are alcanul cu $18$ atomi de hidrogen?
+  answer:
+    value: 8
+  verify:
+    sympy: (18-2)/2
+  hints:
+  - Folosește formula generală a alcanilor.
+  on_correct: $2n+2=18$, deci $n=8$ (octan).
+serves:
+- XI.CS.1.1
+- XI.CS.3.1

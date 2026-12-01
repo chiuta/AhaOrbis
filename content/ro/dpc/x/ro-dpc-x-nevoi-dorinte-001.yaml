@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dpc-x-nevoi-dorinte-001
+title: Nevoi sau dorințe? Un buget de elev
+concepts:
+- dpc.x-d3-4
+misconceptions:
+- id: nevoie-dorinta
+  description: Elevul confundă o nevoie (ceva esențial) cu o dorință (ceva de care te poți lipsi) și își planifică banii fără să distingă cele două categorii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Care dintre aceste cheltuieli este o **nevoie**, nu o dorință?
+  options:
+  - id: a
+    text: O a doua pereche de căști, la modă
+    feedback: 'Este o dorință: te poți lipsi de ea fără să fii afectat.'
+    misconception: nevoie-dorinta
+  - id: b
+    text: Un joc nou, lansat săptămâna aceasta
+    feedback: 'Este o dorință: nu este esențial pentru nevoile zilnice.'
+    misconception: nevoie-dorinta
+  - id: c
+    text: Abonamentul de transport pentru drumul spre școală
+  answer:
+    correct:
+    - c
+  on_correct: Nevoile sunt cheltuielile esențiale; dorințele pot fi amânate.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Ai **300 de lei** pe lună. Decizi că **60%** merg pe nevoi. Câți lei sunt rezervați nevoilor?
+  answer:
+    value: 180
+  verify:
+    sympy: 300*60/100
+  hints:
+  - Calculează 60% din 300.
+  on_correct: $300\cdot 0{,}6 = 180$ lei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.1
+  prompt: '**Nevoile** sunt cheltuielile esențiale (transport, mâncare, materiale școlare); **dorințele** sunt cele de care te poți lipsi. Un buget simplu stabilește întâi nevoile, apoi dorințele și economiile. Analiza **cost–beneficiu** compară ce plătești cu ce primești.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Primești **250 de lei** și hotărăști să economisești **20%**. Câți lei economisești?
+  answer:
+    value: 50
+  verify:
+    sympy: 250*20/100
+  hints:
+  - Calculează 20% din 250.
+  on_correct: $250\cdot 0{,}2 = 50$ lei.
+  review_card: true
+serves:
+- X.CS.3.1

@@ -1,0 +1,158 @@
+# expect: lesson.serves
+# NEGATIVE FIXTURE (lesson.serves != union of steps): must FAIL validation.
+# FIXTURE (not a real lesson): one valid example of every step type, used by `validate --selftest`.
+# The content is deliberately small and mixes disciplines; it is never shipped in a pack.
+schema: heurion/lesson@0.2
+id: ro-fix-ix-toate-tipurile-001
+title: "Fixture: toate tipurile de pași"
+lang: ro
+programme: fixture
+grade: IX
+concepts: [fixture.concept]
+serves: [IX.CS.1.1, IX.CS.2.2]
+estimated_minutes: 20
+status: draft
+authors: [{ name: "Fixture", role: "autor" }]
+license: CC-BY-SA-4.0
+misconceptions:
+  - { id: inmultire-in-loc-de-impartire, description: "Înmulțește în loc să împartă." }
+steps:
+  - id: s1
+    type: numeric
+    phase: hook
+    serves: [IX.CS.1.1]
+    difficulty: 1
+    prompt: "Un tren parcurge 120 km în 1,5 ore cu viteză constantă. Câți kilometri parcurge într-o oră?"
+    answer: { value: 80, unit: "km/h" }
+    verify: { sympy: "120/1.5" }
+    hints: ["Viteza = distanța împărțită la timp."]
+    on_wrong:
+      - { match: 180, misconception: inmultire-in-loc-de-impartire, feedback: "180 se obține înmulțind. Viteza cere o împărțire." }
+  - id: s2
+    type: expression
+    phase: discover
+    serves: [IX.CS.1.1]
+    difficulty: 2
+    prompt: "Scrie distanța parcursă în $t$ ore cu viteza de 80 km/h."
+    answer: { value: "80*t", variables: [t], check: equivalent }
+    verify: { sympy: "80*t" }
+    on_wrong:
+      - { match: "80+t", feedback: "Distanța crește proporțional cu timpul, nu prin adunare." }
+  - id: s3
+    type: choice
+    phase: discover
+    serves: [IX.CS.1.1]
+    difficulty: 2
+    select: multiple
+    prompt: "Care dintre următoarele sunt numere prime?"
+    options:
+      - { id: a, text: "7" }
+      - { id: b, text: "9", feedback: "9 = 3 · 3." }
+      - { id: c, text: "11" }
+      - { id: d, text: "15", feedback: "15 = 3 · 5." }
+    answer: { correct: [a, c] }
+  - id: s4
+    type: reorder
+    phase: discover
+    serves: [IX.CS.1.1]
+    difficulty: 2
+    prompt: "Ordonează etapele ciclului apei."
+    items: [{ id: e1, text: "Evaporare" }, { id: e2, text: "Condensare" }, { id: e3, text: "Precipitații" }, { id: e4, text: "Scurgere" }]
+    answer: { order: [e1, e2, e3, e4] }
+  - id: s5
+    type: match
+    phase: discover
+    serves: [IX.CS.1.1]
+    difficulty: 2
+    prompt: "Potrivește fiecare simbol chimic cu elementul lui."
+    left: [{ id: l1, text: "Na" }, { id: l2, text: "Fe" }, { id: l3, text: "O" }]
+    right: [{ id: r1, text: "Oxigen" }, { id: r2, text: "Sodiu" }, { id: r3, text: "Fier" }]
+    answer: { pairs: [{ left: l1, right: r2 }, { left: l2, right: r3 }, { left: l3, right: r1 }] }
+  - id: s6
+    type: explain
+    phase: formalize
+    serves: [IX.CS.1.1]
+    prompt: "Un **raport** compară două mărimi: viteza compară o distanță cu un timp."
+  - id: s7
+    type: categorize
+    phase: transfer
+    serves: [IX.CS.1.1]
+    difficulty: 3
+    prompt: "Încadrează fiecare animal în grupa lui."
+    items: [{ id: i1, text: "Delfin" }, { id: i2, text: "Broască" }, { id: i3, text: "Pisică" }, { id: i4, text: "Salamandră" }]
+    categories: [{ id: c1, text: "Mamifer" }, { id: c2, text: "Amfibian" }]
+    answer: { assign: { i1: c1, i2: c2, i3: c1, i4: c2 } }
+  - id: s8
+    type: fill
+    phase: transfer
+    serves: [IX.CS.1.1]
+    difficulty: 3
+    prompt: "Completează propoziția."
+    text: "Raportul {{b1}} la {{b2}} este 1:20 pe o hartă."
+    blanks: [{ id: b1 }, { id: b2 }]
+    answer:
+      blanks:
+        - { id: b1, accept: ["1", "unu"] }
+        - { id: b2, accept: ["20", "douăzeci"], numeric: false }
+  - id: s9
+    type: text
+    phase: transfer
+    serves: [IX.CS.1.1]
+    difficulty: 2
+    prompt: "Cum se spune în engleză „nu”? Un singur cuvânt."
+    answer: { accept: [no], diacritics: strict, case: ignore }
+  - id: s10
+    type: select-text
+    phase: transfer
+    serves: [IX.CS.1.1]
+    difficulty: 3
+    prompt: "Selectează verbele din propoziție."
+    tokens: [{ id: t1, text: "Copiii" }, { id: t2, text: "citesc" }, { id: t3, text: "o" }, { id: t4, text: "carte" }, { id: t5, text: "și" }, { id: t6, text: "desenează" }]
+    answer: { select: [t2, t6] }
+  - id: s11
+    type: hotspot
+    phase: transfer
+    serves: [IX.CS.1.1]
+    difficulty: 3
+    prompt: "Atinge zona care reprezintă Marea Neagră."
+    alt_text: "Hartă schematică a României; marea apare în dreapta-jos."
+    media: [{ id: harta, kind: image, src: assets/fixture/harta.svg, alt: "Hartă schematică a României", license: CC0-1.0, source: "fixture, original work" }]
+    image: harta
+    regions:
+      - { id: mare, label: "Marea Neagră (dreapta-jos)", shape: rect, coords: [70, 60, 100, 100] }
+      - { id: munti, label: "Carpații (centru)", shape: circle, coords: [50, 40, 15] }
+    answer: { regions: [mare] }
+  - id: s12
+    type: manipulate
+    phase: transfer
+    serves: [IX.CS.1.1]
+    difficulty: 3
+    prompt: "Mișcă glisorul pentru panta dreptei și urmărește cum se schimbă graficul."
+    widget: graph.function
+    props: { expression: "m*x", parameters: { m: { min: -3, max: 3, step: 0.5 } } }
+    exploratory: true
+  - id: s13
+    type: plot
+    phase: transfer
+    serves: [IX.CS.1.1]
+    difficulty: 4
+    prompt: "Trasează graficul funcției $f(x) = 2x - 1$."
+    widget: graph.function
+    props: { x: [-3, 3], y: [-8, 8] }
+    answer: { kind: function, value: "2*x - 1" }
+  - id: s14
+    type: code
+    phase: transfer
+    serves: [IX.CS.1.1]
+    difficulty: 4
+    prompt: "Scrie o funcție `dublu(n)` care returnează dublul lui `n`."
+    language: python
+    starter: "def dublu(n):\n    pass\n"
+    tests: [{ input: "dublu(4)", expected: "8" }, { input: "dublu(-3)", expected: "-6", hidden: true }]
+  - id: s15
+    type: reflect
+    phase: review
+    serves: [IX.CS.1.1]
+    prompt: "Explică în două propoziții ce ai înțeles despre viteză."
+    rubric: [{ id: r1, text: "Menționez distanța și timpul." }, { id: r2, text: "Spun cum se calculează viteza." }]
+    model_response: "Viteza arată câți kilometri se parcurg într-o oră; se calculează împărțind distanța la timp."

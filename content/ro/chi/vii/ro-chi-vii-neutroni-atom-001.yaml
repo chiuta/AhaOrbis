@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-vii-neutroni-atom-001
+title: Numărul de neutroni dintr-un atom
+lang: ro
+programme: ro-chi-gimnaziu-vii
+grade: VII
+concepts:
+- chi.vii-d2-1
+serves:
+- VII.CS.1.1
+- VII.CS.3.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: z-a
+  description: Elevul confundă numărul atomic cu numărul de masă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: 'Numărul atomic Z reprezintă:'
+  options:
+  - id: a
+    text: numărul de neutroni
+    feedback: Numărul de neutroni este N = A − Z, nu Z.
+  - id: b
+    text: suma protonilor și neutronilor
+    feedback: Aceasta este numărul de masă A.
+    misconception: z-a
+  - id: c
+    text: numărul de protoni
+  answer:
+    correct:
+    - c
+  on_correct: Z identifică elementul.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.3.2
+  difficulty: 1
+  prompt: Sodiul are **Z = 11** și **A = 23**. Câți neutroni are?
+  answer:
+    value: 12
+  verify:
+    sympy: 23-11
+  hints:
+  - N = A − Z.
+  on_correct: 23 − 11 = 12.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.1
+  prompt: Atomul are **protoni** (Z), **neutroni** (N) și **electroni**. Numărul de masă $A = Z + N$. Într-un atom neutru, numărul de electroni este egal cu Z.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.3.2
+  difficulty: 2
+  prompt: Carbonul-12 are **A = 12** și **Z = 6**. Câți neutroni are?
+  answer:
+    value: 6
+  verify:
+    sympy: 12-6
+  hints:
+  - Scade Z din A.
+  on_correct: 12 − 6 = 6.
+  review_card: true

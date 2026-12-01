@@ -1,0 +1,179 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lcl-cs-ix
+  country: RO
+  lang: ro
+  discipline: lcl
+  variant: cs
+  title: Limba latină, clasele IX–XII, CS, filiera teoretică, profil umanist, specializările filologie și științe sociale – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Limba latină, clasele a IX-a – a XII-a, curriculum de specialitate (CS), filiera teoretică, profil umanist, specializarea filologie și specializarea științe sociale – anexa nr. 44
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 44
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All 3 CG, all 7 CS of class IX and the content table (the 'standard level' column: numbered headings; the 'operational level' column and the bullets are not modelled) were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 44). Domains are the numbered themes of the table, items its numbered headings (e.g. 2.1). Weekly hours: one hour in classes IX and X for both specialisations; for XI and XII the annex gives hours only for Filologie (XI: 2, XII: 1) and none for Științe sociale, so they are left out. The 'integrating theme' of each class is not modelled. Concept-to-CS links are the project's own layer. Source is the edupedu.ro copy of the Monitorul Oficial. ro-lcl-other-ix is an older, unverified consultation-stage entry for the same class and can be superseded by this one. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served. Items 3.2 and 4.1 re-checked on 2026-12-01 against the page layout (p. 1669-1670): specialisation/domain-column text that had been fused into them was removed."
+competente_generale:
+- id: CG.1
+  text: Utilizează elemente/structuri lingvistice din limba latină, pentru înțelegerea avizată a generării cuvintelor/mesajelor în limbile clasice și moderne
+- id: CG.2
+  text: Traduce din limba latină în limba română texte/secvențe de text, în vederea consolidării abilităților filologice de transfer lingvistic al mesajelor scrise
+- id: CG.3
+  text: Valorifică aspecte fundamentale ale culturii și civilizației greco-romane, în vederea dezvoltării personalității și asumării identității socioculturale
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Citește viva voce cuvinte, sintagme și enunțuri în limba latină, pentru consolidarea abilităților de pronunțare corectă în diverse limbi
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identifică semnificațiile funcționale ale elementelor structurale și morfologice ale părților de vorbire studiate, pentru înțelegerea logică, rațională a gramaticii/lexicului limbii latine și al limbii române
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Utilizează avizat elementele lexicale și gramaticale studiate într-o varietate de contexte/aplicații, în limba latină și în limba română, în vederea dezvoltării propriului limbaj și a comunicării în limba română
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Analizează contextual, lexical și gramatical, termeni/unități lexico-gramaticale, în enunțuri scrise în limba latină, pentru a recepta adecvat elemente/structuri ale mesajului scris în limba latină
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Traduce în formă scrisă/orală, din limba latină în limba română, cuvinte, sintagme, enunțuri și texte scurte create în scop didactic sau adaptate din autori latini, pentru formarea abilităților filologice de echivalare a mesajului între diverse limbi
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Identifică locuri, personaje, fapte, procese și concepte definitorii pentru civilizația romană, în vederea înțelegerii adecvate a fundamentelor culturii europene
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Interpretează avizat elementele de cultură și civilizație greco-romană studiate, în vederea integrării în actualitate a ideilor și conceptelor majore ale Antichității clasice
+domenii:
+- id: D1
+  area: Limbi
+  title: Elemente practice de fonetică
+  items:
+  - Alfabetul latin
+  - 'Scrierea și pronunțarea în limba latină: reguli generale; despărțirea în silabe; diftongi recurenți; reguli de accentuare'
+- id: D2
+  area: Limbi
+  title: Morfosintaxă
+  items:
+  - Substantivul
+  - Adjectivul
+  - Pronumele
+  - Numeralul
+  - 'Verbul: esse; verbele regulate de conjugările I-IV'
+- id: D3
+  area: Limbi
+  title: Lexic
+  items:
+  - 'Prepoziții și conjuncții (sensurile principale):'
+  - Elemente lexicale variate (v. listele din Anexa 1)
+- id: D4
+  area: Limbi
+  title: Ab Urbe condita
+  items:
+  - Mituri fondatoare
+  - 'Roma – caput mundi: spațiu, timp, societate'
+concepte:
+- id: lcl.ix-d1-1
+  domain: D1
+  title: Alfabetul latin
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: lcl.ix-d1-2
+  domain: D1
+  title: 'Scrierea și pronunțarea în limba latină: reguli generale; despărțirea în silabe; diftongi recurenți; reguli de accentuare'
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - lcl.ix-d1-1
+- id: lcl.ix-d2-1
+  domain: D2
+  title: Substantivul
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.1
+- id: lcl.ix-d2-2
+  domain: D2
+  title: Adjectivul
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - lcl.ix-d2-1
+- id: lcl.ix-d2-3
+  domain: D2
+  title: Pronumele
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.3
+  prerequisites:
+  - lcl.ix-d2-2
+- id: lcl.ix-d2-4
+  domain: D2
+  title: Numeralul
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - lcl.ix-d2-3
+- id: lcl.ix-d2-5
+  domain: D2
+  title: 'Verbul: esse; verbele regulate de conjugările I-IV'
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.5
+  prerequisites:
+  - lcl.ix-d2-4
+- id: lcl.ix-d3-1
+  domain: D3
+  title: 'Prepoziții și conjuncții (sensurile principale):'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.1
+- id: lcl.ix-d3-2
+  domain: D3
+  title: Elemente lexicale variate (v. listele din Anexa 1)
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - lcl.ix-d3-1
+- id: lcl.ix-d4-1
+  domain: D4
+  title: Mituri fondatoare
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D4.1
+- id: lcl.ix-d4-2
+  domain: D4
+  title: 'Roma – caput mundi: spațiu, timp, societate'
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - lcl.ix-d4-1

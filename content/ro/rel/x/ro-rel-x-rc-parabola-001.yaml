@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-rc-parabola-001
+title: 'Cărțile sapiențiale și „mașal”: zicerea care învață'
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: sapientiale-istorice
+  description: Elevul încadrează cărțile sapiențiale printre cărțile istorice sau profetice ale Vechiului Testament.
+- id: intelepciune-informatie
+  description: Elevul crede că înțelepciunea înseamnă a ști cât mai multe date, nu a trăi după rânduiala lui Dumnezeu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care carte face parte din cărțile sapiențiale?
+  options:
+  - id: a
+    text: Facerea
+    feedback: Facerea este în Pentateuh, nu printre cărțile sapiențiale.
+    misconception: sapientiale-istorice
+  - id: b
+    text: Isaia
+    feedback: Isaia este o carte profetică.
+    misconception: sapientiale-istorice
+  - id: c
+    text: Proverbele
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Proverbele sunt o carte sapiențială.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce spune Proverbe 9:10?
+  options:
+  - id: a
+    text: Înțelepciunea înseamnă a ști cât mai multe date
+    feedback: Textul leagă înțelepciunea de relația cu Dumnezeu, nu de cantitatea de informații.
+    misconception: intelepciune-informatie
+  - id: b
+    text: Frica de Domnul este începutul înțelepciunii
+  - id: c
+    text: Înțelepciunea este rezervată regilor
+    feedback: Cartea o adresează tuturor celor care vor să învețe.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: înțelepciunea începe cu respectul față de Dumnezeu.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'În tradiția catolică, **cărțile sapiențiale** ale Vechiului Testament sunt: Iov, Psalmii, Proverbele, Ecleziastul, Cântarea Cântărilor, Înțelepciunea lui Solomon și Isus Sirah. Ele nu sunt cărți istorice sau profetice, ci reflectă despre viața trăită după rânduiala lui Dumnezeu. Multe dintre ele folosesc **mașal** (ebraică), adică zicere sau comparație cu învățătură. Traducerea greacă veche redă adesea mașal prin cuvântul care a dat „parabolă”, ceea ce leagă înțelepciunea Vechiului Testament de parabolele lui Isus.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Care carte se află în Biblia catolică, dar nu în cea protestantă?
+  options:
+  - id: a
+    text: Proverbele
+    feedback: Proverbele se află în Vechiul Testament al ambelor tradiții.
+  - id: b
+    text: Psalmii
+    feedback: Psalmii sunt în ambele canoane.
+  - id: c
+    text: Înțelepciunea lui Solomon
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Înțelepciunea lui Solomon este în canonul catolic.'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce este un mașal?
+  options:
+  - id: a
+    text: Un psalm cântat în Templu
+    feedback: Psalmii sunt o altă formă; mașal este o zicere sau comparație.
+  - id: b
+    text: O zicere sau comparație cu învățătură
+  - id: c
+    text: O jertfă adusă lui Dumnezeu
+    feedback: Mașal nu este un termen despre jertfe.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: mașal este o zicere cu învățătură, legată de felul în care vorbește Isus în parabole.'
+  review_card: true
+serves:
+- X.CS.1.1

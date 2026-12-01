@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-dpc-x-buget-personal-001
+title: 'Bugetul personal: venit, cheltuieli, economii'
+lang: ro
+programme: ro-dpc-tc-x
+grade: X
+concepts:
+- dpc.x-d3-4
+serves:
+- X.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: economie-reziduu
+  description: Elevul crede că bugetul este o listă de dorințe, nu un plan al veniturilor și cheltuielilor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Ce este un buget personal?
+  options:
+  - id: a
+    text: o listă de lucruri pe care ți le dorești
+    feedback: Bugetul trebuie legat de venituri.
+    misconception: economie-reziduu
+  - id: b
+    text: un cont bancar deschis la o bancă
+    feedback: Contul este doar un instrument.
+  - id: c
+    text: un plan al veniturilor și cheltuielilor
+  answer:
+    correct:
+    - c
+  on_correct: Planificare financiară.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Venitul lunar este **800 lei**, iar cheltuielile **650 lei**. Care este suma rămasă, în lei?
+  answer:
+    value: 150
+  verify:
+    sympy: 800-650
+  hints:
+  - Scade cheltuielile din venit.
+  on_correct: 800 − 650 = 150 lei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.1
+  prompt: Bugetul compară **veniturile** cu **cheltuielile**. Cheltuielile se împart în **necesare** și **opționale**; o parte din venit poate fi planificată ca **economii**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Care dintre acestea este o cheltuială opțională?
+  options:
+  - id: a
+    text: abonament de transport necesar pentru școală
+    feedback: Este o cheltuială necesară.
+  - id: b
+    text: chiria locuinței
+    feedback: Este necesară.
+  - id: c
+    text: abonament la un serviciu de streaming
+  answer:
+    correct:
+    - c
+  on_correct: Opțional înseamnă că se poate renunța fără efecte grave.
+  review_card: true

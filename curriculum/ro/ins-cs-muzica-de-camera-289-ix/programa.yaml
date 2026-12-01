@@ -1,0 +1,176 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-muzica-de-camera-289-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Muzică de cameră, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Muzică de cameră, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 289 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 289
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 4 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 289) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), as in the source; they were not compared line by line against the page. Weekly hours (1) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Muzică de cameră = 1 wherever it appears (sections I and II.1). Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+  hours_per_week:
+    IX: 1
+competente_generale:
+- id: CG.1
+  text: Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului
+- id: CG.2
+  text: Cultivarea sensibilității estetice și a expresivității artistice
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Utilizarea mijloacelor expresive și tehnicilor de interpretare specifice muzicii de cameră.
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Evidențierea elementelor morfologice sintactice și de forma ale stilurilor muzicale
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Manifestarea capacității de colaborare și comunicare muzicală în cadrul ansamblului
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Formarea deprinderilor de ascultare activă și adaptare la sonoritatea colectivă.
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente tehnice instrumentale specifice
+  items:
+  - identificare a elementelor tehnice și expresive de bază în lucrările camerale studiate
+  - respectare a valorilor ritmice, intonației și frazării în interpretarea în ansamblu
+  - aplicarea corectă a principiilor de frazare, articulație, dinamică și tempo
+  - respectarea indicațiilor de dinamică, tempo și expresie din partitură
+  - acordaj, tehnici de emisie a sunetului la instrument.
+- id: D2
+  area: Arte
+  title: Elemente de structură muzicală
+  items:
+  - valorificarea elementelor morfologice (celula, figura, motivul, frază, perioadă, temă)
+  - valorificare a contrastul dinamic și expresiv al temelor muzicale.
+- id: D3
+  area: Arte
+  title: Interpretare în ansamblu
+  items:
+  - ascultarea activă și sincronizarea cu partenerii
+  - recunoașterea caracteristicilor stilistice de bază ale repertoriului abordat
+- id: D4
+  area: Arte
+  title: Elemente de conduită
+  items:
+  - cooperarea în cadrul repetițiilor
+  - sincronizarea ritmică și intonațională cu partenerii
+  - atitudini cooperante și disciplinate în timpul repetițiilor
+concepte:
+- id: ins.muzica-de-camera-289-ix-d1-1
+  domain: D1
+  title: identificare a elementelor tehnice și expresive de bază în lucrările camerale studiate
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: ins.muzica-de-camera-289-ix-d1-2
+  domain: D1
+  title: respectare a valorilor ritmice, intonației și frazării în interpretarea în ansamblu
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.muzica-de-camera-289-ix-d1-1
+- id: ins.muzica-de-camera-289-ix-d1-3
+  domain: D1
+  title: aplicarea corectă a principiilor de frazare, articulație, dinamică și tempo
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.muzica-de-camera-289-ix-d1-2
+- id: ins.muzica-de-camera-289-ix-d1-4
+  domain: D1
+  title: respectarea indicațiilor de dinamică, tempo și expresie din partitură
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.muzica-de-camera-289-ix-d1-3
+- id: ins.muzica-de-camera-289-ix-d1-5
+  domain: D1
+  title: acordaj, tehnici de emisie a sunetului la instrument.
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - ins.muzica-de-camera-289-ix-d1-4
+- id: ins.muzica-de-camera-289-ix-d2-1
+  domain: D2
+  title: valorificarea elementelor morfologice (celula, figura, motivul, frază, perioadă, temă)
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.1
+- id: ins.muzica-de-camera-289-ix-d2-2
+  domain: D2
+  title: valorificare a contrastul dinamic și expresiv al temelor muzicale.
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.muzica-de-camera-289-ix-d2-1
+- id: ins.muzica-de-camera-289-ix-d3-1
+  domain: D3
+  title: ascultarea activă și sincronizarea cu partenerii
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D3.1
+- id: ins.muzica-de-camera-289-ix-d3-2
+  domain: D3
+  title: recunoașterea caracteristicilor stilistice de bază ale repertoriului abordat
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.muzica-de-camera-289-ix-d3-1
+- id: ins.muzica-de-camera-289-ix-d4-1
+  domain: D4
+  title: cooperarea în cadrul repetițiilor
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D4.1
+- id: ins.muzica-de-camera-289-ix-d4-2
+  domain: D4
+  title: sincronizarea ritmică și intonațională cu partenerii
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ins.muzica-de-camera-289-ix-d4-1
+- id: ins.muzica-de-camera-289-ix-d4-3
+  domain: D4
+  title: atitudini cooperante și disciplinate în timpul repetițiilor
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ins.muzica-de-camera-289-ix-d4-2

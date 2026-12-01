@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ppv-other-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- ppv.z17iv-d1-1
+id: ro-ppv-iv-timp-ecran-001
+title: Managementul timpului
+misconceptions:
+- id: timp
+  description: Elevul crede că timpul petrecut la ecran nu trebuie gestionat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Ce timp trebuie gestionat, după programa clasei a IV-a, alături de obiectivele de viață?
+  options:
+  - id: a
+    text: Doar timpul petrecut la școală, în clasă
+    feedback: Programa menționează explicit televizorul și calculatorul.
+    misconception: timp
+  - id: b
+    text: Timpul de somn și odihnă al părinților
+    feedback: Programa vorbește despre timpul copilului, la televizor sau calculator.
+  - id: c
+    text: Timpul petrecut la televizor sau la calculator
+  answer:
+    correct:
+    - c
+  on_correct: Programa cere gestionarea timpului petrecut la televizor sau la calculator.
+  serves:
+  - IV.CS.1.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Timp la ecran sau altă activitate? Așază exemplele.
+  items:
+  - id: i1
+    text: televizorul
+  - id: i2
+    text: calculatorul
+  - id: i3
+    text: jocul în aer liber
+  - id: i4
+    text: citirea unei cărți
+  categories:
+  - id: c1
+    text: Timp la ecran
+  - id: c2
+    text: Altă activitate
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Televizorul și calculatorul sunt ecrane; jocul în aer liber și cititul nu sunt.
+  serves:
+  - IV.CS.1.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'La clasa a IV-a învățăm **managementul timpului**: **obiective de viață** și **gestionarea timpului petrecut la televizor sau la calculator**, inclusiv în mediul virtual, unde pot apărea forme de abuz.'
+  serves:
+  - IV.CS.1.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Ce urmărește managementul timpului, după programă?
+  options:
+  - id: a
+    text: Stabilirea unor obiective de viață și gestionarea timpului petrecut la ecran
+  - id: b
+    text: Folosirea ecranului fără nicio limită, oricât de mult
+    feedback: Programa urmărește gestionarea timpului petrecut la ecran, nu lipsa oricărei limite.
+    misconception: timp
+  - id: c
+    text: Evitarea oricărei activități, inclusiv a celor utile
+    feedback: Programa urmărește gestionarea timpului, nu evitarea oricărei activități.
+  answer:
+    correct:
+    - a
+  on_correct: Managementul timpului ține de obiective și de gestionarea timpului la ecran.
+  serves:
+  - IV.CS.1.1
+serves:
+- IV.CS.1.1

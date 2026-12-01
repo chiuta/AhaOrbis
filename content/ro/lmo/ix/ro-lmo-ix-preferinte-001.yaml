@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-int2-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-preferinte-001
+title: I like it because… – preferințe cu motiv
+concepts:
+- lmo.int2-d2-4
+misconceptions:
+- id: fara-motiv
+  description: Elevul enumeră preferințe fără să ofere un motiv simplu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Care enunț conține un motiv?
+  options:
+  - id: a
+    text: I like football and tennis.
+    feedback: Aici sunt enumerate două sporturi, dar nu apare niciun motiv.
+    misconception: fara-motiv
+  - id: b
+    text: I like football because it is exciting.
+  - id: c
+    text: I like football very much.
+    feedback: Arată intensitatea preferinței, nu motivul.
+    misconception: fara-motiv
+  answer:
+    correct:
+    - b
+  on_correct: '*Because* introduce motivul.'
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Ordonează părțile enunțului.
+  items:
+  - id: e1
+    text: I like reading
+  - id: e2
+    text: because
+  - id: e3
+    text: it helps me relax.
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Preferința vine întâi, apoi *because* și motivul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: 'Pentru a-ți justifica o preferință: **I like / I prefer … because …**. După *because* urmează motivul (un enunț complet): *I prefer cycling because it is healthy.*'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: 'Completează: *I prefer tea to coffee ___ it helps me sleep.*'
+  options:
+  - id: a
+    text: but
+    feedback: '*But* opune două idei; aici propoziția a doua este un motiv.'
+    misconception: fara-motiv
+  - id: b
+    text: or
+    feedback: '*Or* oferă o alternativă, nu un motiv.'
+    misconception: fara-motiv
+  - id: c
+    text: because
+  answer:
+    correct:
+    - c
+  on_correct: '*Because* introduce motivul: ceaiul te ajută să dormi.'
+  review_card: true
+serves:
+- IX.CS.2.2

@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-electromecanica-masini-95-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-095-rezistoare-paralel-001
+title: Rezistoare în paralel
+concepts:
+- prf.095x-d1-1
+misconceptions:
+- id: paralel-suma
+  description: Elevul adună direct rezistențele în gruparea paralel.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce se păstrează constant la bornele rezistoarelor legate în paralel?
+  options:
+  - id: a
+    text: Curentul prin fiecare rezistor
+    feedback: Curentul se împarte între ramuri.
+  - id: b
+    text: Tensiunea
+  - id: c
+    text: Rezistența fiecărui rezistor, dar nu și tensiunea
+    feedback: Tensiunea este aceeași pe toate ramurile paralele.
+  answer:
+    correct:
+    - b
+  on_correct: În paralel, tensiunea este aceeași.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Două rezistoare de **6 Ω** și **3 Ω** sunt legate în paralel. Care este rezistența echivalentă, în **Ω**?
+  answer:
+    value: 2
+  verify:
+    sympy: 6*3/(6+3)
+  hints:
+  - Produsul rezistențelor, împărțit la suma lor.
+  on_correct: $R_e = 18/9 = 2$ Ω.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: În **paralel**, tensiunea este aceeași, iar curenții se **adună**; $1/R_e = 1/R_1 + 1/R_2$. Rezistența echivalentă este **mai mică** decât cea mai mică dintre rezistențe.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Cum este rezistența echivalentă a unei grupări paralel față de cea mai mică rezistență din grupare?
+  options:
+  - id: a
+    text: Mai mică
+  - id: b
+    text: Mai mare
+    feedback: Adăugarea unei ramuri paralele scade rezistența echivalentă.
+  - id: c
+    text: Egală cu suma rezistențelor
+    feedback: Suma este pentru gruparea serie.
+    misconception: paralel-suma
+  answer:
+    correct:
+    - a
+  on_correct: În paralel, $R_e$ este mai mică decât cea mai mică rezistență.
+  review_card: true
+serves:
+- X.CS.1.1

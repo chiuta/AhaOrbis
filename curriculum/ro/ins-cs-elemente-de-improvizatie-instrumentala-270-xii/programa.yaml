@@ -1,0 +1,216 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-elemente-de-improvizatie-instrumentala-270-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Elemente de improvizație instrumentală, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Elemente de improvizație instrumentală, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 270 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 270
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 4 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 270) and extracted by script. Domains are the left column of the content table and items all of its bullets (continuation lines joined; second-level markers kept as part of the item), re-extracted by script on 2026-12-01 from the same text layer after the earlier extraction was found to hold only fragments of the bullets; every item was matched against the annex text after normalising whitespace, case and diacritics, and ambiguous table layouts were checked on rendered pages. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (each concept serves the CS whose wording and learning-activity examples share the most vocabulary with it, and every CS is served). Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Formarea abilității de a crea, adapta și varia materiale muzicale (ritmice, melodice și armonice) în funcție de genul, factura și forma unei piese sau a unei teme
+- id: CG.2
+  text: Dezvoltarea autonomiei și creativității în procesul de interpretare și improvizație, prin colaborare în cadrul ansamblurilor și prin manifestarea propriei personalități muzicale
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Conștientizarea particularităților ritmice caracteristice genurilor jazz, pop și rock, prin distingerea pulsației binare și ternare și prin familiarizarea cu utilizarea sincopelor și contratimpilor
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Dezvoltarea capacității de exprimare personală în cadrul procesului improvizatoric
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Dezvoltarea capacității de colaborare și interacțiune muzicală în cadrul ansamblului menținerea coeziunii ritmice și expresive în dialogul cu ceilalți membri ai formației adaptarea dinamicii, intensității și caracterului propriei interpretări la ansamblul sonor colectiv
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Dezvoltarea autonomiei și responsabilității în actul interpretativ gestionarea conștientă a rolului propriu în cadrul formației (solist, acompaniator, baterist etc.) asumarea deciziilor muzicale în timp real, în acord cu structura piesei și stilistica piesei/genului urmărirea formei piesei, anunțarea și adaptarea la schimbările deliberate (extinderea numărului de chorus-uri de improvizație, reluarea spontană unui refren final, etc.) sau accidentale ale formei (prin greșeli ale unor membri ai grupului)
+domenii:
+- id: D1
+  area: Arte
+  title: Domeniul ritmic
+  items:
+  - modificările valorilor de notă ale pattern-urilor învățarate, prin procedee de diminuare, augmentare și decalare în raport cu jaloanele metrice
+  - formule ritmice originale pornind de la modele consacrate în genurile jazz, pop, rock
+  - adaptarea pattern-urilor ritmice învățate la diverse măsuri (2/4, 3/4, 4/4, 6/8) și pulsații (binară/ternară)
+  - ostinate ritmice și schimbări de accent în contexte de improvizație
+  - ritmuri specifice măsurilor compuse eterogene (de 5 și 7 timpi)
+- id: D2
+  area: Arte
+  title: Domeniul melodic
+  items:
+  - improvizația melodică pe game majore și minore, cu variantele lor (naturală, armonică, melodică)
+  - improvizația pe pentatonii majore și minore în contexte stilistice diferite (blues, swing, rock)
+  - improvizația pe variantele scării blues - cea derivată din pentatonia minoră, cea derivată din tonalitatea majoră cu trepte mobile (treptele 3, 7 coborânte, treapta a 4-a urcată, etc.)
+  - improvizația pe modurile cu transpoziție limitată - scările ton- semiton, semiton-ton, improvizația pe scara tonurilor, scara cromatică
+  - improvizația pe modurile diatonice, în special modurile dorian, mixolidian și lidian
+  - 'tehnici de variație melodică: secvențare, inversiune, permutare'
+  - analiza construcției și însușirea unor solo-uri de referință pentru dezvoltarea limbajului melodic personal
+  - construirea de motive și fraze muzicale proprii pe baza unei teme sau a unei armonii date
+  - improvizația în contexte modulatorii, cu menținerea coerenței melodice
+- id: D3
+  area: Arte
+  title: Domeniul armonic
+  items:
+  - acompaniamentul pe cadențe uzuale (I–IV–V, II–V–I) în tonalități diferite
+  - aplicarea substituțiilor armonice (triton, acorduri secundare dominante) în acompaniament și solo
+  - 'acordurile alterate (b9, #9, #11, b13) în contexte de improvizație'
+  - improvizația armonice în contexte cu inflexiuni modulațorii și modulații
+  - acompaniamente și solo-uri în armonia modală a modurilor diatonice
+concepte:
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d1-1
+  domain: D1
+  title: modificările valorilor de notă ale pattern-urilor învățarate, prin procedee de diminuare, augmentare și decalare în raport cu jaloanele metrice
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.1
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d1-2
+  domain: D1
+  title: formule ritmice originale pornind de la modele consacrate în genurile jazz, pop, rock
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.2
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d1-3
+  domain: D1
+  title: adaptarea pattern-urilor ritmice învățate la diverse măsuri (2/4, 3/4, 4/4, 6/8) și pulsații (binară/ternară)
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.3
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d1-4
+  domain: D1
+  title: ostinate ritmice și schimbări de accent în contexte de improvizație
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D1.4
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d1-5
+  domain: D1
+  title: ritmuri specifice măsurilor compuse eterogene (de 5 și 7 timpi)
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.5
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d2-1
+  domain: D2
+  title: 'improvizația melodică pe game majore și minore, cu variantele lor (naturală, armonică, melodică)'
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.1
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d2-2
+  domain: D2
+  title: improvizația pe pentatonii majore și minore în contexte stilistice diferite (blues, swing, rock)
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.3
+  covers:
+  - D2.2
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d2-3
+  domain: D2
+  title: improvizația pe variantele scării blues - cea derivată din pentatonia minoră, cea derivată din tonalitatea majoră cu trepte mobile (treptele 3, 7 coborânte, treapta a 4-a urcată, etc.)
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.3
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d2-4
+  domain: D2
+  title: improvizația pe modurile cu transpoziție limitată - scările ton- semiton, semiton-ton, improvizația pe scara tonurilor, scara cromatică
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.4
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d2-5
+  domain: D2
+  title: improvizația pe modurile diatonice, în special modurile dorian, mixolidian și lidian
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.5
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d2-6
+  domain: D2
+  title: 'tehnici de variație melodică: secvențare, inversiune, permutare'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  covers:
+  - D2.6
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d2-7
+  domain: D2
+  title: analiza construcției și însușirea unor solo-uri de referință pentru dezvoltarea limbajului melodic personal
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.7
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d2-8
+  domain: D2
+  title: construirea de motive și fraze muzicale proprii pe baza unei teme sau a unei armonii date
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.3
+  covers:
+  - D2.8
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d2-9
+  domain: D2
+  title: improvizația în contexte modulatorii, cu menținerea coerenței melodice
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.2
+  covers:
+  - D2.9
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d3-1
+  domain: D3
+  title: acompaniamentul pe cadențe uzuale (I–IV–V, II–V–I) în tonalități diferite
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.2
+  covers:
+  - D3.1
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d3-2
+  domain: D3
+  title: aplicarea substituțiilor armonice (triton, acorduri secundare dominante) în acompaniament și solo
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.2
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d3-3
+  domain: D3
+  title: 'acordurile alterate (b9, #9, #11, b13) în contexte de improvizație'
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.3
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d3-4
+  domain: D3
+  title: improvizația armonice în contexte cu inflexiuni modulațorii și modulații
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.4
+- id: ins.elemente-de-improvizatie-instrumentala-270-xii-d3-5
+  domain: D3
+  title: acompaniamente și solo-uri în armonia modală a modurilor diatonice
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.5

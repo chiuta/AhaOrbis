@@ -1,0 +1,247 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie reformat CP–II, OMEN 3418/2013 annex 2, copy from krek.ro). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ref-primar-ii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul reformat, clasa a II-a
+  grades:
+  - II
+  hours_per_week:
+    II: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul reformat, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013 (copie publicată de Biserica Reformată din România, krek.ro)
+    url: https://www.krek.ro/documents/cikkek/1246/01_elokeszito_1_2.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme published on a church site (krek.ro, Biserica Reformată din România). The title page says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013' and 'Aprobată prin ordin al ministrului Nr. 3418/19.03.2013', hence status official; the copy was NOT compared with the Monitorul Oficial / the ministry file. Read for clasa a II-a: the three general competences, the seven specific competences of this class (own column of the three-column table, spelling normalised to comma-below diacritics) and the topic titles of the content table, transcribed by hand from the four domains (headings and main bullets; sub-points abridged where the table runs over several lines). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: II.CS.1.1
+  cg: CG.1
+  text: Explicarea unor aspecte specifice propriei credințe religioase
+- id: II.CS.1.2
+  cg: CG.1
+  text: Evidențierea caracteristicilor comportamentale ale unor modele de credință
+- id: II.CS.1.3
+  cg: CG.1
+  text: Aplicarea în mod autonom a unor reguli de comportament moral-creștin în diferite contexte de viață reale sau imaginare
+- id: II.CS.2.1
+  cg: CG.2
+  text: Asumarea în mod explicit a unor responsabilități în cadrul grupurilor din care face parte
+- id: II.CS.2.2
+  cg: CG.2
+  text: Descrierea unor elemente de diversitate în cadrul diferitelor grupuri
+- id: II.CS.3.1
+  cg: CG.3
+  text: Explicarea importanței unor evenimente religioase din viața comunității și a societății
+- id: II.CS.3.2
+  cg: CG.3
+  text: Explicarea rolului diferitelor sărbători și evenimente cu conținuturi și semnificații religioase, cu incidență asupra vieții familiei și comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Sunt copilul lui Dumnezeu
+  items:
+  - Tatălui nostru Ceresc ni se adresează și ne cheamă la El din iubire
+  - 'Dumnezeu se adresează tuturor: unui copil, unor simpli pescari, unui vameș păcătos'
+  - 'Dumnezeu vorbește și astăzi cu noi: El ni se adresează în Sfânta Scriptură; ne vorbește prin alți oameni'
+- id: D2
+  area: om-societate
+  title: Mereu cu Dumnezeu
+  items:
+  - Iubirea Tatălui Ceresc cu care ni se adresează ne schimbă
+  - 'Schimbă trupul și sufletul: vindecarea din Vitezda'
+  - 'Schimbă caracterul: Iacov; Iosif'
+- id: D3
+  area: om-societate
+  title: În grija lui Dumnezeu
+  items:
+  - Iubirea Tatălui Ceresc ne determină
+  - să devenim ascultători
+  - să ne pocăim
+  - să ne corectăm greșelile noastre
+  - să facem fapte bune
+- id: D4
+  area: om-societate
+  title: Să sărbătorim împreună!
+  items:
+  - Crăciunul – Cuvântul Tatălui Ceresc în evenimentele legate de nașterea lui Iisus
+  - Dumnezeu vorbește cu cea umilă prin îngerul Său (Maria)
+  - Dumnezeu vorbește și călăuzește cu semn oameni simpli (păstori)
+  - Dumnezeu vorbește prin Duhul Sfânt cu cei care așteaptă apariția Lui (Simeon și Ana)
+  - Paștele
+  - Iisus în patimi se adresează celor care nu se comportă corect în templu, celor derutați și disperați, omului pocăit
+  - Iisus cel înviat vorbește cu cei care îl caută pe El (Maria Magdalena) și cu cei fără speranță (discipolii din Emau)
+concepte:
+- id: rel.z2refii-d1-1
+  domain: D1
+  title: Tatălui nostru Ceresc ni se adresează și ne cheamă la El din iubire
+  serves:
+  - II.CS.1.1
+  - II.CS.3.1
+  covers:
+  - D1.1
+- id: rel.z2refii-d1-2
+  domain: D1
+  title: 'Dumnezeu se adresează tuturor: unui copil, unor simpli pescari, unui vameș păcătos'
+  serves:
+  - II.CS.1.2
+  - II.CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z2refii-d1-1
+- id: rel.z2refii-d1-3
+  domain: D1
+  title: 'Dumnezeu vorbește și astăzi cu noi: El ni se adresează în Sfânta Scriptură; ne vorbește prin alți oameni'
+  serves:
+  - II.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z2refii-d1-2
+- id: rel.z2refii-d2-1
+  domain: D2
+  title: Iubirea Tatălui Ceresc cu care ni se adresează ne schimbă
+  serves:
+  - II.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z2refii-d2-2
+  domain: D2
+  title: 'Schimbă trupul și sufletul: vindecarea din Vitezda'
+  serves:
+  - II.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z2refii-d2-1
+- id: rel.z2refii-d2-3
+  domain: D2
+  title: 'Schimbă caracterul: Iacov; Iosif'
+  serves:
+  - II.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z2refii-d2-2
+- id: rel.z2refii-d3-1
+  domain: D3
+  title: Iubirea Tatălui Ceresc ne determină
+  serves:
+  - II.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z2refii-d3-2
+  domain: D3
+  title: să devenim ascultători
+  serves:
+  - II.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z2refii-d3-1
+- id: rel.z2refii-d3-3
+  domain: D3
+  title: să ne pocăim
+  serves:
+  - II.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z2refii-d3-2
+- id: rel.z2refii-d3-4
+  domain: D3
+  title: să ne corectăm greșelile noastre
+  serves:
+  - II.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z2refii-d3-3
+- id: rel.z2refii-d3-5
+  domain: D3
+  title: să facem fapte bune
+  serves:
+  - II.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z2refii-d3-4
+- id: rel.z2refii-d4-1
+  domain: D4
+  title: Crăciunul – Cuvântul Tatălui Ceresc în evenimentele legate de nașterea lui Iisus
+  serves:
+  - II.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z2refii-d4-2
+  domain: D4
+  title: Dumnezeu vorbește cu cea umilă prin îngerul Său (Maria)
+  serves:
+  - II.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z2refii-d4-1
+- id: rel.z2refii-d4-3
+  domain: D4
+  title: Dumnezeu vorbește și călăuzește cu semn oameni simpli (păstori)
+  serves:
+  - II.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z2refii-d4-2
+- id: rel.z2refii-d4-4
+  domain: D4
+  title: Dumnezeu vorbește prin Duhul Sfânt cu cei care așteaptă apariția Lui (Simeon și Ana)
+  serves:
+  - II.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z2refii-d4-3
+- id: rel.z2refii-d4-5
+  domain: D4
+  title: Paștele
+  serves:
+  - II.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z2refii-d4-4
+- id: rel.z2refii-d4-6
+  domain: D4
+  title: Iisus în patimi se adresează celor care nu se comportă corect în templu, celor derutați și disperați, omului pocăit
+  serves:
+  - II.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.z2refii-d4-5
+- id: rel.z2refii-d4-7
+  domain: D4
+  title: Iisus cel înviat vorbește cu cei care îl caută pe El (Maria Magdalena) și cu cei fără speranță (discipolii din Emau)
+  serves:
+  - II.CS.3.1
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.z2refii-d4-6

@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-pen-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-pen-parabola-001
+title: 'Fariseul și vameșul: iertarea păcatelor ca dar'
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: mantuire-prin-fapte
+  description: Elevul crede că iertarea și mântuirea se câștigă prin fapte, post și zeciuială, nu prin credința în jertfa lui Hristos.
+- id: pacat-fara-consecinte
+  description: Elevul crede că păcatul nu are consecințe dacă omul se consideră credincios.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Cine se roagă în Templu în parabola din Luca 18:9-14?
+  options:
+  - id: a
+    text: Un preot și un levit
+    feedback: Preotul și levitul apar în parabola Samariteanului milostiv, nu aici.
+  - id: b
+    text: Doi farisei
+    feedback: Textul vorbește despre un fariseu și un vameș.
+  - id: c
+    text: Un fariseu și un vameș
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: parabola pune alături un fariseu și un vameș.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce spune vameșul în rugăciunea sa (18:13)?
+  options:
+  - id: a
+    text: „Dumnezeule, fii milostiv mie, păcătosului!”
+  - id: b
+    text: „Îți mulțumesc că nu sunt ca ceilalți oameni”
+    feedback: Acestea sunt cuvintele fariseului, nu ale vameșului.
+    misconception: mantuire-prin-fapte
+  - id: c
+    text: „Dă-mi mai multă avere și putere”
+    feedback: Textul nu conține o astfel de cerere.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: vameșul cere milă, recunoscându-și păcatul.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: Isus spune parabola **fariseului și vameșului** (**Luca 18:9-14**) „unora care se încredeau în ei înșiși că sunt drepți”. Fariseul își enumeră faptele (postul, zeciuiala), iar vameșul își recunoaște păcatul și cere milă. Isus spune că vameșul s-a coborât acasă „socotit neprihănit” (18:14). În tradiția penticostală, ca și în alte tradiții evanghelice, **păcatul** are consecințe, iar **iertarea și mântuirea** se primesc prin credința în jertfa lui Hristos, nu prin meritele proprii.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce arată parabola despre iertarea păcatelor?
+  options:
+  - id: a
+    text: Se câștigă prin post și zeciuială, ca în rugăciunea fariseului
+    feedback: Fariseul le enumeră, dar nu el este cel socotit neprihănit.
+    misconception: mantuire-prin-fapte
+  - id: b
+    text: Nu este necesară celui care se consideră credincios
+    feedback: 'Parabola arată contrariul: cel care se încrede în sine nu primește ce primește vameșul.'
+    misconception: pacat-fara-consecinte
+  - id: c
+    text: Se primește cu smerenie, cerând milă lui Dumnezeu
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: iertarea este un dar primit cu credință și smerenie.'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Cum încheie Isus parabola (18:14)?
+  options:
+  - id: a
+    text: Cine se înalță pe sine va fi mereu respectat
+    feedback: 'Isus spune contrariul: cine se înalță va fi smerit.'
+  - id: b
+    text: Cine se înalță va fi smerit, iar cine se smerește, înălțat
+  - id: c
+    text: Doar vameșii sunt primiți de Dumnezeu
+    feedback: Textul nu exclude pe nimeni; vorbește despre atitudinea inimii.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: smerenia, nu laudele de sine, este atitudinea potrivită.'
+  review_card: true
+serves:
+- X.CS.1.1

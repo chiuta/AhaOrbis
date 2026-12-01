@@ -1,0 +1,272 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (annex 75, rocnee.eu, 21.05.2026; no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-bio-cs-sn-x
+  country: RO
+  lang: ro
+  discipline: bio
+  variant: cs
+  title: Biologie, clasa a X-a, completări CS – filiera teoretică, profilul real, științe ale naturii
+  grades:
+  - X
+  hours_per_week:
+    X: 2
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 75: Programa școlară pentru disciplina Biologie, clasa a X-a, trunchi comun (TC) și curriculum de specialitate (CS), științe ale naturii (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_075_Biologie_X_TC_CS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as text (pdftotext of the PDF downloaded from rocnee.eu, 21.05.2026 consultation set): presentation note, general competences, all specific competences (statement only, verbatim except extraction spacing repaired), and the content table. The programme is a consultation draft with no order number, so status stays draft-consultation and the text may change before approval. Content items are a condensation by the project of the 'Conținuturi' table (first-level topics; sub-bullets, the practical-work lists and the learning-activity examples are not itemised). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Hours: 2 per week of CS on top of 1 in the TC (stated in the presentation note). Items are those of the CS column ('în completarea celor din trunchiul comun'). The lesson is AI-drafted and needs review by a biology/history/social-studies teacher. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Investighează sisteme și procese biologice, pentru a forma abilități de cercetare și a evidenția știința ca proces de cunoaștere
+- id: CG.2
+  text: Interpretează date, informații și concepte științifice despre lumea vie pentru a elabora explicații bazate pe dovezi și a valoriza știința ca produs al cunoașterii
+- id: CG.3
+  text: Integrează potențialul inovativ și creativ al cunoașterii științifice pentru a propune soluții la probleme reale din lumea vie și din viața cotidiană
+- id: CG.4
+  text: Corelează date, informații și concepte științifice despre lumea vie pentru a exersa comunicarea în știință și în situații reale
+- id: CG.5
+  text: Valorifică potențialul transformativ al educației în științele biologice prin comportamente responsabile pentru protecția mediului și menținerea unui stil de viață sănătos
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Parcurge etape de bază ale demersului investigativ pentru a pune în evidență relația structură–funcție în lumea vie, fluxul de materie și energie din unele sisteme biologice, principii ale eredității, funcții ale sistemelor de organe la om
+- id: X.CS.1.2
+  cg: CG.1
+  text: Aplică metoda științifică pentru a analiza, pe baza unui protocol de lucru, relația structură–funcție în lumea vie, fluxul de materie și energie din unele sisteme biologice, transmiterea unor caractere ereditare, funcții ale sistemelor de organe la om
+- id: X.CS.2.1
+  cg: CG.2
+  text: Structurează date și informații din surse variate pentru a explica relația structură–funcție în lumea vie, fluxul de materie și energie din unele sisteme biologice, principii ale eredității, integrarea funcțiilor sistemelor de organe la om
+- id: X.CS.2.2
+  cg: CG.2
+  text: Analizează date, informații și concepte științifice din surse variate pentru a formula explicații bazate pe dovezi științifice privind relația structură–funcție în lumea vie, fluxul de materie și energie din unele sisteme biologice, principii ale eredității, integrarea funcțiilor sistemelor de organe la om
+- id: X.CS.3.1
+  cg: CG.3
+  text: Formulează măsuri concrete de acțiune pentru reducerea impactului antropic asupra proceselor desfășurate în ecosisteme și pentru menținerea homeostaziei organismului uman
+- id: X.CS.3.2
+  cg: CG.3
+  text: Propune modalități de utilizare responsabilă a rezultatelor aplicative ale cunoașterii lumii vii pentru menținerea echilibrului dinamic al ecosistemelor și a sustenabilității acestora, precum și a stării de sănătate a organismului uman
+- id: X.CS.4.1
+  cg: CG.4
+  text: Prezintă materialele realizate, utilizând informații și concepte științifice despre fluxul de materie și energie din unele sisteme biologice, principii ale eredității, integrarea funcțiilor sistemelor de organe la om pentru a exersa comunicarea științifică
+- id: X.CS.4.2
+  cg: CG.4
+  text: Elaborează mesaje argumentate pentru a combate dezinformarea pseudoștiințifică și pentru a promova utilizarea responsabilă a aplicațiilor practice privind fluxul de materie și energie din unele sisteme biologice, principii ale eredității și integrarea funcțiilor sistemelor de organe la om
+- id: X.CS.5.1
+  cg: CG.5
+  text: Manifestă comportamente responsabile față de mediu pentru menținerea echilibrului ecologic și valorizarea durabilă a ecosistemelor
+- id: X.CS.5.2
+  cg: CG.5
+  text: Exersează comportamente responsabile pentru menținerea sănătății proprii și colective, în vederea dezvoltării unui stil de viață sustenabil
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Fluxul de energie și materie la nivel individual (completări CS)
+  items:
+  - ATP, molecula de stocare a energiei chimice
+  - Stomatele și cloroplastele; pigmenții fotosintetici
+  - Etapele fotosintezei; influența factorilor de mediu; chemosinteza
+  - Absorbția și transportul apei, sărurilor minerale și substanțelor organice
+  - Respirația celulară anaerobă și aerobă; rolul mitocondriilor
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Fluxul de energie și materie la nivel de ecosisteme (completări CS)
+  items:
+  - Piramida trofică și pierderea energiei de-a lungul lanțului trofic
+  - Fotosinteza și respirația în ciclurile biogeochimice; efect de seră, schimbări climatice
+  - Fixarea azotului de către bacterii (inclusiv nodozitățile plantelor)
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Transmiterea ereditară a caracterelor (completări CS)
+  items:
+  - 'Meioza: etape și recombinare genetică intra-și intercromosomială'
+  - Semidominanța, genele letale, supradominanța
+  - Ereditatea extranucleară
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Integrarea funcțiilor sistemelor de organe la om (completări CS)
+  items:
+  - Formarea gameților, fecundația, dezvoltarea intrauterină, placenta, nașterea
+  - Sângele, inima și vasele de sânge; activitatea cardiacă; circulația limfatică
+  - Ventilația pulmonară, transportul gazelor, volume și capacități respiratorii
+  - 'Digestia: secreții, enzime, absorbție intestinală'
+  - Sistemul excretor și compoziția urinei
+  - 'Imunitatea: tipuri de leucocite, mecanisme celulare, răspuns inflamator'
+  - Reflexe, sinapse, receptori; contracția musculară; oboseala musculară
+  - 'Adolescența: atitudini și decizii care influențează sănătatea'
+concepte:
+- id: bio.x-cs-sn-d1-1
+  domain: D1
+  title: ATP, molecula de stocare a energiei chimice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: bio.x-cs-sn-d1-2
+  domain: D1
+  title: Stomatele și cloroplastele; pigmenții fotosintetici
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - bio.x-cs-sn-d1-1
+- id: bio.x-cs-sn-d1-3
+  domain: D1
+  title: Etapele fotosintezei; influența factorilor de mediu; chemosinteza
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - bio.x-cs-sn-d1-2
+- id: bio.x-cs-sn-d1-4
+  domain: D1
+  title: Absorbția și transportul apei, sărurilor minerale și substanțelor organice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - bio.x-cs-sn-d1-3
+- id: bio.x-cs-sn-d1-5
+  domain: D1
+  title: Respirația celulară anaerobă și aerobă; rolul mitocondriilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - bio.x-cs-sn-d1-4
+- id: bio.x-cs-sn-d2-1
+  domain: D2
+  title: Piramida trofică și pierderea energiei de-a lungul lanțului trofic
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.1
+- id: bio.x-cs-sn-d2-2
+  domain: D2
+  title: Fotosinteza și respirația în ciclurile biogeochimice; efect de seră, schimbări climatice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - bio.x-cs-sn-d2-1
+- id: bio.x-cs-sn-d2-3
+  domain: D2
+  title: Fixarea azotului de către bacterii (inclusiv nodozitățile plantelor)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - bio.x-cs-sn-d2-2
+- id: bio.x-cs-sn-d3-1
+  domain: D3
+  title: 'Meioza: etape și recombinare genetică intra-și intercromosomială'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.1
+- id: bio.x-cs-sn-d3-2
+  domain: D3
+  title: Semidominanța, genele letale, supradominanța
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - bio.x-cs-sn-d3-1
+- id: bio.x-cs-sn-d3-3
+  domain: D3
+  title: Ereditatea extranucleară
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - bio.x-cs-sn-d3-2
+- id: bio.x-cs-sn-d4-1
+  domain: D4
+  title: Formarea gameților, fecundația, dezvoltarea intrauterină, placenta, nașterea
+  serves:
+  - X.CS.5.2
+  covers:
+  - D4.1
+- id: bio.x-cs-sn-d4-2
+  domain: D4
+  title: Sângele, inima și vasele de sânge; activitatea cardiacă; circulația limfatică
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.2
+  prerequisites:
+  - bio.x-cs-sn-d4-1
+- id: bio.x-cs-sn-d4-3
+  domain: D4
+  title: Ventilația pulmonară, transportul gazelor, volume și capacități respiratorii
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.3
+  prerequisites:
+  - bio.x-cs-sn-d4-2
+- id: bio.x-cs-sn-d4-4
+  domain: D4
+  title: 'Digestia: secreții, enzime, absorbție intestinală'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.4
+  prerequisites:
+  - bio.x-cs-sn-d4-3
+- id: bio.x-cs-sn-d4-5
+  domain: D4
+  title: Sistemul excretor și compoziția urinei
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  - X.CS.4.1
+  - X.CS.4.2
+  - X.CS.5.1
+  covers:
+  - D4.5
+  prerequisites:
+  - bio.x-cs-sn-d4-4
+- id: bio.x-cs-sn-d4-6
+  domain: D4
+  title: 'Imunitatea: tipuri de leucocite, mecanisme celulare, răspuns inflamator'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.6
+  prerequisites:
+  - bio.x-cs-sn-d4-5
+- id: bio.x-cs-sn-d4-7
+  domain: D4
+  title: Reflexe, sinapse, receptori; contracția musculară; oboseala musculară
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.7
+  prerequisites:
+  - bio.x-cs-sn-d4-6
+- id: bio.x-cs-sn-d4-8
+  domain: D4
+  title: 'Adolescența: atitudini și decizii care influențează sănătatea'
+  serves:
+  - X.CS.3.2
+  covers:
+  - D4.8
+  prerequisites:
+  - bio.x-cs-sn-d4-7

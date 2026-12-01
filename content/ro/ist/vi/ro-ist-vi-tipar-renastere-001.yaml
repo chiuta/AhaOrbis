@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-vi-tipar-renastere-001
+title: Tiparul și răspândirea ideilor
+lang: ro
+programme: ro-ist-gimnaziu-vi
+grade: VI
+concepts:
+- ist.d2-1
+serves:
+- VI.CS.2.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: tipar-inventie
+  description: Elevul plasează tiparul în epoci greșite și îl confundă cu invenții mult mai târzii (de exemplu, telegraful).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.2.1
+  difficulty: 1
+  prompt: Ce invenție a facilitat răspândirea cărților în Europa secolului al XV-lea?
+  options:
+  - id: a
+    text: telegraful, pentru transmiterea mesajelor
+    feedback: Telegraful a apărut mult mai târziu.
+    misconception: tipar-inventie
+  - id: b
+    text: motorul cu abur, folosit în fabrici
+    feedback: Nu are legătură directă cu cărțile.
+  - id: c
+    text: tiparul cu litere mobile
+  answer:
+    correct:
+    - c
+  on_correct: Gutenberg, în jurul anului 1450.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.2.1
+  difficulty: 1
+  prompt: Ce efect a avut tiparul?
+  options:
+  - id: a
+    text: cărțile au devenit mai ieftine și mai numeroase
+  - id: b
+    text: a redus numărul cărților și le-a scumpit
+    feedback: Numărul cărților a crescut, iar prețul lor a scăzut.
+  - id: c
+    text: a împiedicat circulația ideilor în Europa
+    feedback: Tiparul a favorizat circulația ideilor.
+  answer:
+    correct:
+    - a
+  on_correct: Cunoașterea s-a extins.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.2.1
+  prompt: Tiparul cu **litere mobile** (Johannes Gutenberg, în jurul anului 1450) a făcut posibilă producerea rapidă a cărților și a susținut **Renașterea** și **Reforma**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.2.1
+  difficulty: 1
+  prompt: Cine este asociat cu tiparul cu litere mobile în Europa?
+  options:
+  - id: a
+    text: Leonardo da Vinci
+    feedback: A fost artist și inventator.
+  - id: b
+    text: Cristofor Columb
+    feedback: A fost navigator.
+  - id: c
+    text: Johannes Gutenberg
+  answer:
+    correct:
+    - c
+  on_correct: Johannes Gutenberg a introdus tiparul cu litere mobile în Europa, în jurul anului 1450.
+  review_card: true

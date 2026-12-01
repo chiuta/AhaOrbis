@@ -1,0 +1,227 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ref-xi
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul reformat și cultul evanghelic (limba română), clasele IX–XII, TC – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Reformat și Evanghelic-Lutheran, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 16
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 6 CS of class XI were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 16); weekly hours (TC 1 h) from the presentation note. The 16 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Exemplificarea unor elemente de natură religioasă, la nivelul produselor culturale – literatură, artă, pictură, cinematografie
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Evidențierea unor elemente cu caracter interdisciplinar, care contribuie la construcția și afirmarea identității religioase
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Demonstrarea modului în care religiile transformă viziunea despre lume, om și comuniune
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Recomandarea unor modele și repere demne de urmat în luarea deciziilor
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Simularea unor contexte de relaționare care promovează modele creștine de coeziune socială
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Propunerea soluțiilor noi pentru provocările lumii contemporane, care au un impact asupra vieții religioase individuale și comunitare
+domenii:
+- id: D1
+  area: Religie
+  title: Viața în mâinile lui Cristos
+  items:
+  - 'Bazele eticii creștine: Responsabilitatea și libertatea individului în lumea contemporană'
+  - 'Stâlpul eticii Vechiului Testament: A doua tablă de piatră a Decalogului'
+  - 'Respectarea vieții: Probleme legate de avort, sinucidere și eutanasie'
+  - Implicațiile morale ale descoperirilor științifice
+- id: D2
+  area: Religie
+  title: Cu Cristos în provocările tinereții
+  items:
+  - '„...de șapte ori cade și se ridică...”: Gestionarea eșecului în lumina Scripturii'
+  - 'Privire spre viitor: Dilemele relației de cuplu, alegerii carierei și vârstei adulte'
+  - '„Al Domnului este pământul…”: Ocrotirea creației și responsabilitatea etică a omului față de lumea creată'
+- id: D3
+  area: Religie
+  title: Cu suflet tânăr pe calea credinței lui Cristos
+  items:
+  - 'Etica clicurilor: Provocările morale ale lumii virtuale'
+  - Cine sunt ? – Pe căile identității, credinței și valorilor morale
+  - 'Glasul lui Hristos: Conștiința, ca busolă interioară în deciziile de zi cu zi'
+  - 'Învățătura lui Cristos gravată în inimă: Marea poruncă și etica revoluționară "Iubește-ți dușmanul!"'
+- id: D4
+  area: Religie
+  title: Călăuza lui Cristos și semnele drumului vieții
+  items:
+  - 'Sinceritate și ipocrizie: Autenticitatea omului în vorbe și fapte'
+  - 'Mânie și iertare: Dileme morale în relațiile umane'
+  - '„Voi sunteți sarea pământului...”: Exemplu, slujire și implicare comunitară în societate'
+- id: D5
+  area: Religie
+  title: Sărbătorind comuniunea lui Cristos
+  items:
+  - 'Etica timpului liber: Stil de viață responsabil și petrecere a timpului liber plăcută lui Cristos'
+  - 'Odihna întru Cristos: Respectarea corectă a zilei de odihnă'
+concepte:
+- id: rel.xi-d1-1
+  domain: D1
+  title: 'Bazele eticii creștine: Responsabilitatea și libertatea individului în lumea contemporană'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: rel.xi-d1-2
+  domain: D1
+  title: 'Stâlpul eticii Vechiului Testament: A doua tablă de piatră a Decalogului'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.xi-d1-1
+- id: rel.xi-d1-3
+  domain: D1
+  title: 'Respectarea vieții: Probleme legate de avort, sinucidere și eutanasie'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.xi-d1-2
+- id: rel.xi-d1-4
+  domain: D1
+  title: Implicațiile morale ale descoperirilor științifice
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.xi-d1-3
+- id: rel.xi-d2-1
+  domain: D2
+  title: '„...de șapte ori cade și se ridică...”: Gestionarea eșecului în lumina Scripturii'
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D2.1
+- id: rel.xi-d2-2
+  domain: D2
+  title: 'Privire spre viitor: Dilemele relației de cuplu, alegerii carierei și vârstei adulte'
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xi-d2-1
+- id: rel.xi-d2-3
+  domain: D2
+  title: '„Al Domnului este pământul…”: Ocrotirea creației și responsabilitatea etică a omului față de lumea creată'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.xi-d2-2
+- id: rel.xi-d3-1
+  domain: D3
+  title: 'Etica clicurilor: Provocările morale ale lumii virtuale'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.1
+- id: rel.xi-d3-2
+  domain: D3
+  title: Cine sunt ? – Pe căile identității, credinței și valorilor morale
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xi-d3-1
+- id: rel.xi-d3-3
+  domain: D3
+  title: 'Glasul lui Hristos: Conștiința, ca busolă interioară în deciziile de zi cu zi'
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.xi-d3-2
+- id: rel.xi-d3-4
+  domain: D3
+  title: 'Învățătura lui Cristos gravată în inimă: Marea poruncă și etica revoluționară "Iubește-ți dușmanul!"'
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.xi-d3-3
+- id: rel.xi-d4-1
+  domain: D4
+  title: 'Sinceritate și ipocrizie: Autenticitatea omului în vorbe și fapte'
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D4.1
+- id: rel.xi-d4-2
+  domain: D4
+  title: 'Mânie și iertare: Dileme morale în relațiile umane'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xi-d4-1
+- id: rel.xi-d4-3
+  domain: D4
+  title: '„Voi sunteți sarea pământului...”: Exemplu, slujire și implicare comunitară în societate'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.xi-d4-2
+- id: rel.xi-d5-1
+  domain: D5
+  title: 'Etica timpului liber: Stil de viață responsabil și petrecere a timpului liber plăcută lui Cristos'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D5.1
+- id: rel.xi-d5-2
+  domain: D5
+  title: 'Odihna întru Cristos: Respectarea corectă a zilei de odihnă'
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.xi-d5-1

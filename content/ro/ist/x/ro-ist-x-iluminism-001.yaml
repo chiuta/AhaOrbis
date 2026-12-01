@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-x-iluminism-001
+title: 'Iluminismul: idei care au schimbat guvernarea'
+concepts:
+- ist.x-tc-d1-1
+misconceptions:
+- id: drept-divin
+  description: Elevul atribuie Iluminismului ideea dreptului divin al monarhului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care dintre idei este caracteristică Iluminismului?
+  options:
+  - id: a
+    text: Dreptul divin al monarhului de a guverna fără limite
+    feedback: Aceasta este justificarea absolutismului, pe care iluminiștii o criticau.
+    misconception: drept-divin
+  - id: b
+    text: Respingerea oricărei educații
+    feedback: Iluminiștii susțineau educația și rațiunea.
+  - id: c
+    text: Drepturi naturale și contract social
+  answer:
+    correct:
+    - c
+  on_correct: Iluminismul pune accent pe rațiune, drepturi naturale și contractul social.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.4.1
+  difficulty: 2
+  prompt: Potrivește gânditorul cu ideea.
+  left:
+  - id: l1
+    text: Montesquieu
+  - id: l2
+    text: Rousseau
+  - id: l3
+    text: Voltaire
+  - id: l4
+    text: Diderot
+  right:
+  - id: r1
+    text: separarea puterilor în stat
+  - id: r2
+    text: contractul social
+  - id: r3
+    text: toleranță și critica intoleranței
+  - id: r4
+    text: coordonarea Enciclopediei
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare gânditor este asociat cu o idee-cheie a epocii.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: Iluminismul (secolul al XVIII-lea) a promovat **rațiunea**, **gândirea critică**, **drepturile naturale** și ideea că guvernarea se întemeiază pe un **contract social**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.4.1
+  difficulty: 2
+  prompt: Ce înseamnă separarea puterilor în stat?
+  options:
+  - id: a
+    text: Puterile legislativă, executivă și judecătorească sunt exercitate de instituții distincte
+  - id: b
+    text: Toată puterea aparține unui singur monarh, care decide singur legile
+    feedback: Aceasta este absolutismul, nu separarea puterilor.
+    misconception: drept-divin
+  - id: c
+    text: Statul nu mai are nicio putere asupra cetățenilor, fiind desființat
+    feedback: Separarea nu elimină puterea statului, ci o împarte.
+  answer:
+    correct:
+    - a
+  on_correct: Separarea puterilor limitează concentrarea puterii.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.4.1

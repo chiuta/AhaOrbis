@@ -1,0 +1,115 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-servicii-educationale-integrate-056-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-servicii-integrate-056-001
+title: Servicii integrate
+concepts:
+- ped.v3a056xi-d1-1
+- ped.v3a056xi-d1-2
+- ped.v3a056xi-d4-1
+misconceptions:
+- id: conf-servicii-integrate
+  description: Elevul confundă serviciile integrate cu servicii separate, fără colaborare, sau crede că le asigură un singur actor (doar școala ori doar familia).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce înseamnă servicii educaționale integrate?
+  options:
+  - id: a
+    text: Servicii care funcționează separat, fără nicio colaborare între ele
+    feedback: 'Serviciile integrate sunt coordonate între ele; serviciile fără colaborare sunt separate.'
+    misconception: conf-servicii-integrate
+  - id: b
+    text: Servicii (educaționale, sociale, medicale) coordonate pentru nevoile copilului
+  - id: c
+    text: Servicii oferite doar online, fără contact direct cu familia
+    feedback: 'Forma online sau față în față nu definește integrarea; contează coordonarea serviciilor.'
+    misconception: conf-servicii-integrate
+  answer:
+    correct:
+    - b
+  on_correct: 'Serviciile integrate sunt educaționale, sociale și medicale, coordonate în funcție de nevoile copilului.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Grup vulnerabil
+  - id: l2
+    text: Rețea comunitară
+  - id: l3
+    text: Indicator de calitate
+  - id: l4
+    text: Etică profesională
+  right:
+  - id: r1
+    text: grup cu risc mai mare de excluziune educațională
+  - id: r2
+    text: parteneriat între instituții locale
+  - id: r3
+    text: măsură folosită pentru a monitoriza un serviciu
+  - id: r4
+    text: reguli de conduită ale specialistului
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: '**Serviciile integrate** reunesc școala, familia și serviciile sociale și medicale, pentru a răspunde nevoilor copilului. Calitatea se monitorizează cu **indicatori**, iar specialiștii respectă regulile de **etică profesională**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cine trebuie să colaboreze într-un serviciu integrat?
+  options:
+  - id: a
+    text: Școala, familia și serviciile sociale și medicale
+  - id: b
+    text: Doar școala, prin cadrele didactice
+    feedback: 'Școala nu poate răspunde singură nevoilor copilului; colaborează cu familia și cu alte servicii.'
+    misconception: conf-servicii-integrate
+  - id: c
+    text: Doar familia, prin părinții copilului
+    feedback: 'Familia este un partener important, dar nu singurul; colaborează și școala, și serviciile sociale și medicale.'
+    misconception: conf-servicii-integrate
+  answer:
+    correct:
+    - a
+  on_correct: 'Într-un serviciu integrat colaborează școala, familia și serviciile sociale și medicale.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

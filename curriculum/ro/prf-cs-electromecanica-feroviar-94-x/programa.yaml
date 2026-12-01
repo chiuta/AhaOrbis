@@ -1,0 +1,323 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-electromecanica-feroviar-94-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Electromecanică, feroviar, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 94: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Electromecanică, feroviar (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_094_Electromecanic%C4%83%20feroviar_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Re-verified on 2026-12-01 against the text of annex no. 94 (consultation of 21 May 2026; no order number, status stays draft-consultation) and its 'Conținuturile învățării' tables. This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards, not by general and specific competences: the CG are the URÎ units (URÎ 3 and 4 are taught in module I, URÎ 6p and 7p in module IV, so each of those two CG carries both titles), the CS are the project's mapping of the 4 modules (title and yearly hours as in the plan; module IV now has its own CG.4 and X.CS.4.1, it was wrongly attached to URÎ 6 as X.CS.2.2). The SPP outcome codes (knowledge, skills, attitudes) are not reproduced; weekly total 10 h, practical-training stages and CDEOȘ not modelled. 4 domains, 35 items = the numbered content topics of the module tables in source order (module I 5, module II 5, module III 9, module IV 16 = 5 of URÎ 6p + 11 of URÎ 7p), each with its sub-items joined; page-break fragments (the magnetic-field sub-item 1.3, 3.1/4.1 of module II) are back in their topics, and the lists of minimum material resources (e-learning and AR platforms, tool kits, bins, cables) that an earlier extraction had taken for content are removed. 24 concepts, each serving the CS of its module (the project's own layer). Not compared with the approved edition (when published). The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 3: Realizarea circuitelor electrice; URÎ 4: Măsurarea mărimilor neelectrice și electrice'
+- id: CG.2
+  text: 'URÎ 6: Utilizarea echipamentelor electrice și de automatizare în instalații electromecanice'
+- id: CG.3
+  text: 'URÎ 7: Utilizarea și reglarea sistemelor electro-hidropneumatice în instalații'
+- id: CG.4
+  text: 'URÎ 6p: Utilizarea infrastructurii feroviare; URÎ 7p: Utilizarea materialului rulant'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Circuite și măsurări electrice (78 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Mașini, aparate și elemente de automatizare (52 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Sisteme electro-hidropneumatice (52 ore pe an)'
+- id: X.CS.4.1
+  cg: CG.4
+  text: 'Modulul IV: Infrastructura feroviară și materialul rulant (78 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Circuite și măsurări electrice'
+  items:
+  - '1. Mărimi electrice din instalațiile electromecanice (definiții, relații de calcul, unități de măsură, simboluri): 1.1. Regimul electrostatic. Mărimile câmpului electrostatic: forțe electrostatice, intensitatea câmpului electrostatic, inducția electrică, fluxul electric, tensiunea electrică, potențialul electrostatic, capacitatea electrică; 1.2. Regimul electrocinetic: intensitatea curentului de conducție, efectele curentului electric, rezistența electrică, legea lui Ohm, legea lui Joule, legea conservării sarcinii electrice; 1.3. Mărimile câmpului magnetic: forțe magnetice, intensitatea câmpului magnetic, tensiunea magnetică, fluxul magnetic, inductivitatea, inducția electromagnetică, energia magnetică'
+  - '2. Circuite simple de curent continuu: 2.1. Elemente de circuit: 2.1.1. Rezistoare: clasificarea rezistorilor, parametrii rezistorilor, simbolizarea rezistorilor, codul de culori, montarea în serie și în paralel, metode de calcul a rezistenței totale; 2.1.2. Bobine: simbolizarea bobinelor, codul de culori, tipuri de bobine, montarea în serie și în paralel, metode de calcul a inductanței totale; 2.1.3. Condensatoare: rol și caracteristici, tipuri de condensatori, simbolizarea condensatoarelor, codul de culori, factori care influențează funcționarea condensatorului, montarea în serie și în paralel, metode de calcul a capacității totale; 2.1.4. Surse de tensiune; 2.1.5. Conductoare de legătură, întrerupătoare; 2.1.6. Rețeaua electrică - laturi, noduri, ochiuri; 2.2. Circuite electrice dipolare: reguli de asociere a sensurilor tensiunii și curentului, divizoare de tensiune și curent, asocierea surselor de tensiune și curent; 2.3. Documente de lucru (cataloage, fișe tehnologice, fișe de constatare, caiete de sarcini); 2.4. Norme de protecția mediului, norme de calitate, norme de sănătatea și securitatea muncii privind realizarea circuitelor electrice de joasă tensiune, colectarea deșeurilor electrice, principii ale economiei circulare'
+  - '3. Analiza circuitelor electrice: 3.1. Metode de rezolvare a circuitelor electrice de curent continuu cu ajutorul teoremelor lui Kirchhoff'
+  - '4. Aparate electrice (analogice și digitale) pentru măsurarea mărimilor electrice: 4.1. Clasificarea aparatelor pentru măsurarea mărimilor electrice; criterii de clasificare; 4.2. Aparate pentru măsurarea intensității curentului electric (ampermetre și multimetre analogice și digitale); 4.3. Aparate pentru măsurarea tensiunii electrice (voltmetre și multimetre analogice și digitale); 4.4. Aparate pentru măsurarea rezistenței electrice (ohmmetre, montaje volt-ampermetrice și multimetre analogice și digitale); 4.5. Aparate pentru măsurarea puterii electrice (wattmetre și montaje volt-ampermetrice); 4.6. Aparate pentru măsurarea energiei electrice (contoare electrice); 4.7. Norme de sănătate și securitate în muncă, norme de protecția mediului, norme de calitate, norme de sănătatea și securitatea muncii privind realizarea circuitelor electrice de joasă tensiune, colectarea deșeurilor electrice, principii ale economiei circulare'
+  - '5. Analiza metodelor de măsurare a mărimilor electrice în instalațiile electromecanice: 5.1. Măsurarea intensității curentului; 5.2. Măsurarea tensiunilor; 5.3. Măsurarea rezistențelor; 5.3.1. Metoda ampermetrului și voltmetrului; 5.3.2. Metoda cu ohmmetru; 5.3.3. Metoda cu puntea Wheatstone; 5.4. Măsurarea puterii electrice în curent continuu; 5.5. Măsurarea energiei electrice în circuitele de curent continuu; 5.6. Norme de sănătate și securitate în muncă și de protecția mediului specifice; norme de protecția mediului, norme de calitate, norme de sănătatea și securitatea muncii privind realizarea circuitelor electrice de joasă tensiune, colectarea deșeurilor electrice, principii ale economiei circulare'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Mașini, aparate și elemente de automatizare'
+  items:
+  - '1.1. Subansambluri/Componente ale aparatelor electrice (clasificare, materiale din care se execută, caracteristici constructive, domenii de utilizare, reprezentări schematice): conductori electrici, elemente de legătură conductori, aparate (cose, papuci, cuple), contacte electrice, elemente arcuitoare, izolatoare și piese izolante, mecanisme de acționare, camere de stingere, miezuri magnetice, electromagneți; 1.2. Metode de montare a componentelor în subansambluri ale aparatelor electrice: asamblări demontabile, asamblări nedemontabile; 1.3. Documentație tehnică pentru asamblarea aparatelor electrice: cataloage de specialitate, manuale de utilizare a aparatelor electrice, scheme funcționale, alte surse de documentare și informare privind componentele aparatelor electrice; 1.4. Norme de securitate și sănătate în muncă și de protecția mediului privind gestionarea deșeurilor electrice'
+  - '2.1. Aparate electrice (simboluri, părți componente, domenii de utilizare, rol funcțional, mărimi caracteristice): a. Aparate electrice de comutație: întrerupătoare, comutatoare, separatoare, prize și fișe; b. Aparate electrice de comandă: butoane de comandă, chei de comandă, relee, contactoare, întreruptoare automate, declanșatoare, controlere, inversoare de sens de rotație; c. Aparate electrice de reglare: relee magnetoelectrice; electrodinamice; de inducție; magnetice; electrotermice, rezistențe de pornire și de reglaj a vitezei motoarelor electrice, reostate, comutatoare stea-triunghi; d. Aparate electrice de protecție: relee termice, electromagnetice; relee electronice, siguranțe fuzibile, siguranțe automate; e. Aparate electrice auxiliare: lămpi și casete de semnalizare, limitatoare de cursă, microîntreruptoare, sonerii; 2.2. Criterii de selecție a aparatelor electrice: tehnice (caracteristici constructive, curent nominal), economice (investiții, costuri pentru întreținere și reparații etc.), criterii privind încadrarea în mediul ambient (masă, gabarit, aspect estetic, poluare etc.); 2.3. Tehnologia de montare a aparatelor electrice în circuite electrice; 2.3.1. Structura procesului de montare: schema circuitului electric, nomenclatorul aparatelor circuitului electric, documentele tehnologice necesare proiectării procesului de montare, succesiunea etapelor procesului de montare, montarea și demontarea componentelor, fascicularea cablajelor electrice, alegerea traseului cablajului, fixarea cablajului, controlul montajului; 2.3.2. Documentație tehnică specifică montării aparatelor electrice: cataloage, manuale de utilizare, scheme electrice; 2.4. Norme specifice de sănătatea și securitatea în muncă și de PSI la montarea aparatelor electrice în circuit; 2.5. Noțiuni de legislație pentru protecția mediului înconjurător privind gestionarea deșeurilor electrice'
+  - '3.1. Mașini electrice utilizate în instalații electromecanice (semne convenționale, părți componente, domeniul de utilizare, rol funcțional, mărimi caracteristice): A) Transformatorul electric (transformatorul monofazat, transformatorul trifazat, convertorul electric); B) Mașini de curent continuu (generatoare de curent continuu, motoare de curent continuu); C) Mașini de curent alternativ (mașini electrice asincrone, mașini electrice sincrone); 3.2. Lucrări de verificare a componentelor mașinilor electrice: verificarea vizuală a elementelor mașinilor electrice (carcasă, rulmenți, arbore, ventilator, colector, perii, cutie de borne); verificarea continuității circuitului electric; verificarea legăturii de împământare, legătura la masă; verificarea stării siguranțelor (patron, fuzibile, legături); verificarea stării releelor de protecție (reglaj, borne, legături ale dispozitivelor automate); verificarea stării conductoarelor (izolația conexiunilor); curățarea fără demontare a inelelor colectorului și înfășurărilor; verificarea fixării prin buloane, șuruburi și strângerea piulițelor de la fundație, capace, scuturi, de la mecanismele portperiilor și de la instalațiile de legare la pământ; verificarea portperiilor și periilor (reglarea presiunii periilor, înlocuirea coardelor uzate, șlefuirea lor, reglarea distanței dintre portperie și colector sau inel colector); verificarea lagărelor (lipsa zgomotului și a supraîncălzirii lor); 3.3. Documentație tehnică specifică funcționării și întreținerii mașinilor electrice: cataloage, manual de utilizare, scheme electrice; 3.4. Norme de sănătatea și securitatea în muncă și PSI specifice funcționării și întreținerii mașinilor electrice; 3.5. Noțiuni de legislație pentru protecția mediului înconjurător privind gestionarea deșeurilor electrice'
+  - '4.1. Elemente de automatizare din instalațiile electromecanice (simboluri standardizate, părți componente, mărimi caracteristice, rol funcțional, domenii de utilizare): a. Traductoare (parametrice - rezistive, capacitive, inductive; generatoare; de mărimi neelectrice - temperatură, deplasare, viteză, debit, presiune; de mărimi electrice - curent, frecvență, putere, fază); b. Elemente de comparație; c. Regulatoare automate (electrice, hidraulice, pneumatice, mixte); d. Elemente de execuție (electrice, hidraulice, pneumatice); 4.2. Documentație tehnică specifică elementelor de automatizare: cataloage, reviste de specialitate, articole, studii, scheme de automatizare, manuale tehnice, Internet pentru selectarea și utilizarea elementelor de automatizare în diverse aplicații; 4.3. Instalații de automatizare a proceselor tehnologice (tipuri de instalații de automatizare în funcție de parametrul reglat - debit, presiune, nivel de lichid, temperatură; rol funcțional al elementelor în cadrul instalațiilor de automatizare); 4.4. Norme de sănătatea și securitatea în muncă și PSI specifice funcționării elementelor de automatizare; 4.5. Noțiuni de legislație pentru protecția mediului înconjurător privind gestionarea deșeurilor electrice'
+  - '5.1. Scheme electrice de forță (conțin aparate electrice, mașini electrice și elemente de automatizare), pornirea și inversarea sensului de rotație a motorului asincron (selectarea elementelor componente, descrierea montării acestora, desenarea schemei); comanda și protecția unui motor asincron cu pornire stea-triunghi (selectarea elementelor componente, descrierea montării acestora, desenarea schemei); 5.2. Documentație tehnică specifică schemelor electrice de forță: cataloage aparate electrice, mașini electrice, elemente de automatizare; reviste de specialitate, articole; studii; manual de utilizare; programe informatice pentru desenarea și simularea funcționării circuitelor electrice de forță; 5.3. NSSM și PSI specifice funcționării schemelor electrice de forță; 5.4. Noțiuni de legislație pentru protecția mediului înconjurător privind funcționarea schemelor electrice de forță'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Sisteme electro-hidropneumatice'
+  items:
+  - '1. Fluide utilizate în industrie (definiție, proprietăți): lichide (uleiuri, lichid de frână, lichid hidraulic, apă, antigel); gaze (aer, freon, oxigen, acetilenă, CO2); puritatea fluidelor; parametrii fluidelor (debit, presiune, volum, temperatură, vâscozitate); etichetare și marcare fluide'
+  - '2. Părți componente ale instalațiilor pentru circulația fluidelor (definire, rol funcțional): generatoare de energie hidropneumatică (pompe, compresoare); elemente pentru reținerea fluidelor (rezervoare, recipiente, cilindri sub presiune); elemente pentru conducerea fluidelor – conductoare și tuburi (dilatarea conductelor, conducte rigide, flexibile); elemente de comandă și reglare a circulației fluidelor: vane, robineți, diafragme, ventile, distribuitoare, supape, valve, electrorobineți, servovalve; elemente de acționare: închidere, deschidere, comandă, reglarea debitului de curgere; filtre (simple, cu indicatoare de colmatare); transmițătoare de semnal (de presiune, de debit); elemente de execuție (cilindri de acționare, motoare hidraulice, motoare pneumatice); compactarea echipamentelor hidropneumatice; circuite logice hidropneumatice'
+  - '3. Elemente de automatizare a instalațiilor: citirea schemelor; senzori (rol funcțional, clasificare, parametri, mod de utilizare); reglarea circulației fluidelor; scheme de reglare'
+  - 4. Modalități de recuperare a fluidelor uzate
+  - '5. Documentație tehnică: cataloage de specialitate, manual de utilizare a elementelor de circuit, cărți tehnice, programe informatice pentru reprezentarea elementelor de circuit hidraulic și pneumatic'
+  - 6. Norme de sănătate și securitate a muncii, împotriva incendiilor, de protecție a mediului la transportul fluidelor
+  - '7. Tehnici de măsurare a proceselor de comandă și control (semnale, valori de măsurat): presiunea, debitul și temperatura în sistemele cu fluid - procedee de măsurare și de reglare; norme de sănătate și securitate în muncă și de protecția mediului specifice privind procesele de măsurare, norme de calitate, norme de sănătatea și securitatea muncii privind realizarea circuitelor electro-hidropneumatice, colectarea deșeurilor, principii ale economiei circulare'
+  - '8. Conexiunile sistemelor electro-hidropneumatice (conectare, reglare, verificare, erori): sisteme hidropneumatice automatizate – generalități; circuite electrice și de fluid; interconexiunea dintre instalația hidraulică și instalația electrică de comandă și control; sisteme de reglare automată a debitului, a presiunii; sisteme de comandă a fazelor de lucru; sisteme de semnalizare avarie'
+  - '9. Sisteme de acționare electro-hidropneumatice conform documentației tehnice: scheme de acționare electro-hidropneumatică, ciclograme; programe informatice pentru desenarea schemelor de acționare'
+- id: D4
+  area: Tehnologii
+  title: 'Modulul IV: Infrastructura feroviară și materialul rulant'
+  items:
+  - 'Gabarite la calea ferată: definiția gabaritului; gabaritul internațional; gabaritul de încărcare; gabaritul pentru locomotive; gabaritul de liberă trecere; gabaritul pentru construcții'
+  - 'Elementele infrastructurii feroviare: aparate mecanice de cale; treceri la nivel cu liniile de cale ferată prevăzute cu bariere mecanice; traversări ale liniilor de cale ferată; operații de manipulare a barierei mecanice, a macazurilor, a saboților de mână'
+  - 'Indicatoare, instalații feroviare de semnalizare, semnale vizuale și acustice, rechizite de semnalizare, viteze corespunzătoare: indicatoare și instalații feroviare de semnalizare (principii de funcționare, tipuri de semnalizare, rol funcțional, evenimente de cale ferată, vitezele corespunzătoare indicațiilor date de semnale; semnificația culorilor de bază folosite în semnalizare): indicatoare de cale și indicatoare de semnalizare specifice liniei de contact, semnale de circulație și de manevră, semnale de intrare și ramificație, semnale prevestitoare, semnale repetitoare, semnale de ieșire, semnale de manevră, semnale luminoase de trecere ale blocului de linie automat, etc.; semnale pentru circulație și manevră date de agenți cu instrumente portative; semnale pentru proba frânei; semnale aplicate la locomotive, vagoane și trenuri; semnale acustice; rechizite de semnalizare; norme de sănătatea și securitatea muncii, de apărare împotriva incendiilor și de protecția mediului, specifice activității feroviare de semnalizare'
+  - Regulamentul de Exploatare Tehnică Feroviară; Regulamentul de Transport; Planul Tehnic de Exploatare a stației (prevederi generale privind organizarea activității tehnice curente în stațiile de cale ferată); norme de sănătatea și securitatea muncii, de apărare împotriva incendiilor și de protecția mediului, specifice activității feroviare de exploatare tehnică
+  - 'Regulamentul de Transport; Regulamentul Internațional pentru transportul mărfurilor periculoase; Prescripții Internaționale pentru transportul de mărfuri: prevederi generale; condiții regulamentare de acceptare la transport; criterii de încadrare a mărfurilor în categoria celor excluse de la transport și speciale; proceduri de înștiințare privind împiedicarea la transport; proceduri de înștiințare a dispoziției ulterioare a expeditorului și/sau destinatarului'
+  - 'Tipuri de vehicule de material rulant (caracteristici tehnice și constructive ale diferitelor tipuri de vehicule de material rulant): tipuri de locomotive (locomotive electrice, locomotive diesel electrice, locomotive diesel hidraulice, automotoare); tipuri de vagoane (vagoane de călători, vagoane de marfă, vagoane speciale)'
+  - 'Marcajul unificat și inscripțiile pe vehiculele de material rulant: identificarea regimului de schimb; identificarea întreprinderii feroviare proprietare sau înmatriculatoare; identificarea caracteristicilor de exploatare și numărul de serie (marcajul în litere, marcajul în cifre); cifra de autocontrol'
+  - 'Elementele componente ale ansamblurilor principale ale vehiculelor de material rulant (definiție, rol funcțional, elemente componente): aparatul de rulare (osie montată, cutii de osie); boghiul; șasiul; suspensia; aparatul de ciocnire, tracțiune și legare; cutia vehiculelor'
+  - 'Parametrii specifici frânării (definiție, relații de calcul, unitatea de măsură): masa frânată; tonajul frânat real; tonajul necesar de frânat al unui tren; procentul de masă frânată; drumul de frânare; capacitatea de încărcare a vagoanelor'
+  - 'Elemente mecanice și pneumatice ale instalației de frână pneumatică a vehiculelor de material rulant (definiție, rol funcțional, elemente componente, principiu de funcționare): instalația de transport a aerului comprimat și de producere a frânării; instalația de producere și înmagazinare a aerului comprimat; robinetul de comandă; distribuitorul de aer'
+  - 'Documentația tehnologică aferentă probării și manipulării frânei pneumatice: instrucțiuni de serviciu, manuale de utilizare, normele de sănătate și securitate a muncii, etc. (pentru: cazurile în care se execută probele; condiții de executare a probelor; moduri de executare a probelor; verificări realizate; folosirea frânei la manevră și în cazul conducerii simplificate, etc.); completarea documentelor aferente: nota de frână'
+  - 'Elementele verificate la interiorul și exteriorul vagoanelor din compunerea trenului și documentele de constatare: elemente verificate la vagoanele din compunerea trenului (elemente fixe - pereți, podea, mobilier; elemente mobile - ferestre, uși, trape; utilități - instalații sanitare, întrerupătoare, prize, lămpi, extinctoare, etc.); moduri de asigurare a vagoanelor pe liniile stațiilor; documente de constatare (nota de predare – primire, notificarea vagoanelor defecte)'
+  - 'Instalațiile de încărcare-descărcare a vagoanelor de marfă și de asigurare a părților mobile (tipuri constructive, principiu de funcționare, elemente componente, rol): instalațiile de încărcare-descărcare a vagoanelor de marfă; instalațiile de asigurare a părților mobile ale vagoanelor'
+  - 'Revizia comercială a trenului de marfă: regula respectării gabaritului de încărcare; moduri de așezare, fixare și asigurare a mărfii; documente de constatare – notificarea neconcordanțelor'
+  - 'Documente de expediție: scrisoarea de trăsură (scrisoarea de trăsură pentru vagon, scrisoarea de trăsură pentru grupuri de vagoane, scrisoarea de trăsură CIM în traficul internațional de mărfuri, completarea scrisorii de trăsură în regim electronic); ruta de transport – modalități de alegere folosind indicatorul de rute; costurile transportului de mărfuri – modalități de determinare folosind tarifele locale, de import-export și tranzit; metode/reguli de predare-primire a vagoanelor între calea ferată și clienți; durata transportului – metode de determinare; condiții regulamentare de acceptare la transport de către client; categorii de mărfuri supuse transportului; criterii de încadrare a mărfurilor; proceduri de înștiințare privind transportul mărfurilor'
+  - 'Normele de sănătate și securitatea muncii, de apărare împotriva incendiilor și de protecția mediului, specifice activității feroviare: norme generale; norme specifice'
+concepte:
+- id: prf.094x-d1-1
+  domain: D1
+  title: Mărimi electrice din instalațiile electromecanice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.094x-d1-5
+  domain: D1
+  title: 'Circuite simple de curent continuu: elemente de circuit, rezistoare în serie și în paralel'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.094x-d1-1
+- id: prf.094x-d1-3
+  domain: D1
+  title: 'Analiza circuitelor electrice: teoremele lui Kirchhoff'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.094x-d1-5
+- id: prf.094x-d1-2
+  domain: D1
+  title: Aparate electrice pentru măsurarea mărimilor electrice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.094x-d1-5
+- id: prf.094x-d1-6
+  domain: D1
+  title: Metode de măsurare a mărimilor electrice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.094x-d1-2
+- id: prf.094x-d2-1
+  domain: D2
+  title: Subansambluri și componente ale aparatelor electrice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.094x-d2-2
+  domain: D2
+  title: 'Aparate electrice: tipuri, selecție și montare în circuit'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.094x-d2-1
+- id: prf.094x-d2-3
+  domain: D2
+  title: 'Mașini electrice: transformatoare, mașini de curent continuu și alternativ, verificări'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.094x-d2-1
+- id: prf.094x-d2-4
+  domain: D2
+  title: Elemente de automatizare din instalațiile electromecanice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.094x-d2-1
+- id: prf.094x-d2-5
+  domain: D2
+  title: 'Scheme electrice de forță: pornirea și comanda motorului asincron'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.094x-d2-2
+  - prf.094x-d2-3
+  - prf.094x-d2-4
+- id: prf.094x-d3-1
+  domain: D3
+  title: Fluide utilizate în industrie
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.094x-d3-2
+  domain: D3
+  title: Părți componente ale instalațiilor pentru circulația fluidelor
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.094x-d3-1
+- id: prf.094x-d3-3
+  domain: D3
+  title: Automatizarea instalațiilor, recuperarea fluidelor, documentație și norme
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  - D3.4
+  - D3.5
+  - D3.6
+  prerequisites:
+  - prf.094x-d3-2
+- id: prf.094x-d3-4
+  domain: D3
+  title: Tehnici de măsurare în sistemele cu fluid
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.094x-d3-3
+- id: prf.094x-d3-5
+  domain: D3
+  title: Conexiunile sistemelor electro-hidropneumatice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.094x-d3-4
+- id: prf.094x-d3-6
+  domain: D3
+  title: 'Sisteme de acționare electro-hidropneumatice: scheme și ciclograme'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.094x-d3-5
+- id: prf.094x-d4-1
+  domain: D4
+  title: Gabarite la calea ferată
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.1
+- id: prf.094x-d4-2
+  domain: D4
+  title: Elementele infrastructurii feroviare
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - prf.094x-d4-1
+- id: prf.094x-d4-3
+  domain: D4
+  title: 'Semnalizarea feroviară: indicatoare, semnale, rechizite'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - prf.094x-d4-2
+- id: prf.094x-d4-4
+  domain: D4
+  title: Reglementări de exploatare tehnică și de transport feroviar
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.4
+  - D4.5
+  prerequisites:
+  - prf.094x-d4-3
+- id: prf.094x-d4-5
+  domain: D4
+  title: 'Material rulant: tipuri de vehicule și marcaje'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.6
+  - D4.7
+  prerequisites:
+  - prf.094x-d4-2
+- id: prf.094x-d4-6
+  domain: D4
+  title: Ansambluri ale vehiculelor, parametri de frânare și frâna pneumatică
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.8
+  - D4.9
+  - D4.10
+  - D4.11
+  prerequisites:
+  - prf.094x-d4-5
+- id: prf.094x-d4-7
+  domain: D4
+  title: Verificarea vagoanelor și a trenurilor de marfă, încărcare-descărcare și documente de expediție
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.12
+  - D4.13
+  - D4.14
+  - D4.15
+  prerequisites:
+  - prf.094x-d4-6
+  - prf.094x-d4-4
+- id: prf.094x-d4-8
+  domain: D4
+  title: Norme de sănătate și securitate a muncii în activitatea feroviară
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.16
+  prerequisites:
+  - prf.094x-d4-3

@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-cs-stsoc-175-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-x-rmm-175-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- rmm.tc-cs-stsoc-175-d1-1
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru se potrivește în orice mesaj, fie cel de zi cu zi, fie un ton oficial folosit la întâmplare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Vrei să inviți un sociolog la un interviu pentru un proiect despre migrația din localitatea ta. Cum începi mesajul?
+  options:
+  - id: a
+    text: Salut! Hai la un interviu, ce zici, vii sau nu vii, mâine?
+    feedback: Prea familiar pentru un specialist pe care nu îl cunoști.
+    misconception: registru-unic
+  - id: b
+    text: Stimată doamnă / Stimate domn, sunt elev(ă) în clasa a X-a și fac un proiect.
+  - id: c
+    text: Bună, am nevoie de tine pentru o temă la școală.
+    feedback: Ton colocvial și cerere vagă, fără prezentare.
+    misconception: registru-unic
+  answer:
+    correct:
+    - b
+  on_correct: Mesajul formal se deschide cu adresare și prezentare, apoi spune scopul.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Pune în ordine părțile unui e-mail formal de invitație la interviu.
+  items:
+  - id: e3
+    text: Scopul și solicitarea (interviul)
+  - id: e5
+    text: Semnătura
+  - id: e1
+    text: Formula de adresare
+  - id: e4
+    text: Mulțumirea și formula de încheiere
+  - id: e2
+    text: Prezentarea expeditorului
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: 'E-mailul formal urmează o structură fixă: adresare, prezentare, solicitare, mulțumire, semnătură.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Mesajele din viața socială și profesională cer **registru formal**: adresare, prezentare, scop clar, „dumneavoastră”, mulțumire și semnătură, plus un **subiect** (titlu) care spune despre ce este vorba. Între prieteni, registrul colocvial este potrivit; ambele sunt corecte, dar fiecare în situația lui.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Care este un subiect potrivit pentru e-mailul tău?
+  options:
+  - id: a
+    text: Urgent!!! Răspundeți imediat
+    feedback: Nu spune despre ce este vorba și sună presant.
+    misconception: registru-unic
+  - id: b
+    text: Salut, sunt eu, elevul
+    feedback: Este prea scurt și informal pentru un mesaj oficial.
+    misconception: registru-unic
+  - id: c
+    text: 'Solicitare de interviu: proiect școlar'
+  answer:
+    correct:
+    - c
+  on_correct: Subiectul clar îi spune destinatarului imediat scopul mesajului.
+  review_card: true
+serves:
+- X.CS.1.1

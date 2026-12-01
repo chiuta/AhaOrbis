@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-viii-relief-romania-varf-001
+title: Altitudinile Carpaților românești
+lang: ro
+programme: ro-geo-gimnaziu-viii
+grade: VIII
+concepts:
+- geo.viii-d2-2
+serves:
+- VIII.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: varf-moldoveanu
+  description: Elevul consideră Omu cel mai înalt vârf.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.2
+  difficulty: 1
+  prompt: 'Cel mai înalt vârf din România este:'
+  options:
+  - id: a
+    text: Moldoveanu
+  - id: b
+    text: Omu
+    feedback: Omu are altitudine mai mică.
+    misconception: varf-moldoveanu
+  - id: c
+    text: Ceahlău
+    feedback: Ceahlăul este mai jos.
+  answer:
+    correct:
+    - a
+  on_correct: Moldoveanu (aprox. 2544 m), din Munții Făgăraș, este cel mai înalt vârf din România.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.1.2
+  difficulty: 1
+  prompt: În ce grupă montană se află vârful Moldoveanu?
+  options:
+  - id: a
+    text: Munții Făgăraș
+  - id: b
+    text: Munții Rodnei
+    feedback: Moldoveanu nu se află în Rodnei, ci în Munții Făgăraș.
+  - id: c
+    text: Munții Apuseni
+    feedback: Moldoveanu nu se află în Apuseni, ci în Munții Făgăraș.
+  answer:
+    correct:
+    - a
+  on_correct: Moldoveanu se află în Munții Făgăraș, parte a Carpaților Meridionali.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.1.2
+  prompt: Vârful **Moldoveanu** (aproximativ 2544 m) se află în **Munții Făgăraș**, Carpații Meridionali.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.1.2
+  difficulty: 2
+  prompt: 'Carpații Meridionali se mai numesc și:'
+  options:
+  - id: a
+    text: Alpii Dinarici
+    feedback: Nu este denumirea.
+  - id: b
+    text: Munții Pirineilor
+    feedback: Pirineii sunt între Franța și Spania, nu în Carpați.
+  - id: c
+    text: Alpii Transilvaniei
+  answer:
+    correct:
+    - c
+  on_correct: Carpații Meridionali se mai numesc Alpii Transilvaniei.
+  review_card: true

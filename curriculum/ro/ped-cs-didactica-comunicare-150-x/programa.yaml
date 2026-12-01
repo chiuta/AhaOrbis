@@ -1,0 +1,289 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted; a teacher / native speaker of the language must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-didactica-comunicare-150-x
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Didactica activităților de comunicare și educarea limbajului – limba ucraineană maternă (CS, profil pedagogic, educație timpurie), clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 150A: Programa școlară Didactica activităților de comunicare și educarea limbajului – limba ucraineană maternă (CS, profil pedagogic, educație timpurie), clasa a X-a (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_150A_Didactica_activitatilor_de_Comunicare_si_educarea_limbajului_CS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the copy of the project published on rocnee.eu on 21 May 2026 (Anexa nr. 150A); it is a consultation draft with no order number, so the status stays draft-consultation and it was not compared with any approved text. The file has an A (Romanian translation) and a B (original-language) version; built from A, B not read. Taken over: the general competences, all specific competences (12 CS; spelling normalised to comma-below diacritics, extraction spacing repaired) and the content domains as the project's condensation (domain names and item titles restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); some sub-items of the 'Conținuturi' table appear as separate items; the specialisation (CS) column and the deepening activities were not extracted). Not extracted: the activity examples, the methodological suggestions and the references. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The class is stated by the file name and the class headers. The lesson is AI-drafted, written in Romanian, and needs review by a teacher of this programme. Hours per week added from the annex presentation note: allocation of 1 hour/week in class X."
+competente_generale:
+- id: CG.1
+  text: Aplicarea principiilor didacticii limbii ucrainene în învățământul preșcolar.
+- id: CG.2
+  text: Proiectarea și realizarea activităților de dezvoltare a limbajului în limba ucraineană pentru educația timpurie.
+- id: CG.3
+  text: Utilizarea și adaptarea metodelor, resurselor și strategiilor didactice la particularitățile de vârstă ale copiilor și la specificul grupei.
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Explicarea și aplicarea principiilor fundamentale ale didacticii limbii ucrainene
+- id: X.CS.1.2
+  cg: CG.1
+  text: Utilizarea metodelor activ-participative în dezvoltarea limbajului în limba ucraineană
+- id: X.CS.1.3
+  cg: CG.1
+  text: Adaptarea conținuturilor și a strategiilor didactice la nivelul de dezvoltare lingvistică al copiilor
+- id: X.CS.1.4
+  cg: CG.1
+  text: Proiectarea și integrarea competențelor de comunicare în activități de educare a limbajului în limba ucraineană
+- id: X.CS.2.1
+  cg: CG.2
+  text: Elaborarea proiectelor didactice conform curriculumului pentru educația timpurie
+- id: X.CS.2.2
+  cg: CG.2
+  text: Formularea obiectivelor operaționale pentru activități de educare a limbajului
+- id: X.CS.2.3
+  cg: CG.2
+  text: Selectarea și integrarea strategiilor didactice eficiente în dezvoltarea limbajului
+- id: X.CS.2.4
+  cg: CG.2
+  text: Aplicarea metodelor de evaluare formativă și sumativă în educația timpurie
+- id: X.CS.3.1
+  cg: CG.3
+  text: Selectarea și utilizarea adecvată a resurselor didactice în activități de educare a limbajului în limba ucraineană
+- id: X.CS.3.2
+  cg: CG.3
+  text: Integrarea tehnologiilor digitale și a materialelor adecvate în activități didactice
+- id: X.CS.3.3
+  cg: CG.3
+  text: Adaptarea strategiilor didactice la nivelul de dezvoltare și la diversitatea grupei
+- id: X.CS.3.4
+  cg: CG.3
+  text: Crearea unui climat educațional incluziv și motivant pentru învățarea limbii ucrainene
+domenii:
+- id: D1
+  area: om-societate
+  title: Metode, strategii și resurse pentru dezvoltarea limbajului
+  items:
+  - metode specifice dezvoltării limbajului oral
+  - activități de stimulare fonetică și articulatorie
+  - activități integrate limbaj–muzică–mișcare
+  - diferențierea și individualizarea sarcinilor
+  - utilizarea materialelor autentice ucrainene (adaptate vârstei)
+  - utilizarea suporturilor vizuale și audio
+  - integrarea resurselor digitale adecvate vârstei
+  - crearea unui climat verbal stimulativ și incluziv
+- id: D2
+  area: om-societate
+  title: Evaluarea progresului în dezvoltarea limbajului
+  items:
+  - evaluarea formativă prin observație sistematică
+  - instrumente de evaluare
+  - analiza progresului
+  - identificarea dificultăților
+  - feedback pozitiv și constructiv
+  - 'activități remediale prin joc: micro-jocuri de pronunție, jocuri de completare, reluări tematice scurte, lucru pe microgrupuri; repetare variată fără rigidizare'
+  - implicarea copilului în autoevaluare verbală simplă
+- id: D3
+  area: om-societate
+  title: Resurse didactice și adaptarea instruirii
+  items:
+  - tipologia resurselor pentru educarea limbajului
+  - selectarea materialelor autentice ucrainene adaptate vârstei
+  - elaborarea suporturilor vizuale și a fișelor simple
+  - integrarea tehnologiilor digitale adecvate nivelului
+  - adaptarea resurselor la ritm și particularități
+  - valorificarea elementelor culturale și identitare ucrainene
+concepte:
+- id: ped.p150-d1-1
+  domain: D1
+  title: metode specifice dezvoltării limbajului oral
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: ped.p150-d1-2
+  domain: D1
+  title: activități de stimulare fonetică și articulatorie
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.p150-d1-1
+- id: ped.p150-d1-3
+  domain: D1
+  title: activități integrate limbaj–muzică–mișcare
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.p150-d1-2
+- id: ped.p150-d1-4
+  domain: D1
+  title: diferențierea și individualizarea sarcinilor
+  serves:
+  - X.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.p150-d1-3
+- id: ped.p150-d1-5
+  domain: D1
+  title: utilizarea materialelor autentice ucrainene (adaptate vârstei)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - ped.p150-d1-4
+- id: ped.p150-d1-6
+  domain: D1
+  title: utilizarea suporturilor vizuale și audio
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - ped.p150-d1-5
+- id: ped.p150-d1-7
+  domain: D1
+  title: integrarea resurselor digitale adecvate vârstei
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.7
+  prerequisites:
+  - ped.p150-d1-6
+- id: ped.p150-d1-8
+  domain: D1
+  title: crearea unui climat verbal stimulativ și incluziv
+  serves:
+  - X.CS.1.4
+  covers:
+  - D1.8
+  prerequisites:
+  - ped.p150-d1-7
+- id: ped.p150-d2-1
+  domain: D2
+  title: evaluarea formativă prin observație sistematică
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: ped.p150-d2-2
+  domain: D2
+  title: instrumente de evaluare
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.p150-d2-1
+- id: ped.p150-d2-3
+  domain: D2
+  title: analiza progresului
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.p150-d2-2
+- id: ped.p150-d2-4
+  domain: D2
+  title: identificarea dificultăților
+  serves:
+  - X.CS.2.4
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.p150-d2-3
+- id: ped.p150-d2-5
+  domain: D2
+  title: feedback pozitiv și constructiv
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - ped.p150-d2-4
+- id: ped.p150-d2-6
+  domain: D2
+  title: 'activități remediale prin joc: micro-jocuri de pronunție, jocuri de completare, reluări tematice scurte, lucru pe microgrupuri; repetare variată fără rigidizare'
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.6
+  prerequisites:
+  - ped.p150-d2-5
+- id: ped.p150-d2-7
+  domain: D2
+  title: implicarea copilului în autoevaluare verbală simplă
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.7
+  prerequisites:
+  - ped.p150-d2-6
+- id: ped.p150-d3-1
+  domain: D3
+  title: tipologia resurselor pentru educarea limbajului
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: ped.p150-d3-2
+  domain: D3
+  title: selectarea materialelor autentice ucrainene adaptate vârstei
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.p150-d3-1
+- id: ped.p150-d3-3
+  domain: D3
+  title: elaborarea suporturilor vizuale și a fișelor simple
+  serves:
+  - X.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.p150-d3-2
+- id: ped.p150-d3-4
+  domain: D3
+  title: integrarea tehnologiilor digitale adecvate nivelului
+  serves:
+  - X.CS.3.4
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.p150-d3-3
+- id: ped.p150-d3-5
+  domain: D3
+  title: adaptarea resurselor la ritm și particularități
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - ped.p150-d3-4
+- id: ped.p150-d3-6
+  domain: D3
+  title: valorificarea elementelor culturale și identitare ucrainene
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.6
+  prerequisites:
+  - ped.p150-d3-5

@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-contemporan-292-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-dans-contemporan-292-001
+title: 'Structura programei: Dans contemporan, clasa a XI-a'
+concepts:
+- dan.dans-contemporan-292-xi-d1-1
+- dan.dans-contemporan-292-xi-d2-1
+- dan.dans-contemporan-292-xi-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: La Dans contemporan, în clasa a XI-a, o competență specifică poartă codul XI.CS.1.2. Prin numărul din mijlocul codului, de ce competență generală ține ea?
+  options:
+  - id: a
+    text: 'Niciuna: competența specifică nu se leagă de o competență generală'
+    feedback: Fiecare competență specifică din programă este legată de o competență generală.
+    misconception: cg-confundata
+  - id: b
+    text: CG.2
+    feedback: CG.2 nu este cea indicată de codul XI.CS.1.2; numărul din mijloc este 1.
+    misconception: cg-confundata
+  - id: c
+    text: CG.1
+  answer:
+    correct:
+    - c
+  on_correct: 'Codul XI.CS.1.2 înseamnă «Utilizarea capacității de cunoaștere și gestionare a corpului în limitele efortului fizic și intelectual» și se leagă de CG.1: «Operarea cu elemente de limbaj corporal specifice dansului contemporan, în abordarea modalităților de exprimare tehnică și artistică».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.3
+  difficulty: 2
+  prompt: Câte competențe specifice are CG.2 în programa de Dans contemporan pentru clasa a XI-a?
+  options:
+  - id: a
+    text: '4'
+    feedback: 'Numără din nou: CG.2 are 3 competențe specifice în clasa a XI-a (XI.CS.2.1, XI.CS.2.2, XI.CS.2.3).'
+  - id: b
+    text: '3'
+  - id: c
+    text: '2'
+    feedback: 'Numără din nou: CG.2 are 3 competențe specifice în clasa a XI-a (XI.CS.2.1, XI.CS.2.2, XI.CS.2.3).'
+  answer:
+    correct:
+    - b
+  on_correct: În programa clasei a XI-a, CG.2 cuprinde 3 competențe specifice, de la XI.CS.2.1 la XI.CS.2.3; una dintre ele este «Receptarea mesajelor exprimate în diferite contexte, printr-un demers artistic intenționat».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.3
+  prompt: 'La **Dans contemporan**, clasa a XI-a, programa are 2 competențe generale și 6 competențe specifice. Codul unei competențe specifice se citește pe segmente: clasa, „CS”, numărul competenței generale, numărul de ordine. De exemplu, XI.CS.2.3 este a 3-a competență specifică a CG.2. Când vezi un cod, citește mai întâi cifra de după CS: ea îți spune de ce competență generală ține activitatea. Disciplina are 1 ore pe săptămână în clasa a XI-a.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 3
+  prompt: Programa clasei a XI-a (disciplina Dans contemporan) leagă CG.1, «Operarea cu elemente de limbaj corporal specifice dansului contemporan, în abordarea modalităților de exprimare tehnică și artistică», de mai multe competențe specifice. Care dintre enunțurile de mai jos este una dintre ele?
+  options:
+  - id: a
+    text: Sedimentarea capacității intelectuale de a corela, memora și analiza discursul coregrafic propus în cadrul colectivului de lucru
+  - id: b
+    text: Explorarea posibilităților naturale ale corpului prin mișcare personalizată
+    feedback: Această competență specifică este XI.CS.2.2, din CG.2, nu din CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Receptarea mesajelor exprimate în diferite contexte, printr-un demers artistic intenționat
+    feedback: Această competență specifică este XI.CS.2.3, din CG.2, nu din CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'XI.CS.1.3 se află sub CG.1: «Sedimentarea capacității intelectuale de a corela, memora și analiza discursul coregrafic propus în cadrul colectivului de lucru».'
+  review_card: true
+serves:
+- XI.CS.1.2
+- XI.CS.1.3
+- XI.CS.2.3

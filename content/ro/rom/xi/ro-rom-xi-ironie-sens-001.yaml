@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-cs-stsoc-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-xi-ironie-sens-001
+title: Ironia și efectele de sens
+concepts:
+- rom.ssxi-d2-2
+misconceptions:
+- id: ironie-minciuna
+  description: Elevul ia enunțul ironic ad litteram sau confundă ironia cu minciuna ori cu o simplă greșeală.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.2
+  difficulty: 1
+  prompt: 'În mijlocul unei furtuni, cineva spune: „Ce vreme minunată!” Ce efect de sens se produce?'
+  options:
+  - id: a
+    text: 'Minciună: vorbitorul vrea să ne păcălească.'
+    feedback: Ironia se recunoaște din context; nu urmărește să înșele.
+    misconception: ironie-minciuna
+  - id: b
+    text: 'Ironie: se spune contrariul a ceea ce se gândește.'
+  - id: c
+    text: Metaforă.
+    feedback: Metafora nu presupune contrastul dintre ce se spune și ce se gândește.
+  answer:
+    correct:
+    - b
+  on_correct: Ironia spune contrariul a ceea ce se înțelege, iar contextul o dezvăluie.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.3.2
+  difficulty: 2
+  prompt: Ordonează pașii prin care descifrezi un enunț ironic.
+  items:
+  - id: e1
+    text: citești enunțul
+  - id: e2
+    text: observi contextul
+  - id: e3
+    text: constați contradicția dintre enunț și context
+  - id: e4
+    text: deduci intenția vorbitorului
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Contrastul dintre enunț și context duce la sensul implicit.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.2
+  prompt: '**Ironia** spune contrariul a ceea ce vorbitorul gândește; **sarcasmul** este o ironie tăioasă, cu intenție de a răni. Ambele depind de context. Textul literar poate folosi și **ambiguitatea** pentru a permite mai multe lecturi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.2
+  difficulty: 1
+  prompt: '„Bravo, ai uitat din nou cheile!” spus după al treilea incident este mai degrabă:'
+  options:
+  - id: a
+    text: o laudă
+    feedback: Contextul arată reproș.
+    misconception: ironie-minciuna
+  - id: b
+    text: o ironie cu intenție critică
+  - id: c
+    text: o ambiguitate poetică
+    feedback: Nu se oferă două lecturi plauzibile.
+  answer:
+    correct:
+    - b
+  on_correct: Intenția critică și contextul indică ironia.
+  review_card: true
+serves:
+- XI.CS.3.2

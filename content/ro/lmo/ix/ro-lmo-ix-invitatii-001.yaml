@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-invitatii-001
+title: 'Invitații: cum propui, accepți și refuzi politicos'
+concepts:
+- lmo.l1-d3-2
+- lmo.l1-d2-3
+- lmo.l1-d3-8
+misconceptions:
+- id: refuz-sec
+  description: Elevul crede că un refuz politicos înseamnă doar să spui „No”.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: 'Prietenul te întreabă: *Would you like to see a film tonight?* Care este un răspuns politicos de refuz?'
+  options:
+  - id: a
+    text: No, I don't want to go.
+    feedback: Un simplu „No” sună sec; adaugă mulțumire sau motiv.
+    misconception: refuz-sec
+  - id: b
+    text: I'd love to, but I have homework.
+  - id: c
+    text: A film tonight, a film.
+    feedback: Răspunsul nu spune nici da, nici nu.
+  answer:
+    correct:
+    - b
+  on_correct: Mulțumire sau regret plus un motiv fac refuzul politicos.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.3
+  difficulty: 2
+  prompt: Încadrează replicile.
+  items:
+  - id: i1
+    text: Why don't we go for a walk?
+  - id: i2
+    text: Sure, that sounds great!
+  - id: i3
+    text: I'm sorry, I can't tonight.
+  - id: i4
+    text: Shall we meet at six?
+  - id: i5
+    text: Yes, I'd love to.
+  categories:
+  - id: c1
+    text: propune
+  - id: c2
+    text: acceptă
+  - id: c3
+    text: refuză politicos
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c1
+      i5: c2
+  on_correct: "Caută formulele: *Why don't we…?*, *Shall we…?*, *I'd love to*, *I'm sorry, but…*."
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.4.4
+  prompt: "**Propui**: *Would you like to…?*, *Shall we…?*, *Why don't we…?* **Accepți**: *Sure!*, *I'd love to.* **Refuzi politicos**: *I'm sorry, I can't, because…*. Într-un mesaj scris adaugi un salut și o formulă de încheiere."
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.4
+  difficulty: 2
+  prompt: Cum închei politicos un mesaj scris prin care refuzi o invitație?
+  options:
+  - id: a
+    text: See you never, I'm not interested!
+    feedback: Formulă nepoliticoasă; un refuz se încheie cu mulțumire.
+    misconception: refuz-sec
+  - id: b
+    text: Thanks for asking, maybe next time!
+  - id: c
+    text: Bye.
+    feedback: Prea sec pentru un refuz.
+    misconception: refuz-sec
+  answer:
+    correct:
+    - b
+  on_correct: Mulțumirea și o ofertă pentru altă dată păstrează tonul prietenos.
+  review_card: true
+serves:
+- IX.CS.2.3
+- IX.CS.4.4

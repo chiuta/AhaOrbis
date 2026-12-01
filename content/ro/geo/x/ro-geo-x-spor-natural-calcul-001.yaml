@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-x-spor-natural-calcul-001
+title: Calculul sporului natural
+lang: ro
+programme: ro-geo-tc-x
+grade: X
+concepts:
+- geo.x-d2-1
+serves:
+- X.CS.2.4
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: spor-migratie
+  description: Elevul include migrația în sporul natural.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.4
+  difficulty: 1
+  prompt: 'Sporul natural al populației este diferența dintre:'
+  options:
+  - id: a
+    text: imigrare și emigrare
+    feedback: Aceasta este sporul migratoriu.
+    misconception: spor-migratie
+  - id: b
+    text: natalitate și mortalitate
+  - id: c
+    text: număr de locuitori și suprafață
+    feedback: Aceasta este densitatea populației, nu sporul natural.
+  answer:
+    correct:
+    - b
+  on_correct: Sporul natural exclude migrația.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.4
+  difficulty: 1
+  prompt: Într-o țară natalitatea este **12‰**, iar mortalitatea **10‰**. Care este sporul natural, în ‰?
+  answer:
+    value: 2
+  verify:
+    sympy: 12-10
+  hints:
+  - Scade mortalitatea din natalitate.
+  on_correct: 12 − 10 = 2‰.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.4
+  prompt: '**Sporul natural** = natalitate − mortalitate (în ‰). Poate fi negativ (**declin natural**). Evoluția populației depinde și de **sporul migratoriu**.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.4
+  difficulty: 2
+  prompt: Natalitatea este **9‰**, mortalitatea **13‰**. Care este sporul natural, în ‰?
+  answer:
+    value: -4
+  verify:
+    sympy: 9-13
+  hints:
+  - Rezultatul poate fi negativ.
+  on_correct: '9 − 13 = −4‰: populația scade natural.'
+  review_card: true

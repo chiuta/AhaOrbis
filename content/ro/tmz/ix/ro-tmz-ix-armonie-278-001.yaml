@@ -1,0 +1,90 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-armonie-278-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-ix-armonie-278-001
+title: 'Structura programei: Armonie, clasa a IX-a'
+concepts:
+- tmz.armonie-278-ix-d1-1
+- tmz.armonie-278-ix-d2-1
+- tmz.armonie-278-ix-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'La planificarea unei teme de Armonie pentru clasa a IX-a, trebuie precizată competența generală vizată de IX.CS.1.1: «Înțelegerea principiilor fundamentale ale sistemului tonal». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: Utilizarea creativă a scriiturii armonice
+    feedback: 'Textul indică CG.2, dar în programa clasei a IX-a competența IX.CS.1.1 aparține lui CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu noțiuni și concepte specifice armoniei
+  answer:
+    correct:
+    - b
+  on_correct: 'Pentru Armonie, clasa a IX-a, IX.CS.1.1 contribuie la CG.1: «Operarea cu noțiuni și concepte specifice armoniei».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Pregătești anul final de studiu la Armonie (clasa a IX-a) și verifici cum se leagă IX.CS.1.2 («Aplicarea corectă a regulilor de legare a vocilor în cvartet vocal») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: Utilizarea creativă a scriiturii armonice
+    feedback: 'CG.2 este o altă competență generală a programei de Armonie; IX.CS.1.2 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu noțiuni și concepte specifice armoniei
+  answer:
+    correct:
+    - b
+  on_correct: 'La Armonie, în clasa a IX-a, IX.CS.1.2 este legată de CG.1, adică «Operarea cu noțiuni și concepte specifice armoniei».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: 'Pentru **Armonie** (clasa a IX-a) programa îmbină 2 competențe generale cu 6 competențe specifice; conținutul se așază în 5 domenii de conținut (D1–D5). Exemplu de legătură: IX.CS.1.3, «Analiza funcțională a fragmentelor muzicale simple, cu acorduri în răsturnări», aparține lui CG.1. În planificarea unei teme, pornești de la domeniu și ajungi la competențele exersate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: 'Programa de Armonie (clasa a IX-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează IX.CS.1.3, «Analiza funcțională a fragmentelor muzicale simple, cu acorduri în răsturnări»?'
+  options:
+  - id: a
+    text: Utilizarea creativă a scriiturii armonice
+    feedback: 'CG.2 acoperă alt aspect al pregătirii la Armonie; competența «Analiza funcțională a fragmentelor muzicale simple, cu acorduri în răsturnări» este sub CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu noțiuni și concepte specifice armoniei
+  answer:
+    correct:
+    - b
+  on_correct: 'IX.CS.1.3 se află sub CG.1, «Operarea cu noțiuni și concepte specifice armoniei», în programa de Armonie a clasei a IX-a.'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

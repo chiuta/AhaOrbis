@@ -1,0 +1,80 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-sn-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-xi-alcani-sn-001
+title: 'Alcani: formula generală $\mathrm{C_nH_{2n+2}}$'
+concepts:
+- chi.xi-d1-1
+misconceptions:
+- id: alcan-2n
+  description: Elevul folosește formula $\mathrm{C_nH_{2n}}$ (alchene, cicloalcani) pentru alcani.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Heptanul este un alcan aciclic cu $7$ atomi de carbon, folosit ca solvent în laborator. Care este formula lui moleculară?
+  options:
+  - id: a
+    text: $\mathrm{C_7H_{16}}$
+  - id: b
+    text: $\mathrm{C_7H_{14}}$
+    feedback: Aceasta corespunde formulei $\mathrm{C_nH_{2n}}$ (o alchenă sau un cicloalcan), nu unui alcan aciclic.
+    misconception: alcan-2n
+  - id: c
+    text: $\mathrm{C_7H_{18}}$
+    feedback: Șapte atomi de carbon pot lega cel mult $16$ atomi de hidrogen într-un alcan aciclic.
+  answer:
+    correct:
+    - a
+  on_correct: 'Pentru $n=7$: $2n+2=16$, deci $\mathrm{C_7H_{16}}$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Un alcan are masa molară $86\ \text{g/mol}$ ($\mathrm{C}=12$, $\mathrm{H}=1$). Câți atomi de carbon are?
+  answer:
+    value: 6
+  verify:
+    sympy: (86-2)/14
+  hints:
+  - Masa molară este $12n+(2n+2)=14n+2$.
+  on_correct: $14n+2=86$, deci $n=6$ (hexan, $\mathrm{C_6H_{14}}$).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Alcanii aciclici formează o serie omoloagă cu formula $\mathrm{C_nH_{2n+2}}$: fiecare termen se deosebește de cel anterior prin $\mathrm{CH_2}$, adică $14\ \text{g/mol}$. Numele se formează cu prefixul numărului de atomi de carbon (met-, et-, prop-, but-, pent-, hex-, hept-, oct-) și terminația -an.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Izooctanul (2,2,4-trimetilpentan) este un alcan cu $8$ atomi de carbon. Câți atomi are în total o moleculă de izooctan?
+  answer:
+    value: 26
+  verify:
+    sympy: 8+(2*8+2)
+  hints:
+  - Află numărul de atomi de hidrogen din formula generală, apoi adună-l la cel de carbon.
+  on_correct: '$\mathrm{C_8H_{18}}$: $8+18=26$ atomi.'
+serves:
+- XI.CS.1.1

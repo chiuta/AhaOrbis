@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-tc-matinfo-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-xii-unirea-1859-001
+title: Unirea Principatelor Române (1859) și Marea Unire (1918)
+concepts:
+- ist.xii-d2-2
+- ist.xii-d3-1
+misconceptions:
+- id: unire-ani
+  description: Elevul confundă etapele formării statului național român (1859, 1866, 1918) și conducătorii lor.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: Ordonează cronologic evenimentele.
+  items:
+  - id: e1
+    text: Regulamentele Organice (1831–1832)
+  - id: e2
+    text: Unirea Principatelor Române (1859)
+  - id: e3
+    text: Marea Unire (1918)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Regulamentele Organice preced Unirea Principatelor, iar Marea Unire din 1918 a realizat România întregită.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Cine a fost ales domn al Moldovei și al Țării Românești în ianuarie 1859?
+  options:
+  - id: a
+    text: Alexandru Ioan Cuza
+  - id: b
+    text: Carol I
+    feedback: Carol I a devenit domn în 1866, după abdicarea forțată a lui Cuza.
+    misconception: unire-ani
+  - id: c
+    text: Mihai Viteazul
+    feedback: Mihai Viteazul a domnit la sfârșitul secolului al XVI-lea.
+  answer:
+    correct:
+    - a
+  on_correct: Alexandru Ioan Cuza a fost ales domn în ambele Principate (5 și 24 ianuarie 1859).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  prompt: După revoluția de la 1848, generația pașoptistă a promovat idealul național. **Unirea Principatelor** s-a realizat în **1859** prin dubla alegere a lui **Alexandru Ioan Cuza**. După Primul Război Mondial, **Marea Unire** (1 decembrie 1918, Alba Iulia) a întregit statul național român.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Ce sursă ar fi cea mai potrivită pentru a afla cum au văzut contemporanii Unirea din 1859?
+  options:
+  - id: a
+    text: Doar un manual de istorie de azi
+    feedback: Un manual este o sursă secundară și trebuie comparat cu surse din epocă.
+  - id: b
+    text: Presa și memoriile vremii, comparate între ele
+  - id: c
+    text: Doar o hartă actuală
+    feedback: Harta actuală nu arată percepția contemporanilor.
+  answer:
+    correct:
+    - b
+  on_correct: Compararea surselor din epocă ajută la înțelegerea perspectivelor multiple.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.2.1

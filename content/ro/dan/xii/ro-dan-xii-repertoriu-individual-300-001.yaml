@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-repertoriu-individual-300-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xii-repertoriu-individual-300-001
+title: 'Structura programei: Repertoriu individual, clasa a XII-a'
+concepts:
+- dan.repertoriu-individual-300-xii-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Programa disciplinei Repertoriu individual din clasa a XII-a definește XII.CS.1.1: «Dezvoltarea capacității de interpretare personală a unei fraze coregrafice». Cărei competențe generale îi aparține?'
+  options:
+  - id: a
+    text: Operarea cu tehnici și principii ale dansului contemporan în construirea unui repertoriu individual expresiv
+  - id: b
+    text: Dezvoltarea capacității de interpretare creativ artistică prin construcția, adaptarea și prezentarea repertoriului coregrafic propriu
+    feedback: Aceasta este formularea lui CG.2, dar XII.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Valorificarea expresivității corporale și emoționale în construirea rolului scenic
+    feedback: Aceasta este formularea lui CG.3, dar XII.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programa de Repertoriu individual, XII.CS.1.1 aparține CG.1, adică «Operarea cu tehnici și principii ale dansului contemporan în construirea unui repertoriu individual expresiv».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Programa de Repertoriu individual pentru clasa a XII-a grupează competențele specifice pe competențe generale. Care dintre ele se află sub CG.1 («Operarea cu tehnici și principii ale dansului contemporan în construirea unui repertoriu individual expresiv»)?
+  options:
+  - id: a
+    text: Comunicarea coerentă a mesajului coregrafic prin integrarea limbajului corporal cu expresia facială și focusul scenic
+    feedback: Aceasta este XII.CS.2.3, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Manifestarea corporală și adaptarea limitelor fizice și energetice pentru realizarea interpretării repertoriale
+  - id: c
+    text: Analiza critică și reflecția asupra propriei interpretări
+    feedback: Aceasta este XII.CS.3.3, care se leagă de CG.3, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: XII.CS.1.2 se leagă de CG.1. Împreună cu XII.CS.1.2, aceeași competență generală mai cuprinde: XII.CS.1.1, XII.CS.1.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.3
+  prompt: 'Programa disciplinei **Repertoriu individual**, clasa a XII-a, are trei competențe generale și nouă competențe specifice. Disciplina are 2 ore pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (3 competențe specifice: XII.CS.1.1–XII.CS.1.3); CG.2 (3 competențe specifice: XII.CS.2.1–XII.CS.2.3); CG.3 (3 competențe specifice: XII.CS.3.1–XII.CS.3.3). Conținutul este organizat în trei domenii: **Elemente stilistice și interpretative**; **Limbaj coregrafic și mijloace de expresie corporală în cadrul interpretării scenice individuale**; **Dimensiuni expresive și creative ale interpretării coregrafice**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 3
+  prompt: În programa de Repertoriu individual pentru clasa a XII-a, XII.CS.1.3 se leagă de CG.1. Câte competențe specifice se leagă în total de CG.1?
+  options:
+  - id: a
+    text: patru
+    feedback: Programa are trei competențe specifice sub CG.1, nu patru.
+  - id: b
+    text: două
+    feedback: Programa are trei competențe specifice sub CG.1, nu două.
+  - id: c
+    text: trei
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: CG.1 cuprinde trei competențe specifice, printre care XII.CS.1.3.'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.1.3

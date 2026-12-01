@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted. NEEDS NATIVE-SPEAKER REVIEW: the target-language text was written by an AI and not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-en-mil-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-en-mil-comenzi-001
+title: Basic commands and formation movements (engleză, profil militar)
+concepts:
+- lmo.en-mil-d2-6
+- lmo.en-mil-d3-7
+misconceptions:
+- id: confuzie
+  description: Elevul confundă termenul cu unul asemănător din vocabularul militar.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Ce înseamnă comanda *Attention!*?
+  options:
+  - id: a
+    text: Ia poziția drepți.
+  - id: b
+    text: Pe loc repaos.
+    feedback: „Pe loc repaos” corespunde comenzii *At ease!*, nu lui *Attention!*.
+    misconception: confuzie
+  - id: c
+    text: Întoarce-te la stânga.
+    feedback: „Întoarce-te la stânga” este o altă comandă (*Left face!*), nu *Attention!*.
+    misconception: confuzie
+  answer:
+    correct:
+    - a
+  on_correct: '*Attention!* este comanda de a lua poziția drepți.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care comandă înseamnă *Pe loc repaos!*?
+  options:
+  - id: a
+    text: Attention!
+    feedback: '*Attention!* înseamnă „Drepți!”, nu „Pe loc repaos!”.'
+    misconception: confuzie
+  - id: b
+    text: Forward, march!
+    feedback: '*Forward, march!* înseamnă „Înainte, marș!”, nu „Pe loc repaos!”.'
+    misconception: confuzie
+  - id: c
+    text: At ease!
+  answer:
+    correct:
+    - c
+  on_correct: '*At ease!* este comanda „Pe loc repaos!”.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: 'Comenzile militare în engleză sunt scurte și formulate la imperativ, ca să fie înțelese și executate imediat: *Attention!* (Drepți!), *At ease!* (Pe loc repaos!), *Forward, march!* (Înainte, marș!).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Cum răspunzi corect la o comandă primită de la un superior?
+  options:
+  - id: a
+    text: Yes, sir!
+  - id: b
+    text: Maybe later.
+    feedback: „Maybe later.” (poate mai târziu) nu este un răspuns acceptabil la o comandă.
+    misconception: confuzie
+  - id: c
+    text: Why?
+    feedback: Un ordin se execută; „Why?” (de ce?) nu este răspunsul cerut la comandă.
+    misconception: confuzie
+  answer:
+    correct:
+    - a
+  on_correct: '*Yes, sir!* confirmă că ai înțeles și vei executa ordinul.'
+serves:
+- IX.CS.2.1
+- IX.CS.3.1

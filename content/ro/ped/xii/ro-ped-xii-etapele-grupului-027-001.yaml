@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-managementul-grupului-027-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-etapele-grupului-027-001
+title: Etapele de dezvoltare ale unui grup
+concepts:
+- ped.v2a027xii-d1-2
+misconceptions:
+- id: etape-grup
+  description: Elevul crede că un grup nou funcționează bine imediat și că orice conflict este un eșec.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: Într-un grup nou apar dezacorduri despre cine conduce și cum se lucrează. Despre ce etapă a grupului (modelul lui Tuckman) este vorba, de regulă?
+  options:
+  - id: a
+    text: Formarea (forming)
+    feedback: Formarea este etapa de cunoaștere și de orientare inițială, de obicei mai calmă.
+    misconception: etape-grup
+  - id: b
+    text: Performarea (performing)
+    feedback: Performarea vine după ce rolurile și regulile sunt clare.
+    misconception: etape-grup
+  - id: c
+    text: Conflictul (storming)
+  answer:
+    correct:
+    - c
+  on_correct: Dezacordurile despre roluri și conducere sunt tipice etapei de conflict.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Ordonează etapele modelului lui Tuckman.
+  items:
+  - id: e1
+    text: Formarea (forming)
+  - id: e2
+    text: Conflictul (storming)
+  - id: e3
+    text: Normarea (norming)
+  - id: e4
+    text: Performarea (performing)
+  - id: e5
+    text: Încheierea (adjourning)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Grupurile trec de obicei prin etape succesive, dar pot reveni la unele dintre ele.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  prompt: Modelul lui **Tuckman** descrie etapele **formării**, **conflictului**, **normării** și **performării**, la care s-a adăugat **încheierea**. Cunoașterea etapelor ajută facilitatorul să înțeleagă că tensiunile pot face parte din dezvoltarea grupului.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Grupul a stabilit reguli comune și rolurile sunt clare. În ce etapă a intrat, de regulă?
+  options:
+  - id: a
+    text: Formarea
+    feedback: Formarea este etapa inițială, înainte de reguli comune.
+    misconception: etape-grup
+  - id: b
+    text: Normarea
+  - id: c
+    text: Încheierea
+    feedback: Încheierea este etapa în care grupul își finalizează activitatea.
+    misconception: etape-grup
+  answer:
+    correct:
+    - b
+  on_correct: Acceptarea regulilor și a rolurilor marchează etapa de normare.
+  review_card: true
+serves:
+- XII.CS.1.2

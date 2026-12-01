@@ -1,0 +1,242 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (approved annex), read in full as text from a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-geo-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: geo
+  variant: gimnaziu
+  title: Geografie, clasa a VII-a, gimnaziu
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: 'Programa școlară pentru Geografie, clasele a V-a – a VIII-a (anexă la OMEN 3393/28.02.2017; antetul copiei de pe lego.rdsor.ro: „Anexa nr. 2 la ordinul … nr. 3393 / 28.02.2017”)'
+    url: http://www.lego.rdsor.ro/Programe_Gimnaziu/45-Geografie.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of the 2017 gimnaziu programme for Geografie hosted on lego.rdsor.ro (a third-party copy; the PDF header reads 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393 / 28.02.2017', the document itself carries no Monitorul Oficial reference). Read: the 4 general competences, all 13 specific competences of class VII (wording as in the text, extraction spacing and cedilla letters normalised), hours per week (VII: 1, from the presentation note) and the content table (5 domains, 10 content headings; bullet points kept inside the heading in brackets, items condensed by the project and cut at about 170 characters). Not extracted: the learning-activity examples, the list of practical work and the methodological suggestions. Not compared with the Monitorul Oficial; not checked whether a later order replaced this programme. 'x.CS.n.m' codes and concept-to-CS links are the project's own layer. The lesson(s) are AI drafts and need a teacher's review."
+competente_generale:
+- id: CG.1
+  text: Prezentarea realității geografice, utilizând mijloace și limbaje specifice
+- id: CG.2
+  text: Raportarea realității geografice spațiale și temporale la reprezentări cartografice
+- id: CG.3
+  text: Studierea spațiului geografic, realizând conexiuni cu informații dobândite la alte discipline școlare
+- id: CG.4
+  text: Elaborarea unui demers investigativ din perspectiva educației permanente și pentru viața cotidiană
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Precizarea, în cuvinte proprii, a sensului termenilor geografici identificați în contexte diferite
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Elaborarea unui text pe o temă geografică dată, utilizând termeni dați
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Localizarea elementelor geografice pe reprezentări cartografice
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Interpretarea fenomenelor și proceselor geografice pe baza reprezentărilor grafice și cartografice
+- id: VII.CS.2.3
+  cg: CG.2
+  text: Corelarea elementelor și fenomenelor geografice date prin raportare la suporturi grafice și cartografice
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Ierarhizarea elementelor cu caracter geografic cu ajutorul instrumentelor TIC/GIS și al elementelor din matematică și științe
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Realizarea proiectelor/studiilor de caz utilizând instrumente TIC/GIS
+- id: VII.CS.3.3
+  cg: CG.3
+  text: Explicarea diversității naturale, umane și culturale a realității geografice realizând corelații interdisciplinare
+- id: VII.CS.3.4
+  cg: CG.3
+  text: Prezentarea patrimoniului mondial utilizând diverse surse
+- id: VII.CS.4.1
+  cg: CG.4
+  text: Utilizarea unor metode de investigare
+- id: VII.CS.4.2
+  cg: CG.4
+  text: Ierarhizarea unor elemente, fenomene și procese după caracteristicile lor geografice
+- id: VII.CS.4.3
+  cg: CG.4
+  text: Explicarea relațiilor între grupuri de elemente, fenomene și procese ale mediului geografic
+- id: VII.CS.4.4
+  cg: CG.4
+  text: Identificarea soluțiilor de protecție a mediului geografic
+domenii:
+- id: D1
+  area: Om și societate
+  title: Asia
+  items:
+  - Caracterizare geografică (Poziția geografică; Relieful - caracteristici generale, unități majore. Munții Himalaya)
+  - 'Studii de caz: (Particularități geografice ale unor state (la alegere), Asia în lumea contemporană)'
+- id: D2
+  area: Om și societate
+  title: Africa
+  items:
+  - Caracterizare geografică (Poziția geografică – simetrie latitudinală; Relieful Africii – caracteristici generale. Riftul african)
+  - 'Studii de caz: (Problemele Africii în lumea contemporană, Sahara, Caracterizarea geografică a unor state (la alegere))'
+- id: D3
+  area: Om și societate
+  title: America de Nord și America de Sud
+  items:
+  - Caracterizare geografică (Poziția geografică; Relieful – caracteristici generale. Sistemul muntos cordiliero-andin)
+  - 'Studii de caz: (Particularități geografice ale unor state (la alegere))'
+- id: D4
+  area: Om și societate
+  title: Australia și Oceania. Antarctica
+  items:
+  - Australia și Oceania – caracterizare geografică (Australia – caracterizare geografică generală; Oceania – particularități geografice)
+  - 'Antarctica – elemente de identitate geografică Studiu de caz: (Unicitatea biogeografică australiană)'
+- id: D5
+  area: Om și societate
+  title: Elemente de geografia mediului înconjurător
+  items:
+  - Componentele mediului înconjurător și relațiile dintre acestea
+  - Degradarea mediului înconjurător, o problemă a lumii contemporane. Schimbări globale ale mediului
+concepte:
+- id: geo.vii-d1-1
+  domain: D1
+  title: Caracterizare geografică (Poziția geografică; Relieful - caracteristici generale, unități majore. Munții Himalaya)
+  serves:
+  - VII.CS.1.1
+  - VII.CS.2.1
+  - VII.CS.2.3
+  - VII.CS.3.2
+  - VII.CS.3.4
+  - VII.CS.4.2
+  - VII.CS.4.4
+  covers:
+  - D1.1
+- id: geo.vii-d1-2
+  domain: D1
+  title: 'Studii de caz: (Particularități geografice ale unor state (la alegere), Asia în lumea contemporană)'
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.2
+  - VII.CS.3.1
+  - VII.CS.3.3
+  - VII.CS.4.1
+  - VII.CS.4.3
+  covers:
+  - D1.2
+  prerequisites:
+  - geo.vii-d1-1
+- id: geo.vii-d2-1
+  domain: D2
+  title: Caracterizare geografică (Poziția geografică – simetrie latitudinală; Relieful Africii – caracteristici generale. Riftul african)
+  serves:
+  - VII.CS.1.1
+  - VII.CS.2.1
+  - VII.CS.2.3
+  - VII.CS.3.2
+  - VII.CS.3.4
+  - VII.CS.4.2
+  - VII.CS.4.4
+  covers:
+  - D2.1
+- id: geo.vii-d2-2
+  domain: D2
+  title: 'Studii de caz: (Problemele Africii în lumea contemporană, Sahara, Caracterizarea geografică a unor state (la alegere))'
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.2
+  - VII.CS.3.1
+  - VII.CS.3.3
+  - VII.CS.4.1
+  - VII.CS.4.3
+  covers:
+  - D2.2
+  prerequisites:
+  - geo.vii-d2-1
+- id: geo.vii-d3-1
+  domain: D3
+  title: Caracterizare geografică (Poziția geografică; Relieful – caracteristici generale. Sistemul muntos cordiliero-andin)
+  serves:
+  - VII.CS.1.1
+  - VII.CS.2.1
+  - VII.CS.2.3
+  - VII.CS.3.2
+  - VII.CS.3.4
+  - VII.CS.4.2
+  - VII.CS.4.4
+  covers:
+  - D3.1
+- id: geo.vii-d3-2
+  domain: D3
+  title: 'Studii de caz: (Particularități geografice ale unor state (la alegere))'
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.2
+  - VII.CS.3.1
+  - VII.CS.3.3
+  - VII.CS.4.1
+  - VII.CS.4.3
+  covers:
+  - D3.2
+  prerequisites:
+  - geo.vii-d3-1
+- id: geo.vii-d4-1
+  domain: D4
+  title: Australia și Oceania – caracterizare geografică (Australia – caracterizare geografică generală; Oceania – particularități geografice)
+  serves:
+  - VII.CS.1.1
+  - VII.CS.2.1
+  - VII.CS.2.3
+  - VII.CS.3.2
+  - VII.CS.3.4
+  - VII.CS.4.2
+  - VII.CS.4.4
+  covers:
+  - D4.1
+- id: geo.vii-d4-2
+  domain: D4
+  title: 'Antarctica – elemente de identitate geografică Studiu de caz: (Unicitatea biogeografică australiană)'
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.2
+  - VII.CS.3.1
+  - VII.CS.3.3
+  - VII.CS.4.1
+  - VII.CS.4.3
+  covers:
+  - D4.2
+  prerequisites:
+  - geo.vii-d4-1
+- id: geo.vii-d5-1
+  domain: D5
+  title: Componentele mediului înconjurător și relațiile dintre acestea
+  serves:
+  - VII.CS.1.1
+  - VII.CS.2.1
+  - VII.CS.2.3
+  - VII.CS.3.2
+  - VII.CS.3.4
+  - VII.CS.4.2
+  - VII.CS.4.4
+  covers:
+  - D5.1
+- id: geo.vii-d5-2
+  domain: D5
+  title: Degradarea mediului înconjurător, o problemă a lumii contemporane. Schimbări globale ale mediului
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.2
+  - VII.CS.3.1
+  - VII.CS.3.3
+  - VII.CS.4.1
+  - VII.CS.4.3
+  covers:
+  - D5.2
+  prerequisites:
+  - geo.vii-d5-1

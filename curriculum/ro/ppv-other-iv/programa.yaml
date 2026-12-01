@@ -1,0 +1,178 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (optional discipline Pregătiți pentru viață, clasa a IV-a, OMEN 5863/2017 annex 2, third-party copy). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ppv-other-iv
+  country: RO
+  lang: ro
+  discipline: ppv
+  variant: other
+  title: Pregătiți pentru viață. Educație pentru viață și comunitate (opțional), clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale (copie publicată pe lifelearning.ro, site al promotorilor opționalului)
+    document: Programa școlară pentru disciplina opțională Pregătiți pentru viață. Educație pentru viață și comunitate, clasa pregătitoare – clasa a IV-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017
+    url: https://lifelearning.ro/wp-content/uploads/2020/02/PREGATITI_Programa_0-VIII_cu_aprecieri_FINALE.pdf
+    order: Ordinul ministrului educației naționale nr. 5863/28.12.2017, anexa nr. 2
+    edition_label: omen-5863-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy published on a third-party site (lifelearning.ro; the PDF also carries three endorsement paragraphs by university professors before the programme). The title page of the annex says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017', hence status official; the copy was NOT compared with the Monitorul Oficial or the ministry file, and not checked against portal document 197292. Read for class IV only: the three general competences, the specific competences of this class (own wording, spelling normalised to comma-below diacritics; the exact count is as printed) and the bullets of the content table (main sentences; sub-points after 'Forme de manifestare' and parentheses abridged; titles cut at about 170 characters; the domain labels are vertically centred in the table, so bullets were assigned to domains by position). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the endorsement texts. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; the programme deals with family life and sexuality education, so review by a teacher or counsellor is needed."
+competente_generale:
+- id: CG.1
+  text: Manifestarea unor atitudini pozitive față de sine și față de mediul înconjurător
+- id: CG.2
+  text: Identificarea unor norme de relaționare dezirabile în contexte de viață familiare
+- id: CG.3
+  text: Aplicarea unor comportamente adecvate, din perspectiva sănătății și a vieții de familie
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Stabilirea de corelații între identitatea proprie și identitatea altor persoane, prin evidențierea de asemănări și deosebiri
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Explorarea diversității mediului fizic și social
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Manifestarea atitudinilor de acceptare a diferenței, în situații variate de relaționare
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Identificarea formelor de manifestare a unor valori umane în modele și exemple din viața personală și a grupului
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Identificarea unor roluri ale familiei în plan social
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Evidențierea consecințelor unor comportamente asupra sănătății personale și a celorlalți
+domenii:
+- id: D1
+  area: consiliere
+  title: Autocunoaștere și stil de viață sănătos
+  items:
+  - 'Managementul timpului: obiective de viață. Gestionarea timpului petrecut la televizor sau la calculator, în mediul virtual. Prevenirea unor forme de abuz'
+  - Cum ne hrănim sănătos; conștientizarea obiceiurilor de hrănire
+  - 'Băieți și fete: asemănări și diferențe. Stereotipuri de gen. Drepturi și respectul pentru diferență'
+  - Femei și bărbați celebri în istorie, cultură, alte domenii; exemple din viața cotidiană
+- id: D2
+  area: consiliere
+  title: Dezvoltare emoțională, morală și socială; familie și comunitate
+  items:
+  - Diversitate. Unitate în diversitate
+  - 'Respect pentru potențialul fiecărei persoane. Acceptarea celuilalt: gestionarea greșelilor proprii și ale altora, aprecierea succesului altora'
+  - 'Familia – relația dintre bărbat și femeie: căsătoria, venirea pe lume a copiilor. Relații între frați, veri, alte rude apropiate'
+  - 'Alegerea prietenilor. Adeziunea la un grup: criterii de alegere'
+  - Autoritate și inițiativă. Lideri cu inițiative pozitive/negative
+  - Integritate. Alegeri morale și acțiuni
+  - Frumos, bine, adevăr. Manifestări, situații contrare și consecințe
+  - Rolul disciplinei în viața personală
+concepte:
+- id: ppv.z17iv-d1-1
+  domain: D1
+  title: 'Managementul timpului: obiective de viață. Gestionarea timpului petrecut la televizor sau la calculator, în mediul virtual. Prevenirea unor forme de abuz'
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.1
+- id: ppv.z17iv-d1-2
+  domain: D1
+  title: Cum ne hrănim sănătos; conștientizarea obiceiurilor de hrănire
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ppv.z17iv-d1-1
+- id: ppv.z17iv-d1-3
+  domain: D1
+  title: 'Băieți și fete: asemănări și diferențe. Stereotipuri de gen. Drepturi și respectul pentru diferență'
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ppv.z17iv-d1-2
+- id: ppv.z17iv-d1-4
+  domain: D1
+  title: Femei și bărbați celebri în istorie, cultură, alte domenii; exemple din viața cotidiană
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ppv.z17iv-d1-3
+- id: ppv.z17iv-d2-1
+  domain: D2
+  title: Diversitate. Unitate în diversitate
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D2.1
+- id: ppv.z17iv-d2-2
+  domain: D2
+  title: 'Respect pentru potențialul fiecărei persoane. Acceptarea celuilalt: gestionarea greșelilor proprii și ale altora, aprecierea succesului altora'
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ppv.z17iv-d2-1
+- id: ppv.z17iv-d2-3
+  domain: D2
+  title: 'Familia – relația dintre bărbat și femeie: căsătoria, venirea pe lume a copiilor. Relații între frați, veri, alte rude apropiate'
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ppv.z17iv-d2-2
+- id: ppv.z17iv-d2-4
+  domain: D2
+  title: 'Alegerea prietenilor. Adeziunea la un grup: criterii de alegere'
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ppv.z17iv-d2-3
+- id: ppv.z17iv-d2-5
+  domain: D2
+  title: Autoritate și inițiativă. Lideri cu inițiative pozitive/negative
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - ppv.z17iv-d2-4
+- id: ppv.z17iv-d2-6
+  domain: D2
+  title: Integritate. Alegeri morale și acțiuni
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D2.6
+  prerequisites:
+  - ppv.z17iv-d2-5
+- id: ppv.z17iv-d2-7
+  domain: D2
+  title: Frumos, bine, adevăr. Manifestări, situații contrare și consecințe
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - ppv.z17iv-d2-6
+- id: ppv.z17iv-d2-8
+  domain: D2
+  title: Rolul disciplinei în viața personală
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.8
+  prerequisites:
+  - ppv.z17iv-d2-7

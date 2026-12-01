@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ouk-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z13oukv-d1-2
+id: ro-rel-v-ouk-teme-001
+title: 'Prima Familie: Adam și Eva'
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: 'Tema „Prima Familie: Adam și Eva” face parte, în programa de la clasa a V-a, din domeniul...'
+  options:
+  - id: a
+    text: Dumnezeu se face cunoscut omului
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: 'Acesta este celălalt domeniu al programei; în el se află, de exemplu, „Decalogul: importanța lui în viața omului”.'
+    misconception: amestec-domenii
+  - id: c
+    text: Niciunul dintre domeniile programei
+    feedback: Fiecare temă a programei aparține unui domeniu; aceasta este în „Dumnezeu se face cunoscut omului”.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: Tema este în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - V.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: 'Prima Familie: Adam și Eva'
+  - id: i3
+    text: 'Decalogul: importanța lui în viața omului'
+  - id: i2
+    text: Crearea lumii
+  - id: i4
+    text: Răspunsul omului la chemarea lui Dumnezeu
+  categories:
+  - id: c1
+    text: Dumnezeu se face cunoscut omului
+  - id: c2
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Două teme țin de „Dumnezeu se face cunoscut omului”, iar celelalte două de „Iubirea lui Dumnezeu și răspunsul omului”.
+  serves:
+  - V.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Dumnezeu se face cunoscut omului** (clasa a V-a), programa enumeră, printre altele: Crearea lumii; Prima Familie: Adam și Eva; Prietenia lui Dumnezeu cu Noe și Avraam; Iosif și frații săi – model de iertare; Moise, omul care a vorbit cu Dumnezeu.'
+  serves:
+  - V.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme NU face parte din domeniul „Dumnezeu se face cunoscut omului”?
+  options:
+  - id: a
+    text: 'Decalogul: importanța lui în viața omului'
+  - id: b
+    text: Crearea lumii
+    feedback: Această temă face parte din domeniul „Dumnezeu se face cunoscut omului”, iar întrebarea cere tema care nu face parte din el.
+  - id: c
+    text: Moise, omul care a vorbit cu Dumnezeu
+    feedback: Această temă face parte din domeniul „Dumnezeu se face cunoscut omului”, iar întrebarea cere tema care nu face parte din el.
+  answer:
+    correct:
+    - a
+  on_correct: '„Decalogul: importanța lui în viața omului” este în domeniul „Iubirea lui Dumnezeu și răspunsul omului”.'
+  serves:
+  - V.CS.1.2
+serves:
+- V.CS.1.2

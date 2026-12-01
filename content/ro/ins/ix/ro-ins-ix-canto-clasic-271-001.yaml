@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-canto-clasic-271-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-canto-clasic-271-001
+title: 'Structura programei: Canto clasic, clasa a IX-a'
+concepts:
+- ins.canto-clasic-271-ix-d1-1
+- ins.canto-clasic-271-ix-d2-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'În programa de Canto clasic pentru clasa a IX-a, competența specifică IX.CS.1.1 are textul «Controlul posturii și al respirației». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: 'Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale'
+  - id: b
+    text: 'Valorificarea capacităților tehnice și de interpretare vocală'
+    feedback: Acesta este textul lui CG.2; în programa de Canto clasic, IX.CS.1.1 nu se leagă de CG.2, ci de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Competența specifică nu se leagă de nicio competență generală din această programă
+    feedback: Fiecare competență specifică din programa de Canto clasic se leagă de o competență generală; IX.CS.1.1 este sub CG.1.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programa de Canto clasic pentru clasa a IX-a, IX.CS.1.1 se leagă de CG.1, «Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Programa de Canto clasic (clasa a IX-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează IX.CS.1.2, «Fonația și articulația corectă»?'
+  options:
+  - id: a
+    text: 'Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale'
+  - id: b
+    text: Competența specifică nu se leagă de nicio competență generală din această programă
+    feedback: La Canto clasic (clasa a IX-a) nu există competențe specifice fără competență generală; IX.CS.1.2 se leagă de CG.1.
+  - id: c
+    text: 'Valorificarea capacităților tehnice și de interpretare vocală'
+    feedback: CG.2 acoperă alt aspect al pregătirii la Canto clasic; competența «Fonația și articulația corectă» este sub CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'IX.CS.1.2 se află sub CG.1, «Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale», în programa de Canto clasic a clasei a IX-a.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: '**Canto clasic**, clasa a IX-a: programa are 2 competențe generale și 6 competențe specifice, iar conținutul este împărțit în 2 domenii de conținut (D1–D2). Fiecare competență specifică se leagă de o competență generală; de exemplu, IX.CS.1.3 («Formarea deprinderilor de utilizare a elementelor de limbaj») se leagă de CG.1. Când pregătești o temă, încadreaz-o întâi în domeniul ei, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: 'Pregătești anul final de studiu la Canto clasic (clasa a IX-a) și verifici cum se leagă IX.CS.1.3 («Formarea deprinderilor de utilizare a elementelor de limbaj») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: 'Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale'
+  - id: b
+    text: 'Valorificarea capacităților tehnice și de interpretare vocală'
+    feedback: CG.2 este o altă competență generală a programei de Canto clasic; IX.CS.1.3 rămâne legată de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Competența specifică nu se leagă de nicio competență generală din această programă
+    feedback: Orice competență specifică din programa de Canto clasic are o competență generală; pentru IX.CS.1.3 aceasta este CG.1.
+  answer:
+    correct:
+    - a
+  on_correct: 'La Canto clasic, în clasa a IX-a, IX.CS.1.3 este legată de CG.1, adică «Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale».'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

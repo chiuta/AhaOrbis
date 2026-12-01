@@ -1,0 +1,417 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-contrabas-253-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Contrabas (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Contrabas (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 253 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 253
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 5 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 253) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; items follow the source bullets one per bullet (repertoire lists are kept as one item per list). Re-checked against the Monitorul Oficial text on 2026-12-01. Concept-to-CS links are the project's own layer (each concept serves the CS it topically supports; every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Domain ids D4–D10 follow the order of the source (Game, Studii, Sonate, Concerte, Studii de orchestră, Piese universale, Piese românești); the 'Studii opționale' of the Simandl vol. V list are a separate item."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Aplicarea fluentă a pozițiilor pe tastieră și realizarea de schimburi curate și rapide pe întinderea instrumentului
+- id: X.CS.1.2
+  cg: CG.1
+  text: Controlarea tipurilor de arcuș și aplicarea diferitelor atacuri în tempo-uri variate.
+- id: X.CS.1.3
+  cg: CG.1
+  text: Interpretarea lucrărilor muzicale cu adecvare stilistică și expresivitate personală
+- id: X.CS.2.1
+  cg: CG.2
+  text: Exersarea intonației exacte în toate registrele, cu accent pe pasaje dificile sau tonalități modulate
+- id: X.CS.2.2
+  cg: CG.2
+  text: Utilizarea vibrato-ului și a legato-ului pentru expresivitate.
+domenii:
+- id: D1
+  area: Arte
+  title: Dezvoltarea și consolidarea tehnicii instrumentale
+  items:
+  - 'tehnici de arcuș avansate: détaché, spiccato, ponticello etc.'
+  - vibrato-ului cu funcție expresivă în repertoriu diferit
+  - registrelor instrumentului și exersarea pozițiilor înalte
+- id: D2
+  area: Arte
+  title: Aplicarea limbajului muzical în interpretare
+  items:
+  - controlul intonației în contexte armonice și modulații, cu sprijin auditiv, tehnologic și ghid intonativ
+  - repertorii din epoci diverse – adaptarea tehnicii ambelor brațe la stilul muzical
+  - audierea interpretărilor de referință și identificarea diferențelor stilistice
+- id: D3
+  area: Arte
+  title: Creativitate și identitate interpretativă
+  items:
+  - expresivitate prin frazare, agogică și articulație variată
+  - mimică, contact vizual, expresivitate nonverbală
+- id: D4
+  area: Arte
+  title: Game
+  items:
+  - Ștefan Thomasz - Gamele majore și minore melodice - (ed. String Virtuoso), https://stringvirtuoso.com/collections/stefan-thomasz
+  - 'Franz Simandl Gamele minore cu studiile respective: do minor, fa minor, si bemol minor, mi bemol minor, sol diez minor – caietul II'
+  - Joseph Prunner - Gamele majore în poziție fixă –red. Ion Cheptea (București)
+- id: D5
+  area: Arte
+  title: Studii
+  items:
+  - 'Franz Simandl – caietul II: sexta, septima, octava cu exercițiile și studiile respective'
+  - Franz Simandl, caietul II – Studii în triolete cu modele de arcuș
+  - Franz Simandl, caietul III – Studii pentru col legno, tremolo, staccato, ponticello, pizzicato
+  - Franz Simandl, caietul III – studiile a, b, c, d, e
+  - Hans Hermann, volumele I–II – exercițiile și studiile cu diferite modele de arcuș – studiul nr. 4, pag. 7
+  - Franz Simandl – Ornamente, caietul IV
+  - Storch-Hrabe – 32 Studii, nr. 10–14
+  - Franz Simandl, caietul V – exercițiile a, b, c, d, e și studiile mici nr. 1–4
+  - 'Studii opționale (facultative): Franz Simandl, caietul III – studiile 1, 2; Theodor Albin Findeisen, caietul IV – Studii Daumen'
+- id: D6
+  area: Arte
+  title: Sonate
+  items:
+  - Benedetto Marcello – Sonata Nr. 3
+  - Benedetto Marcello – Sonata Nr. 1
+  - Willem de Fesch – Sonata în Mi minor
+- id: D7
+  area: Arte
+  title: Concerte
+  items:
+  - Friedrich Seitz – Concert Nr. 2
+  - Jean-Baptiste Breval – Concertino în Do major, p. II–III
+  - Oskar Rieding – Concert în Si minor, p. II–III
+  - Antonio Vivaldi – Concert în Re major
+- id: D8
+  area: Arte
+  title: Studii de orchestră
+  items:
+  - Joseph Haydn - Simfonia "Surpriza" (nr. 94)
+  - Ludwig van Beethoven – Simfonia nr. 5 în do minor
+  - Ludwig van Beethoven - Simfonia nr. 6 "Pastorala" (fragmente)
+  - Johannes Brahms – Simfonia nr. 2 în Re major
+- id: D9
+  area: Arte
+  title: Piese din literatura universală
+  items:
+  - Evaristo Felice Dall`Abaco – Grave
+  - Johann Sebastian Bach – Bourrée
+  - Ludwig van Beethoven – Menuet
+  - Arcangelo Corelli – Sarabandă
+  - Joseph Haydn – Arie
+- id: D10
+  area: Arte
+  title: Piese din literatura românească
+  items:
+  - Gabriel Mălăncioiu – Snorkeling with Hefaistos - Curly Myths (Universal Edition) https://www.universaledition.com/en/Curly-myths/P0259229
+  - 'Gabriel Mălăncioiu – Afrodita’s Secret: Bio Harmonics Scrub - Curly Myths (Universal Edition)'
+  - Zeno Vancea – Cântec de leagăn
+  - Sigismund Toduță – Adagio
+concepte:
+- id: ins.contrabas-253-x-d1-1
+  domain: D1
+  title: 'tehnici de arcuș avansate: détaché, spiccato, ponticello etc.'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.1
+- id: ins.contrabas-253-x-d1-2
+  domain: D1
+  title: vibrato-ului cu funcție expresivă în repertoriu diferit
+  serves:
+  - X.CS.2.2
+  covers:
+  - D1.2
+- id: ins.contrabas-253-x-d1-3
+  domain: D1
+  title: registrelor instrumentului și exersarea pozițiilor înalte
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+- id: ins.contrabas-253-x-d2-1
+  domain: D2
+  title: controlul intonației în contexte armonice și modulații, cu sprijin auditiv, tehnologic și ghid intonativ
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: ins.contrabas-253-x-d2-2
+  domain: D2
+  title: repertorii din epoci diverse – adaptarea tehnicii ambelor brațe la stilul muzical
+  serves:
+  - X.CS.1.3
+  covers:
+  - D2.2
+- id: ins.contrabas-253-x-d2-3
+  domain: D2
+  title: audierea interpretărilor de referință și identificarea diferențelor stilistice
+  serves:
+  - X.CS.1.3
+  covers:
+  - D2.3
+- id: ins.contrabas-253-x-d3-1
+  domain: D3
+  title: expresivitate prin frazare, agogică și articulație variată
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D3.1
+- id: ins.contrabas-253-x-d3-2
+  domain: D3
+  title: mimică, contact vizual, expresivitate nonverbală
+  serves:
+  - X.CS.1.3
+  covers:
+  - D3.2
+- id: ins.contrabas-253-x-d4-1
+  domain: D4
+  title: Ștefan Thomasz - Gamele majore și minore melodice - (ed. String Virtuoso), https://stringvirtuoso.com/collections/stefan-thomasz
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.1
+- id: ins.contrabas-253-x-d4-2
+  domain: D4
+  title: 'Franz Simandl Gamele minore cu studiile respective: do minor, fa minor, si bemol minor, mi bemol minor, sol diez minor – caietul II'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.2
+- id: ins.contrabas-253-x-d4-3
+  domain: D4
+  title: Joseph Prunner - Gamele majore în poziție fixă –red. Ion Cheptea (București)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.3
+- id: ins.contrabas-253-x-d5-1
+  domain: D5
+  title: 'Franz Simandl – caietul II: sexta, septima, octava cu exercițiile și studiile respective'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D5.1
+- id: ins.contrabas-253-x-d5-2
+  domain: D5
+  title: Franz Simandl, caietul II – Studii în triolete cu modele de arcuș
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.2
+- id: ins.contrabas-253-x-d5-3
+  domain: D5
+  title: Franz Simandl, caietul III – Studii pentru col legno, tremolo, staccato, ponticello, pizzicato
+  serves:
+  - X.CS.1.2
+  - X.CS.2.2
+  covers:
+  - D5.3
+- id: ins.contrabas-253-x-d5-4
+  domain: D5
+  title: Franz Simandl, caietul III – studiile a, b, c, d, e
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.4
+- id: ins.contrabas-253-x-d5-5
+  domain: D5
+  title: Hans Hermann, volumele I–II – exercițiile și studiile cu diferite modele de arcuș – studiul nr. 4, pag. 7
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.5
+- id: ins.contrabas-253-x-d5-6
+  domain: D5
+  title: Franz Simandl – Ornamente, caietul IV
+  serves:
+  - X.CS.2.2
+  covers:
+  - D5.6
+- id: ins.contrabas-253-x-d5-7
+  domain: D5
+  title: Storch-Hrabe – 32 Studii, nr. 10–14
+  serves:
+  - X.CS.2.1
+  covers:
+  - D5.7
+- id: ins.contrabas-253-x-d5-8
+  domain: D5
+  title: Franz Simandl, caietul V – exercițiile a, b, c, d, e și studiile mici nr. 1–4
+  serves:
+  - X.CS.1.1
+  covers:
+  - D5.8
+- id: ins.contrabas-253-x-d5-9
+  domain: D5
+  title: 'Studii opționale (facultative): Franz Simandl, caietul III – studiile 1, 2; Theodor Albin Findeisen, caietul IV – Studii Daumen'
+  serves:
+  - X.CS.1.3
+  covers:
+  - D5.9
+- id: ins.contrabas-253-x-d6-1
+  domain: D6
+  title: Benedetto Marcello – Sonata Nr. 3
+  serves:
+  - X.CS.1.3
+  covers:
+  - D6.1
+- id: ins.contrabas-253-x-d6-2
+  domain: D6
+  title: Benedetto Marcello – Sonata Nr. 1
+  serves:
+  - X.CS.1.3
+  covers:
+  - D6.2
+- id: ins.contrabas-253-x-d6-3
+  domain: D6
+  title: Willem de Fesch – Sonata în Mi minor
+  serves:
+  - X.CS.1.3
+  covers:
+  - D6.3
+- id: ins.contrabas-253-x-d7-1
+  domain: D7
+  title: Friedrich Seitz – Concert Nr. 2
+  serves:
+  - X.CS.1.3
+  covers:
+  - D7.1
+- id: ins.contrabas-253-x-d7-2
+  domain: D7
+  title: Jean-Baptiste Breval – Concertino în Do major, p. II–III
+  serves:
+  - X.CS.1.3
+  covers:
+  - D7.2
+- id: ins.contrabas-253-x-d7-3
+  domain: D7
+  title: Oskar Rieding – Concert în Si minor, p. II–III
+  serves:
+  - X.CS.1.3
+  covers:
+  - D7.3
+- id: ins.contrabas-253-x-d7-4
+  domain: D7
+  title: Antonio Vivaldi – Concert în Re major
+  serves:
+  - X.CS.1.3
+  covers:
+  - D7.4
+- id: ins.contrabas-253-x-d8-1
+  domain: D8
+  title: Joseph Haydn - Simfonia "Surpriza" (nr. 94)
+  serves:
+  - X.CS.2.1
+  - X.CS.1.3
+  covers:
+  - D8.1
+- id: ins.contrabas-253-x-d8-2
+  domain: D8
+  title: Ludwig van Beethoven – Simfonia nr. 5 în do minor
+  serves:
+  - X.CS.2.1
+  - X.CS.1.3
+  covers:
+  - D8.2
+- id: ins.contrabas-253-x-d8-3
+  domain: D8
+  title: Ludwig van Beethoven - Simfonia nr. 6 "Pastorala" (fragmente)
+  serves:
+  - X.CS.2.1
+  - X.CS.1.3
+  covers:
+  - D8.3
+- id: ins.contrabas-253-x-d8-4
+  domain: D8
+  title: Johannes Brahms – Simfonia nr. 2 în Re major
+  serves:
+  - X.CS.2.1
+  - X.CS.1.3
+  covers:
+  - D8.4
+- id: ins.contrabas-253-x-d9-1
+  domain: D9
+  title: Evaristo Felice Dall`Abaco – Grave
+  serves:
+  - X.CS.2.2
+  covers:
+  - D9.1
+- id: ins.contrabas-253-x-d9-2
+  domain: D9
+  title: Johann Sebastian Bach – Bourrée
+  serves:
+  - X.CS.1.2
+  covers:
+  - D9.2
+- id: ins.contrabas-253-x-d9-3
+  domain: D9
+  title: Ludwig van Beethoven – Menuet
+  serves:
+  - X.CS.1.3
+  covers:
+  - D9.3
+- id: ins.contrabas-253-x-d9-4
+  domain: D9
+  title: Arcangelo Corelli – Sarabandă
+  serves:
+  - X.CS.2.2
+  covers:
+  - D9.4
+- id: ins.contrabas-253-x-d9-5
+  domain: D9
+  title: Joseph Haydn – Arie
+  serves:
+  - X.CS.1.3
+  covers:
+  - D9.5
+- id: ins.contrabas-253-x-d10-1
+  domain: D10
+  title: Gabriel Mălăncioiu – Snorkeling with Hefaistos - Curly Myths (Universal Edition) https://www.universaledition.com/en/Curly-myths/P0259229
+  serves:
+  - X.CS.1.3
+  covers:
+  - D10.1
+- id: ins.contrabas-253-x-d10-2
+  domain: D10
+  title: 'Gabriel Mălăncioiu – Afrodita’s Secret: Bio Harmonics Scrub - Curly Myths (Universal Edition)'
+  serves:
+  - X.CS.1.3
+  covers:
+  - D10.2
+- id: ins.contrabas-253-x-d10-3
+  domain: D10
+  title: Zeno Vancea – Cântec de leagăn
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D10.3
+- id: ins.contrabas-253-x-d10-4
+  domain: D10
+  title: Sigismund Toduță – Adagio
+  serves:
+  - X.CS.1.3
+  covers:
+  - D10.4

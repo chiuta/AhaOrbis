@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-fagot-260-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-fagot-260-001
+title: 'Structura programei: Fagot, clasa a XI-a'
+concepts:
+- ins.fagot-260-xi-d2-1
+- ins.fagot-260-xi-d2-3
+- ins.fagot-260-xi-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.2
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.2.2: «Realizează interpretări personale, bazate pe înțelegerea contextului stilistic și istoric al lucrărilor»?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+  - id: b
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: c
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+    feedback: Aceasta este CG.1; XI.CS.2.2 se leagă de CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programa clasei a XI-a, XI.CS.2.2 se leagă de CG.2: «Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'Care dintre aceste competențe specifice din programa clasei a XI-a se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale»?'
+  options:
+  - id: a
+    text: Realizează interpretări personale, bazate pe înțelegerea contextului stilistic și istoric al lucrărilor
+    feedback: XI.CS.2.2 se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Demonstrează autonomie și creativitate în abordarea repertoriului solistic și de ansamblu
+    feedback: XI.CS.2.3 se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Analizează limbajul muzical din perspectiva epocii, genului și stilului interpretativ
+  answer:
+    correct:
+    - c
+  on_correct: XI.CS.1.2 («Analizează limbajul muzical din perspectiva epocii, genului și stilului interpretativ») se leagă de CG.1 în programa de Fagot.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'La **Fagot**, clasa a XI-a, programa (anexa nr. 260) are 2 competențe generale și 6 competențe specifice. Codul unei competențe specifice se citește pe segmente: în XI.CS.2.1 apar clasa (XI), numărul competenței generale (2, adică CG.2) și numărul de ordine al competenței în cadrul ei (1). Conținutul este grupat în 3 domenii, printre care «Tehnică instrumentală», «Elemente de limbaj muzical». Când pregătești o temă, încadrează întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: În programa clasei a XI-a la Fagot, conținutul «contraste expresive pentru redarea caracterului» este asociat unei singure competențe specifice. Care este aceea?
+  options:
+  - id: a
+    text: Valorifică resursele proprii de expresie și tehnică instrumentală pentru transmiterea intenției artistice
+  - id: b
+    text: Realizează interpretări personale, bazate pe înțelegerea contextului stilistic și istoric al lucrărilor
+    feedback: XI.CS.2.2 nu este legată de conținutul «contraste expresive pentru redarea caracterului»; programa leagă acest conținut de XI.CS.2.1.
+    misconception: cg-confundata
+  - id: c
+    text: Integrează conștient elementele de tehnică și expresie în interpretarea lucrărilor de complexitate medie
+    feedback: XI.CS.1.1 nu este legată de conținutul «contraste expresive pentru redarea caracterului»; programa leagă acest conținut de XI.CS.2.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Conținutul «contraste expresive pentru redarea caracterului» se leagă de XI.CS.2.1: «Valorifică resursele proprii de expresie și tehnică instrumentală pentru transmiterea intenției artistice».'
+  review_card: true
+serves:
+- XI.CS.1.2
+- XI.CS.2.1
+- XI.CS.2.2

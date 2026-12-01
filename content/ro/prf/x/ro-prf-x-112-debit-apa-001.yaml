@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-protectia-mediului-112-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-112-debit-apa-001
+title: Debitul unui curs de apă
+concepts:
+- prf.112x-d3-1
+misconceptions:
+- id: debit-unitati
+  description: Elevul confundă debitul cu alte mărimi ale cursului de apă (adâncime, temperatură) sau amestecă unitățile de volum și de timp.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Ce măsoară debitul unui curs de apă?
+  options:
+  - id: a
+    text: Adâncimea medie a apei într-un punct al albiei
+    feedback: Adâncimea este o lungime.
+    misconception: debit-unitati
+  - id: b
+    text: Volumul de apă care trece printr-o secțiune în unitatea de timp
+  - id: c
+    text: Temperatura apei în secțiunea râului
+    feedback: Temperatura este o altă mărime.
+  answer:
+    correct:
+    - b
+  on_correct: Debitul este volum pe unitatea de timp.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Într-o secțiune trec **120 m³** de apă în **60 s**. Care este debitul, în **m³/s**?
+  answer:
+    value: 2
+  verify:
+    sympy: 120/60
+  hints:
+  - $Q = V/t$.
+  on_correct: $120/60 = 2$ m³/s.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.1
+  prompt: '**Debitul** $Q = V/t$ se exprimă în m³/s. Măsurătorile pe teren se fac în echipă, cu echipament de protecție și sub îndrumarea profesorului, în special lângă ape.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Dacă într-un râu volumul trecut într-o secundă crește, ce se întâmplă cu debitul?
+  options:
+  - id: a
+    text: Crește
+  - id: b
+    text: Scade
+    feedback: Debitul este proporțional cu volumul trecut în unitatea de timp.
+  - id: c
+    text: Rămâne constant
+    feedback: Volumul pe secundă este chiar debitul.
+  answer:
+    correct:
+    - a
+  on_correct: Mai mult volum pe secundă înseamnă debit mai mare.
+  review_card: true
+serves:
+- X.CS.3.1

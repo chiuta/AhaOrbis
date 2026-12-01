@@ -1,0 +1,89 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-x-teorema-cosinusului-001
+title: 'Teorema cosinusului: a treia latură a unui triunghi'
+concepts:
+- mat.x-d1-1
+misconceptions:
+- id: semn-unghi-obtuz
+  description: Elevul ignoră semnul lui $\cos\gamma$ pentru un unghi obtuz și scade termenul $2ab\cos\gamma$ în loc să îl adune.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: În teorema lui Pitagora generalizată, $c^2=a^2+b^2-2ab\cos\gamma$. Pentru ce valoare a unghiului $\gamma$ dispare ultimul termen?
+  options:
+  - id: a
+    text: 60°
+    feedback: Pentru 60° avem $\cos 60^\circ=\tfrac12\neq 0$, deci termenul rămâne.
+  - id: b
+    text: 180°
+    feedback: Pentru 180° avem $\cos 180^\circ=-1$.
+  - id: c
+    text: 90°
+  answer:
+    correct:
+    - c
+  on_correct: La 90° avem $\cos\gamma=0$ și rămâne teorema lui Pitagora.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Într-un triunghi, laturile $a=5$ și $b=8$ formează un unghi de $60^\circ$. Cât este latura $c$ opusă acestui unghi?
+  answer:
+    value: 7
+  verify:
+    sympy: sqrt(5**2+8**2-2*5*8*cos(pi/3))
+  hints:
+  - Calculează întâi $c^2$, cu $\cos 60^\circ=\tfrac12$.
+  on_correct: $c^2=25+64-40=49$, deci $c=7$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.1
+  prompt: '**Teorema cosinusului:** într-un triunghi cu laturile $a$, $b$, $c$ și unghiul $\gamma$ opus laturii $c$, are loc $c^2=a^2+b^2-2ab\cos\gamma$. Pentru un unghi obtuz, $\cos\gamma<0$, deci termenul $-2ab\cos\gamma$ **se adună**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.5.1
+  difficulty: 3
+  prompt: Laturile $a=3$ și $b=5$ formează un unghi de $120^\circ$ ($\cos 120^\circ=-\tfrac12$). Cât este $c^2$?
+  options:
+  - id: a
+    text: '19'
+    feedback: '19 apare dacă scazi $15$: pentru un unghi obtuz cosinusul este negativ, deci termenul se adună.'
+    misconception: semn-unghi-obtuz
+  - id: b
+    text: '49'
+  - id: c
+    text: '34'
+    feedback: 34 = $9+25$ ignoră termenul cu cosinus.
+  answer:
+    correct:
+    - b
+  on_correct: $c^2=9+25-2\cdot3\cdot5\cdot(-\tfrac12)=34+15=49$.
+  review_card: true
+serves:
+- X.CS.2.1
+- X.CS.3.1
+- X.CS.5.1

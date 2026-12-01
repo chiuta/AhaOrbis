@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-comunicare-007-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-metode-limbaj-prescolar-001
+title: Metode pentru dezvoltarea limbajului la preșcolari
+concepts:
+- ped.v1a007x-d1-1
+misconceptions:
+- id: confuzie-metode
+  description: Elevul alege activități nepotrivite vârstei preșcolare (memorare mecanică, dictare) sau formulează obiective vagi, care nu pot fi observate.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce activitate este cea mai potrivită pentru a dezvolta vocabularul unor copii de 5 ani?
+  options:
+  - id: a
+    text: O povestire spusă cu intonație, urmată de întrebări
+  - id: b
+    text: O listă lungă de cuvinte de memorat pe de rost
+    feedback: Memorarea fără context nu este adecvată vârstei.
+    misconception: confuzie-metode
+  - id: c
+    text: O dictare de propoziții lungi, pe caiet
+    feedback: Dictarea nu este o activitate preșcolară.
+    misconception: confuzie-metode
+  answer:
+    correct:
+    - a
+  on_correct: Povestirea cu întrebări îmbogățește vocabularul în context.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Potrivește metoda cu descrierea ei.
+  left:
+  - id: l1
+    text: Povestirea
+  - id: l2
+    text: Conversația
+  - id: l3
+    text: Jocul didactic
+  right:
+  - id: r1
+    text: educatorul relatează o întâmplare, cu intonație
+  - id: r2
+    text: schimb de replici între educator și copii
+  - id: r3
+    text: activitate cu reguli, care exersează o abilitate
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Metodele diferă după rolul copilului și al educatorului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  prompt: Limbajul preșcolarilor se dezvoltă prin **povestire**, **conversație**, **joc didactic** și lectură expresivă. Activitățile pornesc de la experiența copilului și îl fac participant activ.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 2
+  prompt: Care este un obiectiv operațional bine formulat pentru o activitate de limbaj?
+  options:
+  - id: a
+    text: Copilul să denumească trei animale din imagine
+  - id: b
+    text: Copilul să înțeleagă lumea animalelor
+    feedback: Este prea vag și nu poate fi observat.
+    misconception: confuzie-metode
+  - id: c
+    text: Să-i placă povestea
+    feedback: Nu este măsurabil.
+    misconception: confuzie-metode
+  answer:
+    correct:
+    - a
+  on_correct: Obiectivul operațional descrie un comportament observabil.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

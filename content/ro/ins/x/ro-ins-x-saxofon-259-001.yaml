@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-saxofon-259-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-saxofon-259-001
+title: 'Saxofonul: coloana de aer, tempoul și schimbările de măsură'
+concepts:
+- ins.saxofon-259-x-d1-1
+- ins.saxofon-259-x-d2-1
+- ins.saxofon-259-x-d2-2
+misconceptions:
+- id: dinamica-gura
+  description: Elevul crede că dinamica la saxofon se schimbă doar prin mișcarea degetelor sau a gurii, nu prin coloana de aer.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce controlează în principal variațiile de dinamică la saxofon?
+  options:
+  - id: a
+    text: coloana de aer, sprijinită de o ambușură stabilă
+  - id: b
+    text: forța degetelor pe clape
+    feedback: Degetele schimbă înălțimea, nu intensitatea.
+    misconception: dinamica-gura
+  - id: c
+    text: apăsarea mai tare a dinților pe muștiuc
+    feedback: Apăsarea excesivă încordează sunetul și obosește ambușura.
+    misconception: dinamica-gura
+  answer:
+    correct:
+    - a
+  on_correct: Dinamica vine din controlul coloanei de aer, iar ambușura se antrenează pentru rezistență.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: O frază de 8 măsuri de 4/4 se cântă la 60 de bătăi pe minut, fără respirație. Cât trebuie să ții coloana de aer, în secunde?
+  answer:
+    value: 32
+  verify:
+    sympy: 8*4
+  hints:
+  - Sunt $8\cdot4$ timpi, iar la 60 pe minut un timp durează 1 secundă.
+  on_correct: $8\cdot4=32$ timpi, adică 32 de secunde.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  - X.CS.1.3
+  prompt: Saxofonistul controlează **coloana de aer** după nevoile textului muzical și își dezvoltă **rezistența ambușurii**. Tipurile de **articulație** (legato, staccato, tenuto) se realizează cu vârful limbii pe trestie, iar **omogenizarea registrelor** înseamnă un timbru unitar de la grav la acut. Fraze complexe, variații dinamice și schimbări de măsură sau tempo cer o gestionare atentă a aerului.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: La tempoul de 90 de bătăi pe minut, cât durează o măsură de 3/4, în secunde?
+  answer:
+    value: 2
+  verify:
+    sympy: 3*60/90
+  hints:
+  - O măsură de 3/4 are trei timpi.
+  on_correct: Un timp durează $60/90=2/3$ s, deci $3\cdot\dfrac{2}{3}=2$ s.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

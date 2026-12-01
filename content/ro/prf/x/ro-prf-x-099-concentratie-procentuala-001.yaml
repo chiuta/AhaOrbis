@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-chimie-industriala-99-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-099-concentratie-procentuala-001
+title: Concentrația procentuală a unei soluții
+concepts:
+- prf.099x-d1-1
+misconceptions:
+- id: conc-solvent
+  description: Elevul confundă masa soluției cu masa solventului (sau a dizolvatului), de aceea împarte la masa solventului în loc de masa soluției.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce reprezintă masa soluției?
+  options:
+  - id: a
+    text: Doar masa solventului, fără substanța dizolvată
+    feedback: Soluția include și substanța dizolvată.
+    misconception: conc-solvent
+  - id: b
+    text: Doar masa dizolvatului, fără solventul din soluție
+    feedback: Masa soluției cuprinde și solventul.
+  - id: c
+    text: Suma dintre masa dizolvatului și masa solventului
+  answer:
+    correct:
+    - c
+  on_correct: Masa soluției = dizolvat + solvent.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Se dizolvă **20 g** de sare în **180 g** de apă. Care este concentrația procentuală a soluției, în **%**?
+  answer:
+    value: 10
+  verify:
+    sympy: 20*100/(20+180)
+  hints:
+  - $c = m_d/m_s \cdot 100$, cu $m_s = m_d + m_{apă}$.
+  on_correct: $m_s = 200$ g, deci $c = 20/200 \cdot 100 = 10\%$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Concentrația procentuală** $c = \dfrac{m_d}{m_s}\cdot 100$, unde $m_s = m_d + m_{solvent}$. Substanțele chimice se manipulează numai în laborator, cu echipament de protecție și sub supravegherea profesorului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Dacă se adaugă apă într-o soluție, ce se întâmplă cu concentrația procentuală?
+  options:
+  - id: a
+    text: Scade
+  - id: b
+    text: Crește
+    feedback: Masa dizolvatului rămâne aceeași, iar masa soluției crește.
+  - id: c
+    text: Rămâne neschimbată
+    feedback: Concentrația depinde de raportul dintre dizolvat și soluție.
+  answer:
+    correct:
+    - a
+  on_correct: Prin diluare, concentrația scade.
+  review_card: true
+serves:
+- X.CS.1.1

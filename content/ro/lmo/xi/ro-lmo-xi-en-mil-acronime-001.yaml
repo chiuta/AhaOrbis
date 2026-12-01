@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted. NEEDS NATIVE-SPEAKER REVIEW: the target-language text was written by an AI and not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-en-mil-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-xi-en-mil-acronime-001
+title: Military acronyms in mission reports (engleză, profil militar)
+concepts:
+- lmo.en-mil-d2-12
+- lmo.en-mil-d2-3
+misconceptions:
+- id: confuzie
+  description: Elevul confundă termenul cu unul asemănător din vocabularul militar.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Ce înseamnă acronimul *CO* în limbajul militar?
+  options:
+  - id: a
+    text: Central Office
+    feedback: '*CO* înseamnă *Commanding Officer* (comandant), nu „Central Office”.'
+    misconception: confuzie
+  - id: b
+    text: Commanding Officer
+  - id: c
+    text: Combat Order
+    feedback: '*CO* înseamnă *Commanding Officer* (comandant), nu „Combat Order”.'
+    misconception: confuzie
+  answer:
+    correct:
+    - b
+  on_correct: '*CO* = *Commanding Officer* (comandantul unității).'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Ce înseamnă acronimul *NCO*?
+  options:
+  - id: a
+    text: Non-Commissioned Officer
+  - id: b
+    text: National Command Order
+    feedback: '*NCO* înseamnă *Non-Commissioned Officer* (subofițer), nu „National Command Order”.'
+    misconception: confuzie
+  - id: c
+    text: New Class Officer
+    feedback: '*NCO* înseamnă *Non-Commissioned Officer* (subofițer), nu „New Class Officer”.'
+    misconception: confuzie
+  answer:
+    correct:
+    - a
+  on_correct: '*NCO* = *Non-Commissioned Officer* (subofițer).'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: '**Acronimele** (*CO*, *NCO*, *HQ*) fac rapoartele de misiune scurte, precise și ușor de înțeles între militarii care folosesc aceeași terminologie. Ele trebuie învățate împreună cu forma lor completă (de exemplu *HQ* = *Headquarters*).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Ce înseamnă *HQ* într-un raport?
+  options:
+  - id: a
+    text: High Quality (înaltă calitate)
+    feedback: HQ înseamnă Headquarters (cartierul general), nu „High Quality”.
+    misconception: confuzie
+  - id: b
+    text: Heavy Quarter (cartierul greu)
+    feedback: HQ înseamnă Headquarters (cartierul general), nu „Heavy Quarter”.
+    misconception: confuzie
+  - id: c
+    text: Headquarters (cartierul general)
+  answer:
+    correct:
+    - c
+  on_correct: '*HQ* = *Headquarters* (cartierul general).'
+serves:
+- XI.CS.2.1

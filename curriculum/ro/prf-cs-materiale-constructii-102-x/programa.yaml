@@ -1,0 +1,159 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-materiale-constructii-102-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Materiale de construcții, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 102: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Materiale de construcții (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_102_Materiale_de_construc%C8%9Bii_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 102 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (11 content headings in 3 module domains: 3 + 5 + 3; lettered/numbered sub-points are joined in the item; the minimum-resource lists, SPP outcome codes and methodological suggestions are left out; the source spelling, e.g. 'pentru pentru', is kept). Modules I and II (URÎ 4 and 6) both sit under CG.1 and Module III (URÎ 7) under CG.2 because the CS numbers are fixed by existing lessons. Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 4: Aplicarea tratamentelor termice; URÎ 6: Exploatarea echipamentelor și utilajelor'
+- id: CG.2
+  text: 'URÎ 7: Chimia sistemelor silicatice'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Tratamente termice (130 ore pe an)'
+- id: X.CS.1.2
+  cg: CG.1
+  text: 'Modulul II: Exploatarea echipamentelor și utilajelor (78 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul III: Chimia sistemelor silicatice (52 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Tratamente termice'
+  items:
+  - 'Operații termice din industria materialelor de construcții: a. Uscarea b. Deshidratarea c. Topirea d. Recoacerea e. Arderea'
+  - 'Utilaje în care se desfășoară operațiile termice: a. Uscătoare b. Fierbătoare c. Cuptoare d. Tipare încălzitoare f. Autoclave'
+  - 'Executarea operațiilor termice: a. Selectarea mijloacelor de muncă conform sarcinii de lucru b. Efectuarea operației termice conform procedurii de lucru c. Deservirea utilajelor în care se desfășoară operațiile termice d. Curățirea utilajului'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Exploatarea echipamentelor și utilajelor'
+  items:
+  - 'Evaluarea stării tehnice a utilajelor și a instalațiilor a) Prescripții tehnice privind construcția, funcționarea și exploatarea utilajelor și instalațiilor din industria materialelor de construcții b) Combaterea uzurii utilajelor: alegerea de materiale rezistente la uzură; prelucrarea și tratarea suprafețelor'
+  - Lucrări de exploatare, întreținere și reparații a utilajelor și instalațiilor a) Plan de întreținere și reparații (curente și capitale) ale utilajelor și instalațiilor b) Necesarul de resurse umane, materiale și de timp c) Executarea lucrărilor de exploatare, întreținere și reparații d) Măsuri de securitate și sănătate în muncă, stingerea incendiilor și de protecția mediului
+  - 'Măsurarea parametrilor tehnologici a) Parametri tehnologici: presiune, temperatură, debit, nivel, umiditate, grad de umplere, compoziția gazelor de ardere; unitățile de măsură în care se exprimă (conform Standardelor Internaționale) b) Metode de măsurare c) Mijloace de măsurare: alegerea mijloacelor de măsurare și stabilirea domeniului de măsurare; principiul de funcționare și etalonarea mijloacelor de măsurare d) Măsurarea parametrilor tehnologici – măsurarea mărimilor fizico-chimice cu: contoare pentru lichide și gaze; debitmetre; termometre; manometre; pH-metre; analizoare de gaze e) Interpretarea rezultatelor măsurării'
+  - 'Sistemele de reglare automată (SRA) a proceselor din industria sticlei, ceramicii și lianților a) Mărimi ale procesului reglat: de intrare, de ieșire, de comandă, perturbatoare b) Metode de reglare - manuală, automată c) Schema bloc și clasificarea SRA d) Legi de reglare: P, PI, PD, PID, realizarea legilor de reglare tipizate prin intermediul regulatoarelor electronice e) Elementele componente ale sistemului de reglare automată, conform schemei bloc (descriere și utilizare): traductoare (de temperatură, de presiune, de debit, de nivel, de umiditate, de grad de umplere, analizoare de gaze); amplificatoare/ convertoare; regulatoare; elemente de execuție f) Tipuri de SRA: automată, cu program variabil, de urmărire; în funcție de viteza de răspuns: pentru procese lente; după numărul mărimilor reglate: simple, multiple; după tipul acțiunii și numărul de bucle: continuă, discontinuă, singulară, multiplă; în funcție de variația în timp: cu stabilizare'
+  - 'Modalități de conducere automată a unor procese din industria sticlei, ceramicii și lianților a) Descrierea sistemelor de urmărire și reglare a parametrilor proceselor cu desfășurare discontinuă b) Scheme bloc pentru reglarea automată a principalilor parametri tehnologici ai proceselor cu desfășurare continuă c) Scheme bloc pentru reglarea automată a presiunii, debitului, nivelului, temperaturii d) Metode evoluate de conducere a proceselor tehnologice din industria materialelor de construcții: reglare după perturbație, de raport, în cascadă, conducerea procesului cu calculator de proces'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Chimia sistemelor silicatice'
+  items:
+  - Noțiuni de chimia silicaților a. Structura silicaților b. Efecte termice care însoțesc transformările fizico-chimice ale silicaților c. Legea fazelor – Aplicarea legii fazelor în sistemele de silicați d. Reprezentarea grafică a diagramelor de stare a sistemelor de silicați e. Interpretarea diagramelor de stare a sistemelor de silicați
+  - Calcule tehnologice pentru pentru obținerea sticlei 1. Transformări fizico-chimice care au loc în timpul procesului de topire al amestecului de materii prime 2. Calculul compoziției amestecului de materii prime pentru obținerea sticlei
+  - Calcule tehnologice pentru pentru obținerea maselor ceramice 1. Transformări fizico-chimice care au loc în timpul procesului de ardere al maselor ceramice 2. Calculul compoziției amestecului de materii prime pentru obținerea maselor ceramice
+concepte:
+- id: prf.102x-d1-1
+  domain: D1
+  title: Operații termice din industria materialelor de construcții
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.102x-d1-2
+  domain: D1
+  title: Utilaje în care se desfășoară operațiile termice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.102x-d1-1
+- id: prf.102x-d1-3
+  domain: D1
+  title: Executarea operațiilor termice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.102x-d1-2
+- id: prf.102x-d2-1
+  domain: D2
+  title: Evaluarea stării tehnice a utilajelor și instalațiilor
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: prf.102x-d2-2
+  domain: D2
+  title: Exploatarea, întreținerea și repararea utilajelor și instalațiilor
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.102x-d2-1
+- id: prf.102x-d2-3
+  domain: D2
+  title: Măsurarea parametrilor tehnologici
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.102x-d2-2
+- id: prf.102x-d2-4
+  domain: D2
+  title: Sistemele de reglare automată (SRA)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.102x-d2-3
+- id: prf.102x-d2-5
+  domain: D2
+  title: Conducerea automată a proceselor din industria sticlei, ceramicii și lianților
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.102x-d2-4
+- id: prf.102x-d3-1
+  domain: D3
+  title: 'Noțiuni de chimia silicaților: structură, efecte termice, legea fazelor, diagrame de stare'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.1
+- id: prf.102x-d3-2
+  domain: D3
+  title: Calcule tehnologice pentru obținerea sticlei
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.102x-d3-1
+- id: prf.102x-d3-3
+  domain: D3
+  title: Calcule tehnologice pentru obținerea maselor ceramice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.102x-d3-2

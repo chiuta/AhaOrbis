@@ -1,0 +1,139 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-efs-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: efs
+  variant: gimnaziu
+  title: Educație fizică și sport, clasa a VIII-a, gimnaziu
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 2
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Educație fizică și sport, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-SI-SPORT-clasele-a-V-a-a-VIII-a.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. The competence table has one column per class; CG and the CS of class VIII were separated by column position and are verbatim (spelling normalised); hours per week: 2 (presentation note). The six content domains are those listed in the presentation note; the sport-by-sport content tables are not modelled (one concept per domain). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since. On 2026-12-01 the concept-to-CS links that shared no vocabulary with the competence they pointed to (while another CS of the programme did) were re-pointed to the CS with the highest shared vocabulary; links without lexical evidence were left as they were."
+competente_generale:
+- id: CG.1
+  text: Utilizarea efectelor favorabile ale educației fizice și sportului în practicarea constantă a exercițiilor fizice, pentru optimizarea stării de sănătate
+- id: CG.2
+  text: Utilizarea achizițiilor specifice educației fizice și sportului în vederea propriei dezvoltări fizice armonioase și a capacității motrice
+- id: CG.3
+  text: Demonstrarea unui comportament adecvat regulilor specifice, pe parcursul organizării, practicării și participării ca spectator la activitățile de educație fizică și sport
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Adoptarea unui stil de viață cotidian favorabil menținerii și optimizării stării de sănătate
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Expunerea progresivă, pe parcursul activităților de educație fizică, la influențele agresive ale unor factori de mediu
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Aplicarea noțiunilor specifice dezvoltării fizice armonioase în contexte diferite
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Utilizarea măsurilor și mijloacelor de dezvoltare fizică armonioasă în concordanță cu particularitățile și interesele individuale
+- id: VIII.CS.2.3
+  cg: CG.2
+  text: Efectuarea exercițiilor pentru dezvoltarea calităților motrice combinate
+- id: VIII.CS.2.4
+  cg: CG.2
+  text: Aplicarea procedeelor tehnice și acțiunilor tactice în practicarea globală a disciplinelor sportive studiate
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Îndeplinirea de roluri în organizarea și desfășurarea activităților de învățare, întrecerilor și concursurilor
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Aplicarea constantă pe parcursul activităților, întrecerilor și concursurilor a prevederilor regulamentare
+- id: VIII.CS.3.3
+  cg: CG.3
+  text: Manifestarea atitudinii de fair-play în calitate de practicant și de spectator
+domenii:
+- id: D1
+  area: Educație fizică, sport și sănătate
+  title: Organizare a activităților motrice
+  items:
+  - Organizare a activităților motrice
+- id: D2
+  area: Educație fizică, sport și sănătate
+  title: Dezvoltare fizică armonioasă
+  items:
+  - Dezvoltare fizică armonioasă
+- id: D3
+  area: Educație fizică, sport și sănătate
+  title: Capacitate motrică (deprinderi și calități motrice)
+  items:
+  - Capacitate motrică (deprinderi și calități motrice)
+- id: D4
+  area: Educație fizică, sport și sănătate
+  title: Discipline sportive
+  items:
+  - Discipline sportive
+- id: D5
+  area: Educație fizică, sport și sănătate
+  title: Igienă și protecție individuală
+  items:
+  - Igienă și protecție individuală
+- id: D6
+  area: Educație fizică, sport și sănătate
+  title: Comportamente și atitudini
+  items:
+  - Comportamente și atitudini
+concepte:
+- id: efs.viii-d1-1
+  domain: D1
+  title: Organizare a activităților motrice
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D1.1
+- id: efs.viii-d2-1
+  domain: D2
+  title: Dezvoltare fizică armonioasă
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.2.1
+  covers:
+  - D2.1
+- id: efs.viii-d3-1
+  domain: D3
+  title: Capacitate motrică (deprinderi și calități motrice)
+  serves:
+  - VIII.CS.2.3
+  covers:
+  - D3.1
+- id: efs.viii-d4-1
+  domain: D4
+  title: Discipline sportive
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.3
+  - VIII.CS.2.4
+  covers:
+  - D4.1
+- id: efs.viii-d5-1
+  domain: D5
+  title: Igienă și protecție individuală
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D5.1
+- id: efs.viii-d6-1
+  domain: D6
+  title: Comportamente și atitudini
+  serves:
+  - VIII.CS.3.2
+  - VIII.CS.3.3
+  covers:
+  - D6.1

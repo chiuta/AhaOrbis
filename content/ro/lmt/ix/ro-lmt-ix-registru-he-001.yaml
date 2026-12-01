@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ebraica-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-registru-he-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- lmt.ebraica-d1-1
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru, cel de zi cu zi, se potrivește în orice mesaj.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Secretariatul școlii îți trimite un mesaj în ebraică, care începe cu לכבוד ההורים, (Stimați părinți,). Ce îți spune această formulă despre mesaj?
+  options:
+  - id: a
+    text: Este un anunț oficial, adresat politicos unui grup
+  - id: b
+    text: Este un mesaj de la un prieten apropiat
+    feedback: Prietenii se salută colocvial, nu prin formule de adresare oficiale.
+    misconception: registru-unic
+  - id: c
+    text: Este o glumă fără un scop practic
+    feedback: Formula de adresare arată un anunț oficial, nu o glumă.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: Formula de adresare te ajută să înțelegi de la început că mesajul este oficial.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Recunoaște registrul formulelor pe care le întâlnești într-un mesaj în ebraică.
+  items:
+  - id: i1
+    text: לכבוד ההורים (Stimați părinți)
+  - id: i2
+    text: בברכה (Cu respect, la încheierea unei scrisori)
+  - id: i3
+    text: יאללה, ביי! (Hai, pa!)
+  - id: i4
+    text: מה נשמע? (Ce mai faci?)
+  categories:
+  - id: c1
+    text: formal
+  - id: c2
+    text: informal
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Adresarea oficială și formulele de încheiere indică un mesaj formal; salutările scurte indică un mesaj între apropiați.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Când citești sau asculți un mesaj în ebraică, **registrul** te ajută să înțelegi global cine scrie, cui și în ce scop. Indiciile sunt: formula de adresare (de exemplu *לכבוד ההורים,*), formula de încheiere (*בברכה,*), lungimea și tonul. Mesajele scurte, cu salutări ca *יאללה, ביי!*, vin de obicei de la persoane apropiate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Primești un mesaj scurt, fără adresare, care se încheie cu יאללה, ביי!. Ce deduci despre expeditor?
+  options:
+  - id: a
+    text: Probabil este cineva apropiat, cu ton colocvial
+  - id: b
+    text: Este o notificare oficială a școlii, trimisă părinților
+    feedback: O notificare oficială are adresare și formulă de încheiere politicoasă.
+    misconception: registru-unic
+  - id: c
+    text: Este un document cu valoare juridică, semnat oficial
+    feedback: Un document juridic folosește limbaj formal, nu salutări colocviale.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: Lipsa adresării și salutul colocvial indică un mesaj informal.
+  review_card: true
+serves:
+- IX.CS.1.1

@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-nai-269-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-nai-269-001
+title: 'Structura programei: Nai, clasa a X-a'
+concepts:
+- ins.nai-269-x-d1-3
+- ins.nai-269-x-d1-4
+- ins.nai-269-x-d3-3
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.3
+  difficulty: 1
+  prompt: Pregătești o fișă de lucru la Nai și vrei s-o legi de competența specifică «Corelarea execuției agogice cu indicațiile din partitură». Pe care competență generală din programa clasei a X-a se sprijină ea (X.CS.1.3)?
+  options:
+  - id: a
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: b
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+    feedback: Aceasta este CG.2; X.CS.1.3 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+  answer:
+    correct:
+    - c
+  on_correct: Da, programa așază X.CS.1.3 la CG.1 — «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale».
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.2.3
+  difficulty: 2
+  prompt: 'Care dintre aceste competențe specifice din programa clasei a X-a se leagă de CG.2: «Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate»?'
+  options:
+  - id: a
+    text: Corelarea execuției agogice cu indicațiile din partitură
+    feedback: X.CS.1.3 se leagă de CG.1, nu de CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: Dezvoltarea atitudinii și prezenței scenice
+  - id: c
+    text: Citirea la prima vedere a unei partituri muzicale
+    feedback: X.CS.1.1 se leagă de CG.1, nu de CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: X.CS.2.3 («Dezvoltarea atitudinii și prezenței scenice») se leagă de CG.2 în programa de Nai.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Ca să te orientezi în programa de **Nai**, clasa a X-a (anexa nr. 269), ține minte două lucruri. Primul: cele 6 competențe specifice sunt împărțite între 2 competențe generale, iar cifra din mijlocul codului arată grupul (de pildă X.CS.1.1 aparține de CG.1). Al doilea: conținutul are 6 domenii, între care «Elemente de tehnică instrumentală», «Elemente de notație și cultură muzicală», «Aspecte interpretative», în care îți încadrezi fiecare temă înainte să alegi competența pe care o exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 3
+  prompt: Câte competențe specifice din programa clasei a X-a la Nai se leagă de CG.1?
+  options:
+  - id: a
+    text: '2'
+    feedback: 'Numără din nou în programă: sub CG.1 sunt 3 competențe specifice, nu 2.'
+  - id: b
+    text: '3'
+  - id: c
+    text: '4'
+    feedback: 'Numără din nou în programă: sub CG.1 sunt 3 competențe specifice, nu 4.'
+  answer:
+    correct:
+    - b
+  on_correct: Sub CG.1 programa grupează 3 competențe specifice (din totalul de 6).
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.3
+- X.CS.2.3

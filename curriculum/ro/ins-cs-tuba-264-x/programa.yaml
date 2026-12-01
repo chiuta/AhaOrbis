@@ -1,0 +1,173 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-tuba-264-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Tubă (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Tubă (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 264 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 264
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 264) and extracted by script. Domains are the left column of the content table and items its first-level bullets (10 + 17 + 4 items in 3 domains, re-checked on 2026-12-01 against the text of annex 264, class X; one bullet per item, merged lists split, page debris removed; the 6 concepts, one each for D1 and D2 and four for D3, are the project layer). Concept-to-CS links are the project's own layer (each concept serves the CS its content realises; every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Analiza elementelor de limbaj din textul muzical, corelate cu tehnica instrumentală corespunzătoare
+- id: X.CS.1.2
+  cg: CG.1
+  text: Citirea partiturii la prima vedere
+- id: X.CS.1.3
+  cg: CG.1
+  text: Redarea textului muzical corelată cu elemente de tehnică instrumentală, asigurând fluiditatea discursului muzical
+- id: X.CS.2.1
+  cg: CG.2
+  text: Interpretarea textului muzical, punând în evidență forma acestuia
+- id: X.CS.2.2
+  cg: CG.2
+  text: Redarea lucrării în studiu, respectând elementele de tehnică instrumentală specifice stilului
+- id: X.CS.2.3
+  cg: CG.2
+  text: Diferențierea în audiție a diverselor interpretări, în scopul adoptării propriei versiuni
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de notație/cultura muzicală
+  items:
+  - tonalitate, intonația funcțională, efecte sonore specifice tempo, metru, ritm
+  - creșterea rolului agogicii mici în cadrul agogicii mari rubato, velocitate și virtuozitate
+  - dinamica îmbogățită și mult diversificată
+  - participarea activă și pasivă la recitaluri, concerte, concursuri, producții, audiții
+  - 'elemente de notare muzicală: valori ritmice, pauze, măsuri compuse, tempo'
+  - 'semne de articulare și expresie: legato, staccato, accent, dinamică'
+  - tehnici de orientare vizuală în partitură (anticiparea frazei)
+  - exerciții de citire ritmico-melodică
+  - tehnici de respirație și concentrare pentru interpretarea fluidă la prima vedere
+  - acuratețea intonației
+- id: D2
+  area: Arte
+  title: Elemente de tehnică instrumentală specifică
+  items:
+  - controlul respirației și al fluxului de aer
+  - 'articulația: legato, staccato, tenuto'
+  - nuanțare dinamică și agogică
+  - tehnici de frazare și respirație expresivă
+  - exerciții pentru continuitatea și omogenitatea timbrului
+  - redarea expresivă a caracterului muzical (liric, dansant, solemn etc.)
+  - controlul și menținerea intonației corecte
+  - exerciții cu game majore și minore
+  - game majore și minore până la 5 alterații
+  - arpegii
+  - 'tehnici de emisie sonoră specifice: articulații diversificate, staccato simplu'
+  - 'combinații diverse: staccato, legato'
+  - agilitate
+  - 'emisia sonoră: amplitudine și flexibilitate'
+  - 'articulații expresive, sostenuto, raport între: vibrato, presiunea coloanei de aer și registrele instrumentului'
+  - mijloace de expresie
+  - tehnica instrumentală de virtuozitate
+- id: D3
+  area: Arte
+  title: Aspecte interpretative
+  items:
+  - elemente de structură ale melodiei (motiv-temă)
+  - formele specifice romantismului
+  - mijloace tehnice de redare a elementelor de sintaxă-frazare
+  - audiții comparate
+concepte:
+- id: ins.tuba-264-x-d1-1
+  domain: D1
+  title: Elemente de notație/cultura muzicală
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+  - D1.7
+  - D1.8
+  - D1.9
+  - D1.10
+- id: ins.tuba-264-x-d2-1
+  domain: D2
+  title: Elemente de tehnică instrumentală specifică
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  - D2.6
+  - D2.7
+  - D2.8
+  - D2.9
+  - D2.10
+  - D2.11
+  - D2.12
+  - D2.13
+  - D2.14
+  - D2.15
+  - D2.16
+  - D2.17
+- id: ins.tuba-264-x-d3-1
+  domain: D3
+  title: elemente de structură ale melodiei (motiv-temă)
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  covers:
+  - D3.1
+- id: ins.tuba-264-x-d3-2
+  domain: D3
+  title: formele specifice romantismului
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.tuba-264-x-d3-1
+- id: ins.tuba-264-x-d3-3
+  domain: D3
+  title: mijloace tehnice de redare a elementelor de sintaxă-frazare
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.tuba-264-x-d3-2
+- id: ins.tuba-264-x-d3-5
+  domain: D3
+  title: audiții comparate
+  serves:
+  - X.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.tuba-264-x-d3-3

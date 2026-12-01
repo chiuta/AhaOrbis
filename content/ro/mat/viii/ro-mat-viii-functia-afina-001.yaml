@@ -1,0 +1,127 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-viii
+grade: VIII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-viii-functia-afina-001
+title: 'Funcția afină: valori, zerouri, parametri'
+concepts:
+- mat.d3-3
+misconceptions:
+- id: zero-si-f0
+  description: Elevul confundă zeroul funcției (f(x) = 0) cu valoarea f(0).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.4.3
+  difficulty: 1
+  prompt: 'Graficul funcției $f(x) = 2x + 3$ intersectează axa Oy în punctul:'
+  options:
+  - id: a
+    text: (3, 0)
+    feedback: (3, 0) ar fi pe axa Ox. Pe Oy abscisa este 0 și ordonata este f(0).
+    misconception: zero-si-f0
+  - id: b
+    text: $(−\frac{3}{2}, 0)$
+    feedback: Acesta este punctul de intersecție cu Ox.
+  - id: c
+    text: (0, 3)
+  answer:
+    correct:
+    - c
+  on_correct: f(0) = 3, deci (0, 3).
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.4.3
+  difficulty: 2
+  prompt: Pentru $f(x) = 2x + 3$, calculează f(5).
+  answer:
+    value: 13
+  verify:
+    sympy: 2*5+3
+  hints:
+  - Înlocuiește x cu 5.
+  - Calculează 2 · 5 și adaugă 3.
+  on_correct: f(5) = 10 + 3 = 13.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.4.3
+  difficulty: 2
+  prompt: Care este zeroul funcției $f(x) = 2x − 6$?
+  answer:
+    value: 3
+  verify:
+    sympy: 6/2
+  hints:
+  - Zeroul este valoarea lui x pentru care f(x) = 0.
+  - Rezolvă 2x − 6 = 0.
+  on_correct: 2x = 6, deci x = 3.
+  on_wrong:
+  - match: -6
+    feedback: −6 este f(0). Zeroul este x pentru care f(x) = 0.
+    misconception: zero-si-f0
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.4.3
+  - VIII.CS.5.3
+  prompt: La $f(x) = ax + b$, b este ordonata intersecției cu Oy, iar a este panta. Zeroul este $x = −\frac{b}{a}$, intersecția cu Ox.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.4.3
+  - VIII.CS.5.3
+  difficulty: 2
+  prompt: Graficul funcției $f(x) = ax + b$ trece prin A(1, 5) și B(3, 9). Care este a?
+  answer:
+    value: 2
+  verify:
+    sympy: (9-5)/(3-1)
+  hints:
+  - Folosește $a = \frac{f(x_2) − f(x_1)}{x_2 − x_1}$.
+  - Calculează diferența ordonatelor și a absciselor.
+  on_correct: $a = \frac{4}{2} = 2$.
+  on_wrong:
+  - match: 4
+    feedback: 4 este diferența ordonatelor. Împarte-o la diferența absciselor.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.6.3
+  difficulty: 3
+  prompt: Un taxi percepe 5 lei pornirea și 3 lei pe kilometru. Cât costă o cursă de 12 km, în lei?
+  answer:
+    value: 41
+  verify:
+    sympy: 3*12+5
+  hints:
+  - Scrie funcția $f(x) = 3x + 5$.
+  - Calculează f(12).
+  on_correct: f(12) = 36 + 5 = 41 lei.
+  on_wrong:
+  - match: 36
+    feedback: 36 este doar costul kilometrilor. Nu uita pornirea.
+serves:
+- VIII.CS.4.3
+- VIII.CS.5.3
+- VIII.CS.6.3

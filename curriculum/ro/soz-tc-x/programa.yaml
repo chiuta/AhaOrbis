@@ -1,0 +1,249 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-soz-tc-x
+  country: RO
+  lang: ro
+  discipline: soz
+  variant: tc
+  title: Sociologie, clasa a X-a (TC)
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 087: Programa școlară pentru disciplina Sociologie, clasa a X-a (TC), clasa a XI-a (CS fix, Științe sociale) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_087_Sociologie_TC_CS_X_XI.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 087 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table. 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. (*) = competence marked as CS fix in the annex; the TC programme keeps only the unmarked competences. Lessons are AI-drafted and unreviewed. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served.
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice disciplinelor socio-umane pentru organizarea demersurilor de cunoaștere și explicare a unor fapte, evenimente, procese din viața personală și comunitară
+- id: CG.2
+  text: Raportarea critică la fapte, evenimente, idei, procese din viața personală și a diferitelor grupuri și comunități, prin utilizarea unor achiziții specifice domeniului social
+- id: CG.3
+  text: Aplicarea cunoștințelor specifice disciplinelor socio-umane în rezolvarea unor probleme teoretice și practice, atât în mod individual cât și prin cooperarea cu ceilalți
+- id: CG.4
+  text: Manifestarea unui comportament social, civic și economic activ și responsabil, adecvat unei lumi în schimbare
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Analizarea unor fapte, fenomene și procese sociale în vederea identificării rolului sociologiei în viața socială
+- id: X.CS.1.2
+  cg: CG.1
+  text: Utilizarea adecvată a unor concepte sociologice (normă, rol social, comunitate etc.) în vederea analizării unor fapte și fenomene sociale cu precădere contemporane (inegalitate, excludere socială, migrație, sărăcie etc.) pentru cunoașterea vieții sociale
+- id: X.CS.1.3
+  cg: CG.1
+  text: Elaborarea unor instrumente de lucru (chestionare, fișe de observație, ghid de interviu) în vederea înțelegerii mecanismelor vieții sociale contemporane
+- id: X.CS.2.1
+  cg: CG.2
+  text: Identificarea ipostazelor multiple ale individului în societate (membru al unei familii, al unui grup social, al unei comunități ș.a.), prin raportare la diversitatea interacțiunilor sociale
+- id: X.CS.2.2
+  cg: CG.2
+  text: Analizarea mecanismelor de învățare socială în vederea integrării și adaptării persoanei în societate
+- id: X.CS.2.3
+  cg: CG.2
+  text: '* Realizarea de mini-investigații sociologice (sondaje, interviuri, observații etc.) pentru identificarea și analizarea unor probleme contemporane relevante din comunitate și societate'
+- id: X.CS.3.1
+  cg: CG.3
+  text: Identificarea, în echipă, a unor probleme sociale relevante (discriminare, devianță, corupție, sărăcie, migrație, violență etc.) în contextul vieții personale, școlare sau comunitare, pentru surprinderea cauzelor și efectelor conflictelor sociale
+- id: X.CS.3.2
+  cg: CG.3
+  text: Formularea unor opinii, explicații și argumente cu privire la situații problematice apărute în viața personală și a diferitelor grupuri și comunități, în vederea internalizării unui comportament prosocial al individului la nivelul societății
+- id: X.CS.4.1
+  cg: CG.4
+  text: Argumentarea nevoii de ordine și control social în vederea realizării echilibrului în viața socială
+- id: X.CS.4.2
+  cg: CG.4
+  text: Exersarea unor comportamente sociale și civice responsabile, prin raportare la norme și valori dezirabile, pentru exercitarea calității de cetățean într-o lume în schimbare
+domenii:
+- id: D1
+  area: om-societate
+  title: Sociologia ca știință
+  items:
+  - 'Perspectiva sociologică asupra societății: nevoia de sociologie și beneficiile ei în viața cotidiană'
+  - Originea și obiectul de studiu al sociologiei; specificul cunoașterii sociologice față de cunoașterea comună
+  - Funcțiile sociologiei; sociologia în contextul celorlalte științe sociale
+- id: D2
+  area: om-societate
+  title: Structuri și cadre sociale
+  items:
+  - Cultura, element fundamental al structurii sociale; educația și cultura, cadre de transmitere a valorilor și normelor
+  - Grupuri sociale și comunități sociale
+  - Instituții și organizații sociale (familia, școala etc.)
+  - Viața socială și organizarea socială a muncii
+  - 'Stratificare socială: clase sociale și inegalități sociale'
+- id: D3
+  area: om-societate
+  title: Dinamica vieții sociale
+  items:
+  - Relațiile și interacțiunile sociale; rețele sociale
+  - 'Socializarea: tipuri, forme și agenți de socializare'
+  - Comunicarea ca bază a relațiilor sociale, inclusiv în epoca digitală
+  - 'Stereotipuri și prejudecăți: origine, tipuri, efecte'
+  - 'Procese sociale: incluziune, integrare, excludere, marginalizare, asimilare'
+- id: D4
+  area: om-societate
+  title: Probleme sociale contemporane
+  items:
+  - 'Probleme sociale: discriminarea, devianța, corupția, sărăcia'
+  - 'Globalizarea: tehnologizare, mediu, sănătate, demografie'
+  - Ordine și control social; schimbarea socială
+- id: D5
+  area: om-societate
+  title: Sociologie aplicată
+  items:
+  - 'Introducere în metodologia cercetării sociologice: instrumente de lucru (chestionar, fișă de observație, ghid de interviu)'
+concepte:
+- id: soz.u5sozx-d1-1
+  domain: D1
+  title: 'Perspectiva sociologică asupra societății: nevoia de sociologie și beneficiile ei în viața cotidiană'
+  serves:
+  - X.CS.2.3
+  covers:
+  - D1.1
+- id: soz.u5sozx-d1-2
+  domain: D1
+  title: Originea și obiectul de studiu al sociologiei; specificul cunoașterii sociologice față de cunoașterea comună
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - soz.u5sozx-d1-1
+- id: soz.u5sozx-d1-3
+  domain: D1
+  title: Funcțiile sociologiei; sociologia în contextul celorlalte științe sociale
+  serves:
+  - X.CS.4.1
+  covers:
+  - D1.3
+  prerequisites:
+  - soz.u5sozx-d1-2
+- id: soz.u5sozx-d2-1
+  domain: D2
+  title: Cultura, element fundamental al structurii sociale; educația și cultura, cadre de transmitere a valorilor și normelor
+  serves:
+  - X.CS.4.2
+  covers:
+  - D2.1
+- id: soz.u5sozx-d2-2
+  domain: D2
+  title: Grupuri sociale și comunități sociale
+  serves:
+  - X.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - soz.u5sozx-d2-1
+- id: soz.u5sozx-d2-3
+  domain: D2
+  title: Instituții și organizații sociale (familia, școala etc.)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - soz.u5sozx-d2-2
+- id: soz.u5sozx-d2-4
+  domain: D2
+  title: Viața socială și organizarea socială a muncii
+  serves:
+  - X.CS.4.2
+  covers:
+  - D2.4
+  prerequisites:
+  - soz.u5sozx-d2-3
+- id: soz.u5sozx-d2-5
+  domain: D2
+  title: 'Stratificare socială: clase sociale și inegalități sociale'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.5
+  prerequisites:
+  - soz.u5sozx-d2-4
+- id: soz.u5sozx-d3-1
+  domain: D3
+  title: Relațiile și interacțiunile sociale; rețele sociale
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.1
+- id: soz.u5sozx-d3-2
+  domain: D3
+  title: 'Socializarea: tipuri, forme și agenți de socializare'
+  serves:
+  - X.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - soz.u5sozx-d3-1
+- id: soz.u5sozx-d3-3
+  domain: D3
+  title: Comunicarea ca bază a relațiilor sociale, inclusiv în epoca digitală
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - soz.u5sozx-d3-2
+- id: soz.u5sozx-d3-4
+  domain: D3
+  title: 'Stereotipuri și prejudecăți: origine, tipuri, efecte'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - soz.u5sozx-d3-3
+- id: soz.u5sozx-d3-5
+  domain: D3
+  title: 'Procese sociale: incluziune, integrare, excludere, marginalizare, asimilare'
+  serves:
+  - X.CS.1.1
+  - X.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - soz.u5sozx-d3-4
+- id: soz.u5sozx-d4-1
+  domain: D4
+  title: 'Probleme sociale: discriminarea, devianța, corupția, sărăcia'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.1
+- id: soz.u5sozx-d4-2
+  domain: D4
+  title: 'Globalizarea: tehnologizare, mediu, sănătate, demografie'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - soz.u5sozx-d4-1
+- id: soz.u5sozx-d4-3
+  domain: D4
+  title: Ordine și control social; schimbarea socială
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - soz.u5sozx-d4-2
+- id: soz.u5sozx-d5-1
+  domain: D5
+  title: 'Introducere în metodologia cercetării sociologice: instrumente de lucru (chestionar, fișă de observație, ghid de interviu)'
+  serves:
+  - X.CS.1.3
+  covers:
+  - D5.1

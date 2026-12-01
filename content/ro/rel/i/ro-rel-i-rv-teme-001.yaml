@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rv-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10rvi-d1-2
+id: ro-rel-i-rv-teme-001
+title: Casa Domnului este lăcașul rugăciunii
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Tema „Casa Domnului este lăcașul rugăciunii” face parte, în programa de la clasa I, din domeniul...
+  options:
+  - id: a
+    text: Sfânta Scriptură – cartea de căpătâi a unui creștin
+    feedback: 'Acesta este alt domeniu al programei: aici sunt, de exemplu, „Botezul lui Isus Hristos”.'
+    misconception: amestec-domenii
+  - id: b
+    text: 'Niciunul: tema nu apare în programa clasei I'
+    feedback: Tema apare în programă, într-un domeniu anume.
+  - id: c
+    text: Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi
+  answer:
+    correct:
+    - c
+  on_correct: Tema este în domeniul „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”.
+  serves:
+  - I.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Casa Domnului este lăcașul rugăciunii
+  - id: i2
+    text: Reguli de comportare în Casa Domnului
+  - id: i3
+    text: Botezul lui Isus Hristos
+  - id: i4
+    text: Primii ucenici ai lui Isus Hristos
+  categories:
+  - id: c1
+    text: Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi
+  - id: c2
+    text: Sfânta Scriptură – cartea de căpătâi a unui creștin
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două teme țin de „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”, ultimele două de „Sfânta Scriptură – cartea de căpătâi a unui creștin”.
+  serves:
+  - I.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi** (clasa I), programa enumeră, printre altele: Reguli de comportare în Casa Domnului; Casa Domnului este lăcașul rugăciunii; Despre icoană; Ce trebuie să știi înainte de a merge la biserică; Cum trebuie să fim îmbrăcați pentru biserică.'
+  serves:
+  - I.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme NU face parte din domeniul „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”?
+  options:
+  - id: a
+    text: Botezul lui Isus Hristos
+  - id: b
+    text: Despre icoană
+    feedback: Este o temă a acestui domeniu.
+  - id: c
+    text: Reguli de comportare în Casa Domnului
+    feedback: Este o temă a acestui domeniu.
+  answer:
+    correct:
+    - a
+  on_correct: „Botezul lui Isus Hristos” este în domeniul „Sfânta Scriptură – cartea de căpătâi a unui creștin”.
+  serves:
+  - I.CS.1.2
+serves:
+- I.CS.1.2

@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-cs-filologie-176-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-ix-rmm-176-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- rmm.tc-cs-filologie-176-d1-1
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru se potrivește în orice mesaj, fie cel de zi cu zi, fie un ton oficial folosit la întâmplare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Vrei să împrumuți din biblioteca școlii un volum de poezii. Ce spui la ghișeul bibliotecii?
+  options:
+  - id: a
+    text: Dă-mi și mie cartea aia cu poezii, că mă grăbesc.
+    feedback: Prea familiar pentru o persoană adultă pe care o cunoști puțin.
+    misconception: registru-unic
+  - id: b
+    text: Ia zi, ai ceva de citit pe aici, așa, pentru mine?
+    feedback: Registru colocvial; nu exprimă clar cererea.
+    misconception: registru-unic
+  - id: c
+    text: Bună ziua, aș dori un volum de poezii. Mă puteți ajuta?
+  answer:
+    correct:
+    - c
+  on_correct: Salutul, cererea clară și „dumneavoastră” (aici, forma „puteți”) arată registrul potrivit.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Potrivește formularea informală cu cea formală.
+  left:
+  - id: l1
+    text: Mersi!
+  - id: l2
+    text: Dă-mi voie!
+  - id: l3
+    text: Pa!
+  - id: l4
+    text: Ce zici?
+  right:
+  - id: r3
+    text: La revedere.
+  - id: r1
+    text: Vă mulțumesc.
+  - id: r4
+    text: Care este părerea dumneavoastră?
+  - id: r2
+    text: Vă rog să îmi permiteți.
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Același sens poate fi exprimat în registre diferite, după interlocutor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: '**Registrul** depinde de interlocutor și de situație. Într-un text literar, autorul poate pune în replicile personajelor expresii colocviale ca să le caracterizeze, iar naratorul poate folosi alt registru. În mesajele tale către adulți sau instituții, alegi registrul formal.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Inviți un scriitor la un cerc literar al școlii. Ce trebuie să conțină mesajul?
+  options:
+  - id: a
+    text: Doar data și locul, fără adresare și fără scop, ca să fie scurt.
+    feedback: Lipsa adresării și a scopului sună lipsit de respect.
+    misconception: registru-unic
+  - id: b
+    text: Adresare, scop, dată, loc, încheiere.
+  - id: c
+    text: Un mesaj în stil de chat, cu emoticoane și abrevieri, ca între colegi.
+    feedback: Stilul de chat nu se potrivește unui invitat pe care nu îl cunoști.
+    misconception: registru-unic
+  answer:
+    correct:
+    - b
+  on_correct: Un mesaj formal are adresare, scop, informații practice și încheiere politicoasă.
+  review_card: true
+serves:
+- IX.CS.1.1

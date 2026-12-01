@@ -1,0 +1,121 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z11rccp-d3-3
+- rel.z11rccp-d2-4
+- rel.z11rccp-d4-4
+- rel.z11rccp-d1-2
+- rel.z11rccp-d3-5
+- rel.z11rccp-d3-1
+- rel.z11rccp-d4-1
+id: ro-rel-cp-rc-teme-001
+title: 'Domeniile programei: Dumnezeu în întâmpinarea omului'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.1.3
+  difficulty: 1
+  prompt: Care este domeniul din care face parte tema «Maica Domnului este ocrotitoarea copiilor» în programa clasei pregătitoare (cultul romano-catolic de limba română)?
+  options:
+  - id: a
+    text: Dumnezeu în întâmpinarea omului
+    feedback: 'Nu: «Maica Domnului este ocrotitoarea copiilor» nu este în domeniul «Dumnezeu în întâmpinarea omului». Caută-l în «Misterele creștine de la prefigurare la celebrare».'
+    misconception: domenii-confuzie
+  - id: b
+    text: Răspunsul omului dat lui Dumnezeu
+    feedback: 'Nu: «Maica Domnului este ocrotitoarea copiilor» nu este în domeniul «Răspunsul omului dat lui Dumnezeu». Caută-l în «Misterele creștine de la prefigurare la celebrare».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Misterele creștine de la prefigurare la celebrare
+  answer:
+    correct:
+    - c
+  on_correct: Programa așază «Maica Domnului este ocrotitoarea copiilor» în domeniul «Misterele creștine de la prefigurare la celebrare».
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - CS.3.2
+  - CS.1.2
+  - CS.2.2
+  difficulty: 2
+  prompt: 'Pentru clasa pregătitoare (cultul romano-catolic de limba română): potrivește fiecare temă cu domeniul ei.'
+  items:
+  - id: i1
+    text: Preotul în viața mea
+  - id: i2
+    text: Cum sărbătoresc Paștile
+  - id: i3
+    text: Sunt copilul lui Dumnezeu și al părinților mei
+  - id: i4
+    text: Sfinții sunt prietenii lui Dumnezeu și ai copiilor
+  categories:
+  - id: c1
+    text: Răspunsul omului dat lui Dumnezeu
+  - id: c2
+    text: Vocația omului la sfințenie
+  - id: c3
+    text: Dumnezeu în întâmpinarea omului
+  - id: c4
+    text: Misterele creștine de la prefigurare la celebrare
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: «Preotul în viața mea» → «Răspunsul omului dat lui Dumnezeu»; «Cum sărbătoresc Paștile» → «Vocația omului la sfințenie»; «Sunt copilul lui Dumnezeu și al părinților mei» → «Dumnezeu în întâmpinarea omului»; «Sfinții sunt prietenii lui Dumnezeu și ai copiilor» → «Misterele creștine de la prefigurare la celebrare».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - CS.1.1
+  prompt: 'Clasa pregătitoare, Religie (cultul romano-catolic de limba română): programa are 4 domenii de conținut, în ordinea «Dumnezeu în întâmpinarea omului», «Răspunsul omului dat lui Dumnezeu», «Misterele creștine de la prefigurare la celebrare», «Vocația omului la sfințenie». Domeniul **Misterele creștine de la prefigurare la celebrare** numără 5 teme: Dumnezeu ne-a dăruit o lume frumoasă; Isus Cristos iubește copiii; Maica Domnului este ocrotitoarea copiilor; Îngerii sunt păzitorii copiilor....'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - CS.3.1
+  difficulty: 3
+  prompt: Câte teme cuprinde în programa clasei pregătitoare (cultul romano-catolic de limba română) domeniul «Vocația omului la sfințenie»?
+  options:
+  - id: a
+    text: '5'
+    feedback: 'Numără temele domeniului din programă: sunt 4, nu 5.'
+    misconception: domenii-confuzie
+  - id: b
+    text: '3'
+    feedback: 'Numără temele domeniului din programă: sunt 4, nu 3.'
+    misconception: domenii-confuzie
+  - id: c
+    text: '4'
+  answer:
+    correct:
+    - c
+  on_correct: Domeniul «Vocația omului la sfințenie» are 4 teme în programă.
+  review_card: true
+serves:
+- CS.1.1
+- CS.1.2
+- CS.1.3
+- CS.2.2
+- CS.3.1
+- CS.3.2

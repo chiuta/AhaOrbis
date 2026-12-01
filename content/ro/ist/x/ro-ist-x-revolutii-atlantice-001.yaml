@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-cs-filologie-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-x-revolutii-atlantice-001
+title: Revoluțiile atlantice și separarea puterilor în stat
+concepts:
+- ist.x-d1-3
+misconceptions:
+- id: despot-separare
+  description: Elevul confundă despotismul luminat cu principiul separării puterilor în stat.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Ordonează cronologic evenimentele.
+  items:
+  - id: e1
+    text: Revoluția engleză (secolul al XVII-lea)
+  - id: e2
+    text: Declarația de independență a coloniilor engleze din America de Nord (1776)
+  - id: e3
+    text: Revoluția franceză (1789)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: 'Ordinea este: Anglia, apoi coloniile engleze din America de Nord, apoi Franța.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Ce principiu al lui Montesquieu stă la baza organizării statului modern?
+  options:
+  - id: a
+    text: Despotismul luminat
+    feedback: Despotismul luminat este o formă de guvernare reformatoare a monarhilor din secolul al XVIII-lea, nu principiul formulat de Montesquieu.
+    misconception: despot-separare
+  - id: b
+    text: Separarea puterilor în stat
+  - id: c
+    text: Blocada continentală
+    feedback: Blocada continentală a fost o măsură economică din timpul lui Napoleon I.
+  answer:
+    correct:
+    - b
+  on_correct: Montesquieu a susținut separarea puterii legislative, executive și judecătorești.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.1
+  - X.CS.1.1
+  prompt: 'Iluminismul a pus în centru rațiunea, drepturile naturale și contractul social. Ideile lui Montesquieu, Voltaire, Rousseau și Diderot au inspirat revoluțiile atlantice și **republica** (America de Nord, Franța), alături de modelul **monarhiei constituționale** (Anglia), cu **separarea puterilor în stat**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Ce înseamnă „contract social” în gândirea iluministă?
+  options:
+  - id: a
+    text: Un tratat de pace semnat între două state după încheierea unui război
+    feedback: Tratatele de pace sunt acorduri între state; contractul social privește relația dintre cetățeni și autoritate.
+  - id: b
+    text: O înțelegere prin care oamenii acceptă legi și autoritate în schimbul garantării drepturilor lor
+  - id: c
+    text: Un contract de muncă încheiat între muncitori și patronii fabricilor
+    feedback: Contractul social este o idee politică, nu un contract economic.
+  answer:
+    correct:
+    - b
+  on_correct: Contractul social explică legitimitatea puterii prin acordul celor guvernați.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.3.1

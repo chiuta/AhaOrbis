@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-vii-simboluri-formule-001
+title: 'Masa moleculară: cât cântărește o moleculă de apă?'
+concepts:
+- chi.vii-d3-2
+- chi.vii-d3-1
+misconceptions:
+- id: indice-molecule
+  description: Elevul interpretează indicele din formulă ca număr de molecule, nu ca număr de atomi ai elementului din fața lui.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.3
+  difficulty: 1
+  prompt: 'În formula **H₂O**, indicele 2 arată:'
+  options:
+  - id: a
+    text: că există 2 molecule de apă
+    feedback: 'Numărul de molecule se scrie înaintea formulei: 2H₂O. Indicele se referă la atomul din fața lui.'
+    misconception: indice-molecule
+  - id: b
+    text: că molecula are 2 atomi de hidrogen
+  - id: c
+    text: că hidrogenul are valența 2
+    feedback: Indicele numără atomi, nu indică valența (hidrogenul este monovalent).
+  answer:
+    correct:
+    - b
+  on_correct: 'H₂O: 2 atomi de H și 1 atom de O.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.3.2
+  difficulty: 2
+  prompt: Folosind masele atomice relative $A_H = 1$ și $A_O = 16$, calculează masa moleculară relativă a apei (H₂O).
+  answer:
+    value: 18
+  verify:
+    sympy: 2*1+16
+  hints:
+  - 'Adună masele atomilor din formulă: $2\cdot A_H + A_O$.'
+  on_correct: $M_r = 2\cdot 1 + 16 = 18$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.3.2
+  prompt: '**Masa moleculară relativă** = suma maselor atomice ale tuturor atomilor din formulă, ținând cont de indici. Masa molară în g/mol are aceeași valoare numerică.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.3.1
+  difficulty: 2
+  prompt: Calculează masa moleculară relativă a dioxidului de carbon (CO₂), cu $A_C = 12$ și $A_O = 16$.
+  answer:
+    value: 44
+  verify:
+    sympy: 12+2*16
+  hints:
+  - O moleculă conține 1 atom de C și 2 atomi de O.
+  on_correct: $M_r = 12 + 2\cdot 16 = 44$.
+  review_card: true
+serves:
+- VII.CS.1.3
+- VII.CS.3.1
+- VII.CS.3.2

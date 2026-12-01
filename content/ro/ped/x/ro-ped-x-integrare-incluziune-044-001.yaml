@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-educatie-incluziva-044-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-integrare-incluziune-044-001
+title: Integrare și incluziune
+concepts:
+- ped.v2a044x-d1-1
+misconceptions:
+- id: integrare-incluziune
+  description: Elevul crede că incluziunea înseamnă doar prezența fizică în aceeași clasă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care situație descrie mai bine incluziunea?
+  options:
+  - id: a
+    text: Elevul trebuie să se adapteze singur școlii
+    feedback: Aceasta se apropie de integrare, nu de incluziune.
+    misconception: integrare-incluziune
+  - id: b
+    text: Școala își adaptează metodele pentru ca toți elevii să participe
+  - id: c
+    text: Elevii cu cerințe speciale învață separat
+    feedback: Separarea nu este incluziune.
+    misconception: integrare-incluziune
+  answer:
+    correct:
+    - b
+  on_correct: În incluziune, școala se adaptează diversității elevilor.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Așază fiecare situație în categoria potrivită.
+  items:
+  - id: i1
+    text: Sarcinile sunt adaptate și toți elevii participă
+  - id: i2
+    text: Elevul stă în ultima bancă și nu este implicat
+  - id: i3
+    text: Colegii sunt pregătiți să colaboreze cu toți
+  - id: i4
+    text: Elevul este în clasă, dar fără sprijin
+  categories:
+  - id: c1
+    text: Incluziune
+  - id: c2
+    text: Doar prezență fizică
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Incluziunea înseamnă participare reală, nu doar prezență.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Educația incluzivă** înseamnă ca școala să se adapteze diversității elevilor: **acces**, **participare** și **sprijin** pentru toți. Ea diferă de simpla prezență în clasă și de separarea elevilor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce schimbare susține incluziunea într-o clasă?
+  options:
+  - id: a
+    text: Folosirea unei singure metode
+    feedback: O singură metodă nu răspunde diversității.
+    misconception: integrare-incluziune
+  - id: b
+    text: Mutarea elevilor într-o altă clasă
+    feedback: Mutarea nu rezolvă adaptarea școlii.
+    misconception: integrare-incluziune
+  - id: c
+    text: Diversificarea metodelor și a materialelor
+  answer:
+    correct:
+    - c
+  on_correct: Metodele și materialele variate răspund diversității elevilor.
+  review_card: true
+serves:
+- X.CS.1.1

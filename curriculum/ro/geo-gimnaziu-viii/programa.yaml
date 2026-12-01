@@ -1,0 +1,413 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (approved annex), read in full as text from a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-geo-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: geo
+  variant: gimnaziu
+  title: Geografie, clasa a VIII-a, gimnaziu
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: 'Programa școlară pentru Geografie, clasele a V-a – a VIII-a (anexă la OMEN 3393/28.02.2017; antetul copiei de pe lego.rdsor.ro: „Anexa nr. 2 la ordinul … nr. 3393 / 28.02.2017”)'
+    url: http://www.lego.rdsor.ro/Programe_Gimnaziu/45-Geografie.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of the 2017 gimnaziu programme for Geografie hosted on lego.rdsor.ro (a third-party copy; the PDF header reads 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393 / 28.02.2017', the document itself carries no Monitorul Oficial reference). Read: the 4 general competences, all 13 specific competences of class VIII (wording as in the text, extraction spacing and cedilla letters normalised), hours per week (VIII: 2, from the presentation note) and the content table (8 domains, 24 content headings; bullet points kept inside the heading in brackets, items condensed by the project and cut at about 170 characters). Not extracted: the learning-activity examples, the list of practical work and the methodological suggestions. Not compared with the Monitorul Oficial; not checked whether a later order replaced this programme. 'x.CS.n.m' codes and concept-to-CS links are the project's own layer. The lesson(s) are AI drafts and need a teacher's review."
+competente_generale:
+- id: CG.1
+  text: Prezentarea realității geografice, utilizând mijloace și limbaje specifice
+- id: CG.2
+  text: Raportarea realității geografice spațiale și temporale la reprezentări cartografice
+- id: CG.3
+  text: Studierea spațiului geografic, realizând conexiuni cu informații dobândite la alte discipline școlare
+- id: CG.4
+  text: Elaborarea unui demers investigativ din perspectiva educației permanente și pentru viața cotidiană Geografie – clasele a V-a – a VIII-a 4
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Utilizarea limbajului specific în explicarea unor elemente, fenomene și structuri geografice
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Prezentarea structurată a informației geografice
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Reprezentarea unor elemente geografice pe un suport cartografic dat
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Explicarea fenomenelor și proceselor geografice utilizând reprezentări grafice și cartografice
+- id: VIII.CS.2.3
+  cg: CG.2
+  text: Construirea de reprezentări grafice și cartografice pe baza datelor și/sau suporturilor date
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Explicarea unor elemente, fenomene și procese geografice folosind noțiuni din matematică, științe și TIC/GIS
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Formularea de soluții la probleme date din realitatea înconjurătoare utilizând elemente din matematică, științe și TIC/GIS
+- id: VIII.CS.3.3
+  cg: CG.3
+  text: Argumentarea diversității naturale, umane și culturale a realității geografice realizând corelații cu informațiile dobândite la alte discipline școlare
+- id: VIII.CS.3.4
+  cg: CG.3
+  text: Argumentarea importanței patrimoniului local și național în context european și mondial
+- id: VIII.CS.4.1
+  cg: CG.4
+  text: Realizarea unui demers investigativ
+- id: VIII.CS.4.2
+  cg: CG.4
+  text: Analizarea elementelor, fenomenelor și proceselor din realitatea observată direct sau indirect
+- id: VIII.CS.4.3
+  cg: CG.4
+  text: Compararea unor sisteme și structuri spațiale după un algoritm dat
+- id: VIII.CS.4.4
+  cg: CG.4
+  text: Identificarea soluțiilor de protecție a mediului geografic din orizontul local sau îndepărtat în contextul dezvoltării sustenabile
+domenii:
+- id: D1
+  area: Om și societate
+  title: Poziția geografică
+  items:
+  - Poziția geografică. Elemente definitorii și consecințe. Statele vecine
+  - România – țară carpatică, dunăreană, pontică și central europeană
+- id: D2
+  area: Om și societate
+  title: Relieful României
+  items:
+  - Relieful – caracteristici generale
+  - 'Unitățile majore de relief: (Carpații și Depresiunea Colinară a Transilvaniei; Subcarpații; Podișul Getic și Podișul Mehedinți; Podișul Moldovei și Podișul Dobrogei)'
+  - 'Aplicații practice/studii de caz: Interpretarea unor profile geografice, Relieful orizontului local/localității/județului natal'
+- id: D3
+  area: Om și societate
+  title: Clima, apele, vegetația, fauna și solurile
+  items:
+  - Clima (Factorii genetici; Elementele climatice; Particularitățile climatice regionale (etaje și influențe climatice))
+  - Apele (Dunărea; Râurile interioare; Lacurile și apele subterane; Marea Neagră)
+  - Vegetația, fauna și solurile
+  - 'Aplicații practice: Reguli de comportament în cazul producerii unor fenomene climatice, hidrografice, biogeografice de risc'
+- id: D4
+  area: Om și societate
+  title: Populația, așezările omenești și organizarea administrativ-teritorială
+  items:
+  - Populația – elemente și structuri demografice
+  - Așezările omenești (Așezările rurale – evoluție și diferențieri teritoriale; Așezările urbane – evoluție și caracteristici actuale)
+  - Organizarea administrativ – teritorială
+  - 'Aplicații practice/studii de caz: Interpretarea unor grafice și reprezentări cartografice privind populația României, Caracterizarea unor orașe mari (la alegere)'
+- id: D5
+  area: Om și societate
+  title: Activitățile economice
+  items:
+  - Agricultura (Fondul funciar agricol – potențial și valorificare; Regiunile agricole – elemente specifice; Valorificarea produselor agricole – tradiție și modernitate)
+  - Resursele naturale și industria (Resursele naturale și valorificarea lor; Industria energetică și a energiei electrice; Industria construcțiilor de mașini)
+  - Serviciile (Căile de comunicație și transporturile; Comerțul; Turismul – potențial și valorificare economică)
+  - 'Aplicații practice/studii de caz: Activități economice în localitatea/ județul natal, Valorificarea resurselor alternative de energie'
+- id: D6
+  area: Om și societate
+  title: Regiuni geografice și dezvoltarea regională
+  items:
+  - Diferențieri regionale
+  - Regiunile geografice pe baze naturale
+  - 'Aplicații practice/studii de caz: Caracterizarea geografică a unei regiuni (la alegere)'
+- id: D7
+  area: Om și societate
+  title: Caracteristici ale mediului înconjurător
+  items:
+  - Calitatea mediului înconjurător în România. Evoluții recente
+  - Resurse, populație și elemente ale dezvoltării sustenabile
+- id: D8
+  area: Om și societate
+  title: România în Europa și în lume
+  items:
+  - Valorile naturale și culturale ale României
+  - România ca membru ONU, NATO și UE
+concepte:
+- id: geo.viii-d1-1
+  domain: D1
+  title: Poziția geografică. Elemente definitorii și consecințe. Statele vecine
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.1
+  - VIII.CS.2.3
+  - VIII.CS.3.2
+  - VIII.CS.3.4
+  - VIII.CS.4.2
+  - VIII.CS.4.4
+  covers:
+  - D1.1
+- id: geo.viii-d1-2
+  domain: D1
+  title: România – țară carpatică, dunăreană, pontică și central europeană
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.2.2
+  - VIII.CS.3.1
+  - VIII.CS.3.3
+  - VIII.CS.4.1
+  - VIII.CS.4.3
+  covers:
+  - D1.2
+  prerequisites:
+  - geo.viii-d1-1
+- id: geo.viii-d2-1
+  domain: D2
+  title: Relieful – caracteristici generale
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.2
+  - VIII.CS.3.2
+  - VIII.CS.4.1
+  - VIII.CS.4.4
+  covers:
+  - D2.1
+- id: geo.viii-d2-2
+  domain: D2
+  title: 'Unitățile majore de relief: (Carpații și Depresiunea Colinară a Transilvaniei; Subcarpații; Podișul Getic și Podișul Mehedinți; Podișul Moldovei și Podișul Dobrogei)'
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.2.3
+  - VIII.CS.3.3
+  - VIII.CS.4.2
+  covers:
+  - D2.2
+  prerequisites:
+  - geo.viii-d2-1
+- id: geo.viii-d2-3
+  domain: D2
+  title: 'Aplicații practice/studii de caz: Interpretarea unor profile geografice, Relieful orizontului local/localității/județului natal'
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.3.1
+  - VIII.CS.3.4
+  - VIII.CS.4.3
+  covers:
+  - D2.3
+  prerequisites:
+  - geo.viii-d2-2
+- id: geo.viii-d3-1
+  domain: D3
+  title: Clima (Factorii genetici; Elementele climatice; Particularitățile climatice regionale (etaje și influențe climatice))
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.3
+  - VIII.CS.3.4
+  - VIII.CS.4.4
+  covers:
+  - D3.1
+- id: geo.viii-d3-2
+  domain: D3
+  title: Apele (Dunărea; Râurile interioare; Lacurile și apele subterane; Marea Neagră)
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.1
+  - VIII.CS.4.1
+  covers:
+  - D3.2
+  prerequisites:
+  - geo.viii-d3-1
+- id: geo.viii-d3-3
+  domain: D3
+  title: Vegetația, fauna și solurile
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.3.2
+  - VIII.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - geo.viii-d3-2
+- id: geo.viii-d3-4
+  domain: D3
+  title: 'Aplicații practice: Reguli de comportament în cazul producerii unor fenomene climatice, hidrografice, biogeografice de risc'
+  serves:
+  - VIII.CS.2.2
+  - VIII.CS.3.3
+  - VIII.CS.4.3
+  covers:
+  - D3.4
+  prerequisites:
+  - geo.viii-d3-3
+- id: geo.viii-d4-1
+  domain: D4
+  title: Populația – elemente și structuri demografice
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.3
+  - VIII.CS.3.4
+  - VIII.CS.4.4
+  covers:
+  - D4.1
+- id: geo.viii-d4-2
+  domain: D4
+  title: Așezările omenești (Așezările rurale – evoluție și diferențieri teritoriale; Așezările urbane – evoluție și caracteristici actuale)
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.1
+  - VIII.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - geo.viii-d4-1
+- id: geo.viii-d4-3
+  domain: D4
+  title: Organizarea administrativ – teritorială
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.3.2
+  - VIII.CS.4.2
+  covers:
+  - D4.3
+  prerequisites:
+  - geo.viii-d4-2
+- id: geo.viii-d4-4
+  domain: D4
+  title: 'Aplicații practice/studii de caz: Interpretarea unor grafice și reprezentări cartografice privind populația României, Caracterizarea unor orașe mari (la alegere)'
+  serves:
+  - VIII.CS.2.2
+  - VIII.CS.3.3
+  - VIII.CS.4.3
+  covers:
+  - D4.4
+  prerequisites:
+  - geo.viii-d4-3
+- id: geo.viii-d5-1
+  domain: D5
+  title: Agricultura (Fondul funciar agricol – potențial și valorificare; Regiunile agricole – elemente specifice; Valorificarea produselor agricole – tradiție și modernitate)
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.3
+  - VIII.CS.3.4
+  - VIII.CS.4.4
+  covers:
+  - D5.1
+- id: geo.viii-d5-2
+  domain: D5
+  title: Resursele naturale și industria (Resursele naturale și valorificarea lor; Industria energetică și a energiei electrice; Industria construcțiilor de mașini)
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.1
+  - VIII.CS.4.1
+  covers:
+  - D5.2
+  prerequisites:
+  - geo.viii-d5-1
+- id: geo.viii-d5-3
+  domain: D5
+  title: Serviciile (Căile de comunicație și transporturile; Comerțul; Turismul – potențial și valorificare economică)
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.3.2
+  - VIII.CS.4.2
+  covers:
+  - D5.3
+  prerequisites:
+  - geo.viii-d5-2
+- id: geo.viii-d5-4
+  domain: D5
+  title: 'Aplicații practice/studii de caz: Activități economice în localitatea/ județul natal, Valorificarea resurselor alternative de energie'
+  serves:
+  - VIII.CS.2.2
+  - VIII.CS.3.3
+  - VIII.CS.4.3
+  covers:
+  - D5.4
+  prerequisites:
+  - geo.viii-d5-3
+- id: geo.viii-d6-1
+  domain: D6
+  title: Diferențieri regionale
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.2
+  - VIII.CS.3.2
+  - VIII.CS.4.1
+  - VIII.CS.4.4
+  covers:
+  - D6.1
+- id: geo.viii-d6-2
+  domain: D6
+  title: Regiunile geografice pe baze naturale
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.2.3
+  - VIII.CS.3.3
+  - VIII.CS.4.2
+  covers:
+  - D6.2
+  prerequisites:
+  - geo.viii-d6-1
+- id: geo.viii-d6-3
+  domain: D6
+  title: 'Aplicații practice/studii de caz: Caracterizarea geografică a unei regiuni (la alegere)'
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.3.1
+  - VIII.CS.3.4
+  - VIII.CS.4.3
+  covers:
+  - D6.3
+  prerequisites:
+  - geo.viii-d6-2
+- id: geo.viii-d7-1
+  domain: D7
+  title: Calitatea mediului înconjurător în România. Evoluții recente
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.1
+  - VIII.CS.2.3
+  - VIII.CS.3.2
+  - VIII.CS.3.4
+  - VIII.CS.4.2
+  - VIII.CS.4.4
+  covers:
+  - D7.1
+- id: geo.viii-d7-2
+  domain: D7
+  title: Resurse, populație și elemente ale dezvoltării sustenabile
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.2.2
+  - VIII.CS.3.1
+  - VIII.CS.3.3
+  - VIII.CS.4.1
+  - VIII.CS.4.3
+  covers:
+  - D7.2
+  prerequisites:
+  - geo.viii-d7-1
+- id: geo.viii-d8-1
+  domain: D8
+  title: Valorile naturale și culturale ale României
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.2.1
+  - VIII.CS.2.3
+  - VIII.CS.3.2
+  - VIII.CS.3.4
+  - VIII.CS.4.2
+  - VIII.CS.4.4
+  covers:
+  - D8.1
+- id: geo.viii-d8-2
+  domain: D8
+  title: România ca membru ONU, NATO și UE
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.2.2
+  - VIII.CS.3.1
+  - VIII.CS.3.3
+  - VIII.CS.4.1
+  - VIII.CS.4.3
+  covers:
+  - D8.2
+  prerequisites:
+  - geo.viii-d8-1

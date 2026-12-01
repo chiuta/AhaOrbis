@@ -1,0 +1,189 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-educatie-nonformala-053-xii
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Elemente de educație nonformală, clasa a XII-a (CS, profil pedagogic)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 053: Programa școlară pentru disciplina Elemente de educație nonformală, clasa a XII-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_053_Elemente_%20de_%20educa%C8%9Bie%20_nonformal%C4%83_%20cl-XI%20-XII_CS_Pedagogic_Pedagogie_general%C4%83%20.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 053 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them.
+competente_generale:
+- id: CG.1
+  text: Analizează concepte, teorii și modele pedagogice pentru a interpreta rolul educației, în dezvoltarea umană
+- id: CG.2
+  text: Desfășoară activități educaționale în funcție de specializare, adaptate nevoilor de învățare ale beneficiarilor, pe baza documentelor de proiectare
+- id: CG.3
+  text: Evaluează activități educaționale derulate, pentru diferite categorii de educabili
+- id: CG.4
+  text: Utilizează critic și responsabil resurse educaționale variate, pentru învățare și dezvoltare
+- id: CG.5
+  text: Comunică eficient cu beneficiarii, părinții și alți factori interesați, pentru construirea unui mediu de învățare sigur și incluziv
+- id: CG.6
+  text: Analizează critic cariera în domeniul educației, din perspectiva eticii profesionale
+competente_specifice:
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Utilizează resurse educaționale tradiționale și digitale, evaluând relevanța și adecvarea acestora cu obiectivele și contextul activității nonformale.
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Selectează în mod critic resurse educaționale pentru educație nonformală aplicând strategii de literație, pentru optimizarea activităților educaționale
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Analizează activitatea educațională ca proces de comunicare specific diferitelor categorii de activități și beneficiari de educație nonformală
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Utilizează tehnici de comunicare empatică și asertivă, adaptate particularităților grupului, pentru a facilita relații de încredere, incluziune și cooperare în cadrul activităților nonformale.
+- id: XII.CS.5.3
+  cg: CG.5
+  text: Dezvoltarea unui climat de învățare incluziv și sigur, aplicând strategii de gestionare a grupului și promovând respectul reciproc, participarea egală și valorizarea diversității în cadrul activităților nonformale
+- id: XII.CS.6.1
+  cg: CG.6
+  text: Identifică normele etice aplicabile procesului de instruire și evaluare specific activităților de educație nonformală
+- id: XII.CS.6.2
+  cg: CG.6
+  text: Analizează critic propriile competențe de proiectare, conducere și evaluare a activităților de educație nonformală din perspectiva eticii profesionale
+domenii:
+- id: D1
+  area: om-societate
+  title: Metodologia activităților de educație nonformală
+  items:
+  - 'Metode de instruire și formare: definire concepte (metodă, tehnică)'
+  - Metode de instruire și formare utilizate în educația nonformală. Clasificare și descriere a principalelor metode de educație nonformală
+  - Resurse materiale pentru educație nonformală. Integrarea noilor tehnologii informaționale și de comunicare în educația nonformală (NTIC)
+  - Forme de organizare a grupului de beneficiari în cadrul activităților de educație nonformală
+- id: D2
+  area: om-societate
+  title: Proiectarea activităților de educație nonformală
+  items:
+  - Structura activităților de educație nonformală
+  - Etapele proiectării unei activități nonformale
+  - Elaborarea obiectivelor pentru activități de educație nonformală
+  - 'Documente de proiectare: plan de activitate, proiect educațional'
+- id: D3
+  area: om-societate
+  title: Etică și vocație în profesia didactică
+  items:
+  - Valori și principii etice ale personalului implicat în educație
+  - Responsabilitatea și imaginea publică a absolventului specializării pedagogie generală
+  - Reflecția asupra propriei cariere în domeniul educației
+concepte:
+- id: ped.v3a053xii-d1-1
+  domain: D1
+  title: 'Metode de instruire și formare: definire concepte (metodă, tehnică)'
+  serves:
+  - XII.CS.4.1
+  - XII.CS.5.3
+  covers:
+  - D1.1
+- id: ped.v3a053xii-d1-2
+  domain: D1
+  title: Metode de instruire și formare utilizate în educația nonformală. Clasificare și descriere a principalelor metode de educație nonformală
+  serves:
+  - XII.CS.4.2
+  - XII.CS.6.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a053xii-d1-1
+- id: ped.v3a053xii-d1-3
+  domain: D1
+  title: Resurse materiale pentru educație nonformală. Integrarea noilor tehnologii informaționale și de comunicare în educația nonformală (NTIC)
+  serves:
+  - XII.CS.5.1
+  - XII.CS.6.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a053xii-d1-2
+- id: ped.v3a053xii-d1-4
+  domain: D1
+  title: Forme de organizare a grupului de beneficiari în cadrul activităților de educație nonformală
+  serves:
+  - XII.CS.5.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v3a053xii-d1-3
+- id: ped.v3a053xii-d2-1
+  domain: D2
+  title: Structura activităților de educație nonformală
+  serves:
+  - XII.CS.4.1
+  - XII.CS.5.3
+  covers:
+  - D2.1
+- id: ped.v3a053xii-d2-2
+  domain: D2
+  title: Etapele proiectării unei activități nonformale
+  serves:
+  - XII.CS.4.2
+  - XII.CS.6.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a053xii-d2-1
+- id: ped.v3a053xii-d2-3
+  domain: D2
+  title: Elaborarea obiectivelor pentru activități de educație nonformală
+  serves:
+  - XII.CS.5.1
+  - XII.CS.6.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v3a053xii-d2-2
+- id: ped.v3a053xii-d2-4
+  domain: D2
+  title: 'Documente de proiectare: plan de activitate, proiect educațional'
+  serves:
+  - XII.CS.5.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v3a053xii-d2-3
+- id: ped.v3a053xii-d3-1
+  domain: D3
+  title: Valori și principii etice ale personalului implicat în educație
+  serves:
+  - XII.CS.4.1
+  - XII.CS.5.2
+  - XII.CS.6.2
+  covers:
+  - D3.1
+- id: ped.v3a053xii-d3-2
+  domain: D3
+  title: Responsabilitatea și imaginea publică a absolventului specializării pedagogie generală
+  serves:
+  - XII.CS.4.2
+  - XII.CS.5.3
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a053xii-d3-1
+- id: ped.v3a053xii-d3-3
+  domain: D3
+  title: Reflecția asupra propriei cariere în domeniul educației
+  serves:
+  - XII.CS.5.1
+  - XII.CS.6.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v3a053xii-d3-2

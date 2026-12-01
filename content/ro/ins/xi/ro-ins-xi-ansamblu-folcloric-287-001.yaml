@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-ansamblu-folcloric-287-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-ansamblu-folcloric-287-001
+title: 'Structura programei: Ansamblu folcloric, clasa a XI-a'
+concepts:
+- ins.ansamblu-folcloric-287-xi-d1-2
+- ins.ansamblu-folcloric-287-xi-d1-3
+- ins.ansamblu-folcloric-287-xi-d2-3
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.3
+  difficulty: 1
+  prompt: Codul XI.CS.1.3 din programa clasei a XI-a (disciplina Ansamblu folcloric) arată prin al doilea număr după „CS” o competență generală. Care este aceasta?
+  options:
+  - id: a
+    text: CG.1
+  - id: b
+    text: CG.2
+    feedback: CG.2 nu este cea indicată de codul XI.CS.1.3; numărul din mijloc este 1.
+    misconception: cg-confundata
+  - id: c
+    text: 'Niciuna: competența specifică nu se leagă de o competență generală'
+    feedback: Fiecare competență specifică din programă este legată de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Codul XI.CS.1.3 înseamnă «Deprinde și asimilează noțiuni elementare de transcriere muzicală» și se leagă de CG.1: «Formează și dezvoltă deprinderile tehnico-interpretative».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.3
+  difficulty: 2
+  prompt: La Ansamblu folcloric, în clasa a XI-a, CG.2 este detaliată prin mai multe competențe specifice. Câte anume?
+  options:
+  - id: a
+    text: '4'
+  - id: b
+    text: '5'
+    feedback: 'Numără din nou: CG.2 are 4 competențe specifice în clasa a XI-a (XI.CS.2.1, XI.CS.2.2, XI.CS.2.3, XI.CS.2.4).'
+  - id: c
+    text: '3'
+    feedback: 'Numără din nou: CG.2 are 4 competențe specifice în clasa a XI-a (XI.CS.2.1, XI.CS.2.2, XI.CS.2.3, XI.CS.2.4).'
+  answer:
+    correct:
+    - a
+  on_correct: În programa clasei a XI-a, CG.2 cuprinde 4 competențe specifice, de la XI.CS.2.1 la XI.CS.2.4; una dintre ele este «Optimizează interpretarea pe baza analizei reacției publicului».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.3
+  prompt: 'Structura programei de **Ansamblu folcloric** (clasa a XI-a) este simplă: 2 competențe generale, apoi 7 competențe specifice, fiecare cu cod de forma clasă.CS.CG.ordine. Exemplu: XI.CS.2.3 → competența generală CG.2, poziția 3. Folosește codul ca să găsești rapid CG-ul unei activități. Disciplina are 3 ore pe săptămână în clasa a XI-a.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 3
+  prompt: Programa clasei a XI-a (disciplina Ansamblu folcloric) leagă CG.1, «Formează și dezvoltă deprinderile tehnico-interpretative», de mai multe competențe specifice. Care dintre enunțurile de mai jos este una dintre ele?
+  options:
+  - id: a
+    text: Dezvoltă deprinderile de bază, corelate cu tehnica instrumentală și vocală
+  - id: b
+    text: Diferențiază și interpretează lucrări care fac parte din zone diferite
+    feedback: Această competență specifică este XI.CS.2.4, din CG.2, nu din CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Sincronizează și omogenizează cântul instrumental și vocal în ansamblu folcloric
+    feedback: Această competență specifică este XI.CS.2.1, din CG.2, nu din CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'XI.CS.1.2 se află sub CG.1: «Dezvoltă deprinderile de bază, corelate cu tehnica instrumentală și vocală».'
+  review_card: true
+serves:
+- XI.CS.1.2
+- XI.CS.1.3
+- XI.CS.2.3

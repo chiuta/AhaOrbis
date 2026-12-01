@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-teoria-muzicii-275-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-ix-teoria-muzicii-275-001
+title: 'Structura programei: Teoria muzicii (nivel mediu), clasa a IX-a'
+concepts:
+- tmz.teoria-muzicii-275-ix-d1-1
+- tmz.teoria-muzicii-275-ix-d1-2
+- tmz.teoria-muzicii-275-ix-d2-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Câte competențe specifice din clasa a IX-a se leagă de competența generală CG.1, la Teoria muzicii (nivel mediu)?
+  options:
+  - id: a
+    text: '1'
+    feedback: Recitiți lista competențelor specifice; totalul corect este 2.
+    misconception: numar-confundat
+  - id: b
+    text: '2'
+  - id: c
+    text: '3'
+    feedback: Sunt 2, nu 3.
+    misconception: numar-confundat
+  answer:
+    correct:
+    - b
+  on_correct: CG.1 grupează 2 competențe specifice.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: La Teoria muzicii (nivel mediu), clasa a IX-a, ce competență specifică se subordonează competenței generale CG.1?
+  options:
+  - id: a
+    text: Interpretarea expresivă a unui text muzical complex
+    feedback: IX.CS.2.2 aparține competenței generale CG.2, nu lui CG.1.
+    misconception: cs-alt-cg
+  - id: b
+    text: Aplicarea unor elemente acustico-matematice a materiei sonore
+    feedback: IX.CS.2.3 aparține competenței generale CG.2, nu lui CG.1.
+    misconception: cs-alt-cg
+  - id: c
+    text: Sistematizarea unor elemente de limbaj muzical, de ordin metro-ritmic
+  answer:
+    correct:
+    - c
+  on_correct: IX.CS.1.2 este una dintre competențele specifice legate de CG.1 în clasa a IX-a.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'În clasa a IX-a, **Teoria muzicii (nivel mediu)** este descrisă prin 7 competențe specifice (CG.1: 2, CG.2: 3, CG.3: 2). Ca să afli de ce competență generală ține una dintre ele, privește numărul grupului din cod: în IX.CS.1.2 este 1, deci CG.1. Programa prevede 2 ore pe săptămână. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 3
+  prompt: În programa disciplinei Teoria muzicii (nivel mediu) pentru clasa a IX-a, competența specifică IX.CS.2.1 («Reflectarea imaginii sonore a unui fragment muzical într-o expresie grafică») se subordonează unei singure competențe generale. Care este aceasta?
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj muzical
+  - id: b
+    text: Identificarea elementelor de limbaj muzical în creațiile abordate
+    feedback: 'Nu: CG.1 grupează alte competențe specifice decât IX.CS.2.1.'
+    misconception: cg-confundata
+  - id: c
+    text: Valorificarea creativă a elementelor de limbaj muzical
+    feedback: Aceasta este formularea lui CG.3, dar IX.CS.2.1 se leagă de CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: CG.2 este competența generală a lui IX.CS.2.1; vezi cifra de după «CS».
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.2.1

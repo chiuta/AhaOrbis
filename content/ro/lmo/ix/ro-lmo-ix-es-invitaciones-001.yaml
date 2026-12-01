@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted. NEEDS NATIVE-SPEAKER REVIEW: the target-language text was written by an AI and not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-es-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-es-invitaciones-001
+title: 'Invitaciones: aceptar y rechazar con cortesía (spaniolă)'
+concepts:
+- lmo.es-d3-4
+misconceptions:
+- id: raspuns-gol
+  description: Elevul crede că orice replică în limba țintă este un răspuns la invitație.
+- id: refuz-sec
+  description: Elevul crede că un refuz politicos înseamnă doar negarea, fără motiv.
+- id: accept-refuz
+  description: Elevul confundă formula de acceptare cu cea de refuz.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: 'Un prieten te întreabă: *¿Quieres ir al cine esta noche?* Care este un răspuns politicos?'
+  options:
+  - id: a
+    text: Las entradas cuestan diez euros.
+    feedback: Răspunsul nu spune nici da, nici nu, deci nu rezolvă invitația.
+    misconception: raspuns-gol
+  - id: b
+    text: No, ni hablar, no quiero ir.
+    feedback: Este un refuz brusc, fără regret și fără motiv.
+    misconception: refuz-sec
+  - id: c
+    text: ¡Me encantaría, gracias!
+  answer:
+    correct:
+    - c
+  on_correct: Un răspuns clar, cu entuziasm și mulțumire, acceptă invitația politicos.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: Care replică refuză politicos invitația?
+  options:
+  - id: a
+    text: Lo siento, no puedo; tengo que hacer los deberes.
+  - id: b
+    text: ¡Claro, con mucho gusto, nos vemos esta noche!
+    feedback: Este o acceptare, nu un refuz.
+    misconception: accept-refuz
+  - id: c
+    text: Ahora son las ocho y media de la noche.
+    feedback: Nu răspunde invitației.
+    misconception: raspuns-gol
+  answer:
+    correct:
+    - a
+  on_correct: Refuzul politicos exprimă regret și adaugă un motiv.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.3
+  prompt: 'Un refuz politicos are trei părți: **mulțumirea sau regretul** (*Gracias, pero…*, *Lo siento…*), **refuzul** (*no puedo*) și **motivul** (*tengo que…*). Pentru o acceptare, folosești formule ca *¡Claro!* sau *¡Me encantaría!*.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.4
+  difficulty: 1
+  prompt: Primești mesajul *¿Quedamos el sábado?* Care răspuns scris acceptă și întreabă ora?
+  options:
+  - id: a
+    text: ¡Sí, claro! ¿A qué hora?
+  - id: b
+    text: Me gusta mucho el sábado.
+    feedback: 'Nu răspunde propunerii: nu spune dacă accepți sau nu.'
+    misconception: raspuns-gol
+  - id: c
+    text: ¡No, no quedo contigo!
+    feedback: Este un refuz brusc, fără formulă de politețe.
+    misconception: refuz-sec
+  answer:
+    correct:
+    - a
+  on_correct: 'Mesajul scurt de răspuns spune clar decizia (aici, acceptarea), este politicos și întreabă ora.'
+serves:
+- IX.CS.2.3
+- IX.CS.4.4

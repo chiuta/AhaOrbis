@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-vioara-250-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-vioara-250-001
+title: 'Structura programei: Vioară, clasa a IX-a'
+concepts:
+- ins.vioara-250-ix-d1-1
+- ins.vioara-250-ix-d1-2
+- ins.vioara-250-ix-d1-3
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.1.1: «Dezvoltarea gândirii muzicale prin analize armonice și conștientizarea planului tonal al lucrărilor abordate»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  - id: b
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+    feedback: Aceasta este formularea lui CG.2, dar IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: Fiecare competență specifică din programă este legată de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, IX.CS.1.1 se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Care dintre competențele specifice din programa de Vioară, clasa a IX-a, se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale»?'
+  options:
+  - id: a
+    text: Adecvarea intonației și a emisiei sonore la cerințele diferitelor creații muzicale prin studiul gamelor, arpegiilor și al unor exerciții specifice
+    feedback: Această competență specifică se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Formularea unor impresii personale în urma audițiilor muzicale, utilizând vocabular muzical adecvat
+  - id: c
+    text: Utilizarea tehnicilor de bază ale arcușului (détaché, legato, staccato) în exerciții și piese
+    feedback: Această competență specifică se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: IX.CS.1.2 se leagă de CG.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: 'Programa de **Vioară** pentru clasa a IX-a are 9 competențe specifice (5 se leagă de CG.1, 4 se leagă de CG.2). Un exemplu din programă este IX.CS.1.3: «Recunoașterea și aplicarea în interpretare a elementelor de sintaxă muzicală corespunzătoare repertoriului abordat», legată de CG.1. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui de conținut, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.1.3: «Recunoașterea și aplicarea în interpretare a elementelor de sintaxă muzicală corespunzătoare repertoriului abordat»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  - id: b
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+    feedback: Aceasta este formularea lui CG.2, dar IX.CS.1.3 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: Fiecare competență specifică din programă este legată de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, IX.CS.1.3 se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

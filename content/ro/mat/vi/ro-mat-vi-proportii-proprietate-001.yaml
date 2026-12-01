@@ -1,0 +1,129 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-vi-proportii-proprietate-001
+title: Proprietatea fundamentală a proporțiilor
+concepts:
+- mat.d2-1
+misconceptions:
+- id: produs-pe-orizontala
+  description: Elevul înmulțește termenii de pe același rând (a·b = c·d) în loc de produsul pe diagonală.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: Dacă $\frac{a}{b} = \frac{c}{d}$, care egalitate este adevărată?
+  options:
+  - id: a
+    text: a · b = c · d
+    feedback: 'Produsele sunt pe diagonală: extremii a și d, mezii b și c.'
+    misconception: produs-pe-orizontala
+  - id: b
+    text: a · d = b · c
+  - id: c
+    text: a + d = b + c
+    feedback: Proprietatea fundamentală folosește produsul, nu suma.
+  answer:
+    correct:
+    - b
+  on_correct: Produsul extremilor este egal cu produsul mezilor.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.1.2
+  - VI.CS.4.2
+  difficulty: 2
+  prompt: Află x din $\frac{x}{4} = \frac{9}{6}$.
+  answer:
+    value: 6
+  verify:
+    sympy: 4*9/6
+  hints:
+  - 'Înmulțește pe diagonală: x · 6 = 4 · 9.'
+  - Împarte rezultatul la coeficientul lui x.
+  on_correct: 6x = 36, deci x = 6.
+  on_wrong:
+  - match: 13.5
+    feedback: 'Ai calculat $x · 4 = 9 · 6$. Produsul se face pe diagonală: x cu 6, 4 cu 9.'
+    misconception: produs-pe-orizontala
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.1.2
+  - VI.CS.4.2
+  difficulty: 2
+  prompt: Află x din $\frac{5}{x} = \frac{15}{12}$.
+  answer:
+    value: 4
+  verify:
+    sympy: 5*12/15
+  hints:
+  - 'Înmulțește pe diagonală: 5 · 12 = x · 15.'
+  - Împarte 60 la 15.
+  on_correct: 15x = 60, deci x = 4.
+  on_wrong:
+  - match: 36
+    feedback: 'Ai calculat $5 · x = 15 · 12$. Produsul se face pe diagonală: 5 cu 12, x cu 15.'
+    misconception: produs-pe-orizontala
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.2
+  - VI.CS.4.2
+  prompt: 'Într-o proporție $\frac{a}{b} = \frac{c}{d}$, produsul extremilor este egal cu produsul mezilor: a · d = b · c. De aici aflăm un termen necunoscut.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.1.2
+  - VI.CS.5.2
+  difficulty: 2
+  prompt: O rețetă folosește 3 ouă la 450 g de făină. Câte grame de făină trebuie la 5 ouă?
+  answer:
+    value: 750
+  verify:
+    sympy: 450*5/3
+  hints:
+  - Scrie proporția $\frac{3}{450} = \frac{5}{x}$.
+  - Aplică produsul pe diagonală.
+  on_correct: 3x = 2250, deci x = 750 g.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.2.2
+  - VI.CS.5.2
+  difficulty: 3
+  prompt: Numerele a și b sunt în raportul $\frac{3}{5}$, iar a + b = 40. Cât este b?
+  answer:
+    value: 25
+  verify:
+    sympy: 40*5/(3+5)
+  hints:
+  - Scrie a = 3k și b = 5k.
+  - 'Adună: 8k = 40.'
+  on_correct: k = 5, deci b = 5k = 25.
+serves:
+- VI.CS.1.2
+- VI.CS.2.2
+- VI.CS.4.2
+- VI.CS.5.2

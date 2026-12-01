@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-log-ix-sofisme-001
+title: 'Erori de argumentare: atacul la persoană'
+lang: ro
+programme: ro-log-tc-ix
+grade: IX
+concepts:
+- log.d6-1
+serves:
+- IX.CS.2.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ad-hominem
+  description: Elevul nu recunoaște atacul la persoană (respingerea unui argument din cauza persoanei) și îl confundă cu alte erori de argumentare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: 'X: „Fumatul dăunează sănătății.” Y: „Nu te cred, tu însuți ai fumat.” Ce eroare apare?'
+  options:
+  - id: a
+    text: apel la popularitate
+    feedback: Y nu invocă majoritatea.
+    misconception: ad-hominem
+  - id: b
+    text: atac la persoană
+  - id: c
+    text: generalizare pripită
+    feedback: Nu avem o generalizare din puține cazuri.
+    misconception: ad-hominem
+  answer:
+    correct:
+    - b
+  on_correct: Y atacă persoana, nu argumentul.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.2.3
+  difficulty: 2
+  prompt: Potrivește eroarea cu descrierea.
+  left:
+  - id: l1
+    text: atac la persoană
+  - id: l2
+    text: apel la popularitate
+  - id: l3
+    text: generalizare pripită
+  right:
+  - id: r1
+    text: se discută persoana, nu argumentul
+  - id: r2
+    text: „adevărat, pentru că toți cred asta”
+  - id: r3
+    text: concluzie generală din puține cazuri
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Erorile de argumentare fac concluzia nesigură.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.3
+  prompt: Un **sofism** sau o **eroare de argumentare** este un raționament cu aparență corectă, dar fără temei logic. Un argument se evaluează după premise și structură, nu după cine îl afirmă.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.3
+  difficulty: 2
+  prompt: Care afirmație este o generalizare pripită?
+  options:
+  - id: a
+    text: „Din 200 de măsurători efectuate, media este 12.”
+    feedback: Avem un eșantion mare.
+  - id: b
+    text: „Doi colegi au întârziat azi, deci toți elevii întârzie mereu.”
+  - id: c
+    text: „Toți pătrații au patru laturi egale și patru unghiuri drepte.”
+    feedback: Este o definiție.
+  answer:
+    correct:
+    - b
+  on_correct: Eșantion mic, concluzie mare.
+  review_card: true

@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-teoria-muzicii-275-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-xi-teoria-muzicii-275-001
+title: 'Structura programei: Teoria muzicii (nivel mediu), clasa a XI-a'
+concepts:
+- tmz.teoria-muzicii-275-xi-d1-1
+- tmz.teoria-muzicii-275-xi-d1-2
+- tmz.teoria-muzicii-275-xi-d2-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.1: «Sistematizarea unor elemente de limbaj muzical»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj muzical
+    feedback: Aceasta este formularea lui CG.2, dar XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Valorificarea creativă a elementelor de limbaj muzical
+    feedback: Textul acesta aparține lui CG.3; pentru XI.CS.1.1 programa indică CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Identificarea elementelor de limbaj muzical în creațiile abordate
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: XI.CS.1.1 se leagă de CG.1.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a XI-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'XI.CS.1.2: Sistematizarea unor elemente de limbaj muzical, de ordin metro-ritmic'
+  - id: i2
+    text: 'XI.CS.1.1: Sistematizarea unor elemente de limbaj muzical'
+  - id: i3
+    text: 'XI.CS.2.1: Recunoașterea auditivă a elementelor de limbaj'
+  - id: i4
+    text: 'XI.CS.3.1: Recunoașterea în creații muzicale a elementelor de limbaj muzical'
+  categories:
+  - id: c1
+    text: 'CG.1: Identificarea elementelor de limbaj muzical în creațiile abordate'
+  - id: c2
+    text: 'CG.2: Operarea cu elemente de limbaj muzical'
+  - id: c3
+    text: 'CG.3: Valorificarea creativă a elementelor de limbaj muzical'
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c3
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: XI.CS.1.2 la CG.1; XI.CS.1.1 la CG.1; XI.CS.2.1 la CG.2; XI.CS.3.1 la CG.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'La **Teoria muzicii (nivel mediu)**, clasa a XI-a, programa are 7 competențe specifice, împărțite pe competențe generale astfel: CG.1: 2, CG.2: 3, CG.3: 2. Disciplina se desfășoară 2 ore pe săptămână. Codul XI.CS.1.2 arată că aparține grupului 1, adică lui CG.1. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: 'Care dintre competențele specifice ale clasei a XI-a se leagă de competența generală CG.2: «Operarea cu elemente de limbaj muzical»?'
+  options:
+  - id: a
+    text: Sistematizarea unor elemente de limbaj muzical
+    feedback: XI.CS.1.1 aparține competenței generale CG.1, nu lui CG.2.
+    misconception: cs-alt-cg
+  - id: b
+    text: Recunoașterea auditivă a elementelor de limbaj
+  - id: c
+    text: Sistematizarea unor elemente de limbaj muzical, de ordin metro-ritmic
+    feedback: XI.CS.1.2 aparține competenței generale CG.1, nu lui CG.2.
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - b
+  on_correct: XI.CS.2.1 este una dintre competențele specifice legate de CG.2 în clasa a XI-a.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

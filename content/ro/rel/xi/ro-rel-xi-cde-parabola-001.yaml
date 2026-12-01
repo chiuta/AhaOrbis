@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-cde-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-cde-parabola-001
+title: Dumnezeirea lui Isus în Evanghelia după Ioan
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: isus-doar-om
+  description: Elevul crede că Isus este doar un om, un învățător înțelept, nu și Dumnezeu.
+- id: dumnezeire-fara-omenie
+  description: Elevul crede că, fiind Dumnezeu, Isus doar părea să fie om.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cine este „Cuvântul” care „era Dumnezeu” și „S-a făcut trup” (Ioan 1:1, 14)?
+  options:
+  - id: a
+    text: Duhul Sfânt
+    feedback: În Ioan 1:14 este vorba despre Cel care a locuit printre oameni; Evanghelia îl identifică cu Isus Hristos.
+  - id: b
+    text: Isus Hristos
+  - id: c
+    text: Profetul Moise
+    feedback: Ioan 1:17 îl distinge pe Moise de Isus Hristos.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Cuvântul este Isus Hristos, Fiul lui Dumnezeu.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce mărturisire face Toma în Ioan 20:28 și cum reacționează Isus?
+  options:
+  - id: a
+    text: „Domnul meu și Dumnezeul meu”, fără să fie corectat
+  - id: b
+    text: Toma neagă din nou învierea, iar Isus pleacă fără să-i răspundă
+    feedback: În episod, Toma ajunge la credință.
+  - id: c
+    text: Isus îl mustră aspru pentru că l-a numit Dumnezeu
+    feedback: Isus nu îl corectează pe Toma; îi numește fericiți pe cei care cred fără să fi văzut.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Toma mărturisește că Isus este Domn și Dumnezeu.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'În Evanghelia după Ioan, dumnezeirea lui Isus apare în mai multe locuri: „Cuvântul era Dumnezeu” (1:1), „Eu și Tatăl una suntem” (10:30), mărturisirea lui Toma (20:28). Același Evanghelist arată că Isus este și om adevărat: obosit lângă fântână (4:6) și plângând la mormântul lui Lazăr (11:35). Creștinii cred că Isus este Dumnezeu adevărat și om adevărat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Care afirmație rezumă credința creștină despre Isus?
+  options:
+  - id: a
+    text: A fost doar un om înțelept, un mare profet
+    feedback: Evanghelia după Ioan afirmă și dumnezeirea Sa.
+    misconception: isus-doar-om
+  - id: b
+    text: A părut om, dar nu a fost om cu adevărat
+    feedback: 'Ioan 4:6 și 11:35 arată oboseala și lacrimile Sale: a fost om adevărat.'
+    misconception: dumnezeire-fara-omenie
+  - id: c
+    text: Este Dumnezeu adevărat și om adevărat
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: dumnezeirea și omenia lui Isus sunt afirmate împreună.'
+  review_card: true
+serves:
+- XI.CS.1.1

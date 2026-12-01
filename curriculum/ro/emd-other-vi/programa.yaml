@@ -1,0 +1,235 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft-consultation programme (optional discipline 'Elemente de educație media digitală', annex with blank order number, Dec 2025). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-emd-other-vi
+  country: RO
+  lang: ro
+  discipline: emd
+  variant: other
+  title: Elemente de educație media digitală (opțional), clasa a VI-a
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (anexă la un ordin cu număr necompletat; copie publicată pe edupedu.ro, decembrie 2025)
+    document: Programa școlară pentru disciplina opțională Elemente de educație media digitală, clasa a VI-a (Anexa nr. 2 la ordinul ministrului educației și cercetării nr. ......../......)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2025/12/Programa_scolara_pentru_disciplina_optionala_Elemente_de_educatie_media_digitala_.pdf
+    order: ''
+    edition_label: optional-proposal-2025-12
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the copy published on edupedu.ro (December 2025). The title page says 'Anexa nr. 2 la Ordinul ministrului educației și cercetării nr. ……… /……......' (number blank), hence status draft-consultation: a published proposal, not a confirmed approved text. Read: the two general competences, the six specific competences of class VI (wording as printed) and the content bullets of the table (five domains; the domain labels are vertically centred in the table cells, so the split into 3/3/4/5/2 items follows the printed groups). Content items are cut before parentheses. 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, footnotes. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft."
+competente_generale:
+- id: CG.1
+  text: Gestionarea interacțiunii cu media folosind principiile cetățeniei democratice, atât pentru exprimarea propriilor idei prin intermediul diverselor tipuri de media, cât și pentru utilizarea responsabilă a tehnologiilor digitale
+- id: CG.2
+  text: Analizarea critic-reflexivă a interacțiunii cu media și cu tehnologiile digitale, cu scopul înțelegerii influenței și efectelor acestora în relație cu sine, ca receptor, și cu societatea
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Reflecția asupra informațiilor accesate prin intermediul diverselor media în contexte variate ale consumului media
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Utilizarea și producerea diverselor media, inclusiv digitale, în mod responsabil, creativ și etic, adaptat situațiilor de comunicare diverse
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Manifestarea unei atitudini pozitive față de drepturile omului, inclusiv prin raportarea critică față de mass-media și rolul său în societate, în interacțiunile sale online
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Analizarea influenței tehnologiilor digitale asupra propriei persoane prin raportarea critică la acestea
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Aplicarea schemelor de analiză critică pentru analizarea mesajelor media și a efectelor acestora asupra fenomenelor și proceselor sociale în care este implicat receptorul
+- id: VI.CS.2.3
+  cg: CG.2
+  text: Utilizarea strategiilor și tehnicilor diverse de verificare a informației în vederea stabilirii credibilității și a veridicității mesajelor media
+domenii:
+- id: D1
+  area: om-societate
+  title: Universul media
+  items:
+  - Tipuri de media offline și online
+  - Consumul activ/pasiv de media
+  - Obiective ale transmiterii de informație
+- id: D2
+  area: om-societate
+  title: Transmiterea de informații. Drepturi și limite
+  items:
+  - Libertatea de exprimare
+  - Jurnalistul/Jurnalismul
+  - Fapte și opinii
+- id: D3
+  area: om-societate
+  title: Construcția mesajelor media
+  items:
+  - Cum sunt construite mesajele media pentru a convinge?
+  - Tehnici de persuasiune
+  - Tipare de gândire
+  - Deconstrucția de mesaj
+- id: D4
+  area: om-societate
+  title: Interacțiunea cu informația online
+  items:
+  - Inteligența artificială. Algoritmul
+  - Limitările/riscurile inteligenței artificiale
+  - Amprenta digitală
+  - Personalizarea experienței și a conținutului online
+  - Riscuri online
+- id: D5
+  area: om-societate
+  title: Identificarea informațiilor de încredere
+  items:
+  - Informațiile false și înșelătoare
+  - Verificarea informațiilor
+concepte:
+- id: emd.z15emd-d1-1
+  domain: D1
+  title: Tipuri de media offline și online
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.1
+- id: emd.z15emd-d1-2
+  domain: D1
+  title: Consumul activ/pasiv de media
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - emd.z15emd-d1-1
+- id: emd.z15emd-d1-3
+  domain: D1
+  title: Obiective ale transmiterii de informație
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - emd.z15emd-d1-2
+- id: emd.z15emd-d2-1
+  domain: D2
+  title: Libertatea de exprimare
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D2.1
+- id: emd.z15emd-d2-2
+  domain: D2
+  title: Jurnalistul/Jurnalismul
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - emd.z15emd-d2-1
+- id: emd.z15emd-d2-3
+  domain: D2
+  title: Fapte și opinii
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - emd.z15emd-d2-2
+- id: emd.z15emd-d3-1
+  domain: D3
+  title: Cum sunt construite mesajele media pentru a convinge?
+  serves:
+  - VI.CS.1.1
+  - VI.CS.2.2
+  covers:
+  - D3.1
+- id: emd.z15emd-d3-2
+  domain: D3
+  title: Tehnici de persuasiune
+  serves:
+  - VI.CS.1.2
+  - VI.CS.2.3
+  covers:
+  - D3.2
+  prerequisites:
+  - emd.z15emd-d3-1
+- id: emd.z15emd-d3-3
+  domain: D3
+  title: Tipare de gândire
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - emd.z15emd-d3-2
+- id: emd.z15emd-d3-4
+  domain: D3
+  title: Deconstrucția de mesaj
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - emd.z15emd-d3-3
+- id: emd.z15emd-d4-1
+  domain: D4
+  title: Inteligența artificială. Algoritmul
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D4.1
+- id: emd.z15emd-d4-2
+  domain: D4
+  title: Limitările/riscurile inteligenței artificiale
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D4.2
+  prerequisites:
+  - emd.z15emd-d4-1
+- id: emd.z15emd-d4-3
+  domain: D4
+  title: Amprenta digitală
+  serves:
+  - VI.CS.2.3
+  covers:
+  - D4.3
+  prerequisites:
+  - emd.z15emd-d4-2
+- id: emd.z15emd-d4-4
+  domain: D4
+  title: Personalizarea experienței și a conținutului online
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D4.4
+  prerequisites:
+  - emd.z15emd-d4-3
+- id: emd.z15emd-d4-5
+  domain: D4
+  title: Riscuri online
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D4.5
+  prerequisites:
+  - emd.z15emd-d4-4
+- id: emd.z15emd-d5-1
+  domain: D5
+  title: Informațiile false și înșelătoare
+  serves:
+  - VI.CS.2.1
+  - VI.CS.2.3
+  covers:
+  - D5.1
+- id: emd.z15emd-d5-2
+  domain: D5
+  title: Verificarea informațiilor
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D5.2
+  prerequisites:
+  - emd.z15emd-d5-1

@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-adv-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-adv-parabola-001
+title: 'Cuvântul profetic: visul din Daniel 2'
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: profetie-idee-omeneasca
+  description: Elevul crede că profeția biblică este o părere personală a profetului, nu un mesaj primit de la Dumnezeu.
+- id: ordine-imparatii
+  description: Elevul încurcă ordinea împărățiilor din visul statuii din Daniel 2.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Potrivit lui 2 Petru 1:20-21, de unde vine profeția Scripturii?
+  options:
+  - id: a
+    text: Din ideile și din interpretările personale ale profeților
+    feedback: Textul spune că profeția nu a venit „din voia omului”.
+    misconception: profetie-idee-omeneasca
+  - id: b
+    text: Dintr-o tradiție orală populară, transmisă din generație în generație
+    feedback: Textul nu vorbește despre o tradiție populară, ci despre oameni mânați de Duhul Sfânt.
+  - id: c
+    text: De la Dumnezeu, prin oameni mânați de Duhul
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: oamenii „au vorbit din partea lui Dumnezeu, mânați de Duhul Sfânt”.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: În Daniel 2:37-38, ce reprezintă capul de aur al statuii?
+  options:
+  - id: a
+    text: Imperiul Roman al lui Cezar
+    feedback: Romei îi corespund, în interpretarea adventistă, picioarele de fier, nu capul de aur.
+  - id: b
+    text: Babilonul
+  - id: c
+    text: Egiptul vechilor faraoni
+    feedback: 'Textul spune clar: „Tu ești capul de aur”, adresându-se lui Nebucadnețar.'
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Daniel îi spune lui Nebucadnețar „tu ești capul de aur”.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: În tradiția adventistă, Biblia este Cuvântul inspirat al lui Dumnezeu, consecvent în sine (*Sola Scriptura*). Profeția nu este doar prezicere, ci arată că Dumnezeu conduce istoria. În Daniel 2, statuia vizionată de Nebucadnețar descrie, în interpretarea adventistă, succesiunea împărățiilor Babilon, Medo-Persia, Grecia și Roma, urmate de Împărăția veșnică a lui Dumnezeu (Daniel 2:44).
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Care este ordinea corectă a împărățiilor din statuie, în interpretarea adventistă?
+  options:
+  - id: a
+    text: Babilon, Medo-Persia, Grecia, Roma
+  - id: b
+    text: Roma, Grecia, Medo-Persia, Babilon
+    feedback: 'Ordinea este cronologică, de sus în jos: începe cu capul de aur, Babilonul.'
+    misconception: ordine-imparatii
+  - id: c
+    text: Grecia, Babilon, Roma, Medo-Persia
+    feedback: 'Succesiunea urmează istoria: Babilon, apoi Medo-Persia, Grecia și Roma.'
+    misconception: ordine-imparatii
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: capul de aur (Babilon), pieptul de argint (Medo-Persia), coapsele de aramă (Grecia), picioarele de fier (Roma).'
+  review_card: true
+serves:
+- XI.CS.1.1

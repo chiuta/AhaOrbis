@@ -1,0 +1,288 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read through a mirror; order number to confirm). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rom-primar-i
+  country: RO
+  lang: ro
+  discipline: rom
+  variant: primar
+  title: Comunicare în limba română, clasa I
+  grades:
+  - I
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Comunicare în limba română, clasa pregătitoare, clasa I și clasa a II-a
+    url: https://www.edums.ro/invprimar/Lb%20romana%20P%20I%20II.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013 (număr de ordin neconfirmat din textul citit)
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the edums.ro copy of annex 2 to OMEN 3418/19.03.2013; diacritics normalised to comma-below. Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme. Weekly hours (I: 7) read on 2026-11-30 from the cadre plan for primary education, Anexa 1 to OMEN 3371/12.03.2013 (copies: isj.educv.ro/sites/default/files/Planul%20cadru%20ciclul%20achizitiilor%20fundamentale.pdf and the Monitorul Oficial 192/2013 text on edums.ro/legi/Legislatieinv%20primar%20pl%20cadru.pdf), row Limba și literatura română, footnote 1 (the discipline is called Comunicare în limba română in classes CP, I, II); standard plan for Romanian-language teaching, trunchi comun; not stated in the programme copy itself."
+  hours_per_week:
+    I: 7
+competente_generale:
+- id: CG.1
+  text: Receptarea de mesaje orale în contexte de comunicare cunoscute
+- id: CG.2
+  text: Exprimarea de mesaje orale în diverse situații de comunicare
+- id: CG.3
+  text: Receptarea unei varietăți de mesaje scrise, în contexte de comunicare cunoscute
+- id: CG.4
+  text: Redactarea de mesaje în diverse situații de comunicare
+competente_specifice:
+- id: I.CS.1.1
+  cg: CG.1
+  text: Identificarea semnificației unui mesaj oral, pe teme accesibile, rostit cu claritate
+- id: I.CS.1.2
+  cg: CG.1
+  text: Identificarea unor informații variate dintr-un mesaj rostit cu claritate
+- id: I.CS.1.3
+  cg: CG.1
+  text: Identificarea unor sunete, silabe, cuvinte în enunțuri rostite cu claritate
+- id: I.CS.1.4
+  cg: CG.1
+  text: Exprimarea interesului pentru receptarea de mesaje orale, în contexte de comunicare cunoscute
+- id: I.CS.2.1
+  cg: CG.2
+  text: Formularea unor enunțuri proprii în diverse situații de comunicare
+- id: I.CS.2.2
+  cg: CG.2
+  text: Transmiterea unor informații prin intermediul mesajelor simple
+- id: I.CS.2.3
+  cg: CG.2
+  text: Participarea cu interes la dialoguri, în diferite contexte de comunicare
+- id: I.CS.2.4
+  cg: CG.2
+  text: Exprimarea propriilor idei referitoare la contexte familiare, manifestând interes și încredere în sine
+- id: I.CS.3.1
+  cg: CG.3
+  text: Citirea unor cuvinte și propoziții scurte, scrise cu litere de tipar sau de mână
+- id: I.CS.3.2
+  cg: CG.3
+  text: Identificarea mesajului unui scurt text care prezintă întâmplări, fenomene, evenimente familiare
+- id: I.CS.3.3
+  cg: CG.3
+  text: Identificarea semnificației unor simboluri din universul familiar, care transmit mesaje simple
+- id: I.CS.3.4
+  cg: CG.3
+  text: Exprimarea interesului pentru lectura unor texte simple, susținute de suport imagistic
+- id: I.CS.4.1
+  cg: CG.4
+  text: Scrierea literelor de mână
+- id: I.CS.4.2
+  cg: CG.4
+  text: Redactarea unor mesaje scurte, formate din cuvinte scrise cu litere de mână, folosind materiale diverse
+- id: I.CS.4.3
+  cg: CG.4
+  text: Exprimarea unor idei și sentimente prin intermediul limbajelor convenționale și neconvenționale
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Comunicare orală
+  items:
+  - 'Acte de vorbire: salut, prezentare, cerere, exprimarea unei idei sau păreri'
+  - Cuvântul și enunțul
+  - Dialogul
+  - Reguli ale unei vorbiri eficiente
+  - 'Forme ale discursului oral: povestire, descriere'
+- id: D2
+  area: Limbă și comunicare
+  title: Citire și lectură
+  items:
+  - 'Cartea: numerotarea paginilor, orientarea în pagină'
+  - Literele mici și mari de tipar și de mână; grupurile de litere ce, ci, ge, gi, che, chi, ghe, ghi
+  - Alfabetul limbii române
+  - Citirea cuvintelor mono-și polisilabice
+  - Citirea propozițiilor și a textelor scurte
+  - Titlul, autorul, alineatul
+- id: D3
+  area: Limbă și comunicare
+  title: Scriere
+  items:
+  - Alfabetul și forma literelor de mână
+  - Ortografie și majuscule
+  - 'Punctuația: punct, semnul întrebării, linia de dialog'
+  - 'Organizarea textului scris: caligrafie, data și titlul'
+  - 'Scrierea funcțională: copiere, dictare, bilețel, invitație, felicitare'
+  - Scrierea imaginativă pe baza experienței trăite
+- id: D4
+  area: Limbă și comunicare
+  title: Elemente de construcție a comunicării
+  items:
+  - 'Vocabular: sinonime, antonime, cuvinte cu aceeași formă și sens diferit'
+  - Sunete, silabă, cuvânt, enunț (intuitiv, fără teorie)
+concepte:
+- id: rom.acte-vorbire
+  domain: D1
+  title: 'Acte de vorbire: salut, prezentare, cerere, exprimarea unei idei sau păreri'
+  serves:
+  - I.CS.2.1
+  - I.CS.2.4
+  covers:
+  - D1.1
+- id: rom.cuvant-enunt
+  domain: D1
+  title: Cuvântul și enunțul
+  serves:
+  - I.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - rom.acte-vorbire
+- id: rom.dialog
+  domain: D1
+  title: Dialogul
+  serves:
+  - I.CS.2.3
+  - I.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - rom.cuvant-enunt
+- id: rom.reguli-vorbire
+  domain: D1
+  title: Reguli ale unei vorbiri eficiente
+  serves:
+  - I.CS.1.4
+  - I.CS.2.3
+  covers:
+  - D1.4
+  prerequisites:
+  - rom.dialog
+- id: rom.discurs-oral
+  domain: D1
+  title: 'Forme ale discursului oral: povestire, descriere'
+  serves:
+  - I.CS.2.1
+  - I.CS.2.2
+  - I.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rom.reguli-vorbire
+- id: rom.cartea
+  domain: D2
+  title: 'Cartea: numerotarea paginilor, orientarea în pagină'
+  serves:
+  - I.CS.3.4
+  covers:
+  - D2.1
+- id: rom.litere
+  domain: D2
+  title: Literele mici și mari de tipar și de mână; grupurile de litere ce, ci, ge, gi, che, chi, ghe, ghi
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rom.cartea
+- id: rom.alfabet-citit
+  domain: D2
+  title: Alfabetul limbii române
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rom.litere
+- id: rom.citire-cuvinte
+  domain: D2
+  title: Citirea cuvintelor mono-și polisilabice
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rom.alfabet-citit
+- id: rom.citire-texte
+  domain: D2
+  title: Citirea propozițiilor și a textelor scurte
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rom.citire-cuvinte
+- id: rom.titlu-autor
+  domain: D2
+  title: Titlul, autorul, alineatul
+  serves:
+  - I.CS.3.2
+  - I.CS.3.3
+  covers:
+  - D2.6
+  prerequisites:
+  - rom.citire-texte
+- id: rom.alfabet-scris
+  domain: D3
+  title: Alfabetul și forma literelor de mână
+  serves:
+  - I.CS.4.1
+  covers:
+  - D3.1
+- id: rom.ortografie
+  domain: D3
+  title: Ortografie și majuscule
+  serves:
+  - I.CS.4.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rom.alfabet-scris
+- id: rom.punctuatie
+  domain: D3
+  title: 'Punctuația: punct, semnul întrebării, linia de dialog'
+  serves:
+  - I.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rom.ortografie
+- id: rom.organizare-text
+  domain: D3
+  title: 'Organizarea textului scris: caligrafie, data și titlul'
+  serves:
+  - I.CS.4.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rom.punctuatie
+- id: rom.scriere-functionala
+  domain: D3
+  title: 'Scrierea funcțională: copiere, dictare, bilețel, invitație, felicitare'
+  serves:
+  - I.CS.4.2
+  - I.CS.4.3
+  covers:
+  - D3.5
+  prerequisites:
+  - rom.organizare-text
+- id: rom.scriere-imaginativa
+  domain: D3
+  title: Scrierea imaginativă pe baza experienței trăite
+  serves:
+  - I.CS.4.3
+  covers:
+  - D3.6
+  prerequisites:
+  - rom.scriere-functionala
+- id: rom.vocabular
+  domain: D4
+  title: 'Vocabular: sinonime, antonime, cuvinte cu aceeași formă și sens diferit'
+  serves:
+  - I.CS.2.1
+  covers:
+  - D4.1
+- id: rom.sunete-silabe
+  domain: D4
+  title: Sunete, silabă, cuvânt, enunț (intuitiv, fără teorie)
+  serves:
+  - I.CS.1.3
+  covers:
+  - D4.2
+  prerequisites:
+  - rom.vocabular

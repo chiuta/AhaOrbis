@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-muzica-de-camera-289-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-muzica-de-camera-289-001
+title: 'Structura programei: Muzică de cameră, clasa a IX-a'
+concepts:
+- ins.muzica-de-camera-289-ix-d1-1
+- ins.muzica-de-camera-289-ix-d2-1
+- ins.muzica-de-camera-289-ix-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: În clasa a IX-a, cât este alocarea săptămânală a disciplinei Muzică de cameră în programa oficială?
+  options:
+  - id: a
+    text: 2 ore
+    feedback: 'Nu 2 ore: în programă apare 1 oră.'
+    misconception: ore-confundate
+  - id: b
+    text: 3 ore
+    feedback: 'Verifică tabelul de timp al programei: 1 oră.'
+    misconception: ore-confundate
+  - id: c
+    text: 1 oră
+  answer:
+    correct:
+    - c
+  on_correct: Programa îi alocă 1 oră săptămânal.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: La Muzică de cameră, clasa a IX-a, ce competență specifică se subordonează competenței generale CG.1?
+  options:
+  - id: a
+    text: Evidențierea elementelor morfologice sintactice și de forma ale stilurilor muzicale
+  - id: b
+    text: Formarea deprinderilor de ascultare activă și adaptare la sonoritatea colectivă.
+    feedback: Aceasta este IX.CS.2.2, legată de CG.2.
+    misconception: cs-alt-cg
+  - id: c
+    text: Manifestarea capacității de colaborare și comunicare muzicală în cadrul ansamblului
+    feedback: Aceasta este IX.CS.2.1, legată de CG.2.
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: răspunsul este IX.CS.1.2, din grupul lui CG.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'În clasa a IX-a, **Muzică de cameră** este descrisă prin 4 competențe specifice (CG.1: 2, CG.2: 2). Ca să afli de ce competență generală ține una dintre ele, privește numărul grupului din cod: în IX.CS.1.2 este 1, deci CG.1. Programa prevede 1 oră pe săptămână. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 3
+  prompt: În programa disciplinei Muzică de cameră pentru clasa a IX-a, competența specifică IX.CS.2.1 («Manifestarea capacității de colaborare și comunicare muzicală în cadrul ansamblului») se subordonează unei singure competențe generale. Care este aceasta?
+  options:
+  - id: a
+    text: Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului
+    feedback: 'Nu: CG.1 grupează alte competențe specifice decât IX.CS.2.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Cultivarea sensibilității estetice și a expresivității artistice
+  - id: c
+    text: De amândouă, în egală măsură
+    feedback: Programa asociază IX.CS.2.1 unei singure competențe generale, CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: IX.CS.2.1 se leagă de CG.2.'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.2.1

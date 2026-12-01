@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-arta-dramatica-006-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-elemente-exprimare-dramatica-001
+title: Mijloacele expresivității scenice
+concepts:
+- ped.v1a006x-d4-1
+misconceptions:
+- id: confuzie-elemente
+  description: Elevul confundă mijloacele de expresie scenică (voce, gest, mimică, decor) sau alege abordări nepotrivite pentru un copil timid.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Un actor transmite tristețea fără să spună nimic, doar prin postură și privire. Ce mijloc a folosit?
+  options:
+  - id: a
+    text: Doar vocea
+    feedback: Aici nu există cuvinte sau voce.
+    misconception: confuzie-elemente
+  - id: b
+    text: Decorul
+    feedback: Decorul nu aparține actorului.
+    misconception: confuzie-elemente
+  - id: c
+    text: Limbajul corporal și mimica
+  answer:
+    correct:
+    - c
+  on_correct: Gestul și mimica transmit emoții fără cuvinte.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Potrivește mijlocul de expresie cu exemplul.
+  left:
+  - id: l1
+    text: Voce
+  - id: l2
+    text: Gest
+  - id: l3
+    text: Mimică
+  right:
+  - id: r1
+    text: schimbarea tonului și a ritmului
+  - id: r2
+    text: mișcarea mâinii care arată o direcție
+  - id: r3
+    text: expresia feței care arată mirarea
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Actorul combină vocea, gestul și mimica.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: Expresivitatea scenică folosește **vocea**, **gestul**, **mimica**, **mișcarea** și **spațiul**. Încălzirea și exercițiile de atenție cresc spontaneitatea și încrederea în grup.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Un copil este timid într-un joc de rol. Ce abordare este potrivită?
+  options:
+  - id: a
+    text: Îl obligi să joace singur în fața tuturor
+    feedback: Presiunea poate crește teama.
+    misconception: confuzie-elemente
+  - id: b
+    text: Exerciții în grup, fără presiune, pe pași mici
+  - id: c
+    text: Îl excluzi din joc
+    feedback: Excluderea nu sprijină participarea.
+    misconception: confuzie-elemente
+  answer:
+    correct:
+    - b
+  on_correct: Exercițiile treptate sprijină încrederea.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.2.2

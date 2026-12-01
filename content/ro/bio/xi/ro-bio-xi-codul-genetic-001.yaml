@@ -1,0 +1,126 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-bio-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-bio-xi-codul-genetic-001
+title: De la genă la proteină
+concepts:
+- bio.xi-cs-d1-3
+- bio.xi-cs-d1-4
+misconceptions:
+- id: codon-nucleotide
+  description: Elevul confundă numărul de nucleotide cu numărul de codoni sau împarte greșit la 3.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: 'Ordinea nucleotidelor dintr-o genă determină în primul rând:'
+  options:
+  - id: a
+    text: Culoarea și forma întregii celule
+    feedback: Secvența genei nu determină direct culoarea celulei.
+  - id: b
+    text: Ordinea aminoacizilor din proteina codificată
+  - id: c
+    text: Numărul de cromozomi din celulă
+    feedback: Numărul de cromozomi nu depinde de secvența unei singure gene.
+  answer:
+    correct:
+    - b
+  on_correct: Secvența de nucleotide a genei specifică secvența aminoacizilor din proteină.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Ordonează etapele exprimării genei.
+  items:
+  - id: e1
+    text: 'Transcrierea: pe matrița ADN se sintetizează ARNm'
+  - id: e2
+    text: ARNm ajunge la ribozom
+  - id: e3
+    text: 'Traducerea: ribozomul leagă aminoacizii după codonii ARNm'
+  - id: e4
+    text: Rezultă un lanț polipeptidic (proteina)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Informația circulă ADN → ARN → proteină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  prompt: '**Transcrierea** copiază informația unei gene din ADN într-o moleculă de ARNm, cu ajutorul ARN-polimerazei. **Traducerea** are loc la ribozomi: fiecare **codon** (3 nucleotide consecutive din ARNm) specifică un aminoacid, iar aminoacizii se leagă într-un lanț polipeptidic. Informația circulă ADN → ARN → proteină.'
+- id: s4
+  type: categorize
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: Transcriere sau traducere?
+  items:
+  - id: i1
+    text: se sintetizează ARN pe matrița ADN
+  - id: i2
+    text: se leagă aminoacizi într-un lanț
+  - id: i3
+    text: acționează ARN-polimeraza
+  - id: i4
+    text: ribozomul citește codonii
+  categories:
+  - id: c1
+    text: Transcriere
+  - id: c2
+    text: Traducere
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Transcrierea produce ARN; traducerea produce proteina.
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: O moleculă de ARNm are 12 nucleotide codificatoare. Câți codoni (triplete) conține?
+  options:
+  - id: a
+    text: '4'
+  - id: b
+    text: '3'
+    feedback: 12 nucleotide împărțite la 3 nucleotide pe codon dau 4, nu 3.
+    misconception: codon-nucleotide
+  - id: c
+    text: '12'
+    feedback: Fiecare codon are 3 nucleotide.
+  answer:
+    correct:
+    - a
+  on_correct: 'Un codon are 3 nucleotide: 12 : 3 = 4 codoni.'
+  review_card: true
+serves:
+- XI.CS.2.1
+- XI.CS.2.2

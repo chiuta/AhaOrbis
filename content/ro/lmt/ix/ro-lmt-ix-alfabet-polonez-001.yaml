@@ -1,0 +1,89 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-pl-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-alfabet-polonez-001
+title: Alfabetul limbii polone
+concepts:
+- lmt.pl-d1-18
+- lmt.pl-d3-5
+misconceptions:
+- id: polona-w
+  description: Elevul confundă formulele de politețe ale limbii polone.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.5
+  difficulty: 1
+  prompt: Care dintre aceste litere face parte din alfabetul polonez?
+  options:
+  - id: a
+    text: ø
+    feedback: Litera ø este folosită în alte limbi (de exemplu daneza), nu în polonă.
+  - id: b
+    text: ł
+  - id: c
+    text: đ
+    feedback: Litera đ nu este în alfabetul polonez.
+  answer:
+    correct:
+    - b
+  on_correct: Alfabetul polonez conține litera ł (l cu bară).
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.5
+  difficulty: 1
+  prompt: Alfabetul polonez are 26 de litere latine **fără** q, v și x, la care se adaugă 9 litere cu semne diacritice (ą, ć, ę, ł, ń, ó, ś, ź, ż). Câte litere are în total?
+  answer:
+    value: 32
+  verify:
+    sympy: 26-3+9
+  hints:
+  - Scade 3, apoi adaugă 9.
+  on_correct: $26 - 3 + 9 = 32$ de litere.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.5
+  prompt: Alfabetul polonez standard are **32 de litere**. Literele q, v și x apar doar în cuvinte străine. Literele cu semne diacritice sunt **ą, ć, ę, ł, ń, ó, ś, ź, ż**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.5
+  difficulty: 1
+  prompt: Ce înseamnă *dziękuję* în limba polonă?
+  options:
+  - id: a
+    text: bună ziua
+    feedback: „Bună ziua” se spune *dzień dobry*.
+    misconception: polona-w
+  - id: b
+    text: mulțumesc
+  - id: c
+    text: la revedere
+    feedback: „La revedere” se spune *do widzenia*.
+    misconception: polona-w
+  answer:
+    correct:
+    - b
+  on_correct: '*Dziękuję* înseamnă „mulțumesc”.'
+  review_card: true
+serves:
+- IX.CS.1.5

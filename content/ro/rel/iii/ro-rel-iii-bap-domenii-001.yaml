@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-bap-primar-iii
+grade: III
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10bapiii-d3-1
+- rel.z10bapiii-d3-2
+- rel.z10bapiii-d1-1
+id: ro-rel-iii-bap-domenii-001
+title: 'Domeniile programei de Religie (baptist), clasa a III-a: unde se așază temele'
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.1.1
+  difficulty: 1
+  prompt: În programa de Religie (cultul baptist, clasa a III-a), tema „Trăirea în dragoste, dovada vieții noi” face parte din domeniul...
+  options:
+  - id: a
+    text: Trăirea omului cu Dumnezeu
+  - id: b
+    text: Mari sărbători creștine
+    feedback: 'Nu: în domeniul „Mari sărbători creștine” se află, de exemplu, „Nașterea și Botezul Domnului Isus”; tema „Trăirea în dragoste, dovada vieții noi” este în „Trăirea omului cu Dumnezeu”.'
+    misconception: amestec-domenii
+  - id: c
+    text: Învățături despre Dumnezeu
+    feedback: 'Nu: în domeniul „Învățături despre Dumnezeu” se află, de exemplu, „Dumnezeu este sursa vieții”; tema „Trăirea în dragoste, dovada vieții noi” este în „Trăirea omului cu Dumnezeu”.'
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: „Trăirea în dragoste, dovada vieții noi” este o temă din domeniul „Trăirea omului cu Dumnezeu”, al treilea domeniu al programei clasei.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - III.CS.1.2
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Nașterea și Botezul Domnului Isus
+  - id: i2
+    text: Cu toții la Betleem
+  - id: i3
+    text: Blândețe și bunătate în relație cu ceilalți
+  - id: i4
+    text: Necesitatea de a spune întotdeauna adevărul
+  categories:
+  - id: c1
+    text: Trăirea omului cu Dumnezeu
+  - id: c2
+    text: Mari sărbători creștine
+  answer:
+    assign:
+      i1: c2
+      i2: c2
+      i3: c1
+      i4: c1
+  on_correct: '„Trăirea omului cu Dumnezeu”: Necesitatea de a spune întotdeauna adevărul; Blândețe și bunătate în relație cu ceilalți. „Mari sărbători creștine”: Nașterea și Botezul Domnului Isus; Cu toții la Betleem.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.1.1
+  prompt: 'Programa de Religie (cultul baptist, clasa a III-a) are 4 domenii de conținut, în ordine: „Învățături despre Dumnezeu” (5 teme); „Învățături despre om” (5 teme); „Trăirea omului cu Dumnezeu” (6 teme); „Mari sărbători creștine” (6 teme). Domeniul „Învățături despre Dumnezeu” începe cu tema „Dumnezeu este sursa vieții” și se încheie cu tema „Viața veșnică este oferta lui Dumnezeu”. Când planifici o lecție, încadrează mai întâi tema în domeniul ei.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - III.CS.1.1
+  difficulty: 2
+  prompt: Care dintre aceste teme aparține domeniului „Învățături despre Dumnezeu”?
+  options:
+  - id: a
+    text: Dumnezeu este sursa vieții
+  - id: b
+    text: Importanța de a avea răbdare cu cei din jur
+    feedback: Tema „Importanța de a avea răbdare cu cei din jur” este în domeniul „Trăirea omului cu Dumnezeu”, nu în „Învățături despre Dumnezeu”.
+    misconception: amestec-domenii
+  - id: c
+    text: Viața nouă în Hristos
+    feedback: Tema „Viața nouă în Hristos” este în domeniul „Învățături despre om”, nu în „Învățături despre Dumnezeu”.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: „Dumnezeu este sursa vieții” este o temă a domeniului „Învățături despre Dumnezeu”, primul domeniu din programă.
+serves:
+- III.CS.1.1
+- III.CS.1.2

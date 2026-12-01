@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-viii-caldura-calorimetrie-001
+title: Căldura absorbită
+lang: ro
+programme: ro-fiz-gimnaziu-viii
+grade: VIII
+concepts:
+- fiz.d1-4
+serves:
+- VIII.CS.4.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: formula-caldura-amestecata
+  description: Elevul amestecă formula căldurii cu formule ale altor mărimi (energie potențială, lucru mecanic).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.4.1
+  difficulty: 1
+  prompt: 'Formula căldurii absorbite de un corp este:'
+  options:
+  - id: a
+    text: Q = m·c·Δt
+  - id: b
+    text: Q = m·g·h
+    feedback: Aceasta este energia potențială.
+    misconception: formula-caldura-amestecata
+  - id: c
+    text: Q = F·d
+    feedback: Aceasta este lucrul mecanic.
+    misconception: formula-caldura-amestecata
+  answer:
+    correct:
+    - a
+  on_correct: Căldura depinde de masă, căldură specifică și variația de temperatură.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.4.1
+  difficulty: 2
+  prompt: Câtă căldură absoarbe **0,5 kg** de apă (**c = 4200 J/(kg·K)**) încălzită cu **20 °C**, în J?
+  answer:
+    value: 42000
+  verify:
+    sympy: 0.5*4200*20
+  hints:
+  - Înmulțește m, c și Δt.
+  on_correct: Q = 0,5·4200·20 = 42 000 J.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.4.1
+  prompt: $Q = m c \Delta t$. **Căldura specifică** $c$ arată câtă căldură absoarbe 1 kg dintr-o substanță pentru încălzirea cu 1 K.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.4.1
+  difficulty: 2
+  prompt: 'Dublezi masa apei încălzite la aceeași variație de temperatură. Căldura necesară:'
+  options:
+  - id: a
+    text: rămâne aceeași
+    feedback: Q este proporțională cu m.
+  - id: b
+    text: se dublează
+  - id: c
+    text: se înjumătățește
+    feedback: Mai multă masă cere mai multă căldură (Q = m·c·Δt), nu mai puțină.
+  answer:
+    correct:
+    - b
+  on_correct: Q ∝ m.
+  review_card: true

@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-gimnaziu-viii
+grade: VIII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-viii-legea-lui-ohm-001
+title: 'Legea lui Ohm: tensiune, rezistență, intensitate'
+concepts:
+- fiz.d3-3
+misconceptions:
+- id: unitati-electrice
+  description: Elevul confundă unitățile de măsură ale tensiunii, intensității și rezistenței.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.4.1
+  difficulty: 1
+  prompt: Care este unitatea de măsură a **rezistenței electrice**?
+  options:
+  - id: a
+    text: ohmul (Ω)
+  - id: b
+    text: voltul (V)
+    feedback: Voltul măsoară tensiunea electrică.
+    misconception: unitati-electrice
+  - id: c
+    text: amperul (A)
+    feedback: Amperul măsoară intensitatea curentului.
+    misconception: unitati-electrice
+  answer:
+    correct:
+    - a
+  on_correct: Rezistența se măsoară în ohmi.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.4.1
+  difficulty: 1
+  prompt: Un rezistor cu rezistența de **4 Ω** este conectat la o tensiune de **12 V**. Care este intensitatea curentului, în A?
+  answer:
+    value: 3
+  verify:
+    sympy: 12/4
+  hints:
+  - Intensitatea este tensiunea împărțită la rezistență.
+  on_correct: $I=U/R=12/4=3$ A.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.4.2
+  prompt: '**Legea lui Ohm** pentru o porțiune de circuit: $I=\dfrac{U}{R}$, adică $U=I\cdot R$ și $R=\dfrac{U}{I}$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.4.2
+  difficulty: 2
+  prompt: Printr-un rezistor trece un curent de **0,5 A** când tensiunea la borne este **9 V**. Care este rezistența, în Ω?
+  answer:
+    value: 18
+  verify:
+    sympy: 9/0.5
+  hints:
+  - Rezistența este tensiunea împărțită la intensitate.
+  on_correct: $R=U/I=9/0{,}5=18$ Ω.
+  review_card: true
+serves:
+- VIII.CS.4.1
+- VIII.CS.4.2

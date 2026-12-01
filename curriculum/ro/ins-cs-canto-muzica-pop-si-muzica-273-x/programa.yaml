@@ -1,0 +1,127 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-canto-muzica-pop-si-muzica-273-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Canto muzică pop și muzică de jazz (disciplină principală de studiu și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Canto muzică pop și muzică de jazz (disciplină principală de studiu și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 273 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 273
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 273) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h and Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Audit 2026-12-01: Four domains and their first-level bullets re-read from the page text; the repertory lists (swing, ballad, musical etc.) are not modelled as domains; concept-to-CS links re-derived by content."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Corelarea elementelor de limbaj muzical specific domeniului Muzică vocală de jazz și muzică pop cu tehnica vocală
+- id: CG.2
+  text: Interpretarea vocală, valorificând propriul potențial afectiv și estetic
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Consolidarea și aplicarea conștientă a elementelor tehnicii vocale în interpretare
+- id: X.CS.1.2
+  cg: CG.1
+  text: Identificarea și analiza elementelor tehnice vocale în contexte interpretative variate
+- id: X.CS.1.3
+  cg: CG.1
+  text: Utilizarea autonomă și expresivă a tehnicii de cânt în interpretare
+- id: X.CS.2.1
+  cg: CG.2
+  text: Analiza și integrarea mesajului poetic, melodic și estetic al piesei în interpretare
+- id: X.CS.2.2
+  cg: CG.2
+  text: Recunoașterea și aplicarea trăsăturilor stilistice specifice genurilor din jazz și muzica ușoară
+- id: X.CS.2.3
+  cg: CG.2
+  text: Analizarea creativă a stilurilor vocale
+domenii:
+- id: D1
+  area: Arte
+  title: Integrarea tehnicii de cânt vocal în interpretare
+  items:
+  - prezentarea și aplicarea modurilor de respirație specifice cântului vocal
+  - cunoașterea particularităților anatomo-funcționale ale aparatului vocal și relația acestora cu emisia sonoră
+  - intonarea corectă și stabilă a tonului în contexte melodice variate
+  - exemplificarea și aplicarea tipurilor de emisie vocală în funcție de stilul interpretativ
+- id: D2
+  area: Arte
+  title: Utilizarea elementelor de limbaj muzical
+  items:
+  - actualizarea și aplicarea cunoștințelor privind organizarea acustico-matematică a fenomenului sonor
+  - utilizarea notației muzicale și a dinamicii sunetelor în interpretare
+  - aplicarea teoriei intervalelor muzicale în exerciții vocale și improvizație
+  - consolidarea cunoștințelor privind limbajul tonal și relațiile funcționale
+  - dezvoltarea simțului ritmic prin exerciții de frazare și variații ritmice
+- id: D3
+  area: Arte
+  title: Procedee de dezvoltare melodică în improvizație
+  items:
+  - memorarea și aplicarea modurilor pentatonice și de blues
+  - 'cunoașterea și utilizarea modurilor diatonice: ionian, dorian, frigian, lidian, mixolidian, eolian, locrian'
+  - crearea mentală și vocală de fragmente melodice pe un suport armonic dat
+- id: D4
+  area: Arte
+  title: Interpretarea corelată stilistic cu genul lucrării (spațial și temporal)
+  items:
+  - diferențierea genurilor și formelor muzicale din muzica vocală de jazz și muzică pop
+  - compararea și analiza diferitelor interpretări, în vederea formulării unei versiuni proprii
+  - formularea de aprecieri asupra interpretărilor audiate, utilizând terminologia de specialitate
+  - realizarea unei interpretări vocale creative și expresive, respectând textul muzical și cerințele stilistice
+concepte:
+- id: ins.canto-muzica-pop-si-muzica-273-x-d1-1
+  domain: D1
+  title: Integrarea tehnicii de cânt vocal în interpretare
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+- id: ins.canto-muzica-pop-si-muzica-273-x-d2-1
+  domain: D2
+  title: Utilizarea elementelor de limbaj muzical
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+- id: ins.canto-muzica-pop-si-muzica-273-x-d3-1
+  domain: D3
+  title: 'Procedee de dezvoltare melodică în improvizație'
+  serves:
+  - X.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+- id: ins.canto-muzica-pop-si-muzica-273-x-d4-1
+  domain: D4
+  title: Interpretarea corelată stilistic cu genul lucrării (spațial și temporal)
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4

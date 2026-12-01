@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-vi-evca-domenii-001
+title: Domeniile programei de Religie, clasa a VI-a
+lang: ro
+programme: ro-rel-evca-gimnaziu-vi
+grade: VI
+concepts:
+- rel.vi-d1-1
+serves:
+- VI.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Care este domeniul numerotat D3 în programa de Religie (cultul evanghelic C.A.) pentru clasa a VI-a?
+  options:
+  - id: a
+    text: Dumnezeu se face cunoscut omului
+    feedback: Acesta este D1, nu D3.
+    misconception: ordine
+  - id: b
+    text: Viața creștinului împreună cu semenii
+  - id: c
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Acesta este D2, nu D3.
+    misconception: ordine
+  answer:
+    correct:
+    - b
+  on_correct: D3 este „Viața creștinului împreună cu semenii”, în programa de Religie (cultul evanghelic C.A.) pentru clasa a VI-a.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Programa de Religie (cultul evanghelic C.A.) pentru clasa a VI-a își împarte temele pe domenii. Împerechează fiecare temă cu domeniul ei.
+  items:
+  - id: i1
+    text: Țara Sfântă în vremea Mântuitorului Hristos
+  - id: i3
+    text: Rugăciunea, temei și putere a vieții creștine
+  - id: i2
+    text: Nașterea și copilăria lui Iisus Hristos
+  - id: i4
+    text: Rugăciunea „Tatăl nostru”
+  categories:
+  - id: c1
+    text: Dumnezeu se face cunoscut omului
+  - id: c2
+    text: Viața creștinului împreună cu semenii
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: În clasa a VI-a, „Dumnezeu se face cunoscut omului” este domeniul temelor „Țara Sfântă în vremea Mântuitorului Hristos” și „Nașterea și copilăria lui Iisus Hristos”, iar „Viața creștinului împreună cu semenii” al temelor „Rugăciunea, temei și putere a vieții creștine” și „Rugăciunea „Tatăl nostru””.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'Programa pentru clasa a VI-a, la Religie (cultul evanghelic C.A.), are patru domenii de conținut: primul **Dumnezeu se face cunoscut omului** (de exemplu „Țara Sfântă în vremea Mântuitorului Hristos”); al doilea **Iubirea lui Dumnezeu și răspunsul omului** (de exemplu „Recunoștința pentru binele primit”); al treilea **Viața creștinului împreună cu semenii** (de exemplu „Rugăciunea, temei și putere a vieții creștine”); al patrulea **Viața comunității și sărbătorile religioase** (de exemplu „Instituirea sărbătorilor poporului ales de Dumnezeu”). Pentru fiecare temă, întreabă-te din ce domeniu face parte.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: Unde așezi tema „Milostenia, manifestare a iubirii față de semeni” în structura programei de Religie, clasa a VI-a?
+  options:
+  - id: a
+    text: Dumnezeu se face cunoscut omului
+    feedback: 'Nu: „Dumnezeu se face cunoscut omului” este primul domeniu și cuprinde alte teme, de exemplu „Țara Sfântă în vremea Mântuitorului Hristos”; tema „Milostenia, manifestare a iubirii față de semeni” se află în al treilea domeniu.'
+    misconception: domeniu
+  - id: b
+    text: Viața creștinului împreună cu semenii
+  - id: c
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: 'Nu: „Iubirea lui Dumnezeu și răspunsul omului” este al doilea domeniu și cuprinde alte teme, de exemplu „Recunoștința pentru binele primit”; tema „Milostenia, manifestare a iubirii față de semeni” se află în al treilea domeniu.'
+    misconception: domeniu
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Milostenia, manifestare a iubirii față de semeni” este în domeniul „Viața creștinului împreună cu semenii”, al treilea domeniu al programei pentru clasa a VI-a.
+  review_card: true

@@ -1,0 +1,274 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (consultation set of 21.05.2026, annex 73), class XI. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-fiz-cs-tehnic-xi
+  country: RO
+  lang: ro
+  discipline: fiz
+  variant: cs
+  title: Fizică, clasa a XI-a, CS, filiera tehnologică, profilul tehnic, toate domeniile și calificările profesionale
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 73: Programa școlară pentru disciplina Fizică, clasele a XI-a – a XII-a, CS, filiera tehnologică, profilul tehnic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_073_Fizica_profil_tehnic_XI-XII_CS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 from the text layer of annex 73 of the 21 May 2026 public-consultation set for the new high-school programmes (rocnee.eu PDF, copy supplied by the user; pdftotext -layout and word coordinates), so the status stays draft-consultation: not an approved text, no order number, and later versions may differ. Read for class XI: the five general competences (headline sentence only), all 11 specific competences (verbatim; extraction line-break hyphens repaired, the learning-activity examples are not modelled) and the content table (domain names and leaf item titles; sub-numbering dropped, '*' optional marks dropped, key concepts not modelled; in the source some item numbers repeat or skip, which is kept as is). Weekly hours = TC + CS from Tabel 1 of the annex (1 h). The five/four mandatory laboratory works are not modelled. Concept-to-CS links are the project's own layer. The lesson is an AI draft and needs a physics teacher's review."
+competente_generale:
+- id: CG.1
+  text: Investighează științific structuri, stări și fenomene fizice pentru a formula concluzii bazate pe dovezi, în contexte variate
+- id: CG.2
+  text: Explică științific fenomene fizice și aplicații ale acestora pentru a transfera cunoașterea în contexte reale
+- id: CG.3
+  text: Rezolvă probleme și situații-problemă pentru a fundamenta soluții eficiente, sigure și sustenabile
+- id: CG.4
+  text: Comunică eficient informații, raționamente și concluzii științifice, utilizând limbajul specific fizicii, pentru a susține decizii argumentate
+- id: CG.5
+  text: Evaluează impactul științei și tehnologiei asupra individului, societății și mediului pentru a adopta comportamente etice și responsabile
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Explorează proprietăți și fenomene fizice, în contexte noi, pentru a colecta și organiza date experimentale și teoretice relevante.
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Prelucrează date obținute din investigații experimentale și teoretice pentru a formula concluzii argumentate științific.
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Corelează date și observații experimentale cu legi și principii fizice pentru a susține explicații argumentate științific.
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Construiește raționamente bazate pe modele teoretice și date experimentale pentru a explica funcționarea unor sisteme sau dispozitive.
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Structurează informații din probleme definite și situații problemă în contexte variate pentru a elabora un plan de rezolvare.
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Aplică principii, legi și modele teoretice ale fizicii pentru a construi soluții la probleme definite și situații problemă în contexte variate.
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Analizează rezultatele obținute în urma rezolvării problemelor sau situațiilor problemă pentru a evalua relevanța și limitele soluțiilor propuse.
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Utilizează limbajul specific fizicii și convențiile internaționale pentru a comunica explicații și raționamente științifice complexe.
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Prezintă oral sau în scris raționamente și soluții la situații-problemă pentru a argumenta decizii corecte și informate.
+- id: XI.CS.5.1
+  cg: CG.5
+  text: Analizează impactul progresului științific și tehnologic asupra individului, societății și mediului pentru a identifica riscuri etice și sociale.
+- id: XI.CS.5.2
+  cg: CG.5
+  text: Evaluează aplicații științifice pentru a susține decizii bazate pe principii etice.
+domenii:
+- id: D1
+  area: Științe
+  title: Noțiuni de electromagnetism
+  items:
+  - Efectul magnetic al curentului electric. Inducția magnetică
+  - Fluxul câmpului magnetic
+  - Legea inducției electromagnetice. Regula lui Lenz
+  - Inductanța și energia câmpului magnetic
+  - Autoinducția
+  - Motoare și generatoare electrice. Principiu de funcționare. Randament
+  - Transformatorul electric. Principiul de funcționare și aplicații
+- id: D2
+  area: Științe
+  title: Noțiuni de mecanica fluidelor
+  items:
+  - Presiunea în fluide. Legea lui Pascal. Dispozitive hidraulice
+  - Legea lui Arhimede. Aplicații
+  - Fluidul ideal. Curgere, debit, continuitate
+  - Legea lui Bernoulli. Aplicații în curgerea fluidelor
+- id: D3
+  area: Științe
+  title: Oscilații și unde mecanice
+  items:
+  - Mișcări periodice. Oscilații mecanice
+  - Oscilatorul liniar armonic
+  - Energia oscilatorului liniar armonic
+  - Oscilații amortizate
+  - 'Unde mecanice: producere, propagare și caracteristici'
+  - Interferența undelor mecanice. Unde staționare
+  - Unde sonore. Aplicații
+concepte:
+- id: fiz.cstehnicxi-d1-1
+  domain: D1
+  title: Efectul magnetic al curentului electric. Inducția magnetică
+  serves:
+  - XI.CS.1.1
+  - XI.CS.4.1
+  covers:
+  - D1.1
+- id: fiz.cstehnicxi-d1-2
+  domain: D1
+  title: Fluxul câmpului magnetic
+  serves:
+  - XI.CS.1.2
+  - XI.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - fiz.cstehnicxi-d1-1
+- id: fiz.cstehnicxi-d1-3
+  domain: D1
+  title: Legea inducției electromagnetice. Regula lui Lenz
+  serves:
+  - XI.CS.2.1
+  - XI.CS.5.1
+  covers:
+  - D1.3
+  prerequisites:
+  - fiz.cstehnicxi-d1-2
+- id: fiz.cstehnicxi-d1-4
+  domain: D1
+  title: Inductanța și energia câmpului magnetic
+  serves:
+  - XI.CS.2.2
+  - XI.CS.5.2
+  covers:
+  - D1.4
+  prerequisites:
+  - fiz.cstehnicxi-d1-3
+- id: fiz.cstehnicxi-d1-5
+  domain: D1
+  title: Autoinducția
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D1.5
+  prerequisites:
+  - fiz.cstehnicxi-d1-4
+- id: fiz.cstehnicxi-d1-6
+  domain: D1
+  title: Motoare și generatoare electrice. Principiu de funcționare. Randament
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D1.6
+  prerequisites:
+  - fiz.cstehnicxi-d1-5
+- id: fiz.cstehnicxi-d1-7
+  domain: D1
+  title: Transformatorul electric. Principiul de funcționare și aplicații
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D1.7
+  prerequisites:
+  - fiz.cstehnicxi-d1-6
+- id: fiz.cstehnicxi-d2-1
+  domain: D2
+  title: Presiunea în fluide. Legea lui Pascal. Dispozitive hidraulice
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D2.1
+- id: fiz.cstehnicxi-d2-2
+  domain: D2
+  title: Legea lui Arhimede. Aplicații
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.2
+  - XI.CS.5.1
+  covers:
+  - D2.2
+  prerequisites:
+  - fiz.cstehnicxi-d2-1
+- id: fiz.cstehnicxi-d2-3
+  domain: D2
+  title: Fluidul ideal. Curgere, debit, continuitate
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.3
+  - XI.CS.5.2
+  covers:
+  - D2.3
+  prerequisites:
+  - fiz.cstehnicxi-d2-2
+- id: fiz.cstehnicxi-d2-4
+  domain: D2
+  title: Legea lui Bernoulli. Aplicații în curgerea fluidelor
+  serves:
+  - XI.CS.2.2
+  - XI.CS.4.1
+  covers:
+  - D2.4
+  prerequisites:
+  - fiz.cstehnicxi-d2-3
+- id: fiz.cstehnicxi-d3-1
+  domain: D3
+  title: Mișcări periodice. Oscilații mecanice
+  serves:
+  - XI.CS.1.1
+  - XI.CS.4.1
+  covers:
+  - D3.1
+- id: fiz.cstehnicxi-d3-2
+  domain: D3
+  title: Oscilatorul liniar armonic
+  serves:
+  - XI.CS.1.2
+  - XI.CS.4.2
+  covers:
+  - D3.2
+  prerequisites:
+  - fiz.cstehnicxi-d3-1
+- id: fiz.cstehnicxi-d3-3
+  domain: D3
+  title: Energia oscilatorului liniar armonic
+  serves:
+  - XI.CS.2.1
+  - XI.CS.5.1
+  covers:
+  - D3.3
+  prerequisites:
+  - fiz.cstehnicxi-d3-2
+- id: fiz.cstehnicxi-d3-4
+  domain: D3
+  title: Oscilații amortizate
+  serves:
+  - XI.CS.2.2
+  - XI.CS.5.2
+  covers:
+  - D3.4
+  prerequisites:
+  - fiz.cstehnicxi-d3-3
+- id: fiz.cstehnicxi-d3-5
+  domain: D3
+  title: 'Unde mecanice: producere, propagare și caracteristici'
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - fiz.cstehnicxi-d3-4
+- id: fiz.cstehnicxi-d3-6
+  domain: D3
+  title: Interferența undelor mecanice. Unde staționare
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.6
+  prerequisites:
+  - fiz.cstehnicxi-d3-5
+- id: fiz.cstehnicxi-d3-7
+  domain: D3
+  title: Unde sonore. Aplicații
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D3.7
+  prerequisites:
+  - fiz.cstehnicxi-d3-6

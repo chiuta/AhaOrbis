@@ -1,0 +1,121 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-v-cmmdc-aplicatii-001
+title: C.m.m.d.c. și c.m.m.m.c. în probleme
+concepts:
+- mat.d3-3
+misconceptions:
+- id: cmmdc-cmmmc-confuzie
+  description: Elevul confundă c.m.m.d.c. (cel mai mare divizor comun) cu c.m.m.m.c. (cel mai mic multiplu comun).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.3.2
+  difficulty: 1
+  prompt: Ai 12 mere și 18 pere. Vrei coșuri identice, fără resturi, cu cât mai multe coșuri. Ce calculezi?
+  options:
+  - id: a
+    text: c.m.m.d.c.(12, 18)
+  - id: b
+    text: c.m.m.m.c.(12, 18)
+    feedback: Multiplul comun ar fi un număr mai mare decât 12 și 18, deci nu poți forma atâtea coșuri.
+    misconception: cmmdc-cmmmc-confuzie
+  - id: c
+    text: 12 + 18
+    feedback: Suma nu spune câte coșuri identice se pot forma.
+  answer:
+    correct:
+    - a
+  on_correct: Numărul de coșuri trebuie să dividă ambele numere, deci caut cel mai mare divizor comun.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.3.2
+  difficulty: 2
+  prompt: Calculează c.m.m.d.c.(24, 36).
+  answer:
+    value: 12
+  verify:
+    sympy: gcd(24,36)
+  hints:
+  - 'Descompune: $24 = 2^3 · 3$ și $36 = 2^2 · 3^2$.'
+  - Ia factorii comuni la puterea cea mai mică.
+  on_correct: $2^2 · 3 = 12$.
+  on_wrong:
+  - match: 72
+    feedback: 72 este c.m.m.m.c.(24, 36). Aici cauți divizorul comun cel mai mare.
+    misconception: cmmdc-cmmmc-confuzie
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.3.2
+  difficulty: 2
+  prompt: Calculează c.m.m.m.c.(6, 8).
+  answer:
+    value: 24
+  verify:
+    sympy: lcm(6,8)
+  hints:
+  - Scrie primii multipli ai lui 8 și caută-i pe cei divizibili cu 6.
+  - Ia factorii comuni și necomuni la puterea cea mai mare.
+  on_correct: $2^3 · 3 = 24$.
+  on_wrong:
+  - match: 2
+    feedback: 2 este c.m.m.d.c.(6, 8). Aici cauți multiplul comun cel mai mic.
+    misconception: cmmdc-cmmmc-confuzie
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.3.2
+  prompt: C.m.m.d.c. se folosește când împărțim în părți egale (cât mai mari). C.m.m.m.c. se folosește când evenimente se repetă și vrem prima întâlnire. Ambele se calculează din descompunerea în factori primi.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.3.2
+  difficulty: 2
+  prompt: Pe un teren dreptunghiular de 48 m × 60 m se așază plăci pătrate cât mai mari, fără rest. Care este latura plăcii, în m?
+  answer:
+    value: 12
+  verify:
+    sympy: gcd(48,60)
+  hints:
+  - Latura trebuie să dividă și 48, și 60.
+  - Cauți cel mai mare divizor comun.
+  on_correct: c.m.m.d.c.(48, 60) = 12 m.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.3.2
+  difficulty: 3
+  prompt: Două autobuze pleacă împreună la ora 6. Unul trece din 12 în 12 minute, altul din 18 în 18 minute. După câte minute se întâlnesc din nou?
+  answer:
+    value: 36
+  verify:
+    sympy: lcm(12,18)
+  hints:
+  - Prima întâlnire repetată este un multiplu comun.
+  - Cauți cel mai mic multiplu comun.
+  on_correct: c.m.m.m.c.(12, 18) = 36 min.
+serves:
+- V.CS.3.2

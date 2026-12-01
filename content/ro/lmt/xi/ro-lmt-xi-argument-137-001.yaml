@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-slovaca-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-argument-137-001
+title: 'Din text în interpretare: citat și comentariu (slovacă)'
+concepts:
+- lmt.slovxi-d3-8
+misconceptions:
+- id: repovestire-ca-interpretare
+  description: Elevul crede că interpretarea unui text literar înseamnă repovestirea lui, fără o idee proprie susținută cu indicii din text.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.4
+  difficulty: 1
+  prompt: Care enunț este o **interpretare** a unei poezii despre toamnă?
+  options:
+  - id: a
+    text: Poezia are trei strofe și vorbește despre toamnă.
+    feedback: Aceasta descrie forma textului, nu îi explică sensul.
+    misconception: repovestire-ca-interpretare
+  - id: b
+    text: Imaginea frunzelor căzute sugerează trecerea timpului.
+  - id: c
+    text: În prima strofă cad frunzele, în a doua plouă.
+    feedback: Aceasta repovestește conținutul, fără să explice ce sugerează.
+    misconception: repovestire-ca-interpretare
+  answer:
+    correct:
+    - b
+  on_correct: Interpretarea explică ce sugerează un detaliu din text, nu doar ce spune textul.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.3.4
+  difficulty: 2
+  prompt: Ordonează părțile unui paragraf interpretativ.
+  items:
+  - id: e1
+    text: 'Afirmația interpretativă: poetul asociază toamna cu melancolia.'
+  - id: e2
+    text: 'Citatul din text care o susține: „lístie padá” (frunzele cad).'
+  - id: e3
+    text: 'Comentariul: căderea frunzelor sugerează sfârșitul unui ciclu.'
+  - id: e4
+    text: Legătura cu ideea centrală a poeziei.
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Paragraful interpretativ pornește de la o idee, o susține cu un citat, o comentează și o leagă de sensul întregului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.4
+  prompt: Un text **interpretativ** nu repovestește, ci formulează o idee despre sensul unui text, o susține cu un **citat** sau un indiciu din text și o **comentează**. În slovacă, comentariul se poate introduce cu formule ca „Autor tým naznačuje, že…” (Autorul sugerează astfel că…) sau „Z textu vyplýva, že…” (Din text reiese că…).
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.4
+  difficulty: 2
+  prompt: Care formulă slovacă introduce potrivit un comentariu la un citat?
+  options:
+  - id: a
+    text: „Autor tým naznačuje, že…”
+  - id: b
+    text: „Básnik sa narodil v…” (Poetul s-a născut în…)
+    feedback: Este o informație biografică, nu un comentariu al citatului.
+    misconception: repovestire-ca-interpretare
+  - id: c
+    text: „Báseň má tri strofy.” (Poezia are trei strofe.)
+    feedback: Descrie forma, nu interpretează sensul.
+    misconception: repovestire-ca-interpretare
+  answer:
+    correct:
+    - a
+  on_correct: Formula „Autor tým naznačuje…” trece de la citat la sensul lui.
+  review_card: true
+serves:
+- XI.CS.3.4

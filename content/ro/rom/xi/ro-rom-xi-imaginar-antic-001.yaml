@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-cs-lituniv-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-xi-imaginar-antic-001
+title: 'Imaginarul antic: Homer și epopeea'
+concepts:
+- rom.u5lux-d1-1
+misconceptions:
+- id: iliada-odiseea
+  description: Elevul amestecă subiectele Iliadei și Odiseei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care epopee omerică urmărește întoarcerea eroului acasă, după războiul troian?
+  options:
+  - id: a
+    text: Odiseea
+  - id: b
+    text: Iliada
+    feedback: Iliada este centrată pe războiul din jurul Troiei și pe mânia lui Ahile.
+    misconception: iliada-odiseea
+  - id: c
+    text: Eneida
+    feedback: Eneida este scrisă de Vergiliu, în limba latină, și vorbește despre Enea.
+    misconception: iliada-odiseea
+  answer:
+    correct:
+    - a
+  on_correct: Odiseea urmărește drumul lui Odiseu spre Itaca.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Potrivește opera cu autorul antic.
+  left:
+  - id: l1
+    text: Iliada
+  - id: l2
+    text: Antigona
+  - id: l3
+    text: Poetica
+  - id: l4
+    text: Metamorfozele
+  right:
+  - id: r1
+    text: Homer
+  - id: r2
+    text: Sofocle
+  - id: r3
+    text: Aristotel
+  - id: r4
+    text: Ovidiu
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Operele-reper ale antichității aparțin unor autori și genuri diferite.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  prompt: '**Imaginarul antic** include epopeea (Homer, Vergiliu), tragedia (Sofocle, Eschil, Euripide), filosofia (Platon, Aristotel) și poezia latină (Ovidiu). Temele tipice sunt mitul, destinul și condiția umană.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Ce temă leagă tragedia Antigona de ideea de destin?
+  options:
+  - id: a
+    text: O comedie despre viața de zi cu zi
+    feedback: Antigona este o tragedie, nu o comedie.
+  - id: b
+    text: Conflictul dintre datorie și lege, într-un destin pe care eroina nu îl poate evita
+  - id: c
+    text: O poveste despre un război între zei și oameni, fără conflict moral
+    feedback: Piesa pune în centru un conflict moral.
+  answer:
+    correct:
+    - b
+  on_correct: Tragedia greacă dramatizează conflictul dintre destin și alegerea morală.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.3
+- XI.CS.2.1
+- XI.CS.2.2

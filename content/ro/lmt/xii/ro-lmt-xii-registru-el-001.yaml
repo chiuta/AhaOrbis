@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-neogreaca-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-registru-el-001
+title: Structura unui argument
+concepts:
+- lmt.neogreaca-d1-1
+misconceptions:
+- id: parere-argument
+  description: Elevul crede că o apreciere generală sau o afirmație fără legătură cu teza este un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Teza este: «Greaca veche a lăsat urme în limba română.» Care enunț o susține printr-un argument?'
+  options:
+  - id: a
+    text: Greaca este o limbă foarte frumoasă, deci este și influentă.
+    feedback: Frumusețea unei limbi nu dovedește influența ei.
+    misconception: parere-argument
+  - id: b
+    text: 'Greaca a lăsat urme: «democrație» vine din *demos* (popor) și *kratos* (putere).'
+  - id: c
+    text: Eu cred sincer, din toată inima, că greaca contează foarte mult!
+    feedback: Convingerea personală nu este un motiv.
+    misconception: parere-argument
+  answer:
+    correct:
+    - b
+  on_correct: Argumentul leagă teza de un motiv verificabil, aici etimologia unui cuvânt.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Pune în ordine părțile unui text argumentativ despre moștenirea greacă în română.
+  items:
+  - id: e2
+    text: 'Argumentul 1: «biologie» vine din *bios* (viață) și *logos* (studiu)'
+  - id: e4
+    text: 'Concluzia: terminologia științifică și literară păstrează moștenirea greacă'
+  - id: e1
+    text: 'Teza: greaca veche a lăsat urme în limba română'
+  - id: e3
+    text: 'Argumentul 2: «teatru», «dramă» și «poezie» sunt cuvinte de origine greacă'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Textul pornește de la teză, o susține cu exemple de limbaj științific și literar și se încheie cu o concluzie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Într-un text despre limbă, **exemplul** poate fi etimologia unui cuvânt. Argumentul are *teza*, *motivul* și *exemplul*; deosebește-l de **argumentul de autoritate** («spune un profesor»), care nu este dovadă dacă nu citezi o sursă. Concluzia reia teza fără să o copieze.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce completează cel mai bine teza «Vocabularul medical românesc are rădăcini grecești»?
+  options:
+  - id: a
+    text: încă o dată aceeași afirmație, spusă cu alte cuvinte, ca să se rețină
+    feedback: Repetarea nu aduce un motiv nou.
+    misconception: parere-argument
+  - id: b
+    text: o părere personală despre medici și despre spitalele din oraș
+    feedback: Părerea despre medici nu are legătură cu originea cuvintelor.
+    misconception: parere-argument
+  - id: c
+    text: 'un exemplu verificabil: «cardiologie» < *kardia* (inimă) + *logos*'
+  answer:
+    correct:
+    - c
+  on_correct: Etimologia unui termen medical poate fi verificată într-un dicționar.
+  review_card: true
+serves:
+- XII.CS.1.1

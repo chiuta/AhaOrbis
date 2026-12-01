@@ -1,0 +1,304 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-evca-xi
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul evanghelic C.A., clasele IX–XII, trunchi comun (TC) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Evanghelic C.A., clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 9
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 7 CS of class XI were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 9); weekly hours (TC 1 h) from the presentation note. The 23 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Descrierea trăsăturilor propriei identități religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Analizarea aplicabilității conceptelor-cheie ale credinței evanghelice în diferite contexte culturale și sociale
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Aplicarea principiilor etice ale credinței din religiile lumii în abordarea unor probleme actuale și universale
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Identificarea valorilor universale din religiile lumii și a modalităților specifice de exprimare a acestora
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Analizarea factorilor care influențează luarea unei decizii etice asupra unor probleme complexe din viața cotidiană
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Analizarea impactului unui proiect social sau moral în baza valorilor creștine asupra comunității
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Compararea impactului colaborării ecumenice și interreligioase asupra coeziunii sociale în comunitatea locală
+domenii:
+- id: D1
+  area: Religie
+  title: 1. Om – Demnitatea omului
+  items:
+  - Omul – chip al lui Dumnezeu
+  - Respectul pentru viață – Cele Zece Porunci
+  - 'Studii de caz: eutanasie, avort, violență, distrugerea mediului'
+- id: D2
+  area: Religie
+  title: 2. Lume și – Etica mass-media responsabilitate
+  items:
+  - Responsabilitate în spațiul digital – oportunități și limite ale mediilor digitale
+  - „Să nu mărturisești strâmb” (Exod 20,16) – adevăr și știri false
+  - Inteligența artificială și responsabilitatea umană
+  - Cyberbullying, discurs instigator la ură și etica creștină
+- id: D3
+  area: Religie
+  title: 3. Biblia – Imaginile lui Dumnezeu în Vechiul și Noul Testament
+  items:
+  - Dumnezeu ca Tată și Mamă
+  - Dumnezeu ca Judecător
+  - Dumnezeu ca Salvator
+  - Dumnezeu ca Rege
+- id: D4
+  area: Religie
+  title: 4. Dumnezeu – Reprezentarea filosofică a lui Dumnezeu și negarea lui Dumnezeu
+  items:
+  - Este credința în Dumnezeu rațională? Dovezi despre existența lui Dumnezeu și critică religioasă
+  - Când Dumnezeu „moare” – criza conceptului de Dumnezeu, ateism și răspunsul teologiei (Feuerbach, Nietzsche, Bultmann, Bonhoeffer)
+  - Cum gândim astăzi despre Dumnezeu? – imagini personale despre Dumnezeu în dialog cu perspective filosofice
+- id: D5
+  area: Religie
+  title: 5. Isus Christos – Mesajul lui Isus
+  items:
+  - Predica de pe munte (Matei 5) – provocare și promisiune
+  - 'Etica Predicii de pe munte: iubirea vrăjmașilor (Mt 5,43–48) și nonviolența'
+  - Actualitatea Predicii de pe munte
+- id: D6
+  area: Religie
+  title: 6. Biserica și bisericile – Biserica astăzi
+  items:
+  - Biserica – spațiu de închinare și loc de adunare
+  - Biserica între întrebarea adevărului și pluralism
+  - Biserica și statul/societatea
+- id: D7
+  area: Religie
+  title: "7. Religii și confesiuni – Creștinismul și Budismul"
+  items:
+  - Principiile de bază ale budismului (Cele Patru Adevăruri Nobile, Calea Octuplă, renașterea, meditația)
+  - Creștinism și budism – asemănări și diferențe
+  - A învăța unii de la alții
+concepte:
+- id: rel.xi-d1-1
+  domain: D1
+  title: Omul – chip al lui Dumnezeu
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: rel.xi-d1-2
+  domain: D1
+  title: Respectul pentru viață – Cele Zece Porunci
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.xi-d1-1
+- id: rel.xi-d1-3
+  domain: D1
+  title: 'Studii de caz: eutanasie, avort, violență, distrugerea mediului'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.xi-d1-2
+- id: rel.xi-d2-1
+  domain: D2
+  title: Responsabilitate în spațiul digital – oportunități și limite ale mediilor digitale
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.1
+- id: rel.xi-d2-2
+  domain: D2
+  title: „Să nu mărturisești strâmb” (Exod 20,16) – adevăr și știri false
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xi-d2-1
+- id: rel.xi-d2-3
+  domain: D2
+  title: Inteligența artificială și responsabilitatea umană
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.xi-d2-2
+- id: rel.xi-d2-4
+  domain: D2
+  title: Cyberbullying, discurs instigator la ură și etica creștină
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.xi-d2-3
+- id: rel.xi-d3-1
+  domain: D3
+  title: Dumnezeu ca Tată și Mamă
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.1
+- id: rel.xi-d3-2
+  domain: D3
+  title: Dumnezeu ca Judecător
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xi-d3-1
+- id: rel.xi-d3-3
+  domain: D3
+  title: Dumnezeu ca Salvator
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.xi-d3-2
+- id: rel.xi-d3-4
+  domain: D3
+  title: Dumnezeu ca Rege
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.xi-d3-3
+- id: rel.xi-d4-1
+  domain: D4
+  title: Este credința în Dumnezeu rațională? Dovezi despre existența lui Dumnezeu și critică religioasă
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D4.1
+- id: rel.xi-d4-2
+  domain: D4
+  title: Când Dumnezeu „moare” – criza conceptului de Dumnezeu, ateism și răspunsul teologiei (Feuerbach, Nietzsche, Bultmann, Bonhoeffer)
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xi-d4-1
+- id: rel.xi-d4-3
+  domain: D4
+  title: Cum gândim astăzi despre Dumnezeu? – imagini personale despre Dumnezeu în dialog cu perspective filosofice
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.xi-d4-2
+- id: rel.xi-d5-1
+  domain: D5
+  title: Predica de pe munte (Matei 5) – provocare și promisiune
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D5.1
+- id: rel.xi-d5-2
+  domain: D5
+  title: 'Etica Predicii de pe munte: iubirea vrăjmașilor (Mt 5,43–48) și nonviolența'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.xi-d5-1
+- id: rel.xi-d5-3
+  domain: D5
+  title: Actualitatea Predicii de pe munte
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.xi-d5-2
+- id: rel.xi-d6-1
+  domain: D6
+  title: Biserica – spațiu de închinare și loc de adunare
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D6.1
+- id: rel.xi-d6-2
+  domain: D6
+  title: Biserica între întrebarea adevărului și pluralism
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D6.2
+  prerequisites:
+  - rel.xi-d6-1
+- id: rel.xi-d6-3
+  domain: D6
+  title: Biserica și statul/societatea
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D6.3
+  prerequisites:
+  - rel.xi-d6-2
+- id: rel.xi-d7-1
+  domain: D7
+  title: Principiile de bază ale budismului (Cele Patru Adevăruri Nobile, Calea Octuplă, renașterea, meditația)
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D7.1
+- id: rel.xi-d7-2
+  domain: D7
+  title: Creștinism și budism – asemănări și diferențe
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D7.2
+  prerequisites:
+  - rel.xi-d7-1
+- id: rel.xi-d7-3
+  domain: D7
+  title: A învăța unii de la alții
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D7.3
+  prerequisites:
+  - rel.xi-d7-2

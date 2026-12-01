@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-servicii-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xii-probabilitate-urna-001
+title: Probabilitatea la extragerea dintr-o urnă
+concepts:
+- mat.ser-xii-d3-1
+misconceptions:
+- id: cazuri-egale
+  description: Elevul compară numărul de cazuri favorabile cu cele nefavorabile, nu cu totalul cazurilor posibile.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.3
+  difficulty: 1
+  prompt: 'Probabilitatea unui eveniment se calculează ca raport între:'
+  options:
+  - id: a
+    text: cazurile favorabile și cele nefavorabile
+    feedback: Se împarte la totalul cazurilor posibile.
+    misconception: cazuri-egale
+  - id: b
+    text: cazurile posibile și cele favorabile
+    feedback: Raportul este invers.
+  - id: c
+    text: cazurile favorabile și cazurile posibile
+  answer:
+    correct:
+    - c
+  on_correct: Pentru cazuri egal probabile, $P=\frac{\text{favorabile}}{\text{posibile}}$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.2.3
+  difficulty: 1
+  prompt: O urnă are **3 bile roșii** și **2 albastre**. Care este probabilitatea (în procente) să extragem o bilă roșie?
+  answer:
+    value: 60
+  verify:
+    sympy: 3/5*100
+  hints:
+  - Sunt 3 cazuri favorabile din 5 posibile.
+  on_correct: $\frac{3}{5}\cdot 100=60\%$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.3
+  prompt: Probabilitatea are valori între 0 și 1 (sau între 0% și 100%). Pentru a decide între variante, se compară probabilitățile evenimentelor care ne interesează.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.3.3
+  difficulty: 1
+  prompt: La aruncarea unui zar cu 6 fețe, care este probabilitatea (în procente) să iasă un număr par?
+  answer:
+    value: 50
+  verify:
+    sympy: 3/6*100
+  hints:
+  - Numerele pare sunt 2, 4 și 6.
+  on_correct: $\frac{3}{6}\cdot 100=50\%$.
+  review_card: true
+serves:
+- XII.CS.2.3
+- XII.CS.3.3

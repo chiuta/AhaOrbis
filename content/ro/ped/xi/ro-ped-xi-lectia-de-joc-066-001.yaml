@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-joc-si-miscare-primar-066-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-lectia-de-joc-066-001
+title: Structura lecției de joc și mișcare
+concepts:
+- ped.v3a066xi-d1-1
+misconceptions:
+- id: conf-lectia-de-joc
+  description: Elevul confundă structura lecției de joc și mișcare sau condițiile ei de siguranță cu activități fără etape ori fără reguli.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care este structura generală a unei lecții de joc și mișcare?
+  options:
+  - id: a
+    text: Doar jocul liber, fără etape și fără reguli
+    feedback: 'Lecția de joc și mișcare are etape clare și reguli; jocul liber, fără etape, nu o descrie.'
+    misconception: conf-lectia-de-joc
+  - id: b
+    text: Doar evaluarea finală a elevilor, fără joc
+    feedback: 'Lecția nu se reduce la evaluare; jocul și mișcarea sunt esențiale.'
+    misconception: conf-lectia-de-joc
+  - id: c
+    text: Partea introductivă, partea fundamentală, încheierea
+  answer:
+    correct:
+    - c
+  on_correct: 'Lecția are trei părți: introductivă, fundamentală și încheierea.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Fair-play
+  - id: l2
+    text: Viteză
+  - id: l3
+    text: Protecție individuală
+  - id: l4
+    text: Formație în cerc
+  right:
+  - id: r1
+    text: joc corect, respectul regulilor și al partenerilor
+  - id: r2
+    text: capacitatea de a executa mișcări rapid
+  - id: r3
+    text: reguli personale de siguranță, de exemplu echipament adecvat
+  - id: r4
+    text: elevii așezați în cerc
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: Lecția de joc și mișcare are o parte **introductivă**, una **fundamentală** și o **încheiere**. Siguranța (spațiu, materiale, echipament) și **fair-play-ul** sunt condiții ale activității.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce verifici înainte de începerea unui joc de mișcare?
+  options:
+  - id: a
+    text: Doar cine câștigă la final
+    feedback: 'Câștigătorul nu are legătură cu siguranța dinaintea jocului.'
+    misconception: conf-lectia-de-joc
+  - id: b
+    text: Doar lungimea pauzei dintre jocuri
+    feedback: 'Lungimea pauzei nu este un element de siguranță; se verifică spațiul și materialele.'
+    misconception: conf-lectia-de-joc
+  - id: c
+    text: Spațiul și materialele folosite
+  answer:
+    correct:
+    - c
+  on_correct: 'Înainte de joc se verifică spațiul și materialele, pentru a preveni accidentele.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ppv-other-viii
+grade: VIII
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- ppv.z17viii-d1-1
+id: ro-ppv-viii-respect-001
+title: Respectul și încrederea în relațiile interumane
+misconceptions:
+- id: respect
+  description: Elevul limitează respectul la persoane.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Față de ce se manifestă respectul în relațiile interumane, la clasa a VIII-a?
+  options:
+  - id: a
+    text: Față de alte persoane, comunitate și natură
+  - id: b
+    text: Doar față de profesori
+    feedback: 'Respectul nu se limitează la profesori: include și alte persoane, lucrurile comunității și natura.'
+    misconception: respect
+  - id: c
+    text: Doar față de proprietatea proprie
+    feedback: Respectul privește și proprietatea altor persoane, nu doar pe cea proprie.
+  answer:
+    correct:
+    - a
+  on_correct: Respectul se manifestă față de persoane și proprietatea lor, față de lucrurile comunității și față de natură.
+  serves:
+  - VIII.CS.1.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Persoane, comunitate sau natură? Așază formele de respect.
+  items:
+  - id: i1
+    text: nu iau fără voie lucrurile unui coleg
+  - id: i2
+    text: nu stric o bancă din parc
+  - id: i3
+    text: nu rup florile din parc
+  categories:
+  - id: c1
+    text: Alte persoane și proprietatea lor
+  - id: c2
+    text: Lucrurile comunității
+  - id: c3
+    text: Natura
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+  on_correct: Fiecare exemplu corespunde unei forme de respect din programă.
+  serves:
+  - VIII.CS.1.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La clasa a VIII-a, **respectul și încrederea** se manifestă ca **respect față de alte persoane și față de proprietatea acestora**, **față de lucrurile care aparțin comunității** și **față de natură**. Programa include și **loialitatea în relațiile interpersonale**, **gelozia** și **abuzul** ca probleme ale relațiilor, precum și **sinceritatea în relațiile de prietenie**.
+  serves:
+  - VIII.CS.1.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Ce atitudine contribuie la încrederea în relațiile de prietenie, alături de loialitate?
+  options:
+  - id: a
+    text: Gelozia
+    feedback: Gelozia este o problemă a relațiilor interpersonale, nu o atitudine care întărește încrederea.
+  - id: b
+    text: Sinceritatea
+  - id: c
+    text: Indiferența
+    feedback: Indiferența slăbește încrederea dintre prieteni.
+  answer:
+    correct:
+    - b
+  on_correct: Sinceritatea sprijină încrederea în relațiile de prietenie.
+  serves:
+  - VIII.CS.1.1
+serves:
+- VIII.CS.1.1

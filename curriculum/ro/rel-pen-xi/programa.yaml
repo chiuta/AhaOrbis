@@ -1,0 +1,283 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-pen-xi
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul penticostal, clasele IX–XII, trunchi comun (TC) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Penticostal, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 15
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 12 CS of class XI were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 15); weekly hours (TC 1 h) from the presentation note. The 20 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Descrierea componentelor identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Identificarea unor elemente de natură religioasă în creațiile culturale
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Compararea unor elemente interdisciplinare care contribuie la exprimarea identității religioase
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Aplicarea principiilor eticii din religiile lumii în abordarea unor probleme actuale și universale
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Identificarea valorilor universale din religiile lumii și a modalităților specifice de exprimare a acestora
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Analizarea comparativă a valorilor religioase folosind instrumente digitale
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Argumentarea învățăturilor desprinse din viețile persoanelor biblice, ca modele și repere demne de urmat
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Evidențierea necesității virtuților în relațiile interpersonale și comunitare ale tinerilor
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Evaluarea responsabilă a utilizării tehnologiei în viața personală și comunitară
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Dezvoltarea contextelor de coeziune socială prin perspectiva promovării unor modele creștine
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Evaluarea modurilor în care provocările actuale influențează viața religioasă a persoanei și a comunității
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Analizarea și valorificarea expresiilor muzicale și sărbătorești ca forme de comuniune creștină
+domenii:
+- id: D1
+  area: Religie
+  title: 1. Hristos – Calea, Adevărul și Viața
+  items:
+  - 'Isus: simboluri și prefigurări în Vechiul Testament (Isaac, Mielul Pascal, șarpele de aramă, Marele Preot – anticipări ale lui Hristos.)'
+  - Isus – apa și pâinea („Apa vie” - dialogul cu femeia samariteancă; „Pâinea vieții” - înmulțirea pâinilor)
+  - Păstorul cel bun – Ușa oilor (Psalmul 23; Isus ca Păstor și Ușă a oilor; creștinul – urmaș al Păstorului)
+  - 'Isus – vița (Vița și mlădițele: rodirea, curățirea și tăierea mlădițelor)'
+  - Isus – Lumina lumii (Isus, Lumina lumii; creștinul – lumină în lume)
+- id: D2
+  area: Religie
+  title: '2. Religiile lumii: valori și aspecte specifice'
+  items:
+  - Hinduismul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  - Budismul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  - Confucianismul și alte religii (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+- id: D3
+  area: Religie
+  title: 3. Creștinismul și provocările lumii contemporane
+  items:
+  - Caracterul creștin (Definire; trăsături esențiale; formarea caracterului; recompense spirituale și morale)
+  - Libertatea (Libertate și libertinaj; legea și harul; libertatea în Hristos; exemple biblice)
+  - Muzica contemporană (Caracteristici; influența asupra tinerilor; efecte pozitive și negative)
+  - 'Perspectiva biblică asupra suferinței (Exemple biblice: Iov, suferințele lui Hristos; rol și beneficii spirituale ale suferinței)'
+  - Creștinul și mediul de viață (Adaptarea și mărturia în context profesional, cultural și virtual)
+  - Responsabilitatea deciziilor (voia lui Dumnezeu; călăuzirea Duhului Sfânt; consecințe și beneficii)
+  - Alegerea carierei (Definirea și importanța carierei; principii biblice în orientarea profesională; dezvoltarea în carieră)
+- id: D4
+  area: Religie
+  title: 4. Comunitatea religioasă – identitate, coresponsabilitate și bucuria mărturisirii
+  items:
+  - Scopurile Bisericii (Glorificarea lui Dumnezeu; părtășia frățească; evanghelizarea; ucenicizarea; slujirea)
+  - Responsabilitatea creștinului în părtășia Bisericii (Responsabilitate vs pasivitate; rugăciunea individuală; implicare activă în viața bisericii)
+  - Roada Duhului Sfânt (În relația cu Dumnezeu; în relația cu ceilalți; în relație cu sine)
+  - Lucrări de bază ale Duhului Sfânt (Pocăința; Nașterea din Nou; Botezul cu Duhul Sfânt; Sfințirea)
+  - Sărbători creștine – celebrarea evenimentelor din viața și lucrarea Domnului Isus Hristos (nașterea, botezul, moartea, învierea, înălțarea la cer); sărbătoarea Cincizecimii
+concepte:
+- id: rel.xi-d1-1
+  domain: D1
+  title: 'Isus: simboluri și prefigurări în Vechiul Testament (Isaac, Mielul Pascal, șarpele de aramă, Marele Preot – anticipări ale lui Hristos.)'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: rel.xi-d1-2
+  domain: D1
+  title: Isus – apa și pâinea („Apa vie” - dialogul cu femeia samariteancă; „Pâinea vieții” - înmulțirea pâinilor)
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.xi-d1-1
+- id: rel.xi-d1-3
+  domain: D1
+  title: Păstorul cel bun – Ușa oilor (Psalmul 23; Isus ca Păstor și Ușă a oilor; creștinul – urmaș al Păstorului)
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.xi-d1-2
+- id: rel.xi-d1-4
+  domain: D1
+  title: 'Isus – vița (Vița și mlădițele: rodirea, curățirea și tăierea mlădițelor)'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.xi-d1-3
+- id: rel.xi-d1-5
+  domain: D1
+  title: Isus – Lumina lumii (Isus, Lumina lumii; creștinul – lumină în lume)
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.xi-d1-4
+- id: rel.xi-d2-1
+  domain: D2
+  title: Hinduismul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D2.1
+- id: rel.xi-d2-2
+  domain: D2
+  title: Budismul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xi-d2-1
+- id: rel.xi-d2-3
+  domain: D2
+  title: Confucianismul și alte religii (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.xi-d2-2
+- id: rel.xi-d3-1
+  domain: D3
+  title: Caracterul creștin (Definire; trăsături esențiale; formarea caracterului; recompense spirituale și morale)
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D3.1
+- id: rel.xi-d3-2
+  domain: D3
+  title: Libertatea (Libertate și libertinaj; legea și harul; libertatea în Hristos; exemple biblice)
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xi-d3-1
+- id: rel.xi-d3-3
+  domain: D3
+  title: Muzica contemporană (Caracteristici; influența asupra tinerilor; efecte pozitive și negative)
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.xi-d3-2
+- id: rel.xi-d3-4
+  domain: D3
+  title: 'Perspectiva biblică asupra suferinței (Exemple biblice: Iov, suferințele lui Hristos; rol și beneficii spirituale ale suferinței)'
+  serves:
+  - XI.CS.4.3
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.xi-d3-3
+- id: rel.xi-d3-5
+  domain: D3
+  title: Creștinul și mediul de viață (Adaptarea și mărturia în context profesional, cultural și virtual)
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.xi-d3-4
+- id: rel.xi-d3-6
+  domain: D3
+  title: Responsabilitatea deciziilor (voia lui Dumnezeu; călăuzirea Duhului Sfânt; consecințe și beneficii)
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.xi-d3-5
+- id: rel.xi-d3-7
+  domain: D3
+  title: Alegerea carierei (Definirea și importanța carierei; principii biblice în orientarea profesională; dezvoltarea în carieră)
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.xi-d3-6
+- id: rel.xi-d4-1
+  domain: D4
+  title: Scopurile Bisericii (Glorificarea lui Dumnezeu; părtășia frățească; evanghelizarea; ucenicizarea; slujirea)
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D4.1
+- id: rel.xi-d4-2
+  domain: D4
+  title: Responsabilitatea creștinului în părtășia Bisericii (Responsabilitate vs pasivitate; rugăciunea individuală; implicare activă în viața bisericii)
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xi-d4-1
+- id: rel.xi-d4-3
+  domain: D4
+  title: Roada Duhului Sfânt (În relația cu Dumnezeu; în relația cu ceilalți; în relație cu sine)
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.xi-d4-2
+- id: rel.xi-d4-4
+  domain: D4
+  title: Lucrări de bază ale Duhului Sfânt (Pocăința; Nașterea din Nou; Botezul cu Duhul Sfânt; Sfințirea)
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.xi-d4-3
+- id: rel.xi-d4-5
+  domain: D4
+  title: Sărbători creștine – celebrarea evenimentelor din viața și lucrarea Domnului Isus Hristos (nașterea, botezul, moartea, învierea, înălțarea la cer); sărbătoarea Cincizecimii
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.xi-d4-4

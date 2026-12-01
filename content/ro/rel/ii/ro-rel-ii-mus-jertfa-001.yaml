@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-mus-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10dii-d4-3
+id: ro-rel-ii-mus-jertfa-001
+title: Sărbătoarea Jertfei (Kurban)
+misconceptions:
+- id: domenii-clasa2
+  description: Elevul nu știe în ce domeniu apar temele clasei a II-a.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În clasa a II-a, Sărbătoarea Jertfei (Kurban) apare în domeniul...
+  options:
+  - id: a
+    text: Viața musulmanului împreună cu semenii
+    feedback: Acolo apar temele despre ajutorul dat celor bolnavi și celor singuri.
+    misconception: domenii-clasa2
+  - id: b
+    text: Iubirea lui Allah și răspunsul omului
+    feedback: Acolo apar temele despre Zekat și Sadaka.
+    misconception: domenii-clasa2
+  - id: c
+    text: Mari sărbători islamice
+  answer:
+    correct:
+    - c
+  on_correct: Este în domeniul „Mari sărbători islamice”.
+  serves:
+  - II.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele clasei a II-a în domeniul lor.
+  items:
+  - id: i1
+    text: Ritualul împărțirii (Zekat)
+  - id: i2
+    text: Ajutorul dat celor bolnavi
+  - id: i3
+    text: Sărbătoarea Jertfei (Kurban)
+  - id: i4
+    text: 'Locurile sfinte: Kaaba, Mecca și Medine'
+  categories:
+  - id: c1
+    text: Iubirea lui Allah și răspunsul omului
+  - id: c2
+    text: Viața musulmanului împreună cu semenii
+  - id: c3
+    text: Mari sărbători islamice
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c3
+  on_correct: Zekat ține de „Iubirea lui Allah și răspunsul omului”, ajutorul pentru bolnavi de „Viața musulmanului împreună cu semenii”, iar Kurban și locurile sfinte de „Mari sărbători islamice”.
+  serves:
+  - II.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Domeniul **Mari sărbători islamice** al clasei a II-a cuprinde: Sărbătoarea Postului (Ramazan), semnificația și importanța postului, Sărbătoarea Jertfei (Kurban), mersul la geamie pentru un namaz de sărbătoare, rugăciunea mai multă în cele Trei Luni Sfinte, locurile sfinte (Kaaba, Mecca și Medine) și tradițiile populare Nevruz și Hidirlez.'
+  serves:
+  - II.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre ele este un loc sfânt numit în programă?
+  options:
+  - id: a
+    text: Kaaba
+  - id: b
+    text: Sala de clasă în care se învață religia
+    feedback: Nu este un loc sfânt numit în programă.
+  - id: c
+    text: Geamia din localitate
+    feedback: Geamia apare în programă la mersul pentru un namaz de sărbătoare, nu printre locurile sfinte.
+  answer:
+    correct:
+    - a
+  on_correct: Kaaba este numită în programă între locurile sfinte.
+  serves:
+  - II.CS.3.1
+serves:
+- II.CS.3.1

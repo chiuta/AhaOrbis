@@ -1,0 +1,92 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-dans-contemporan-292-xi
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Dans contemporan, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Dans contemporan, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 292 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 292
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 292) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours read from the presentation table. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline."
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj corporal specifice dansului contemporan, în abordarea modalităților de exprimare tehnică și artistică
+- id: CG.2
+  text: Utilizarea conținutului semantic caracteristic dansului contemporan, în situații de comunicare verbală
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Aprofundarea elementelor coregrafice care influențează adoptarea unui plasament corporal corect
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Utilizarea capacității de cunoaștere și gestionare a corpului în limitele efortului fizic și intelectual
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Sedimentarea capacității intelectuale de a corela, memora și analiza discursul coregrafic propus în cadrul colectivului de lucru
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Manifestarea principalelor noțiuni specifice limbajului
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Explorarea posibilităților naturale ale corpului prin mișcare personalizată
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Receptarea mesajelor exprimate în diferite contexte, printr-un demers artistic intenționat
+domenii:
+- id: D1
+  area: Arte
+  title: Plasamentul corporal specific dansului contemporan
+  items:
+  - 'MIȘCĂRI UTILIZATE PE TOATE NIVELURILE: forță fizică la sol și în poziție verticală în raport cu direcțiile desenului spațial; relația dintre corp și sol; modalități de relaționare cu solul și compoziții colective care includ căderi, prinderi („contact-improvisation”) și relansări; gravitație - abandon controlat; repetarea, memorarea, aprofundarea, remedierea unor secvențe de mișcare (simple și complexe); forme și structuri coregrafice simple (linie, cerc, ansamblu tranziții); capacitatea de modulare a dimensiunii și a prezenței corporale prin aplicarea direcțiilor, planurilor și nivelurilor'
+- id: D2
+  area: Arte
+  title: Limbajul dansului contemporan
+  items:
+  - contracții (Graham, Humphrey/Limón); „Arch” - arcuiri ale trunchiului în direcții multiple; modalități de deplasare prin alunecare; exerciții de tip circular și spirale; mișcări de balans ale membrelor superioare și inferioare; întoarceri ale corpului în sprijin pe două brațe sau pe un braț; așezări și ridicări dinspre podea sau spre podea; rostogoliri variate, cu finalizări diferite; aliniament corporal - membre, degete, trunchi, cap – continuitate și circularitate a formei; „Contraction-release”, „courb-flat”; rond de corp în poziții statice sau dinamice
+- id: D3
+  area: Arte
+  title: Coordonarea plastic-expresivă și muzicalitatea în execuția mișcărilor
+  items:
+  - 'legătură între flux respirator și intenție artistică; expresivitate corporală - mijloc de comunicare artistică; principii dramaturgice: conflict, tensiune, punct culminant, rezolvare; caracteristici expresive: tempo, atmosferă, temă, accent; autocorectare corporală și conștientizare somatică (Body-Mind, Feldenkrais, Alexander); transmiterea intenției scenice - privire, postură, energie corporală; „Body isolation” – izolare corporală parțială; contrast expresiv - accelerare / mișcare lentă, tensiune / relaxare; tranzitare continuă a nivelurilor'
+concepte:
+- id: dan.dans-contemporan-292-xi-d1-1
+  domain: D1
+  title: 'Plasamentul corporal specific dansului contemporan'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.3
+  covers:
+  - D1.1
+- id: dan.dans-contemporan-292-xi-d2-1
+  domain: D2
+  title: Limbajul dansului contemporan
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D2.1
+- id: dan.dans-contemporan-292-xi-d3-1
+  domain: D3
+  title: Coordonarea plastic-expresivă și muzicalitatea în execuția mișcărilor
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.1
+  covers:
+  - D3.1

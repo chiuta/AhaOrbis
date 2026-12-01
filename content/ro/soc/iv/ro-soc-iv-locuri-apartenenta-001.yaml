@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-soc-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-soc-iv-locuri-apartenenta-001
+title: 'Locuri de apartenență: local, național, european'
+concepts:
+- soc.iv-d1-1
+- soc.iv-d1-2
+- soc.iv-d1-3
+misconceptions:
+- id: insemn-tara-ue
+  description: Elevul confundă însemnele țării cu cele ale Uniunii Europene.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - IV.CS.1.1
+  difficulty: 1
+  prompt: Ordonează comunitățile, de la cea mai apropiată la cea mai largă.
+  items:
+  - id: e1
+    text: Localitatea în care locuiești
+  - id: e2
+    text: Țara în care locuiești
+  - id: e3
+    text: Uniunea Europeană
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: 'Apartenența noastră are trei niveluri: local, național și european.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.2
+  difficulty: 1
+  prompt: Pune fiecare element la nivelul de apartenență potrivit.
+  items:
+  - id: i1
+    text: Localitatea și domiciliul tău
+  - id: i2
+    text: Tradițiile locale
+  - id: i3
+    text: Drapelul României
+  - id: i4
+    text: Imnul național
+  - id: i5
+    text: Ziua Europei
+  - id: i6
+    text: Drapelul european
+  categories:
+  - id: c1
+    text: Local
+  - id: c2
+    text: Național
+  - id: c3
+    text: European
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+      i5: c3
+      i6: c3
+  on_correct: 'Fiecare nivel are propriile repere: localitatea, țara și Uniunea Europeană.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.1.2
+  prompt: 'Facem parte din mai multe comunități: **locală** (localitatea, tradițiile ei), **națională** (țara, drapelul, imnul, stema) și **europeană** (România este membră a Uniunii Europene, cu drapel, imn și Ziua Europei).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IV.CS.1.2
+  difficulty: 2
+  prompt: Care dintre acestea este un însemn al țării noastre?
+  options:
+  - id: a
+    text: Drapelul european
+    feedback: Drapelul european este însemn al Uniunii Europene, nu al țării.
+    misconception: insemn-tara-ue
+  - id: b
+    text: Harta localității
+    feedback: Harta localității arată un loc, dar nu este însemn al țării.
+  - id: c
+    text: Stema României
+  answer:
+    correct:
+    - c
+  on_correct: Drapelul, imnul și stema sunt însemnele țării.
+  review_card: true
+serves:
+- IV.CS.1.1
+- IV.CS.1.2

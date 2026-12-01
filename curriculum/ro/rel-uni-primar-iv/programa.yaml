@@ -1,0 +1,171 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie unitarian, clasa a IV-a, Ordinul ministrului educației naționale nr. 5001/02.12.2014). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-uni-primar-iv
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul unitarian, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul unitarian, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu, fișierul OMEN 5001_RELIGII.pdf)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the ministry-published PDF compilation of the approved programmes (OMEN 5001_RELIGII.pdf, hosted on rocnee.eu, the site of the național curriculum and assessment centre). The title page of the cult's programme says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5001 / 02.12.2014', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a IV-a: the three general competences, the seven specific competences of this class (own column of the table, spelling normalised to comma-below diacritics; the Hungarian translations in brackets were dropped) and the topic titles of the content table in its four domains (the dash-marked topic lines of this class's column; the sub-points in brackets, the sub-headings without a dash and the confessional lists were not transcribed; obvious typos in the source were corrected). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, prayers, biblical texts, songs and poems, methodological suggestions. Concept-to-CS links and the domain-to-competence mapping are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Compararea unor opinii cu semnificație religioasă, exprimate în raport cu diferite situații de viață
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Sintetizarea principalelor îndatoriri ale unui creștin, pe baza valorificării unor situații din viața cotidiană, a exemplelor unor persoane din Biblie
+- id: IV.CS.1.3
+  cg: CG.1
+  text: Analizarea modului în care sunt aplicate reguli de comportament moral-creștin, în diferite contexte de viață
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Descierea comportamentelor relaționale din cadrul grupurilor de apartenență
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Analizarea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Analizarea semnificației unor evenimente religioase din viața comunității apropiate și a societății
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu conținuturi și semnificații religioase, din viața creștinilor
+domenii:
+- id: D1
+  area: om-societate
+  title: Omul, copilul lui Dumnezeu
+  items:
+  - „Talanții”, capacitățile – daruri primite de la Dumnezeu
+  - Modalitățile de utilizare a darurilor primite de la Dumnezeu
+- id: D2
+  area: om-societate
+  title: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  items:
+  - Funcționarea relațiilor între copii lui Dumnezeu
+  - Responsabilitatea în învățătura lui Iisus
+  - Cunoașterea de sine și nevoia de dezvoltare
+  - Prejudecățile și funcționarea lor în relațiile dintre oameni
+- id: D3
+  area: om-societate
+  title: Relația omului cu Dumnezeu
+  items:
+  - Fidelitatea omului față de Dumnezeu
+  - Omul este capabil să accepte justiția dumnezeiască
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Sărbătorile de Paști
+  - Sărbătorile de Rusalii
+concepte:
+- id: rel.z10uniiv-d1-1
+  domain: D1
+  title: „Talanții”, capacitățile – daruri primite de la Dumnezeu
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.3
+  - IV.CS.3.2
+  covers:
+  - D1.1
+- id: rel.z10uniiv-d1-2
+  domain: D1
+  title: Modalitățile de utilizare a darurilor primite de la Dumnezeu
+  serves:
+  - IV.CS.1.2
+  - IV.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10uniiv-d1-1
+- id: rel.z10uniiv-d2-1
+  domain: D2
+  title: Funcționarea relațiilor între copii lui Dumnezeu
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10uniiv-d2-2
+  domain: D2
+  title: Responsabilitatea în învățătura lui Iisus
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10uniiv-d2-1
+- id: rel.z10uniiv-d2-3
+  domain: D2
+  title: Cunoașterea de sine și nevoia de dezvoltare
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10uniiv-d2-2
+- id: rel.z10uniiv-d2-4
+  domain: D2
+  title: Prejudecățile și funcționarea lor în relațiile dintre oameni
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10uniiv-d2-3
+- id: rel.z10uniiv-d3-1
+  domain: D3
+  title: Fidelitatea omului față de Dumnezeu
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.3
+  - IV.CS.2.2
+  covers:
+  - D3.1
+- id: rel.z10uniiv-d3-2
+  domain: D3
+  title: Omul este capabil să accepte justiția dumnezeiască
+  serves:
+  - IV.CS.1.2
+  - IV.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10uniiv-d3-1
+- id: rel.z10uniiv-d4-1
+  domain: D4
+  title: Sărbătorile de Paști
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10uniiv-d4-2
+  domain: D4
+  title: Sărbătorile de Rusalii
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10uniiv-d4-1

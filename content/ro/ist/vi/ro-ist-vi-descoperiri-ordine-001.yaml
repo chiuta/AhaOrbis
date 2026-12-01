@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-vi-descoperiri-ordine-001
+title: Marile descoperiri geografice
+lang: ro
+programme: ro-ist-gimnaziu-vi
+grade: VI
+concepts:
+- ist.d1-2
+serves:
+- VI.CS.1.2
+- VI.CS.2.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: descoperiri-ordine
+  description: Elevul confundă scopul expediției lui Columb (o rută spre Asia) cu alte ținte.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - VI.CS.1.2
+  difficulty: 2
+  prompt: Ordonează evenimentele.
+  items:
+  - id: e1
+    text: Prima expediție a lui Columb (1492)
+  - id: e2
+    text: Vasco da Gama ajunge în India (1498)
+  - id: e3
+    text: Expediția Magellan–Elcano începe (1519)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Ordinea este 1492, 1498, 1519.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.2.3
+  difficulty: 1
+  prompt: Ce a urmărit Columb în 1492?
+  options:
+  - id: a
+    text: o rută maritimă spre Asia, traversând Atlanticul
+  - id: b
+    text: cucerirea Africii de Nord, pe uscat
+    feedback: Nu aceasta era ținta.
+    misconception: descoperiri-ordine
+  - id: c
+    text: descoperirea Australiei, în Pacificul de Sud
+    feedback: Nu a ajuns acolo.
+  answer:
+    correct:
+    - a
+  on_correct: Columb căuta o rută spre Asia, dar a ajuns în America.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.2
+  prompt: Marile descoperiri au deschis rute maritime și au pus în contact continente. Au avut consecințe economice, culturale și demografice, inclusiv colonizare și schimburi de produse.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.2.3
+  difficulty: 2
+  prompt: Care a fost o consecință a schimburilor dintre Lumea Veche și Lumea Nouă?
+  options:
+  - id: a
+    text: dispariția completă a comerțului dintre continente
+    feedback: Comerțul s-a extins.
+  - id: b
+    text: încetarea totală a navigației pe oceane și mări
+    feedback: Navigația a crescut.
+  - id: c
+    text: răspândirea unor plante, precum cartoful și porumbul, în Europa
+  answer:
+    correct:
+    - c
+  on_correct: Contactul dintre continente a dus la schimbul de plante, animale și produse (schimbul columbian).
+  review_card: true

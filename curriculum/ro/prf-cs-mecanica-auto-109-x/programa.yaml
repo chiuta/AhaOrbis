@@ -1,0 +1,368 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-mecanica-auto-109-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Mecanică, auto, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 109: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Mecanică, auto (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_109_X_Mecanica_Auto.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 109 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 4 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (the top-level content headings of each module (10, 3, 10 and 8) re-read visually from the PDF pages and joined with their sub-headings by semicolons; resource lists and methodological suggestions are not modelled). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision. Re-verification 2026-12-01: module IV was re-read against the source table, whose unit is URÎ 7 (Pregătirea automobilului pentru exploatare / Construcția și funcționarea automobilului), so CG.4 now names it instead of the generic SPP wording; the module headings (10, 3, 10 and 8; 31 items, 31 concepts, 4 domains) match the source tables; each concept serves the single CS of its module, which is the only CS-level link the source supports."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 5 – Realizarea desenului tehnic pentru organe de mașini; URÎ 8 – Realizarea desenelor de ansamblu'
+- id: CG.2
+  text: 'URÎ 4: Măsurarea mărimilor tehnice specifice proceselor industriale'
+- id: CG.3
+  text: 'URÎ 11: Montarea sistemelor mecanice pentru transmiterea și transformarea mișcării'
+- id: CG.4
+  text: 'URÎ 7: Pregătirea automobilului pentru exploatare (Construcția și funcționarea automobilului)'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Desen tehnic aplicat (52 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Măsurări tehnice (52 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Transmisii mecanice și mecanisme (78 ore pe an)'
+- id: X.CS.4.1
+  cg: CG.4
+  text: 'Modulul IV: Automobile (78 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Desen tehnic aplicat'
+  items:
+  - 'Reprezentarea și cotarea organelor de asamblare și a asamblărilor folosite în construcția de mașini: Reprezentarea asamblărilor nituite; Reprezentarea asamblărilor sudate; Reprezentarea asamblărilor filetate; Reprezentarea asamblărilor prin pene; Reprezentarea asamblărilor cu elemente elastice'
+  - 'Reprezentarea și cotarea organelor de transmitere a mișcării de rotație și a puterii mecanice: Reprezentarea și cotarea arborilor și axelor; Reprezentarea asamblărilor prin caneluri (arbori și butuci canelați); Reprezentarea lagărelor; Reprezentarea roților dințate și roților pentru curea, cablu și lanț; Reprezentarea angrenajelor; Reprezentarea transmisiilor prin elemente flexibile'
+  - Reguli de reprezentare pentru desenele de ansamblu
+  - Poziționarea pieselor componente
+  - 'Cotarea desenelor de ansamblu: Cotarea dimensiunilor de gabarit; Cotarea dimensiunilor de legătură; Cotarea dimensiunilor nominale și câmpurile de toleranță; Cotarea dimensiunilor realizate la montare; Cotarea dimensiunilor poziției extreme'
+  - 'Tabelul de componență, indicatorul redus și inscripționarea desenelor de ansamblu: Tabelul de componență; Indicatorul redus; Inscripționarea desenelor de ansamblu'
+  - 'Întocmirea desenului de ansamblu după model (releveu): Identificarea unui ansamblu model; Stabilirea poziției de reprezentare a unui ansamblu model; Întocmirea schițelor pieselor componente; Întocmirea schiței de ansamblu; Întocmirea desenului de ansamblu la scară; Întocmirea desenelor la scară pentru toate piesele componente; Reprezentarea unor ansambluri și a pieselor componente; Extragerea de piese dintr-un desen de ansamblu'
+  - Notarea pe desen a materialelor pentru executarea pieselor componente dintr-un ansamblu
+  - 'Citirea și interpretarea desenelor tehnice: Citirea desenelor de execuție; Citirea desenelor de ansamblu și de montaj'
+  - 'Desene speciale: Desene de construcții metalice; Desene de operații; Scheme cinematice; Desene de instalații industriale'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Măsurări tehnice'
+  items:
+  - 'Noțiuni fundamentale din teoria măsurătorilor: Mărimi fizice; Unități de măsură; Sistemul Internațional de Unități de măsură; Multiplii și submultiplii; Procesul de măsurare: mijloace de măsurare, metode de măsurare; Erori de măsurare - tipuri, cauze, relații matematice de determinare'
+  - 'Mijloace de măsurare și control utilizate pentru realizarea pieselor conform documentației tehnice (principii de funcționare și caracteristici tehnice): Măsurarea și controlul dimensiunilor liniare; Măsurarea și controlul unghiurilor; Măsurarea și controlul suprafețelor; Măsurarea maselor; Măsurarea forțelor; Măsurarea presiunilor; Măsurarea debitului; Măsurarea mărimilor cinematice; Măsurarea temperaturii; Măsurarea și controlul filetelor; Măsurarea și controlul roților dințate; Mijloace de măsurat și verificat mărimi electrice; Norme de SSM, de protecția mediului și PSI specifice operațiilor de măsurare și control utilizate pentru realizarea pieselor conform documentației tehnice'
+  - 'Precizia prelucrării și a asamblării pieselor: Precizia dimensională (dimensiuni, abateri, toleranțe; ajustaje); Precizia formei geometrice a suprafețelor. Abateri de formă; Precizia poziției suprafețelor. Abateri de poziție; Rugozitatea suprafețelor'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Transmisii mecanice și mecanisme'
+  items:
+  - 'Transmisii mecanice: (definiție, clasificare, caracteristici principale ale transmisiilor mecanice)'
+  - 'Transmisii prin curele și cabluri: elemente componente: curele de transmisie și cabluri (definiție, clasificare, tipuri constructive, avantaje și dezavantaje, materiale de execuție); principiul de funcționare (rol, exemple de transmisii prin curea și cablu, clasificare, domenii de utilizare, variatoare de turație cu curea); montarea și demontarea transmisiilor cu curele și a transmisiilor prin cabluri, verificarea montajului, recomandări de exploatare; norme referitoare la SSM, PSI și protecția mediului'
+  - 'Transmisii prin lanțuri: elemente componente: lanțuri, roțile pentru lanțuri (definiție, clasificarea lanțurilor, materiale de execuție, avantaje); principiul de funcționare (rol, exemple de transmisii prin lanțuri, avantajele și dezavantajele utilizării acestor transmisii, domenii de utilizare); montarea și demontarea transmisiilor prin lanțuri, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Transmisii prin roți de fricțiune: elemente componente: roți de fricțiune (materiale de execuție, tipuri constructive); principiul de funcționare (rol, avantajele și dezavantajele utilizării acestor transmisii, domenii de utilizare, clasificare, elemente de calcul, variatoare și inversoare de turație); montarea și demontarea transmisiilor cu roți de fricțiune, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Transmisii cu roți dințate: elemente componente: roți dințate (clasificare, elementele geometrice ale roților dințate și ale unui angrenaj, materiale de execuție); principiul de funcționare (rol, definiția angrenajului, avantajele și dezavantajele utilizării transmisiei prin angrenare, clasificarea angrenajelor danturate, domenii de utilizare); angrenaje cu roți dințate cilindrice; angrenaje cu roți dințate conice; angrenaje cu șurub - melc și roată melcată; montarea și demontarea transmisiilor cu roți dințate (defecte apărute la asamblarea roților dințate), verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Mecanisme: definiție, elemente componente ale unui mecanism, clasificarea mecanismelor, elemente cinematice, lanțuri cinematice'
+  - 'Mecanisme pentru transformarea mișcării de rotație în mișcare rectilinie continuă: Mecanismul șurub - piuliță (elemente componente, materiale utilizate; avantaje și dezavantaje, schema de funcționare, clasificare; exemple de utilizare: cricul, menghina, presa manuală pentru îndreptat bare și profile, micrometrul; montarea și demontarea mecanismelor șurub - piuliță, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului); Mecanismul pinion-cremalieră (elemente componente, materiale utilizate; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor pinion - cremalieră, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului)'
+  - 'Mecanisme pentru transformarea mișcării de rotație în mișcare rectilinie alternativă: Mecanismul bielă-manivelă (schema mecanismului bielă-manivelă, elemente componente, roluri funcționale; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor bielă-manivelă (montarea pistoanelor, montarea bielei, montarea arborelui, montarea volanților), verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului); Mecanismul cu culisă (elemente componente; tipuri de mecanisme cu culisă: cu culisă oscilantă, cu culisă rotativă, cu culisă de translație; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor cu culisă, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului)'
+  - 'Mecanisme de transformare a mișcării de rotație continuă în mișcare de rotație intermitentă: Mecanismul cu clichet (schema mecanismului cu clichet, elemente componente, materiale utilizate; tipuri de mecanisme cu clichet; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor cu clichet, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului); Mecanismul cu cruce de Malta (schema mecanismului cu cruce de Malta, elemente componente, materiale utilizate; tipuri de mecanisme cu cruce de Malta; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor cu cruce de Malta, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului)'
+  - 'Mecanisme diverse: Mecanisme cu came (variante constructive, avantajele și dezavantajele mecanismelor cu came, elemente componente, materiale utilizate; domenii de utilizare; montarea și demontarea mecanismelor cu came, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului); Mecanisme patrulatere (variante constructive, avantajele și dezavantajele mecanismelor patrulatere, elemente componente, materiale utilizate; domenii de utilizare; montarea și demontarea mecanismelor patrulatere, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului)'
+- id: D4
+  area: Tehnologii
+  title: 'Modulul IV: Automobile'
+  items:
+  - 'Noțiuni generale despre automobile: Compunerea generală a automobilelor; Parametrii caracteristici generali ai mijloacelor de transport rutier; Clasificarea automobilelor; Documentația tehnică a automobilului: cartea tehnică, instrucțiuni, manuale'
+  - 'Variante de motorizare pentru autovehicule: Motoare cu ardere internă pentru automobile (clasificare; principii constructive și funcționale: motoare cu aprindere prin scânteie, motoare cu aprindere prin compresie, parametrii caracteristici, analiza comparativă a funcționării motoarelor cu ardere internă; componentele motoarelor cu ardere internă (rol, principii constructive și de funcționare): mecanismul motor, instalația de alimentare, mecanismul de distribuție, instalația de aprindere, instalația de răcire, instalația de ungere); Motoare electrice și hibride; Montarea și pornirea motoarelor; Parametrii caracteristici și regimuri de funcționare. Aplicații practice'
+  - 'Transmisia automobilului: Ambreiajul; Cutia de viteze; Reductor-distribuitorul; Transmisia longitudinală (cardanică); Transmisia principală; Diferențialul; Arborii planetari; Transmisia finală'
+  - 'Sistemele de conducere ale automobilelor: Sistemul de direcție; Sistemul de frânare'
+  - 'Componentele de susținere și propulsie: Cadrul și caroseria; Sistemul de propulsie; Suspensia automobilului'
+  - 'Echipamentul electric al automobilului: Instalații de iluminare și de semnalizare optică și acustică; Sisteme de măsurare, informare și semnalizare de la bordul automobilului; Instalații electrice auxiliare (climatizare și confort, recepție radio-tv, siguranța circulației, antifurt)'
+  - Lucrări specifice de verificare, măsurare și control pentru determinarea stării tehnice a componentelor automobilului
+  - Norme de sănătatea și securitatea muncii, de prevenire și stingere a incendiilor și de protecție a mediului care trebuie respectate în timpul exploatării automobilelor
+concepte:
+- id: prf.109x-d1-1
+  domain: D1
+  title: 'Reprezentarea și cotarea organelor de asamblare și a asamblărilor folosite în construcția de mașini: Reprezentarea asamblărilor nituite; Reprezentarea asamblărilor sudate; Reprezentarea asamblărilor filetate; Reprezentarea asamblărilor prin pene; Reprezentarea asamblărilor cu elemente elastice'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.109x-d1-2
+  domain: D1
+  title: 'Reprezentarea și cotarea organelor de transmitere a mișcării de rotație și a puterii mecanice: Reprezentarea și cotarea arborilor și axelor; Reprezentarea asamblărilor prin caneluri (arbori și butuci canelați); Reprezentarea lagărelor; Reprezentarea roților dințate și roților pentru curea, cablu și lanț; Reprezentarea angrenajelor; Reprezentarea transmisiilor prin elemente flexibile'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.109x-d1-1
+- id: prf.109x-d1-3
+  domain: D1
+  title: Reguli de reprezentare pentru desenele de ansamblu
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.109x-d1-2
+- id: prf.109x-d1-4
+  domain: D1
+  title: Poziționarea pieselor componente
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.109x-d1-3
+- id: prf.109x-d1-5
+  domain: D1
+  title: 'Cotarea desenelor de ansamblu: Cotarea dimensiunilor de gabarit; Cotarea dimensiunilor de legătură; Cotarea dimensiunilor nominale și câmpurile de toleranță; Cotarea dimensiunilor realizate la montare; Cotarea dimensiunilor poziției extreme'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.109x-d1-4
+- id: prf.109x-d1-6
+  domain: D1
+  title: 'Tabelul de componență, indicatorul redus și inscripționarea desenelor de ansamblu: Tabelul de componență; Indicatorul redus; Inscripționarea desenelor de ansamblu'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.109x-d1-5
+- id: prf.109x-d1-7
+  domain: D1
+  title: 'Întocmirea desenului de ansamblu după model (releveu): Identificarea unui ansamblu model; Stabilirea poziției de reprezentare a unui ansamblu model; Întocmirea schițelor pieselor componente; Întocmirea schiței de ansamblu; Întocmirea desenului de ansamblu la scară; Întocmirea desenelor la scară pentru toate piesele componente; Reprezentarea unor ansambluri și a pieselor componente; Extragerea de piese dintr-un desen de ansamblu'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.109x-d1-6
+- id: prf.109x-d1-8
+  domain: D1
+  title: Notarea pe desen a materialelor pentru executarea pieselor componente dintr-un ansamblu
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.109x-d1-7
+- id: prf.109x-d1-9
+  domain: D1
+  title: 'Citirea și interpretarea desenelor tehnice: Citirea desenelor de execuție; Citirea desenelor de ansamblu și de montaj'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.109x-d1-8
+- id: prf.109x-d1-10
+  domain: D1
+  title: 'Desene speciale: Desene de construcții metalice; Desene de operații; Scheme cinematice; Desene de instalații industriale'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - prf.109x-d1-9
+- id: prf.109x-d2-1
+  domain: D2
+  title: 'Noțiuni fundamentale din teoria măsurătorilor: Mărimi fizice; Unități de măsură; Sistemul Internațional de Unități de măsură; Multiplii și submultiplii; Procesul de măsurare: mijloace de măsurare, metode de măsurare; Erori de măsurare - tipuri, cauze, relații matematice de determinare'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.109x-d2-2
+  domain: D2
+  title: 'Mijloace de măsurare și control utilizate pentru realizarea pieselor conform documentației tehnice (principii de funcționare și caracteristici tehnice): Măsurarea și controlul dimensiunilor liniare; Măsurarea și controlul unghiurilor; Măsurarea și controlul suprafețelor; Măsurarea maselor; Măsurarea forțelor; Măsurarea presiunilor; Măsurarea debitului; Măsurarea mărimilor cinematice; Măsurarea temperaturii; Măsurarea și controlul filetelor; Măsurarea și controlul roților dințate; Mijloace de măsurat și verificat mărimi electrice; Norme de SSM, de protecția mediului și PSI specifice operațiilor de măsurare și control utilizate pentru realizarea pieselor conform documentației tehnice'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.109x-d2-1
+- id: prf.109x-d2-3
+  domain: D2
+  title: 'Precizia prelucrării și a asamblării pieselor: Precizia dimensională (dimensiuni, abateri, toleranțe; ajustaje); Precizia formei geometrice a suprafețelor. Abateri de formă; Precizia poziției suprafețelor. Abateri de poziție; Rugozitatea suprafețelor'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.109x-d2-2
+- id: prf.109x-d3-1
+  domain: D3
+  title: 'Transmisii mecanice: (definiție, clasificare, caracteristici principale ale transmisiilor mecanice)'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.109x-d3-2
+  domain: D3
+  title: 'Transmisii prin curele și cabluri: elemente componente: curele de transmisie și cabluri (definiție, clasificare, tipuri constructive, avantaje și dezavantaje, materiale de execuție); principiul de funcționare (rol, exemple de transmisii prin curea și cablu, clasificare, domenii de utilizare, variatoare de turație cu curea); montarea și demontarea transmisiilor cu curele și a transmisiilor prin cabluri, verificarea montajului, recomandări de exploatare; norme referitoare la SSM, PSI și protecția mediului'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.109x-d3-1
+- id: prf.109x-d3-3
+  domain: D3
+  title: 'Transmisii prin lanțuri: elemente componente: lanțuri, roțile pentru lanțuri (definiție, clasificarea lanțurilor, materiale de execuție, avantaje); principiul de funcționare (rol, exemple de transmisii prin lanțuri, avantajele și dezavantajele utilizării acestor transmisii, domenii de utilizare); montarea și demontarea transmisiilor prin lanțuri, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.109x-d3-2
+- id: prf.109x-d3-4
+  domain: D3
+  title: 'Transmisii prin roți de fricțiune: elemente componente: roți de fricțiune (materiale de execuție, tipuri constructive); principiul de funcționare (rol, avantajele și dezavantajele utilizării acestor transmisii, domenii de utilizare, clasificare, elemente de calcul, variatoare și inversoare de turație); montarea și demontarea transmisiilor cu roți de fricțiune, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.109x-d3-3
+- id: prf.109x-d3-7
+  domain: D3
+  title: 'Transmisii cu roți dințate: elemente componente: roți dințate (clasificare, elementele geometrice ale roților dințate și ale unui angrenaj, materiale de execuție); principiul de funcționare (rol, definiția angrenajului, avantajele și dezavantajele utilizării transmisiei prin angrenare, clasificarea angrenajelor danturate, domenii de utilizare); angrenaje cu roți dințate cilindrice; angrenaje cu roți dințate conice; angrenaje cu șurub - melc și roată melcată; montarea și demontarea transmisiilor cu roți dințate (defecte apărute la asamblarea roților dințate), verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.109x-d3-4
+- id: prf.109x-d3-6
+  domain: D3
+  title: 'Mecanisme: definiție, elemente componente ale unui mecanism, clasificarea mecanismelor, elemente cinematice, lanțuri cinematice'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.109x-d3-7
+- id: prf.109x-d3-5
+  domain: D3
+  title: 'Mecanisme pentru transformarea mișcării de rotație în mișcare rectilinie continuă: Mecanismul șurub - piuliță (elemente componente, materiale utilizate; avantaje și dezavantaje, schema de funcționare, clasificare; exemple de utilizare: cricul, menghina, presa manuală pentru îndreptat bare și profile, micrometrul; montarea și demontarea mecanismelor șurub - piuliță, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului); Mecanismul pinion-cremalieră (elemente componente, materiale utilizate; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor pinion - cremalieră, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului)'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.109x-d3-6
+- id: prf.109x-d3-8
+  domain: D3
+  title: 'Mecanisme pentru transformarea mișcării de rotație în mișcare rectilinie alternativă: Mecanismul bielă-manivelă (schema mecanismului bielă-manivelă, elemente componente, roluri funcționale; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor bielă-manivelă (montarea pistoanelor, montarea bielei, montarea arborelui, montarea volanților), verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului); Mecanismul cu culisă (elemente componente; tipuri de mecanisme cu culisă: cu culisă oscilantă, cu culisă rotativă, cu culisă de translație; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor cu culisă, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului)'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.109x-d3-5
+- id: prf.109x-d3-9
+  domain: D3
+  title: 'Mecanisme de transformare a mișcării de rotație continuă în mișcare de rotație intermitentă: Mecanismul cu clichet (schema mecanismului cu clichet, elemente componente, materiale utilizate; tipuri de mecanisme cu clichet; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor cu clichet, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului); Mecanismul cu cruce de Malta (schema mecanismului cu cruce de Malta, elemente componente, materiale utilizate; tipuri de mecanisme cu cruce de Malta; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor cu cruce de Malta, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului)'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.109x-d3-8
+- id: prf.109x-d3-10
+  domain: D3
+  title: 'Mecanisme diverse: Mecanisme cu came (variante constructive, avantajele și dezavantajele mecanismelor cu came, elemente componente, materiale utilizate; domenii de utilizare; montarea și demontarea mecanismelor cu came, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului); Mecanisme patrulatere (variante constructive, avantajele și dezavantajele mecanismelor patrulatere, elemente componente, materiale utilizate; domenii de utilizare; montarea și demontarea mecanismelor patrulatere, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului)'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.109x-d3-9
+- id: prf.109x-d4-2
+  domain: D4
+  title: 'Noțiuni generale despre automobile: Compunerea generală a automobilelor; Parametrii caracteristici generali ai mijloacelor de transport rutier; Clasificarea automobilelor; Documentația tehnică a automobilului: cartea tehnică, instrucțiuni, manuale'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.1
+- id: prf.109x-d4-1
+  domain: D4
+  title: 'Variante de motorizare pentru autovehicule: Motoare cu ardere internă pentru automobile (clasificare; principii constructive și funcționale: motoare cu aprindere prin scânteie, motoare cu aprindere prin compresie, parametrii caracteristici, analiza comparativă a funcționării motoarelor cu ardere internă; componentele motoarelor cu ardere internă (rol, principii constructive și de funcționare): mecanismul motor, instalația de alimentare, mecanismul de distribuție, instalația de aprindere, instalația de răcire, instalația de ungere); Motoare electrice și hibride; Montarea și pornirea motoarelor; Parametrii caracteristici și regimuri de funcționare. Aplicații practice'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - prf.109x-d4-2
+- id: prf.109x-d4-3
+  domain: D4
+  title: 'Transmisia automobilului: Ambreiajul; Cutia de viteze; Reductor-distribuitorul; Transmisia longitudinală (cardanică); Transmisia principală; Diferențialul; Arborii planetari; Transmisia finală'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - prf.109x-d4-1
+- id: prf.109x-d4-4
+  domain: D4
+  title: 'Sistemele de conducere ale automobilelor: Sistemul de direcție; Sistemul de frânare'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.4
+  prerequisites:
+  - prf.109x-d4-3
+- id: prf.109x-d4-5
+  domain: D4
+  title: 'Componentele de susținere și propulsie: Cadrul și caroseria; Sistemul de propulsie; Suspensia automobilului'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.5
+  prerequisites:
+  - prf.109x-d4-4
+- id: prf.109x-d4-6
+  domain: D4
+  title: 'Echipamentul electric al automobilului: Instalații de iluminare și de semnalizare optică și acustică; Sisteme de măsurare, informare și semnalizare de la bordul automobilului; Instalații electrice auxiliare (climatizare și confort, recepție radio-tv, siguranța circulației, antifurt)'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.6
+  prerequisites:
+  - prf.109x-d4-5
+- id: prf.109x-d4-7
+  domain: D4
+  title: Lucrări specifice de verificare, măsurare și control pentru determinarea stării tehnice a componentelor automobilului
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.7
+  prerequisites:
+  - prf.109x-d4-6
+- id: prf.109x-d4-8
+  domain: D4
+  title: Norme de sănătatea și securitatea muncii, de prevenire și stingere a incendiilor și de protecție a mediului care trebuie respectate în timpul exploatării automobilelor
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.8
+  prerequisites:
+  - prf.109x-d4-7

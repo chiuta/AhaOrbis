@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-euritmie-315-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-x-euritmie-315-001
+title: 'Structura programei: Euritmie, clasa a X-a'
+concepts:
+- tea.euritmie-315-x-d1-1
+misconceptions:
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: La Euritmie, clasa a X-a, ce competență specifică se subordonează competenței generale CG.1?
+  options:
+  - id: a
+    text: Utilizarea creativă a gesturilor și formelor euritmice în situații variate de improvizație, individual sau în grup, demonstrând inițiativă artistică
+    feedback: 'Cod X.CS.2.2: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  - id: b
+    text: Aplicarea elementelor de bază ale mișcării euritmice (ritm, formă, spațiu, dinamică) în jocuri și exerciții structurate, cu acuratețe și control sporit
+  - id: c
+    text: Contribuția activă la realizarea momentelor artistice colective, prin colaborare, asumarea de roluri și integrarea propriilor propuneri creative în construcția de ansamblu
+    feedback: 'Cod X.CS.2.3: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - b
+  on_correct: Potrivit programei, CG.1 include X.CS.1.1.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a X-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'X.CS.1.2: Utilizarea coordonată a gesturilor euritmice pentru exprimarea unor structuri muzicale sau textuale simple, în contexte scenice și de improvizație'
+  - id: i2
+    text: 'X.CS.1.1: Aplicarea elementelor de bază ale mișcării euritmice (ritm, formă, spațiu, dinamică) în jocuri și exerciții structurate, cu acuratețe și control sporit'
+  - id: i3
+    text: 'X.CS.2.1: Manifestarea flexibilității și adaptabilității în realizarea exercițiilor euritmice, prin ajustarea mișcărilor la schimbări de ritm, tempo, formă și spațiu'
+  - id: i4
+    text: 'X.CS.1.3: Integrarea creativă a elementelor euritmice în scurte momente artistice individuale sau de grup, demonstrând capacități crescute de expresie și colaborare'
+  categories:
+  - id: c1
+    text: 'CG.1: Operarea cu elemente ale euritmiei în jocuri, exerciții și situații scenice diverse, explorând potențialul creativ'
+  - id: c2
+    text: 'CG.2: Participarea la activități ce presupun exersarea adaptabilității și creativității, contribuind la dezvoltarea artistică'
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c1
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: X.CS.1.2 la CG.1; X.CS.1.1 la CG.1; X.CS.2.1 la CG.2; X.CS.1.3 la CG.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'La **Euritmie**, clasa a X-a, programa are 6 competențe specifice, împărțite pe competențe generale astfel: CG.1: 3, CG.2: 3. Disciplina se desfășoară 1 oră pe săptămână. Codul X.CS.1.2 arată că aparține grupului 1, adică lui CG.1. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 3
+  prompt: În clasa a X-a, cât este alocarea săptămânală a disciplinei Euritmie în programa oficială?
+  options:
+  - id: a
+    text: 1 oră
+  - id: b
+    text: 2 ore
+    feedback: Programa clasei a X-a prevede 1 oră pe săptămână, nu 2 ore.
+    misconception: ore-confundate
+  - id: c
+    text: 3 ore
+    feedback: 'Nu 3 ore: în programă apare 1 oră.'
+    misconception: ore-confundate
+  answer:
+    correct:
+    - a
+  on_correct: Alocarea este de 1 oră pe săptămână.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

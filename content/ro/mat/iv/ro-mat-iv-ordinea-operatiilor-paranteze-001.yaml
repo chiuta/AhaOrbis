@@ -1,0 +1,128 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-iv-ordinea-operatiilor-paranteze-001
+title: Ordinea operațiilor cu paranteze
+concepts:
+- mat.iv-ordinea-operatiilor
+misconceptions:
+- id: paranteza-ignorata
+  description: Elevul ignoră parantezele și efectuează operațiile în ordinea scrierii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.2.4
+  difficulty: 1
+  prompt: Ce se calculează întâi în 7 × (12 − 4) + 6?
+  options:
+  - id: a
+    text: 7 × 12
+    feedback: 'Parantezele schimbă ordinea: întâi se calculează ce este în paranteză.'
+    misconception: paranteza-ignorata
+  - id: b
+    text: 12 − 4
+  - id: c
+    text: 4 + 6
+    feedback: 4 face parte din paranteză, nu se adună cu 6.
+  answer:
+    correct:
+    - b
+  on_correct: Mai întâi calculăm paranteza.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IV.CS.2.4
+  - IV.CS.2.5
+  difficulty: 2
+  prompt: 7 × (12 − 4) + 6 = ?
+  answer:
+    value: 62
+  verify:
+    sympy: 7*(12-4)+6
+  hints:
+  - Calculează paranteza.
+  - Înmulțește cu 7, apoi adaugă 6.
+  on_correct: 12 − 4 = 8, 7 × 8 = 56, 56 + 6 = 62.
+  on_wrong:
+  - match: 86
+    feedback: 'Ai ignorat paranteza: 7 × 12 − 4 + 6. Paranteza se calculează prima.'
+    misconception: paranteza-ignorata
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - IV.CS.2.4
+  - IV.CS.2.5
+  difficulty: 2
+  prompt: '(250 + 150) : 8 − 3 × 4 = ?'
+  answer:
+    value: 38
+  verify:
+    sympy: (250+150)/8-3*4
+  hints:
+  - Calculează paranteza, apoi împărțirea și înmulțirea.
+  - La final scade.
+  on_correct: '400 : 8 = 50, 3 × 4 = 12, 50 − 12 = 38.'
+  on_wrong:
+  - match: 188
+    feedback: 'Ai efectuat operațiile în ordinea scrierii: 400 : 8 = 50, 50 − 3 = 47, 47 · 4 = 188. Parantezele se calculează primele, apoi înmulțirea înaintea scăderii.'
+    misconception: paranteza-ignorata
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.2.4
+  - IV.CS.2.5
+  prompt: Parantezele rotunde se calculează primele. Apoi urmează înmulțirile și împărțirile, iar la final adunările și scăderile.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.5.3
+  - IV.CS.2.5
+  difficulty: 3
+  prompt: 3 cutii au câte 125 de cărți, iar 2 cutii au câte 75 de cărți. Toate cărțile se împart egal pe 5 rafturi. Câte cărți sunt pe un raft?
+  answer:
+    value: 105
+  verify:
+    sympy: (3*125+2*75)/5
+  hints:
+  - Află numărul total de cărți.
+  - Împarte totalul la numărul de rafturi.
+  on_correct: '375 + 150 = 525, iar 525 : 5 = 105.'
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.2.4
+  - IV.CS.2.5
+  difficulty: 3
+  prompt: '1000 − (240 + 360) : 6 = ?'
+  answer:
+    value: 900
+  verify:
+    sympy: 1000-(240+360)/6
+  hints:
+  - Calculează paranteza.
+  - Împarte, apoi scade din 1000.
+  on_correct: '600 : 6 = 100, iar 1000 − 100 = 900.'
+serves:
+- IV.CS.2.4
+- IV.CS.2.5
+- IV.CS.5.3

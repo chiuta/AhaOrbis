@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-matinfo-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xii-matinfo-001
+title: Integrala definită și aria subgraficului
+concepts:
+- mat.xii-d6-1
+misconceptions:
+- id: integrala-derivata
+  description: Elevul derivează funcția în loc să calculeze o primitivă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.5
+  difficulty: 1
+  prompt: Care este o primitivă a funcției $f(x)=3x^2$?
+  options:
+  - id: a
+    text: $6x$
+    feedback: Aceasta este derivata lui $3x^2$, nu o primitivă.
+    misconception: integrala-derivata
+  - id: b
+    text: $x^3$
+  - id: c
+    text: $3x^3$
+    feedback: Derivata lui $3x^3$ este $9x^2$, deci nu obții $3x^2$.
+  answer:
+    correct:
+    - b
+  on_correct: $(x^3)'=3x^2$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.3.6
+  difficulty: 2
+  prompt: Suma Riemann la dreapta a funcției $f(x)=x^2$ pe $[0,1]$, cu diviziunea $0,\tfrac12,1$, este egală cu...(scrie valoarea zecimală).
+  answer:
+    value: 0.625
+  verify:
+    sympy: (1/2)*((1/2)**2+1**2)
+  hints:
+  - Folosește $\Delta x=\tfrac12$ și valorile $f(\tfrac12)$ și $f(1)$ (capete din dreapta).
+  on_correct: $\tfrac12\left(\tfrac14+1\right)=\tfrac58=0{,}625$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.6
+  prompt: '**Integrala definită** este limita sumelor Riemann ale unei funcții integrabile: $\displaystyle\int_a^b f(x)\,dx=\lim \sum f(\xi_i)\Delta x_i$. Pentru funcții continue se calculează cu **formula Leibniz-Newton**: $\displaystyle\int_a^b f(x)\,dx=F(b)-F(a)$, unde $F$ este o primitivă a lui $f$. Sumele Riemann dau doar o aproximare a aceleiași valori.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.3.6
+  difficulty: 2
+  prompt: Cât este $\displaystyle\int_1^e \dfrac1x\,dx$?
+  answer:
+    value: 1
+  verify:
+    sympy: 1-0
+  hints:
+  - O primitivă a lui $\frac1x$ pe $(0,\infty)$ este $\ln x$.
+  on_correct: $\ln e-\ln 1=1-0=1$.
+  review_card: true
+serves:
+- XII.CS.1.5
+- XII.CS.3.6
+- XII.CS.1.6

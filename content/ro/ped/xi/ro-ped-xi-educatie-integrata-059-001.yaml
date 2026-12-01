@@ -1,0 +1,114 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-artelor-primar-059-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-educatie-integrata-059-001
+title: Educația artistică integrată
+concepts:
+- ped.v3a059xi-d1-1
+- ped.v3a059xi-d1-2
+misconceptions:
+- id: conf-educatie-integrata
+  description: Elevul crede că educația artistică integrată înseamnă un singur limbaj artistic sau că evaluarea desenelor ține de ordine și viteză, nu de temă și creativitate.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce înseamnă educație artistică integrată?
+  options:
+  - id: a
+    text: Studiul doar al unui singur limbaj artistic
+    feedback: 'Educația integrată combină mai multe limbaje artistice; studiul unui singur limbaj este educație specializată.'
+    misconception: conf-educatie-integrata
+  - id: b
+    text: Evitarea creativității
+    feedback: 'Educația artistică stimulează creativitatea, nu o evită.'
+    misconception: conf-educatie-integrata
+  - id: c
+    text: Combinarea limbajelor artistice (vizual, muzical, teatral)
+  answer:
+    correct:
+    - c
+  on_correct: 'Educația artistică integrată combină limbajele vizual, muzical și teatral într-o aceeași activitate.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Educație plastică
+  - id: l2
+    text: Educație muzicală
+  - id: l3
+    text: Educație teatrală
+  - id: l4
+    text: Portofoliu de creații
+  right:
+  - id: r1
+    text: 'limbaj vizual: linie, culoare, formă'
+  - id: r2
+    text: ritm, melodie, cântec
+  - id: r3
+    text: joc de rol, dramatizare
+  - id: r4
+    text: colecție a lucrărilor elevilor, pentru evaluare
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: Educația artistică combină **limbaje** plastice, muzicale și teatrale. Proiectarea didactică alege metode active și evaluează produsele prin criterii clare, folosind și **portofoliul**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce criteriu e potrivit pentru evaluarea unui desen la clasa a II-a?
+  options:
+  - id: a
+    text: Respectarea temei și folosirea creativă a culorilor
+  - id: b
+    text: Doar curățenia și ordinea foii de desen
+    feedback: 'Ordinea foii poate conta, dar nu este criteriul principal pentru un desen; contează tema și exprimarea.'
+    misconception: conf-educatie-integrata
+  - id: c
+    text: Doar viteza cu care a terminat desenul
+    feedback: 'Viteza nu arată calitatea desenului și îi presează inutil pe elevi.'
+    misconception: conf-educatie-integrata
+  answer:
+    correct:
+    - a
+  on_correct: 'Un desen se apreciază după respectarea temei și după modul creativ de folosire a culorilor.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-evca-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-evca-parabola-001
+title: Omul – chip al lui Dumnezeu (Facere 1:26-27)
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: chip-aspect-fizic
+  description: Elevul crede că „chipul lui Dumnezeu” înseamnă asemănare fizică cu Dumnezeu.
+- id: demnitate-merit
+  description: Elevul crede că demnitatea omului depinde de realizările sau de apartenența lui.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: În Facere 1, despre ce făptură se spune că a fost creată „după chipul lui Dumnezeu”?
+  options:
+  - id: a
+    text: Despre om, bărbat și femeie
+  - id: b
+    text: Despre toate animalele pământului
+    feedback: Facere 1:27 spune acest lucru doar despre om.
+  - id: c
+    text: 'Despre luminători: soarele și luna'
+    feedback: Luminătorii sunt creați în ziua a patra, fără această formulare.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: numai omul este creat după chipul lui Dumnezeu (Facere 1:27).'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce înseamnă „chip al lui Dumnezeu”, în învățătura creștină?
+  options:
+  - id: a
+    text: O asemănare fizică, de trup, cu Dumnezeu
+    feedback: În tradiția creștină, Dumnezeu nu este înțeles ca având trup; chipul privește relația, rațiunea și responsabilitatea omului.
+    misconception: chip-aspect-fizic
+  - id: b
+    text: Doar cei care merg la biserică sunt chip al lui Dumnezeu
+    feedback: Facere 1 vorbește despre om ca om, nu despre un grup.
+    misconception: demnitate-merit
+  - id: c
+    text: Făcut pentru relație, cu rațiune și răspundere
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: în tradiția luterană, accentul cade în primul rând pe relația omului cu Dumnezeu.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Facere 1:26-27 spune că Dumnezeu a creat omul după chipul Său. Psalmul 8 vorbește despre omul încununat cu slavă și cu cinste, iar Facere 9:6 interzice vărsarea sângelui omului tocmai pentru că este creat după chipul lui Dumnezeu. Demnitatea omului este deci **dăruită**, nu câștigată, și stă la baza poruncii „Să nu ucizi” (a cincea, în numerotarea luterană): respectul pentru viață.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Un coleg e batjocorit pentru notele lui mici. Ce argument creștin îi arată valoarea?
+  options:
+  - id: a
+    text: Valoarea lui depinde de notele pe care le obține la școală
+    feedback: Valoarea omului nu se măsoară în rezultate, ci în darul chipului lui Dumnezeu.
+    misconception: demnitate-merit
+  - id: b
+    text: Este creat după chipul lui Dumnezeu, oricare ar fi rezultatele
+  - id: c
+    text: Valoarea vine din apartenența la o anumită biserică sau comunitate
+    feedback: Facere 1 nu leagă chipul de apartenența la un grup.
+    misconception: demnitate-merit
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: demnitatea este un dar și nu depinde de rezultate.'
+  review_card: true
+serves:
+- XI.CS.1.1

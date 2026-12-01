@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-educatie-prin-arte-060-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-diferentiere-didactica-060-001
+title: Diferențierea în activitățile artistice
+concepts:
+- ped.v3a060xii-d2-2
+misconceptions:
+- id: conf-diferentiere-didactica
+  description: Elevul crede că diferențierea înseamnă aceeași sarcină pentru toți, eliminarea evaluării sau excluderea elevilor care nu reușesc.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: Ce este diferențierea didactică?
+  options:
+  - id: a
+    text: Aceeași sarcină pentru toți, fără excepții
+    feedback: 'Aceeași sarcină pentru toți ignoră diferențele dintre elevi; diferențierea le ține seama de ele.'
+    misconception: conf-diferentiere-didactica
+  - id: b
+    text: Adaptarea sarcinilor la nivelul și nevoile fiecărui elev
+  - id: c
+    text: Eliminarea evaluării
+    feedback: 'Diferențierea adaptează sarcinile, dar nu elimină evaluarea.'
+    misconception: conf-diferentiere-didactica
+  answer:
+    correct:
+    - b
+  on_correct: 'Diferențierea înseamnă adaptarea sarcinilor la nivelul și nevoile fiecărui elev.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Rubrică de evaluare
+  - id: l2
+    text: Autoevaluare
+  - id: l3
+    text: Activitate integrată
+  - id: l4
+    text: Portofoliu reflexiv
+  right:
+  - id: r1
+    text: tabel cu criterii și niveluri de realizare
+  - id: r2
+    text: elevul își apreciază propria lucrare
+  - id: r3
+    text: combină mai multe limbaje artistice
+  - id: r4
+    text: colecție de lucrări cu reflecții asupra procesului
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: '**Diferențierea** înseamnă sarcini adaptate nivelului elevilor, inclusiv celor cu nevoi speciale. **Rubricile** și **autoevaluarea** ajută la aprecierea produselor artistice pe criterii cunoscute.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: Un grup are elevi cu niveluri diferite. Ce faci?
+  options:
+  - id: a
+    text: Dau aceeași sarcină tuturor, fără niciun sprijin
+    feedback: 'O sarcină identică, fără sprijin, nu răspunde nivelurilor diferite ale elevilor.'
+    misconception: conf-diferentiere-didactica
+  - id: b
+    text: Îi exclud din activitate pe cei care nu reușesc
+    feedback: 'Excluderea elevilor contravine principiului incluziunii; sarcinile se adaptează, nu elevii se elimină.'
+    misconception: conf-diferentiere-didactica
+  - id: c
+    text: Propun sarcini cu grade diferite de dificultate pe aceeași temă
+  answer:
+    correct:
+    - c
+  on_correct: 'Sarcinile cu grade diferite de dificultate pe aceeași temă permit tuturor elevilor să participe și să progreseze.'
+  review_card: true
+serves:
+- XII.CS.2.1

@@ -1,0 +1,296 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mem-primar-cp
+  country: RO
+  lang: ro
+  discipline: mem
+  variant: primar
+  title: Matematică și explorarea mediului, clasa pregătitoare
+  grades:
+  - CP
+  hours_per_week:
+    CP: 4
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică și explorarea mediului, clasa pregătitoare, clasa I și clasa a II-a (anexa nr. 2)
+    url: https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the edums.ro copy of annex 2 to OMEN 3418/19.03.2013; diacritics normalised to comma-below. Hours per week as stated in the presentation note (CP: 4). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Utilizarea numerelor în calcule elementare
+- id: CG.2
+  text: Evidențierea caracteristicilor geometrice ale unor obiecte localizate în spațiul înconjurător
+- id: CG.3
+  text: Identificarea unor fenomene/relații/ regularități/structuri din mediul apropiat
+- id: CG.4
+  text: Generarea unor explicații simple prin folosirea unor elemente de logică
+- id: CG.5
+  text: Rezolvarea de probleme pornind de la sortarea și reprezentarea unor date
+- id: CG.6
+  text: Utilizarea unor etaloane convenționale pentru măsurări și estimări
+competente_specifice:
+- id: CS.1.1
+  cg: CG.1
+  text: Recunoașterea și scrierea numerelor în concentrul 0-31
+- id: CS.1.2
+  cg: CG.1
+  text: Compararea numerelor în concentrul 0-31
+- id: CS.1.3
+  cg: CG.1
+  text: Ordonarea numerelor în concentrul 0-31, folosind poziționarea pe axa numerelor
+- id: CS.1.4
+  cg: CG.1
+  text: Efectuarea de adunări și scăderi în concentrul 0-31, prin adăugarea /extragerea a 1-5 elemente dintr-o mulțime dată
+- id: CS.1.5
+  cg: CG.1
+  text: Efectuarea de adunări repetate/ scăderi repetate prin numărare și reprezentări obiectuale în concentrul 0-31
+- id: CS.1.6
+  cg: CG.1
+  text: Utilizarea unor denumiri și simboluri matematice (sumă, total, diferență, =, +. -) în rezolvarea și/sau compunerea de probleme
+- id: CS.2.1
+  cg: CG.2
+  text: 'Orientarea și mișcarea în spațiu în raport cu repere/direcții precizate, folosind sintagme de tipul: în, pe, deasupra, dedesubt, lângă, în fața, în spatele, sus, jos, stânga, dreapta, orizontal, vertical, oblic'
+- id: CS.2.2
+  cg: CG.2
+  text: Identificarea unor forme geometrice plane (pătrat, triunghi, dreptunghi, cerc) și a unor corpuri geometrice (cub, cuboid, sferă) în obiecte manipulate de copii și în mediul înconjurător
+- id: CS.3.1
+  cg: CG.3
+  text: Descrierea unor fenomene/procese/ structuri repetitive simple din mediul apropiat, în scopul identificării unor regularități
+- id: CS.3.2
+  cg: CG.3
+  text: Manifestarea grijii pentru comportarea corectă în relație cu mediul familiar
+- id: CS.4.1
+  cg: CG.4
+  text: Formularea unor observații asupra mediului apropiat folosind limbajul comun, reprezentări prin desene și operatorii logici „și”, „nu”
+- id: CS.4.2
+  cg: CG.4
+  text: Identificarea relațiilor de tipul „dacă... atunci…” între două evenimente succesive
+- id: CS.5.1
+  cg: CG.5
+  text: Sortarea/clasificarea unor obiecte/ materiale etc., pe baza unui criteriu dat
+- id: CS.5.2
+  cg: CG.5
+  text: Rezolvarea de probleme în care intervin operații de adunare sau scădere cu 1-5 unități în concentrul 0-31, cu ajutorul obiectelor
+- id: CS.6.1
+  cg: CG.6
+  text: Utilizarea unor măsuri neconvenționale pentru determinarea și compararea lungimilor
+- id: CS.6.2
+  cg: CG.6
+  text: Utilizarea unor unități de măsură pentru determinarea/ estimarea duratelor unor evenimente familiare
+- id: CS.6.3
+  cg: CG.6
+  text: Realizarea unor schimburi echivalente valoric folosind reprezentări neconvenționale în probleme-joc simple de tip venituri-cheltuieli, cu numere din concentrul 0-31
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Numere
+  items:
+  - 'Numerele naturale 0–31: recunoaștere, formare, citire, scriere, comparare, ordonare'
+  - Adunarea și scăderea în 0–10, prin numărare
+  - Adunarea și scăderea în 0–31, cu și fără trecere peste ordin
+  - Probleme simple cu adunare sau scădere de 1–5 unități
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Figuri și corpuri geometrice
+  items:
+  - 'Orientare spațială: poziția obiectelor'
+  - 'Figuri plane: pătrat, dreptunghi, triunghi, cerc'
+  - 'Corpuri geometrice: cub, paralelipiped, sferă'
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Măsurări
+  items:
+  - Lungimea cu unități nestandard
+  - 'Timpul: zilele, săptămâna, lunile, anotimpurile'
+  - 'Banii: leul și schimburi echivalente'
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Date
+  items:
+  - Colectarea și gruparea datelor
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Științele vieții
+  items:
+  - 'Corpul omenesc: părți, simțuri, igienă, hrană'
+  - 'Plante și animale: părți, hrană, condiții de viață'
+- id: D6
+  area: Matematică și științe ale naturii
+  title: Științele Pământului
+  items:
+  - Apa în natură și fenomene naturale
+  - Pământul, Soarele și Luna în modele simple
+- id: D7
+  area: Matematică și științe ale naturii
+  title: Științe fizice
+  items:
+  - Împingere și tragere; schimbări de mișcare și formă
+  - Aparate electrice și reguli de siguranță
+  - Producerea sunetelor
+concepte:
+- id: mem.cp-numere-31
+  domain: D1
+  title: 'Numerele naturale 0–31: recunoaștere, formare, citire, scriere, comparare, ordonare'
+  serves:
+  - CS.1.1
+  - CS.1.2
+  - CS.1.3
+  covers:
+  - D1.1
+- id: mem.cp-adunare-scadere-10
+  domain: D1
+  title: Adunarea și scăderea în 0–10, prin numărare
+  serves:
+  - CS.1.4
+  - CS.1.5
+  covers:
+  - D1.2
+  prerequisites:
+  - mem.cp-numere-31
+- id: mem.cp-adunare-scadere-31
+  domain: D1
+  title: Adunarea și scăderea în 0–31, cu și fără trecere peste ordin
+  serves:
+  - CS.1.4
+  - CS.1.5
+  - CS.1.6
+  covers:
+  - D1.3
+  prerequisites:
+  - mem.cp-adunare-scadere-10
+- id: mem.cp-probleme
+  domain: D1
+  title: Probleme simple cu adunare sau scădere de 1–5 unități
+  serves:
+  - CS.5.2
+  - CS.1.6
+  covers:
+  - D1.4
+  prerequisites:
+  - mem.cp-adunare-scadere-31
+- id: mem.cp-orientare
+  domain: D2
+  title: 'Orientare spațială: poziția obiectelor'
+  serves:
+  - CS.2.1
+  covers:
+  - D2.1
+- id: mem.cp-figuri-plane
+  domain: D2
+  title: 'Figuri plane: pătrat, dreptunghi, triunghi, cerc'
+  serves:
+  - CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mem.cp-orientare
+- id: mem.cp-corpuri
+  domain: D2
+  title: 'Corpuri geometrice: cub, paralelipiped, sferă'
+  serves:
+  - CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mem.cp-figuri-plane
+- id: mem.cp-lungime
+  domain: D3
+  title: Lungimea cu unități nestandard
+  serves:
+  - CS.6.1
+  covers:
+  - D3.1
+- id: mem.cp-timp
+  domain: D3
+  title: 'Timpul: zilele, săptămâna, lunile, anotimpurile'
+  serves:
+  - CS.6.2
+  covers:
+  - D3.2
+  prerequisites:
+  - mem.cp-lungime
+- id: mem.cp-bani
+  domain: D3
+  title: 'Banii: leul și schimburi echivalente'
+  serves:
+  - CS.6.3
+  covers:
+  - D3.3
+  prerequisites:
+  - mem.cp-timp
+- id: mem.cp-date
+  domain: D4
+  title: Colectarea și gruparea datelor
+  serves:
+  - CS.5.1
+  covers:
+  - D4.1
+- id: mem.cp-corp
+  domain: D5
+  title: 'Corpul omenesc: părți, simțuri, igienă, hrană'
+  serves:
+  - CS.3.1
+  - CS.4.1
+  - CS.3.2
+  covers:
+  - D5.1
+- id: mem.cp-plante-animale
+  domain: D5
+  title: 'Plante și animale: părți, hrană, condiții de viață'
+  serves:
+  - CS.3.1
+  - CS.4.1
+  covers:
+  - D5.2
+  prerequisites:
+  - mem.cp-corp
+- id: mem.cp-apa
+  domain: D6
+  title: Apa în natură și fenomene naturale
+  serves:
+  - CS.4.2
+  covers:
+  - D6.1
+- id: mem.cp-univers
+  domain: D6
+  title: Pământul, Soarele și Luna în modele simple
+  serves:
+  - CS.3.1
+  covers:
+  - D6.2
+  prerequisites:
+  - mem.cp-apa
+- id: mem.cp-forte
+  domain: D7
+  title: Împingere și tragere; schimbări de mișcare și formă
+  serves:
+  - CS.4.2
+  covers:
+  - D7.1
+- id: mem.cp-electricitate
+  domain: D7
+  title: Aparate electrice și reguli de siguranță
+  serves:
+  - CS.3.2
+  covers:
+  - D7.2
+  prerequisites:
+  - mem.cp-forte
+- id: mem.cp-sunet
+  domain: D7
+  title: Producerea sunetelor
+  serves:
+  - CS.4.1
+  covers:
+  - D7.3
+  prerequisites:
+  - mem.cp-electricitate

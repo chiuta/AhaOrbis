@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted, written in Romanian (no unreviewed minority-language text); a teacher must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-istoria-baletului-169-xii
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Istoria baletului, clasa a XII-a (CS)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 169: Programa școlară Istoria baletului, CS, IX–XII (profil coregrafic) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_169_Coregrafie_Istoria_baletului_CS_IX_XII_FINAL.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the consultation PDF published on rocnee.eu on 21 May 2026 (Anexa nr. 169); it is a project with no order number, so the status stays draft-consultation and the text was not compared with any approved edition. Taken over: the general competences and all specific competences of the grade (verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired). The content domains are the project's grouping by general competence (each domain lists the specific competences of that competence); the 'Conținuturi' tables, activity examples, methodological suggestions and any text lists were not itemised. Hours: 1 h/week. The lesson is structural only (order of stages), it teaches no dance technique and no history; a dance-history teacher must review everything. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this subject."
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor artistice din secolul al XX-lea
+- id: CG.2
+  text: Investigarea istorico-stilistică și structurală a fenomenului coregrafic propriu dansului clasic și contemporan în România secolului al XX-lea
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Investigarea genurilor și creațiilor coregrafice în raport cu estetica și tendințele culturale
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Analiza evoluției creațiilor coregrafice din perspectiva stilului, a tehnicii și a intenției artistice
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Exprimarea opiniilor estetice din perspective personale asupra procesului de creație și interpretare coregrafică
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Identificarea manifestărilor artistice coregrafice din România, cu accent pe personalități și instituții reprezentative
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Identificarea relațiilor dintre muzică, dans, poezie și multimedia în manifestările sincretice
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Manifestarea caracteristicilor stilistice ale spectacolului coregrafic
+domenii:
+- id: D1
+  area: Arts
+  title: Operarea cu elemente de limbaj specific în abordarea creațiilor artistice din secolul al XX-lea
+  items:
+  - Investigarea genurilor și creațiilor coregrafice în raport cu estetica și tendințele culturale
+  - Analiza evoluției creațiilor coregrafice din perspectiva stilului, a tehnicii și a intenției artistice
+  - Exprimarea opiniilor estetice din perspective personale asupra procesului de creație și interpretare coregrafică
+- id: D2
+  area: Arts
+  title: Investigarea istorico-stilistică și structurală a fenomenului coregrafic propriu dansului clasic și contempora
+  items:
+  - Identificarea manifestărilor artistice coregrafice din România, cu accent pe personalități și instituții reprezentative
+  - Identificarea relațiilor dintre muzică, dans, poezie și multimedia în manifestările sincretice
+  - Manifestarea caracteristicilor stilistice ale spectacolului coregrafic
+concepte:
+- id: dan.cs-istoria-baletului-169-d1-1
+  domain: D1
+  title: Investigarea genurilor și creațiilor coregrafice în raport cu estetica și tendințele culturale
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: dan.cs-istoria-baletului-169-d1-2
+  domain: D1
+  title: Analiza evoluției creațiilor coregrafice din perspectiva stilului, a tehnicii și a intenției artistice
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d1-1
+- id: dan.cs-istoria-baletului-169-d1-3
+  domain: D1
+  title: Exprimarea opiniilor estetice din perspective personale asupra procesului de creație și interpretare coregrafică
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d1-2
+- id: dan.cs-istoria-baletului-169-d2-1
+  domain: D2
+  title: Identificarea manifestărilor artistice coregrafice din România, cu accent pe personalități și instituții reprezentative
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.1
+- id: dan.cs-istoria-baletului-169-d2-2
+  domain: D2
+  title: Identificarea relațiilor dintre muzică, dans, poezie și multimedia în manifestările sincretice
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d2-1
+- id: dan.cs-istoria-baletului-169-d2-3
+  domain: D2
+  title: Manifestarea caracteristicilor stilistice ale spectacolului coregrafic
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d2-2

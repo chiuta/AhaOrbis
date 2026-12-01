@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-vii-pitagora-001
+title: 'Teorema lui Pitagora: cât măsoară ipotenuza?'
+concepts:
+- mat.d7-2
+misconceptions:
+- id: aduna-catete
+  description: Elevul adună lungimile catetelor în loc să adune pătratele lor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.2.7
+  difficulty: 1
+  prompt: 'Într-un triunghi dreptunghic, **ipotenuza** este:'
+  options:
+  - id: a
+    text: o catetă oarecare
+    feedback: Catetele sunt laturile care formează unghiul drept.
+  - id: b
+    text: latura opusă unghiului drept
+  - id: c
+    text: latura cea mai scurtă
+    feedback: Ipotenuza este cea mai lungă latură.
+  answer:
+    correct:
+    - b
+  on_correct: Ipotenuza se opune unghiului drept.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.2.7
+  difficulty: 2
+  prompt: Un triunghi dreptunghic are catetele de **6 cm** și **8 cm**. Cât măsoară ipotenuza, în cm?
+  answer:
+    value: 10
+  verify:
+    sympy: sqrt(6**2+8**2)
+  hints:
+  - Calculează $6^2+8^2$, apoi extrage rădăcina pătrată.
+  on_correct: $\sqrt{36+64}=\sqrt{100}=10$ cm.
+  on_wrong:
+  - match: 14
+    feedback: Ai adunat catetele. Se adună pătratele lor, apoi se extrage rădăcina.
+    misconception: aduna-catete
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.2.7
+  prompt: '**Teorema lui Pitagora:** în orice triunghi dreptunghic, pătratul ipotenuzei este egal cu suma pătratelor catetelor: $a^2 = b^2 + c^2$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.2.7
+  difficulty: 3
+  prompt: Ipotenuza unui triunghi dreptunghic măsoară **13 cm**, iar o catetă **5 cm**. Cât măsoară cealaltă catetă, în cm?
+  answer:
+    value: 12
+  verify:
+    sympy: sqrt(13**2-5**2)
+  hints:
+  - Din $a^2=b^2+c^2$ rezultă $c^2=a^2-b^2$.
+  on_correct: $\sqrt{169-25}=\sqrt{144}=12$ cm.
+  review_card: true
+serves:
+- VII.CS.2.7

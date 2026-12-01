@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-v-valori-note-001
+title: 'Valori de note: câți timpi lipsesc din măsură?'
+concepts:
+- mus.d2-5
+misconceptions:
+- id: intreg-doime
+  description: Elevul confundă valoarea notei întregi cu cea a doimii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: Câte pătrimi (timpi) are o notă **întreagă**?
+  options:
+  - id: a
+    text: două
+    feedback: Două pătrimi are doimea; nota întreagă are patru.
+    misconception: intreg-doime
+  - id: b
+    text: patru
+  - id: c
+    text: una
+    feedback: Un singur timp are doar pătrimea; nota întreagă are patru timpi.
+  answer:
+    correct:
+    - b
+  on_correct: Întregul = 4 timpi; doimea = 2; pătrimea = 1.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: Într-o măsură de **4/4** avem o **doime** (2 timpi) și o **pătrime** (1 timp). Câți timpi mai lipsesc pentru a completa măsura?
+  answer:
+    value: 1
+  verify:
+    sympy: 4-2-1
+  hints:
+  - Măsura de 4/4 are 4 timpi; scade ce este deja scris.
+  on_correct: $4-2-1=1$ timp.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.2
+  prompt: '**Măsura de 4/4** are 4 timpi (pătrimi). Valorile se adună: o doime = 2 timpi, o pătrime = 1 timp, o optime = jumătate de timp. Pauzele au aceeași durată ca notele corespunzătoare.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: Într-o măsură de **3/4** avem o pătrime și o pauză de pătrime. Câți timpi mai lipsesc?
+  answer:
+    value: 1
+  verify:
+    sympy: 3-1-1
+  hints:
+  - Măsura de 3/4 are 3 timpi; scade durata fiecărui semn scris.
+  on_correct: $3-1-1=1$ timp.
+  review_card: true
+serves:
+- V.CS.2.2

@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-inf-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-inf-vi-bucla-cu-contor-001
+title: 'Structura repetitivă cu contor: ce valoare rezultă?'
+concepts:
+- inf.d3-3
+misconceptions:
+- id: off-by-one
+  description: Elevul numără greșit repetările unei bucle cu contor, uitând una dintre limite.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.2.3
+  difficulty: 1
+  prompt: Câte repetări execută instrucțiunea «pentru i←1,6 execută …»?
+  options:
+  - id: a
+    text: '5'
+    feedback: 'Se numără ambele limite: i ia valorile 1, 2, 3, 4, 5, 6.'
+    misconception: off-by-one
+  - id: b
+    text: '7'
+    feedback: i ia exact valorile de la 1 la 6, deci nu sunt 7 repetări.
+  - id: c
+    text: '6'
+  answer:
+    correct:
+    - c
+  on_correct: De la 1 la 6 sunt 6 valori ale contorului.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.2.2
+  difficulty: 1
+  prompt: 'Algoritm: s←0; pentru i←1,4 execută s←s+i. Ce valoare are s la final?'
+  answer:
+    value: 10
+  verify:
+    sympy: 1+2+3+4
+  hints:
+  - Adună pe rând valorile 1, 2, 3 și 4.
+  on_correct: $1+2+3+4=10$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.2.3
+  prompt: '**Structura repetitivă cu contor** repetă un grup de instrucțiuni pentru fiecare valoare a contorului, de la limita inferioară la cea superioară, inclusiv.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.2.3
+  difficulty: 2
+  prompt: 'Algoritm: s←0; pentru i←1,5 execută s←s+2·i. Ce valoare are s la final?'
+  answer:
+    value: 30
+  verify:
+    sympy: 2*(1+2+3+4+5)
+  hints:
+  - Calculează 2·1, 2·2, … și adună-le.
+  on_correct: $2\cdot(1+2+3+4+5)=30$.
+  review_card: true
+serves:
+- VI.CS.2.2
+- VI.CS.2.3

@@ -1,0 +1,129 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-iii-fractii-din-intreg-001
+title: 'Fracții: părți egale dintr-un întreg'
+concepts:
+- mat.iii-fractii
+- mat.iii-probleme
+misconceptions:
+- id: numitor-mare-fractie-mare
+  description: Elevul crede că fracția cu numitor mai mare este mai mare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.2.1
+  difficulty: 1
+  prompt: O pizza este tăiată în 8 felii egale și mănânci o felie. Ce fracție din pizza ai mâncat?
+  options:
+  - id: a
+    text: $\frac{1}{8}$
+  - id: b
+    text: $\frac{1}{7}$
+    feedback: 'Numitorul arată în câte părți egale este tăiat întregul: 8.'
+  - id: c
+    text: $\frac{8}{1}$
+    feedback: 8 felii ar fi toată pizza, nu o felie.
+  answer:
+    correct:
+    - a
+  on_correct: O felie din 8 este $\frac{1}{8}$.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - III.CS.2.1
+  difficulty: 2
+  prompt: 'Care parte este mai mare: $\frac{1}{8}$ sau $\frac{1}{4}$ dintr-o pizza?'
+  options:
+  - id: a
+    text: $\frac{1}{8}$
+    feedback: 'Cu cât împarți întregul în mai multe părți egale, cu atât fiecare parte este mai mică: o optime este mai mică decât o pătrime.'
+    misconception: numitor-mare-fractie-mare
+  - id: b
+    text: Sunt egale
+    feedback: Părțile nu sunt la fel de mari.
+  - id: c
+    text: $\frac{1}{4}$
+  answer:
+    correct:
+    - c
+  on_correct: Cu numărătorul egal, fracția cu numitorul mai mic este mai mare.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - III.CS.2.1
+  difficulty: 2
+  prompt: Cât este $\frac{1}{4}$ din 20 de lei?
+  answer:
+    value: 5
+  verify:
+    sympy: 20/4
+  hints:
+  - Împarte 20 în 4 părți egale.
+  - O parte este o pătrime din întreg.
+  on_correct: '20 : 4 = 5 lei.'
+  on_wrong:
+  - match: 80
+    feedback: Ai înmulțit. Pentru o fracție dintr-un număr împarți la numitor.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.2.1
+  - III.CS.2.2
+  prompt: 'Numitorul arată în câte părți egale este împărțit întregul, iar numărătorul câte părți luăm. Dacă numărătorii sunt egali, fracția cu numitor mai mic este mai mare. Dacă numitorii sunt egali, fracția cu numărătorul mai mare este mai mare: $\frac{5}{8} > \frac{3}{8}$.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.2.1
+  difficulty: 2
+  prompt: Din 24 de elevi, $\frac{3}{8}$ merg la înot. Câți elevi merg la înot?
+  answer:
+    value: 9
+  verify:
+    sympy: 24/8*3
+  hints:
+  - Mai întâi află cât este o optime din 24.
+  - Apoi ia trei astfel de părți.
+  on_correct: '24 : 8 = 3, iar 3 × 3 = 9 elevi.'
+  on_wrong:
+  - match: 3
+    feedback: 3 elevi sunt o optime. Fracția cere trei optimi.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.2.1
+  - III.CS.5.3
+  difficulty: 3
+  prompt: O tablă de ciocolată are 12 pătrățele. Ana mănâncă $\frac{1}{3}$ din ea, iar Dan $\frac{1}{4}$. Câte pătrățele mănâncă împreună?
+  answer:
+    value: 7
+  verify:
+    sympy: 12/3+12/4
+  hints:
+  - Află câte pătrățele mănâncă fiecare.
+  - Adună cele două numere.
+  on_correct: '12 : 3 = 4 și 12 : 4 = 3, deci 7 pătrățele.'
+serves:
+- III.CS.2.1
+- III.CS.2.2
+- III.CS.5.3

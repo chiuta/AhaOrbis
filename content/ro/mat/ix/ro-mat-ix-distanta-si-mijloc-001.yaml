@@ -1,0 +1,124 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-ix-distanta-si-mijloc-001
+title: Distanța dintre două puncte și mijlocul unui segment
+concepts:
+- ga.distanta-mijloc
+misconceptions:
+- id: distanta-sumei-diferentelor
+  description: Elevul adună diferențele coordonatelor în loc să aplice teorema lui Pitagora.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: Care este mijlocul segmentului AB, cu A(2, 4) și B(6, 10)?
+  options:
+  - id: a
+    text: (4, 7)
+  - id: b
+    text: (8, 14)
+    feedback: (8, 14) este A + B. Mijlocul se obține împărțind la 2.
+  - id: c
+    text: (2, 3)
+    feedback: Ai înjumătățit diferențele, nu ai adunat coordonatele.
+  answer:
+    correct:
+    - a
+  on_correct: $M(\frac{2+6}{2}, \frac{4+10}{2}) = (4, 7)$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.2.3
+  difficulty: 2
+  prompt: Care este distanța AB, pentru A(1, 2) și B(4, 6)?
+  answer:
+    value: 5
+  verify:
+    sympy: sqrt((4-1)^2+(6-2)^2)
+  hints:
+  - Folosește $AB = \sqrt{(x_B − x_A)^2 + (y_B − y_A)^2}$.
+  - 'Calculează diferențele: 3 și 4.'
+  on_correct: $\sqrt{9 + 16} = 5$.
+  on_wrong:
+  - match: 7
+    feedback: 7 = 3 + 4. Distanța se calculează cu rădăcina sumei pătratelor.
+    misconception: distanta-sumei-diferentelor
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: M(3, 5) este mijlocul segmentului AB și A(1, 2). Care este abscisa lui B?
+  answer:
+    value: 5
+  verify:
+    sympy: 2*3-1
+  hints:
+  - Abscisa mijlocului este media absciselor.
+  - $3 = \frac{1 + x_B}{2}$.
+  on_correct: $x_B = 6 − 1 = 5$.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.3
+  - IX.CS.3.3
+  prompt: $AB = \sqrt{(x_B−x_A)^2 + (y_B−y_A)^2}$ și $M\left(\frac{x_A+x_B}{2}, \frac{y_A+y_B}{2}\right)$.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.2.3
+  difficulty: 2
+  prompt: Calculează distanța dintre A(−2, 1) și B(4, −7).
+  answer:
+    value: 10
+  verify:
+    sympy: sqrt((4+2)^2+(-7-1)^2)
+  hints:
+  - Diferențele sunt 6 și −8.
+  - Ridică la pătrat, adună și extrage rădăcina.
+  on_correct: $\sqrt{36 + 64} = 10$.
+  on_wrong:
+  - match: 14
+    feedback: 14 = 6 + 8. Folosește rădăcina sumei pătratelor.
+    misconception: distanta-sumei-diferentelor
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  - IX.CS.5.3
+  difficulty: 3
+  prompt: Triunghiul are vârfurile A(0, 0), B(6, 0) și C(0, 8). Care este perimetrul?
+  answer:
+    value: 24
+  verify:
+    sympy: 6+8+sqrt(6^2+8^2)
+  hints:
+  - Calculează AB și AC direct din coordonate.
+  - Pentru BC folosește formula distanței.
+  on_correct: 6 + 8 + 10 = 24.
+serves:
+- IX.CS.2.3
+- IX.CS.3.3
+- IX.CS.5.3

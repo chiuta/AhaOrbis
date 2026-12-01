@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-violoncel-252-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-violoncel-252-001
+title: 'Structura programei: Violoncel, clasa a XI-a'
+concepts:
+- ins.violoncel-252-xi-d1-1
+- ins.violoncel-252-xi-d2-1
+- ins.violoncel-252-xi-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'În programa de Violoncel pentru clasa a XI-a, competența specifică XI.CS.1.1 are textul «Aplicarea principiilor tehnico-expresive în interpretarea lucrărilor reprezentative din diferite epoci și stiluri». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: 'Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale'
+  - id: b
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: Fiecare competență specifică din programa de Violoncel se leagă de o competență generală; XI.CS.1.1 este sub CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: 'Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale'
+    feedback: Acesta este textul lui CG.2; în programa de Violoncel, XI.CS.1.1 nu se leagă de CG.2, ci de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programa de Violoncel pentru clasa a XI-a, XI.CS.1.1 se leagă de CG.1, «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'Programa de Violoncel (clasa a XI-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează XI.CS.1.2, «Consolidarea tehnicilor avansate de mână stângă și mână dreaptă în contexte muzicale variate»?'
+  options:
+  - id: a
+    text: 'Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale'
+  - id: b
+    text: 'Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale'
+    feedback: CG.2 acoperă alt aspect al pregătirii la Violoncel; competența «Consolidarea tehnicilor avansate de mână stângă și mână dreaptă în contexte muzicale variate» este sub CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: La Violoncel (clasa a XI-a) nu există competențe specifice fără competență generală; XI.CS.1.2 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'XI.CS.1.2 se află sub CG.1, «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale», în programa de Violoncel a clasei a XI-a.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: '**Violoncel**, clasa a XI-a: programa are 2 competențe generale și 5 competențe specifice, iar conținutul este împărțit în 3 domenii de conținut (D1–D3). Fiecare competență specifică se leagă de o competență generală; de exemplu, XI.CS.2.1 («Exprimarea unei viziuni interpretative proprii, bazate pe argumente stilistice și estetice») se leagă de CG.2. Când pregătești o temă, încadreaz-o întâi în domeniul ei, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: 'Pregătești anul final de studiu la Violoncel (clasa a XI-a) și verifici cum se leagă XI.CS.2.1 («Exprimarea unei viziuni interpretative proprii, bazate pe argumente stilistice și estetice») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: 'Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale'
+    feedback: CG.1 este o altă competență generală a programei de Violoncel; XI.CS.2.1 rămâne legată de CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: Nu se leagă de nicio competență generală din programă, ci doar de domeniile de conținut
+    feedback: Orice competență specifică din programa de Violoncel are o competență generală; pentru XI.CS.2.1 aceasta este CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: 'Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale'
+  answer:
+    correct:
+    - c
+  on_correct: 'La Violoncel, în clasa a XI-a, XI.CS.2.1 este legată de CG.2, adică «Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale».'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

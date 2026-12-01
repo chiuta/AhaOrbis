@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-lit-comparata-009-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-motiv-arhetip-001
+title: Motiv, temă și arhetip în literatura comparată
+concepts:
+- ped.v1a009x-d1-1
+misconceptions:
+- id: confuzie-motiv
+  description: Elevul crede că literatura comparată se bazează pe trăsături exterioare ale textelor (lungime, vechime, numele autorilor), nu pe motive, teme și arhetipuri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Două povești din culturi diferite au un erou care trece prin probe pentru a salva pe cineva. Ce urmărește literatura comparată?
+  options:
+  - id: a
+    text: Doar numărul de pagini ale textelor
+    feedback: Nu este un criteriu de comparare literară.
+    misconception: confuzie-motiv
+  - id: b
+    text: Asemănările și deosebirile dintre texte
+  - id: c
+    text: Doar numele autorilor celor două texte
+    feedback: Compararea se face prin texte, nu prin nume.
+    misconception: confuzie-motiv
+  answer:
+    correct:
+    - b
+  on_correct: Literatura comparată pune în relație texte din culturi diferite.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Potrivește termenul cu definiția lui.
+  left:
+  - id: l1
+    text: Motiv
+  - id: l2
+    text: Temă
+  - id: l3
+    text: Arhetip
+  right:
+  - id: r1
+    text: element care revine în mai multe opere
+  - id: r2
+    text: ideea centrală a unei opere
+  - id: r3
+    text: model universal care se regăsește în mai multe culturi
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Termenii ajută la compararea textelor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  prompt: '**Literatura comparată** studiază relațiile dintre opere din culturi și epoci diferite. Instrumentele ei includ **motivul**, **tema** și **arhetipul**; comparația cere criterii clare, nu doar impresii.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Compari două basme. Ce este cea mai utilă primă întrebare?
+  options:
+  - id: a
+    text: Care are mai multe cuvinte?
+    feedback: Lungimea nu spune despre sensul textelor.
+    misconception: confuzie-motiv
+  - id: b
+    text: Ce motive și ce teme apar în ambele?
+  - id: c
+    text: Care este mai vechi, fără alte criterii?
+    feedback: Vechimea singură nu compară conținutul.
+    misconception: confuzie-motiv
+  answer:
+    correct:
+    - b
+  on_correct: Compararea pornește de la motive și teme.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.2.1

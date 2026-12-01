@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-cde-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10cdeii-d2-1
+id: ro-rel-ii-cde-domenii-001
+title: 'Domeniile programei, clasa a II-a: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie (cultul creștin după evanghelie, clasa a II-a), tema „Dumnezeu este Tatăl nostru iubitor” face parte din domeniul...
+  options:
+  - id: a
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Omul este fiul iubit de Dumnezeu”.
+    misconception: domeniu-confuz
+  - id: b
+    text: Dumnezeu se face cunoscut omului
+  - id: c
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Oamenii își arată iubirea unii față de alții”.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Dumnezeu este Tatăl nostru iubitor” apare în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - II.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: 'La clasa a II-a, așază fiecare temă în domeniul programei de Religie din care face parte: „Iubirea lui Dumnezeu și răspunsul omului” sau „Viața creștinului împreună cu semenii”.'
+  items:
+  - id: i1
+    text: Omul este fiul iubit de Dumnezeu
+  - id: i2
+    text: Ascultă de Dumnezeu după modelul biblic
+  - id: i3
+    text: Oamenii își arată iubirea unii față de alții
+  - id: i4
+    text: Rahav adăpostește doi spioni
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Viața creștinului împreună cu semenii
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Omul este fiul iubit de Dumnezeu” și „Ascultă de Dumnezeu după modelul biblic” țin de domeniul „Iubirea lui Dumnezeu și răspunsul omului”; „Oamenii își arată iubirea unii față de alții” și „Rahav adăpostește doi spioni” țin de domeniul „Viața creștinului împreună cu semenii”.
+  serves:
+  - II.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În clasa a II-a, programa de Religie (cultul creștin după evanghelie) are 45 teme, împărțite în patru domenii: „Iubirea lui Dumnezeu și răspunsul omului” – 10 teme; „Dumnezeu se face cunoscut omului” – 9 teme; „Viața creștinului împreună cu semenii” – 16 teme; „Mari sărbători creștine” – 10 teme. Prima temă a programei este „Omul este fiul iubit de Dumnezeu”, iar ultima este „Cincizecimea”. Orice temă o poți așeza căutând mai întâi domeniul în care apare.'
+  serves:
+  - II.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: La clasa a II-a, în care dintre cele patru domenii ale programei de Religie se află tema „Cincizecimea”?
+  options:
+  - id: a
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Omul este fiul iubit de Dumnezeu”.
+  - id: b
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Oamenii își arată iubirea unii față de alții”.
+  - id: c
+    text: Mari sărbători creștine
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Cincizecimea” încheie programa din clasa a II-a, în domeniul „Mari sărbători creștine”.
+  serves:
+  - II.CS.3.1
+serves:
+- II.CS.3.1

@@ -1,0 +1,271 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-harpa-255-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Harpă (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Harpă (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 255 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 255
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 255) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; items follow the source bullets one per bullet (repertoire lists are kept as one item per list). Re-checked against the Monitorul Oficial text on 2026-12-01. Concept-to-CS links are the project's own layer (each concept serves the CS it topically supports; every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    XII: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Analiza principalelor componente de ordin structural specifice stilului modern
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Sintetizarea tuturor elementelor de limbaj muzical cunoscute în interpretare
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Analiza principalelor componente de ordin structural specifice stilului românesc
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Aplicarea principalelor componente de ordin structural specifice stilurilor
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Aplicarea unei tehnici instrumentale performante, în vederea obținerii unor sonorități variate
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Integrarea cunoștințelor teoretice și de stilistică muzicală în construirea unei interpretări conștiente
+domenii:
+- id: D1
+  area: Arte
+  title: Limbaj muzical
+  items:
+  - repertoriu baroc, clasic, romantic, modern, românesc, contemporan
+  - studii caracteristice scriiturii modern
+  - forme și genuri specifice perioadei moderne
+  - repertoriu variat stilistic
+  - elemente de limbaj muzical specifice muzicii românești
+- id: D2
+  area: Arte
+  title: Tehnică instrumentală
+  items:
+  - game executate în terțe, sexte, octave, decime, în ritmuri, în progresie ritmică în toate tonalitățile majore și minore (armonice), arpegii/acorduri/acorduri arpegiate executate cu mâini alternative sau în răsturnări pe treptele I și V7 în toate tonalitățile majore și minore
+  - game în terțe, sexte, octave duble
+  - consolidarea tehnicii instrumentale
+  - coordonarea complexă a pedalelor
+  - perfecționarea controlului sonorității și a dinamicii
+  - stabilitate tehnică în interpretare
+- id: D3
+  area: Arte
+  title: Interpretare și expresivitate muzicală
+  items:
+  - tehnici de concentrare și de gestionarea emoțiilor
+  - colaborarea cu corepetitorul și/sau alte instrumente
+  - 'construirea unei interpretări personale: intenție artistică, coerență, mesaj'
+  - stiluri interpretative specifice (baroc, clasic, romantic, modern)
+  - dezvoltarea prezenței scenice și a capacității de comunicare prin muzică
+  - reflecție critică asupra propriei evoluții interpretative
+- id: D4
+  area: Arte
+  title: Metode/culegeri
+  items:
+  - 'Henriette Renie, Methode pour harpe vol.2; Marcel Rubin, Culegere de studii și piese vol.2; Carlos Salzedo, Daily Dozen; Nicholas Charles Bochsa, 110 Exercices Journaliers (Revision: Catherine Michel); Ruth Konhauser, Helga Storck, Orchester Probspiel, Edition Schott'
+- id: D5
+  area: Arte
+  title: Studii tehnice/de concert
+  items:
+  - 'Nicholas Charles Bochsa, Studii caiet 4,vol.2,op.34 - studiile: 30, 37-50; John Thomas, Studii vol. 2, studiile 9, 10, 11; Marcel Tournier, Studiul de concert ”Au matin”; John Thomas, Studiul de concert nr.6 în SOL b'
+- id: D6
+  area: Arte
+  title: Piese/Sonatine/Sonate
+  items:
+  - Francois-Joseph Naderman, Sonatina VII; Marcel Tournier, Tema cu variațiuni; Marcel Tournier, Feerie; Ludwig Spohr, Fantezia în do; John Parry, Sonata în RE; Claude Debussy, Clar de lună (trans. Carlos Salzedo,1961); Marcel Grandjany, Fantezie pe o temă de Haydn; David Watkins, Mica Suită; Wolfang Amadeus Mozart, Rondo în Mib; Ludwig van Beethoven, Variațiuni pe o temă elvețiană; Francesco Petrini, 12 Variațiuni pe Les Folies d’Espagne; Carlos Salzedo, Night Song; Georg Friedrich Handel, Fierarul armonios; Samuel Rousseau, Variațiuni pastorale; Stan Golestan, Balada românească pentru harpă; Codex Caioni, Dansurile (trans. Ion Ivan Roncea); Mikhail Mchedelov, Variațiuni pe o temă de Paganini; Alphonse Hasselmans, Ballade; Marcel Tournier, Vers la source dans le bois; Johann Sebastian Bach/Marcel Grandjany, Studiile 7, 8, op.45; Johann Sebastian Bach, Toccata în re; Johann Sebastian Bach, Sonata în SOL (trans. Hans J. Zingel)
+- id: D7
+  area: Arte
+  title: Concerte
+  items:
+  - Johann Georg Albrechtsberger, Concert în DO; Camille Saint-Saens, Piesă de concert op.154; Georg Friedreich Handel, Concert în Sib; Charles Oberthur, Concertino în sol, op.175; Theodore Dubois, Fantezie concert pentru harpă și orchestră
+concepte:
+- id: ins.harpa-255-xii-d1-1
+  domain: D1
+  title: repertoriu baroc, clasic, romantic, modern, românesc, contemporan
+  serves:
+  - XII.CS.1.4
+  covers:
+  - D1.1
+- id: ins.harpa-255-xii-d1-2
+  domain: D1
+  title: studii caracteristice scriiturii modern
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.2
+- id: ins.harpa-255-xii-d1-3
+  domain: D1
+  title: forme și genuri specifice perioadei moderne
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.harpa-255-xii-d1-2
+- id: ins.harpa-255-xii-d1-4
+  domain: D1
+  title: repertoriu variat stilistic
+  serves:
+  - XII.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.harpa-255-xii-d1-1
+- id: ins.harpa-255-xii-d1-5
+  domain: D1
+  title: elemente de limbaj muzical specifice muzicii românești
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.5
+- id: ins.harpa-255-xii-d2-1
+  domain: D2
+  title: game executate în terțe, sexte, octave, decime, în ritmuri, în progresie ritmică în toate tonalitățile majore și minore (armonice), arpegii/acorduri/acorduri arpegiate executate cu mâini alternative sau în răsturnări pe treptele I și V7 în toate tonalitățile majore și minore
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.1
+- id: ins.harpa-255-xii-d2-2
+  domain: D2
+  title: game în terțe, sexte, octave duble
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.harpa-255-xii-d2-1
+- id: ins.harpa-255-xii-d2-3
+  domain: D2
+  title: consolidarea tehnicii instrumentale
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.harpa-255-xii-d2-1
+- id: ins.harpa-255-xii-d2-4
+  domain: D2
+  title: coordonarea complexă a pedalelor
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - ins.harpa-255-xii-d2-1
+- id: ins.harpa-255-xii-d2-5
+  domain: D2
+  title: perfecționarea controlului sonorității și a dinamicii
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - ins.harpa-255-xii-d2-1
+- id: ins.harpa-255-xii-d2-6
+  domain: D2
+  title: stabilitate tehnică în interpretare
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D2.6
+  prerequisites:
+  - ins.harpa-255-xii-d2-3
+- id: ins.harpa-255-xii-d3-1
+  domain: D3
+  title: tehnici de concentrare și de gestionarea emoțiilor
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.1
+- id: ins.harpa-255-xii-d3-2
+  domain: D3
+  title: colaborarea cu corepetitorul și/sau alte instrumente
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.2
+- id: ins.harpa-255-xii-d3-3
+  domain: D3
+  title: 'construirea unei interpretări personale: intenție artistică, coerență, mesaj'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.harpa-255-xii-d3-1
+- id: ins.harpa-255-xii-d3-4
+  domain: D3
+  title: stiluri interpretative specifice (baroc, clasic, romantic, modern)
+  serves:
+  - XII.CS.1.4
+  - XII.CS.2.2
+  covers:
+  - D3.4
+- id: ins.harpa-255-xii-d3-5
+  domain: D3
+  title: dezvoltarea prezenței scenice și a capacității de comunicare prin muzică
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ins.harpa-255-xii-d3-1
+- id: ins.harpa-255-xii-d3-6
+  domain: D3
+  title: reflecție critică asupra propriei evoluții interpretative
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.6
+  prerequisites:
+  - ins.harpa-255-xii-d3-3
+- id: ins.harpa-255-xii-d4-1
+  domain: D4
+  title: 'Henriette Renie, Methode pour harpe vol.2; Marcel Rubin, Culegere de studii și piese vol.2; Carlos Salzedo, Daily Dozen; Nicholas Charles Bochsa, 110 Exercices Journaliers (Revision: Catherine Michel); Ruth Konhauser, Helga Storck, Orchester Probspiel, Edition Schott'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D4.1
+- id: ins.harpa-255-xii-d5-1
+  domain: D5
+  title: 'Nicholas Charles Bochsa, Studii caiet 4,vol.2,op.34 - studiile: 30, 37-50; John Thomas, Studii vol. 2, studiile 9, 10, 11; Marcel Tournier, Studiul de concert ”Au matin”; John Thomas, Studiul de concert nr.6 în SOL b'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D5.1
+- id: ins.harpa-255-xii-d6-1
+  domain: D6
+  title: Francois-Joseph Naderman, Sonatina VII; Marcel Tournier, Tema cu variațiuni; Marcel Tournier, Feerie; Ludwig Spohr, Fantezia în do; John Parry, Sonata în RE; Claude Debussy, Clar de lună (trans. Carlos Salzedo,1961); Marcel Grandjany, Fantezie pe o temă de Haydn; David Watkins, Mica Suită; Wolfang Amadeus Mozart, Rondo în Mib; Ludwig van Beethoven, Variațiuni pe o temă elvețiană; Francesco Petrini, 12 Variațiuni pe Les Folies d’Espagne; Carlos Salzedo, Night Song; Georg Friedrich Handel, Fierarul armonios; Samuel Rousseau, Variațiuni pastorale; Stan Golestan, Balada românească pentru harpă; Codex Caioni, Dansurile (trans. Ion Ivan Roncea); Mikhail Mchedelov, Variațiuni pe o temă de Paganini; Alphonse Hasselmans, Ballade; Marcel Tournier, Vers la source dans le bois; Johann Sebastian Bach/Marcel Grandjany, Studiile 7, 8, op.45; Johann Sebastian Bach, Toccata în re; Johann Sebastian Bach, Sonata în SOL (trans. Hans J. Zingel)
+  serves:
+  - XII.CS.1.3
+  - XII.CS.1.4
+  covers:
+  - D6.1
+- id: ins.harpa-255-xii-d7-1
+  domain: D7
+  title: Johann Georg Albrechtsberger, Concert în DO; Camille Saint-Saens, Piesă de concert op.154; Georg Friedreich Handel, Concert în Sib; Charles Oberthur, Concertino în sol, op.175; Theodore Dubois, Fantezie concert pentru harpă și orchestră
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D7.1

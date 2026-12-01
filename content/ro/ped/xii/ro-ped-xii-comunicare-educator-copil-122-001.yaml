@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-literatie-emergenta-hu-122-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-comunicare-educator-copil-122-001
+title: Cum vorbește educatorul cu copilul mic
+concepts:
+- ped.a122-d1-1
+- ped.a122-d1-4
+misconceptions:
+- id: educator-doar-cuvinte
+  description: Elevul crede că dialogul cu copilul mic se reduce la corectări, ordine sau tăcere, fără ascultare, răspuns și reformulare pozitivă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Un copil povestește timid ce a desenat. Ce răspuns susține exprimarea lui?
+  options:
+  - id: a
+    text: Educatorul îl corectează imediat la fiecare greșeală.
+    feedback: Corectarea continuă poate inhiba copilul.
+    misconception: educator-doar-cuvinte
+  - id: b
+    text: Educatorul trece mai departe fără să răspundă.
+    feedback: Lipsa răspunsului nu susține dialogul.
+    misconception: educator-doar-cuvinte
+  - id: c
+    text: Educatorul se apleacă la nivelul lui și reformulează pozitiv ce a spus.
+  answer:
+    correct:
+    - c
+  on_correct: Atenția, contactul vizual și reformularea pozitivă încurajează exprimarea.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Sortează strategiile.
+  items:
+  - id: i1
+    text: reformularea pozitivă a răspunsului copilului
+  - id: i2
+    text: mesajul de încurajare spus cu voce caldă
+  - id: i3
+    text: contactul vizual la nivelul copilului
+  - id: i4
+    text: zâmbetul și gestul de încurajare
+  categories:
+  - id: c1
+    text: verbale
+  - id: c2
+    text: nonverbale
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Cuvintele sunt strategii verbale; privirea și gesturile, nonverbale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Educatorul dezvoltă exprimarea orală a copilului combinând comunicarea **verbală** (reformulare pozitivă, mesaje de încurajare) și **nonverbală** (contact vizual la nivelul copilului, zâmbet, gest). Programul zilnic (întâmpinare, tranziții, masă) oferă multe ocazii de dialog.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Care este un exemplu de dialog funcțional în rutina zilnică?
+  options:
+  - id: a
+    text: Educatorul dă ordine fără să aștepte vreun răspuns de la copii.
+    feedback: Dialogul presupune ascultare.
+    misconception: educator-doar-cuvinte
+  - id: b
+    text: Educatorul întreabă un copil ce vrea să facă după masă și îl ascultă.
+  - id: c
+    text: Educatorul tace până la sfârșitul rutinei zilnice.
+    feedback: Rutinele sunt ocazii de limbaj.
+    misconception: educator-doar-cuvinte
+  answer:
+    correct:
+    - b
+  on_correct: Rutinele zilnice sunt momente bune de dialog cu copilul.
+  review_card: true
+serves:
+- XII.CS.1.1

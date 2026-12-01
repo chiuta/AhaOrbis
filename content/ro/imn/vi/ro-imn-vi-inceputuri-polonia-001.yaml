@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-imn-pl-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-imn-vi-inceputuri-polonia-001
+title: Începuturile statului polonez
+concepts:
+- imn.pl6-d2-6
+misconceptions:
+- id: ordine-domnitori
+  description: Elevul amestecă ordinea în timp a primilor conducători ai Poloniei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Cine este conducătorul sub care a avut loc creștinarea Poloniei?
+  options:
+  - id: a
+    text: Kazimierz cel Mare
+    feedback: Kazimierz Wielki a domnit mai târziu, în secolul al XIV-lea.
+    misconception: ordine-domnitori
+  - id: b
+    text: Mieszko I
+  - id: c
+    text: Władysław Łokietek
+    feedback: A domnit mult după Mieszko I, la începutul secolului al XIV-lea.
+    misconception: ordine-domnitori
+  answer:
+    correct:
+    - b
+  on_correct: Mieszko I a primit creștinismul (966).
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - VI.CS.1.3
+  difficulty: 2
+  prompt: Așază conducătorii în ordine cronologică, de la cel mai vechi la cel mai nou.
+  items:
+  - id: e1
+    text: Mieszko I
+  - id: e2
+    text: Bolesław Chrobry
+  - id: e3
+    text: Kazimierz cel Mare
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Axa timpului ajută la ordonarea evenimentelor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.3
+  prompt: Statul polonez timpuriu apare în secolul al X-lea sub **Mieszko I**; creștinarea Poloniei este un moment de început. **Bolesław Chrobry** îi urmează, iar **Kazimierz cel Mare** (secolul al XIV-lea) înființează Academia din Cracovia.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Cine a înființat Academia din Cracovia?
+  options:
+  - id: a
+    text: Mieszko I
+    feedback: A domnit cu patru secole înainte.
+    misconception: ordine-domnitori
+  - id: b
+    text: Kazimierz cel Mare
+  - id: c
+    text: Bolesław Chrobry
+    feedback: A domnit la cumpăna secolelor X–XI, înaintea lui Kazimierz cel Mare.
+    misconception: ordine-domnitori
+  answer:
+    correct:
+    - b
+  on_correct: Kazimierz cel Mare a înființat Academia (1364).
+  review_card: true
+serves:
+- VI.CS.1.1
+- VI.CS.1.3

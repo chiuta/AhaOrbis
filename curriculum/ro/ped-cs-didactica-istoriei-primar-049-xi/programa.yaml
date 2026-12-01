@@ -1,0 +1,178 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-didactica-istoriei-primar-049-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Didactica specialității istorie (pedagogia învățământului primar), clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 0.5
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 049: Programa școlară pentru disciplina Didactica specialității istorie (pedagogia învățământului primar), clasa a XI-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_049_Didactica_specialit%C4%83%C8%9Bii_istorie_clXI_CS_Pedagogic_Pedagogia_%C3%AEnv%C4%83%C8%9B%C4%83m%C3%A2ntului_primar.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 049 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them.
+competente_generale:
+- id: CG.1
+  text: Elaborarea demersurilor didactice centrate pe elev, adaptate specificului disciplinei Istorie și particularităților de vârstă ale elevilor din ciclul primar.
+- id: CG.2
+  text: Utilizarea resurselor didactice, a mijloacelor de învățământ și a tehnologiilor digitale în vederea eficientizării procesului de predare-învățare-evaluare a conținuturilor la ciclul primar
+- id: CG.3
+  text: Evaluarea rezultatelor obținute de elevi la disciplina Istorie prin implementarea consecventă a metodelor de evaluare formativă și sumativă specifice ciclului primar.
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Identificarea conceptelor de bază ale teoriei curriculumului în realizarea demersului didactic la disciplina Istorie
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Aplicarea principiilor pedagogice specifice disciplinei Istorie în activitățile de învățare ale elevilor
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Analizarea critică a resurselor didactice tradiționale și digitale utilizabile în predarea istoriei la ciclul primar, în funcție de particularitățile de vârstă ale elevilor și de obiectivele lecției
+domenii:
+- id: D1
+  area: om-societate
+  title: Curriculum, fundamente didactice și resurse pentru predarea Istoriei
+  items:
+  - Curriculumul de Istorie în învățământul primar (structură, obiective și corelații interdisciplinare);
+  - 'Documente școlare și produse curriculare: rolul și structura lor în proiectarea didactică la disciplina Istorie; I.3. Resurse didactice și sursa istorică (adaptare și prelucrare pentru clasa a IV-a)'
+  - Resurse didactice și sursa istorică (adaptare și prelucrare pentru clasa a IV-a);
+- id: D2
+  area: om-societate
+  title: Strategii didactice de predare-învățare
+  items:
+  - Principiile didactice specifice disciplinei Istorie;
+  - Metode și mijloace de învățământ specifice Istoriei;
+  - Resurse digitale în predarea Istoriei;
+- id: D3
+  area: om-societate
+  title: Proiectarea didactică
+  items:
+  - Lecția de Istorie - tipuri, caracteristici, structură;
+  - Proiectarea lecției de istorie;
+- id: D4
+  area: om-societate
+  title: Evaluarea rezultatelor învățării
+  items:
+  - 'Metode, tipuri și instrumente de evaluare a competențelor:'
+  - Erori în evaluare;
+- id: D5
+  area: om-societate
+  title: Etică, deontologie și abordarea temelor sensibile (multiculturalitate și istorie)
+  items:
+  - 'Etica în educație: deontologie profesională în predarea istorie;'
+  - Multiculturalitate, educație interculturală, combaterea stereotipurilor și educația pentru toleranță și valorile democratice;
+concepte:
+- id: ped.v3a049xi-d1-1
+  domain: D1
+  title: Curriculumul de Istorie în învățământul primar (structură, obiective și corelații interdisciplinare);
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: ped.v3a049xi-d1-2
+  domain: D1
+  title: 'Documente școlare și produse curriculare: rolul și structura lor în proiectarea didactică la disciplina Istorie; I.3. Resurse didactice și sursa istorică (adaptare și prelucrare pentru clasa a IV-a)'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a049xi-d1-1
+- id: ped.v3a049xi-d1-3
+  domain: D1
+  title: Resurse didactice și sursa istorică (adaptare și prelucrare pentru clasa a IV-a);
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a049xi-d1-2
+- id: ped.v3a049xi-d2-1
+  domain: D2
+  title: Principiile didactice specifice disciplinei Istorie;
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.1
+- id: ped.v3a049xi-d2-2
+  domain: D2
+  title: Metode și mijloace de învățământ specifice Istoriei;
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a049xi-d2-1
+- id: ped.v3a049xi-d2-3
+  domain: D2
+  title: Resurse digitale în predarea Istoriei;
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v3a049xi-d2-2
+- id: ped.v3a049xi-d3-1
+  domain: D3
+  title: Lecția de Istorie - tipuri, caracteristici, structură;
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  covers:
+  - D3.1
+- id: ped.v3a049xi-d3-2
+  domain: D3
+  title: Proiectarea lecției de istorie;
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a049xi-d3-1
+- id: ped.v3a049xi-d4-1
+  domain: D4
+  title: 'Metode, tipuri și instrumente de evaluare a competențelor:'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  covers:
+  - D4.1
+- id: ped.v3a049xi-d4-2
+  domain: D4
+  title: Erori în evaluare;
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v3a049xi-d4-1
+- id: ped.v3a049xi-d5-1
+  domain: D5
+  title: 'Etica în educație: deontologie profesională în predarea istorie;'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  covers:
+  - D5.1
+- id: ped.v3a049xi-d5-2
+  domain: D5
+  title: Multiculturalitate, educație interculturală, combaterea stereotipurilor și educația pentru toleranță și valorile democratice;
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v3a049xi-d5-1

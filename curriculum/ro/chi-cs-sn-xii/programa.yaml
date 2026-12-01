@@ -1,0 +1,718 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-chi-cs-sn-xii
+  country: RO
+  lang: ro
+  discipline: chi
+  variant: tc+cs
+  title: Chimie, clasele IX–XII, profilul real, specializarea științe ale naturii (TC+CS) – clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 3
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Chimie, clasele a IX-a – a XII-a, filiera teoretică, profilul real, specializarea științe ale naturii – anexa nr. 32
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 32
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All 6 CG, all 30 CS of class XII, the weekly hours (from the table in the presentation note: 3 h in total for the class) and the content table of class XII were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 32). The CG headlines are as listed above the CS; CS texts stop before the learning-activity examples. Content items are the rows of the 'Conținuturi' column, wrapped lines re-joined and sub-bullets appended to their item. The text layer has no cell borders, so the assignment of items to domains follows the vertical layout (domain titles are centred in their cells) and may be off by an item at a boundary; the item list itself is complete. The final 'NOTĂ' of the table is not modelled. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Source is the edupedu.ro copy of the Monitorul Oficial. Audit 2026-12-01: concept-to-CS links re-based on vocabulary overlap between each concept's content and the CS wording (they previously rotated through the CS list); still the project's own layer, every CS remains served."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor substanțe, fenomene chimice, procese întâlnite în viața de zi cu zi
+- id: CG.2
+  text: Explicarea comportării unor substanțe chimice sau sisteme chimice în funcție de structura lor
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în formularea explicațiilor, în rezolvarea de probleme, în conducerea investigațiilor și în raportarea de rezultate
+- id: CG.4
+  text: Exprimarea informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată, în limbajul specific chimiei
+- id: CG.5
+  text: Rezolvarea de probleme în scopul stabilirii unor corelații relevante, demonstrând raționamente deductive și inductive
+- id: CG.6
+  text: Propunerea unor măsuri de prevenire a consecințelor proceselor și acțiunii produselor chimice asupra propriei persoane și asupra mediului, pentru dezvoltare durabilă și sustenabilă
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Identificarea unor fenomene fizice/ chimice/ biochimice care au loc cu efect termic, în contexte cunoscute
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Recunoașterea unor reacții lente/ rapide în viața de zi cu zi
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Recunoașterea proceselor de oxidare și de reducere în contexte date
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Recunoașterea, pe baza criteriilor studiate, a unor acizi și baze
+- id: XII.CS.1.5
+  cg: CG.1
+  text: Identificarea unor combinații complexe și a unor compuși greu solubili
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Descrierea unor procese care au loc cu schimb de căldură cu mediul exterior
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Descrierea caracteristicilor unei reacții chimice din punct de vedere cinetic (viteza de reacție/ molecularitate/ ordin de reacție/ constantă de viteză)
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Descrierea caracteristicilor unei reacții care are loc cu transfer de electroni
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Compararea tăriei acizilor și a bazelor având în vedere Ka/ Kb, pKa/ pKb
+- id: XII.CS.2.5
+  cg: CG.2
+  text: Descrierea reacțiilor care au loc cu formare de combinații complexe/ compuși greu solubili
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Utilizarea conceptelor referitoare la efectele termice studiate în formularea explicațiilor
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Utilizarea conceptelor referitoare la cinetica de reacție în formularea explicațiilor și în raportarea rezultatelor obținute în urma unei investigații
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Utilizarea conceptelor referitoare la procese care au loc cu transfer de electroni în formularea explicațiilor și în raportarea rezultatelor obținute în urma unei investigații
+- id: XII.CS.3.4
+  cg: CG.3
+  text: Utilizarea conceptelor referitoare la procese acido-bazice în formularea explicațiilor și în raportarea rezultatelor obținute în urma unei investigații
+- id: XII.CS.3.5
+  cg: CG.3
+  text: Utilizarea conceptelor referitoare la combinații complexe și la compuși greu solubili în formularea explicațiilor și în raportarea rezultatelor obținute în urma unei investigații
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Exprimarea, în limbaj specific, a demersurilor de rezolvare a problemelor legate de căldură de dizolvare, căldură de combustie, putere calorică, căldură de neutralizare
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Exprimarea, în limbaj specific, a demersurilor de rezolvare a unor probleme legate de cinetica unei reacții
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Exprimarea, în limbaj specific, a demersurilor de rezolvare a unor probleme legate de reacții cu transfer de electroni
+- id: XII.CS.4.4
+  cg: CG.4
+  text: Exprimarea, în limbaj specific, a demersurilor de rezolvare a unor probleme legate de reacții acido-bazice
+- id: XII.CS.4.5
+  cg: CG.4
+  text: Exprimarea în limbaj specific a demersurilor de rezolvare a unor probleme referitoare la combinații complexe și compuși greu solubili
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Rezolvarea de probleme referitoare la calculul entalpiei de reacție
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Rezolvarea de probleme referitoare la cintetica de reacție
+- id: XII.CS.5.3
+  cg: CG.5
+  text: Rezolvarea de probleme referitoare la reacții cu transfer de electroni
+- id: XII.CS.5.4
+  cg: CG.5
+  text: Rezolvarea de probleme referitoare la reacții acido-bazice
+- id: XII.CS.5.5
+  cg: CG.5
+  text: Investigarea experimentală pentru identificarea unor anioni/ cationi și pentru prepararea unor combinații complexe
+- id: XII.CS.6.1
+  cg: CG.6
+  text: Formularea măsurilor de prevenire a consecințelor nedorite, asupra propriei persoane și a mediului, ale unor procese chimice ce au loc cu efect termic
+- id: XII.CS.6.2
+  cg: CG.6
+  text: Propunerea unor soluții pentru controlul vitezei unei reacții/ unui proces care are loc în viața de zi cu zi
+- id: XII.CS.6.3
+  cg: CG.6
+  text: Propunerea de măsuri pentru prevenirea efectelor nedorite ale unor procese de oxido-reducere
+- id: XII.CS.6.4
+  cg: CG.6
+  text: Evaluarea importanței valorii pH-ului pentru diferite sisteme (diferite lichide biologice/ soluții de săruri)
+- id: XII.CS.6.5
+  cg: CG.6
+  text: Evaluarea importanței unor ioni/ combinații complexe pentru diferite sisteme biologice
+domenii:
+- id: D1
+  area: Științe
+  title: Noțiuni de termochimie
+  items:
+  - Căldura și temperatura
+  - Fenomene fizice și reacții chimice exoterme și endoterme
+  - Entalpia de reacție
+  - Diagrame de energie
+  - Entalpia de formare standard
+  - Energia de legătură; calculul entalpiei de reacție din energii de legătură (formarea ATP din ADP, hidroliza ATP)
+  - Legea lui Hess
+  - Calorimetrie; reacția de neutralizare dintre un acid tare și o bază tare (acidul clorhidric și hidroxidul de sodiu)
+  - Căldura de combustie; puterea calorică
+  - Căldura de dizolvare
+  - Căldura de neutralizare (acid tare-bază tare)
+  - Reacții lente, reacții rapide
+  - Viteza de reacție
+  - Legea vitezei, molecularitate, ordin de reacție, constantă de viteză
+- id: D2
+  area: Științe
+  title: Noțiuni de cinetică chimică
+  items:
+  - Influența concentrației reactanților asupra vitezei de reacție
+  - Reacții simple de ordinul 1; unitatea de măsură pentru constanta de viteză
+  - Ecuația cinetică integrală (pentru reacții simple de ordinul 1)
+  - Datarea fosilelor cu 14C
+  - Influența temperaturii asupra vitezei de reacție
+  - Ecuația lui Arrhenius; energie de activare; complex activat
+  - Efectul catalizatorilor asupra vitezei de reacție
+  - Enzimele-biocatalizatori
+  - 'Tipuri de reacții în chimia organică: substituție, adiție, eliminare, transpoziție; mecanisme de reacție; intermediari în reacțiile chimice: intermediari ionici și radicalici'
+  - 'Substituție radicalică: mecanismul reacției de sinteză a acidului clorhidric, mecanismul reacției de clorurare a metanului cu formare de clorometan'
+  - 'Substituție electrofilă: mecanismul reacției de clorurare catalitică a benzenului'
+  - 'Adiția electrofilă: mecanismul reacției de adiție a acidului clorhidric la etenă'
+- id: D3
+  area: Științe
+  title: Reacții cu transfer de electroni
+  items:
+  - 'Adiția nucleofilă: mecanismul reacției de adiție a acidului cianhidric la etanal'
+  - Cupluri redox
+  - Potențialul standard de reducere al unui cuplu redox
+  - Seria potențialelor standard de reducere
+  - 'Pile electrice: tensiunea electromotoare standard a pilelor electrice'
+  - Electroliza; legile electrolizei
+  - 'Aplicațiile electrolizei: electroliza – metodă de obținere a metalelor (Na), a nemetalelor (H2, Cl2) și a substanțelor compuse (electroliza topiturii de NaCl, obținerea NaOH prin electroliza soluției de NaCl)'
+  - Electroliza apei în mediu acid și bazic
+  - Rafinarea cuprului, electroliza soluției de KI, electroliza soluției de
+  - CuSO4 cu electrozi inerți și cu anod activ
+- id: D4
+  area: Științe
+  title: Reacții acido-bazice
+  items:
+  - 'Titrări redox: permanganometrie – dozarea fierului din sulfatul de fier(II) și a acidului oxalic'
+  - Echilibre acido-bazice; acizi și baze Brönsted
+  - Tăria relativă a perechilor acid-bază conjugată Ka, Kb, pKa, pKb
+  - Amfoliți acido-bazici; indicatori acido-bazici; reacția de neutralizare pH-ul soluțiilor de acizi tari monoprotici și baze tari monoprotice
+  - pH-ul soluțiilor de acizi slabi monoprotici și baze slabe monoprotice
+  - 'Titrări acido-bazice: titrarea unei soluții de hidroxid de sodiu cu o soluție de acid clorhidric'
+  - Soluții tampon acid, soluții tampon bazic; soluții tampon în sisteme biologice
+- id: D5
+  area: Științe
+  title: Reacții cu formare de compuși greu solubili
+  items:
+  - 'Hidroliza sărurilor care provin de la acizi monoprotici și baze monoprotice: caracterul acido-bazic al soluțiilor de săruri'
+  - Solubilitate; compuși greu solubili
+  - Identificarea unor cationi (Ca2+, Ba2+, Fe2+, Fe3+, Cu2+)
+  - Identificarea unor anioni (Cl , S2 , SO 24 , CO32 )
+  - 'Produs de solubilitate pentru compuși (cation) : (anion) = 1 : 1'
+  - Solubilitate molară
+  - Combinații complexe
+  - Prepararea unor combinații complexe ([Co(H 2O)6 ]2 , [CoCl 42 ]) , [Fe(CN)6] 4-, [Fe(CN)6]3-, albastrul de Berlin
+- id: D6
+  area: Științe
+  title: Reacții cu formare de combinații complexe
+  items:
+  - Numere și geometrii de coordinare în combinații complexe
+  - 'Geometria ionilor complecși în care cationul metalic are numărul de coordinare 2, 4 și 6: [Ag(CN)2]-, [Ag(NH3)2]+, [CoCl4]2-, [PtCl4]2-, [Fe(CN)6]4- Stereochimia combinațiilor complexe: ( [Pt(NH 3 ) 2 Cl 2 ] )'
+  - Sfera de coordinare a unor ioni metalici în sisteme biologice (exemplificată în grupele funcționale din moleculele clorofilei și hemoglobinei)
+concepte:
+- id: chi.xii-d1-1
+  domain: D1
+  title: Căldura și temperatura
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.1
+  covers:
+  - D1.1
+- id: chi.xii-d1-2
+  domain: D1
+  title: Fenomene fizice și reacții chimice exoterme și endoterme
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - chi.xii-d1-1
+- id: chi.xii-d1-3
+  domain: D1
+  title: Entalpia de reacție
+  serves:
+  - XII.CS.5.1
+  - XII.CS.5.2
+  covers:
+  - D1.3
+  prerequisites:
+  - chi.xii-d1-2
+- id: chi.xii-d1-4
+  domain: D1
+  title: Diagrame de energie
+  serves:
+  - XII.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - chi.xii-d1-3
+- id: chi.xii-d1-5
+  domain: D1
+  title: Entalpia de formare standard
+  serves:
+  - XII.CS.2.5
+  - XII.CS.5.1
+  covers:
+  - D1.5
+  prerequisites:
+  - chi.xii-d1-4
+- id: chi.xii-d1-6
+  domain: D1
+  title: Energia de legătură; calculul entalpiei de reacție din energii de legătură (formarea ATP din ADP, hidroliza ATP)
+  serves:
+  - XII.CS.5.1
+  covers:
+  - D1.6
+  prerequisites:
+  - chi.xii-d1-5
+- id: chi.xii-d1-7
+  domain: D1
+  title: Legea lui Hess
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D1.7
+  prerequisites:
+  - chi.xii-d1-6
+- id: chi.xii-d1-8
+  domain: D1
+  title: Calorimetrie; reacția de neutralizare dintre un acid tare și o bază tare (acidul clorhidric și hidroxidul de sodiu)
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D1.8
+  prerequisites:
+  - chi.xii-d1-7
+- id: chi.xii-d1-9
+  domain: D1
+  title: Căldura de combustie; puterea calorică
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D1.9
+  prerequisites:
+  - chi.xii-d1-8
+- id: chi.xii-d1-10
+  domain: D1
+  title: Căldura de dizolvare
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D1.10
+  prerequisites:
+  - chi.xii-d1-9
+- id: chi.xii-d1-11
+  domain: D1
+  title: Căldura de neutralizare (acid tare-bază tare)
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D1.11
+  prerequisites:
+  - chi.xii-d1-10
+- id: chi.xii-d1-12
+  domain: D1
+  title: Reacții lente, reacții rapide
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.12
+  prerequisites:
+  - chi.xii-d1-11
+- id: chi.xii-d1-13
+  domain: D1
+  title: Viteza de reacție
+  serves:
+  - XII.CS.2.2
+  - XII.CS.6.2
+  covers:
+  - D1.13
+  prerequisites:
+  - chi.xii-d1-12
+- id: chi.xii-d1-14
+  domain: D1
+  title: Legea vitezei, molecularitate, ordin de reacție, constantă de viteză
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D1.14
+  prerequisites:
+  - chi.xii-d1-13
+- id: chi.xii-d2-1
+  domain: D2
+  title: Influența concentrației reactanților asupra vitezei de reacție
+  serves:
+  - XII.CS.2.2
+  - XII.CS.3.2
+  - XII.CS.4.2
+  covers:
+  - D2.1
+- id: chi.xii-d2-2
+  domain: D2
+  title: Reacții simple de ordinul 1; unitatea de măsură pentru constanta de viteză
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - chi.xii-d2-1
+- id: chi.xii-d2-3
+  domain: D2
+  title: Ecuația cinetică integrală (pentru reacții simple de ordinul 1)
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - chi.xii-d2-2
+- id: chi.xii-d2-4
+  domain: D2
+  title: Datarea fosilelor cu 14C
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - chi.xii-d2-3
+- id: chi.xii-d2-5
+  domain: D2
+  title: Influența temperaturii asupra vitezei de reacție
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - chi.xii-d2-4
+- id: chi.xii-d2-6
+  domain: D2
+  title: Ecuația lui Arrhenius; energie de activare; complex activat
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.6
+  prerequisites:
+  - chi.xii-d2-5
+- id: chi.xii-d2-7
+  domain: D2
+  title: Efectul catalizatorilor asupra vitezei de reacție
+  serves:
+  - XII.CS.2.2
+  - XII.CS.3.1
+  - XII.CS.6.1
+  covers:
+  - D2.7
+  prerequisites:
+  - chi.xii-d2-6
+- id: chi.xii-d2-8
+  domain: D2
+  title: Enzimele-biocatalizatori
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.8
+  prerequisites:
+  - chi.xii-d2-7
+- id: chi.xii-d2-9
+  domain: D2
+  title: 'Tipuri de reacții în chimia organică: substituție, adiție, eliminare, transpoziție; mecanisme de reacție; intermediari în reacțiile chimice: intermediari ionici și radicalici'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.9
+  prerequisites:
+  - chi.xii-d2-8
+- id: chi.xii-d2-10
+  domain: D2
+  title: 'Substituție radicalică: mecanismul reacției de sinteză a acidului clorhidric, mecanismul reacției de clorurare a metanului cu formare de clorometan'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.10
+  prerequisites:
+  - chi.xii-d2-9
+- id: chi.xii-d2-11
+  domain: D2
+  title: 'Substituție electrofilă: mecanismul reacției de clorurare catalitică a benzenului'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.11
+  prerequisites:
+  - chi.xii-d2-10
+- id: chi.xii-d2-12
+  domain: D2
+  title: 'Adiția electrofilă: mecanismul reacției de adiție a acidului clorhidric la etenă'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.12
+  prerequisites:
+  - chi.xii-d2-11
+- id: chi.xii-d3-1
+  domain: D3
+  title: 'Adiția nucleofilă: mecanismul reacției de adiție a acidului cianhidric la etanal'
+  serves:
+  - XII.CS.2.3
+  - XII.CS.4.3
+  covers:
+  - D3.1
+- id: chi.xii-d3-2
+  domain: D3
+  title: Cupluri redox
+  serves:
+  - XII.CS.2.3
+  - XII.CS.4.3
+  covers:
+  - D3.2
+  prerequisites:
+  - chi.xii-d3-1
+- id: chi.xii-d3-3
+  domain: D3
+  title: Potențialul standard de reducere al unui cuplu redox
+  serves:
+  - XII.CS.2.3
+  - XII.CS.4.3
+  covers:
+  - D3.3
+  prerequisites:
+  - chi.xii-d3-2
+- id: chi.xii-d3-4
+  domain: D3
+  title: Seria potențialelor standard de reducere
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.3
+  - XII.CS.4.3
+  - XII.CS.6.3
+  covers:
+  - D3.4
+  prerequisites:
+  - chi.xii-d3-3
+- id: chi.xii-d3-5
+  domain: D3
+  title: 'Pile electrice: tensiunea electromotoare standard a pilelor electrice'
+  serves:
+  - XII.CS.2.3
+  - XII.CS.4.3
+  covers:
+  - D3.5
+  prerequisites:
+  - chi.xii-d3-4
+- id: chi.xii-d3-6
+  domain: D3
+  title: Electroliza; legile electrolizei
+  serves:
+  - XII.CS.2.3
+  - XII.CS.4.3
+  - XII.CS.5.3
+  covers:
+  - D3.6
+  prerequisites:
+  - chi.xii-d3-5
+- id: chi.xii-d3-7
+  domain: D3
+  title: 'Aplicațiile electrolizei: electroliza – metodă de obținere a metalelor (Na), a nemetalelor (H2, Cl2) și a substanțelor compuse (electroliza topiturii de NaCl, obținerea NaOH prin electroliza soluției de NaCl)'
+  serves:
+  - XII.CS.2.3
+  - XII.CS.3.3
+  covers:
+  - D3.7
+  prerequisites:
+  - chi.xii-d3-6
+- id: chi.xii-d3-8
+  domain: D3
+  title: Electroliza apei în mediu acid și bazic
+  serves:
+  - XII.CS.2.3
+  - XII.CS.4.3
+  covers:
+  - D3.8
+  prerequisites:
+  - chi.xii-d3-7
+- id: chi.xii-d3-9
+  domain: D3
+  title: Rafinarea cuprului, electroliza soluției de KI, electroliza soluției de
+  serves:
+  - XII.CS.2.3
+  - XII.CS.4.3
+  covers:
+  - D3.9
+  prerequisites:
+  - chi.xii-d3-8
+- id: chi.xii-d3-10
+  domain: D3
+  title: CuSO4 cu electrozi inerți și cu anod activ
+  serves:
+  - XII.CS.2.3
+  - XII.CS.4.3
+  covers:
+  - D3.10
+  prerequisites:
+  - chi.xii-d3-9
+- id: chi.xii-d4-1
+  domain: D4
+  title: 'Titrări redox: permanganometrie – dozarea fierului din sulfatul de fier(II) și a acidului oxalic'
+  serves:
+  - XII.CS.4.4
+  - XII.CS.5.4
+  covers:
+  - D4.1
+- id: chi.xii-d4-2
+  domain: D4
+  title: Echilibre acido-bazice; acizi și baze Brönsted
+  serves:
+  - XII.CS.1.4
+  - XII.CS.2.4
+  - XII.CS.3.4
+  - XII.CS.4.4
+  covers:
+  - D4.2
+  prerequisites:
+  - chi.xii-d4-1
+- id: chi.xii-d4-3
+  domain: D4
+  title: Tăria relativă a perechilor acid-bază conjugată Ka, Kb, pKa, pKb
+  serves:
+  - XII.CS.4.4
+  - XII.CS.5.4
+  covers:
+  - D4.3
+  prerequisites:
+  - chi.xii-d4-2
+- id: chi.xii-d4-4
+  domain: D4
+  title: Amfoliți acido-bazici; indicatori acido-bazici; reacția de neutralizare pH-ul soluțiilor de acizi tari monoprotici și baze tari monoprotice
+  serves:
+  - XII.CS.1.4
+  - XII.CS.4.4
+  covers:
+  - D4.4
+  prerequisites:
+  - chi.xii-d4-3
+- id: chi.xii-d4-5
+  domain: D4
+  title: pH-ul soluțiilor de acizi slabi monoprotici și baze slabe monoprotice
+  serves:
+  - XII.CS.1.4
+  - XII.CS.4.4
+  covers:
+  - D4.5
+  prerequisites:
+  - chi.xii-d4-4
+- id: chi.xii-d4-6
+  domain: D4
+  title: 'Titrări acido-bazice: titrarea unei soluții de hidroxid de sodiu cu o soluție de acid clorhidric'
+  serves:
+  - XII.CS.4.4
+  - XII.CS.5.4
+  covers:
+  - D4.6
+  prerequisites:
+  - chi.xii-d4-5
+- id: chi.xii-d4-7
+  domain: D4
+  title: Soluții tampon acid, soluții tampon bazic; soluții tampon în sisteme biologice
+  serves:
+  - XII.CS.6.4
+  covers:
+  - D4.7
+  prerequisites:
+  - chi.xii-d4-6
+- id: chi.xii-d5-1
+  domain: D5
+  title: 'Hidroliza sărurilor care provin de la acizi monoprotici și baze monoprotice: caracterul acido-bazic al soluțiilor de săruri'
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D5.1
+- id: chi.xii-d5-2
+  domain: D5
+  title: Solubilitate; compuși greu solubili
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D5.2
+  prerequisites:
+  - chi.xii-d5-1
+- id: chi.xii-d5-3
+  domain: D5
+  title: Identificarea unor cationi (Ca2+, Ba2+, Fe2+, Fe3+, Cu2+)
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D5.3
+  prerequisites:
+  - chi.xii-d5-2
+- id: chi.xii-d5-4
+  domain: D5
+  title: Identificarea unor anioni (Cl , S2 , SO 24 , CO32 )
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D5.4
+  prerequisites:
+  - chi.xii-d5-3
+- id: chi.xii-d5-5
+  domain: D5
+  title: 'Produs de solubilitate pentru compuși (cation) : (anion) = 1 : 1'
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D5.5
+  prerequisites:
+  - chi.xii-d5-4
+- id: chi.xii-d5-6
+  domain: D5
+  title: Solubilitate molară
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D5.6
+  prerequisites:
+  - chi.xii-d5-5
+- id: chi.xii-d5-7
+  domain: D5
+  title: Combinații complexe
+  serves:
+  - XII.CS.1.5
+  - XII.CS.2.5
+  - XII.CS.3.5
+  - XII.CS.4.5
+  covers:
+  - D5.7
+  prerequisites:
+  - chi.xii-d5-6
+- id: chi.xii-d5-8
+  domain: D5
+  title: Prepararea unor combinații complexe ([Co(H 2O)6 ]2 , [CoCl 42 ]) , [Fe(CN)6] 4-, [Fe(CN)6]3-, albastrul de Berlin
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D5.8
+  prerequisites:
+  - chi.xii-d5-7
+- id: chi.xii-d6-1
+  domain: D6
+  title: Numere și geometrii de coordinare în combinații complexe
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D6.1
+- id: chi.xii-d6-2
+  domain: D6
+  title: 'Geometria ionilor complecși în care cationul metalic are numărul de coordinare 2, 4 și 6: [Ag(CN)2]-, [Ag(NH3)2]+, [CoCl4]2-, [PtCl4]2-, [Fe(CN)6]4- Stereochimia combinațiilor complexe: ( [Pt(NH 3 ) 2 Cl 2 ] )'
+  serves:
+  - XII.CS.2.5
+  - XII.CS.5.5
+  covers:
+  - D6.2
+  prerequisites:
+  - chi.xii-d6-1
+- id: chi.xii-d6-3
+  domain: D6
+  title: Sfera de coordinare a unor ioni metalici în sisteme biologice (exemplificată în grupele funcționale din moleculele clorofilei și hemoglobinei)
+  serves:
+  - XII.CS.6.5
+  covers:
+  - D6.3
+  prerequisites:
+  - chi.xii-d6-2

@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-vii-integrare-europeana-001
+title: România și Uniunea Europeană
+lang: ro
+programme: ro-ist-gimnaziu-vii
+grade: VII
+concepts:
+- ist.d4-4
+serves:
+- VII.CS.4.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ue-an
+  description: Elevul confundă data aderării la NATO cu cea la UE.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.4.1
+  difficulty: 1
+  prompt: 'România a aderat la Uniunea Europeană la:'
+  options:
+  - id: a
+    text: 1 ianuarie 1990
+    feedback: În 1990 România abia ieșea din regimul comunist; aderarea a avut loc mult mai târziu.
+  - id: b
+    text: 1 ianuarie 2004
+    feedback: În 2004 România a aderat la NATO, nu la Uniunea Europeană.
+    misconception: ue-an
+  - id: c
+    text: 1 ianuarie 2007
+  answer:
+    correct:
+    - c
+  on_correct: România a devenit membră a Uniunii Europene la 1 ianuarie 2007.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.4.1
+  difficulty: 2
+  prompt: Care este un drept al cetățenilor UE?
+  options:
+  - id: a
+    text: vot în alegerile naționale din orice stat
+    feedback: Cetățenii UE pot vota în alegerile locale și europene din statul în care locuiesc, dar nu în alegerile naționale din orice stat.
+  - id: b
+    text: libera circulație în spațiul comunitar
+  - id: c
+    text: scutire de impozite în toate statele
+    feedback: Nu este un drept al cetățenilor UE.
+  answer:
+    correct:
+    - b
+  on_correct: Libera circulație este una dintre libertățile fundamentale ale UE.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.4.1
+  prompt: Uniunea Europeană este o comunitate de state cu **piață unică** și **libertate de circulație**. România este membră din **2007**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.4.1
+  difficulty: 1
+  prompt: 'Moneda utilizată de multe state ale UE este:'
+  options:
+  - id: a
+    text: dolarul
+    feedback: Nu este moneda UE.
+  - id: b
+    text: euro
+  - id: c
+    text: rubla
+    feedback: Nu este moneda UE.
+  answer:
+    correct:
+    - b
+  on_correct: Euro este moneda comună a statelor din zona euro.
+  review_card: true

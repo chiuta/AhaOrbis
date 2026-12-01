@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-educatie-incluziva-045-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-adaptari-nonformale-045-001
+title: Adaptări incluzive în activități nonformale
+concepts:
+- ped.v2a045xii-d3-4
+- ped.v2a045xii-d1-1
+misconceptions:
+- id: adaptari
+  description: Elevul confundă adaptarea incluzivă cu excluderea, cu sarcina identică pentru toți sau cu reducerea așteptărilor pentru un participant.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.3
+  difficulty: 1
+  prompt: Într-o tabără, un participant citește greu. Care adaptare ajută fără a-l exclude?
+  options:
+  - id: a
+    text: Eliminarea participantului din activitate
+    feedback: Excluderea contravine incluziunii.
+    misconception: adaptari
+  - id: b
+    text: Oferirea instrucțiunilor și în format audio sau ilustrat
+  - id: c
+    text: Cerința de a citi singur în fața tuturor
+    feedback: Aceasta îl poate expune inutil și nu îl sprijină.
+    misconception: adaptari
+  answer:
+    correct:
+    - b
+  on_correct: Variantele alternative de informare permit participarea.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.3
+  difficulty: 2
+  prompt: Așază fiecare adaptare în categoria potrivită.
+  items:
+  - id: i1
+    text: Împărțirea sarcinii în pași mici
+  - id: i2
+    text: Alegerea unui spațiu accesibil
+  - id: i3
+    text: Oferirea mai multor variante de răspuns
+  - id: i4
+    text: Reducerea zgomotului din sală
+  categories:
+  - id: c1
+    text: Adaptarea sarcinii
+  - id: c2
+    text: Adaptarea mediului
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Se pot adapta și sarcinile, și mediul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.3
+  prompt: 'Activitățile nonformale incluzive pot fi **diferențiate** după nevoile participanților: se adaptează **sarcinile**, **mediul**, **metodele** și **evaluarea**. Scopul este participarea reală a tuturor, nu reducerea așteptărilor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 2
+  prompt: Ce principiu stă la baza adaptărilor într-o activitate nonformală incluzivă?
+  options:
+  - id: a
+    text: Participarea reală a tuturor
+  - id: b
+    text: Aceeași sarcină pentru toți, fără excepții
+    feedback: Aceeași sarcină nu răspunde nevoilor diferite.
+    misconception: adaptari
+  - id: c
+    text: Participarea doar a celor mai rapizi
+    feedback: Aceasta exclude participanții care au nevoie de timp sau sprijin.
+    misconception: adaptari
+  answer:
+    correct:
+    - a
+  on_correct: Adaptările urmăresc participarea tuturor.
+  review_card: true
+serves:
+- XII.CS.1.3

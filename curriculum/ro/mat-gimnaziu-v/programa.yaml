@@ -1,0 +1,377 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-gimnaziu-v
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: gimnaziu
+  title: Matematică, clasa a V-a, gimnaziu
+  grades:
+  - V
+  hours_per_week:
+    V: 4
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Matematică, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class V are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note (the copy states 4 per week). Domain and item titles are the project's condensation of the content tables, not re-checked item by item; concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 6/7. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Identificarea numerelor naturale în contexte variate
+- id: V.CS.1.2
+  cg: CG.1
+  text: Identificarea fracțiilor ordinare sau zecimale în contexte variate
+- id: V.CS.1.3
+  cg: CG.1
+  text: Identificarea noțiunilor geometrice elementare și a unităților de măsură în diferite contexte
+- id: V.CS.2.1
+  cg: CG.2
+  text: Efectuarea de calcule cu numere naturale folosind operațiile aritmetice și proprietățile acestora
+- id: V.CS.2.2
+  cg: CG.2
+  text: Efectuarea de calcule cu fracții folosind proprietăți ale operațiilor aritmetice
+- id: V.CS.2.3
+  cg: CG.2
+  text: Utilizarea instrumentelor geometrice pentru a măsura sau pentru a construi configurații geometrice
+- id: V.CS.3.1
+  cg: CG.3
+  text: Utilizarea regulilor de calcul pentru efectuarea operațiilor cu numere naturale și pentru divizibilitate
+- id: V.CS.3.2
+  cg: CG.3
+  text: Utilizarea de algoritmi pentru efectuarea operațiilor cu fracții ordinare sau zecimale
+- id: V.CS.3.3
+  cg: CG.3
+  text: Determinarea perimetrelor, a ariilor (pătrat, dreptunghi) și a volumelor (cub, paralelipiped dreptunghic) și exprimarea acestora în unități de măsură corespunzătoare
+- id: V.CS.4.1
+  cg: CG.4
+  text: Exprimarea în limbaj matematic a unor proprietăți referitoare la comparări, aproximări, estimări și ale operațiilor cu numere naturale
+- id: V.CS.4.2
+  cg: CG.4
+  text: Utilizarea limbajului specific fracțiilor/procentelor în situații date
+- id: V.CS.4.3
+  cg: CG.4
+  text: Transpunerea în limbaj specific a unor probleme practice referitoare la perimetre, arii, volume, utilizând transformarea convenabilă a unităților de măsură
+- id: V.CS.5.1
+  cg: CG.5
+  text: Analizarea unor situații date în care intervin numere naturale pentru a estima sau pentru a verifica validitatea unor calcule
+- id: V.CS.5.2
+  cg: CG.5
+  text: Analizarea unor situații date în care intervin fracții pentru a estima sau pentru a verifica validitatea unor calcule
+- id: V.CS.5.3
+  cg: CG.5
+  text: Interpretarea prin recunoașterea elementelor, a măsurilor lor și a relațiilor dintre ele, a unei configurații geometrice dintr-o problemă dată
+- id: V.CS.6.1
+  cg: CG.6
+  text: Modelarea matematică, folosind numere naturale, a unei situații date, rezolvarea problemei obținute prin metode aritmetice și interpretarea rezultatului
+- id: V.CS.6.2
+  cg: CG.6
+  text: Reprezentarea matematică, folosind fracțiile, a unei situații date, în context intra și interdisciplinar (geografie, fizică, economie etc.)
+- id: V.CS.6.3
+  cg: CG.6
+  text: Analizarea unor probleme practice care includ elemente de geometrie studiate, cu referire la unități de măsură și la interpretarea rezultatelor
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Numere naturale
+  items:
+  - Citirea, scrierea, compararea și aproximarea numerelor naturale
+  - Adunarea, scăderea, înmulțirea și împărțirea numerelor naturale
+  - Puterea cu exponent natural și regulile ei
+  - Scrierea numerelor în baza 10 și în baza 2
+  - Ordinea efectuării operațiilor; parantezele
+  - Metode aritmetice de rezolvare a problemelor
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Divizibilitatea în mulțimea numerelor naturale
+  items:
+  - Divizori și multipli
+  - Criterii de divizibilitate cu 2, 5, 10ⁿ, 3 și 9
+  - Numere prime și numere compuse
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Fracții ordinare
+  items:
+  - Fracții subunitare, echivalente și supraunitare; procente
+  - Echivalența, compararea, amplificarea și simplificarea fracțiilor
+  - C.m.m.d.c. și c.m.m.m.c. și aplicațiile lor la fracții
+  - Operații cu fracții ordinare
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Fracții zecimale
+  items:
+  - Transformarea fracțiilor zecimale în ordinare și invers; aproximări; comparare
+  - Operații cu fracții zecimale finite
+  - Medii și probleme cu unități de măsură
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Organizarea datelor
+  items:
+  - Frecvența și datele statistice în tabele
+  - Diagrame cu bare, grafice liniare și media unui set de date
+- id: D6
+  area: Matematică și științe ale naturii
+  title: Elemente de geometrie
+  items:
+  - Punct, dreaptă, plan, semiplan, semidreaptă, segment
+  - 'Poziții relative: coliniaritate, drepte secante și paralele'
+  - Distanța dintre puncte, segmente congruente, mijlocul unui segment
+  - 'Unghiul: elemente, măsurare cu raportorul, clasificare'
+  - Figuri congruente și axe de simetrie
+- id: D7
+  area: Matematică și științe ale naturii
+  title: Unități de măsură
+  items:
+  - Unități de lungime, arie și volum; transformări
+  - Perimetrul și aria pătratului și a dreptunghiului
+  - Volumul cubului și al paralelipipedului dreptunghic
+concepte:
+- id: mat.d1-1
+  domain: D1
+  title: Citirea, scrierea, compararea și aproximarea numerelor naturale
+  serves:
+  - V.CS.1.1
+  - V.CS.4.1
+  covers:
+  - D1.1
+- id: mat.d1-2
+  domain: D1
+  title: Adunarea, scăderea, înmulțirea și împărțirea numerelor naturale
+  serves:
+  - V.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.d1-1
+- id: mat.d1-3
+  domain: D1
+  title: Puterea cu exponent natural și regulile ei
+  serves:
+  - V.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.d1-2
+- id: mat.d1-4
+  domain: D1
+  title: Scrierea numerelor în baza 10 și în baza 2
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - mat.d1-3
+- id: mat.d1-5
+  domain: D1
+  title: Ordinea efectuării operațiilor; parantezele
+  serves:
+  - V.CS.3.1
+  covers:
+  - D1.5
+  prerequisites:
+  - mat.d1-4
+- id: mat.d1-6
+  domain: D1
+  title: Metode aritmetice de rezolvare a problemelor
+  serves:
+  - V.CS.5.1
+  - V.CS.6.1
+  covers:
+  - D1.6
+  prerequisites:
+  - mat.d1-5
+- id: mat.d2-1
+  domain: D2
+  title: Divizori și multipli
+  serves:
+  - V.CS.3.1
+  covers:
+  - D2.1
+- id: mat.d2-2
+  domain: D2
+  title: Criterii de divizibilitate cu 2, 5, 10ⁿ, 3 și 9
+  serves:
+  - V.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.d2-1
+- id: mat.d2-3
+  domain: D2
+  title: Numere prime și numere compuse
+  serves:
+  - V.CS.5.1
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.d2-2
+- id: mat.d3-1
+  domain: D3
+  title: Fracții subunitare, echivalente și supraunitare; procente
+  serves:
+  - V.CS.1.2
+  - V.CS.4.2
+  covers:
+  - D3.1
+- id: mat.d3-2
+  domain: D3
+  title: Echivalența, compararea, amplificarea și simplificarea fracțiilor
+  serves:
+  - V.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.d3-1
+- id: mat.d3-3
+  domain: D3
+  title: C.m.m.d.c. și c.m.m.m.c. și aplicațiile lor la fracții
+  serves:
+  - V.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - mat.d3-2
+- id: mat.d3-4
+  domain: D3
+  title: Operații cu fracții ordinare
+  serves:
+  - V.CS.3.2
+  - V.CS.5.2
+  covers:
+  - D3.4
+  prerequisites:
+  - mat.d3-3
+- id: mat.d4-1
+  domain: D4
+  title: Transformarea fracțiilor zecimale în ordinare și invers; aproximări; comparare
+  serves:
+  - V.CS.1.2
+  covers:
+  - D4.1
+- id: mat.d4-2
+  domain: D4
+  title: Operații cu fracții zecimale finite
+  serves:
+  - V.CS.2.2
+  - V.CS.6.2
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.d4-1
+- id: mat.d4-3
+  domain: D4
+  title: Medii și probleme cu unități de măsură
+  serves:
+  - V.CS.6.2
+  covers:
+  - D4.3
+  prerequisites:
+  - mat.d4-2
+- id: mat.d5-1
+  domain: D5
+  title: Frecvența și datele statistice în tabele
+  serves:
+  - V.CS.5.2
+  covers:
+  - D5.1
+- id: mat.d5-2
+  domain: D5
+  title: Diagrame cu bare, grafice liniare și media unui set de date
+  serves:
+  - V.CS.6.2
+  covers:
+  - D5.2
+  prerequisites:
+  - mat.d5-1
+- id: mat.d6-1
+  domain: D6
+  title: Punct, dreaptă, plan, semiplan, semidreaptă, segment
+  serves:
+  - V.CS.1.3
+  covers:
+  - D6.1
+- id: mat.d6-2
+  domain: D6
+  title: 'Poziții relative: coliniaritate, drepte secante și paralele'
+  serves:
+  - V.CS.1.3
+  - V.CS.5.3
+  covers:
+  - D6.2
+  prerequisites:
+  - mat.d6-1
+- id: mat.d6-3
+  domain: D6
+  title: Distanța dintre puncte, segmente congruente, mijlocul unui segment
+  serves:
+  - V.CS.2.3
+  covers:
+  - D6.3
+  prerequisites:
+  - mat.d6-2
+- id: mat.d6-4
+  domain: D6
+  title: 'Unghiul: elemente, măsurare cu raportorul, clasificare'
+  serves:
+  - V.CS.2.3
+  covers:
+  - D6.4
+  prerequisites:
+  - mat.d6-3
+- id: mat.d6-5
+  domain: D6
+  title: Figuri congruente și axe de simetrie
+  serves:
+  - V.CS.5.3
+  covers:
+  - D6.5
+  prerequisites:
+  - mat.d6-4
+- id: mat.d7-1
+  domain: D7
+  title: Unități de lungime, arie și volum; transformări
+  serves:
+  - V.CS.4.3
+  covers:
+  - D7.1
+- id: mat.d7-2
+  domain: D7
+  title: Perimetrul și aria pătratului și a dreptunghiului
+  serves:
+  - V.CS.3.3
+  covers:
+  - D7.2
+  prerequisites:
+  - mat.d7-1
+- id: mat.d7-3
+  domain: D7
+  title: Volumul cubului și al paralelipipedului dreptunghic
+  serves:
+  - V.CS.3.3
+  - V.CS.6.3
+  covers:
+  - D7.3
+  prerequisites:
+  - mat.d7-2

@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-istoria-teatrului-romanesc-si-universal-316-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-xii-istoria-teatrului-romanesc-si-universal-316-001
+title: 'Structura programei: Istoria teatrului românesc și universal, clasa a XII-a'
+concepts:
+- tea.istoria-teatrului-romanesc-si-universal-316-xii-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Pregătești anul final de studiu la Istoria teatrului românesc și universal (clasa a XII-a) și verifici cum se leagă XII.CS.1.1 («Explorarea limbajului teatral, analizând mijloacele dramaturgice și artistice ale spectacolului») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: 'CG.1: Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare'
+  - id: b
+    text: 'CG.3: Participarea la activități ce presupun responsabilitate în luarea deciziilor, contribuind la dezvoltarea personală'
+    feedback: 'CG.3 este o altă competență generală a programei de Istoria teatrului românesc și universal; XII.CS.1.1 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.2: Interpretarea critică a unor informații utilizând achiziții specifice domeniului teatral'
+    feedback: 'CG.2 este o altă competență generală a programei de Istoria teatrului românesc și universal; XII.CS.1.1 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'La Istoria teatrului românesc și universal, în clasa a XII-a, XII.CS.1.1 este legată de CG.1, adică «Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: 'În programa de Istoria teatrului românesc și universal pentru clasa a XII-a, competența specifică XII.CS.1.2 are textul «Dezvoltarea abilităților tehnice și a cunoștințelor artistice prin activități practice». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: 'CG.1: Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare'
+  - id: b
+    text: 'CG.2: Interpretarea critică a unor informații utilizând achiziții specifice domeniului teatral'
+    feedback: 'Acesta este textul lui CG.2; în programa de Istoria teatrului românesc și universal, XII.CS.1.2 nu se leagă de CG.2, ci de CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.3: Participarea la activități ce presupun responsabilitate în luarea deciziilor, contribuind la dezvoltarea personală'
+    feedback: 'Acesta este textul lui CG.3; în programa de Istoria teatrului românesc și universal, XII.CS.1.2 nu se leagă de CG.3, ci de CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programa de Istoria teatrului românesc și universal pentru clasa a XII-a, XII.CS.1.2 se leagă de CG.1, «Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.3
+  prompt: '**Istoria teatrului românesc și universal**, clasa a XII-a, este organizată în 3 competențe generale, 9 competențe specifice și 4 domenii de conținut (D1–D4). O competență specifică precum XII.CS.1.3 («Aprecierea diversității artistice globale, încurajând deschiderea către noi forme de expresie artistică») nu stă singură, ci se leagă de CG.1. Folosește această structură când alegi tema și competențele de exersat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 3
+  prompt: 'La planificarea unei teme de Istoria teatrului românesc și universal pentru clasa a XII-a, trebuie precizată competența generală vizată de XII.CS.1.3: «Aprecierea diversității artistice globale, încurajând deschiderea către noi forme de expresie artistică». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: 'CG.2: Interpretarea critică a unor informații utilizând achiziții specifice domeniului teatral'
+    feedback: 'Textul indică CG.2, dar în programa clasei a XII-a competența XII.CS.1.3 aparține lui CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.1: Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare'
+  - id: c
+    text: 'CG.3: Participarea la activități ce presupun responsabilitate în luarea deciziilor, contribuind la dezvoltarea personală'
+    feedback: 'Textul indică CG.3, dar în programa clasei a XII-a competența XII.CS.1.3 aparține lui CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Pentru Istoria teatrului românesc și universal, clasa a XII-a, XII.CS.1.3 contribuie la CG.1: «Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare».'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.1.3

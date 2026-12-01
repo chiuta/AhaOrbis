@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-vii-parghia-echilibru-001
+title: Echilibrul pârghiei
+lang: ro
+programme: ro-fiz-gimnaziu-vii
+grade: VII
+concepts:
+- fiz.d5-1
+serves:
+- VII.CS.2.1
+- VII.CS.3.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: parghie-brat
+  description: Elevul ignoră lungimea brațelor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.2.1
+  difficulty: 1
+  prompt: O pârghie este în echilibru. Dacă mărești brațul unei forțe (cealaltă forță și celălalt braț rămân neschimbate), ce trebuie să se întâmple cu forța al cărei braț a crescut, pentru a menține echilibrul?
+  options:
+  - id: a
+    text: trebuie să fie mai mare
+    feedback: Brațul mai lung permite o forță mai mică.
+  - id: b
+    text: nu se schimbă
+    feedback: Dacă brațul crește, aceeași forță dă un moment mai mare; echilibrul se păstrează cu o forță mai mică.
+    misconception: parghie-brat
+  - id: c
+    text: trebuie să fie mai mică
+  answer:
+    correct:
+    - c
+  on_correct: F₁·b₁ = F₂·b₂.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.3.3
+  difficulty: 2
+  prompt: 'O pârghie este în echilibru: **F₁ = 20 N** la brațul **0,3 m**, iar al doilea braț are **0,6 m**. Care este F₂, în N?'
+  answer:
+    value: 10
+  verify:
+    sympy: 20*0.3/0.6
+  hints:
+  - Folosește $F_1 b_1 = F_2 b_2$.
+  on_correct: F₂ = 20·0,3/0,6 = 10 N.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.3.3
+  prompt: '**Condiția de echilibru** a pârghiei: $F_1 b_1 = F_2 b_2$. **Brațul forței** este distanța de la punctul de sprijin la direcția forței.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.2.1
+  difficulty: 2
+  prompt: De ce se apucă o cheie fixă de capătul mânerului, departe de șurub?
+  options:
+  - id: a
+    text: crește greutatea cheii cu care se lucrează
+    feedback: Greutatea nu se schimbă.
+  - id: b
+    text: se micșorează masa șurubului care trebuie strâns
+    feedback: Masa nu se modifică.
+  - id: c
+    text: brațul mai lung reduce forța necesară
+  answer:
+    correct:
+    - c
+  on_correct: Moment mai mare cu forță mai mică.
+  review_card: true

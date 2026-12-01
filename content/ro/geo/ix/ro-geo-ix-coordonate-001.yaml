@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-geo-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-geo-ix-coordonate-001
+title: 'Latitudine și distanță: cât de departe sunt două orașe?'
+concepts:
+- geo.d1-3
+misconceptions:
+- id: ecuator-poli
+  description: Elevul confundă latitudinea Ecuatorului (0°) cu cea a polilor (90°).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Ce latitudine are **Ecuatorul**?
+  options:
+  - id: a
+    text: 90°
+    feedback: 90° este latitudinea polilor.
+    misconception: ecuator-poli
+  - id: b
+    text: 180°
+    feedback: Latitudinea nu depășește 90° nord sau sud.
+  - id: c
+    text: 0°
+  answer:
+    correct:
+    - c
+  on_correct: Ecuatorul este paralela de 0°.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.5.1
+  difficulty: 2
+  prompt: Un grad de latitudine măsoară aproximativ **111 km** pe un meridian. Două puncte au aceeași longitudine și latitudinile **45° N** și **47° N**. Care este distanța aproximativă, în km?
+  answer:
+    value: 222
+  verify:
+    sympy: (47-45)*111
+  hints:
+  - Câte grade de latitudine despart punctele?
+  on_correct: $2\cdot 111 = 222$ km (aproximativ).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: '**Latitudinea** se măsoară de la Ecuator (0°) spre poli (90° N sau S), **longitudinea** de la meridianul Greenwich (0°) spre est sau vest, până la 180°. Un grad de latitudine are aproximativ 111 km; lungimea unui grad de longitudine scade spre poli.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.5.1
+  difficulty: 2
+  prompt: Două puncte pe același meridian au latitudinile **44° N** și **48° N**. Care este distanța aproximativă, în km?
+  answer:
+    value: 444
+  verify:
+    sympy: (48-44)*111
+  hints:
+  - Înmulțește diferența de latitudine cu 111.
+  on_correct: $4\cdot 111 = 444$ km.
+  review_card: true
+serves:
+- IX.CS.1.2
+- IX.CS.5.1

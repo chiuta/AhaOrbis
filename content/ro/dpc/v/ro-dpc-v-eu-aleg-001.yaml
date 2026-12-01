@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-other-v
+grade: V
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- dpc.z15epvv-d1-1
+id: ro-dpc-v-eu-aleg-001
+title: 'Opționalul Educație pentru viață: valorile mele'
+misconceptions:
+- id: tema-clasei
+  description: Elevul confundă temele celor trei ani ai opționalului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Cum se numește tema clasei a V-a la opționalul Educație pentru viață?
+  options:
+  - id: a
+    text: Eu Acționez!
+    feedback: „Eu Acționez!” este tema clasei a VI-a.
+    misconception: tema-clasei
+  - id: b
+    text: Eu Aleg!
+  - id: c
+    text: Eu Inspir!
+    feedback: „Eu Inspir!” este tema clasei a VII-a.
+  answer:
+    correct:
+    - b
+  on_correct: Clasa a V-a este „Eu Aleg!”, cu autocunoaștere și identificarea valorilor.
+  serves:
+  - V.CS.1.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Eu Aleg!, Eu Acționez! sau Eu Inspir!? Așază fiecare accent din nota de prezentare a programei.
+  items:
+  - id: i1
+    text: autocunoașterea
+  - id: i2
+    text: asumarea responsabilității personale
+  - id: i3
+    text: leadershipul colaborativ
+  - id: i4
+    text: ierarhizarea valorilor
+  categories:
+  - id: c1
+    text: Eu Aleg! (clasa a V-a)
+  - id: c2
+    text: Eu Acționez! (clasa a VI-a)
+  - id: c3
+    text: Eu Inspir! (clasa a VII-a)
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c1
+  on_correct: Nota de prezentare leagă fiecare accent de un an de studiu.
+  serves:
+  - V.CS.1.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La clasa a V-a (**Eu Aleg!**) accentul cade pe **autocunoaștere, identificarea și ierarhizarea valorilor** și pe fundamentarea deciziilor pe principii personale. Clasa a VI-a este **Eu Acționez!** (de la intenții la fapte), iar clasa a VII-a **Eu Inspir!** (influență pozitivă, leadership colaborativ).
+  serves:
+  - V.CS.1.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Care dintre aceste teme face parte din programa clasei a V-a?
+  options:
+  - id: a
+    text: 'Identificarea valorilor personale: ce apreciez, ce mă motivează, ce resping'
+  - id: b
+    text: Stabilirea de obiective și pași pentru atingerea lor
+    feedback: Aceasta este o temă din programa clasei a VI-a, nu a clasei a V-a.
+    misconception: tema-clasei
+  - id: c
+    text: Definirea leadershipului și identificarea propriilor puncte forte ca lider
+    feedback: Aceasta este o temă din programa clasei a VII-a, nu a clasei a V-a.
+    misconception: tema-clasei
+  answer:
+    correct:
+    - a
+  on_correct: Identificarea valorilor personale este o temă a clasei a V-a, în domeniul Autocunoaștere și valori personale.
+  serves:
+  - V.CS.1.1
+serves:
+- V.CS.1.1

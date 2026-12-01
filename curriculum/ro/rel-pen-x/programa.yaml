@@ -1,0 +1,283 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-pen-x
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul penticostal, clasele IX–XII, trunchi comun (TC) – clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Penticostal, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 15
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 12 CS of class X were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 15); weekly hours (TC 1 h) from the presentation note. The 20 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Recunoașterea componentelor identității religioase în diferite contexte de viață
+- id: X.CS.1.2
+  cg: CG.1
+  text: Evidențierea elementelor care definesc comunitatea religioasă, în diferite contexte de viață
+- id: X.CS.1.3
+  cg: CG.1
+  text: Ilustrarea semnificațiilor care definesc învățătura de credință în diferite contexte de comunicare
+- id: X.CS.2.1
+  cg: CG.2
+  text: Analizarea elementelor definitorii ale religiilor și a rolurilor acestora în plan istoric, social și cultural
+- id: X.CS.2.2
+  cg: CG.2
+  text: Descrierea practicilor și a ritualurilor care aparțin diferitelor religii
+- id: X.CS.2.3
+  cg: CG.2
+  text: Aplicarea resurselor digitale pentru explorarea și prezentarea expresiilor religioase ale lumii
+- id: X.CS.3.1
+  cg: CG.3
+  text: Actualizarea învățăturii de credință prin raportarea la deciziile din viața personală și a comunității
+- id: X.CS.3.2
+  cg: CG.3
+  text: Evaluarea atitudinilor creștine în contexte diferite de viață
+- id: X.CS.3.3
+  cg: CG.3
+  text: Analizarea și fundamentarea deciziilor etice în contexte digitale
+- id: X.CS.4.1
+  cg: CG.4
+  text: Evidențierea particularităților unei comunități construite pe valorile religioase creștine
+- id: X.CS.4.2
+  cg: CG.4
+  text: Adoptarea unei atitudini pozitive față de semeni și mediul înconjurător în spiritul valorilor creștine
+- id: X.CS.4.3
+  cg: CG.4
+  text: "Aplicarea expresiilor religioase (cântare, sărbători) pentru consolidarea comuniunii"
+domenii:
+- id: D1
+  area: Religie
+  title: 1. Hristos – Calea, Adevărul și Viața
+  items:
+  - 'Lucrarea mântuitoare a Domnului Isus Hristos (păcatul și consecințele lui; mântuirea prin credința în jertfa lui Hristos; efectele mântuirii: iertarea păcatelor, îndreptățirea, substituirea, reconcilierea)'
+  - Minunile Domnului Isus (definire și clasificare; semnificația teologică; actualitatea minunilor prin lucrarea Duhului Sfânt)
+  - Relațiile interpersonale ale Mântuitorului (atitudinea față de familie, prieteni și adversari; relația cu vameșii și păcătoșii; modelul oferit credincioșilor în relațiile umane; cercul ucenicilor și al apropiaților)
+  - Relația personală cu Isus (prietenia cu Hristos – temelia vieții spirituale; nașterea din nou; practicarea disciplinelor spirituale; trăirea valorilor creștine prin ascultare și slujire; binecuvântările relației autentice cu Domnul)
+- id: D2
+  area: Religie
+  title: '2. Religiile lumii: valori și aspecte specifice'
+  items:
+  - Iudaismul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  - Creștinismul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  - Islamul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+- id: D3
+  area: Religie
+  title: 3. Creștinismul și provocările lumii contemporane
+  items:
+  - Nevoia de modele și mentorare (Modelul lui Hristos ca reper suprem; exemple biblice și istorice de credință; trăsături ale unui model creștin autentic în contextul contemporan)
+  - Anturajul (Influența anturajului; riscuri în mediul online și offline; prietenii autentice versus anturaje nocive).
+  - Integritatea (Definire și manifestare; puritatea morală și spirituală; valori fundamentale ale integrității).
+  - Aspectul fizic (Raportul dintre închinare și vestimentație; principii biblice ale decenței și modestiei; trupul ca Templu al Duhului Sfânt)
+  - Complexe și identitate (Complexele de inferioritate/superioritate; imaginea de sine; identitatea în Hristos)
+  - Relații interpersonale (Iubirea aproapelui; iertarea și rezolvarea conflictelor; eliminarea rivalităților și a bullying-ului)
+  - Limbajul și responsabilitatea comunicării (puterea cuvintelor și impactul lor; cultivarea unui limbaj curat și binevoitor; evitarea vorbirii negative, a bârfei și a influențelor nocive din mass-media)
+- id: D4
+  area: Religie
+  title: 4. Comunitatea religioasă – identitate, coresponsabilitate și bucuria mărturisirii
+  items:
+  - Istoria Bisericii Penticostale din România (Începuturi; dezvoltare și manifestarea darurilor Duhului Sfânt; persecuțiile comuniste)
+  - Organizarea Bisericii Penticostale, slujbele din biserică (Structura organizațională; conducerea bisericii; slujbele biblice; departamente de lucru)
+  - Actele de cult (Definirea actelor de cult; principalele acte de cult)
+  - Creștinul și societatea (Rolul creștinului; rugăciune pentru localitate și națiune; implicare civică; refuzul participării la manifestări lumești)
+  - Cântarea de laudă (Lauda ca imperativ biblic; scopul cântării; repertoriu pentru toate generațiile; compoziții românești)
+  - Sărbători creștine – celebrarea evenimentelor din viața și lucrarea Domnului Isus Hristos (nașterea, botezul, moartea, învierea, înălțarea la cer); sărbătoarea Cincizecimii
+concepte:
+- id: rel.x-d1-1
+  domain: D1
+  title: 'Lucrarea mântuitoare a Domnului Isus Hristos (păcatul și consecințele lui; mântuirea prin credința în jertfa lui Hristos; efectele mântuirii: iertarea păcatelor, îndreptățirea, substituirea, reconcilierea)'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: rel.x-d1-2
+  domain: D1
+  title: Minunile Domnului Isus (definire și clasificare; semnificația teologică; actualitatea minunilor prin lucrarea Duhului Sfânt)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.x-d1-1
+- id: rel.x-d1-3
+  domain: D1
+  title: Relațiile interpersonale ale Mântuitorului (atitudinea față de familie, prieteni și adversari; relația cu vameșii și păcătoșii; modelul oferit credincioșilor în relațiile umane; cercul ucenicilor și al apropiaților)
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.x-d1-2
+- id: rel.x-d1-4
+  domain: D1
+  title: Relația personală cu Isus (prietenia cu Hristos – temelia vieții spirituale; nașterea din nou; practicarea disciplinelor spirituale; trăirea valorilor creștine prin ascultare și slujire; binecuvântările relației autentice cu Domnul)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.x-d1-3
+- id: rel.x-d2-1
+  domain: D2
+  title: Iudaismul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.1
+- id: rel.x-d2-2
+  domain: D2
+  title: Creștinismul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.x-d2-1
+- id: rel.x-d2-3
+  domain: D2
+  title: Islamul (relația om–divinitate; concepția despre lume și viață; dimensiunea comunitară; aspecte culturale și religioase)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.x-d2-2
+- id: rel.x-d3-1
+  domain: D3
+  title: Nevoia de modele și mentorare (Modelul lui Hristos ca reper suprem; exemple biblice și istorice de credință; trăsături ale unui model creștin autentic în contextul contemporan)
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.1
+- id: rel.x-d3-2
+  domain: D3
+  title: Anturajul (Influența anturajului; riscuri în mediul online și offline; prietenii autentice versus anturaje nocive).
+  serves:
+  - X.CS.3.3
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.x-d3-1
+- id: rel.x-d3-3
+  domain: D3
+  title: Integritatea (Definire și manifestare; puritatea morală și spirituală; valori fundamentale ale integrității).
+  serves:
+  - X.CS.4.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.x-d3-2
+- id: rel.x-d3-4
+  domain: D3
+  title: Aspectul fizic (Raportul dintre închinare și vestimentație; principii biblice ale decenței și modestiei; trupul ca Templu al Duhului Sfânt)
+  serves:
+  - X.CS.4.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.x-d3-3
+- id: rel.x-d3-5
+  domain: D3
+  title: Complexe și identitate (Complexele de inferioritate/superioritate; imaginea de sine; identitatea în Hristos)
+  serves:
+  - X.CS.4.3
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.x-d3-4
+- id: rel.x-d3-6
+  domain: D3
+  title: Relații interpersonale (Iubirea aproapelui; iertarea și rezolvarea conflictelor; eliminarea rivalităților și a bullying-ului)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.x-d3-5
+- id: rel.x-d3-7
+  domain: D3
+  title: Limbajul și responsabilitatea comunicării (puterea cuvintelor și impactul lor; cultivarea unui limbaj curat și binevoitor; evitarea vorbirii negative, a bârfei și a influențelor nocive din mass-media)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.x-d3-6
+- id: rel.x-d4-1
+  domain: D4
+  title: Istoria Bisericii Penticostale din România (Începuturi; dezvoltare și manifestarea darurilor Duhului Sfânt; persecuțiile comuniste)
+  serves:
+  - X.CS.1.3
+  covers:
+  - D4.1
+- id: rel.x-d4-2
+  domain: D4
+  title: Organizarea Bisericii Penticostale, slujbele din biserică (Structura organizațională; conducerea bisericii; slujbele biblice; departamente de lucru)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.x-d4-1
+- id: rel.x-d4-3
+  domain: D4
+  title: Actele de cult (Definirea actelor de cult; principalele acte de cult)
+  serves:
+  - X.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.x-d4-2
+- id: rel.x-d4-4
+  domain: D4
+  title: Creștinul și societatea (Rolul creștinului; rugăciune pentru localitate și națiune; implicare civică; refuzul participării la manifestări lumești)
+  serves:
+  - X.CS.2.3
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.x-d4-3
+- id: rel.x-d4-5
+  domain: D4
+  title: Cântarea de laudă (Lauda ca imperativ biblic; scopul cântării; repertoriu pentru toate generațiile; compoziții românești)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.x-d4-4
+- id: rel.x-d4-6
+  domain: D4
+  title: Sărbători creștine – celebrarea evenimentelor din viața și lucrarea Domnului Isus Hristos (nașterea, botezul, moartea, învierea, înălțarea la cer); sărbătoarea Cincizecimii
+  serves:
+  - X.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.x-d4-5

@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-comunicare-150-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-obiective-150-001
+title: Obiective formulate verificabil (activități de limbaj)
+concepts:
+- ped.p150-d2-1
+- ped.p150-d2-2
+misconceptions:
+- id: obiectiv-vag
+  description: Cadrul didactic formulează obiective vagi („să înțeleagă”), care nu pot fi verificate.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Care obiectiv poate fi verificat la finalul unei activități cu copii de 5 ani?
+  options:
+  - id: a
+    text: Copilul va înțelege lumea animalelor.
+    feedback: Nu se poate observa direct.
+    misconception: obiectiv-vag
+  - id: b
+    text: Copilul va denumi cinci animale din imagini.
+  - id: c
+    text: Copilul va iubi animalele.
+    feedback: Este o atitudine, greu de verificat într-o activitate.
+    misconception: obiectiv-vag
+  answer:
+    correct:
+    - b
+  on_correct: Un obiectiv verificabil descrie un comportament observabil.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Sortează formulările.
+  items:
+  - id: i1
+    text: va povesti în 3 propoziții ce a văzut
+  - id: i2
+    text: va completa propoziția dată
+  - id: i3
+    text: va cunoaște bine limba
+  - id: i4
+    text: va aprecia povestea
+  categories:
+  - id: c1
+    text: verificabil
+  - id: c2
+    text: vag
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Verbele observabile (a denumi, a povesti, a completa) fac obiectivul verificabil.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.2
+  prompt: Un **obiectiv operațional** spune ce va putea face copilul, în ce condiții și cât de bine. Folosește verbe observabile și leagă activitatea de evaluare.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Cum precizezi condiția într-un obiectiv?
+  options:
+  - id: a
+    text: …după o poveste ascultată, folosind imagini-suport
+  - id: b
+    text: …cât mai bine posibil, fără alte precizări
+    feedback: Nu precizează o condiție.
+    misconception: obiectiv-vag
+  - id: c
+    text: …oricând dorește copilul, fără alte condiții
+    feedback: Nu fixează condiția activității.
+    misconception: obiectiv-vag
+  answer:
+    correct:
+    - a
+  on_correct: Condiția indică contextul în care se verifică obiectivul.
+  review_card: true
+serves:
+- X.CS.2.2

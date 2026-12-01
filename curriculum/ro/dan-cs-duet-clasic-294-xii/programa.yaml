@@ -1,0 +1,118 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-duet-clasic-294-xii
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Duet clasic, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Duet clasic, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 294 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 294
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 9 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 294) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared with the page layout. Weekly hours (1) read from the budget-of-time table of the annex. Reviewer needed: a specialty teacher of this discipline. Re-audited on 2026-12-01 against the page layout of the source: domains are the printed content-table rows and items their first-level bullets (3 domains, 9 items; page headers, specialisation-column text and the repertoire tables are not content); concept-to-CS links are assigned by theme (project layer), no longer a rotation."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Utilizează elemente tehnice fundamentale ale duetului clasic, dezvoltându-și controlul echilibrului și principiile parteneriatului
+- id: CG.2
+  text: Dezvoltă tehnicile specifice duetului clasic, respectând principiile posturale și demonstrând coordonare, forță, expresivitate și atitudine scenică
+- id: CG.3
+  text: Interpretează fragmente de pas de deux sau duet clasic demonstrând expresivitate, control tehnic și încredere reciprocă
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Execută promenades complexe
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Execută piruete cu o singură mână
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Execută piruete și promenade cu sprijin divers
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Execută ridicări ușoare și stabile la nivelul pieptului și al umerilor
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Realizează ridicări la nivelul pieptului și al umerilor
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Realizează ridicări și sărituri deasupra capului
+- id: XII.CS.3.1
+  cg: CG.3
+  text: "Aplică elementele de tehnică aeriană în fragmente coregrafice"
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Manifestă expresivitate și încredere în parteneriatul scenic
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Demonstrează maturitate scenică în interpretarea duetului clasic
+domenii:
+- id: D1
+  area: Arte
+  title: Controlul echilibrului în turații, promenade și ridicări
+  items:
+  - execută promenade și piruete cu o singură mână, cu accent pe postura corectă și susținerea axului
+  - adaptează controlul posturii în combinații tehnice care includ piruete și ridicări
+  - aprofundarea varietății suportului în piruete, căderi și ridicări
+- id: D2
+  area: Arte
+  title: Tehnica ridicărilor și a susținerilor în poziția aeriană
+  items:
+  - execută ridicări ușoare la nivelul pieptului și al umerilor, cu sprijin pe o mână sau două, menținând siguranța execuției și poziția corectă a trunchiului
+  - 'valorifică aplicarea tehnicilor de ridicare complexă: din arabesque I în poziția pește; din attitude în poziția rândunică; din pas de legătură (pas chassé, pas glissade) în poziție înaltă'
+  - execută ridicări deasupra capului, inclusiv variante cu sprijin pe o singură mână, cu control total al forței, al alinierii corporale și al coborârii
+- id: D3
+  area: Arte
+  title: Expresivitate scenică și interpretare artistică în duet
+  items:
+  - integrarea elementelor tehnice aeriene (ridicări cu o mână, aruncări și tranziții între piruete și ridicări) în fragmente coregrafice inspirate din repertoriul clasic
+  - valorifică manifestarea expresivității, încrederii și comunicării nonverbale între parteneri în timpul exercițiilor, și studiul pas de deux-urilor clasice („Lacul lebedelor”, „Spărgătorul de nuci”, „Raimonda”, „Baiadera” etc.)
+  - demonstrează maturitate scenică prin interpretarea unui duet clasic/pas de deux într-o reprezentație sau repetiție publică
+concepte:
+- id: dan.duet-clasic-294-xii-d1-1
+  domain: D1
+  title: Controlul echilibrului în turații, promenade și ridicări
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  - XII.CS.1.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+- id: dan.duet-clasic-294-xii-d2-1
+  domain: D2
+  title: Tehnica ridicărilor și a susținerilor în poziția aeriană
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+- id: dan.duet-clasic-294-xii-d3-1
+  domain: D3
+  title: Expresivitate scenică și interpretare artistică în duet
+  serves:
+  - XII.CS.3.1
+  - XII.CS.3.2
+  - XII.CS.3.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3

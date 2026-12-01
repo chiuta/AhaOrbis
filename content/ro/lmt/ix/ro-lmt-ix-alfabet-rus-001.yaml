@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ru-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-alfabet-rus-001
+title: 'Alfabetul rus: câte litere notează consoane?'
+concepts:
+- lmt.ru-d3-1
+misconceptions:
+- id: litere-sunete
+  description: Elevul crede că fiecare literă din alfabetul rus notează un sunet, deși ъ și ь sunt semne fără sunet propriu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: Câte litere are alfabetul rus modern?
+  options:
+  - id: a
+    text: '26'
+    feedback: 26 este numărul literelor din alfabetul latin de bază.
+  - id: b
+    text: '33'
+  - id: c
+    text: '30'
+    feedback: 30 este numărul literelor din alfabetul chirilic sârb.
+  answer:
+    correct:
+    - b
+  on_correct: Alfabetul rus are 33 de litere.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: 'Alfabetul rus are 33 de litere: 10 pentru vocale, 2 semne (ъ și ь) și restul pentru consoane. Câte litere notează consoane?'
+  answer:
+    value: 21
+  verify:
+    sympy: 33-10-2
+  hints:
+  - Scade din 33 vocalele și cele 2 semne.
+  on_correct: $33-10-2=21$ litere de consoane.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.4
+  prompt: 'Cele 10 litere de vocale sunt а, е, ё, и, о, у, ы, э, ю, я. Literele **ъ** (semnul tare) și **ь** (semnul moale) nu notează sunete proprii: ele arată cum se pronunță litera dinaintea lor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: Ce sunt literele ъ și ь în alfabetul rus?
+  options:
+  - id: a
+    text: Vocale
+    feedback: 'Nu sunt vocale: nu notează un sunet propriu.'
+    misconception: litere-sunete
+  - id: b
+    text: Semne fără sunet propriu
+  - id: c
+    text: Consoane
+    feedback: 'Nu sunt consoane: nu notează un sunet propriu.'
+    misconception: litere-sunete
+  answer:
+    correct:
+    - b
+  on_correct: Sunt semne (tare și moale) care modifică pronunția consoanei dinaintea lor.
+  review_card: true
+serves:
+- IX.CS.2.4

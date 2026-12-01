@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-l2-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-x-dialog-001
+title: Începe, menține și încheie o conversație (engleză)
+concepts:
+- lmo.l2x-d3-1
+misconceptions:
+- id: fara-incheiere
+  description: Elevul nu deosebește formulele de început, de menținere și de încheiere a conversației (le folosește în locul nepotrivit).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Ai întâlnit un coleg nou. Cum începi conversația?
+  options:
+  - id: a
+    text: Hi! I'm Ana. What's your name?
+  - id: b
+    text: Goodbye, see you!
+    feedback: Aceasta încheie conversația, nu o începe.
+    misconception: fara-incheiere
+  - id: c
+    text: Thank you, I'm fine.
+    feedback: Este un răspuns, nu o formulă de început.
+    misconception: fara-incheiere
+  answer:
+    correct:
+    - a
+  on_correct: O conversație începe cu un salut și o prezentare.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Pune replicile în ordinea logică a unui dialog.
+  items:
+  - id: e1
+    text: Hi! How are you?
+  - id: e2
+    text: Fine, thanks. And you?
+  - id: e3
+    text: I'm good. What are you doing this weekend?
+  - id: e4
+    text: I'm going to the cinema. See you on Monday!
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Salut → răspuns → menținerea conversației → încheiere.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.2
+  prompt: 'O conversație are trei părți: **început** (*Hi! How are you?*), **menținere** (întrebări și reacții: *Really? And you?*) și **încheiere** (*See you on Monday!*). Adaptezi formulele la interlocutor și la situație.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Cum încheii politicos o conversație?
+  options:
+  - id: a
+    text: What's your name, please?
+    feedback: Este o întrebare de început de conversație.
+    misconception: fara-incheiere
+  - id: b
+    text: It was nice talking to you. Bye!
+  - id: c
+    text: Hi there! How are you today?
+    feedback: Este un salut de început.
+    misconception: fara-incheiere
+  answer:
+    correct:
+    - b
+  on_correct: O formulă de încheiere închide discuția politicos.
+  review_card: true
+serves:
+- X.CS.2.2

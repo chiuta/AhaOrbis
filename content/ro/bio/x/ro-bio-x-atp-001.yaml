@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-bio-cs-sn-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-bio-x-atp-001
+title: ATP – moneda energetică a celulei
+concepts:
+- bio.x-cs-sn-d1-1
+misconceptions:
+- id: atp-depozit
+  description: Elevul crede că ATP este un depozit de energie pe termen lung.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Care este rolul principal al ATP în celulă?
+  options:
+  - id: a
+    text: Stochează energie pe termen lung, ca grăsimile
+    feedback: Rezervele de lungă durată sunt de exemplu lipidele sau glicogenul; ATP se reface continuu.
+    misconception: atp-depozit
+  - id: b
+    text: Poartă informația genetică
+    feedback: Informația genetică este purtată de acizii nucleici (ADN).
+  - id: c
+    text: Furnizează energie chimică ușor utilizabilă pentru procese celulare
+  answer:
+    correct:
+    - c
+  on_correct: ATP transferă rapid energia către reacțiile care au nevoie de ea.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Potrivește structura cu rolul.
+  left:
+  - id: l1
+    text: ATP
+  - id: l2
+    text: Glucoza
+  - id: l3
+    text: Mitocondria
+  - id: l4
+    text: Cloroplastul
+  right:
+  - id: r1
+    text: furnizează energie chimică imediat utilizabilă
+  - id: r2
+    text: substanță organică oxidată pentru a obține energie
+  - id: r3
+    text: organit în care se desfășoară o mare parte din respirația aerobă
+  - id: r4
+    text: organit în care are loc fotosinteza
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare structură are un rol în fluxul de energie al celulei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: '**ATP** transferă energia chimică obținută din respirația celulară sau din fotosinteză către procesele care consumă energie. Se consumă și se reface continuu.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: 'Față de respirația aerobă, respirația anaerobă produce, pentru aceeași cantitate de glucoză, în general:'
+  options:
+  - id: a
+    text: Mai mult ATP
+    feedback: Respirația aerobă extrage mult mai multă energie din glucoză.
+  - id: b
+    text: La fel de mult ATP
+    feedback: Randamentul energetic diferă mult între cele două tipuri.
+  - id: c
+    text: Mai puțin ATP
+  answer:
+    correct:
+    - c
+  on_correct: Oxidarea completă (aerobă) a glucozei produce mult mai mult ATP decât procesele anaerobe.
+  review_card: true
+serves:
+- X.CS.2.1
+- X.CS.2.2

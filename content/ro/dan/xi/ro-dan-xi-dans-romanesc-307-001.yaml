@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-romanesc-307-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-dans-romanesc-307-001
+title: 'Dans românesc, clasa a XI-a: tehnică, memorare și discurs coregrafic'
+concepts:
+- dan.dans-romanesc-307-xi-d1-1
+- dan.dans-romanesc-307-xi-d2-1
+- dan.dans-romanesc-307-xi-d3-1
+misconceptions:
+- id: domeniu-confundat
+  description: Elevul confundă conținuturile unui domeniu al programei (plasament, tehnică, coordonare expresivă) cu cele ale altui domeniu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce înseamnă „aprofundarea controlului corporal” în tehnica dansului românesc?
+  options:
+  - id: a
+    text: precizie, intensitate și claritate a efortului, cu tensiune și relaxare dozate
+  - id: b
+    text: mișcări cât mai mari, indiferent de ritm
+    feedback: Controlul înseamnă calitatea efortului, nu amplitudinea.
+    misconception: domeniu-confundat
+  - id: c
+    text: viteză maximă la fiecare pas
+    feedback: Viteza nu garantează precizia sau claritatea.
+    misconception: domeniu-confundat
+  answer:
+    correct:
+    - a
+  on_correct: Calitatea efortului (precizie, intensitate, claritate) definește controlul.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Ordonează pașii memorării unei secvențe coregrafice tradiționale.
+  items:
+  - id: e1
+    text: Observ secvența demonstrată de profesor.
+  - id: e2
+    text: Descompun secvența în pași, bătăi și fluturări.
+  - id: e3
+    text: Repet fiecare element lent, apoi îl leg de următorul.
+  - id: e4
+    text: Execut structura întreagă pe muzică, cu strigături.
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Memorarea progresează de la observare și descompunere la execuția pe muzică.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.3
+  prompt: 'Tehnica din clasa a XI-a pune accent pe **deplasări variate** (pași, bătăi, fluturări), pe **combinarea elementelor tehnice în structuri coregrafice** și pe **gestul tradițional** cu caracter regional. Pentru a păstra autenticitatea, analizezi structura dansului (ce urmează după ce) și îți cunoști limitele fizice: dozezi efortul și te încălzești înainte de suită.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 3
+  prompt: Cum îți gestionezi limitele fizice într-o suită de dansuri regionale?
+  options:
+  - id: a
+    text: încep direct cu cea mai rapidă secvență
+    feedback: Fără încălzire crește riscul de accidentare.
+    misconception: domeniu-confundat
+  - id: b
+    text: sar peste pauze ca să țin pasul cu ceilalți
+    feedback: Pauzele fac parte din dozarea efortului.
+    misconception: domeniu-confundat
+  - id: c
+    text: mă încălzesc, dozez efortul și respect pauzele dintre secvențe
+  answer:
+    correct:
+    - c
+  on_correct: Cunoașterea limitelor permite un efort susținut și sigur.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

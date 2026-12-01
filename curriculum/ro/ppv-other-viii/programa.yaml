@@ -1,0 +1,129 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (optional discipline Pregătiți pentru viață, clasa a VIII-a, OMEN 5863/2017 annex 3, third-party copy). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ppv-other-viii
+  country: RO
+  lang: ro
+  discipline: ppv
+  variant: other
+  title: Pregătiți pentru viață. Educație pentru viață și comunitate (opțional), clasa a VIII-a
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 1
+  source:
+    publisher: Ministerul Educației Naționale (copie publicată pe lifelearning.ro, site al promotorilor opționalului)
+    document: Programa școlară pentru disciplina opțională Pregătiți pentru viață. Educație pentru viață și comunitate, clasele a V-a – a VIII-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5863/28.12.2017
+    url: https://lifelearning.ro/wp-content/uploads/2020/02/PREGATITI_Programa_0-VIII_cu_aprecieri_FINALE.pdf
+    order: Ordinul ministrului educației naționale nr. 5863/28.12.2017, anexa nr. 3
+    edition_label: omen-5863-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy published on a third-party site (lifelearning.ro; the PDF also carries three endorsement paragraphs by university professors before the programme). The title page of the annex says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5863/28.12.2017', hence status official; the copy was NOT compared with the Monitorul Oficial or the ministry file, and not checked against portal document 197292. Read for class VIII only: the three general competences, the specific competences of this class (own wording, spelling normalised to comma-below diacritics; the exact count is as printed) and the bullets of the content table (main sentences; sub-points after 'Forme de manifestare' and parentheses abridged; titles cut at about 170 characters; the domain labels are vertically centred in the table, so bullets were assigned to domains by position). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the endorsement texts. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; the programme deals with family life and sexuality education, so review by a teacher or counsellor is needed."
+competente_generale:
+- id: CG.1
+  text: Manifestarea unor atitudini pozitive față de sine și față de mediul fizic și social
+- id: CG.2
+  text: Aplicarea adecvată a unor norme de relaționare dezirabile în contexte de viață variate
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva specificului vârstei pubertății și a adolescenței
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Asumarea unei perspective holistice asupra persoanei umane ca unitate fizică, psihică și spirituală
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Evidențierea rolului respectului și încrederii, în relațiile cu ceilalți
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Analizarea caracteristicilor relațiilor dintre fete și băieți la vârsta adolescenței
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Identificarea nevoii de limite și standarde în relațiile interpersonale, cu relevanță pentru propria experiență de viață
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Formularea de aprecieri privind aspectele specifice familiei în societatea actuală
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Analizarea riscurilor unor obiceiuri și comportamente asupra propriei vieți și asupra celorlalți
+domenii:
+- id: D1
+  area: consiliere
+  title: 'Eu și ceilalți: familia, prietenii, comunitatea'
+  items:
+  - Respectul și încrederea în relațiile interumane.
+  - 'Părinții – sursă a iubirii în familie. Gestionarea unor situații dificile ale familiei: conflicte între membrii acesteia, divorț, pierderea unui membru al familiei.'
+  - Loialitatea în relațiile interpersonale. Gelozie, abuz în relațiile interpersonale. Sinceritatea în relațiile de prietenie
+  - Caracteristicile unei societăți ideale. Leadership și inițiativă. Evaluarea riscurilor. Stabilirea unor scopuri și efortul necesar pentru îndeplinirea acestora
+- id: D2
+  area: consiliere
+  title: Schimbările din viața personală. Gestionarea unor aspecte specifice pubertății și adolescenței
+  items:
+  - 'Relații sociale fete-băieți: prietenie, atracție. Presiunea de grup. Emoții și sentimente specifice: a fi îndrăgostit, a iubi.'
+  - Miracolul vieții și respectul pentru viață. Aspecte legate de sarcină, reacții de respingere/suport din partea familiei/grupului de prieteni/comunitate.
+  - Gestionarea timpului liber la vârsta adolescenței. Implicarea în activități de voluntariat și în proiecte comunitare
+concepte:
+- id: ppv.z17viii-d1-1
+  domain: D1
+  title: Respectul și încrederea în relațiile interumane.
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.1
+- id: ppv.z17viii-d1-2
+  domain: D1
+  title: 'Părinții – sursă a iubirii în familie. Gestionarea unor situații dificile ale familiei: conflicte între membrii acesteia, divorț, pierderea unui membru al familiei. Valor'
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ppv.z17viii-d1-1
+- id: ppv.z17viii-d1-3
+  domain: D1
+  title: Loialitatea în relațiile interpersonale. Gelozie, abuz în relațiile interpersonale. Sinceritatea în relațiile de prietenie
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ppv.z17viii-d1-2
+- id: ppv.z17viii-d1-4
+  domain: D1
+  title: Caracteristicile unei societăți ideale. Leadership și inițiativă. Evaluarea riscurilor. Stabilirea unor scopuri și efortul necesar pentru îndeplinirea acestora
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ppv.z17viii-d1-3
+- id: ppv.z17viii-d2-1
+  domain: D2
+  title: 'Relații sociale fete-băieți: prietenie, atracție. Presiunea de grup. Emoții și sentimente specifice: a fi îndrăgostit, a iubi. Limite și standarde în relațiile interperso'
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.3.2
+  covers:
+  - D2.1
+- id: ppv.z17viii-d2-2
+  domain: D2
+  title: Miracolul vieții și respectul pentru viață. Aspecte legate de sarcină, reacții de respingere/suport din partea familiei/grupului de prieteni/comunitate. Alternative și op
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ppv.z17viii-d2-1
+- id: ppv.z17viii-d2-3
+  domain: D2
+  title: Gestionarea timpului liber la vârsta adolescenței. Implicarea în activități de voluntariat și în proiecte comunitare
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ppv.z17viii-d2-2

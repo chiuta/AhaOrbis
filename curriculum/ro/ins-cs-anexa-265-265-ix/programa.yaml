@@ -1,0 +1,404 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-anexa-265-265-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Anexa 265, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Anexa 265, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 265 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 265
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 265) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared against the page layout. Concept-to-CS links are the project's own layer (thematic). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited on 2026-12-01 against the page layout: the three content domains now carry all their paragraphs as printed (6, 5 and 3 items; the source has no bullet markers, each paragraph opens with its label), and the repertoire table is modelled as five domains D4-D8 (marimba, vibraphone, snare drum, multi-percussion, timpani) with one item per entry; page headers and column bleed removed; concept-to-CS links are thematic. Re-audited on 2026-12-01 against the page layout: the three content domains now carry all their paragraphs as printed (6, 5 and 3 items; the source has no bullet markers, each paragraph opens with its label), and the repertoire table is modelled as five domains D4-D8 (marimba, vibraphone, snare drum, multi-percussion, timpani) with one item per entry; page headers and column bleed removed; concept-to-CS links are thematic."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Dezvoltarea simțului ritmic, a resurselor mișcării corporale și a expresivității dinamice, necesare interpretării la instrumentele de percuție
+- id: CG.2
+  text: Formarea capacității de a interpreta lucrări muzicale de dificultate medie și avansată, cu expresivitate și precizie ritmică
+- id: CG.3
+  text: Dezvoltarea abilității de a înțelege și interpreta partituri complexe, aplicând cunoștințele teoretice în practica instrumentală
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Analiza și operarea elementelor de limbaj din textul muzical, corelate cu tehnica instrumentală corespunzătoare
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Citirea partituri la prima vedere
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Redarea textului muzical corelată cu elemente de tehnică instrumentală
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Interpretarea lucrărilor muzicale, respectând elementele de tehnică instrumentală specifice fiecărui instrument
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Consolidarea tehnicilor specifice fiecărui instrument și extinderea acestora prin exerciții și lucrări de dificultate medie spre avansat
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Diferențierea în audiție a diverselor interpretări, în scopul adoptării propriei versiuni
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Interpretarea creativă a lucrărilor subliniind caracterul prin utilizarea mijloacelor de expresie sonoră
+domenii:
+- id: D1
+  area: Arte
+  title: 'Elemente de interpretare muzicală'
+  items:
+  - 'Tempo și agogică: stabilitatea pulsului, folosirea subdivizării la nevoie ca puls intern, consolidarea semnificației termenilor de agogică, tranziții coerente către alte tempouri prin elemente agogice (accelerando, ritardando, rubato etc.), relația dintre tempo și caracterul lucrării'
+  - 'Dinamica: aplicarea unei palete dinamice mai ample'
+  - 'Articulație și frazare: diferențierea mai multor tipuri de atac (legato, staccato, marcato), direcționarea frazelor, sublinierea și conducerea liniei melodice'
+  - 'Expresivitate: corelarea gestului instrumental cu intenția sonoră, utilizarea timbrului, a dinamicii și a agogicii pentru redarea intențiilor muzicale și caracterului muzicale'
+  - 'Etosul lucrărilor: identificarea și redarea caracterelor (dansant, meditativ, dramatic)'
+  - 'Claritate ritmico-melodică: precizie în interpretarea textului muzical'
+- id: D2
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - 'Postura și ergonomia în interpretare: poziția corectă a corpului în funcție de tipul instrumentului (toba mică, marimba, vibrafon, multipercuție, set de tobe, timpane), echilibrul corporal, realaxarea umerilor, stabilitatea trunchiului, poziționarea picioarelor și libertatea brațelor; alinierea gestului cu centrul de greutate și menținerea relaxării musculare în timpul interpretării. Implicarea graduală a corpului (degete, încheietură, antebraț, braț, umăr) în funcție de nuanța și de touche-ul dorite'
+  - 'Poziția mâinilor și grip-ul bețelor/baghetelor: tipuri de grip (matched grip – germană, franceză, americană și tradițională), ajustarea grip-ului în funcție de instrument și stil de interpretare, exerciții pentru dezvoltarea flexibilității degetelor și a controlului de rebound, controlul presiunii și al unghiului bețelor pentru obținerea timbrului dorit'
+  - 'Articularea sunetului: preocuparea față de zona de contact cu suprafața instrumentului pentru obținerea unui timbru omogen sau diferit, în funcție de necesitate'
+  - 'Controlul dinamicii și al calității sunetului: preocuparea pentru extinderea paletei dinamice (ppp-fff), tehnici de echilibrare a intensității între mâna stângă și dreaptă, controlul presiunii'
+  - 'Tehnici specifice fiecărui instrument: Toba mică: single stroke, double stroke, roll, flams, drags, accente, rebound, paradiddle. Marimbafon și vibrafon: tehnica de 2 și 4 baghete, schimbări de intervale, tremolo independent, independența baghetelor. Timpane: acordaj, tranziții dinamice. Multipercuție: asamblarea logică și corectă a instrumentelor în ansamblu respectând cerința compozitorului pentru poziționarea acestora și ajustând înălțimile și unghiurile ținând cont de trăsăturile fizice ale fiecărui elev (se va ține cont în special de înălțime și de lungime a brațelor)'
+- id: D3
+  area: Arte
+  title: Elemente stilistice
+  items:
+  - 'Trăsăturile stilistice ale diferitelor epoci muzicale: particularități ale interpretării muzicii baroce (frazare, conducerea vocilor și a liniei melodice), caracteristici ale stilului clasic (fraze simetrice, echilibru formal), elemente romantice (libertate agogică, contrast dinamic, expresivitate timbrală), elemente ale modernismului și avangardei (ritm liber, poliritmie, tehnici extinse, varietate timbrală)'
+  - 'Genul muzical în contextul interpretativ: diferențierea între genurile muzicale: solo, muzică de cameră, muzică orchestrală, contemporană, de divertisment, identificarea cerințelor interpretative specifice fiecărui gen'
+  - 'Elemente care definesc stilul muzical: ritmul, tempoul, dinamica, importanța timbrului și a combinațiilor instrumentale în definirea identității stilistice'
+- id: D4
+  area: Arte
+  title: 'Repertoriu (sugestii): Marimba'
+  items:
+  - Leigh Howard Stevens – Method of Movement for Marimba with 590 exercises
+  - Johan.Sebastian Bach – Suita I pentru violoncel
+  - David Friedman – Marshmellow
+  - Eric Sammut – 4 Rotation
+  - Matthias Schmitt – Ghanaia, Corido
+  - David Friedman – Marshmellow
+  - Keiko Abe – Frogs, Kazak Lullaby
+  - Nils Rohwer – Butterfly
+  - Claudio Santangelo – Music for you
+- id: D5
+  area: Arte
+  title: 'Repertoriu (sugestii): Vibrafon'
+  items:
+  - Wolfgang Schluter – Solobook for Vibraphone (vol. I și II)
+  - Nebojsa Jovan Zivkovic – Funny Vibraphone
+  - David Friedman - Dampening and Pedaling
+- id: D6
+  area: Arte
+  title: 'Repertoriu (sugestii): Toba mică'
+  items:
+  - 'Metode: E.Keune, H.Knauer, C.Wilcoxon, E.Freytag, M.Peters - Rudimental Primer, Advanced Snare Drum Studies'
+- id: D7
+  area: Arte
+  title: 'Repertoriu (sugestii): Multipercuție'
+  items:
+  - Lynn Glassock - Motion
+  - Eckhard Kopetzki - Wild Garden, Bottom Line
+  - Jan Bradley - Dance for five Drums
+  - David Mancini - Latin Journey
+  - Nils Rohwer - Boomtown Beats
+- id: D8
+  area: Arte
+  title: 'Repertoriu (sugestii): Timpane'
+  items:
+  - 'Metode: E.Keune, H.Knauer, S.Fink, S.Goodman, R.Carroll - Exercisse, etudes and solos'
+concepte:
+- id: ins.anexa-265-265-ix-d1-1
+  domain: D1
+  title: 'Tempo și agogică: stabilitatea pulsului, folosirea subdivizării la nevoie ca puls intern, consolidarea semnificației termenilor de agogică, tranziții coerente către alte tempouri prin elemente agogice (accelerando, ritardando, rubato etc.), relația dintre tempo și caracterul lucrării'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: ins.anexa-265-265-ix-d1-2
+  domain: D1
+  title: 'Dinamica: aplicarea unei palete dinamice mai ample'
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.anexa-265-265-ix-d1-1
+- id: ins.anexa-265-265-ix-d1-3
+  domain: D1
+  title: 'Articulație și frazare: diferențierea mai multor tipuri de atac (legato, staccato, marcato), direcționarea frazelor, sublinierea și conducerea liniei melodice'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.anexa-265-265-ix-d1-2
+- id: ins.anexa-265-265-ix-d1-4
+  domain: D1
+  title: 'Expresivitate: corelarea gestului instrumental cu intenția sonoră, utilizarea timbrului, a dinamicii și a agogicii pentru redarea intențiilor muzicale și caracterului muzicale'
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.anexa-265-265-ix-d1-3
+- id: ins.anexa-265-265-ix-d1-5
+  domain: D1
+  title: 'Etosul lucrărilor: identificarea și redarea caracterelor (dansant, meditativ, dramatic)'
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - ins.anexa-265-265-ix-d1-4
+- id: ins.anexa-265-265-ix-d1-6
+  domain: D1
+  title: 'Claritate ritmico-melodică: precizie în interpretarea textului muzical'
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - ins.anexa-265-265-ix-d1-5
+- id: ins.anexa-265-265-ix-d2-1
+  domain: D2
+  title: 'Postura și ergonomia în interpretare: poziția corectă a corpului în funcție de tipul instrumentului (toba mică, marimba, vibrafon, multipercuție, set de tobe, timpane), echilibrul corporal, realaxarea umerilor, stabilitatea trunchiului, poziționarea picioarelor și libertatea brațelor; alinierea gestului cu centrul de greutate și menținerea relaxării musculare în timpul interpretării. Implicarea graduală a corpului (degete, încheietură, antebraț, braț, umăr) în funcție de nuanța și de touche-ul dorite'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.1
+- id: ins.anexa-265-265-ix-d2-2
+  domain: D2
+  title: 'Poziția mâinilor și grip-ul bețelor/baghetelor: tipuri de grip (matched grip – germană, franceză, americană și tradițională), ajustarea grip-ului în funcție de instrument și stil de interpretare, exerciții pentru dezvoltarea flexibilității degetelor și a controlului de rebound, controlul presiunii și al unghiului bețelor pentru obținerea timbrului dorit'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.anexa-265-265-ix-d2-1
+- id: ins.anexa-265-265-ix-d2-3
+  domain: D2
+  title: 'Articularea sunetului: preocuparea față de zona de contact cu suprafața instrumentului pentru obținerea unui timbru omogen sau diferit, în funcție de necesitate'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.anexa-265-265-ix-d2-2
+- id: ins.anexa-265-265-ix-d2-4
+  domain: D2
+  title: 'Controlul dinamicii și al calității sunetului: preocuparea pentru extinderea paletei dinamice (ppp-fff), tehnici de echilibrare a intensității între mâna stângă și dreaptă, controlul presiunii'
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.4
+  prerequisites:
+  - ins.anexa-265-265-ix-d2-3
+- id: ins.anexa-265-265-ix-d2-5
+  domain: D2
+  title: 'Tehnici specifice fiecărui instrument: Toba mică: single stroke, double stroke, roll, flams, drags, accente, rebound, paradiddle. Marimbafon și vibrafon: tehnica de 2 și 4 baghete, schimbări de intervale, tremolo independent, independența baghetelor. Timpane: acordaj, tranziții dinamice. Multipercuție: asamblarea logică și corectă a instrumentelor în ansamblu respectând cerința compozitorului pentru poziționarea acestora și ajustând înălțimile și unghiurile ținând cont de trăsăturile fizice ale fiecărui elev (se va ține cont în special de înălțime și de lungime a brațelor)'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - ins.anexa-265-265-ix-d2-4
+- id: ins.anexa-265-265-ix-d3-1
+  domain: D3
+  title: 'Trăsăturile stilistice ale diferitelor epoci muzicale: particularități ale interpretării muzicii baroce (frazare, conducerea vocilor și a liniei melodice), caracteristici ale stilului clasic (fraze simetrice, echilibru formal), elemente romantice (libertate agogică, contrast dinamic, expresivitate timbrală), elemente ale modernismului și avangardei (ritm liber, poliritmie, tehnici extinse, varietate timbrală)'
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D3.1
+- id: ins.anexa-265-265-ix-d3-2
+  domain: D3
+  title: 'Genul muzical în contextul interpretativ: diferențierea între genurile muzicale: solo, muzică de cameră, muzică orchestrală, contemporană, de divertisment, identificarea cerințelor interpretative specifice fiecărui gen'
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.anexa-265-265-ix-d3-1
+- id: ins.anexa-265-265-ix-d3-3
+  domain: D3
+  title: 'Elemente care definesc stilul muzical: ritmul, tempoul, dinamica, importanța timbrului și a combinațiilor instrumentale în definirea identității stilistice'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.anexa-265-265-ix-d3-2
+- id: ins.anexa-265-265-ix-d4-1
+  domain: D4
+  title: Leigh Howard Stevens – Method of Movement for Marimba with 590 exercises
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D4.1
+- id: ins.anexa-265-265-ix-d4-2
+  domain: D4
+  title: Johan.Sebastian Bach – Suita I pentru violoncel
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ins.anexa-265-265-ix-d4-1
+- id: ins.anexa-265-265-ix-d4-3
+  domain: D4
+  title: David Friedman – Marshmellow
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ins.anexa-265-265-ix-d4-2
+- id: ins.anexa-265-265-ix-d4-4
+  domain: D4
+  title: Eric Sammut – 4 Rotation
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ins.anexa-265-265-ix-d4-3
+- id: ins.anexa-265-265-ix-d4-5
+  domain: D4
+  title: Matthias Schmitt – Ghanaia, Corido
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D4.5
+  prerequisites:
+  - ins.anexa-265-265-ix-d4-4
+- id: ins.anexa-265-265-ix-d4-6
+  domain: D4
+  title: David Friedman – Marshmellow
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - ins.anexa-265-265-ix-d4-5
+- id: ins.anexa-265-265-ix-d4-7
+  domain: D4
+  title: Keiko Abe – Frogs, Kazak Lullaby
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D4.7
+  prerequisites:
+  - ins.anexa-265-265-ix-d4-6
+- id: ins.anexa-265-265-ix-d4-8
+  domain: D4
+  title: Nils Rohwer – Butterfly
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D4.8
+  prerequisites:
+  - ins.anexa-265-265-ix-d4-7
+- id: ins.anexa-265-265-ix-d4-9
+  domain: D4
+  title: Claudio Santangelo – Music for you
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D4.9
+  prerequisites:
+  - ins.anexa-265-265-ix-d4-8
+- id: ins.anexa-265-265-ix-d5-1
+  domain: D5
+  title: Wolfgang Schluter – Solobook for Vibraphone (vol. I și II)
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D5.1
+- id: ins.anexa-265-265-ix-d5-2
+  domain: D5
+  title: Nebojsa Jovan Zivkovic – Funny Vibraphone
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ins.anexa-265-265-ix-d5-1
+- id: ins.anexa-265-265-ix-d5-3
+  domain: D5
+  title: David Friedman - Dampening and Pedaling
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D5.3
+  prerequisites:
+  - ins.anexa-265-265-ix-d5-2
+- id: ins.anexa-265-265-ix-d6-1
+  domain: D6
+  title: 'Metode: E.Keune, H.Knauer, C.Wilcoxon, E.Freytag, M.Peters - Rudimental Primer, Advanced Snare Drum Studies'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D6.1
+- id: ins.anexa-265-265-ix-d7-1
+  domain: D7
+  title: Lynn Glassock - Motion
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D7.1
+- id: ins.anexa-265-265-ix-d7-2
+  domain: D7
+  title: Eckhard Kopetzki - Wild Garden, Bottom Line
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D7.2
+  prerequisites:
+  - ins.anexa-265-265-ix-d7-1
+- id: ins.anexa-265-265-ix-d7-3
+  domain: D7
+  title: Jan Bradley - Dance for five Drums
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D7.3
+  prerequisites:
+  - ins.anexa-265-265-ix-d7-2
+- id: ins.anexa-265-265-ix-d7-4
+  domain: D7
+  title: David Mancini - Latin Journey
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D7.4
+  prerequisites:
+  - ins.anexa-265-265-ix-d7-3
+- id: ins.anexa-265-265-ix-d7-5
+  domain: D7
+  title: Nils Rohwer - Boomtown Beats
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D7.5
+  prerequisites:
+  - ins.anexa-265-265-ix-d7-4
+- id: ins.anexa-265-265-ix-d8-1
+  domain: D8
+  title: 'Metode: E.Keune, H.Knauer, S.Fink, S.Goodman, R.Carroll - Exercisse, etudes and solos'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D8.1

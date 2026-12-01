@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-gc-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-gc-parabola-001
+title: 'Scriptura și conștiința: pilda samariteanului milostiv'
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: constiinta-doar-sentiment
+  description: Elevul crede că conștiința morală este doar ce simte în clipa respectivă, fără formare în lumina Cuvântului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Cine îi pune lui Isus întrebarea „Cine este aproapele meu?” în Luca 10?
+  options:
+  - id: a
+    text: un învățător al Legii
+  - id: b
+    text: un ucenic al lui Ioan Botezătorul, venit de pe malul Iordanului
+    feedback: Textul nu spune așa ceva; întrebarea vine de la un cunoscător al Legii.
+  - id: c
+    text: un soldat roman din garnizoana Capernaumului
+    feedback: Soldatul roman apare în alte episoade (Matei 8), nu aici.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: un învățător al Legii pune întrebarea, iar Isus răspunde cu o pildă.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Cine se oprește să îl ajute pe omul rănit în pilda din Luca 10:30-35?
+  options:
+  - id: a
+    text: preotul care cobora pe același drum
+    feedback: Preotul a trecut pe cealaltă parte.
+  - id: b
+    text: levitul care a trecut și el pe același drum
+    feedback: Nici levitul nu s-a oprit.
+  - id: c
+    text: un samaritean
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: samariteanul vede, se miluiește și ajută.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'La finalul pildei, Isus îi spune învățătorului: „Mergi și fă și tu asemenea” (Luca 10:37). În tradiția catolică, inclusiv greco-catolică, **conștiința morală** este glasul interior care judecă faptele, dar trebuie **formată**, între altele în lumina Cuvântului lui Dumnezeu. Pilda arată cum o pagină din Scriptură ghidează o alegere concretă: să nu treci nepăsător pe lângă cel aflat în nevoie.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Cum arată pilda samariteanului legătura dintre Scriptură și conștiința morală?
+  options:
+  - id: a
+    text: Conștiința ține doar de ce simt în clipa respectivă, nu are nevoie de formare
+    feedback: Pilda îndeamnă la o judecată formată de Cuvânt, nu doar la o stare de moment.
+    misconception: constiinta-doar-sentiment
+  - id: b
+    text: 'Cuvântul lui Isus orientează alegerea: să ajuți pe cel în nevoie'
+  - id: c
+    text: Scriptura se adresează doar clericilor, nu și credincioșilor laici
+    feedback: Pilda îi pune în lumină negativă pe preot și pe levit, iar ca exemplu îl dă pe un samaritean, un străin.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Scriptura formează conștiința prin exemple concrete.'
+  review_card: true
+serves:
+- XII.CS.1.1

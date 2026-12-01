@@ -1,0 +1,127 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-vi-ecuatii-in-z-001
+title: Ecuații în mulțimea numerelor întregi
+concepts:
+- mat.d3-4
+misconceptions:
+- id: muta-fara-schimbare-semn
+  description: Elevul mută un termen în celălalt membru fără să schimbe semnul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.2.3
+  difficulty: 1
+  prompt: Care este primul pas pentru a rezolva $3x + 7 = 22$?
+  options:
+  - id: a
+    text: Scad 7 din ambii membri
+  - id: b
+    text: Adun 7 la ambii membri
+    feedback: Adunând 7, termenul 7 din stânga nu dispare. Trebuie să îl anulezi cu opusul lui.
+    misconception: muta-fara-schimbare-semn
+  - id: c
+    text: Împart 22 la 7
+    feedback: Nu poți împărți la 7, deoarece 7 este adunat, nu înmulțit.
+  answer:
+    correct:
+    - a
+  on_correct: Anulăm +7 scăzând 7 din ambii membri.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.2.3
+  - VI.CS.4.3
+  difficulty: 2
+  prompt: 'Rezolvă: $3x + 7 = 22$.'
+  answer:
+    value: 5
+  verify:
+    sympy: (22-7)/3
+  hints:
+  - Scade 7 din ambii membri.
+  - Împarte rezultatul la coeficientul lui x.
+  on_correct: 3x = 15, deci x = 5.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.2.3
+  - VI.CS.4.3
+  difficulty: 2
+  prompt: 'Rezolvă: $2x − 5 = 11$.'
+  answer:
+    value: 8
+  verify:
+    sympy: (11+5)/2
+  hints:
+  - Pentru a anula −5 adaugi 5 în ambii membri.
+  - Împarte la 2.
+  on_correct: 2x = 16, deci x = 8.
+  on_wrong:
+  - match: 3
+    feedback: Ai obținut 2x = 6, deci ai scăzut 5 în loc să adaugi 5. Termenul trece în celălalt membru cu semn schimbat.
+    misconception: muta-fara-schimbare-semn
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.2.3
+  - VI.CS.4.3
+  prompt: 'Rezolvăm ecuația prin transformări echivalente: adăugăm sau scădem același număr în ambii membri, apoi împărțim la coeficientul lui x. Verificăm înlocuind soluția.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.2.3
+  - VI.CS.4.3
+  difficulty: 2
+  prompt: 'Rezolvă: $−4x + 9 = −11$.'
+  answer:
+    value: 5
+  verify:
+    sympy: (-11-9)/(-4)
+  hints:
+  - Scade 9 din ambii membri.
+  - Împarte la −4 și ține cont de semn.
+  on_correct: −4x = −20, deci x = 5.
+  on_wrong:
+  - match: -5
+    feedback: Împărțind −20 la −4 obții un număr pozitiv.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.6.3
+  - VI.CS.4.3
+  difficulty: 3
+  prompt: Un număr înmulțit cu 3 și apoi mărit cu 8 dă −13. Care este numărul?
+  answer:
+    value: -7
+  verify:
+    sympy: (-13-8)/3
+  hints:
+  - Scrie ecuația $3x + 8 = −13$.
+  - Scade 8, apoi împarte la 3.
+  on_correct: 3x = −21, deci x = −7.
+serves:
+- VI.CS.2.3
+- VI.CS.4.3
+- VI.CS.6.3

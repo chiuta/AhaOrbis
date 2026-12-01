@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-ansamblu-orchestral-286-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-ansamblu-orchestral-286-001
+title: 'Ansamblu orchestral, clasa a X-a: întonație, intervale și repertoriu clasic'
+concepts:
+- ins.ansamblu-orchestral-286-x-d1-1
+- ins.ansamblu-orchestral-286-x-d1-2
+- ins.ansamblu-orchestral-286-x-d1-3
+misconceptions:
+- id: ansamblu-solo
+  description: Elevul crede că într-un ansamblu orchestral contează doar corectitudinea propriei partide, nu și raportarea la ceilalți instrumentiști.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Înainte de repetiție, orchestra se acordă după un „la” comun. De ce?
+  options:
+  - id: a
+    text: pentru ca toți să aibă aceeași înălțime de referință și să sune unitar
+  - id: b
+    text: pentru ca fiecare să sune diferit, mai personal
+    feedback: Acordajul urmărește unitatea, nu diferențierea.
+    misconception: ansamblu-solo
+  - id: c
+    text: doar ca să se obișnuiască publicul cu sala
+    feedback: Acordajul este necesar pentru intonația comună.
+    misconception: ansamblu-solo
+  answer:
+    correct:
+    - a
+  on_correct: Un acordaj comun asigură intonația colectivă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Sortează intervalele după felul în care le recunoști în lucrările studiate.
+  items:
+  - id: i1
+    text: terță mare (do–mi)
+  - id: i2
+    text: sextă mare (do–la)
+  - id: i3
+    text: terță mică (do–mi bemol)
+  - id: i4
+    text: sextă mică (do–la bemol)
+  categories:
+  - id: c1
+    text: interval major
+  - id: c2
+    text: interval minor
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Echilibrul intervalelor în intonație cere recunoașterea fină a intervalelor majore și minore.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: 'Pe lângă sincronizare, în clasa a X-a lucrezi **echilibrul intervalelor în intonație**: terțele, cvintele și octavele se ajustează auditiv în raport cu partenerii. Repertoriul include forme clasice, de exemplu **simfonia** în patru mișcări, în care secțiunile orchestrei (corzi, suflători, percuție) își echilibrează sonoritatea.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 2
+  prompt: Câte mișcări are, de regulă, o simfonie clasică?
+  options:
+  - id: a
+    text: două
+    feedback: Simfonia clasică are, de regulă, mai mult de două mișcări.
+    misconception: ansamblu-solo
+  - id: b
+    text: patru
+  - id: c
+    text: opt
+    feedback: Numărul de opt mișcări nu este specific simfoniei clasice.
+    misconception: ansamblu-solo
+  answer:
+    correct:
+    - b
+  on_correct: Simfonia clasică are de obicei patru mișcări (rapid, lent, menuet sau scherzo, final).
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

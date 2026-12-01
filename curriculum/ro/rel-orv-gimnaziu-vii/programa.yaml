@@ -1,0 +1,208 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (Religie ortodox, 2017 project copy, order blank). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-orv-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul ortodox, clasa a VII-a
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul ortodox, București, 2017 (proiect; exemplar fără număr de ordin)
+    url: https://media.hotnews.ro/media_server1/document-2017-01-31-21570050-0-religie.pdf
+    order: ''
+    edition_label: project-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from a school-inspectorate copy of the January 2017 project (heading: Anexa nr. ….. la ordinul … / …….2017, order number blank), so the status stays draft-consultation; the approved text (OMEN 3393/2017 annex) was not found and not compared. Read for this class: the three general competences, all CS (verbatim, spelling normalised to comma-below diacritics) and the content table of the Orthodox cult (domain and item titles; the bracketed sub-themes are restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). Not extracted: the methodological suggestions. 1 hour per week (stated in the presentation note). Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Analizarea manifestării lucrării Duhului Sfânt în viața Bisericii și în devenirea spirituală a omului, pe baza unor texte religioase
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Compararea unor modalități diverse de manifestare a vieții religioase sau a unor aspecte de învățătură religioasă
+- id: VII.CS.1.3
+  cg: CG.1
+  text: Analizarea unui mesaj moral-religios, comunicat în forme variate
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Identificarea de repere și modele dezirabile din punct de vedere religios, în plan personal și social
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Formularea unor opinii personale privind aplicarea normelor moral-religioase în viața personală și a grupurilor de apartenență, în relație cu normele civice
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Argumentarea importanței respectului pentru diversitate și a comunicării între persoane/ grupuri
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Manifestarea reflecției critice față de responsabilități asumate în viața proprie și a comunității, prin raportarea la valori moral-religioase
+- id: VII.CS.3.3
+  cg: CG.3
+  text: Argumentarea importanței participării fiecărei persoane la viața spirituală a comunității, ca membru activ al acesteia
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Viața omului și asemănarea cu Dumnezeu (viața omului pe pământ și viața veșnică; nevoia omului de creștere și împlinire spirituală)
+  - Lucrarea Duhului Sfânt în lume (Duhul Sfânt, Persoană a Sfintei Treimi; puterea sfințitoare, dătătoare de viață și unificatoare a Duhului Sfânt; împărtășirea harului divin oamenilor; rugăciunea „Împărate ceresc”)
+  - Pogorârea Duhului Sfânt la Cincizecime (scopul trimiterii Duhului Sfânt în lume; evenimentul Pogorârii Duhului Sfânt peste apostoli; comunitatea celor botezați – Biserica; trimiterea apostolilor; alegerea episcopilor și a preoților pentru conducerea și slujirea comunității creștine)
+  - Primirea Duhului Sfânt prin Sfintele Taine (Harul Duhului Sfânt prezent în Biserică; prezentare generală a rolului și a semnificației Sfintelor Taine; roadele primirii Sfintelor Taine)
+  - Darurile Duhului Sfânt (Pilda talanților; darurile de la Dumnezeu, ca responsabilitate pentru sine și pentru ceilalți; exemple de sfinți ca modele de cultivare a darurilor)
+- id: D2
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Credința în primele comunități creștine (definirea creștinismului; modalități de relaționare și trăire a credinței; depășirea dificultăților cu ajutorul Duhului Sfânt)
+  - Comuniunea credincioșilor în Biserică (Pilda viței și a mlădițelor, creștinul – membru al Bisericii; parohia – „familia” din biserică; familia – „biserica de acasă”)
+  - Biserica – lăcaș de închinare și de sfințire a omului (semnificații; elemente de arhitectură și pictură religioasă; locul icoanelor și a obiectelor de cult în biserică; aspecte specifice ale lăcașurilor de cult în diferite religii/confesiuni)
+  - 'Biserica în istorie (răspândirea creștinismului în lume și pe teritoriul țării noastre, dobândirea libertății religioase în timpul Sfântului Împărat Constantin cel Mare; mărturisirea credinței în istoria Bisericii)'
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - 'Manifestarea bucuriei în viața omului („Fericirile”; momente și contexte de bucurie în viața cotidiană: bucuria pentru valori spirituale și materiale, bucuria întâlnirii cu semenii, bucuria pentru împlinirile proprii și ale semenilor, bucuria iertării)'
+  - Frumosul în viața creștinului (frumusețea spirituală a omului; frumusețea comportamentului; frumusețea în artă; frumusețea naturii)
+  - Prietenia și iubirea, valori pentru viață (Minunea vindecării slăbănogului din Capernaum; relația dintre iubire și prietenie)
+- id: D4
+  area: om-societate
+  title: Viața comunității și sărbătorile creștine
+  items:
+  - Praznicile împărătești (aspecte biblice; reprezentări iconografice; aspecte specifice de sărbătorire în diferite comunități)
+  - Sărbători închinate Maicii Domnului și sfinților (aspecte biblice și patristice; reprezentări iconografice; aspecte specifice de sărbătorire în diferite comunități)
+concepte:
+- id: rel.vii-d1-1
+  domain: D1
+  title: Viața omului și asemănarea cu Dumnezeu (viața omului pe pământ și viața veșnică; nevoia omului de creștere și împlinire spirituală)
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.vii-d1-2
+  domain: D1
+  title: Lucrarea Duhului Sfânt în lume (Duhul Sfânt, Persoană a Sfintei Treimi; puterea sfințitoare, dătătoare de viață și unificatoare a Duhului Sfânt; împărtășirea harului divin oamenilor; rugăciunea „Împărate ceresc”)
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.vii-d1-1
+- id: rel.vii-d1-3
+  domain: D1
+  title: Pogorârea Duhului Sfânt la Cincizecime (scopul trimiterii Duhului Sfânt în lume; evenimentul Pogorârii Duhului Sfânt peste apostoli; comunitatea celor botezați – Biserica; trimiterea apostolilor; alegerea episcopilor și a preoților pentru conducerea și slujirea comunității creștine)
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.vii-d1-2
+- id: rel.vii-d1-4
+  domain: D1
+  title: Primirea Duhului Sfânt prin Sfintele Taine (Harul Duhului Sfânt prezent în Biserică; prezentare generală a rolului și a semnificației Sfintelor Taine; roadele primirii Sfintelor Taine)
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.vii-d1-3
+- id: rel.vii-d1-5
+  domain: D1
+  title: Darurile Duhului Sfânt (Pilda talanților; darurile de la Dumnezeu, ca responsabilitate pentru sine și pentru ceilalți; exemple de sfinți ca modele de cultivare a darurilor)
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.vii-d1-4
+- id: rel.vii-d2-1
+  domain: D2
+  title: Credința în primele comunități creștine (definirea creștinismului; modalități de relaționare și trăire a credinței; depășirea dificultăților cu ajutorul Duhului Sfânt)
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D2.1
+- id: rel.vii-d2-2
+  domain: D2
+  title: Comuniunea credincioșilor în Biserică (Pilda viței și a mlădițelor, creștinul – membru al Bisericii; parohia – „familia” din biserică; familia – „biserica de acasă”)
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.vii-d2-1
+- id: rel.vii-d2-3
+  domain: D2
+  title: Biserica – lăcaș de închinare și de sfințire a omului (semnificații; elemente de arhitectură și pictură religioasă; locul icoanelor și a obiectelor de cult în biserică; aspecte specifice ale lăcașurilor de cult în diferite religii/confesiuni)
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.vii-d2-2
+- id: rel.vii-d2-4
+  domain: D2
+  title: 'Biserica în istorie (răspândirea creștinismului în lume și pe teritoriul țării noastre, dobândirea libertății religioase în timpul Sfântului Împărat Constantin cel Mare; mărturisirea credinței în istoria Bisericii)'
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.vii-d2-3
+- id: rel.vii-d3-1
+  domain: D3
+  title: 'Manifestarea bucuriei în viața omului („Fericirile”; momente și contexte de bucurie în viața cotidiană: bucuria pentru valori spirituale și materiale, bucuria întâlnirii cu semenii, bucuria pentru împlinirile proprii și ale semenilor, bucuria iertării)'
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.1
+- id: rel.vii-d3-2
+  domain: D3
+  title: Frumosul în viața creștinului (frumusețea spirituală a omului; frumusețea comportamentului; frumusețea în artă; frumusețea naturii)
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.vii-d3-1
+- id: rel.vii-d3-3
+  domain: D3
+  title: Prietenia și iubirea, valori pentru viață (Minunea vindecării slăbănogului din Capernaum; relația dintre iubire și prietenie)
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.vii-d3-2
+- id: rel.vii-d4-1
+  domain: D4
+  title: Praznicile împărătești (aspecte biblice; reprezentări iconografice; aspecte specifice de sărbătorire în diferite comunități)
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.1
+- id: rel.vii-d4-2
+  domain: D4
+  title: Sărbători închinate Maicii Domnului și sfinților (aspecte biblice și patristice; reprezentări iconografice; aspecte specifice de sărbătorire în diferite comunități)
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.vii-d4-1

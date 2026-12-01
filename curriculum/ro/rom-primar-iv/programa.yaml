@@ -1,0 +1,260 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rom-primar-iv
+  country: RO
+  lang: ro
+  discipline: rom
+  variant: primar
+  title: Limba și literatura română, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 5
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Limba și literatura română, clasele a III-a și a IV-a (anexa nr. 2)
+    url: https://www.liis.ro/Documents/download/Programa_limba_si_literatura_romana_pentru_clasa_a_IV-a.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: omen-5003-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the mirror of annex 2 to OMEN 5003/02.12.2014 (school-inspectorate or ministry copy); diacritics normalised to comma-below. Hours per week as stated in the presentation note (IV: 5). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Receptarea de mesaje orale în diverse contexte de comunicare
+- id: CG.2
+  text: Exprimarea de mesaje orale în diverse situații de comunicare
+- id: CG.3
+  text: Receptarea de mesaje scrise în diverse contexte de comunicare
+- id: CG.4
+  text: Redactarea de mesaje în diverse situații de comunicare
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Realizarea de deducții simple pe baza audierii unui text literar sau informativ accesibil
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Deducerea sensului unui cuvânt prin raportare la mesajul audiat în contexte de comunicare previzibile
+- id: IV.CS.1.3
+  cg: CG.1
+  text: Sesizarea abaterilor din mesajele audiate în vederea corectării acestora
+- id: IV.CS.1.4
+  cg: CG.1
+  text: Manifestarea atenției față de diverse tipuri de mesaje în contexte previzibile
+- id: IV.CS.1.5
+  cg: CG.1
+  text: Manifestarea interesului pentru receptarea mesajului oral indiferent e perturbările de canal
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Descrierea unui personaj dintr-o carte/ dintr-un film /a unui personaj imaginar urmărind un set de repere
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Relatarea unei întâmplări imaginate pe baza unor întrebări de sprijin
+- id: IV.CS.2.3
+  cg: CG.2
+  text: Prezentarea ordonată logic și cronologic a unui proiect/ a unei activități derulate în școală sau extrașcolar
+- id: IV.CS.2.4
+  cg: CG.2
+  text: Inițierea și menținerea unei interacțiuni în vederea rezolvării de probleme individuale sau de grup
+- id: IV.CS.2.5
+  cg: CG.2
+  text: Manifestarea interesului pentru participarea la interacțiuni orale
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Formularea de concluzii simple pe baza lecturii textelor informative sau literare
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Asocierea elementelor descoperite în textul citit cu experiențe proprii
+- id: IV.CS.3.3
+  cg: CG.3
+  text: Extragerea dintr-un text a unor elemente semnificative pentru a susține o opinie referitoare la mesajul citit
+- id: IV.CS.3.4
+  cg: CG.3
+  text: Evaluarea elementelor textuale care conduc la înțelegerea de profunzime în cadrul lecturii
+- id: IV.CS.3.5
+  cg: CG.3
+  text: Sesizarea abaterilor din textele citite în vederea corectării acestora
+- id: IV.CS.3.6
+  cg: CG.3
+  text: Manifestarea interesului pentru lectura literară și de informare
+- id: IV.CS.4.1
+  cg: CG.4
+  text: Recunoașterea și remedierea greșelilor de ortografie și de punctuație în redactarea de text
+- id: IV.CS.4.2
+  cg: CG.4
+  text: Redactarea unor texte funcționale scurte pe suport de hârtie sau digital
+- id: IV.CS.4.3
+  cg: CG.4
+  text: Redactarea unei descrieri tip portret pe baza unui plan simplu
+- id: IV.CS.4.4
+  cg: CG.4
+  text: Povestirea pe scurt a unei secvențe dintr-o poveste/ dintr-un film/ desen animat / a unei activități/ a unei întâmplări imaginate/trăite
+- id: IV.CS.4.5
+  cg: CG.4
+  text: Manifestarea interesului pentru scrierea creativă și pentru redactarea de texte informative și funcționale
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Receptarea mesajelor orale (grupare a proiectului)
+  items:
+  - Ascultarea unor texte literare sau informative accesibile
+  - Corectarea abaterilor din mesajele ascultate
+  - Atenția la mesaje diverse și la perturbările canalului de comunicare
+- id: D2
+  area: Limbă și comunicare
+  title: Funcții ale limbii (acte de vorbire)
+  items:
+  - Descrierea personajelor imaginare sau din filme și cărți
+  - Relatarea unui eveniment imaginat
+  - Informații despre lumea școlii și activități extrașcolare
+  - Formularea cererilor formale și informale
+  - Prezentarea rezultatelor sau a proiectelor
+  - Inițierea și menținerea unui schimb verbal
+- id: D3
+  area: Limbă și comunicare
+  title: Texte
+  items:
+  - Citirea textelor de cel puțin 800 de cuvinte
+  - 'Texte literare: narative, descriptive (portret) și poezii scurte'
+  - 'Texte informative și funcționale: afișe, tabele, hărți, invitații, mesaje'
+- id: D4
+  area: Limbă și comunicare
+  title: Variabilitatea limbii și comunicarea în contexte diferite
+  items:
+  - Intuirea persoanei și a timpului
+  - 'Relații simple între cuvinte: subiect–predicat'
+concepte:
+- id: rom.iv-ascultare
+  domain: D1
+  title: Ascultarea unor texte literare sau informative accesibile
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.2
+  covers:
+  - D1.1
+- id: rom.iv-corectare-ascultare
+  domain: D1
+  title: Corectarea abaterilor din mesajele ascultate
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - rom.iv-ascultare
+- id: rom.iv-atentie
+  domain: D1
+  title: Atenția la mesaje diverse și la perturbările canalului de comunicare
+  serves:
+  - IV.CS.1.4
+  - IV.CS.1.5
+  covers:
+  - D1.3
+  prerequisites:
+  - rom.iv-corectare-ascultare
+- id: rom.iv-descriere-personaje
+  domain: D2
+  title: Descrierea personajelor imaginare sau din filme și cărți
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D2.1
+- id: rom.iv-relatare
+  domain: D2
+  title: Relatarea unui eveniment imaginat
+  serves:
+  - IV.CS.2.2
+  - IV.CS.4.4
+  covers:
+  - D2.2
+  prerequisites:
+  - rom.iv-descriere-personaje
+- id: rom.iv-informatii-scoala
+  domain: D2
+  title: Informații despre lumea școlii și activități extrașcolare
+  serves:
+  - IV.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rom.iv-relatare
+- id: rom.iv-cereri
+  domain: D2
+  title: Formularea cererilor formale și informale
+  serves:
+  - IV.CS.2.4
+  - IV.CS.4.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rom.iv-informatii-scoala
+- id: rom.iv-prezentare
+  domain: D2
+  title: Prezentarea rezultatelor sau a proiectelor
+  serves:
+  - IV.CS.2.3
+  covers:
+  - D2.5
+  prerequisites:
+  - rom.iv-cereri
+- id: rom.iv-schimb-verbal
+  domain: D2
+  title: Inițierea și menținerea unui schimb verbal
+  serves:
+  - IV.CS.2.4
+  - IV.CS.2.5
+  covers:
+  - D2.6
+  prerequisites:
+  - rom.iv-prezentare
+- id: rom.iv-citire
+  domain: D3
+  title: Citirea textelor de cel puțin 800 de cuvinte
+  serves:
+  - IV.CS.3.1
+  - IV.CS.3.6
+  covers:
+  - D3.1
+- id: rom.iv-texte-literare
+  domain: D3
+  title: 'Texte literare: narative, descriptive (portret) și poezii scurte'
+  serves:
+  - IV.CS.3.2
+  - IV.CS.3.3
+  - IV.CS.3.4
+  - IV.CS.4.3
+  covers:
+  - D3.2
+  prerequisites:
+  - rom.iv-citire
+- id: rom.iv-texte-functionale
+  domain: D3
+  title: 'Texte informative și funcționale: afișe, tabele, hărți, invitații, mesaje'
+  serves:
+  - IV.CS.3.5
+  - IV.CS.4.2
+  - IV.CS.4.5
+  covers:
+  - D3.3
+  prerequisites:
+  - rom.iv-texte-literare
+- id: rom.iv-persoana-timp
+  domain: D4
+  title: Intuirea persoanei și a timpului
+  serves:
+  - IV.CS.4.1
+  covers:
+  - D4.1
+- id: rom.iv-subiect-predicat
+  domain: D4
+  title: 'Relații simple între cuvinte: subiect–predicat'
+  serves:
+  - IV.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rom.iv-persoana-timp

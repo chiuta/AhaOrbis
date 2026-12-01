@@ -1,0 +1,255 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie ortodox IV, annex 3 to OMEN 5001/2014, copy from e-religie.ro). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-other-iv
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: other
+  title: Religie, cultul ortodox, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul ortodox, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014
+    url: https://e-religie.ro/
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme published on e-religie.ro (Orthodox religion-teaching site). The title page says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5001 / 02.12.2014', hence status official; the copy was NOT compared with the Monitorul Oficial / the ministry file. Class IV only: the three general competences and the seven class IV CS (own column of the two-column table, spelling normalised); content: the bulleted topic titles of the class IV content table (theme 'Dumnezeu este Calea', four domains); sub-points of the methodological suggestions not itemised. 1 hour per week (stated). This replaces the earlier draft-consultation build from the 2014 project copy (blank order), whose competence wording and topic titles differ in part. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Compararea unor opinii cu semnificație religioasă, exprimate în raport cu diferite situații de viață
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Sintetizarea principalelor îndatoriri ale unui creștin, pe baza valorificării unor situații din viața cotidiană, a exemplelor unor persoane din Biblie și a unor sfinți analiza, din perspectiva creștină, a unor atitudini și comportamente, pornind de la situații din viața cotidiană, texte literare, texte care prezintă persoane din Biblie sau sfinți lectura de povestiri care evidențiază rolul poruncilor divine (referitoare la cinstirea lui Dumnezeu, a numelui lui Dumnezeu, a duminicii, a părinților) exerciții de analiză a asemănărilor și a deosebirilor dintre poruncile divine și normele de comportament în diferite contexte sociale 4 Clasa a IV-a
+- id: IV.CS.1.3
+  cg: CG.1
+  text: Analizarea modului în care sunt aplicate reguli de comportament moral-creștin, în diferite contexte de viață familiare
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Descrierea comportamentelor relaționale din cadrul grupurilor de apartenență
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Analizarea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Analizarea semnificației unor evenimente religioase din viața comunității apropiate și a societății
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu conținuturi și semnificații religioase, din viața creștinilor
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Lumea – casă pentru toți oamenii
+  - Fiecare om își caută propria cale în viață
+  - Biblia și Biserica arată calea spre Dumnezeu
+  - Nevoia de a primi îndrumare în viață
+  - Ajutorul lui Dumnezeu în situații dificile
+- id: D2
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Calea spre Dumnezeu, deschisă tuturor oamenilor prin Iisus Hristos
+  - Învățătura Domnului, vestită de sfinții apostoli și evangheliști
+  - Mărturisirea și trăirea credinței de către sfinți
+  - Sfinți români și creștinismul pe teritoriul țării noastre
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Iubirea, poruncă dată de Domnul Iisus Hristos
+  - Viața în armonie cu ceilalți, îndemn al lui Dumnezeu
+  - Familia și împlinirea poruncii iubirii
+  - Prietenia și porunca iubirii creștine
+  - Importanța exemplului personal de iubire creștină
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Prorocii, vestitori ai nașterii lui Hristos
+  - Magii, în căutarea Pruncului Iisus
+  - Întâmpinarea Pruncului Iisus de către Dreptul Simeon
+  - Cu Hristos, în Săptămâna Patimilor
+  - Femeile mironosițe pe drumul Golgotei și în Duminica Învierii
+concepte:
+- id: rel.z1rel4-d1-1
+  domain: D1
+  title: Lumea – casă pentru toți oamenii
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z1rel4-d1-2
+  domain: D1
+  title: Fiecare om își caută propria cale în viață
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z1rel4-d1-1
+- id: rel.z1rel4-d1-3
+  domain: D1
+  title: Biblia și Biserica arată calea spre Dumnezeu
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z1rel4-d1-2
+- id: rel.z1rel4-d1-4
+  domain: D1
+  title: Nevoia de a primi îndrumare în viață
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z1rel4-d1-3
+- id: rel.z1rel4-d1-5
+  domain: D1
+  title: Ajutorul lui Dumnezeu în situații dificile
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z1rel4-d1-4
+- id: rel.z1rel4-d2-1
+  domain: D2
+  title: Calea spre Dumnezeu, deschisă tuturor oamenilor prin Iisus Hristos
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z1rel4-d2-2
+  domain: D2
+  title: Învățătura Domnului, vestită de sfinții apostoli și evangheliști
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z1rel4-d2-1
+- id: rel.z1rel4-d2-3
+  domain: D2
+  title: Mărturisirea și trăirea credinței de către sfinți
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z1rel4-d2-2
+- id: rel.z1rel4-d2-4
+  domain: D2
+  title: Sfinți români și creștinismul pe teritoriul țării noastre
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z1rel4-d2-3
+- id: rel.z1rel4-d3-1
+  domain: D3
+  title: Iubirea, poruncă dată de Domnul Iisus Hristos
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z1rel4-d3-2
+  domain: D3
+  title: Viața în armonie cu ceilalți, îndemn al lui Dumnezeu
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z1rel4-d3-1
+- id: rel.z1rel4-d3-3
+  domain: D3
+  title: Familia și împlinirea poruncii iubirii
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z1rel4-d3-2
+- id: rel.z1rel4-d3-4
+  domain: D3
+  title: Prietenia și porunca iubirii creștine
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z1rel4-d3-3
+- id: rel.z1rel4-d3-5
+  domain: D3
+  title: Importanța exemplului personal de iubire creștină
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z1rel4-d3-4
+- id: rel.z1rel4-d4-1
+  domain: D4
+  title: Prorocii, vestitori ai nașterii lui Hristos
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z1rel4-d4-2
+  domain: D4
+  title: Magii, în căutarea Pruncului Iisus
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z1rel4-d4-1
+- id: rel.z1rel4-d4-3
+  domain: D4
+  title: Întâmpinarea Pruncului Iisus de către Dreptul Simeon
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z1rel4-d4-2
+- id: rel.z1rel4-d4-4
+  domain: D4
+  title: Cu Hristos, în Săptămâna Patimilor
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z1rel4-d4-3
+- id: rel.z1rel4-d4-5
+  domain: D4
+  title: Femeile mironosițe pe drumul Golgotei și în Duminica Învierii
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z1rel4-d4-4

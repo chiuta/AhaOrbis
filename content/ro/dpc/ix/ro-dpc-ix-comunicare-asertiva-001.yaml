@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dpc-ix-comunicare-asertiva-001
+title: Asertiv, pasiv sau agresiv?
+concepts:
+- dpc.d1-2
+misconceptions:
+- id: asertiv-agresiv
+  description: Elevul confundă comunicarea asertivă cu cea agresivă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Un coleg îți cere lucrarea ca să o copieze. Care răspuns este **asertiv**?
+  options:
+  - id: a
+    text: „Nu îți dau lucrarea, dar te pot ajuta să înțelegi exercițiul.”
+  - id: b
+    text: „Ești needucat că îmi ceri asta, nu mai vorbesc cu tine!”
+    feedback: 'Atacă persoana: este un răspuns agresiv.'
+    misconception: asertiv-agresiv
+  - id: c
+    text: Îi dai lucrarea fără să spui nimic, ca să eviți conflictul.
+    feedback: 'Renunți la propria limită: este un răspuns pasiv.'
+  answer:
+    correct:
+    - a
+  on_correct: Asertivitatea exprimă clar o limită, cu respect față de celălalt.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Ce face parte din **ascultarea activă**?
+  options:
+  - id: a
+    text: Îl întrerupi ca să-ți dai părerea
+    feedback: Întreruperea împiedică ascultarea.
+  - id: b
+    text: Te uiți la telefon în timp ce vorbește
+    feedback: Atenția la alt lucru nu înseamnă ascultare activă.
+  - id: c
+    text: Reformulezi ce ai înțeles
+  answer:
+    correct:
+    - c
+  on_correct: Reformularea arată că ai înțeles mesajul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: '**Comunicarea asertivă** exprimă clar nevoile și limitele tale, cu respect pentru celălalt. Diferă de cea **pasivă** (renunți la limită) și de cea **agresivă** (ataci persoana). **Ascultarea activă** înseamnă atenție, reformulare și întrebări de clarificare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Un prieten te critică pentru o greșeală. Ce răspuns este asertiv?
+  options:
+  - id: a
+    text: „Văd greșeala și o repar; aș vrea să îmi spui cum ai face tu.”
+  - id: b
+    text: „Tu faci mereu mai rău!”
+    feedback: 'Contraatac: răspuns agresiv.'
+    misconception: asertiv-agresiv
+  - id: c
+    text: „Ai dreptate în tot, scuze.” (deși nu e adevărat)
+    feedback: Acceptarea fără reflecție este pasivă.
+  answer:
+    correct:
+    - a
+  on_correct: Recunoști greșeala fără să renunți la respectul reciproc.
+  review_card: true
+serves:
+- IX.CS.1.2

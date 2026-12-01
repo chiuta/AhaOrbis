@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-sport-nonformal-068-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-fair-play-068-001
+title: Fair-play și incluziune în activități motrice
+concepts:
+- ped.v3a068xi-d1-1
+misconceptions:
+- id: conf-fair-play
+  description: Confuzie frecventă între noțiunile de bază ale disciplinei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce înseamnă fair-play?
+  options:
+  - id: a
+    text: Câștigul cu orice preț
+    feedback: 'Fair-play înseamnă respectarea regulilor și a adversarului, nu victoria cu orice preț.'
+    misconception: conf-fair-play
+  - id: b
+    text: Respect față de reguli, parteneri și arbitri
+  - id: c
+    text: Ignorarea regulilor dacă pierzi
+    feedback: 'Regulile se respectă și atunci când pierzi; ignorarea lor contrazice fair-play-ul.'
+    misconception: conf-fair-play
+  answer:
+    correct:
+    - b
+  on_correct: 'Fair-play înseamnă respect față de reguli, parteneri și arbitri.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Activitate în aer liber
+  - id: l2
+    text: Expresie corporală
+  - id: l3
+    text: Incluziune
+  - id: l4
+    text: Siguranță
+  right:
+  - id: r1
+    text: desfășurată în spațiu deschis
+  - id: r2
+    text: comunicarea prin mișcare și gest
+  - id: r3
+    text: participarea tuturor, cu adaptări
+  - id: r4
+    text: verificarea spațiului, a echipamentului și a regulilor
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: '**Fair-play** înseamnă respect pentru reguli și pentru ceilalți. Activitățile motrice se adaptează astfel încât toți participanții să poată lua parte (**incluziune**), cu atenție la **siguranță**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce adaptare este potrivită pentru un copil cu mobilitate redusă?
+  options:
+  - id: a
+    text: Excluderea copilului din activitatea de grup
+    feedback: 'Excluderea contravine incluziunii; copilul trebuie să poată participa.'
+    misconception: conf-fair-play
+  - id: b
+    text: Aceleași sarcini pentru toți, fără niciun fel de sprijin sau adaptare
+    feedback: 'Fără adaptări, copilul cu mobilitate redusă nu poate participa efectiv.'
+    misconception: conf-fair-play
+  - id: c
+    text: Modificarea regulilor sau a sarcinilor ca să poată participa
+  answer:
+    correct:
+    - c
+  on_correct: 'Prin modificarea regulilor sau a sarcinilor, copilul cu mobilitate redusă poate participa alături de ceilalți.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

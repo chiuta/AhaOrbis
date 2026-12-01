@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-ix-oxidare-reducere-001
+title: 'Oxidare și reducere: transferul de electroni'
+lang: ro
+programme: ro-chi-tc-ix
+grade: IX
+concepts:
+- chi.redox
+serves:
+- IX.CS.1.2
+- IX.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: oxidare-primire-electroni
+  description: 'Elevul confundă sensul transferului de electroni: crede că atomul care se oxidează primește electroni.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: În reacția 2Mg + O₂ → 2MgO, ce se întâmplă cu atomii de magneziu?
+  options:
+  - id: a
+    text: cedează electroni
+  - id: b
+    text: primesc electroni
+    feedback: Magneziul formează ioni pozitivi, deci cedează electroni.
+    misconception: oxidare-primire-electroni
+  - id: c
+    text: nu schimbă numărul de electroni
+    feedback: Se formează ioni Mg²⁺.
+  answer:
+    correct:
+    - a
+  on_correct: Magneziul se oxidează.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Potrivește procesul cu descrierea.
+  left:
+  - id: l1
+    text: oxidare
+  - id: l2
+    text: reducere
+  - id: l3
+    text: agent reducător
+  - id: l4
+    text: agent oxidant
+  right:
+  - id: r1
+    text: cedare de electroni
+  - id: r2
+    text: primire de electroni
+  - id: r3
+    text: substanța care se oxidează
+  - id: r4
+    text: substanța care se reduce
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Cele două procese au loc simultan.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: '**Reacție redox**: are loc transfer de electroni. Substanța care cedează electroni se **oxidează** și este **reducător**; cea care îi primește se **reduce** și este **oxidant**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: 'În Zn + Cu²⁺ → Zn²⁺ + Cu, zincul este:'
+  options:
+  - id: a
+    text: reducător
+  - id: b
+    text: oxidant
+    feedback: Zincul cedează electroni, deci este reducător.
+  - id: c
+    text: catalizator
+    feedback: Zincul se consumă în reacție.
+  answer:
+    correct:
+    - a
+  on_correct: Zn cedează 2 electroni.
+  review_card: true

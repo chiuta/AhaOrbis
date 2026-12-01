@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-orv-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-orv-parabola-001
+title: 'Împărăția lui Dumnezeu: muștarul și aluatul'
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: imparatie-doar-viitor
+  description: Elevul crede că Împărăția lui Dumnezeu este doar o realitate din viitor, fără legătură cu viața de acum.
+- id: imparatie-teritoriu
+  description: Elevul crede că Împărăția lui Dumnezeu este un stat sau un teritoriu politic.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cu ce este asemănată Împărăția cerurilor în pilda din Matei 13:31-32?
+  options:
+  - id: a
+    text: Cu o comoară ascunsă într-un ogor cumpărat
+    feedback: Comoara este o altă pildă (Matei 13:44).
+  - id: b
+    text: Cu un grăunte de muștar, devenit arbore mare
+  - id: c
+    text: Cu o cetate întărită, apărată de ziduri înalte
+    feedback: Pilda nu folosește imaginea unei cetăți.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Împărăția pornește mică și crește.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cum înțelege tradiția ortodoxă cuvintele din Luca 17:21, „Împărăția lui Dumnezeu este înăuntrul vostru / în mijlocul vostru”?
+  options:
+  - id: a
+    text: Că Împărăția este un teritoriu cu granițe și armată
+    feedback: Hristos spune că Împărăția nu vine ca un stat vizibil, cu semne exterioare.
+    misconception: imparatie-teritoriu
+  - id: b
+    text: Că este deja prezentă în Hristos și în ucenicii Lui
+  - id: c
+    text: Că va veni abia după sfârșitul lumii, nu mai devreme
+    feedback: Textul o numește prezentă, nu doar viitoare.
+    misconception: imparatie-doar-viitor
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: potrivit tâlcuirii ortodoxe, Împărăția este deja lucrătoare, fără a fi un teritoriu.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Potrivit Evangheliei, Hristos începe predica spunând: „S-a apropiat Împărăția cerurilor” (Matei 4:17), iar în „Tatăl nostru” ne rugăm: „Vie Împărăția Ta”. Pildele grăuntelui de muștar și ale aluatului (Matei 13:31-33) arată o Împărăție care crește pe nesimțite. În tradiția ortodoxă, Împărăția se descoperă încă de acum în Biserică, mai ales în Sfânta Liturghie, și va fi desăvârșită la sfârșitul veacurilor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Ce arată pilda aluatului din Matei 13:33?
+  options:
+  - id: a
+    text: Că Împărăția lucrează pe nesimțite, din interior
+  - id: b
+    text: Că Împărăția se impune prin forță și constrângere
+    feedback: Aluatul lucrează lent și din interior.
+  - id: c
+    text: Că Împărăția este rezervată unui mic grup de aleși
+    feedback: Pilda arată dimpotrivă că aluatul străbate toată frământătura.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: aluatul arată creșterea tăcută a Împărăției.'
+  review_card: true
+serves:
+- XI.CS.1.1

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-tehnici-comunicare-inv-primar-de-132-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-feedback-util-132-001
+title: Feedbackul util în lecție
+concepts:
+- ped.a132-d1-2
+misconceptions:
+- id: feedback-etichetare
+  description: Feedbackul bun înseamnă doar să spui „bine” sau „rău”.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Un elev a dat un răspuns parțial corect. Care feedback ajută mai mult?
+  options:
+  - id: a
+    text: „Rău, trebuie să refaci tot răspunsul.”
+    feedback: Nu spune ce să îmbunătățești.
+    misconception: feedback-etichetare
+  - id: b
+    text: „Ai explicat bine primul pas; adaugă și un exemplu.”
+  - id: c
+    text: „Nu e bine, mai gândește-te puțin la el.”
+    feedback: Nu orientează elevul.
+    misconception: feedback-etichetare
+  answer:
+    correct:
+    - b
+  on_correct: Feedbackul util arată ce este bine și ce se poate îmbunătăți.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Sortează după utilitatea feedbackului.
+  items:
+  - id: i1
+    text: „Corect; poți spune și de ce?”
+  - id: i2
+    text: „Ai folosit corect termenul; adaugă un exemplu.”
+  - id: i3
+    text: „Foarte rău.”
+  - id: i4
+    text: „Nu e bine.”
+  categories:
+  - id: c1
+    text: feedback util
+  - id: c2
+    text: feedback puțin util
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Feedbackul util este specific și orientat spre pasul următor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: În conversațiile didactice, **feedbackul** completează schimbul dintre întrebarea învățătorului și răspunsul elevului. Este util când e **specific** (spune ce a mers bine), când oferă un **pas următor** și când respectă elevul.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Care feedback este cel mai specific?
+  options:
+  - id: a
+    text: „Bravo, ai lucrat foarte bine în ora asta!”
+    feedback: Nu spune ce a fost bine.
+    misconception: feedback-etichetare
+  - id: b
+    text: „Ai grupat corect cuvintele; verifică încă un cuvânt.”
+  - id: c
+    text: „Mai încearcă o dată, poate îți iese mai bine.”
+    feedback: Nu dă nicio direcție.
+    misconception: feedback-etichetare
+  answer:
+    correct:
+    - b
+  on_correct: Un feedback specific numește ce e corect și ce rămâne de verificat.
+  review_card: true
+serves:
+- XI.CS.1.2

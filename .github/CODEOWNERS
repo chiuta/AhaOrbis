@@ -1,0 +1,17 @@
+# Review routing (spec 07 §7.2). Replace the placeholder handle with real GitHub users/teams.
+# The last matching pattern wins, so the narrower rules (content/schema, governance, licences, CI) come after /content/.
+# Branch protection must require review by code owners AND the `content` check, otherwise a pull
+# request could edit the validator or the workflow that is meant to check it.
+/spec/              @MAINTAINER
+/curriculum/        @CURRICULUM-STEWARD
+/content/           @CONTENT-REVIEWERS
+/tools/             @MAINTAINER
+/.github/           @MAINTAINER
+/content/schema/    @MAINTAINER
+/governance/        @MAINTAINER
+/LICENSES/          @MAINTAINER
+/REUSE.toml         @MAINTAINER
+/DCO                @MAINTAINER
+/TRADEMARKS.md      @MAINTAINER
+/SECURITY.md        @MAINTAINER
+/site/              @MAINTAINER

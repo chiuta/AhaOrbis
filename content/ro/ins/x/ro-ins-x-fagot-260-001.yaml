@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-fagot-260-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-fagot-260-001
+title: 'Structura programei: Fagot, clasa a X-a'
+concepts:
+- ins.fagot-260-x-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'Programa de Fagot (clasa a X-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează X.CS.1.1, «Aplică tehnici interpretative variate (articulare, frazare, dinamică) în funcție de genul și stilul muzical abordat»?'
+  options:
+  - id: a
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: La Fagot (clasa a X-a) nu există competențe specifice fără competență generală; X.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.2: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate'
+    feedback: CG.2 acoperă alt aspect al pregătirii la Fagot; competența «Aplică tehnici interpretative variate (articulare, frazare, dinamică) în funcție de genul și stilul muzical abordat» este sub CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.1: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale'
+  answer:
+    correct:
+    - c
+  on_correct: 'X.CS.1.1 se află sub CG.1, «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale», în programa de Fagot a clasei a X-a.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: 'La planificarea unei teme de Fagot pentru clasa a X-a, trebuie precizată competența generală vizată de X.CS.1.2: «Analizează structura formală și limbajul muzical al pieselor studiate, identificând relațiile dintre teme, tonalități și fraze». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: 'CG.2: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate'
+    feedback: Textul indică CG.2, dar în programa clasei a X-a competența X.CS.1.2 aparține lui CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: Programa de Fagot (clasa a X-a) nu lasă competențe specifice nelegate; X.CS.1.2 aparține lui CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.1: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale'
+  answer:
+    correct:
+    - c
+  on_correct: 'Pentru Fagot, clasa a X-a, X.CS.1.2 contribuie la CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: 'Programa de **Fagot** pentru clasa a X-a are 2 competențe generale, 6 competențe specifice și 4 domenii de conținut (D1–D4). Legătura se citește de la specific la general: X.CS.1.3 («Manifestă control sonor și expresivitate prin utilizarea conștientă a elementelor de limbaj muzical») duce la CG.1. Așadar, la fiecare temă notează domeniul, apoi competențele specifice vizate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 3
+  prompt: 'În programa de Fagot pentru clasa a X-a, competența specifică X.CS.1.3 are textul «Manifestă control sonor și expresivitate prin utilizarea conștientă a elementelor de limbaj muzical». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: Fiecare competență specifică din programa de Fagot se leagă de o competență generală; X.CS.1.3 este sub CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.1: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale'
+  - id: c
+    text: 'CG.2: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate'
+    feedback: Acesta este textul lui CG.2; în programa de Fagot, X.CS.1.3 nu se leagă de CG.2, ci de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programa de Fagot pentru clasa a X-a, X.CS.1.3 se leagă de CG.1, «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

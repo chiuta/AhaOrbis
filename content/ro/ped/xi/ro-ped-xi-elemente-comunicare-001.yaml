@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-tehnici-comunicare-003-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-elemente-comunicare-001
+title: Elementele procesului de comunicare
+concepts:
+- ped.v1a003xi-d2-1
+misconceptions:
+- id: confuzie-elemente
+  description: Elevul nu înțelege rolul elementelor comunicării (cod comun, canal, feedback) în transmiterea și verificarea înțelegerii mesajului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Un învățător dă o instrucțiune, dar elevii nu o înțeleg. Ce element al comunicării lipsește probabil?
+  options:
+  - id: a
+    text: Un al doilea emițător al mesajului
+    feedback: Problema nu este numărul emițătorilor, ci înțelegerea mesajului.
+    misconception: confuzie-elemente
+  - id: b
+    text: Un canal mai lung de transmitere
+    feedback: Lungimea canalului nu este criteriul; contează înțelegerea.
+    misconception: confuzie-elemente
+  - id: c
+    text: Un cod comun, înțeles de ambele părți
+  answer:
+    correct:
+    - c
+  on_correct: Mesajul trebuie transmis într-un cod pe care îl înțeleg și emițătorul, și receptorul.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește elementul comunicării cu rolul lui.
+  left:
+  - id: l1
+    text: Emițător
+  - id: l2
+    text: Canal
+  - id: l3
+    text: Feedback
+  right:
+  - id: r1
+    text: cel care transmite mesajul
+  - id: r2
+    text: calea prin care circulă mesajul
+  - id: r3
+    text: reacția receptorului, care arată dacă mesajul a fost înțeles
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Comunicarea reușește când toate elementele funcționează împreună.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  prompt: Comunicarea educațională are **emițător**, **mesaj**, **cod**, **canal**, **receptor** și **feedback**. Blocajele apar când mesajul este neclar, codul nu este comun sau canalul este nepotrivit; feedbackul arată dacă mesajul a fost înțeles.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Ce poate face educatorul pentru a verifica dacă mesajul a fost înțeles?
+  options:
+  - id: a
+    text: Repetă același mesaj, mai tare, fără să întrebe
+    feedback: Fără feedback nu afli dacă mesajul a fost înțeles.
+    misconception: confuzie-elemente
+  - id: b
+    text: Cere copiilor să reformuleze ce au înțeles
+  - id: c
+    text: Trece la alt subiect imediat
+    feedback: Mesajul rămâne neverificat.
+    misconception: confuzie-elemente
+  answer:
+    correct:
+    - b
+  on_correct: Reformularea oferă feedback despre înțelegere.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

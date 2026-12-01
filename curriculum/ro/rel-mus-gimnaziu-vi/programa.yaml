@@ -1,0 +1,258 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie musulman, clasele V–VIII, OMEN 3393/2017, ministry-site file). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-mus-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul musulman, clasa a VI-a
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul musulman, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/07.03.2017); fișier de pe site-ul CNPEE (rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/gimnazial/21102024/3393_RELIGII%20MINORIT%C4%82%C8%9AI.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext -layout) from the ministry-site file '3393_RELIGII MINORITĂȚI.pdf' (rocnee.eu, CNPEE), whose pages read 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017' for the musulman cult, hence status official; the copy was NOT compared with the Monitorul Oficial nr. 164 bis/07.03.2017 itself. Read for clasa a VI-a: the three general competences, all specific competences of this class (own column of the text, spelling normalised to comma-below diacritics) and the topic titles of the content table (the bulleted items, bracketed explanations omitted; titles transcribed from the text and). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the bracketed sub-themes. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed. The 2017 text may have been superseded since. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Prezentarea cronologică a principalelor evenimente din viața și activitatea Preasfântului Mohammed, pe baza textelor din Coran
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Integrarea unor concepte specifice în prezentarea de evenimente religioase, istorice și culturale
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Selectarea de informații adecvate din surse și cu mijloace variate, pe teme cu relevanță moral-religioasă
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Prezentarea unor modele spirituale, pe baza unor texte religioase, literare studiate
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Relaționarea pozitivă cu colegii pentru rezolvarea unor activități, sarcini de învățare, situații-problemă, utilizând reguli de comportament moral-religios
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Analizarea unor moduri de manifestare a diversității religioase în viața personală, a grupurilor de apartenență, a comunității
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Asumarea unor responsabilități față de sine și față de ceilalți, prin raportarea la valorile moral-religioase
+- id: VI.CS.3.3
+  cg: CG.3
+  text: Analizarea rolului diferitelor sărbători și tradiții religioase în viața personală și a comunității, cu identificarea de elemente de specificitate pentru diferite comunități
+domenii:
+- id: D1
+  area: om-societate
+  title: Allah se face cunoscut omului
+  items:
+  - Cartea Sfântă Coranul cel Sublim
+  - Coranul, Cartea sfântă ce i-a fost revelată Preasfântului Mohammed
+  - Scrierea cărții sfinte
+  - Să cunoaștem Cartea sfântă
+  - Coranul este slova lui Allah
+- id: D2
+  area: om-societate
+  title: Iubirea lui Allah și răspunsul omului
+  items:
+  - Ce este ritualul de cult și de ce se face
+  - Ritualurile de cult le învățăm din Coran și de la Preasfântul Mohammed
+  - Comportamentul frumos și munca frumoasă sunt tot un ritual religios
+  - Ritualul de cult ne înfrumusețează comportamentul
+- id: D3
+  area: om-societate
+  title: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+  items:
+  - Începutul revelației
+  - Chemarea la mărturia credinței în unicitatea lui Allah
+  - Chemarea se răspândește; primii martiri
+  - Exodul la Medina
+- id: D4
+  area: om-societate
+  title: Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate
+  items:
+  - Primele valori morale și spirituale se învață în familie
+  - Relația dintre părinte și copil într-o familie
+  - Viața armonioasă între frați
+  - Întrajutorarea și respectul în familie
+  - Religia mea mă îndeamnă să-i respect pe cei mari și să-i ocrotesc pe cei mici
+  - Sărbătorile religioase în familie, prilej de bucurie și iubire
+concepte:
+- id: rel.vi-d1-1
+  domain: D1
+  title: Cartea Sfântă Coranul cel Sublim
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D1.1
+- id: rel.vi-d1-2
+  domain: D1
+  title: Coranul, Cartea sfântă ce i-a fost revelată Preasfântului Mohammed
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.vi-d1-1
+- id: rel.vi-d1-3
+  domain: D1
+  title: Scrierea cărții sfinte
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.vi-d1-2
+- id: rel.vi-d1-4
+  domain: D1
+  title: Să cunoaștem Cartea sfântă
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.vi-d1-3
+- id: rel.vi-d1-5
+  domain: D1
+  title: Coranul este slova lui Allah
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.vi-d1-4
+- id: rel.vi-d2-1
+  domain: D2
+  title: Ce este ritualul de cult și de ce se face
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.1
+- id: rel.vi-d2-2
+  domain: D2
+  title: Ritualurile de cult le învățăm din Coran și de la Preasfântul Mohammed
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.vi-d2-1
+- id: rel.vi-d2-3
+  domain: D2
+  title: Comportamentul frumos și munca frumoasă sunt tot un ritual religios
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.vi-d2-2
+- id: rel.vi-d2-4
+  domain: D2
+  title: Ritualul de cult ne înfrumusețează comportamentul
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.vi-d2-3
+- id: rel.vi-d3-1
+  domain: D3
+  title: Începutul revelației
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D3.1
+- id: rel.vi-d3-2
+  domain: D3
+  title: Chemarea la mărturia credinței în unicitatea lui Allah
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.vi-d3-1
+- id: rel.vi-d3-3
+  domain: D3
+  title: Chemarea se răspândește; primii martiri
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.vi-d3-2
+- id: rel.vi-d3-4
+  domain: D3
+  title: Exodul la Medina
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.vi-d3-3
+- id: rel.vi-d4-1
+  domain: D4
+  title: Primele valori morale și spirituale se învață în familie
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D4.1
+- id: rel.vi-d4-2
+  domain: D4
+  title: Relația dintre părinte și copil într-o familie
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.vi-d4-1
+- id: rel.vi-d4-3
+  domain: D4
+  title: Viața armonioasă între frați
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.vi-d4-2
+- id: rel.vi-d4-4
+  domain: D4
+  title: Întrajutorarea și respectul în familie
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.vi-d4-3
+- id: rel.vi-d4-5
+  domain: D4
+  title: Religia mea mă îndeamnă să-i respect pe cei mari și să-i ocrotesc pe cei mici
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.vi-d4-4
+- id: rel.vi-d4-6
+  domain: D4
+  title: Sărbătorile religioase în familie, prilej de bucurie și iubire
+  serves:
+  - VI.CS.3.3
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.vi-d4-5

@@ -1,0 +1,458 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-cs-matinfo-xii
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: cs
+  title: Matematică, clasele IX–XII, profilul real, specializarea matematică-informatică (TC+CS) – clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 5
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică, clasele a IX-a – a XII-a, trunchi comun și curriculum de specialitate (TC+CS), profilul real, specializarea matematică-informatică – anexa nr. 27
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 27
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Re-verified on 2026-12-01 against the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 27), the content page checked on the rendered page: the 6 CG, all 36 CS of class XII (compared word for word), the weekly hours (TC+CS 5 h, from the presentation note) and the content table of class XII. 6 domains (the numbered themes), 24 items = the table's bullets (3 + 6 + 2 + 3 + 5 + 5; footnote markers removed, the notes under the themes not modelled). 24 concepts, one per item; each serves the CS whose wording it actually supports, following the programme's own pattern (for each CG the CS x.1–x.6 treat, in order, composition laws, groups, conics, function graphs, primitives, definite integrals), instead of the rotation used before; prerequisites form an acyclic graph (primitives before definite integrals, integration methods before applications)."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Identificarea unor legi de compoziție și a proprietăților acestora pe mulțimile pe care sunt definite
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Identificarea unor grupuri sau subgrupuri în funcție de proprietățile legilor de compoziție definite pe diferite mulțimi
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Identificarea conicelor și a elementelor lor caracteristice
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Identificarea proprietăților unor funcții reprezentate în diferite moduri
+- id: XII.CS.1.5
+  cg: CG.1
+  text: Identificarea legăturilor dintre o funcție și derivata sau primitiva acesteia
+- id: XII.CS.1.6
+  cg: CG.1
+  text: Identificarea elementelor care conduc la calcularea și utilizarea unei integrale definite
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Compararea proprietăților unor legi de compoziție definite pe diferite mulțimi
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Compararea proprietăților unor grupuri definite pe diferite mulțimi
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Utilizarea definițiilor geometrice ale conicelor pentru a le deduce ecuațiile canonice
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Utilizarea definițiilor geometrice și a cunoștințelor de analiză matematică pentru determinarea asimptotelor unor funcții
+- id: XII.CS.2.5
+  cg: CG.2
+  text: Utilizarea unor concepte matematice pentru a stabili dacă o funcție admite sau nu primitive
+- id: XII.CS.2.6
+  cg: CG.2
+  text: Prelucrarea unor concepte matematice pe baza cărora se obțin metode pentru determinarea integralelor definite ale unor funcții
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Folosirea proprietăților operațiilor binare în calculele specifice structurilor algebrice de semigrup sau monoid
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Stabilirea structurii de grup sau subgrup a unei mulțimi, în raport cu diferite legi de compoziție
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Utilizarea unor algoritmi pentru reprezentarea grafică a conicelor
+- id: XII.CS.3.4
+  cg: CG.3
+  text: Prelucrarea calitativă a asimptotelor și proprietăților derivatei întâi și derivatei a doua ale unei funcții, în vederea trasării graficului acesteia
+- id: XII.CS.3.5
+  cg: CG.3
+  text: Prelucrarea unor concepte matematice pe baza cărora se obțin metode pentru determinarea primitivelor unor funcții
+- id: XII.CS.3.6
+  cg: CG.3
+  text: Aplicarea metodelor de calcul pentru determinarea integralei definite a unei funcții
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Stabilirea tipului de structură algebrică a unei mulțimi, prin verificarea proprietăților unor legi de compoziție concrete definite pe aceasta
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Folosirea unor procedee adecvate pentru soluționarea unor probleme specifice de teoria grupurilor
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Stabilirea elementelor unor configurații geometrice
+- id: XII.CS.4.4
+  cg: CG.4
+  text: Trasarea reprezentării grafice a unei funcții utilizând informațiile din tabelul său de variație și eventualele sale asimptote
+- id: XII.CS.4.5
+  cg: CG.4
+  text: Aplicarea unor metode de calcul adecvate pentru determinarea primitivelor unei funcții
+- id: XII.CS.4.6
+  cg: CG.4
+  text: Folosirea continuității sau a monotoniei unei funcții pentru a stabili proprietăți ale integralei sale definite
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Compararea proprietăților unor legi de compoziție în funcție de mulțimile pe care sunt definite
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Stabilirea unor morfisme sau izomorfisme de grupuri
+- id: XII.CS.5.3
+  cg: CG.5
+  text: Determinarea ecuațiilor unor conice cu diferite caracteristici particulare
+- id: XII.CS.5.4
+  cg: CG.5
+  text: Implementarea unei strategii pentru rezolvarea unor situații concrete, utilizând reprezentarea grafică a funcțiilor
+- id: XII.CS.5.5
+  cg: CG.5
+  text: Interpretarea proprietăților unei funcții și a metodelor de integrare, pentru a îi determina primitivele
+- id: XII.CS.5.6
+  cg: CG.5
+  text: Alegerea criteriilor adecvate pentru stabilirea integrabilității unei funcții
+- id: XII.CS.6.1
+  cg: CG.6
+  text: Utilizarea în alte domenii a proprietăților structurilor algebrice
+- id: XII.CS.6.2
+  cg: CG.6
+  text: Utilizarea grupurilor în aritmetică și în geometrie
+- id: XII.CS.6.3
+  cg: CG.6
+  text: Utilizarea funcțiilor integrabile pentru calcularea unor arii delimitate de conice
+- id: XII.CS.6.4
+  cg: CG.6
+  text: Modelarea unor situații concrete care conduc la studiul graficului unei funcții
+- id: XII.CS.6.5
+  cg: CG.6
+  text: Modelarea unor situații concrete care conduc la calcularea unei integrale nedefinite
+- id: XII.CS.6.6
+  cg: CG.6
+  text: Modelarea problemelor din diferite domenii prin utilizarea integralelor definite
+domenii:
+- id: D1
+  area: Matematică
+  title: Legi de compoziție
+  items:
+  - Lege de compoziție (operație algebrică binară), tabla operației, lege de compoziție indusă pe o submulțime; exemple remarcabile de legi de compoziție pe mulțimi de numere, pe mulțimea părților unei mulțimi oarecare, pe mulțimi de matrice și pe mulțimi de funcții
+  - 'Proprietățile legilor de compoziție: asociativitate, comutativitate, existența elementului neutru, elemente simetrizabile; semigrupuri și monoizi'
+  - Mulțimea ℤₙ a claselor de resturi modulo n, operațiile de adunare și înmulțire pe ℤₙ și proprietățile acestora
+- id: D2
+  area: Matematică
+  title: Grupuri
+  items:
+  - 'Grup, exemple remarcabile: grupuri de permutări, grupuri de matrice, grupul lui Klein, grupul aditiv ℤₙ, grupul multiplicativ U(ℤₙ), grupuri de transformări geometrice'
+  - Reguli de calcul într-un grup
+  - Subgrup
+  - Ordinul unui element al unui grup
+  - Grup finit, teorema lui Lagrange, subgrupul generat de un element al unui grup finit
+  - Morfism, izomorfism de grupuri
+- id: D3
+  area: Matematică
+  title: Conice
+  items:
+  - Cercul, elipsa, hiperbola, parabola; reprezentare grafică, proprietăți
+  - Intersecția unei conice cu o dreaptă, intersecția a două conice, tangenta printr-un punct al unei conice la aceasta
+- id: D4
+  area: Matematică
+  title: Reprezentarea grafică a funcțiilor
+  items:
+  - Asimptotele funcțiilor reale (orizontale, oblice, verticale)
+  - Reprezentarea grafică a funcțiilor
+  - Rezolvarea grafică a ecuațiilor; utilizarea reprezentării grafice a funcțiilor pentru determinarea numărului de soluții ale unei ecuații
+- id: D5
+  area: Matematică
+  title: Primitive
+  items:
+  - Primitivele unei funcții; teorema lui Darboux și legătura dintre proprietatea valorilor intermediare și funcțiile care au primitive; integrala nedefinită a unei funcții, proprietăți
+  - Primitivele unor funcții continue uzuale
+  - Formula de integrare prin părți
+  - Formula ∫(f∘u)(x)·u′(x) dx = (F∘u)(x) + 𝒞
+  - Primitivele funcțiilor raționale
+- id: D6
+  area: Matematică
+  title: Funcții integrabile
+  items:
+  - 'Diviziuni, sume Riemann; funcții integrabile, integrala definită; clase de funcții integrabile: funcții monotone și funcții continue (fără demonstrație); formula Leibniz-Newton; calculul limitelor unor șiruri folosind sume Riemann'
+  - 'Proprietățile funcțiilor integrabile: mărginire, liniaritate, monotonie, aditivitate în raport cu intervalul de integrare, proprietatea de ereditate, stabilitatea integralei față de modificarea valorilor funcției într-un număr finit de puncte'
+  - Teorema de medie, interpretare geometrică. Teorema de existență a primitivelor unei funcții continue
+  - 'Metode de integrare: integrarea prin părți, integrarea prin schimbare de variabilă'
+  - 'Aplicații: aria unei suprafețe plane, volumul unui corp de rotație, centrul de greutate al unei plăci plane omogene'
+concepte:
+- id: mat.xii-d1-1
+  domain: D1
+  title: Lege de compoziție, tabla operației, legi pe mulțimi de numere, părți, matrice și funcții
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  - XII.CS.5.1
+  covers:
+  - D1.1
+- id: mat.xii-d1-2
+  domain: D1
+  title: 'Proprietățile legilor de compoziție: semigrupuri și monoizi'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  - XII.CS.3.1
+  - XII.CS.4.1
+  - XII.CS.6.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.xii-d1-1
+- id: mat.xii-d1-3
+  domain: D1
+  title: 'Mulțimea ℤₙ a claselor de resturi modulo n: adunarea și înmulțirea'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.5.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.xii-d1-2
+- id: mat.xii-d2-1
+  domain: D2
+  title: 'Grup: definiție și exemple remarcabile'
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.2
+  - XII.CS.4.1
+  - XII.CS.6.2
+  covers:
+  - D2.1
+  prerequisites:
+  - mat.xii-d1-2
+- id: mat.xii-d2-2
+  domain: D2
+  title: Reguli de calcul într-un grup
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.xii-d2-1
+- id: mat.xii-d2-3
+  domain: D2
+  title: Subgrup
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.xii-d2-2
+- id: mat.xii-d2-4
+  domain: D2
+  title: Ordinul unui element al unui grup
+  serves:
+  - XII.CS.2.2
+  - XII.CS.4.2
+  covers:
+  - D2.4
+  prerequisites:
+  - mat.xii-d2-3
+- id: mat.xii-d2-5
+  domain: D2
+  title: Grup finit, teorema lui Lagrange, subgrupul generat de un element
+  serves:
+  - XII.CS.2.2
+  - XII.CS.4.2
+  - XII.CS.6.2
+  covers:
+  - D2.5
+  prerequisites:
+  - mat.xii-d2-4
+- id: mat.xii-d2-6
+  domain: D2
+  title: Morfism și izomorfism de grupuri
+  serves:
+  - XII.CS.2.2
+  - XII.CS.5.2
+  covers:
+  - D2.6
+  prerequisites:
+  - mat.xii-d2-5
+- id: mat.xii-d3-1
+  domain: D3
+  title: 'Cercul, elipsa, hiperbola, parabola: reprezentare grafică și proprietăți'
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.3
+  - XII.CS.3.3
+  - XII.CS.5.3
+  covers:
+  - D3.1
+- id: mat.xii-d3-2
+  domain: D3
+  title: Intersecția unei conice cu o dreaptă, intersecția a două conice, tangenta într-un punct
+  serves:
+  - XII.CS.4.3
+  - XII.CS.5.3
+  - XII.CS.6.3
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.xii-d3-1
+- id: mat.xii-d4-1
+  domain: D4
+  title: Asimptotele funcțiilor reale
+  serves:
+  - XII.CS.1.4
+  - XII.CS.2.4
+  - XII.CS.3.4
+  - XII.CS.4.4
+  covers:
+  - D4.1
+- id: mat.xii-d4-2
+  domain: D4
+  title: Reprezentarea grafică a funcțiilor
+  serves:
+  - XII.CS.1.4
+  - XII.CS.3.4
+  - XII.CS.4.4
+  - XII.CS.5.4
+  - XII.CS.6.4
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.xii-d4-1
+- id: mat.xii-d4-3
+  domain: D4
+  title: Rezolvarea grafică a ecuațiilor și numărul de soluții
+  serves:
+  - XII.CS.5.4
+  - XII.CS.6.4
+  covers:
+  - D4.3
+  prerequisites:
+  - mat.xii-d4-2
+- id: mat.xii-d5-1
+  domain: D5
+  title: Primitive, teorema lui Darboux, integrala nedefinită
+  serves:
+  - XII.CS.1.5
+  - XII.CS.2.5
+  - XII.CS.6.5
+  covers:
+  - D5.1
+- id: mat.xii-d5-2
+  domain: D5
+  title: Primitivele funcțiilor continue uzuale
+  serves:
+  - XII.CS.1.5
+  - XII.CS.3.5
+  - XII.CS.4.5
+  - XII.CS.6.5
+  covers:
+  - D5.2
+  prerequisites:
+  - mat.xii-d5-1
+- id: mat.xii-d5-3
+  domain: D5
+  title: Formula de integrare prin părți
+  serves:
+  - XII.CS.3.5
+  - XII.CS.4.5
+  - XII.CS.5.5
+  covers:
+  - D5.3
+  prerequisites:
+  - mat.xii-d5-2
+- id: mat.xii-d5-4
+  domain: D5
+  title: Formula de schimbare de variabilă pentru primitive
+  serves:
+  - XII.CS.3.5
+  - XII.CS.4.5
+  - XII.CS.5.5
+  covers:
+  - D5.4
+  prerequisites:
+  - mat.xii-d5-2
+- id: mat.xii-d5-5
+  domain: D5
+  title: Primitivele funcțiilor raționale
+  serves:
+  - XII.CS.4.5
+  - XII.CS.5.5
+  - XII.CS.6.5
+  covers:
+  - D5.5
+  prerequisites:
+  - mat.xii-d5-3
+  - mat.xii-d5-4
+- id: mat.xii-d6-1
+  domain: D6
+  title: Sume Riemann, funcții integrabile, integrala definită, formula Leibniz-Newton
+  serves:
+  - XII.CS.1.6
+  - XII.CS.2.6
+  - XII.CS.5.6
+  covers:
+  - D6.1
+  prerequisites:
+  - mat.xii-d5-2
+- id: mat.xii-d6-2
+  domain: D6
+  title: Proprietățile funcțiilor integrabile
+  serves:
+  - XII.CS.2.6
+  - XII.CS.4.6
+  - XII.CS.5.6
+  covers:
+  - D6.2
+  prerequisites:
+  - mat.xii-d6-1
+- id: mat.xii-d6-3
+  domain: D6
+  title: Teorema de medie și existența primitivelor unei funcții continue
+  serves:
+  - XII.CS.2.5
+  - XII.CS.4.6
+  covers:
+  - D6.3
+  prerequisites:
+  - mat.xii-d6-2
+- id: mat.xii-d6-4
+  domain: D6
+  title: 'Metode de integrare: prin părți și prin schimbare de variabilă'
+  serves:
+  - XII.CS.2.6
+  - XII.CS.3.6
+  covers:
+  - D6.4
+  prerequisites:
+  - mat.xii-d6-3
+  - mat.xii-d5-3
+  - mat.xii-d5-4
+- id: mat.xii-d6-5
+  domain: D6
+  title: 'Aplicații ale integralei definite: arii, volume, centru de greutate'
+  serves:
+  - XII.CS.3.6
+  - XII.CS.6.3
+  - XII.CS.6.6
+  covers:
+  - D6.5
+  prerequisites:
+  - mat.xii-d6-4
+  - mat.xii-d3-2

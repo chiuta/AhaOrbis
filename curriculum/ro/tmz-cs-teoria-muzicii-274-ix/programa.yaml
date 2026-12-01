@@ -1,0 +1,182 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-teoria-muzicii-274-ix
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Teoria muzicii (nivel avansat), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Teoria muzicii (nivel avansat), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 274 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 274
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 274) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex states 2 hours per week for secția instrumentală (pian și vioară), nivel mediu (annex 274, introduction). Assumption: the value applies to every class IX–XII. Audit 2026-12-01: the 7 domains of the class content table are modelled one by one with every bullet as an item (earlier two domain labels were merged and bullets were joined or lost); concept-to-CS links are the project's own layer."
+  hours_per_week:
+    IX: 2
+competente_generale:
+- id: CG.1
+  text: Identificarea elementelor de limbaj muzical în creațiile abordate
+- id: CG.2
+  text: Operarea cu elemente de limbaj muzical
+- id: CG.3
+  text: Valorificarea creativă a elementelor de limbaj muzical
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Sistematizarea unor elemente de limbaj muzical
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Descifrarea exemplelor muzicale, asocierea semnului cu sunetul
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Recunoașterea auditivă a elementelor de limbaj
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Reprezentarea grafică a elementelor de limbaj
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Aplicarea cunoștințelor de limbaj muzical
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Recunoașterea în creații muzicale a elementelor de limbaj muzical
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Corelarea elementelor de limbaj în compoziții originale
+domenii:
+- id: D1
+  area: Arte
+  title: Sunetul muzical
+  items:
+  - definirea sunetului muzical și a zgomotului
+  - 'proprietăți fizice ale sunetului: frecvența, continuitate în timp, amplitudinea, forma spectrală a vibrației'
+  - 'proprietățile fiziologice ale sunetului muzical: înălțime, durată, intensitate, timbru'
+- id: D2
+  area: Arte
+  title: Organizarea materialului sonor
+  items:
+  - scara generală sonoră, registre sonore, sistemul octavelor
+  - sisteme de identificare a sunetelor
+- id: D3
+  area: Arte
+  title: Elemente de notație muzicală
+  items:
+  - notația înălțimii
+  - notația duratei
+  - notația intensității
+  - notația timbrului
+- id: D4
+  area: Arte
+  title: Intervale
+  items:
+  - 'teoria intervalelor: criterii de clasificare'
+- id: D5
+  area: Arte
+  title: Sistemul tonal-funcțional
+  items:
+  - variantele majorului și minorului
+  - acordul de 3 sunete
+  - funcțiile armonice în tonalitate (tonică, dominantă și subdominantă)
+  - 'cadențe tonale: cadența autentică simplă, plagală și autentică compusă'
+- id: D6
+  area: Arte
+  title: Sistemul modal
+  items:
+  - 'scări modale: bitonii, bicordii, tricordii, tritonii, tetratonii si tetracordii'
+- id: D7
+  area: Arte
+  title: Problematica metro-ritmică
+  items:
+  - elemente constitutive ale ritmului muzical
+  - diviziunea normală și excepțională a valorilor binare
+  - măsurile de 5 și 7 timpi
+  - sincopa simetrică și asimetrică, sincopa falsă, contratimpul, anacruza
+concepte:
+- id: tmz.teoria-muzicii-274-ix-d1-1
+  domain: D1
+  title: Sunetul muzical
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+- id: tmz.teoria-muzicii-274-ix-d2-1
+  domain: D2
+  title: Organizarea materialului sonor
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.1
+  - D2.2
+  prerequisites:
+  - tmz.teoria-muzicii-274-ix-d1-1
+- id: tmz.teoria-muzicii-274-ix-d3-1
+  domain: D3
+  title: Elemente de notație muzicală
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.2
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  prerequisites:
+  - tmz.teoria-muzicii-274-ix-d2-1
+- id: tmz.teoria-muzicii-274-ix-d4-1
+  domain: D4
+  title: Intervale
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D4.1
+  prerequisites:
+  - tmz.teoria-muzicii-274-ix-d3-1
+- id: tmz.teoria-muzicii-274-ix-d5-1
+  domain: D5
+  title: Sistemul tonal-funcțional
+  serves:
+  - IX.CS.2.3
+  - IX.CS.3.2
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4
+  prerequisites:
+  - tmz.teoria-muzicii-274-ix-d4-1
+- id: tmz.teoria-muzicii-274-ix-d6-1
+  domain: D6
+  title: Sistemul modal
+  serves:
+  - IX.CS.2.3
+  - IX.CS.3.1
+  covers:
+  - D6.1
+  prerequisites:
+  - tmz.teoria-muzicii-274-ix-d5-1
+- id: tmz.teoria-muzicii-274-ix-d7-1
+  domain: D7
+  title: Problematica metro-ritmică
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D7.1
+  - D7.2
+  - D7.3
+  - D7.4
+  prerequisites:
+  - tmz.teoria-muzicii-274-ix-d6-1

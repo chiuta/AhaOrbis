@@ -1,0 +1,121 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (approved annex), read in full as text from a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-bio-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: bio
+  variant: gimnaziu
+  title: Biologie, clasa a VII-a, gimnaziu
+  grades:
+  - VII
+  hours_per_week:
+    VII: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: 'Programa școlară pentru Biologie, clasele a V-a – a VIII-a (anexă la OMEN 3393/28.02.2017; antetul copiei de pe lego.rdsor.ro: „Anexa nr. 2 la ordinul … nr. 3393 / 28.02.2017”)'
+    url: http://www.lego.rdsor.ro/Programe_Gimnaziu/27-Biologie.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of the 2017 gimnaziu programme for Biologie hosted on lego.rdsor.ro (a third-party copy; the PDF header reads 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393 / 28.02.2017', the document itself carries no Monitorul Oficial reference). Read: the 4 general competences, all 9 specific competences of class VII (wording as in the text, extraction spacing and cedilla letters normalised), hours per week (VII: 2, from the presentation note) and the content table (1 domains, 5 content headings; bullet points kept inside the heading in brackets, items condensed by the project and cut at about 170 characters). Not extracted: the learning-activity examples, the list of practical work and the methodological suggestions. Not compared with the Monitorul Oficial; not checked whether a later order replaced this programme. 'x.CS.n.m' codes and concept-to-CS links are the project's own layer. The lesson(s) are AI drafts and need a teacher's review. Audit 2026-12-01: CG.4 re-read from the programme (the running page footer had been appended to it)."
+competente_generale:
+- id: CG.1
+  text: Explorarea sistemelor biologice, a proceselor și a fenomenelor, cu instrumente și metode științifice
+- id: CG.2
+  text: Comunicarea adecvată în diferite contexte științifice și sociale
+- id: CG.3
+  text: Rezolvarea unor situații problemă din lumea vie, pe baza gândirii logice și a creativității
+- id: CG.4
+  text: Manifestarea unui stil de viață sănătos într-un mediu natural propice vieții
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Sistematizarea informațiilor din texte, filme, tabele, desene, scheme, utilizate ca surse pentru explorarea unor sisteme biologice, a unor procese și fenomene
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Realizarea independentă a unor activități de investigare pe baza unor fișe de lucru elaborate de elev
+- id: VII.CS.1.3
+  cg: CG.1
+  text: Asumarea de roluri în cadrul echipei pentru rezolvarea sarcinilor de lucru
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Interpretarea contextualizată a informațiilor științifice
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Expunerea, în cadrul unui grup, a informațiilor prezentate sub formă de modele, grafice, texte, produse artistice, cu mijloace TIC, utilizând adecvat terminologia specifică biologiei
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Realizarea unor modele ale sistemelor biologice
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Elaborarea unor algoritmi pentru realizarea unei investigații
+- id: VII.CS.4.1
+  cg: CG.4
+  text: Conceperea unor măsuri de menținere și promovare a unui stil de viață sănătos
+- id: VII.CS.4.2
+  cg: CG.4
+  text: Interpretarea relațiilor dintre propriul comportament și starea de sănătate
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Funcțiile fundamentale ale viețuitoarelor
+  items:
+  - 'Funcțiile de relație (Sensibilitatea și mișcarea la plante; Sistemul nervos la om: clasificare; alcătuire, funcții (encefalul, măduva spinării, nervii); neuronul - alcătuire și proprietăți; Organele de simț la om (ochi, ureche, nas, limbă, piele) - alcătuire, funcții; Particularități ale sensibilității la vertebrate; Glandele endocrine la om (hipofiză, tiroidă, pancreas endocrin, suprarenale) - localizare, principalii hormoni și efectele lor, disfuncții endocrine; Sistemul locomotor la om (tipuri de oase, compoziția și rolurile oaselor, scheletul, tipuri de articulații după mobilitate, principalele grupe de mușchi, proprietățile mușchilor, relația mușchi - oase - articulații în realizarea mișcării); Adaptări ale locomoției la diferite medii de viață (acvatic, terestru, aerian))'
+  - Integrarea funcțiilor de relație Elemente de igienă și de prevenire a îmbolnăvirilor (igiena vieții intelectuale, a organelor de simț și a sistemului locomotor)
+  - 'Funcția de reproducere (Reproducerea la plantele cu flori (structura și funcțiile florii la angiosperme, fructul, sămânța, germinația semințelor, creșterea și dezvoltarea plantelor); Înmulțirea vegetativă la plante, înmulțirea prin spori, înmulțirea prin înmugurire la drojdii, înmulțirea la bacterii; Modificări hormonale, somatice, afectiv-emoționale și comportamentale la vârsta pubertății; Reproducerea și sistemul reproducător la om; Autocunoaștere și responsabilitate în concepție și contracepție; Particularități ale reproducerii sexuate la vertebrate: pești - fecundația externă; amfibieni - dezvoltarea cu metamorfoză; reptile – fecundația internă, oul; păsări - fecundația internă, oul; comportamente de reproducere)'
+  - Elemente de igienă și de prevenire a îmbolnăvirilor sistemului reproducător la om, infecții cu transmitere sexuală
+  - 'Mecanisme de autoreglare: Feed-back, termoreglare, bioritmuri'
+concepte:
+- id: bio.vii-d1-1
+  domain: D1
+  title: 'Funcțiile de relație (Sensibilitatea și mișcarea la plante; Sistemul nervos la om: clasificare; alcătuire, funcții (encefalul, măduva spinării, nervii); neuronul -…'
+  serves:
+  - VII.CS.1.1
+  - VII.CS.3.1
+  covers:
+  - D1.1
+- id: bio.vii-d1-2
+  domain: D1
+  title: Integrarea funcțiilor de relație Elemente de igienă și de prevenire a îmbolnăvirilor (igiena vieții intelectuale, a organelor de simț și a sistemului locomotor)
+  serves:
+  - VII.CS.1.2
+  - VII.CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - bio.vii-d1-1
+- id: bio.vii-d1-3
+  domain: D1
+  title: Funcția de reproducere (Reproducerea la plantele cu flori (structura și funcțiile florii la angiosperme, fructul, sămânța, germinația semințelor, creșterea și…
+  serves:
+  - VII.CS.1.3
+  - VII.CS.4.1
+  covers:
+  - D1.3
+  prerequisites:
+  - bio.vii-d1-2
+- id: bio.vii-d1-4
+  domain: D1
+  title: Elemente de igienă și de prevenire a îmbolnăvirilor sistemului reproducător la om, infecții cu transmitere sexuală
+  serves:
+  - VII.CS.2.1
+  - VII.CS.4.2
+  covers:
+  - D1.4
+  prerequisites:
+  - bio.vii-d1-3
+- id: bio.vii-d1-5
+  domain: D1
+  title: 'Mecanisme de autoreglare: Feed-back, termoreglare, bioritmuri'
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - bio.vii-d1-4

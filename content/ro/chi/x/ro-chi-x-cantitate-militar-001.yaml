@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-militar-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-x-cantitate-militar-001
+title: Cantitatea de substanță și masa molară
+concepts:
+- chi.x-d3-5
+- chi.x-d1-1
+- chi.x-d1-10
+misconceptions:
+- id: m-invers-n
+  description: Elevul crede că, la masă molară constantă, masa probei scade atunci când cantitatea de substanță crește.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Se modelează masa unei substanțe în funcție de cantitatea ei $n$, la masă molară $M$ constantă ($m=n\cdot M$). Cum depinde $m$ de $n$?
+  options:
+  - id: a
+    text: 'Direct proporțional, cu graficul o dreaptă'
+  - id: b
+    text: 'Invers proporțional: masa scade când $n$ crește'
+    feedback: Din $m=n\cdot M$ se vede că, la $M$ constant, dublarea lui $n$ dublează $m$.
+    misconception: m-invers-n
+  - id: c
+    text: Nu depinde de $n$, ci numai de natura probei
+    feedback: Masa probei depinde de câți moli sunt luați; $M$ este doar factorul de proporționalitate.
+  answer:
+    correct:
+    - a
+  on_correct: La $M$ constant, $m=n\cdot M$ este o funcție liniară de $n$, cu panta $M$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Câte grame de metan $\mathrm{CH_4}$ ($M=16\ \text{g/mol}$) corespund cantității $n=3\ \text{mol}$?
+  answer:
+    value: 48
+  verify:
+    sympy: 3*16
+  hints:
+  - Folosește $m=n\cdot M$.
+  on_correct: $m=3\cdot16=48\ \text{g}$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Relația dintre mărimi are trei forme echivalente: $n=m/M$, $m=n\cdot M$ și $M=m/n$. Când se cunosc două mărimi, a treia se calculează direct; verifică mereu unitățile: $\text{g}/(\text{g/mol})=\text{mol}$. Pentru mai multe probe se poate întocmi un tabel $(n,\,m)$ cu raportul $m/n=M$ constant.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Dintr-un tabel de măsurători rezultă că o probă are $n=1{,}5\ \text{mol}$ și $m=90\ \text{g}$. Care este masa molară, în $\text{g/mol}$?
+  answer:
+    value: 60
+  verify:
+    sympy: 90/1.5
+  hints:
+  - Calculează raportul $m/n$.
+  on_correct: $M=m/n=90/1{,}5=60\ \text{g/mol}$ (valoare compatibilă cu acidul acetic, $\mathrm{CH_3COOH}$).
+serves:
+- X.CS.1.1
+- X.CS.3.1

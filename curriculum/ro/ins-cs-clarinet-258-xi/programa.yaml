@@ -1,0 +1,367 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-clarinet-258-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Clarinet (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Clarinet (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 258 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 258
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 258) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared against the page layout. Concept-to-CS links are the project's own layer (thematic). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited on 2026-12-01 against the page layout of the Monitorul Oficial text: content domains carry all their bullets, the repertoire table (REPERTORIU, SUGESTII) is modelled as one domain per category with one item per entry as printed (page headers, footers and column bleed removed), and concept-to-CS links are thematic (project layer)."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Integrează conștient elementele de tehnică și expresie în interpretarea lucrărilor de complexitate medie și ridicată
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Analizează limbajul muzical din perspectiva epocii, genului și stilului interpretativ
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Valorifică indicii de expresie din partitură pentru a reda fidel intenția compozitorului
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Valorifică resursele proprii de expresie și tehnică instrumentală pentru transmiterea intenției artistice
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Realizează interpretări personale, bazate pe înțelegerea contextului stilistic și istoric al lucrărilor
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Demonstrează autonomie și creativitate în abordarea repertoriului solistic și de ansamblu
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - controlul respirației și a susținerii în fraze lungi
+  - extinderea ambitusului și controlul asupra aerului și a ambușurii în supra acut
+  - echilibru între forța de suflare și claritatea sunetului, fără stridențe chiar și în nuanțe mari
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - identificarea structurilor formale și interpretarea lor
+  - respectarea stilului epocii în interpretarea lucrărilor
+  - aplicarea contrastelor expresive pentru redarea caracterului
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - repertoriul romantic pentru fagot și caracteristicile sale
+  - participarea la formații camerale
+  - conexiuni între muzica, poezie și dramaturgie
+- id: D4
+  area: Arte
+  title: 'Repertoriu (sugestii): Studii'
+  items:
+  - Béla Kovács, volumul de game si arpegii
+  - Ion Cudalbu, Game și Studii
+  - Carl Baermann, Game, Studii vol. II
+  - Dumitru Ungureanu, Vol. II
+  - Fritz Kroepsch, Studii vol. 1
+  - Fritz Kroepsch, studii vol. 2
+  - Hyacinthe Eléonore Klosé, volumul de 20 de studii caracteristice
+  - Hyacinthe Eléonore Klosé, volumul de 14 studii pentru clarinet
+  - Hyacinthe Eléonore Klosé, volumul 12 studii melodice
+  - Aurelio Magnani, 10 Capricii pentru clarinet
+  - Ivan Muller, metoda de 22 de studii pentru clarinet
+  - Studii de orchestră, solo-uri din metode
+- id: D5
+  area: Arte
+  title: 'Repertoriu (sugestii): Piese'
+  items:
+  - André Messager, Solo de concours
+  - Henri Rabaud, Solo de concours
+  - Michele Mangani, sonata pentru clarinet
+  - Marțian Negrea, Martie
+  - Carl Maria von Weber, Grand Duo concertant, p. II și III
+- id: D6
+  area: Arte
+  title: 'Repertoriu (sugestii): Sonate'
+  items:
+  - Johannes Brahms, Sonata nr. 1, p. I
+  - Camille Saint-Saëns, Sonata pentru clarinet, p.I
+- id: D7
+  area: Arte
+  title: 'Repertoriu (sugestii): Concerte'
+  items:
+  - Karl Stamitz, concertul nr. 12, pentru clarinet
+  - Carl Maria von Weber, Concertino pentru clarinet
+concepte:
+- id: ins.clarinet-258-xi-d1-1
+  domain: D1
+  title: controlul respirației și a susținerii în fraze lungi
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: ins.clarinet-258-xi-d1-2
+  domain: D1
+  title: extinderea ambitusului și controlul asupra aerului și a ambușurii în supra acut
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.clarinet-258-xi-d1-1
+- id: ins.clarinet-258-xi-d1-3
+  domain: D1
+  title: echilibru între forța de suflare și claritatea sunetului, fără stridențe chiar și în nuanțe mari
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.clarinet-258-xi-d1-2
+- id: ins.clarinet-258-xi-d2-1
+  domain: D2
+  title: identificarea structurilor formale și interpretarea lor
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.1
+- id: ins.clarinet-258-xi-d2-2
+  domain: D2
+  title: respectarea stilului epocii în interpretarea lucrărilor
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.clarinet-258-xi-d2-1
+- id: ins.clarinet-258-xi-d2-3
+  domain: D2
+  title: aplicarea contrastelor expresive pentru redarea caracterului
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.clarinet-258-xi-d2-2
+- id: ins.clarinet-258-xi-d3-1
+  domain: D3
+  title: repertoriul romantic pentru fagot și caracteristicile sale
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.1
+- id: ins.clarinet-258-xi-d3-2
+  domain: D3
+  title: participarea la formații camerale
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.clarinet-258-xi-d3-1
+- id: ins.clarinet-258-xi-d3-3
+  domain: D3
+  title: conexiuni între muzica, poezie și dramaturgie
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.clarinet-258-xi-d3-2
+- id: ins.clarinet-258-xi-d4-1
+  domain: D4
+  title: Béla Kovács, volumul de game si arpegii
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.1
+- id: ins.clarinet-258-xi-d4-2
+  domain: D4
+  title: Ion Cudalbu, Game și Studii
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ins.clarinet-258-xi-d4-1
+- id: ins.clarinet-258-xi-d4-3
+  domain: D4
+  title: Carl Baermann, Game, Studii vol. II
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ins.clarinet-258-xi-d4-2
+- id: ins.clarinet-258-xi-d4-4
+  domain: D4
+  title: Dumitru Ungureanu, Vol. II
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.4
+  prerequisites:
+  - ins.clarinet-258-xi-d4-3
+- id: ins.clarinet-258-xi-d4-5
+  domain: D4
+  title: Fritz Kroepsch, Studii vol. 1
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.5
+  prerequisites:
+  - ins.clarinet-258-xi-d4-4
+- id: ins.clarinet-258-xi-d4-6
+  domain: D4
+  title: Fritz Kroepsch, studii vol. 2
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.6
+  prerequisites:
+  - ins.clarinet-258-xi-d4-5
+- id: ins.clarinet-258-xi-d4-7
+  domain: D4
+  title: Hyacinthe Eléonore Klosé, volumul de 20 de studii caracteristice
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.7
+  prerequisites:
+  - ins.clarinet-258-xi-d4-6
+- id: ins.clarinet-258-xi-d4-8
+  domain: D4
+  title: Hyacinthe Eléonore Klosé, volumul de 14 studii pentru clarinet
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.8
+  prerequisites:
+  - ins.clarinet-258-xi-d4-7
+- id: ins.clarinet-258-xi-d4-9
+  domain: D4
+  title: Hyacinthe Eléonore Klosé, volumul 12 studii melodice
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.9
+  prerequisites:
+  - ins.clarinet-258-xi-d4-8
+- id: ins.clarinet-258-xi-d4-10
+  domain: D4
+  title: Aurelio Magnani, 10 Capricii pentru clarinet
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.10
+  prerequisites:
+  - ins.clarinet-258-xi-d4-9
+- id: ins.clarinet-258-xi-d4-11
+  domain: D4
+  title: Ivan Muller, metoda de 22 de studii pentru clarinet
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.11
+  prerequisites:
+  - ins.clarinet-258-xi-d4-10
+- id: ins.clarinet-258-xi-d4-12
+  domain: D4
+  title: Studii de orchestră, solo-uri din metode
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.12
+  prerequisites:
+  - ins.clarinet-258-xi-d4-11
+- id: ins.clarinet-258-xi-d5-1
+  domain: D5
+  title: André Messager, Solo de concours
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D5.1
+- id: ins.clarinet-258-xi-d5-2
+  domain: D5
+  title: Henri Rabaud, Solo de concours
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D5.2
+  prerequisites:
+  - ins.clarinet-258-xi-d5-1
+- id: ins.clarinet-258-xi-d5-3
+  domain: D5
+  title: Michele Mangani, sonata pentru clarinet
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D5.3
+  prerequisites:
+  - ins.clarinet-258-xi-d5-2
+- id: ins.clarinet-258-xi-d5-4
+  domain: D5
+  title: Marțian Negrea, Martie
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D5.4
+  prerequisites:
+  - ins.clarinet-258-xi-d5-3
+- id: ins.clarinet-258-xi-d5-5
+  domain: D5
+  title: Carl Maria von Weber, Grand Duo concertant, p. II și III
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D5.5
+  prerequisites:
+  - ins.clarinet-258-xi-d5-4
+- id: ins.clarinet-258-xi-d6-1
+  domain: D6
+  title: Johannes Brahms, Sonata nr. 1, p. I
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D6.1
+- id: ins.clarinet-258-xi-d6-2
+  domain: D6
+  title: Camille Saint-Saëns, Sonata pentru clarinet, p.I
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ins.clarinet-258-xi-d6-1
+- id: ins.clarinet-258-xi-d7-1
+  domain: D7
+  title: Karl Stamitz, concertul nr. 12, pentru clarinet
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D7.1
+- id: ins.clarinet-258-xi-d7-2
+  domain: D7
+  title: Carl Maria von Weber, Concertino pentru clarinet
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D7.2
+  prerequisites:
+  - ins.clarinet-258-xi-d7-1

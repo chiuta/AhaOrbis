@@ -1,0 +1,115 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Not releasable until reviewers are registered (spec 08, ADR 0013).
+schema: heurion/lesson@0.2
+id: ro-lcl-ix-declinarea-i-001
+title: 'Rosa, rosae, rosam: cine face și cine suferă acțiunea?'
+lang: ro
+programme: ro-lcl-other-ix
+grade: IX
+concepts:
+- lcl.declinarea-i
+- lcl.propozitie
+serves:
+- IX.CS.1.1
+- IX.CS.2.1
+- IX.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordinea-cuvintelor
+  description: Elevul stabilește subiectul după ordinea cuvintelor, ca în română, nu după caz.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: În propoziția latină **Puella rosam amat**, care cuvânt este complementul direct (cel iubit)?
+  options:
+  - id: a
+    text: rosam
+  - id: b
+    text: puella
+    feedback: '*Puella* este la nominativ: ea este cea care iubește.'
+    misconception: ordinea-cuvintelor
+  - id: c
+    text: amat
+    feedback: Verbul este predicatul, nu complementul direct.
+    misconception: ordinea-cuvintelor
+  answer:
+    correct:
+    - a
+  on_correct: '*Rosam* este la acuzativ: complement direct. Se traduce „Fata iubește trandafirul”.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Potrivește cazul cu funcția lui de bază.
+  left:
+  - id: l1
+    text: nominativ
+  - id: l2
+    text: genitiv
+  - id: l3
+    text: acuzativ
+  - id: l4
+    text: vocativ
+  right:
+  - id: r1
+    text: subiect
+  - id: r2
+    text: posesor („al, a lui”)
+  - id: r3
+    text: complement direct
+  - id: r4
+    text: adresare
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Cazul spune funcția cuvântului, nu locul lui în propoziție.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: '**Declinarea I** (rosa): nominativ *rosa*, genitiv *rosae*, acuzativ *rosam*. Terminația (nu ordinea) arată funcția: *Puella rosam amat* = *Rosam puella amat*.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Cum se traduce **Rosam puella amat**?
+  options:
+  - id: a
+    text: Trandafirul iubește fata.
+    feedback: Ar fi *Rosa puellam amat*.
+    misconception: ordinea-cuvintelor
+  - id: b
+    text: Fata iubește trandafirul.
+  - id: c
+    text: Fetele iubesc trandafirul.
+    feedback: Subiectul *puella* este la singular, nu la plural.
+    misconception: ordinea-cuvintelor
+  answer:
+    correct:
+    - b
+  on_correct: 'Terminațiile contează: *puella* (nom.) este subiectul.'
+  review_card: true

@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-efs-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-efs-vi-incalzirea-001
+title: 'Pulsul: de la 15 secunde la un minut'
+concepts:
+- efs.d2-5
+misconceptions:
+- id: puls-15s
+  description: Elevul raportează numărul de bătăi numărate în 15 secunde drept puls pe minut, fără a-l înmulți cu 4.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: 'Pulsul (frecvența cardiacă) se exprimă, de obicei, în:'
+  options:
+  - id: a
+    text: bătăi pe oră
+    feedback: O oră este prea lungă pentru o măsurare practică; se folosește minutul.
+  - id: b
+    text: bătăi pe secundă
+    feedback: Valoarea pe secundă este mică; se exprimă pe minut.
+  - id: c
+    text: bătăi pe minut
+  answer:
+    correct:
+    - c
+  on_correct: Pulsul se raportează la un minut.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.1.1
+  difficulty: 2
+  prompt: După efort, un elev numără **20 de bătăi în 15 secunde**. Care este pulsul, în bătăi pe minut?
+  answer:
+    value: 80
+  verify:
+    sympy: 20*4
+  hints:
+  - Un minut are 4 intervale de 15 secunde.
+  on_correct: $20\cdot 4=80$ bătăi/minut.
+  on_wrong:
+  - match: 20
+    feedback: Ai folosit direct numărul din 15 secunde. Un minut are 60 de secunde, deci înmulțești cu 4.
+    misconception: puls-15s
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.1
+  prompt: '**Măsurarea pulsului:** numeri bătăile pe un interval cunoscut (de exemplu 15 secunde) și raportezi la un minut: $P = n \cdot \frac{60}{t}$. Notează valorile în jurnalul personal și compară-le cu valorile de referință pentru vârstă și sex.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.1.1
+  difficulty: 2
+  prompt: Un elev numără **22 de bătăi în 15 secunde**. Care este pulsul, în bătăi pe minut?
+  answer:
+    value: 88
+  verify:
+    sympy: 22*4
+  hints:
+  - Înmulțește cu 4.
+  on_correct: $22\cdot 4=88$ bătăi/minut.
+  review_card: true
+serves:
+- VI.CS.1.1

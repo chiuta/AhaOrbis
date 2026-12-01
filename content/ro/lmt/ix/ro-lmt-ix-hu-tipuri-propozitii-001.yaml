@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-hugram-pg-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-hu-tipuri-propozitii-001
+title: Tipuri de propoziții după scopul comunicării
+concepts:
+- lmt.hugram-pg-d1-7
+misconceptions:
+- id: semn-tip
+  description: Elevul nu stabilește tipul propoziției după funcția ei comunicativă (informare, întrebare, ordin), ci după alte indicii, de exemplu forma sau punctuația.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.2
+  difficulty: 1
+  prompt: Ce tip de propoziție este *Jössz holnap?*
+  options:
+  - id: a
+    text: interogativă
+  - id: b
+    text: imperativă
+    feedback: Nu dă un ordin, ci pune o întrebare.
+    misconception: semn-tip
+  - id: c
+    text: enunțiativă
+    feedback: Nu afirmă ceva, ci întreabă.
+    misconception: semn-tip
+  answer:
+    correct:
+    - a
+  on_correct: Întrebarea este propoziția interogativă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.3.2
+  difficulty: 2
+  prompt: Sortează propozițiile după funcție.
+  items:
+  - id: i1
+    text: Ma esik az eső.
+  - id: i2
+    text: Hova mész?
+  - id: i3
+    text: Gyere ide!
+  - id: i4
+    text: Szép idő van.
+  categories:
+  - id: c1
+    text: enunțiativă
+  - id: c2
+    text: interogativă
+  - id: c3
+    text: imperativă
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c1
+  on_correct: Enunțiativa afirmă, interogativa întreabă, imperativa cere ceva.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.2
+  prompt: 'Funcția comunicativă decide tipul propoziției: **enunțiativă** (informează), **interogativă** (întreabă), **imperativă** (cere), **exclamativă**, **condițional-optativă**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.2
+  difficulty: 1
+  prompt: Ce tip este *Gyere ide!*?
+  options:
+  - id: a
+    text: interogativă
+    feedback: Nu pune o întrebare.
+    misconception: semn-tip
+  - id: b
+    text: enunțiativă
+    feedback: Nu informează, ci cere ceva.
+    misconception: semn-tip
+  - id: c
+    text: imperativă
+  answer:
+    correct:
+    - c
+  on_correct: 'Cere cuiva să vină: imperativă.'
+  review_card: true
+serves:
+- IX.CS.3.2

@@ -1,0 +1,118 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-psihopedagogia-educatiei-031-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-paradigme-invatare-031-001
+title: Teoreticieni și paradigme ale învățării
+concepts:
+- ped.v2a031xii-d2-1
+misconceptions:
+- id: paradigme
+  description: Elevul atribuie conceptele de învățare altor autori.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: Ivan Pavlov a studiat învățarea prin asocierea unui stimul neutru cu unul necondiționat. Cum se numește acest tip de învățare?
+  options:
+  - id: a
+    text: Condiționare operantă
+    feedback: Condiționarea operantă (Skinner) leagă comportamentul de consecințele lui.
+    misconception: paradigme
+  - id: b
+    text: Condiționare clasică
+  - id: c
+    text: Învățare prin descoperire
+    feedback: Învățarea prin descoperire este asociată cu Jerome Bruner.
+    misconception: paradigme
+  answer:
+    correct:
+    - b
+  on_correct: Asocierea stimulilor este condiționarea clasică (Pavlov).
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Potrivește autorul cu conceptul.
+  left:
+  - id: l1
+    text: Ivan Pavlov
+  - id: l2
+    text: B. F. Skinner
+  - id: l3
+    text: Jean Piaget
+  - id: l4
+    text: Jerome Bruner
+  - id: l5
+    text: David Ausubel
+  right:
+  - id: r1
+    text: condiționare clasică
+  - id: r2
+    text: condiționare operantă
+  - id: r3
+    text: stadiile dezvoltării cognitive
+  - id: r4
+    text: învățare prin descoperire
+  - id: r5
+    text: învățare semnificativă
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+    - left: l5
+      right: r5
+  on_correct: Fiecare autor este asociat cu o contribuție cunoscută.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: 'Paradigmele învățării diferă prin accent: **asociaționistă** (Pavlov: condiționarea clasică; Skinner: condiționarea operantă), **cognitivistă** (Piaget: stadiile; Bruner: învățarea prin descoperire; Ausubel: învățarea semnificativă). Fiecare explică alt aspect al învățării.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Profesorul laudă un elev imediat după un răspuns bun, ca acesta să îl repete. Ce mecanism din teoria lui Skinner este folosit?
+  options:
+  - id: a
+    text: Condiționarea clasică
+    feedback: Aceasta presupune asocierea de stimuli, nu consecința unui comportament.
+    misconception: paradigme
+  - id: b
+    text: Stadiul operațiilor concrete
+    feedback: Este un concept din teoria lui Piaget, nu al lui Skinner.
+    misconception: paradigme
+  - id: c
+    text: Întărirea pozitivă
+  answer:
+    correct:
+    - c
+  on_correct: Consecința plăcută care crește probabilitatea comportamentului este întărirea pozitivă.
+  review_card: true
+serves:
+- XII.CS.2.1

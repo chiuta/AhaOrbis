@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stia-cs-timpuriu-primar-167-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stia-xi-inv-167-001
+title: Etapele unei investigații științifice
+concepts:
+- stia.cs-timpuriu-primar-167-d1-1
+misconceptions:
+- id: concluzie-prima
+  description: 'Elevul nu respectă logica investigației: trage concluzii înainte de date sau observă și modifică variabile fără întrebare și fără control.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Proiectezi o activitate ȘTIAM pentru copii de grădiniță: „Se scufundă sau plutește?”. Ce pregătești mai întâi pentru investigația copiilor?'
+  options:
+  - id: a
+    text: Le spun copiilor răspunsul corect și îl notăm pe tablă
+    feedback: Răspunsul dat dinainte elimină investigația; copiii nu mai au nimic de verificat.
+    misconception: concluzie-prima
+  - id: b
+    text: O întrebare-problemă la care copiii să formuleze propriile presupuneri
+  - id: c
+    text: Cer copiilor să deseneze un obiect și să-l coloreze
+    feedback: Desenul fără o întrebare nu ghidează explorarea materialelor.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - b
+  on_correct: Activitatea ȘTIAM pornește de la o întrebare care îi invită pe copii să facă presupuneri.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele pe care le parcurg copiii în activitatea „Se scufundă sau plutește?”.
+  items:
+  - id: e1
+    text: Întrebarea-problemă a educatoarei sau a învățătoarei
+  - id: e2
+    text: Presupunerile copiilor despre obiecte
+  - id: e3
+    text: Încercarea obiectelor în vasul cu apă
+  - id: e4
+    text: 'Sortarea obiectelor în două cercuri: plutesc / se scufundă'
+  - id: e5
+    text: Explicarea rezultatului în cuvintele copiilor
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Explicația copiilor vine după ce au încercat și au sortat obiectele.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: În activitățile ȘTIAM pentru preșcolari și clasele primare, **presupunerea** este ipoteza copilului, exprimată simplu („Cred că piatra se scufundă”). Cadrul didactic schimbă pe rând un singur lucru (de exemplu materialul obiectului) și ghidează prin întrebări, fără să dea răspunsul. **Explicația** copiilor se leagă de ce au observat.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: La proba cu apa, de ce le propui copiilor să încerce obiecte din materiale diferite, dar de aceeași mărime?
+  options:
+  - id: a
+    text: ca să știe copiii că obiectele mari se scufundă mereu
+    feedback: Mărimea este tocmai ce se ține constant; nu este ce se demonstrează.
+  - id: b
+    text: ca să poată lega rezultatul de material, nu de mărime
+    misconception: concluzie-prima
+  - id: c
+    text: ca activitatea să se termine înaintea orei de masă
+    feedback: Timpul nu este un criteriu științific; contează să poată fi izolat un factor.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - b
+  on_correct: Copiii pot astfel atribui plutirea materialului, nu mărimii.
+  review_card: true
+serves:
+- XI.CS.1.1

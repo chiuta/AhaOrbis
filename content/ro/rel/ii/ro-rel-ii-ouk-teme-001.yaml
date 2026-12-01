@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ouk-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10oukii-d1-2
+id: ro-rel-ii-ouk-teme-001
+title: Îl am pe Dumnezeu în minte și în suflet, în fiecare zi
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Tema „Îl am pe Dumnezeu în minte și în suflet, în fiecare zi” face parte, în programa de la clasa a II-a, din domeniul...
+  options:
+  - id: a
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: b
+    text: Dumnezeu se face cunoscut omului
+    feedback: 'Acesta este alt domeniu al programei; în el se află, de exemplu, „Dumnezeu ne iubește pe toți”.'
+    misconception: amestec-domenii
+  - id: c
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Iertarea celor care ne fac rău”.
+  answer:
+    correct:
+    - a
+  on_correct: Tema este în domeniul „Iubirea lui Dumnezeu și răspunsul omului”.
+  serves:
+  - II.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Îl am pe Dumnezeu în minte și în suflet, în fiecare zi
+  - id: i2
+    text: Iubirea, sentimentul cel mai înalt al omului
+  - id: i3
+    text: Dumnezeu ne iubește pe toți
+  - id: i4
+    text: Dumnezeu ne ajută să Îl cunoaștem și să Îl iubim
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două teme țin de „Iubirea lui Dumnezeu și răspunsul omului”, ultimele două de „Dumnezeu se face cunoscut omului”.
+  serves:
+  - II.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Iubirea lui Dumnezeu și răspunsul omului** (clasa a II-a), programa enumeră, printre altele: Iubirea, sentimentul cel mai înalt al omului; Îl am pe Dumnezeu în minte și în suflet, în fiecare zi; Rugăciunile de mulțumire și de laudă aduse lui Dumnezeu; Darul, dovadă a iubirii noastre față de Dumnezeu; Ajutorul oferit celorlalți, semn al iubirii față de Dumnezeu.'
+  serves:
+  - II.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme NU face parte din domeniul „Iubirea lui Dumnezeu și răspunsul omului”?
+  options:
+  - id: a
+    text: Dumnezeu ne iubește pe toți
+  - id: b
+    text: Iubirea, sentimentul cel mai înalt al omului
+    feedback: Este o temă a acestui domeniu.
+  - id: c
+    text: Darul, dovadă a iubirii noastre față de Dumnezeu
+    feedback: Este o temă a acestui domeniu.
+  answer:
+    correct:
+    - a
+  on_correct: „Dumnezeu ne iubește pe toți” este în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - II.CS.1.2
+serves:
+- II.CS.1.2

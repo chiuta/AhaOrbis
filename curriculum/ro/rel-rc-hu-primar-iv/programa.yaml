@@ -1,0 +1,312 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie romano-catolic HU, III–IV, OMEN 5001/2014 annex 3). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-rc-hu-primar-iv
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul romano-catolic de limba maghiară, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul romano-catolic de limba maghiară, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu, fișierul OMEN 5001_RELIGII.pdf)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) and, for the content tables, from page images, from the ministry-published PDF compilation of the approved programmes (OMEN 5001_RELIGII.pdf, hosted on rocnee.eu, the site of the național curriculum and assessment centre). The title page of the cult's programme says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5001 / 02.12.2014', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a IV-a: the three general competences, the specific competences of this class (own column of the table, spelling normalised to comma-below diacritics) and the topic titles of the content table (four domains, from the Romanian translation of the content table (the table in Hungarian was not transcribed); the dash-marked topic lines of this class column). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the explanatory parentheses of topics, prayers, biblical texts, methodological suggestions. Concept-to-CS links and the domain-to-competence mapping are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Formularea unor opinii cu semnificație religioasă, exprimate în raport cu diferite situații de viață, prin apelul la experiența proprie
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Sintetizarea principalelor îndatoriri ale unui creștin, pe baza valorificării unor situații din viața cotidiană, a exemplelor unor persoane din Biblie și a unor sfinți
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Descrierea comportamentelor relaționale din cadrul grupurilor de apartenență
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Analizarea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Analiza posibilităților de participare și implicare personală în evenimentele religioase din viața comunității
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu conținuturi și semnificații religioase, din viața creștinilor
+domenii:
+- id: D1
+  area: om-societate
+  title: Revelația divină și poporul ales
+  items:
+  - Abraham – părintele celor ce cred în Dumnezeu
+  - Isac
+  - Iacob – Iosif și frații lui
+  - Chemarea lui Moise
+  - Prima noapte de Paști
+  - Călătoria în pustiu
+  - Alianța
+  - Țara Făgăduinței – Canaan
+- id: D2
+  area: om-societate
+  title: Epoca regilor
+  items:
+  - Saul
+  - David
+  - Solomon
+- id: D3
+  area: om-societate
+  title: Profeții și exilul babilonian
+  items:
+  - Roboam și Ieroboam
+  - Ilie, profet al Regatului de Nord
+  - Profetul Elisei
+  - Profetul Isaia
+  - Profetul Ieremia
+  - Profetul Ezechiel
+  - Profetul Daniel
+  - Tobia
+  - Întoarcerea la Ierusalim
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Adventus Domini
+  - Dumnezeu o alege pe Sfânta Fecioară Maria ca Mamă a lui Isus
+  - Dumnezeu ni-l trimite pe Mântuitor
+  - Patima, moartea și învierea lui Isus
+  - Duminica Paștelui
+concepte:
+- id: rel.z11rchuiv-d1-1
+  domain: D1
+  title: Abraham – părintele celor ce cred în Dumnezeu
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z11rchuiv-d1-2
+  domain: D1
+  title: Isac
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z11rchuiv-d1-1
+- id: rel.z11rchuiv-d1-3
+  domain: D1
+  title: Iacob – Iosif și frații lui
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z11rchuiv-d1-2
+- id: rel.z11rchuiv-d1-4
+  domain: D1
+  title: Chemarea lui Moise
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z11rchuiv-d1-3
+- id: rel.z11rchuiv-d1-5
+  domain: D1
+  title: Prima noapte de Paști
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z11rchuiv-d1-4
+- id: rel.z11rchuiv-d1-6
+  domain: D1
+  title: Călătoria în pustiu
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z11rchuiv-d1-5
+- id: rel.z11rchuiv-d1-7
+  domain: D1
+  title: Alianța
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.z11rchuiv-d1-6
+- id: rel.z11rchuiv-d1-8
+  domain: D1
+  title: Țara Făgăduinței – Canaan
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.z11rchuiv-d1-7
+- id: rel.z11rchuiv-d2-1
+  domain: D2
+  title: Saul
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z11rchuiv-d2-2
+  domain: D2
+  title: David
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z11rchuiv-d2-1
+- id: rel.z11rchuiv-d2-3
+  domain: D2
+  title: Solomon
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z11rchuiv-d2-2
+- id: rel.z11rchuiv-d3-1
+  domain: D3
+  title: Roboam și Ieroboam
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z11rchuiv-d3-2
+  domain: D3
+  title: Ilie, profet al Regatului de Nord
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z11rchuiv-d3-1
+- id: rel.z11rchuiv-d3-3
+  domain: D3
+  title: Profetul Elisei
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z11rchuiv-d3-2
+- id: rel.z11rchuiv-d3-4
+  domain: D3
+  title: Profetul Isaia
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z11rchuiv-d3-3
+- id: rel.z11rchuiv-d3-5
+  domain: D3
+  title: Profetul Ieremia
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z11rchuiv-d3-4
+- id: rel.z11rchuiv-d3-6
+  domain: D3
+  title: Profetul Ezechiel
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z11rchuiv-d3-5
+- id: rel.z11rchuiv-d3-7
+  domain: D3
+  title: Profetul Daniel
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.z11rchuiv-d3-6
+- id: rel.z11rchuiv-d3-8
+  domain: D3
+  title: Tobia
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.8
+  prerequisites:
+  - rel.z11rchuiv-d3-7
+- id: rel.z11rchuiv-d3-9
+  domain: D3
+  title: Întoarcerea la Ierusalim
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.9
+  prerequisites:
+  - rel.z11rchuiv-d3-8
+- id: rel.z11rchuiv-d4-1
+  domain: D4
+  title: Adventus Domini
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z11rchuiv-d4-2
+  domain: D4
+  title: Dumnezeu o alege pe Sfânta Fecioară Maria ca Mamă a lui Isus
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z11rchuiv-d4-1
+- id: rel.z11rchuiv-d4-3
+  domain: D4
+  title: Dumnezeu ni-l trimite pe Mântuitor
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z11rchuiv-d4-2
+- id: rel.z11rchuiv-d4-4
+  domain: D4
+  title: Patima, moartea și învierea lui Isus
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z11rchuiv-d4-3
+- id: rel.z11rchuiv-d4-5
+  domain: D4
+  title: Duminica Paștelui
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z11rchuiv-d4-4

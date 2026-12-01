@@ -1,0 +1,390 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted; a teacher / native speaker of the language must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-ucraineana-filologie-x
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: tc+cs
+  title: Limba și literatura ucraineană maternă, filologie (TC+CS), clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 5
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 141: Programa școlară Limba și literatura ucraineană maternă, filologie (TC+CS), clasa a X-a (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_141_Limba_si_literatura_ucraineana_X_filologie_TC_CS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the copy of the project published on rocnee.eu on 21 May 2026 (Anexa nr. 141); it is a consultation draft with no order number, so the status stays draft-consultation and it was not compared with any approved text. Taken over: the general competences, all specific competences (16 CS; spelling normalised to comma-below diacritics, extraction spacing repaired) and the content domains and items re-extracted on 2026-12-01 from the 'Conținuturi trunchi comun' column of the table (every bullet, wrapped lines joined; the 'Observații' lines, the specialisation (CS) column and the deepening activities were not taken; in the text layer the domain 'Elemente de interculturalitate' repeats the bullets of the preceding domain, which is kept as printed). Not extracted: the activity examples, the methodological suggestions and the references. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The class is stated by the file name and the class headers. The lesson is AI-drafted, written in Romanian, and needs review by a teacher of this programme. Hours per week added from the annex presentation note: TC 3 + CS 2."
+competente_generale:
+- id: CG.1
+  text: Receptarea mesajului oral și scris în diferite situații de comunicare
+- id: CG.2
+  text: Utilizarea corectă și conștientă a limbii materne în contexte funcționale și culturale
+- id: CG.3
+  text: Interacțiunea orală și scrisă în contexte cotidiene, școlare și culturale
+- id: CG.4
+  text: Aplicarea corectă și funcțională a regulilor limbii, folosind un vocabular adecvat și structuri variate
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Analizarea modului de construire a mesajului în texte variate, pentru a evidenția relația dintre structură, sens și eficiența comunicării.
+- id: X.CS.1.2
+  cg: CG.1
+  text: Examinarea și organizarea informațiilor din surse variate pentru construirea unei structuri logice a mesajului
+- id: X.CS.1.3
+  cg: CG.1
+  text: Investigarea intenției comunicative și a atitudinii autorului, pentru explicarea efectului mesajului asupra receptorului.
+- id: X.CS.1.4
+  cg: CG.1
+  text: Interpretarea mesajelor media pentru identificarea modului de construire a credibilității și a impactului acestora.
+- id: X.CS.2.1
+  cg: CG.2
+  text: Aplicarea conștientă a structurilor lingvistice pentru formularea unor enunțuri corecte și adecvate diverselor contexte de comunicare.
+- id: X.CS.2.2
+  cg: CG.2
+  text: Redactarea de texte funcționale și creative, respectând structura, coerența și adecvarea stilistică.
+- id: X.CS.2.3
+  cg: CG.2
+  text: Utilizarea limbajului expresiv pentru transmiterea intențiilor și atitudinilor în texte creative.
+- id: X.CS.2.4
+  cg: CG.2
+  text: Utilizarea resurselor lingvistice și informaționale pentru îmbunătățirea calității textelor proprii.
+- id: X.CS.3.1
+  cg: CG.3
+  text: Participarea conștientă și organizată la conversații, dezbateri, interviuri și activități colaborative.
+- id: X.CS.3.2
+  cg: CG.3
+  text: Ascultarea activă și utilizarea strategiilor de clarificare și reformulare în dialog.
+- id: X.CS.3.3
+  cg: CG.3
+  text: Formularea și susținerea punctelor de vedere în mod argumentat, în situații de comunicare variate.
+- id: X.CS.3.4
+  cg: CG.3
+  text: Adaptarea limbajului la registre diferite în funcție de context și scopul comunicării.
+- id: X.CS.4.1
+  cg: CG.4
+  text: Aplicarea consecventă a normelor gramaticale, ortografice și de punctuație în contexte variate de comunicare.
+- id: X.CS.4.2
+  cg: CG.4
+  text: Analizarea structurilor lingvistice și a valorii lor expresive în texte funcționale și literare.
+- id: X.CS.4.3
+  cg: CG.4
+  text: Utilizarea adecvată și expresivă a resurselor lingvistice în producerea și revizuirea mesajelor orale și scrise.
+- id: X.CS.4.4
+  cg: CG.4
+  text: Interpretarea elementelor culturale și interculturale în contexte literare și sociale.
+domenii:
+- id: D1
+  area: limba-comunicare
+  title: Comunicare orală
+  items:
+  - 'Comunicarea orală ca proces complex: relația dintre emițător, mesaj, receptor, cod, canal și context; factori care influențează eficiența comunicării; bariere de comunicare și strategii de depășire.'
+  - 'Structura mesajului oral: introducere – dezvoltare – concluzie; coerență și progresie logică; adaptarea structurii la scopul comunicării (informare, convingere, persuasiune).'
+  - 'Exprimarea opiniilor și a punctelor de vedere argumentate: formularea tezei, argumente și exemple; marcatori discursivi; acord/dezacord nuanțat.'
+  - 'Interacțiuni orale organizate: conversații tematice, dezbateri ghidate, mese rotunde, interviuri; stabilirea rolurilor și regulilor de comunicare.'
+  - 'Registre și strategii discursive: limbaj formal, colocvial, academic; adecvarea limbajului la context educațional, cultural și digital.'
+  - 'Mesaje orale cu scop cultural și civic: prezentări tematice, expuneri orale, relatări și interpretări ale unor fapte culturale sau sociale.'
+  - 'Mesaje media orale: analiza discursului audio-video (interviu, reportaj, podcast); relația dintre conținut, formă și impact.'
+- id: D2
+  area: limba-comunicare
+  title: Scriere și redactare
+  items:
+  - 'Scrierea ca proces conștient: planificare, redactare, revizuire, editare; coerență și adecvare stilistică.'
+  - 'Tipuri de texte funcționale și informative: e-mail formal, cerere, articol informativ, raport scurt, sinteză.'
+  - 'Texte argumentative și reflexive: structură logică, formularea tezei, argumente, contraargumente, concluzii.'
+  - 'Organizarea textului: paragrafe tematice, conectori logici, progresia ideilor.'
+  - Adaptarea stilului la scopul comunicării și publicul-țintă.
+  - Revizuirea critică a textelor proprii și ale colegilor.
+- id: D3
+  area: limba-comunicare
+  title: Lectură
+  items:
+  - 'Strategii de lectură avansate: lectură globală, selectivă, analitică; organizarea informației în scheme și hărți conceptuale.'
+  - 'Tema, mesajul și intenția autorului: relația dintre structură, sens și efect asupra receptorului.'
+  - 'Analiza structurii textului: organizarea ideilor, secvențe textuale, marcatori discursivi.'
+  - 'Interpretarea mesajelor media: credibilitatea sursei, tehnici persuasive, impact.'
+  - Compararea informațiilor din texte scrise, vizuale și audio-video.
+  - Opinie argumentată și interpretare personală.
+- id: D4
+  area: limba-comunicare
+  title: Elemente de construcție a comunicării
+  items:
+  - Norme de ortografie și punctuație aplicate consecvent în texte funcționale și argumentative.
+  - 'Structuri morfosintactice: acorduri complexe, timpuri verbale, frază dezvoltată.'
+  - 'Coerență și coeziune textuală: conectori logici, reluări, progresia informației.'
+  - 'Resurse lexicale și semantice: sinonimie, antonimie, polisemie, sens figurat.'
+  - Mijloace expresive și valoarea lor în funcție de context.
+- id: D5
+  area: limba-comunicare
+  title: Elemente de interculturalitate
+  items:
+  - Norme de ortografie și punctuație aplicate consecvent în texte funcționale și argumentative.
+  - 'Structuri morfosintactice: acorduri complexe, timpuri verbale, frază dezvoltată.'
+  - 'Coerență și coeziune textuală: conectori logici, reluări, progresia informației.'
+  - 'Resurse lexicale și semantice: sinonimie, antonimie, polisemie, sens figurat.'
+  - Mijloace expresive și valoarea lor în funcție de context.
+concepte:
+- id: lmt.uk141-d1-1
+  domain: D1
+  title: 'Comunicarea orală ca proces complex: relația dintre emițător, mesaj, receptor, cod, canal și context; factori care influențează eficiența comunicării; bariere de comunicare și strategii de depășire.'
+  serves:
+  - X.CS.1.1
+  - X.CS.3.2
+  covers:
+  - D1.1
+- id: lmt.uk141-d1-2
+  domain: D1
+  title: 'Structura mesajului oral: introducere – dezvoltare – concluzie; coerență și progresie logică; adaptarea structurii la scopul comunicării (informare, convingere, persuasiune).'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.uk141-d1-1
+- id: lmt.uk141-d1-3
+  domain: D1
+  title: 'Exprimarea opiniilor și a punctelor de vedere argumentate: formularea tezei, argumente și exemple; marcatori discursivi; acord/dezacord nuanțat.'
+  serves:
+  - X.CS.3.3
+  covers:
+  - D1.3
+  prerequisites:
+  - lmt.uk141-d1-2
+- id: lmt.uk141-d1-4
+  domain: D1
+  title: 'Interacțiuni orale organizate: conversații tematice, dezbateri ghidate, mese rotunde, interviuri; stabilirea rolurilor și regulilor de comunicare.'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - lmt.uk141-d1-3
+- id: lmt.uk141-d1-5
+  domain: D1
+  title: 'Registre și strategii discursive: limbaj formal, colocvial, academic; adecvarea limbajului la context educațional, cultural și digital.'
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.5
+  prerequisites:
+  - lmt.uk141-d1-4
+- id: lmt.uk141-d1-6
+  domain: D1
+  title: 'Mesaje orale cu scop cultural și civic: prezentări tematice, expuneri orale, relatări și interpretări ale unor fapte culturale sau sociale.'
+  serves:
+  - X.CS.1.4
+  covers:
+  - D1.6
+  prerequisites:
+  - lmt.uk141-d1-5
+- id: lmt.uk141-d1-7
+  domain: D1
+  title: 'Mesaje media orale: analiza discursului audio-video (interviu, reportaj, podcast); relația dintre conținut, formă și impact.'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - lmt.uk141-d1-6
+- id: lmt.uk141-d2-1
+  domain: D2
+  title: 'Scrierea ca proces conștient: planificare, redactare, revizuire, editare; coerență și adecvare stilistică.'
+  serves:
+  - X.CS.2.2
+  - X.CS.4.3
+  covers:
+  - D2.1
+- id: lmt.uk141-d2-2
+  domain: D2
+  title: 'Tipuri de texte funcționale și informative: e-mail formal, cerere, articol informativ, raport scurt, sinteză.'
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.uk141-d2-1
+- id: lmt.uk141-d2-3
+  domain: D2
+  title: 'Texte argumentative și reflexive: structură logică, formularea tezei, argumente, contraargumente, concluzii.'
+  serves:
+  - X.CS.2.1
+  - X.CS.3.3
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.uk141-d2-2
+- id: lmt.uk141-d2-4
+  domain: D2
+  title: 'Organizarea textului: paragrafe tematice, conectori logici, progresia ideilor.'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - lmt.uk141-d2-3
+- id: lmt.uk141-d2-5
+  domain: D2
+  title: 'Adaptarea stilului la scopul comunicării și publicul-țintă.'
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - lmt.uk141-d2-4
+- id: lmt.uk141-d2-6
+  domain: D2
+  title: Revizuirea critică a textelor proprii și ale colegilor.
+  serves:
+  - X.CS.2.4
+  covers:
+  - D2.6
+  prerequisites:
+  - lmt.uk141-d2-5
+- id: lmt.uk141-d3-1
+  domain: D3
+  title: 'Strategii de lectură avansate: lectură globală, selectivă, analitică; organizarea informației în scheme și hărți conceptuale.'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.1
+- id: lmt.uk141-d3-2
+  domain: D3
+  title: 'Tema, mesajul și intenția autorului: relația dintre structură, sens și efect asupra receptorului.'
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.uk141-d3-1
+- id: lmt.uk141-d3-3
+  domain: D3
+  title: 'Analiza structurii textului: organizarea ideilor, secvențe textuale, marcatori discursivi.'
+  serves:
+  - X.CS.3.4
+  covers:
+  - D3.3
+  prerequisites:
+  - lmt.uk141-d3-2
+- id: lmt.uk141-d3-4
+  domain: D3
+  title: 'Interpretarea mesajelor media: credibilitatea sursei, tehnici persuasive, impact.'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - lmt.uk141-d3-3
+- id: lmt.uk141-d3-5
+  domain: D3
+  title: 'Compararea informațiilor din texte scrise, vizuale și audio-video.'
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.5
+  prerequisites:
+  - lmt.uk141-d3-4
+- id: lmt.uk141-d3-6
+  domain: D3
+  title: Opinie argumentată și interpretare personală.
+  serves:
+  - X.CS.3.3
+  covers:
+  - D3.6
+  prerequisites:
+  - lmt.uk141-d3-5
+- id: lmt.uk141-d4-1
+  domain: D4
+  title: Norme de ortografie și punctuație aplicate consecvent în texte funcționale și argumentative.
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.1
+- id: lmt.uk141-d4-2
+  domain: D4
+  title: 'Structuri morfosintactice: acorduri complexe, timpuri verbale, frază dezvoltată.'
+  serves:
+  - X.CS.4.3
+  covers:
+  - D4.2
+  prerequisites:
+  - lmt.uk141-d4-1
+- id: lmt.uk141-d4-3
+  domain: D4
+  title: 'Coerență și coeziune textuală: conectori logici, reluări, progresia informației.'
+  serves:
+  - X.CS.4.4
+  covers:
+  - D4.3
+  prerequisites:
+  - lmt.uk141-d4-2
+- id: lmt.uk141-d4-4
+  domain: D4
+  title: 'Resurse lexicale și semantice: sinonimie, antonimie, polisemie, sens figurat.'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.4
+  prerequisites:
+  - lmt.uk141-d4-3
+- id: lmt.uk141-d4-5
+  domain: D4
+  title: 'Mijloace expresive și valoarea lor în funcție de context.'
+  serves:
+  - X.CS.4.2
+  covers:
+  - D4.5
+  prerequisites:
+  - lmt.uk141-d4-4
+- id: lmt.uk141-d5-1
+  domain: D5
+  title: Norme de ortografie și punctuație aplicate consecvent în texte funcționale și argumentative.
+  serves:
+  - X.CS.1.1
+  covers:
+  - D5.1
+- id: lmt.uk141-d5-2
+  domain: D5
+  title: 'Structuri morfosintactice: acorduri complexe, timpuri verbale, frază dezvoltată.'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - lmt.uk141-d5-1
+- id: lmt.uk141-d5-3
+  domain: D5
+  title: 'Coerență și coeziune textuală: conectori logici, reluări, progresia informației.'
+  serves:
+  - X.CS.1.3
+  covers:
+  - D5.3
+  prerequisites:
+  - lmt.uk141-d5-2
+- id: lmt.uk141-d5-4
+  domain: D5
+  title: 'Resurse lexicale și semantice: sinonimie, antonimie, polisemie, sens figurat.'
+  serves:
+  - X.CS.1.4
+  covers:
+  - D5.4
+  prerequisites:
+  - lmt.uk141-d5-3
+- id: lmt.uk141-d5-5
+  domain: D5
+  title: Mijloace expresive și valoarea lor în funcție de context.
+  serves:
+  - X.CS.1.1
+  covers:
+  - D5.5
+  prerequisites:
+  - lmt.uk141-d5-4

@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-educatie-muzicala-nonformala-061-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-calitatile-sunetului-061-001
+title: Calitățile sunetului muzical
+concepts:
+- ped.v3a061x-d1-1
+misconceptions:
+- id: conf-calitatile-sunetului
+  description: Elevul confundă calitățile sunetului muzical (înălțime, durată, intensitate, timbru) cu mijloace din alte arte sau cu elemente de limbaj precum tempo-ul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care sunt calitățile sunetului muzical?
+  options:
+  - id: a
+    text: Înălțime, durată, intensitate, timbru
+  - id: b
+    text: Culoare, linie, formă, perspectivă
+    feedback: 'Linia, culoarea, forma și perspectiva sunt mijloace ale limbajului plastic, nu calități ale sunetului.'
+    misconception: conf-calitatile-sunetului
+  - id: c
+    text: Gest, mimică, rol, decor, costum
+    feedback: 'Gestul, mimica, rolul, decorul și costumul țin de arta teatrală, nu de calitățile sunetului.'
+    misconception: conf-calitatile-sunetului
+  answer:
+    correct:
+    - a
+  on_correct: 'Sunetul muzical are patru calități: înălțime, durată, intensitate și timbru.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Ritm
+  - id: l2
+    text: Melodie
+  - id: l3
+    text: Tempo
+  - id: l4
+    text: Ostinato
+  right:
+  - id: r1
+    text: succesiunea duratelor sunetelor
+  - id: r2
+    text: succesiune de sunete de înălțimi diferite, cu sens muzical
+  - id: r3
+    text: viteza de execuție
+  - id: r4
+    text: motiv ritmic sau melodic repetat
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: 'Sunetul muzical are patru calități: **înălțime**, **durată**, **intensitate** și **timbru**. Ritmul, melodia și tempo-ul organizează sunetele în timp.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce arată timbrul unui sunet?
+  options:
+  - id: a
+    text: Cât de rapid se succed sunetele în melodie
+    feedback: 'Succesiunea mai rapidă sau mai lentă a sunetelor ține de tempo, nu de timbru.'
+    misconception: conf-calitatile-sunetului
+  - id: b
+    text: Ce îl deosebește pe o voce sau pe un instrument de altul
+  - id: c
+    text: Cât de lung este sunetul față de celelalte
+    feedback: 'Lungimea unui sunet este durata lui, nu timbrul.'
+    misconception: conf-calitatile-sunetului
+  answer:
+    correct:
+    - b
+  on_correct: 'Timbrul este „culoarea” sunetului: ne ajută să deosebim o voce sau un instrument de altul, chiar dacă cântă aceeași notă.'
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2

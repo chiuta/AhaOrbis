@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stia-cs-stsoc-165-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stia-xii-inv-165-001
+title: Etapele unei investigații științifice
+concepts:
+- stia.cs-stsoc-165-d1-1
+misconceptions:
+- id: concluzie-prima
+  description: 'Elevul nu respectă logica investigației: trage concluzii înainte de date sau observă și modifică variabile fără întrebare și fără control.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Analizezi un produs cultural: o statuie de bronz din parc care a căpătat o culoare verzuie. Cum începi o analiză întemeiată științific?'
+  options:
+  - id: a
+    text: Spun că artistul a ales culoarea verde pentru simbolism
+    feedback: Fără date, aceasta este o presupunere; nu s-a verificat nimic.
+    misconception: concluzie-prima
+  - id: b
+    text: Caut fotografii vechi ale statuii și le compar cu starea ei actuală
+    feedback: Compararea fotografiilor este utilă, dar fără o întrebare nu știi ce urmărești.
+    misconception: concluzie-prima
+  - id: c
+    text: Formulez întrebarea „Ce a modificat suprafața metalului?” și o ipoteză
+  answer:
+    correct:
+    - c
+  on_correct: Analiza începe cu o întrebare și o ipoteză despre cauza fenomenului.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ordonează pașii analizei interdisciplinare a statuii.
+  items:
+  - id: e1
+    text: Întrebarea despre schimbarea culorii
+  - id: e2
+    text: 'Ipoteza: coroziunea cuprului din aliaj în aer umed'
+  - id: e3
+    text: Teste pe mostre de bronz expuse ploii și aerului
+  - id: e4
+    text: Înregistrarea modificărilor de culoare ale mostrelor
+  - id: e5
+    text: Concluzia, corelată cu contextul artistic și istoric
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Concluzia pune datele în legătură cu explicația științifică și cu contextul cultural.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Analiza unui produs cultural combină explicații **științifice**, **tehnice** și **artistice**. **Ipoteza** explică un aspect observabil (de exemplu, patina verde provine din coroziunea cuprului). O ipoteză se testează modificând o singură **variabilă**, iar **concluzia** se corelează cu contextul în care a fost creat produsul.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Pentru a testa ipoteza despre patina statuii, expui mostre identice de bronz la ploaie și la aer uscat. De ce mostrele sunt identice?
+  options:
+  - id: a
+    text: ca diferența de aspect să poată fi atribuită expunerii, nu mostrei
+  - id: b
+    text: ca mostrele să arate ca niște copii fidele ale statuii
+    feedback: Asemănarea estetică nu contează pentru valoarea probei.
+    misconception: concluzie-prima
+  - id: c
+    text: ca să obții patina verde pe care și-a dorit-o artistul
+    feedback: Testul verifică ipoteza; nu produce un rezultat dorit dinainte.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - a
+  on_correct: Doar dacă mostrele sunt identice, diferența se explică prin expunere.
+  review_card: true
+serves:
+- XII.CS.1.1

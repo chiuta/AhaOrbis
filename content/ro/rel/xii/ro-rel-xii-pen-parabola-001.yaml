@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-pen-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-pen-parabola-001
+title: Predica de pe Munte și Fericirile
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: fericit-inseamna-bogat
+  description: Elevul crede că „fericit” din Predica de pe Munte înseamnă bogat sau lipsit de probleme.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Unde se află Isus când începe discursul din Matei 5:1?
+  options:
+  - id: a
+    text: pe un munte, unde îi învață pe ucenici și pe mulțime
+  - id: b
+    text: într-o corabie pe Marea Galileii, departe de mulțime
+    feedback: Corabia apare în Matei 13, la pilde.
+  - id: c
+    text: în Templul din Ierusalim, în curtea mare
+    feedback: Matei 5:1 vorbește despre un munte.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: de aici și numele de Predica de pe Munte.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Cum începe prima fericire din Matei 5:3?
+  options:
+  - id: a
+    text: „Fericiți cei bogați și puternici, căci vor stăpâni lumea”
+    feedback: Prima fericire nu proclamă bogăția, ci sărăcia în duh.
+    misconception: fericit-inseamna-bogat
+  - id: b
+    text: „Fericiți cei săraci în duh”
+  - id: c
+    text: „Fericiți cei care nu au niciodată probleme în viață”
+    feedback: Fericirile includ și pe cei care plâng și pe cei prigoniți.
+    misconception: fericit-inseamna-bogat
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Matei 5:3 deschide lista fericirilor.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: '**Predica de pe Munte** (Matei 5-7) cuprinde **Fericirile**, imaginea „sare și lumină”, îndemnul de a-i iubi pe vrăjmași, rugăciunea „Tatăl nostru” și regula de aur (7:12). Fericirile nu promit absența greutăților, ci arată o **binecuvântare** pentru cei care trăiesc după valorile Împărăției. Predica se încheie cu pilda celor două case.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Care dintre îndemnuri face parte din Predica de pe Munte?
+  options:
+  - id: a
+    text: „Mergeți în toată lumea și predicați Evanghelia”
+    feedback: Acesta este textul Marii Trimiteri din Marcu 16:15.
+  - id: b
+    text: „Iubiți pe vrăjmașii voștri” (Matei 5:44)
+  - id: c
+    text: „Eu sunt pâinea vieții” (Ioan 6:35)
+    feedback: Aceste cuvinte aparțin Evangheliei după Ioan.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: iubirea vrăjmașilor apare în Matei 5:44.'
+  review_card: true
+serves:
+- XII.CS.1.1

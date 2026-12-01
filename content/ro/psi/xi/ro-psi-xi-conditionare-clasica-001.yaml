@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-psi-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-psi-xi-conditionare-clasica-001
+title: Condiționarea clasică
+concepts:
+- psi.u5psixi-d1-1
+misconceptions:
+- id: stimul-necond
+  description: Elevul încurcă stimulul condiționat cu cel necondiționat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: În experimentul lui Pavlov, sunetul unui clopoțel ajunge să provoace salivația câinelui. Cum se numește sunetul după învățare?
+  options:
+  - id: a
+    text: Stimul necondiționat
+    feedback: Stimulul necondiționat este hrana, care provoacă salivația de la început.
+    misconception: stimul-necond
+  - id: b
+    text: Răspuns necondiționat
+    feedback: Este salivația provocată de hrană, nu sunetul.
+  - id: c
+    text: Stimul condiționat
+  answer:
+    correct:
+    - c
+  on_correct: Sunetul, neutru la început, devine stimul condiționat prin asociere cu hrana.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Ordonează etapele condiționării clasice.
+  items:
+  - id: e1
+    text: Sunetul singur nu provoacă salivație
+  - id: e2
+    text: Sunetul este asociat repetat cu hrana
+  - id: e3
+    text: Sunetul singur provoacă salivația
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Asocierea repetată face ca stimulul neutru să declanșeze răspunsul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: '**Condiționarea clasică** este învățarea prin asociere. Hrana este stimul necondiționat, salivația este răspuns necondiționat; după asocieri repetate, sunetul devine **stimul condiționat** și provoacă singur răspunsul.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Un copil se tensionează la zgomotul frezei după câteva vizite neplăcute la dentist. Ce este zgomotul?
+  options:
+  - id: a
+    text: Stimul condiționat
+  - id: b
+    text: Stimul necondiționat
+    feedback: Durerea sau neplăcerea ar fi stimulul necondiționat, nu zgomotul.
+    misconception: stimul-necond
+  - id: c
+    text: Întărire pozitivă
+    feedback: Întărirea pozitivă ține de condiționarea operantă și presupune o consecință plăcută.
+  answer:
+    correct:
+    - a
+  on_correct: Zgomotul a devenit stimul condiționat prin asociere cu neplăcerea.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

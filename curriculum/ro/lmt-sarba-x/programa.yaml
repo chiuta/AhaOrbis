@@ -1,0 +1,313 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted; a teacher / native speaker of the language must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-sarba-x
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: tc
+  title: Limba și literatura maternă sârbă, clasa a X-a (TC; elevi din minoritatea națională, studiu în limba română)
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 135A: Programa școlară Limba și literatura maternă sârbă, clasa a X-a (TC; elevi din minoritatea națională, studiu în limba română) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_135A_Limba%20si%20literatura%20materna%20sarba_X_XII_TC_LRO.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the copy of the project published on rocnee.eu on 21 May 2026 (Anexa nr. 135A); it is a consultation draft with no order number, so the status stays draft-consultation and it was not compared with any approved text. The file has an A (Romanian translation) and a B (original-language) version; built from A, B not read. Taken over: the general competences, all specific competences (16 CS; spelling normalised to comma-below diacritics, extraction spacing repaired) and the content domains as the project's condensation (domain names and item titles restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); some sub-items of the 'Conținuturi' table appear as separate items; the specialisation (CS) column and the deepening activities were not extracted). Not extracted: the activity examples, the methodological suggestions and the references. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The class is stated by the file name and the class headers. The lesson is AI-drafted, written in Romanian, and needs review by a teacher of this programme. Weekly hours (X: 3) set on 2026-11-30 by interpretation of the cadre plans: in all 23 plans of OMEC 6932/2025 (Monitorul Oficial 5 bis/8.I.2026), Anexa 1, cadre plans 1.1–1.23 for liceu teaching in minority languages, the trunchi comun (TC) rows 'Limba și literatura română' and 'Limba și literatura maternă' have 3/3/2/2 hours in classes IX/X/XI/XII; the programme text itself says the discipline has the same number of hours as Limba și literatura română. The programme copy does not state hours; the value is the TC baseline and is not checked against the Monitorul Oficial page images."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Participă activ la comunicarea orală în limba sârbă, în contexte cotidiene, școlare și culturale, pentru a exprima opinii, emoții și intenții și a interacționa eficient
+- id: CG.2
+  text: Utilizează structurile și mecanismele limbii sârbe, în comunicarea orală și scrisă, pentru a asigura corectitudinea, claritatea și adecvarea mesajelor
+- id: CG.3
+  text: Valorifică texte scrise literare și nonliterare în limba sârbă, de tipuri și registre variate, pentru a înțelege, interpreta și exprima coerent idei, informații și valori culturale
+- id: CG.4
+  text: Integrează semnificații culturale prin limba sârbă, în contexte plurilingve și pluriculturale, pentru a susține dialogul intercultural, toleranța și afirmarea identității culturale
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Identifică sensurile explicite și implicite ale mesajelor orale și scrise în limba sârbă pentru a înțelege intenția comunicativă și contextul cultural
+- id: X.CS.1.2
+  cg: CG.1
+  text: Aplică regulile și strategiile de exprimare corectă și adecvată în situații de comunicare formală și informală
+- id: X.CS.1.3
+  cg: CG.1
+  text: Analizează structurile morfosintactice și lexicale ale limbii sârbe pentru a îmbunătăți coerența și claritatea discursului propriu
+- id: X.CS.1.4
+  cg: CG.1
+  text: Utilizează registrele și stilurile diferite ale limbii sârbe în funcție de interlocutor, scop și context de comunicare
+- id: X.CS.2.1
+  cg: CG.2
+  text: Identifică elementele de structură, temele și motivele dominante ale textelor literare sârbe pentru a construi o înțelegere globală a mesajului artistic
+- id: X.CS.2.2
+  cg: CG.2
+  text: Analizează relația dintre limbaj, personaje și perspective narative pentru a explica sensurile multiple ale textului
+- id: X.CS.2.3
+  cg: CG.2
+  text: Compară textele literare și nonliterare din diferite perioade și genuri pentru a evidenția diversitatea expresiei artistice și culturale
+- id: X.CS.2.4
+  cg: CG.2
+  text: Argumentează, în scris și oral, interpretările proprii asupra textelor literare, raportându-le la valori estetice și morale
+- id: X.CS.3.1
+  cg: CG.3
+  text: Examinează reprezentările culturale și identitare în operele literare sârbe pentru a identifica valori universale și specifice
+- id: X.CS.3.2
+  cg: CG.3
+  text: Evaluează atitudinile și comportamentele personajelor în raport cu dileme etice sau sociale contemporane
+- id: X.CS.3.3
+  cg: CG.3
+  text: Argumentează, pe baza textelor studiate, opiniile personale privind probleme culturale, morale și civice
+- id: X.CS.3.4
+  cg: CG.3
+  text: Stabilește legături între literatura sârbă și alte forme de artă (muzică, film, pictură) pentru a înțelege dialogul cultural și interdisciplinar
+- id: X.CS.4.1
+  cg: CG.4
+  text: Redactează texte funcționale și creative (eseuri, scrisori, recenzii, narațiuni) adaptate scopului comunicativ și publicului țintă
+- id: X.CS.4.2
+  cg: CG.4
+  text: Integrează resursele stilistice și expresive ale limbii sârbe în compuneri originale pentru a transmite emoții și idei personale
+- id: X.CS.4.3
+  cg: CG.4
+  text: Revizuiește și îmbunătățește textele proprii pe baza feedbackului, demonstrând autonomie și responsabilitate în comunicare
+- id: X.CS.4.4
+  cg: CG.4
+  text: Prezintă oral opiniile, proiectele sau creațiile proprii utilizând mijloace multimodale (text, imagine, sunet) pentru a valorifica expresivitatea limbii sârbe
+domenii:
+- id: D1
+  area: limba-comunicare
+  title: Comunicare orală
+  items:
+  - Înțelegerea mesajelor orale și scrise (texte cotidiene, mediatice, culturale).
+  - 'Structura comunicării: intenție, context, interlocutor.'
+  - Corectitudinea gramaticală și ortografică a exprimării.
+  - Vocabular activ și pasiv (îmbogățire prin contexte tematice actuale).
+  - Stiluri funcționale ale limbii (cotidian, publicistic, academic, artistic).
+  - Consolidarea cunoștințelor din gimnaziu; extinderea registrului lingvistic și stilistic.
+  - Exprimare argumentativă și nuanțată.
+- id: D2
+  area: limba-comunicare
+  title: Elemente de construcție a comunicării
+  items:
+  - 'Părți de vorbire: aprofundări și valori stilistice.'
+  - Structuri sintactice (propoziția, părțile de propoziții).
+  - Relația formă–sens–funcție în enunț.
+  - Mijloace expresive și efecte stilistice.
+  - Norme ortografice, ortoepice și de punctuație
+- id: D3
+  area: limba-comunicare
+  title: Receptarea și producerea textului scris
+  items:
+  - 'Texte nonliterare: articole, interviuri, texte mediatice, eseuri.'
+  - Strategii de analiză și argumentare a mesajului.
+  - Identificarea intenției autorului, a tonului și a perspectivei.
+  - Discursuri persuasive și evaluarea credibilității surselor.
+  - Compararea modurilor de reprezentare în texte literare și nonliterare.
+  - 'Tipuri de texte: narațiune, descriere, dialog, argumentare, reflecție.'
+  - Organizarea compozițională a textului (introducere, cuprins, încheiere).
+  - Conectarea ideilor prin mijloace logice și stilistice.
+  - Redactarea textelor argumentative, eseistice și creative.
+  - Revizuirea și autocorectarea textelor proprii.
+concepte:
+- id: lmt.sarbx-d1-1
+  domain: D1
+  title: Înțelegerea mesajelor orale și scrise (texte cotidiene, mediatice, culturale).
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: lmt.sarbx-d1-2
+  domain: D1
+  title: 'Structura comunicării: intenție, context, interlocutor.'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.sarbx-d1-1
+- id: lmt.sarbx-d1-3
+  domain: D1
+  title: Corectitudinea gramaticală și ortografică a exprimării.
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - lmt.sarbx-d1-2
+- id: lmt.sarbx-d1-4
+  domain: D1
+  title: Vocabular activ și pasiv (îmbogățire prin contexte tematice actuale).
+  serves:
+  - X.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - lmt.sarbx-d1-3
+- id: lmt.sarbx-d1-5
+  domain: D1
+  title: Stiluri funcționale ale limbii (cotidian, publicistic, academic, artistic).
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - lmt.sarbx-d1-4
+- id: lmt.sarbx-d1-6
+  domain: D1
+  title: Consolidarea cunoștințelor din gimnaziu; extinderea registrului lingvistic și stilistic.
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - lmt.sarbx-d1-5
+- id: lmt.sarbx-d1-7
+  domain: D1
+  title: Exprimare argumentativă și nuanțată.
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.7
+  prerequisites:
+  - lmt.sarbx-d1-6
+- id: lmt.sarbx-d2-1
+  domain: D2
+  title: 'Părți de vorbire: aprofundări și valori stilistice.'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: lmt.sarbx-d2-2
+  domain: D2
+  title: Structuri sintactice (propoziția, părțile de propoziții).
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.sarbx-d2-1
+- id: lmt.sarbx-d2-3
+  domain: D2
+  title: Relația formă–sens–funcție în enunț.
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.sarbx-d2-2
+- id: lmt.sarbx-d2-4
+  domain: D2
+  title: Mijloace expresive și efecte stilistice.
+  serves:
+  - X.CS.2.4
+  covers:
+  - D2.4
+  prerequisites:
+  - lmt.sarbx-d2-3
+- id: lmt.sarbx-d2-5
+  domain: D2
+  title: Norme ortografice, ortoepice și de punctuație
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - lmt.sarbx-d2-4
+- id: lmt.sarbx-d3-1
+  domain: D3
+  title: 'Texte nonliterare: articole, interviuri, texte mediatice, eseuri.'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: lmt.sarbx-d3-2
+  domain: D3
+  title: Strategii de analiză și argumentare a mesajului.
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.sarbx-d3-1
+- id: lmt.sarbx-d3-3
+  domain: D3
+  title: Identificarea intenției autorului, a tonului și a perspectivei.
+  serves:
+  - X.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - lmt.sarbx-d3-2
+- id: lmt.sarbx-d3-4
+  domain: D3
+  title: Discursuri persuasive și evaluarea credibilității surselor.
+  serves:
+  - X.CS.3.4
+  covers:
+  - D3.4
+  prerequisites:
+  - lmt.sarbx-d3-3
+- id: lmt.sarbx-d3-5
+  domain: D3
+  title: Compararea modurilor de reprezentare în texte literare și nonliterare.
+  serves:
+  - X.CS.4.1
+  covers:
+  - D3.5
+  prerequisites:
+  - lmt.sarbx-d3-4
+- id: lmt.sarbx-d3-6
+  domain: D3
+  title: 'Tipuri de texte: narațiune, descriere, dialog, argumentare, reflecție.'
+  serves:
+  - X.CS.4.2
+  covers:
+  - D3.6
+  prerequisites:
+  - lmt.sarbx-d3-5
+- id: lmt.sarbx-d3-7
+  domain: D3
+  title: Organizarea compozițională a textului (introducere, cuprins, încheiere).
+  serves:
+  - X.CS.4.3
+  covers:
+  - D3.7
+  prerequisites:
+  - lmt.sarbx-d3-6
+- id: lmt.sarbx-d3-8
+  domain: D3
+  title: Conectarea ideilor prin mijloace logice și stilistice.
+  serves:
+  - X.CS.4.4
+  covers:
+  - D3.8
+  prerequisites:
+  - lmt.sarbx-d3-7
+- id: lmt.sarbx-d3-9
+  domain: D3
+  title: Redactarea textelor argumentative, eseistice și creative.
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - lmt.sarbx-d3-8
+- id: lmt.sarbx-d3-10
+  domain: D3
+  title: Revizuirea și autocorectarea textelor proprii.
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.10
+  prerequisites:
+  - lmt.sarbx-d3-9

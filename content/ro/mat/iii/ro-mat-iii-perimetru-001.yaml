@@ -1,0 +1,78 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-iii-perimetru-001
+title: Gardul grădinii
+misconceptions:
+- id: perimetru-jumatate
+  description: Elevul adună doar lungimea și lățimea.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - III.CS.3.2
+  difficulty: 1
+  prompt: Un dreptunghi are lungimea de **8 cm** și lățimea de **5 cm**. Care este **perimetrul** lui, în cm?
+  answer:
+    value: 26
+  verify:
+    sympy: 2*(8+5)
+  hints:
+  - Perimetrul este suma lungimilor tuturor laturilor.
+  on_correct: $2 \cdot (8 + 5) = 26$ cm.
+  on_wrong:
+  - match: 13
+    feedback: Ai adunat doar două laturi. Dreptunghiul are patru laturi.
+    misconception: perimetru-jumatate
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - III.CS.3.2
+  difficulty: 1
+  prompt: Un pătrat are latura de **6 cm**. Care este perimetrul lui, în cm?
+  answer:
+    value: 24
+  verify:
+    sympy: 4*6
+  hints:
+  - Pătratul are patru laturi egale.
+  on_correct: $4 \cdot 6 = 24$ cm.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.3.2
+  prompt: '**Perimetrul** unei figuri este suma lungimilor laturilor ei. La dreptunghi: $2 \cdot (L + l)$. La pătrat: $4 \cdot l$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.3.2
+  difficulty: 2
+  prompt: O grădină dreptunghiulară are lungimea de **12 m** și lățimea de **7 m**. Ce lungime de gard o înconjoară, în metri?
+  answer:
+    value: 38
+  verify:
+    sympy: 2*(12+7)
+  hints:
+  - Adună lungimea cu lățimea, apoi înmulțește cu 2.
+  on_correct: $2 \cdot (12 + 7) = 38$ m.
+  review_card: true
+concepts:
+- mat.iii-linii-unghiuri-poligoane
+serves:
+- III.CS.3.2

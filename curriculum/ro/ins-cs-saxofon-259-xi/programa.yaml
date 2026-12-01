@@ -1,0 +1,263 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-saxofon-259-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Saxofon (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Saxofon (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 259 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 259
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 259) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (assigned by lexical overlap between each concept and each CS with its learning-activity examples, so that every CS is served; not an official link). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited 2026-12-01: domain, item and concept layer re-extracted from the page layout of the annex and compared with the rendered page; items are the bullets of the content table (repertoire suggestions as one domain per category, one item per work); concept-to-CS links are lexical, not official."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Integrarea complexă a tuturor elementelor tehnico-expresive
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Redarea textului muzical corelată cu elemente de tehnică instrumentală, asigurând fluiditatea discursului muzical
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Perfecționarea intonației și a timbrului
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Dezvoltarea capacității de autoevaluare interpretativă
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Aplicarea nuanțelor expresive și a frazării complexe pentru construirea discursului muzical
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Evidențierea personalității interpretative prin decizii proprii asupra agogicii și a frazării
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - controlul respirației și a susținerii în fraze lungi
+  - extinderea ambitusului și controlul asupra aerului și a ambușurii în supra acut
+  - echilibru între forța de suflare și claritatea sunetului, fără stridențe chiar și în nuanțe mari
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - identificarea structurilor formale și interpretarea lor
+  - respectarea stilului epocii în interpretarea lucrărilor
+  - aplicarea contrastelor expresive pentru redarea caracterului
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - caracteristicile repertoriului pentru saxofon
+  - conexiuni între muzică, poezie și dramaturgie
+- id: D4
+  area: Arte
+  title: Repertoriu (sugestii)
+  items:
+  - Andriessen, Louis - Elegy (Tenor – arr. J. Heisler) (B&H)
+  - Ascap, Claude T.Smith - Fantasia (Wingert-Jones)
+  - Bach, J.S. - Partita for Solo Flute (sop.) (Henle)
+  - Bach / R.Hekkema - 6 Cello Suites (Advance)
+  - Bach, J.S. / Mule - Sonata No.1 Allegro (Leduc)
+  - Bassett, Lesie - Music for Saxophone and Piano (Peters)
+  - Bazzini, Antonio - La Ronde des Lutins Op.25 (Lemoine)
+  - Benson, Warren - Aeolian Song (Concertino) (MCA)
+  - Bonneau, Paul - Caprice in Forme de Valse (Leduc)
+  - Boutry, Roger - Divertimento (Leduc)
+  - Brant, Henry - Concerto (CFE)
+  - Constant, Marius - Musique de Concert (Leduc)
+  - Creston, Paul - Concerto (Shawnee)
+  - Dubois, Pierre-Max - Concerto (Leduc)
+  - Defaye, Jean Michel - Ampelopsis (Leduc)
+  - Dubois, Pierre-Max - Divertissement (Leduc)
+  - Dubois, Pierre-Max - Pieces Caracteristiques (Leduc)
+  - Feld, Jindrich - Elegie (sop.) (Leduc)
+  - Glazounov, Alex. - Concerto (Leduc)
+  - Gotkovsky, Ida - Brilliance (Ed. Francaises)
+  - Haendel, G.Fr. - Sonata in g-moll (Russia)
+  - Harvey, Paul - Concertino for soprano sax (Author)
+  - Husa, Karel - Elegie et Rondeau (Leduc)
+  - Iturralde, Pedro - Suite Hellenique (Lemoine)
+  - Ibert, Jacques - Symphonie Concertante soprano sax (Leduc)
+  - Jimenez, Juan - Concerto Op.111a (Author)
+  - Joplin, Scott - EliteSyncopations, Bethen, PalmLeafRag (Lemoine)
+  - Krumlovsky, Claus - Concertino (Leduc)
+  - Kelkel, Manfred - Rhapsodie (Ricordi)
+  - Leclair, Jean Marie - Adagio, Allemande et Gigue (Leduc)
+  - Leblanc, Philippe - Reflection solo (Schott)
+  - Liang, Lei - Memories of Xiaoxiang (Schott)
+  - Lunde, Lawson - Sonata alto sax (Southern)
+  - Matitia, Jean - Devil’s Rag (Lemoine)
+  - MacMillan, James - Concerto for soprano sax (B&H)
+  - Mayeur, Louis Adolphe - Grand Fantaisie sur le Carnaval de Venise (Leduc)
+  - Mozart, W.A. - Concerto No.1 K207 (F.Ferrari)
+  - Muczynski, Robert - Sonata Op.29 (Schirmer)
+  - Naulais, Jerome - Metamorphoses (Billaudot)
+  - Noda, Ryo - Mai (Leduc)
+  - Noda, Ryo - Phoenix-Fushicho (Leduc)
+  - Pascal, Claude - Sonatine (Leduc)
+  - Petit Pierre - Andante et Fileuse (Leduc)
+  - Planel, Robert - Prelude et Saltarelle (Leduc)
+  - Poulenc, Francis - Sonata for Oboe (Soprano) (Salabert)
+  - Rorem, Ned - Picnic on the Marne (B&H)
+  - Rueff, Jeanine - Sonate (Leduc)
+  - Saint Saens, Camille - Introduction et Rondo Capriccioso Op.28 (SaxAnime)
+  - Sancan, Pierre - Lamento et Rondo (Diramd)
+  - Schmitt, Florent - Legend (Durand)
+  - Schubert, Franz - Sonata Arpeggione (Leduc)
+  - Tanaka, Karen - Night Bird (Chester)
+  - Tomasi, Henry - Concerto (Leduc)
+  - Tomasi, Henry - Ballade (Leduc)
+  - Torke, Michael - Concerto (B&H)
+  - Vinchi, Leonardo - Sonata No.1 (Russie)
+  - Whitney, Paul - Introduction and Samba (Bourne)
+concepte:
+- id: ins.saxofon-259-xi-d1-1
+  domain: D1
+  title: controlul respirației și a susținerii în fraze lungi
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.1
+  covers:
+  - D1.1
+- id: ins.saxofon-259-xi-d1-2
+  domain: D1
+  title: extinderea ambitusului și controlul asupra aerului și a ambușurii în supra acut
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D1.2
+- id: ins.saxofon-259-xi-d1-3
+  domain: D1
+  title: echilibru între forța de suflare și claritatea sunetului, fără stridențe chiar și în nuanțe mari
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D1.3
+- id: ins.saxofon-259-xi-d2-1
+  domain: D2
+  title: identificarea structurilor formale și interpretarea lor
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.3
+  covers:
+  - D2.1
+- id: ins.saxofon-259-xi-d2-2
+  domain: D2
+  title: respectarea stilului epocii în interpretarea lucrărilor
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.saxofon-259-xi-d2-1
+- id: ins.saxofon-259-xi-d2-3
+  domain: D2
+  title: aplicarea contrastelor expresive pentru redarea caracterului
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.saxofon-259-xi-d2-2
+- id: ins.saxofon-259-xi-d3-1
+  domain: D3
+  title: caracteristicile repertoriului pentru saxofon
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.1
+- id: ins.saxofon-259-xi-d3-2
+  domain: D3
+  title: conexiuni între muzică, poezie și dramaturgie
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D3.2
+- id: ins.saxofon-259-xi-d4-1
+  domain: D4
+  title: Repertoriu (sugestii)
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  - D4.5
+  - D4.6
+  - D4.7
+  - D4.8
+  - D4.9
+  - D4.10
+  - D4.11
+  - D4.12
+  - D4.13
+  - D4.14
+  - D4.15
+  - D4.16
+  - D4.17
+  - D4.18
+  - D4.19
+  - D4.20
+  - D4.21
+  - D4.22
+  - D4.23
+  - D4.24
+  - D4.25
+  - D4.26
+  - D4.27
+  - D4.28
+  - D4.29
+  - D4.30
+  - D4.31
+  - D4.32
+  - D4.33
+  - D4.34
+  - D4.35
+  - D4.36
+  - D4.37
+  - D4.38
+  - D4.39
+  - D4.40
+  - D4.41
+  - D4.42
+  - D4.43
+  - D4.44
+  - D4.45
+  - D4.46
+  - D4.47
+  - D4.48
+  - D4.49
+  - D4.50
+  - D4.51
+  - D4.52
+  - D4.53
+  - D4.54
+  - D4.55
+  - D4.56
+  - D4.57

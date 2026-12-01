@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-matinfo-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-xii-efect-fotoelectric-001
+title: Ecuația lui Einstein pentru efectul fotoelectric extern
+concepts:
+- fiz.csmatinfoxii-d2-2
+misconceptions:
+- id: fotoni-intensitate
+  description: Elevul crede că energia fotoelectronilor crește dacă se mărește doar intensitatea luminii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: De ce mărime a radiației incidente depinde energia cinetică maximă a fotoelectronilor emiși dintr-un metal?
+  options:
+  - id: a
+    text: frecvența radiației incidente
+  - id: b
+    text: intensitatea fasciculului
+    feedback: Intensitatea modifică numărul de fotoelectroni, nu energia lor maximă.
+    misconception: fotoni-intensitate
+  - id: c
+    text: durata iluminării
+    feedback: Efectul fotoelectric este practic instantaneu; durata nu schimbă energia.
+  answer:
+    correct:
+    - a
+  on_correct: Energia fotonului $h\nu$ stabilește energia maximă a fotoelectronilor.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.3.3
+  difficulty: 1
+  prompt: Fotonii radiației incidente au energia de **4,5 eV**, iar lucrul mecanic de extracție al metalului este **2,3 eV**. Care este energia cinetică maximă a fotoelectronilor, în eV?
+  answer:
+    value: 2.2
+  verify:
+    sympy: 4.5-2.3
+  hints:
+  - 'Ecuația lui Einstein: $h\nu=L+E_{c,\max}$.'
+  on_correct: $E_{c,\max}=4{,}5-2{,}3=2{,}2$ eV.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.4.1
+  prompt: '**Ecuația lui Einstein:** $h\nu=L_{ext}+E_{c,\max}$. Există un prag: dacă $h\nu<L_{ext}$, nu se emit fotoelectroni, oricât de intensă ar fi lumina.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.3.4
+  difficulty: 2
+  prompt: Dacă energia fotonilor ar fi **2,0 eV** (aceeași placă), câți eV are energia cinetică maximă a fotoelectronilor emiși? Introdu 0 dacă nu se emit.
+  answer:
+    value: 0
+  verify:
+    sympy: '0'
+  hints:
+  - Compară energia fotonului cu lucrul mecanic de extracție.
+  on_correct: '$2{,}0<2{,}3$ eV: sub prag nu se emit fotoelectroni, deci răspunsul este 0.'
+  review_card: true
+serves:
+- XII.CS.2.2
+- XII.CS.3.3
+- XII.CS.3.4
+- XII.CS.4.1

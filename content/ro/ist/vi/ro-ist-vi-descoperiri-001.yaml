@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-vi-descoperiri-001
+title: 'Marile descoperiri: ce căuta Columb?'
+concepts:
+- ist.d1-2
+misconceptions:
+- id: columb-rotund
+  description: Elevul crede că Columb a pornit ca să dovedească rotunjimea Pământului, deși oamenii instruiți din epocă o cunoșteau deja.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.2.3
+  difficulty: 1
+  prompt: Ce urmărea Cristofor Columb când a pornit spre vest în 1492?
+  options:
+  - id: a
+    text: Să demonstreze că Pământul este rotund
+    feedback: Oamenii instruiți din epocă știau deja că Pământul este rotund; discuția privea distanța până în Asia.
+    misconception: columb-rotund
+  - id: b
+    text: Să cucerească Imperiul Otoman
+    feedback: Columb căuta o rută comercială, nu o campanie împotriva otomanilor.
+  - id: c
+    text: Să ajungă în Asia pe o rută maritimă spre vest
+  answer:
+    correct:
+    - c
+  on_correct: A ajuns însă în Lumea Nouă, necunoscută europenilor.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: Constantinopolul a fost cucerit de otomani în **1453**, iar Columb a ajuns în Lumea Nouă în **1492**. Câți ani separă cele două evenimente?
+  answer:
+    value: 39
+  verify:
+    sympy: 1492-1453
+  hints:
+  - Scade anul mai vechi din anul mai recent.
+  on_correct: $1492-1453=39$ ani.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.2
+  prompt: '**Cronologia:** pentru a așeza faptele în timp calculăm intervalul dintre două date prin scădere: an mai recent minus an mai vechi.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: Vasco da Gama a ajuns în India în **1498**. Câți ani după Columb (1492) s-a întâmplat asta?
+  answer:
+    value: 6
+  verify:
+    sympy: 1498-1492
+  hints:
+  - Scade 1492 din 1498.
+  on_correct: $1498-1492=6$ ani.
+  review_card: true
+serves:
+- VI.CS.2.3
+- VI.CS.1.2

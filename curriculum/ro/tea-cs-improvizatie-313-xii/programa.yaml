@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-improvizatie-313-xii
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Improvizație, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Improvizație, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 313 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 313
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 5 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 313) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Utilizarea instrumentelor specifice Improvizației în situații scenice diverse dezvoltând imaginația și creativitatea
+- id: CG.2
+  text: Realizarea unor proiecte de teatru de improvizație exersând abilitățile de relaționare (verbale și non-verbale) și comunicarea (intrapersonală, interpersonală, de grup și publică)
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Dezvoltarea abilităților psiho-cognitive prin identificarea intuitivă a potențialului creativ
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Exersarea coerenței logice în vederea dobândirii unui comportament scenic autentic
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Identificarea și formularea de scenarii inspirate din situații reale de viață și a problemelor sociale cu valoare teatrală
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Realizarea unor proiecte de improvizație teatrală în care sunt valorificate abilitățile de relaționare, manifestând responsabilități față de societate
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Dezvoltarea capacităților de evaluare individuală și de grup a proceselor de comunicare și colaborare în proiectele de improvizație
+domenii:
+- id: D1
+  area: Arte
+  title: Scene de improvizație
+  items:
+  - 'Elementele situației scenice: Unde?, Cine? Ce?; Exerciții pentru elementele Situației scenice; Exerciții de localizare: UNDE și CÂND; Exerciții pentru CINE, CE, DE CE (Cine este personajul propus de improvizator, iar existența și acțiunile sale se justifică prin alegearea unor motivații) Exerciții de improvizație pe text prin MODIFICAREA CIRCUMSTANȚELOR'
+- id: D2
+  area: Arte
+  title: Seria de jocuri/exerciții pentru scrierea creativă și construirea unei povești
+  items:
+  - Dezvoltarea abilităților de analiză și apreciere critică a operelor/creațiilor de teatru, elevii urmând a învăța să să analizeze produse artistice, dezvoltându-și gândirea critică și capacitatea de a aprecia nuanțele stilistice, tehnice și conceptuale ale acestora
+- id: D3
+  area: Arte
+  title: Scriere creativă Personajul în jocul/exercițiul de improvizație
+  items:
+  - Tipologii de oameni și personaje dramatice feminine și; masculine ( figuri legendare, eroul-eroina, noneroul) pozitive și negative Scenariul dramatic ca formă de conștientizare a problemelor sociale Promovarea artei ca mijloc de comunicare și colaborare, încurajând elevii să participe la proiecte de grup, spectacole, dezvoltând abilități de comunicare, colaborare și lucru în echipă
+- id: D4
+  area: Arte
+  title: Structura spectacolului de teatru de improvizație
+  items:
+  - Spectacolul - artă participativă, organizarea scenică, conceptul de repetiție, crearea rolului, scenografie, costum, lumini, muzică și alte elemente de spectacol Încurajarea experimentării și inovării artistice prin utilizarea tehnologiilor moderne, cu integrarea de activități care să combine arta tradițională cu noile tehnologii, cum ar fi arta digitală, designul grafic sau muzica electronică
+concepte:
+- id: tea.improvizatie-313-xii-d1-1
+  domain: D1
+  title: 'Elementele situației scenice: Unde?, Cine? Ce? propus de improvizator, iar existența și acțiunile sale se justifică prin alegerea unor motivații) Exerciții de'
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: tea.improvizatie-313-xii-d2-1
+  domain: D2
+  title: Dezvoltarea abilităților de analiză și apreciere critică a operelor/creațiilor de teatru, elevii urmând a învăța să să analizeze produse artistice, dezvoltându-și
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D2.1
+- id: tea.improvizatie-313-xii-d3-1
+  domain: D3
+  title: Tipologii de oameni și personaje dramatice feminine și masculine ( figuri legendare, eroul-eroina, noneroul) pozitive și negative Scenariul dramatic ca formă de
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.1
+- id: tea.improvizatie-313-xii-d4-1
+  domain: D4
+  title: Spectacolul - artă participativă, organizarea scenică, conceptul de repetiție, crearea rolului, scenografie, costum, lumini, muzică și alte elemente de spectacol
+  serves:
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D4.1

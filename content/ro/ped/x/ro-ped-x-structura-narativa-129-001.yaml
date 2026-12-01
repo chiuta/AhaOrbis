@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-literatura-copii-ed-timpurie-de-129-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-structura-narativa-129-001
+title: Începutul, mijlocul și sfârșitul unei povești
+concepts:
+- ped.a129-d2-2
+misconceptions:
+- id: poveste-fara-structura
+  description: O poveste nu are nicio structură.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care este ordinea firească a unei povești simple?
+  options:
+  - id: a
+    text: Rezolvare, apoi problemă, apoi început.
+    feedback: Rezolvarea vine după problemă.
+    misconception: poveste-fara-structura
+  - id: b
+    text: Doar problemă, fără început.
+    feedback: Povestea are nevoie de cadru.
+    misconception: poveste-fara-structura
+  - id: c
+    text: Început, apoi problemă, apoi rezolvare.
+  answer:
+    correct:
+    - c
+  on_correct: Cele mai simple povești au început, nod și deznodământ.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Pune în ordine etapele unei povești.
+  items:
+  - id: e1
+    text: personajul și locul sunt prezentate
+  - id: e2
+    text: apare o problemă
+  - id: e3
+    text: personajul încearcă să o rezolve
+  - id: e4
+    text: 'finalul: problema este rezolvată'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Începutul prezintă cadrul, mijlocul aduce problema, sfârșitul o rezolvă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Textele literare pentru copii au adesea o **structură** clară: **început** (cadrul), **mijloc** (problema) și **sfârșit** (rezolvarea). Pentru copiii mici, această structură ajută la înțelegere și la repovestire.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Într-o poveste, „Deodată, podul s-a prăbușit” aparține...
+  options:
+  - id: a
+    text: începutului, unde este prezentat cadrul.
+    feedback: Începutul prezintă cadrul.
+    misconception: poveste-fara-structura
+  - id: b
+    text: mijlocului (apare problema).
+  - id: c
+    text: sfârșitului, unde se rezolvă problema.
+    feedback: Sfârșitul rezolvă problema.
+    misconception: poveste-fara-structura
+  answer:
+    correct:
+    - b
+  on_correct: Problema apare în partea de mijloc.
+  review_card: true
+serves:
+- X.CS.1.1

@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-ix-etape-roma-001
+title: Etapele istoriei Romei antice
+lang: ro
+programme: ro-ist-tc-ix
+grade: IX
+concepts:
+- ist.roma
+serves:
+- IX.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: roma-etape
+  description: Elevul confundă etapele istoriei Romei (de exemplu, îl consideră pe Iulius Cezar primul împărat sau inversează ordinea Republică–Imperiu).
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Ordonează formele de guvernare ale Romei antice.
+  items:
+  - id: e1
+    text: Regalitatea
+  - id: e2
+    text: Republica
+  - id: e3
+    text: Imperiul
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Roma a trecut de la regi la republică, apoi la imperiu.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Cine a devenit primul împărat al Romei, sub numele Augustus?
+  options:
+  - id: a
+    text: Octavian
+  - id: b
+    text: Iulius Cezar
+    feedback: Cezar a fost dictator, nu primul împărat.
+    misconception: roma-etape
+  - id: c
+    text: Traian
+    feedback: Traian a domnit mult mai târziu.
+  answer:
+    correct:
+    - a
+  on_correct: Octavian a primit titlul Augustus în anul 27 î.Hr., când s-a instaurat Principatul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: Tradiția plasează fondarea Romei în 753 î.Hr. Monarhia a fost înlocuită de **Republică** (tradițional 509 î.Hr.), iar în **27 î.Hr.** Octavian Augustus a instaurat **Principatul**, prima etapă a Imperiului.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Care instituție reprezenta aristocrația în Republica romană?
+  options:
+  - id: a
+    text: Senatul
+  - id: b
+    text: Colegiul Pontifilor
+    feedback: Era o instituție religioasă.
+  - id: c
+    text: Legiunea
+    feedback: Este o unitate militară.
+  answer:
+    correct:
+    - a
+  on_correct: Senatul, format din reprezentanți ai aristocrației, era principala instituție politică a Republicii.
+  review_card: true

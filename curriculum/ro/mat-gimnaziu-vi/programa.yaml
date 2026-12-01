@@ -1,0 +1,445 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: gimnaziu
+  title: Matematică, clasa a VI-a, gimnaziu
+  grades:
+  - VI
+  hours_per_week:
+    VI: 4
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Matematică, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VI are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note (the copy states 4 per week). Domain and item titles are the project's condensation of the content tables, not re-checked item by item; concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 6/6. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Identificarea unor noțiuni specifice mulțimilor și relației de divizibilitate în ℕ
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Identificarea rapoartelor, proporțiilor și a mărimilor direct sau invers proporționale
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Identificarea caracteristicilor numerelor întregi în contexte variate
+- id: VI.CS.1.4
+  cg: CG.1
+  text: Recunoașterea fracțiilor echivalente, a fracțiilor ireductibile și a formelor de scriere a unui număr rațional
+- id: VI.CS.1.5
+  cg: CG.1
+  text: Recunoașterea unor figuri geometrice plane (drepte, unghiuri, cercuri, arce de cerc) în configurații date
+- id: VI.CS.1.6
+  cg: CG.1
+  text: Recunoașterea unor elemente de geometrie plană asociate noțiunii de triunghi
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Evidențierea în exemple a relațiilor de apartenență, de incluziune, de egalitate și a criteriilor de divizibilitate cu 2, 5, 10n , 3 și 9 în ℕ
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Prelucrarea cantitativă a unor date utilizând rapoarte și proporții pentru organizarea de date
+- id: VI.CS.2.3
+  cg: CG.2
+  text: Utilizarea operațiilor cu numere întregi pentru rezolvarea ecuațiilor și inecuațiilor
+- id: VI.CS.2.4
+  cg: CG.2
+  text: 'Aplicarea regulilor de calcul cu numere raționale pentru rezolvarea ecuațiilor de tipul: x + a = b , x ⋅ a = b , x : a = b ( a ≠ 0 ) , ax + b = c , unde a , b și c sunt numere raționale'
+- id: VI.CS.2.5
+  cg: CG.2
+  text: Recunoașterea coliniarității unor puncte, a faptului că două unghiuri sunt opuse la vârf, adiacente, complementare sau suplementare și a paralelismului sau perpendicularității a două drepte
+- id: VI.CS.2.6
+  cg: CG.2
+  text: Calcularea unor lungimi de segmente, măsuri de unghiuri în contextul geometriei triunghiului
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Utilizarea unor modalități adecvate de reprezentare a mulțimilor și de determinare a c.m.m.d.c. și a c.m.m.m.c.
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Aplicarea unor metode specifice de rezolvare a problemelor în care intervin rapoarte, proporții și mărimi direct/invers proporționale
+- id: VI.CS.3.3
+  cg: CG.3
+  text: Aplicarea regulilor de calcul și folosirea parantezelor în efectuarea operațiilor cu numere întregi
+- id: VI.CS.3.4
+  cg: CG.3
+  text: Utilizarea proprietăților operațiilor pentru compararea și efectuarea calculelor cu numere raționale
+- id: VI.CS.3.5
+  cg: CG.3
+  text: Utilizarea unor proprietăți referitoare la distanțe, drepte, unghiuri, cerc pentru realizarea unor construcții geometrice
+- id: VI.CS.3.6
+  cg: CG.3
+  text: Utilizarea criteriilor de congruență și a proprietăților unor triunghiuri particulare pentru determinarea caracteristicilor unei configurații geometrice
+- id: VI.CS.4.1
+  cg: CG.4
+  text: Exprimarea în limbaj matematic a unor situații concrete care se pot descrie utilizând mulțimile și divizibilitatea în ℕ
+- id: VI.CS.4.2
+  cg: CG.4
+  text: Exprimarea în limbaj matematic a relațiilor și a mărimilor care apar în probleme cu rapoarte, proporții și mărimi direct sau invers proporționale
+- id: VI.CS.4.3
+  cg: CG.4
+  text: Redactarea etapelor de rezolvare a ecuațiilor și a inecuațiilor studiate în mulțimea numerelor întregi
+- id: VI.CS.4.4
+  cg: CG.4
+  text: Redactarea etapelor de rezolvare a unor probleme, folosind operații în mulțimea numerelor raționale
+- id: VI.CS.4.5
+  cg: CG.4
+  text: Exprimarea, prin reprezentări geometrice sau în limbaj specific matematic, a noțiunilor legate de dreaptă, unghi și cerc
+- id: VI.CS.4.6
+  cg: CG.4
+  text: Exprimarea în limbaj geometric simbolic și figurativ a caracteristicilor triunghiurilor și ale liniilor importante în triunghi
+- id: VI.CS.5.1
+  cg: CG.5
+  text: Analizarea unor situații date în contextul mulțimilor și al divizibilității în ℕ
+- id: VI.CS.5.2
+  cg: CG.5
+  text: Analizarea unor situații practice cu ajutorul rapoartelor, proporțiilor și a colecțiilor de date
+- id: VI.CS.5.3
+  cg: CG.5
+  text: Interpretarea unor date din probleme care se rezolvă utilizând numerele întregi
+- id: VI.CS.5.4
+  cg: CG.5
+  text: Determinarea unor metode eficiente în efectuarea calculelor cu numere raționale
+- id: VI.CS.5.5
+  cg: CG.5
+  text: Analizarea seturilor de date numerice sau a reprezentărilor geometrice în vederea optimizării calculelor cu lungimi de segmente, distanțe, măsuri de unghiuri și de arce de cerc
+- id: VI.CS.5.6
+  cg: CG.5
+  text: Analizarea unor construcții geometrice în vederea evidențierii unor proprietăți ale triunghiurilor
+- id: VI.CS.6.1
+  cg: CG.6
+  text: Transpunerea, în limbaj matematic, a unor situații date utilizând mulțimi, operații cu mulțimi și divizibilitatea în ℕ
+- id: VI.CS.6.2
+  cg: CG.6
+  text: Modelarea matematică a unei situații date în care intervin rapoarte, proporții și mărimi direct sau invers proporționale
+- id: VI.CS.6.3
+  cg: CG.6
+  text: Transpunerea, în limbaj algebric, a unei situații date, rezolvarea ecuației sau inecuației obținute și interpretarea rezultatului
+- id: VI.CS.6.4
+  cg: CG.6
+  text: Interpretarea matematică a unor probleme practice prin utilizarea operațiilor cu numere raționale
+- id: VI.CS.6.5
+  cg: CG.6
+  text: Interpretarea informațiilor conținute în reprezentări geometrice pentru determinarea unor lungimi de segmente, distanțe și a unor măsuri de unghiuri/arce de cerc
+- id: VI.CS.6.6
+  cg: CG.6
+  text: Transpunerea, în limbaj specific, a unei situații date legate de geometria triunghiului, rezolvarea problemei obținute și interpretarea rezultatului
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Mulțimi și divizibilitatea în mulțimea numerelor naturale
+  items:
+  - 'Mulțimi: descriere, notații, reprezentări, relații'
+  - Cardinalul unei mulțimi; reuniunea, intersecția, diferența
+  - Descompunerea în factori primi; c.m.m.d.c. și c.m.m.m.c.
+  - Proprietăți ale relației de divizibilitate în ℕ
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Rapoarte și proporții
+  items:
+  - Rapoarte și proporții; proprietatea fundamentală
+  - Șiruri de rapoarte egale; proporții derivate
+  - Mărimi direct și invers proporționale; regula de trei simplă
+  - Organizarea datelor și probabilități
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Mulțimea numerelor întregi
+  items:
+  - Opusul, axa numerelor, modulul, compararea și ordonarea
+  - Adunarea, scăderea, înmulțirea și împărțirea numerelor întregi
+  - Puteri cu exponent natural; ordinea operațiilor
+  - Ecuații, inecuații și probleme în ℤ
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Mulțimea numerelor raționale
+  items:
+  - Reprezentarea pe axă, modulul, compararea și ordonarea numerelor raționale
+  - Operații și puteri cu exponent întreg în ℚ
+  - Ecuații și probleme în ℚ
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Noțiuni geometrice fundamentale
+  items:
+  - Unghiuri opuse la vârf, unghiuri în jurul unui punct, suplementare și complementare
+  - Unghiuri adiacente; bisectoarea unui unghi
+  - Drepte paralele
+  - Drepte perpendiculare; mediatoarea unui segment; simetria față de o dreaptă
+  - 'Cercul: elemente și măsuri'
+  - Pozițiile unei drepte față de un cerc și ale a două cercuri
+- id: D6
+  area: Matematică și științe ale naturii
+  title: Triunghiul
+  items:
+  - Definiție, elemente, clasificare; suma unghiurilor; unghi exterior
+  - Construcția triunghiurilor; inegalități între laturi și unghiuri
+  - 'Linii importante: bisectoare, mediatoare, înălțimi, mediane'
+  - Congruența triunghiurilor
+  - Congruența triunghiurilor dreptunghice
+  - Triunghi isoscel, echilateral, dreptunghic; teorema lui Pitagora
+concepte:
+- id: mat.d1-1
+  domain: D1
+  title: 'Mulțimi: descriere, notații, reprezentări, relații'
+  serves:
+  - VI.CS.1.1
+  - VI.CS.4.1
+  covers:
+  - D1.1
+- id: mat.d1-2
+  domain: D1
+  title: Cardinalul unei mulțimi; reuniunea, intersecția, diferența
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.d1-1
+- id: mat.d1-3
+  domain: D1
+  title: Descompunerea în factori primi; c.m.m.d.c. și c.m.m.m.c.
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.d1-2
+- id: mat.d1-4
+  domain: D1
+  title: Proprietăți ale relației de divizibilitate în ℕ
+  serves:
+  - VI.CS.5.1
+  - VI.CS.6.1
+  covers:
+  - D1.4
+  prerequisites:
+  - mat.d1-3
+- id: mat.d2-1
+  domain: D2
+  title: Rapoarte și proporții; proprietatea fundamentală
+  serves:
+  - VI.CS.1.2
+  - VI.CS.4.2
+  covers:
+  - D2.1
+- id: mat.d2-2
+  domain: D2
+  title: Șiruri de rapoarte egale; proporții derivate
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.d2-1
+- id: mat.d2-3
+  domain: D2
+  title: Mărimi direct și invers proporționale; regula de trei simplă
+  serves:
+  - VI.CS.3.2
+  - VI.CS.6.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.d2-2
+- id: mat.d2-4
+  domain: D2
+  title: Organizarea datelor și probabilități
+  serves:
+  - VI.CS.5.2
+  covers:
+  - D2.4
+  prerequisites:
+  - mat.d2-3
+- id: mat.d3-1
+  domain: D3
+  title: Opusul, axa numerelor, modulul, compararea și ordonarea
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D3.1
+- id: mat.d3-2
+  domain: D3
+  title: Adunarea, scăderea, înmulțirea și împărțirea numerelor întregi
+  serves:
+  - VI.CS.3.3
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.d3-1
+- id: mat.d3-3
+  domain: D3
+  title: Puteri cu exponent natural; ordinea operațiilor
+  serves:
+  - VI.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - mat.d3-2
+- id: mat.d3-4
+  domain: D3
+  title: Ecuații, inecuații și probleme în ℤ
+  serves:
+  - VI.CS.2.3
+  - VI.CS.4.3
+  - VI.CS.5.3
+  - VI.CS.6.3
+  covers:
+  - D3.4
+  prerequisites:
+  - mat.d3-3
+- id: mat.d4-1
+  domain: D4
+  title: Reprezentarea pe axă, modulul, compararea și ordonarea numerelor raționale
+  serves:
+  - VI.CS.1.4
+  covers:
+  - D4.1
+- id: mat.d4-2
+  domain: D4
+  title: Operații și puteri cu exponent întreg în ℚ
+  serves:
+  - VI.CS.3.4
+  - VI.CS.5.4
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.d4-1
+- id: mat.d4-3
+  domain: D4
+  title: Ecuații și probleme în ℚ
+  serves:
+  - VI.CS.2.4
+  - VI.CS.4.4
+  - VI.CS.6.4
+  covers:
+  - D4.3
+  prerequisites:
+  - mat.d4-2
+- id: mat.d5-1
+  domain: D5
+  title: Unghiuri opuse la vârf, unghiuri în jurul unui punct, suplementare și complementare
+  serves:
+  - VI.CS.2.5
+  covers:
+  - D5.1
+- id: mat.d5-2
+  domain: D5
+  title: Unghiuri adiacente; bisectoarea unui unghi
+  serves:
+  - VI.CS.3.5
+  covers:
+  - D5.2
+  prerequisites:
+  - mat.d5-1
+- id: mat.d5-3
+  domain: D5
+  title: Drepte paralele
+  serves:
+  - VI.CS.1.5
+  covers:
+  - D5.3
+  prerequisites:
+  - mat.d5-2
+- id: mat.d5-4
+  domain: D5
+  title: Drepte perpendiculare; mediatoarea unui segment; simetria față de o dreaptă
+  serves:
+  - VI.CS.4.5
+  covers:
+  - D5.4
+  prerequisites:
+  - mat.d5-3
+- id: mat.d5-5
+  domain: D5
+  title: 'Cercul: elemente și măsuri'
+  serves:
+  - VI.CS.5.5
+  covers:
+  - D5.5
+  prerequisites:
+  - mat.d5-4
+- id: mat.d5-6
+  domain: D5
+  title: Pozițiile unei drepte față de un cerc și ale a două cercuri
+  serves:
+  - VI.CS.5.5
+  - VI.CS.6.5
+  covers:
+  - D5.6
+  prerequisites:
+  - mat.d5-5
+- id: mat.d6-1
+  domain: D6
+  title: Definiție, elemente, clasificare; suma unghiurilor; unghi exterior
+  serves:
+  - VI.CS.1.6
+  - VI.CS.2.6
+  covers:
+  - D6.1
+- id: mat.d6-2
+  domain: D6
+  title: Construcția triunghiurilor; inegalități între laturi și unghiuri
+  serves:
+  - VI.CS.3.6
+  covers:
+  - D6.2
+  prerequisites:
+  - mat.d6-1
+- id: mat.d6-3
+  domain: D6
+  title: 'Linii importante: bisectoare, mediatoare, înălțimi, mediane'
+  serves:
+  - VI.CS.4.6
+  covers:
+  - D6.3
+  prerequisites:
+  - mat.d6-2
+- id: mat.d6-4
+  domain: D6
+  title: Congruența triunghiurilor
+  serves:
+  - VI.CS.3.6
+  covers:
+  - D6.4
+  prerequisites:
+  - mat.d6-3
+- id: mat.d6-5
+  domain: D6
+  title: Congruența triunghiurilor dreptunghice
+  serves:
+  - VI.CS.5.6
+  covers:
+  - D6.5
+  prerequisites:
+  - mat.d6-4
+- id: mat.d6-6
+  domain: D6
+  title: Triunghi isoscel, echilateral, dreptunghic; teorema lui Pitagora
+  serves:
+  - VI.CS.6.6
+  - VI.CS.2.6
+  covers:
+  - D6.6
+  prerequisites:
+  - mat.d6-5

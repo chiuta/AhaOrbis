@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-artele-spectacolului-311-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-xi-artele-spectacolului-311-001
+title: 'Structura programei: Artele spectacolului, clasa a XI-a'
+concepts:
+- tea.artele-spectacolului-311-xi-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Alege competența generală pe care o dezvoltă, în programa Artele spectacolului pentru clasa a XI-a, competența specifică XI.CS.1.1: «Aplicarea elementelor de expresie scenică în exerciții individuale și de grup».'
+  options:
+  - id: a
+    text: Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate
+  - id: b
+    text: Stimularea exprimării creative și a inițiativei artistice
+    feedback: Aceasta este formularea lui CG.4, dar XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Formarea abilităților digitale prin aplicarea acestora în practica artelor spectacolului
+    feedback: Aceasta este formularea lui CG.5, dar XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programa de Artele spectacolului, XI.CS.1.1 aparține CG.1, adică «Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'Pornește de la competența generală CG.1 a disciplinei Artele spectacolului (clasa a XI-a): «Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate». Care dintre competențele specifice de mai jos se leagă de ea?'
+  options:
+  - id: a
+    text: Realizarea unui proiect artistic care integrează elemente multimedia
+    feedback: Aceasta este XI.CS.5.3, care se leagă de CG.5, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Utilizarea tehnologiilor contemporane în artele spectacolului
+    feedback: Aceasta este XI.CS.5.1, care se leagă de CG.5, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea unor momente performative scurte
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: XI.CS.1.2 se leagă de CG.1. Împreună cu XI.CS.1.2, aceeași competență generală mai cuprinde: XI.CS.1.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'Programa disciplinei **Artele spectacolului**, clasa a XI-a, are cinci competențe generale și doisprezece competențe specifice. Disciplina are 1 oră pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (2 competențe specifice: XI.CS.1.1–XI.CS.1.2); CG.2 (2 competențe specifice: XI.CS.2.1–XI.CS.2.2); CG.3 (2 competențe specifice: XI.CS.3.1–XI.CS.3.2); CG.4 (2 competențe specifice: XI.CS.4.1–XI.CS.4.2); CG.5 (4 competențe specifice: XI.CS.5.1–XI.CS.5.4). Conținutul este organizat în patru domenii: **Etapele procesului de creație artistică**; **Rolurile echipei artistice: actor, regizor, scenograf, coregraf, compozitor**; **Analiza textului dramatic**; **Etapele unui proiect artistic colaborativ**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: Unde așază programa de Artele spectacolului (clasa a XI-a) elementul «Repetiția – procesul de explorare scenică, improvizația și experimentul», cel legat de XI.CS.2.1?
+  options:
+  - id: a
+    text: Etapele procesului de creație artistică
+  - id: b
+    text: Etapele unui proiect artistic colaborativ
+    feedback: Domeniul «Etapele unui proiect artistic colaborativ» cuprinde alte elemente (de exemplu «Temă și concept»); «Repetiția – procesul de explorare scenică, improvizația și experimentul» este în «Etapele procesului de creație artistică».
+  - id: c
+    text: 'Rolurile echipei artistice: actor, regizor, scenograf, coregraf, compozitor'
+    feedback: 'Domeniul «Rolurile echipei artistice: actor, regizor, scenograf, coregraf, compozitor» cuprinde alte elemente (de exemplu «Actorul și rolul său în angrenajul scenic»); «Repetiția – procesul de explorare scenică, improvizația și experimentul» este în «Etapele procesului de creație artistică».'
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: «Repetiția – procesul de explorare scenică, improvizația și experimentul» face parte din domeniul «Etapele procesului de creație artistică».'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

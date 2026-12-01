@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-ped-prescolar-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registre-144-001
+title: 'Registrul educatoarei: către copii și către părinți (ucraineană)'
+concepts:
+- lmt.uk144-d2-1
+- lmt.uk144-d2-5
+misconceptions:
+- id: un-singur-registru
+  description: Elevul folosește același ton cu copiii și cu părinții.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Ești educatoare și vrei ca un copil de 4 ani să strângă jucăriile. Ce spui?
+  options:
+  - id: a
+    text: Збери, будь ласка, іграшки в кошик, мій хороший.
+  - id: b
+    text: Вам належить прибрати іграшки відповідно до правил групи.
+    feedback: Tonul oficial nu este înțeles de un copil mic.
+    misconception: un-singur-registru
+  - id: c
+    text: Іграшки на місце, негайно!
+    feedback: Tonul sec și poruncitor nu se potrivește unui copil mic.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: Cu copiii mici folosești propoziții scurte, cuvinte simple și un ton blând.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.2.1
+  - X.CS.3.4
+  difficulty: 2
+  prompt: Sortează enunțurile după destinatar.
+  items:
+  - id: i1
+    text: Ходімо, зайчику, мити ручки!
+  - id: i2
+    text: Шановні батьки, збори відбудуться в п’ятницю.
+  - id: i3
+    text: Молодець, сонечко!
+  - id: i4
+    text: Просимо повідомляти про відсутність дитини.
+  categories:
+  - id: c1
+    text: către copii
+  - id: c2
+    text: către părinți
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Diminutivele și tonul afectuos se adresează copiilor; „Шановні батьки” și „просимо” aparțin comunicării cu părinții.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  - X.CS.3.4
+  prompt: 'Educatoarea își adaptează limbajul la **scop** și la **public**. Cu **copiii**: propoziții scurte, diminutive (*ручки*, *зайчику*), ton cald, lăudare. Cu **părinții**: registru formal, adresare *Шановні батьки*, formule de politețe (*просимо*, *нагадуємо*) și informații precise (data, ora).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.4
+  difficulty: 2
+  prompt: Scrii în grupul părinților despre sărbătoarea de mâine. Ce mesaj alegi?
+  options:
+  - id: a
+    text: Шановні батьки, нагадуємо про свято осені завтра в садку.
+  - id: b
+    text: Привіт, зайчики! Завтра свято, не забудьте, добре?
+    feedback: Este tonul pentru copii, nu pentru părinți.
+    misconception: un-singur-registru
+  - id: c
+    text: Завтра свято. Прийти всім, без запізнень, будь ласка.
+    feedback: Este prea sec și poruncitor pentru părinți.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: Părinții se adresează cu formule politicoase și cu informații clare.
+  review_card: true
+serves:
+- X.CS.2.1
+- X.CS.3.4

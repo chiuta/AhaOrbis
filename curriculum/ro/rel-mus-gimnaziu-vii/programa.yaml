@@ -1,0 +1,298 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie musulman, clasele V–VIII, OMEN 3393/2017, ministry-site file). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-mus-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul musulman, clasa a VII-a
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul musulman, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/07.03.2017); fișier de pe site-ul CNPEE (rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/gimnazial/21102024/3393_RELIGII%20MINORIT%C4%82%C8%9AI.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext -layout) from the ministry-site file '3393_RELIGII MINORITĂȚI.pdf' (rocnee.eu, CNPEE), whose pages read 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017' for the musulman cult, hence status official; the copy was NOT compared with the Monitorul Oficial nr. 164 bis/07.03.2017 itself. Read for clasa a VII-a: the three general competences, all specific competences of this class (own column of the text, spelling normalised to comma-below diacritics) and the topic titles of the content table (the bulleted items, bracketed explanations omitted; titles transcribed from the text and restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the bracketed sub-themes. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed. The 2017 text may have been superseded since. The printed text numbers the third competence of this class '1.2.' a second time; it is read here as 1.3."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Analizarea formelor de manifestare a credinței, a principiilor de bază în devenirea spirituală a omului, pornind de la texte religioase
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Compararea unor modalități diverse de manifestare a vieții religioase sau a unor aspecte de învățătură religioasă
+- id: VII.CS.1.3
+  cg: CG.1
+  text: Analizarea unui mesaj moral-religios, comunicat în forme variate
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Identificarea de repere și modele dezirabile din punct de vedere religios, în plan personal și social
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Formularea unor opinii personale privind aplicarea normelor moral-religioase în viața personală și a grupurilor de apartenență, în relație cu normele civice
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Argumentarea importanței respectului pentru diversitate și a comunicării între persoane/ grupuri
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Manifestarea reflecției critice față de responsabilități asumate în viața proprie și a comunității, prin raportarea la valori moral-religioase
+- id: VII.CS.3.3
+  cg: CG.3
+  text: Argumentarea importanței participării fiecărei persoane la viața spirituală a comunității, ca membru activ al acesteia
+domenii:
+- id: D1
+  area: om-societate
+  title: Allah se face cunoscut omului
+  items:
+  - Credința în Allah
+  - Credința în îngeri
+  - Credința în cărțile sfinte
+  - Credința în Profeți
+  - Credința în soartă/destin
+  - Credința în Ziua Judecății și a învierii
+- id: D2
+  area: om-societate
+  title: Iubirea lui Allah și răspunsul omului
+  items:
+  - Abluțiunea
+  - Ritualul prosternării/Namaz-ului
+  - Chemarea la rugăciune
+  - Ritualul prosternării zilnice
+  - Tipurile de Namaz
+  - Rolul prosternării în viața omului
+- id: D3
+  area: om-societate
+  title: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+  items:
+  - Primul mescid „Mescid-i Nevebi”/ Mescidul Profetului
+  - Lăcaș de cult și de educație
+  - Întoarcerea acasă
+  - Ultimul pelerinaj și predica de despărțire
+- id: D4
+  area: om-societate
+  title: Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate
+  items:
+  - Minciuna și înșelătoria
+  - Bârfa și calomnia
+  - Hoția
+  - Trufia și gelozia
+  - A lua în derâdere
+  - Lipsa de respect față de părinți și față de cei mari
+  - Alcoolul, drogurile și jocurile de noroc
+concepte:
+- id: rel.vii-d1-1
+  domain: D1
+  title: Credința în Allah
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.vii-d1-2
+  domain: D1
+  title: Credința în îngeri
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.vii-d1-1
+- id: rel.vii-d1-3
+  domain: D1
+  title: Credința în cărțile sfinte
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.vii-d1-2
+- id: rel.vii-d1-4
+  domain: D1
+  title: Credința în Profeți
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.vii-d1-3
+- id: rel.vii-d1-5
+  domain: D1
+  title: Credința în soartă/destin
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.vii-d1-4
+- id: rel.vii-d1-6
+  domain: D1
+  title: Credința în Ziua Judecății și a învierii
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.vii-d1-5
+- id: rel.vii-d2-1
+  domain: D2
+  title: Abluțiunea
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D2.1
+- id: rel.vii-d2-2
+  domain: D2
+  title: Ritualul prosternării/Namaz-ului
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.vii-d2-1
+- id: rel.vii-d2-3
+  domain: D2
+  title: Chemarea la rugăciune
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.vii-d2-2
+- id: rel.vii-d2-4
+  domain: D2
+  title: Ritualul prosternării zilnice
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.vii-d2-3
+- id: rel.vii-d2-5
+  domain: D2
+  title: Tipurile de Namaz
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.vii-d2-4
+- id: rel.vii-d2-6
+  domain: D2
+  title: Rolul prosternării în viața omului
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.vii-d2-5
+- id: rel.vii-d3-1
+  domain: D3
+  title: Primul mescid „Mescid-i Nevebi”/ Mescidul Profetului
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D3.1
+- id: rel.vii-d3-2
+  domain: D3
+  title: Lăcaș de cult și de educație
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.vii-d3-1
+- id: rel.vii-d3-3
+  domain: D3
+  title: Întoarcerea acasă
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.vii-d3-2
+- id: rel.vii-d3-4
+  domain: D3
+  title: Ultimul pelerinaj și predica de despărțire
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.vii-d3-3
+- id: rel.vii-d4-1
+  domain: D4
+  title: Minciuna și înșelătoria
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D4.1
+- id: rel.vii-d4-2
+  domain: D4
+  title: Bârfa și calomnia
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.vii-d4-1
+- id: rel.vii-d4-3
+  domain: D4
+  title: Hoția
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.vii-d4-2
+- id: rel.vii-d4-4
+  domain: D4
+  title: Trufia și gelozia
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.vii-d4-3
+- id: rel.vii-d4-5
+  domain: D4
+  title: A lua în derâdere
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.vii-d4-4
+- id: rel.vii-d4-6
+  domain: D4
+  title: Lipsa de respect față de părinți și față de cei mari
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.vii-d4-5
+- id: rel.vii-d4-7
+  domain: D4
+  title: Alcoolul, drogurile și jocurile de noroc
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.vii-d4-6

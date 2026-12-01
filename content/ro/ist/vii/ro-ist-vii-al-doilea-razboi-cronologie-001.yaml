@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-vii-al-doilea-razboi-cronologie-001
+title: 'Al Doilea Război Mondial: repere cronologice'
+lang: ro
+programme: ro-ist-gimnaziu-vii
+grade: VII
+concepts:
+- ist.d3-2
+serves:
+- VII.CS.1.1
+- VII.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: razboi-cronologie
+  description: Elevul amestecă repere ale celor două războaie mondiale.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - VII.CS.1.2
+  difficulty: 2
+  prompt: Ordonează evenimentele.
+  items:
+  - id: e1
+    text: Germania invadează Polonia (1939)
+  - id: e2
+    text: Atacul asupra Pearl Harbor (1941)
+  - id: e3
+    text: Debarcarea aliaților în Normandia (1944)
+  - id: e4
+    text: Capitularea Germaniei (1945)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Ordinea este 1939, 1941, 1944, 1945.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Care state au format Axa?
+  options:
+  - id: a
+    text: Franța, Marea Britanie și SUA
+    feedback: Franța, Marea Britanie și SUA au făcut parte din Aliați, nu din Axă.
+  - id: b
+    text: Germania, Italia și Japonia
+  - id: c
+    text: Austro-Ungaria, Rusia și Serbia
+    feedback: Sunt state implicate în Primul Război Mondial, nu în Al Doilea.
+    misconception: razboi-cronologie
+  answer:
+    correct:
+    - b
+  on_correct: Axa a fost formată din Germania, Italia și Japonia.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.2
+  prompt: Al Doilea Război Mondial a început în **1939** și s-a încheiat în **1945**. Au luptat **Axa** (Germania, Italia, Japonia) și **Aliații** (Marea Britanie, URSS, SUA și alții).
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.1
+  difficulty: 2
+  prompt: Care a fost un efect major al războiului?
+  options:
+  - id: a
+    text: crearea Ligii Națiunilor
+    feedback: Liga a apărut după Primul Război.
+    misconception: razboi-cronologie
+  - id: b
+    text: crearea ONU
+  - id: c
+    text: începutul Revoluției Franceze
+    feedback: Revoluția Franceză a început în 1789, cu mult înaintea războiului.
+  answer:
+    correct:
+    - b
+  on_correct: ONU a fost creată în 1945, după război, pentru menținerea păcii.
+  review_card: true

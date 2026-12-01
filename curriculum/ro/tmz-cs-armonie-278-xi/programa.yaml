@@ -1,0 +1,225 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-armonie-278-xi
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Armonie, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Armonie, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 278 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 278
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 278) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours (XI: 2) set on 2026-11-30 by interpretation: in the music cadre plans (OMEC 4350/2025 and the minority-language equivalent in OMEC 6932/2025, plan 1.9) Armonie has 1 hour in classes IX–X and 2 hours in XI–XII in the Teorie–solfegiu–dicteu section, but only 1 hour in XI–XII in the instrumental sections. The value of the theory section was used because it is the only one in which Armonie is taught in all four classes, consistent with `tmz-cs-armonie-278-ix/-x` (1 hour). Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item. Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item."
+  hours_per_week:
+    XI: 2
+competente_generale:
+- id: CG.1
+  text: Operarea cu noțiuni și concepte specifice armoniei
+- id: CG.2
+  text: Utilizarea creativă a scriiturii armonice
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Utilizarea notelor melodice diatonice
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Dezvoltarea capacității de recunoaștere a modulațiilor
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Dezvoltarea capacității de analiză și gândire armonică
+- id: XI.CS.1.4
+  cg: CG.1
+  text: Analiza funcțională a fragmentelor muzicale cu elemente de modulație
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Crearea unor teme armonice proprii, în stil clasic tonal
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Armonizarea melodiilor cu cromatism moderat și acorduri de trecere
+domenii:
+- id: D1
+  area: Arte
+  title: Note melodice diatonice
+  items:
+  - note melodice diatonice
+  - întârzieri (în cadențele finale, la vocile superioare, la bas)
+  - apogiaturi, note de pasaj, anticipații, pedale, nota echapée
+  - analize muzicale cu note melodice
+- id: D2
+  area: Arte
+  title: Modulația
+  items:
+  - modulația (feluri, clasificări)
+  - modulația diatonică prin acord comun
+  - cadențe armonice de definitivare a modulației
+  - modulația diatonică la relativă
+  - modulația diatonică cu acord comun la dominantă
+  - modulației diatonică cu acord comun la subdominantă
+  - analize armonice cu modulație
+- id: D3
+  area: Arte
+  title: Înlănțuiri de acorduri
+  items:
+  - analize armonice cu modulație
+  - secvențe (progresii) armonice
+- id: D4
+  area: Arte
+  title: Analize
+  items:
+  - analizarea unor armonizări model cu note melodice
+  - analizarea unor armonizări model cu modulații
+  - analizarea unor corale de Bach cu note melodice și modulații
+  - analizarea unor partituri din perioada Clasicismului în concordanță cu tematica studiată în acest an
+concepte:
+- id: tmz.armonie-278-xi-d1-1
+  domain: D1
+  title: note melodice diatonice
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: tmz.armonie-278-xi-d1-2
+  domain: D1
+  title: întârzieri (în cadențele finale, la vocile superioare, la bas)
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - tmz.armonie-278-xi-d1-1
+- id: tmz.armonie-278-xi-d1-3
+  domain: D1
+  title: apogiaturi, note de pasaj, anticipații, pedale, nota echapée
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - tmz.armonie-278-xi-d1-2
+- id: tmz.armonie-278-xi-d1-4
+  domain: D1
+  title: analize muzicale cu note melodice
+  serves:
+  - XI.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - tmz.armonie-278-xi-d1-3
+- id: tmz.armonie-278-xi-d2-1
+  domain: D2
+  title: modulația (feluri, clasificări)
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.1
+- id: tmz.armonie-278-xi-d2-2
+  domain: D2
+  title: modulația diatonică prin acord comun
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - tmz.armonie-278-xi-d2-1
+- id: tmz.armonie-278-xi-d2-3
+  domain: D2
+  title: cadențe armonice de definitivare a modulației
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.3
+  prerequisites:
+  - tmz.armonie-278-xi-d2-2
+- id: tmz.armonie-278-xi-d2-4
+  domain: D2
+  title: modulația diatonică la relativă
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - tmz.armonie-278-xi-d2-3
+- id: tmz.armonie-278-xi-d2-5
+  domain: D2
+  title: modulația diatonică cu acord comun la dominantă
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.5
+  prerequisites:
+  - tmz.armonie-278-xi-d2-4
+- id: tmz.armonie-278-xi-d2-6
+  domain: D2
+  title: modulației diatonică cu acord comun la subdominantă
+  serves:
+  - XI.CS.1.4
+  covers:
+  - D2.6
+  prerequisites:
+  - tmz.armonie-278-xi-d2-5
+- id: tmz.armonie-278-xi-d2-7
+  domain: D2
+  title: analize armonice cu modulație
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - tmz.armonie-278-xi-d2-6
+- id: tmz.armonie-278-xi-d3-1
+  domain: D3
+  title: analize armonice cu modulație
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D3.1
+- id: tmz.armonie-278-xi-d3-2
+  domain: D3
+  title: secvențe (progresii) armonice
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - tmz.armonie-278-xi-d3-1
+- id: tmz.armonie-278-xi-d4-1
+  domain: D4
+  title: analizarea unor armonizări model cu note melodice
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D4.1
+- id: tmz.armonie-278-xi-d4-2
+  domain: D4
+  title: analizarea unor armonizări model cu modulații
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D4.2
+- id: tmz.armonie-278-xi-d4-3
+  domain: D4
+  title: analizarea unor corale de Bach cu note melodice și modulații
+  serves:
+  - XI.CS.1.4
+  covers:
+  - D4.3
+- id: tmz.armonie-278-xi-d4-4
+  domain: D4
+  title: analizarea unor partituri din perioada Clasicismului în concordanță cu tematica studiată în acest an
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D4.4

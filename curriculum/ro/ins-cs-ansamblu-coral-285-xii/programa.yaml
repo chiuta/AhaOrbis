@@ -1,0 +1,222 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), annexes 247 and 285-288 (ensembles, opera studio). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-ansamblu-coral-285-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Ansamblu coral, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 3
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Ansamblu coral, curriculum de specialitate (CS), filiera vocațională, profilul artistic, specializarea muzică – anexa nr. 285 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 285
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Annex 285 read in full (general competences, all 9 specific competences with their learning-activity examples, the content table, the repertoire list and the methodological notes) from the Monitorul Oficial text (nr. 410 bis/14.V.2026), extracted by script and checked by hand against the layout. The text is common to classes ix–xii (one programme per class is built from the same text); competence codes are prefixed with the class by the project. Domains are the left column of the content table, items its bullets, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled). The repertoire list and the learning-activity examples are not itemised. Weekly hours read from the presentation note (3 per week). Concept-to-CS links are the project's own layer. Reviewer needed: a music teacher (vocal or instrumental ensemble); the lesson is structural only and teaches no performance technique."
+competente_generale:
+- id: CG.1
+  text: Operează cu elemente specifice de limbaj, în abordarea creațiilor muzicale de gen
+- id: CG.2
+  text: Transferă cunoștințele și tehnicile de cânt coral în contextul situațiilor specifice
+- id: CG.3
+  text: Dobândește deprinderi de muncă în echipă
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Interpretează partiturile corale pe solfegiu și pe text
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Operează cu diverse elemente de structură muzicală
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Realizează corelații între text și configurația sonoră, pe baza abilităților dobândite (inclusiv auzul muzical interior)
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Redă vocal universuri sonore în limbi de cultură universală
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Utilizează corect, coerent și expresiv tehnicile de cânt vocal
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Cunoaște elementele specifice ce țin de cultura muzicală, de stil, epocă, exprimare lingvistică, areal, cultură, compozitor, istorie, prin intermediul concret al interpretării corale.
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Aplică tehnici de muncă în echipă, pe diverse paliere ierarhice (corist, șef de partidă, dirijor)
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Conștientizează rolul pe care îl are în cadrul partidei vocale din care face parte și la nivelul întregului ansamblu coral
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Exersează spiritul solidarității, simțul civic colegial, inter-uman, altruismul și colegialitatea
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de limbaj verbo-muzical
+  items:
+  - solfegiu ritmico-melodic
+  - text
+  - agogică
+  - dinamică
+  - categorii sintactice
+- id: D2
+  area: Arte
+  title: Elemente de structură muzicală
+  items:
+  - motivul muzical
+  - fraza și perioada muzicală
+  - tema
+- id: D3
+  area: Arte
+  title: Elemente de interpretare muzicală
+  items:
+  - indicații dirijorale
+  - creativitate în interpretare
+  - respectarea cerințelor stilistice
+- id: D4
+  area: Arte
+  title: Tehnici de interpretare vocală
+  items:
+  - poziție corectă în cânt
+  - respirație, emisie și impostație corectă
+  - vocabular elementar și interpretare vocală în limbile de circulație (italiană, germană, engleză, franceză, latină etc.)
+  - moduri de articulație (legato, staccato)
+concepte:
+- id: ins.ansamblu-coral-285-xii-d1-1
+  domain: D1
+  title: solfegiu ritmico-melodic
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: ins.ansamblu-coral-285-xii-d1-2
+  domain: D1
+  title: text
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d1-1
+- id: ins.ansamblu-coral-285-xii-d1-3
+  domain: D1
+  title: agogică
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d1-2
+- id: ins.ansamblu-coral-285-xii-d1-4
+  domain: D1
+  title: dinamică
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d1-3
+- id: ins.ansamblu-coral-285-xii-d1-5
+  domain: D1
+  title: categorii sintactice
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d1-4
+- id: ins.ansamblu-coral-285-xii-d2-1
+  domain: D2
+  title: motivul muzical
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.1
+- id: ins.ansamblu-coral-285-xii-d2-2
+  domain: D2
+  title: fraza și perioada muzicală
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d2-1
+- id: ins.ansamblu-coral-285-xii-d2-3
+  domain: D2
+  title: tema
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d2-2
+- id: ins.ansamblu-coral-285-xii-d3-1
+  domain: D3
+  title: indicații dirijorale
+  serves:
+  - XII.CS.3.3
+  covers:
+  - D3.1
+- id: ins.ansamblu-coral-285-xii-d3-2
+  domain: D3
+  title: creativitate în interpretare
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d3-1
+- id: ins.ansamblu-coral-285-xii-d3-3
+  domain: D3
+  title: respectarea cerințelor stilistice
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d3-2
+- id: ins.ansamblu-coral-285-xii-d4-1
+  domain: D4
+  title: poziție corectă în cânt
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D4.1
+- id: ins.ansamblu-coral-285-xii-d4-2
+  domain: D4
+  title: respirație, emisie și impostație corectă
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d4-1
+- id: ins.ansamblu-coral-285-xii-d4-3
+  domain: D4
+  title: vocabular elementar și interpretare vocală în limbile de circulație (italiană, germană, engleză, franceză, latină etc.)
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d4-2
+- id: ins.ansamblu-coral-285-xii-d4-4
+  domain: D4
+  title: moduri de articulație (legato, staccato)
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D4.4
+  prerequisites:
+  - ins.ansamblu-coral-285-xii-d4-3

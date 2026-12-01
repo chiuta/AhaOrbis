@@ -1,0 +1,265 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: gimnaziu
+  title: Educație muzicală, clasa a VII-a, gimnaziu
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Educație muzicală, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://isj.vs.edu.ro/download/1-Educatie-muzicala.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VII are verbatim (spelling normalised to comma-below diacritics); hours per week: 1 per week. Domain and item titles come from the content table of the copy (automatic extraction, light clean-up; sub-items omitted). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Exprimarea unor idei, sentimente, atitudini, prin interpretarea unor lucrări muzicale
+- id: CG.2
+  text: Operarea cu elemente de scris-citit și limbaj muzical
+- id: CG.3
+  text: Aprecierea lucrărilor muzicale, inclusiv a conținutului lor afectiv, atitudinal și ideatic
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Interpretarea unui repertoriu diversificat de lucrări muzicale, cu elemente omofone și polifone
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Acompanierea instrumentală a unor lucrări vocale/corale *)
+- id: VII.CS.1.3
+  cg: CG.1
+  text: Interpretarea individuală a unor lucrări în genuri diverse (cu acompaniament preînregistrat, cu acompaniament instrumental etc.)
+- id: VII.CS.1.4
+  cg: CG.1
+  text: Asocierea textului și a mișcării scenice în exprimarea mesajelor lucrărilor muzicale
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Citirea unor cântece cu ajutorul partiturii
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Observarea apariției și comportamentului alterațiilor accidentale
+- id: VII.CS.2.3
+  cg: CG.2
+  text: Realizarea unor scurte fragmente muzicale, prin utilizarea repetiției, secvenței, contrastului
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Argumentarea unor diferențieri calitative între două sau mai multe lucrări muzicale receptate
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Explorarea relațiilor muzicii cu științele și natura
+domenii:
+- id: D1
+  area: Arte
+  title: Cânt vocal și instrumental
+  items:
+  - Respirație, emisie vocală, dicție, controlul intonației, frazare
+  - Gesturi dirijorale (tactare, pregătirea intrării, închideri, diferențe dinamice, diferențe agogice)
+  - Elemente de tehnică instrumentală – emisie, intonație, diferențieri timbrale și dinamice
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - Sunetul (ca fenomen fizic, fiziologic, muzical; proprietățile sunetului)
+  - Stabilitatea intervalelor
+  - Alterațiile accidentale
+  - Cromatisme în tonalitate
+  - Operarea cu elemente de construcție a discursului muzical (repetiția, secvența, contrastul, variația)
+  - Elemente de forme muzicale și istoria muzicii - evoluții ale unor genuri muzicale – Rapsodia, Opera (ca gen)
+- id: D3
+  area: Arte
+  title: Aspecte culturale eteronomice și interdisciplinare
+  items:
+  - Repertoriul ocazional și neocazional în folclor
+  - Elemente sincretice în genul operei (conexiuni între muzică, textul literar, mișcare scenică, decor și costume, balet – dacă e cazul)
+  - Elemente descriptive în muzică
+- id: D4
+  area: Arte
+  title: F. Chopin - Studii (Torentul, Rază de soare, Albinele, Fluturele)
+  items:
+  - F. Chopin - Studiul op. 10 nr. 4, Torentul; op. 10 nr. 8, Rază de soare; op. 25 nr. 2, Albinele; op. 25 nr. 9 - Fluturele
+- id: D5
+  area: Arte
+  title: F. Chopin - Studii (Crivățul, Oceanul)
+  items:
+  - F. Chopin - Studiul op. 25 nr. 11 - Crivățul (Winter Wind); op. 25 nr. 12 - Oceanul
+- id: D6
+  area: Arte
+  title: 'L. v. Beethoven - Simfonia a VI-a, Pastorala'
+  items:
+  - 'L. v. Beethoven - Simf. a VI-a, Pastorala: Scenă la pârâu și Furtuna'
+- id: D7
+  area: Arte
+  title: C. Debussy - Preludii și Children’s Corner
+  items:
+  - C. Debussy - Preludii (Vântul în câmpie, Pași pe zăpadă); Children’s Corner (The snow is dancing)
+- id: D8
+  area: Arte
+  title: Muzică de divertisment
+  items:
+  - Muzică de divertisment (blues, electronică, metal, jazz)
+concepte:
+- id: mus.vii-d1-1
+  domain: D1
+  title: Respirație, emisie vocală, dicție, controlul intonației, frazare
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.1
+- id: mus.vii-d1-2
+  domain: D1
+  title: Gesturi dirijorale (tactare, pregătirea intrării, închideri, diferențe dinamice, diferențe agogice)
+  serves:
+  - VII.CS.1.2
+  - VII.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.vii-d1-1
+- id: mus.vii-d1-3
+  domain: D1
+  title: Elemente de tehnică instrumentală – emisie, intonație, diferențieri timbrale și dinamice
+  serves:
+  - VII.CS.1.1
+  - VII.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - mus.vii-d1-2
+- id: mus.vii-d2-1
+  domain: D2
+  title: Sunetul (ca fenomen fizic, fiziologic, muzical; proprietățile sunetului)
+  serves:
+  - VII.CS.1.1
+  - VII.CS.2.3
+  covers:
+  - D2.1
+- id: mus.vii-d2-2
+  domain: D2
+  title: Stabilitatea intervalelor
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.vii-d2-1
+- id: mus.vii-d2-3
+  domain: D2
+  title: Alterațiile accidentale
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mus.vii-d2-2
+- id: mus.vii-d2-4
+  domain: D2
+  title: Cromatisme în tonalitate
+  serves:
+  - VII.CS.1.1
+  - VII.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - mus.vii-d2-3
+- id: mus.vii-d2-5
+  domain: D2
+  title: Operarea cu elemente de construcție a discursului muzical (repetiția, secvența, contrastul, variația)
+  serves:
+  - VII.CS.2.3
+  covers:
+  - D2.5
+  prerequisites:
+  - mus.vii-d2-4
+- id: mus.vii-d2-6
+  domain: D2
+  title: Elemente de forme muzicale și istoria muzicii - evoluții ale unor genuri muzicale – Rapsodia, Opera (ca gen)
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D2.6
+  prerequisites:
+  - mus.vii-d2-5
+- id: mus.vii-d3-1
+  domain: D3
+  title: Repertoriul ocazional și neocazional în folclor
+  serves:
+  - VII.CS.3.1
+  - VII.CS.3.2
+  covers:
+  - D3.1
+- id: mus.vii-d3-2
+  domain: D3
+  title: Elemente sincretice în genul operei (conexiuni între muzică, textul literar, mișcare scenică, decor și costume, balet – dacă e cazul)
+  serves:
+  - VII.CS.1.4
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.vii-d3-1
+- id: mus.vii-d3-3
+  domain: D3
+  title: Elemente descriptive în muzică
+  serves:
+  - VII.CS.3.1
+  - VII.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - mus.vii-d3-2
+- id: mus.vii-d4-1
+  domain: D4
+  title: F. Chopin - Studiul op. 10 nr. 4, Torentul; op. 10 nr. 8, Rază de soare; op. 25 nr. 2, Albinele; op. 25 nr. 9 - Fluturele
+  serves:
+  - VII.CS.1.4
+  - VII.CS.3.1
+  - VII.CS.3.2
+  covers:
+  - D4.1
+- id: mus.vii-d5-1
+  domain: D5
+  title: F. Chopin - Studiul op. 25 nr. 11 - Crivățul (Winter Wind); op. 25 nr. 12 - Oceanul
+  serves:
+  - VII.CS.1.4
+  - VII.CS.3.1
+  - VII.CS.3.2
+  covers:
+  - D5.1
+- id: mus.vii-d6-1
+  domain: D6
+  title: 'L. v. Beethoven - Simf. a VI-a, Pastorala: Scenă la pârâu și Furtuna'
+  serves:
+  - VII.CS.1.4
+  - VII.CS.3.1
+  - VII.CS.3.2
+  covers:
+  - D6.1
+- id: mus.vii-d7-1
+  domain: D7
+  title: C. Debussy - Preludii (Vântul în câmpie, Pași pe zăpadă); Children’s Corner (The snow is dancing)
+  serves:
+  - VII.CS.1.4
+  - VII.CS.3.1
+  - VII.CS.3.2
+  covers:
+  - D7.1
+- id: mus.vii-d8-1
+  domain: D8
+  title: Muzică de divertisment (blues, electronică, metal, jazz)
+  serves:
+  - VII.CS.1.3
+  - VII.CS.1.4
+  - VII.CS.3.1
+  covers:
+  - D8.1

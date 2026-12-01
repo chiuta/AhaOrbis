@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-vi-uniunea-europeana-membri-001
+title: 'Uniunea Europeană: repere'
+lang: ro
+programme: ro-geo-gimnaziu-vi
+grade: VI
+concepts:
+- geo.vi-d3-4
+serves:
+- VI.CS.3.4
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ue-28-state
+  description: Elevul folosește numărul depășit de state membre (28, înainte de retragerea Regatului Unit).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.3.4
+  difficulty: 1
+  prompt: Câte state membre are Uniunea Europeană în prezent?
+  options:
+  - id: a
+    text: '28'
+    feedback: Au fost 28 înainte de Brexit.
+    misconception: ue-28-state
+  - id: b
+    text: '27'
+  - id: c
+    text: '15'
+    feedback: Numărul a crescut.
+  answer:
+    correct:
+    - b
+  on_correct: După retragerea Regatului Unit în 2020.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.3.4
+  difficulty: 1
+  prompt: Care dintre aceste state NU este membru UE?
+  options:
+  - id: a
+    text: Elveția
+  - id: b
+    text: Franța
+    feedback: Este membră.
+  - id: c
+    text: Germania
+    feedback: Este membră.
+  answer:
+    correct:
+    - a
+  on_correct: Elveția nu este membră.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.3.4
+  prompt: '**Uniunea Europeană** este o organizație politică și economică, cu piață unică. Europa este un continent; nu toate statele europene sunt membre UE.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.3.4
+  difficulty: 2
+  prompt: Care oraș găzduiește principalele instituții ale UE?
+  options:
+  - id: a
+    text: Paris
+    feedback: Nu este sediul principal.
+  - id: b
+    text: Bruxelles
+  - id: c
+    text: Roma
+    feedback: Nu este sediul principal.
+  answer:
+    correct:
+    - b
+  on_correct: Bruxelles.
+  review_card: true

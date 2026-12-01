@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-bio-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-bio-vi-fotosinteza-001
+title: 'Fotosinteza: ce intră și ce rezultă?'
+concepts:
+- bio.vi-d1-2
+- bio.vi-d1-6
+misconceptions:
+- id: plante-nu-respira
+  description: Elevul crede că plantele nu respiră, ci doar fac fotosinteză.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: Plantele respiră?
+  options:
+  - id: a
+    text: Nu, ele fac doar fotosinteză
+    feedback: Fotosinteza și respirația sunt procese diferite; plantele le desfășoară pe amândouă.
+    misconception: plante-nu-respira
+  - id: b
+    text: Da, respiră permanent, ziua și noaptea
+  - id: c
+    text: Doar noaptea, când nu este lumină
+    feedback: Respirația are loc continuu; ziua este mascată de fotosinteză, care eliberează mai mult oxigen.
+  answer:
+    correct:
+    - b
+  on_correct: Respirația este o funcție a tuturor viețuitoarelor.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: 'Încadrează fiecare substanță: este folosită sau este formată în fotosinteză?'
+  items:
+  - id: i1
+    text: Dioxid de carbon
+  - id: i2
+    text: Apă
+  - id: i3
+    text: Glucoză
+  - id: i4
+    text: Oxigen
+  categories:
+  - id: c1
+    text: Substanțe folosite
+  - id: c2
+    text: Substanțe formate
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Din dioxid de carbon și apă, la lumină, se formează glucoză și oxigen.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.3.1
+  prompt: '**Fotosinteza:** plantele verzi folosesc dioxid de carbon, apă și energia luminii pentru a forma substanțe organice (glucoză) și oxigen. Are loc în celulele care conțin clorofilă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.3.1
+  difficulty: 1
+  prompt: 'Fotosinteza are loc la plante în celulele care conțin:'
+  options:
+  - id: a
+    text: hemoglobină
+    feedback: Hemoglobina se găsește în globulele roșii ale omului, nu în celulele plantelor.
+  - id: b
+    text: clorofilă
+  - id: c
+    text: amidon ca unic pigment
+    feedback: Amidonul este o substanță de rezervă, nu un pigment fotosintetic.
+  answer:
+    correct:
+    - b
+  on_correct: Clorofila captează lumina.
+  review_card: true
+serves:
+- VI.CS.1.2
+- VI.CS.3.1

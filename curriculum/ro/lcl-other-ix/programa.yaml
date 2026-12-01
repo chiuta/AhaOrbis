@@ -1,0 +1,90 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# OUTLINE (not an official programme). Written by an AI assistant as the scaffold for one seed lesson.
+# Replace CG/CS with the official text of the current programă, then raise `verified`.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lcl-other-ix
+  country: RO
+  lang: ro
+  discipline: lcl
+  variant: other
+  title: Limba latină, clasa a IX-a (schiță)
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară oficială a disciplinei (de identificat și de comparat; această schiță NU o reproduce)
+    url: https://www.edu.ro/
+    edition_label: outline-2026-11-30
+    retrieved: '2026-11-30'
+    verified: none
+  status: superseded
+  verification_note: "Project outline, NOT the official programme. Competences, domains and concepts are the project's own draft, written to organise one seed lesson. Replace with the official CG/CS from the current programă and set verified: structure, then text, before any pilot. Weekly hours (IX: 1) from plan 1.4 of OMEC 6932/2025 (filologie, CS, row Limba latină: 1 hour in each of classes IX–XII). The programme itself is a project outline, not an official text."
+  hours_per_week:
+    IX: 1
+competente_generale:
+- id: CG.1
+  text: Identificarea unor termeni, fapte și relații specifice disciplinei
+- id: CG.2
+  text: Aplicarea unor metode și proceduri specifice disciplinei în situații cunoscute
+- id: CG.3
+  text: Argumentarea și comunicarea clară a unor constatări sau soluții
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Identificarea cazurilor substantivelor din declinarea I
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Aplicarea funcțiilor cazurilor în fraze simple
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Justificarea traducerii alese
+domenii:
+- id: D1
+  area: Limbi clasice
+  title: Morfologie nominală
+  items:
+  - 'Declinarea I: cazurile'
+  - Funcțiile cazurilor
+- id: D2
+  area: Limbi clasice
+  title: Sintaxă elementară
+  items:
+  - Verbul esse
+  - Propoziția simplă
+concepte:
+- id: lcl.declinarea-i
+  domain: D1
+  title: 'Declinarea I: cazurile'
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D1.1
+- id: lcl.functii-cazuri
+  domain: D1
+  title: Funcțiile cazurilor
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - lcl.declinarea-i
+- id: lcl.esse
+  domain: D2
+  title: Verbul esse
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D2.1
+- id: lcl.propozitie
+  domain: D2
+  title: Propoziția simplă
+  serves:
+  - IX.CS.1.1
+  - IX.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - lcl.esse

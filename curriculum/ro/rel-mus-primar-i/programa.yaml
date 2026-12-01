@@ -1,0 +1,305 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie musulman, clasa I, OMEN 5676/2017 annex 2, printout from Monitorul Oficial 51 bis). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-mus-primar-i
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul musulman, clasa I
+  grades:
+  - I
+  hours_per_week:
+    I: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul musulman, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 5676/19.12.2017, publicată în Monitorul Oficial al României, Partea I, nr. 51 bis din 18 ianuarie 2018 (tipăritură de pe legislatie.just.ro, verificată cu fișierul ministerului)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/5676_religie%20cult_musulman.pdf
+    order: Ordinul ministrului educației naționale nr. 5676/19.12.2017, anexa nr. 2
+    edition_label: omen-5676-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the printout of the annexes to OMEN 5676/19.12.2017 (published in Monitorul Oficial al României, Partea I, nr. 51 bis din 18 ianuarie 2018) as downloaded from the CNPEE site rocnee.eu, hence status official; the copy was NOT compared with the paper Monitorul Oficial. Annex 2 was also read in the ministry's own file (5676_Religie_Cult musulman_Anexa_2.pdf) to correct letters dropped in the printout. Read for clasa I: the three general competences, the seven specific competences of this class (own column of the table, spelling normalised to comma-below diacritics) and the topic titles of the content table in its four domains (transcribed by hand from the dash bullets, bracketed explanations omitted; the major theme of the class is 'Religia mea îmi cere să mă înțeleg bine cu oamenii'). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the lists of prayers, suras, songs and carols, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: I.CS.1.1
+  cg: CG.1
+  text: Descrierea unor aspecte de bază ale credinței religioase, prin apelul la experiența proprie
+- id: I.CS.1.2
+  cg: CG.1
+  text: Identificarea caracteristicilor comportamentale ale unui musulman, pe baza valorificării unor situații din viața de zi cu zi
+- id: I.CS.1.3
+  cg: CG.1
+  text: Aplicarea unor reguli de comportament moral religios într-o serie de contexte de viață reale sau imaginare
+- id: I.CS.2.1
+  cg: CG.2
+  text: Manifestarea interesului pentru asumarea unor responsabilități în cadrul grupurilor din care face parte
+- id: I.CS.2.2
+  cg: CG.2
+  text: Observarea unor elemente de diversitate în cadrul diferitelor grupuri
+- id: I.CS.3.1
+  cg: CG.3
+  text: Explicarea semnificației unor evenimente religioase din viața comunității
+- id: I.CS.3.2
+  cg: CG.3
+  text: Prezentarea unor sărbători și evenimente cu conținuturi și semnificații religioase, cu incidență asupra vieții familiei și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Allah și răspunsul omului
+  items:
+  - Allah este în sufletul și în mintea mea în fiecare zi
+  - Geamia este casa lui Allah
+  - Cum arată o geamie
+  - Cum mă comport în geamie
+  - Când, unde și cui mă rog
+  - Pentru cine mă rog
+  - Binefacerile rugăciunii
+  - Cum ne ajută în viață și în devenirea noastră cititul
+  - Aspecte din viața Profetului Mohammed despre respect, recunoștință și toleranță
+- id: D2
+  area: om-societate
+  title: Allah se face cunoscut omului
+  items:
+  - Omul se bucură de creația lui Allah
+  - Curățenia face parte din credință
+  - Curățenia sufletească
+  - 'Curățenia exterioară: a corpului, a locuinței, a școlii, a mediului înconjurător'
+  - Exemple din viața Profetului Mohammed despre igienă
+- id: D3
+  area: om-societate
+  title: Viața musulmanului împreună cu semenii
+  items:
+  - Cum mă comport la școală
+  - Atitudini pozitive față de propria persoană și față de alții
+  - Cum mă comport cu semenii mei
+  - Ce înseamnă să fii un prieten bun și cu credință în Allah
+  - Rugăciunea și rugămintea
+- id: D4
+  area: om-societate
+  title: Mari sărbători islamice
+  items:
+  - Slujba de Vineri
+  - Nopțile de Kandil
+  - Sărbătorim împreună – Ramazan Bayram și Kurban Bayram
+  - Luna Postului (Ramazan)
+  - Sărbătoarea nașterii Profetului Mohammed
+concepte:
+- id: rel.z10di-d1-1
+  domain: D1
+  title: Allah este în sufletul și în mintea mea în fiecare zi
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10di-d1-2
+  domain: D1
+  title: Geamia este casa lui Allah
+  serves:
+  - I.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10di-d1-1
+- id: rel.z10di-d1-3
+  domain: D1
+  title: Cum arată o geamie
+  serves:
+  - I.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10di-d1-2
+- id: rel.z10di-d1-4
+  domain: D1
+  title: Cum mă comport în geamie
+  serves:
+  - I.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10di-d1-3
+- id: rel.z10di-d1-5
+  domain: D1
+  title: Când, unde și cui mă rog
+  serves:
+  - I.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10di-d1-4
+- id: rel.z10di-d1-6
+  domain: D1
+  title: Pentru cine mă rog
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z10di-d1-5
+- id: rel.z10di-d1-7
+  domain: D1
+  title: Binefacerile rugăciunii
+  serves:
+  - I.CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.z10di-d1-6
+- id: rel.z10di-d1-8
+  domain: D1
+  title: Cum ne ajută în viață și în devenirea noastră cititul
+  serves:
+  - I.CS.1.3
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.z10di-d1-7
+- id: rel.z10di-d1-9
+  domain: D1
+  title: Aspecte din viața Profetului Mohammed despre respect, recunoștință și toleranță
+  serves:
+  - I.CS.3.1
+  covers:
+  - D1.9
+  prerequisites:
+  - rel.z10di-d1-8
+- id: rel.z10di-d2-1
+  domain: D2
+  title: Omul se bucură de creația lui Allah
+  serves:
+  - I.CS.1.1
+  covers:
+  - D2.1
+- id: rel.z10di-d2-2
+  domain: D2
+  title: Curățenia face parte din credință
+  serves:
+  - I.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10di-d2-1
+- id: rel.z10di-d2-3
+  domain: D2
+  title: Curățenia sufletească
+  serves:
+  - I.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10di-d2-2
+- id: rel.z10di-d2-4
+  domain: D2
+  title: 'Curățenia exterioară: a corpului, a locuinței, a școlii, a mediului înconjurător'
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10di-d2-3
+- id: rel.z10di-d2-5
+  domain: D2
+  title: Exemple din viața Profetului Mohammed despre igienă
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10di-d2-4
+- id: rel.z10di-d3-1
+  domain: D3
+  title: Cum mă comport la școală
+  serves:
+  - I.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z10di-d3-2
+  domain: D3
+  title: Atitudini pozitive față de propria persoană și față de alții
+  serves:
+  - I.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10di-d3-1
+- id: rel.z10di-d3-3
+  domain: D3
+  title: Cum mă comport cu semenii mei
+  serves:
+  - I.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10di-d3-2
+- id: rel.z10di-d3-4
+  domain: D3
+  title: Ce înseamnă să fii un prieten bun și cu credință în Allah
+  serves:
+  - I.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10di-d3-3
+- id: rel.z10di-d3-5
+  domain: D3
+  title: Rugăciunea și rugămintea
+  serves:
+  - I.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10di-d3-4
+- id: rel.z10di-d4-1
+  domain: D4
+  title: Slujba de Vineri
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10di-d4-2
+  domain: D4
+  title: Nopțile de Kandil
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10di-d4-1
+- id: rel.z10di-d4-3
+  domain: D4
+  title: Sărbătorim împreună – Ramazan Bayram și Kurban Bayram
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10di-d4-2
+- id: rel.z10di-d4-4
+  domain: D4
+  title: Luna Postului (Ramazan)
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10di-d4-3
+- id: rel.z10di-d4-5
+  domain: D4
+  title: Sărbătoarea nașterii Profetului Mohammed
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z10di-d4-4

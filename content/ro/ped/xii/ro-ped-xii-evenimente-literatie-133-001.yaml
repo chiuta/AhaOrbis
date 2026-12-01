@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-literatie-emergenta-de-133-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-evenimente-literatie-133-001
+title: Evenimente de literație în grădiniță
+concepts:
+- ped.a133-d1-1
+misconceptions:
+- id: literatie-doar-scris
+  description: Literația înseamnă doar a învăța literele.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Care dintre acestea este un eveniment de literație?
+  options:
+  - id: a
+    text: Copiii aleargă în curte, fără alte materiale.
+    feedback: Nu implică lectura sau scrisul.
+    misconception: literatie-doar-scris
+  - id: b
+    text: Educatoarea citește o carte ilustrată împreună cu copiii.
+  - id: c
+    text: Copiii construiesc un turn din cuburi, împreună.
+    feedback: Nu implică textul scris.
+    misconception: literatie-doar-scris
+  answer:
+    correct:
+    - b
+  on_correct: Citirea împreună a unei cărți este un eveniment de literație.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Sortează situațiile.
+  items:
+  - id: i1
+    text: citirea unei cărți ilustrate în grup
+  - id: i2
+    text: copilul își recunoaște numele pe dulăpior
+  - id: i3
+    text: copilul aleargă în curte
+  - id: i4
+    text: copilul construiește un turn din cuburi
+  categories:
+  - id: c1
+    text: eveniment de literație
+  - id: c2
+    text: nu este eveniment de literație
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Eveniment de literație este o situație în care textul scris sau lectura au un rol.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: '**Literația** este mai mult decât alfabetul: include **experiențele cotidiene** cu cartea, cu textul și cu scrisul (lectura împreună, numele propriu pe dulăpior, afișe în sala de grupă). Activitățile de literație pornesc de la astfel de evenimente.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Care situație este potrivită pentru un copil de 5 ani, ca ocazie de literație?
+  options:
+  - id: a
+    text: Copierea unei pagini lungi de manual.
+    feedback: Nu este adaptată vârstei.
+    misconception: literatie-doar-scris
+  - id: b
+    text: Amenajarea unui colț de lectură cu cărți ilustrate.
+  - id: c
+    text: Un test scris de ortografie, cu notă.
+    feedback: Nu este potrivit grădiniței.
+    misconception: literatie-doar-scris
+  answer:
+    correct:
+    - b
+  on_correct: Mediul bogat în cărți și semne scrise susține literația timpurie.
+  review_card: true
+serves:
+- XII.CS.1.1

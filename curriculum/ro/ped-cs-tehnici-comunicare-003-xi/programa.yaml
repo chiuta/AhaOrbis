@@ -1,0 +1,179 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-tehnici-comunicare-003-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Limba și literatura română – Tehnici de comunicare, clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 3: Programa școlară pentru disciplina Limba și literatura română – Tehnici de comunicare, clasa a XI-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_003_Tehnici_%20de_%20comunicare_XI_CS_Toate_%20specializ%C4%83rile_Pedagogic.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 3 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); sub-items kept inside the item). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Intended for: toate specializările. Hours per week as stated in the annex. The lesson is AI-drafted and unreviewed; a teacher-training practitioner must review it. Audit 2026-12-01: content items re-extracted from the ruled content table of the consultation PDF (the numbered item lines, one item per numbered line, sub-bullets and activity examples not modelled; domain titles cleaned of numbering) and compared with the source text; the concept layer was rebuilt one concept per item. Replaces the earlier condensed item titles."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conștientă și reflexivă a conceptelor, tehnicilor și strategiilor de comunicare, în contexte educaționale reale sau simulate, pentru realizarea unor interacțiuni eficiente și funcționale
+- id: CG.2
+  text: Valorificarea resurselor digitale pentru optimizarea actului comunicării educaționale
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: 'Explicarea conceptelor fundamentale ale comunicării (de exemplu: funcții de comunicare, tipuri de comunicare, metode și tehnici de comunicare etc.)'
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Analizarea procesului de comunicare educațională prin aplicarea corectă a conceptelor teoretice în studii de caz, scenarii, secvențe de lecție sau situații de interacțiune pedagogică
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Detectarea barierelor și a blocajelor în comunicare, în situații concrete de interacțiune
+- id: XI.CS.1.4
+  cg: CG.1
+  text: Aplicarea strategiilor și tehnicilor de comunicare în activități practice, pentru optimizarea relației formator – preșcolar/elev
+- id: XI.CS.2.1
+  cg: CG.2
+  text: 'Utilizarea unor instrumente digitale (de exemplu: platforme educaționale, aplicații de colaborare, instrumente multimedia etc.) pentru facilitarea comunicării eficiente, în contexte didactice'
+- id: XI.CS.2.2
+  cg: CG.2
+  text: 'Realizarea de materiale educaționale digitale (de exemplu: prezentări, afișe interactive, videoclipuri, mesaje multimedia etc.) adaptate scopului comunicării și particularităților de vârstă ale preșcolarilor/școlarilor'
+- id: XI.CS.2.3
+  cg: CG.2
+  text: 'Aplicarea regulilor de comunicare digitală responsabilă (de exemplu: eticheta, protecția datelor, etica informației etc.) în interacțiuni online cu elevi, colegi sau cadre didactice, în contexte reale sau simulate.'
+domenii:
+- id: D1
+  area: om-societate
+  title: Comunicarea educațională (intrapersonală, interpersonală, de grup, organizațională, publică etc.)
+  items:
+  - Funcțiile comunicării educaționale (de cunoaștere, de formare, colaborativă, de evaluare etc.)
+  - Tipuri de comunicare (orală, scrisă, sincron, asincron, receptivă, expresivă, vizuală și multimodală, colaborativă etc. )
+  - 'Tehnici și metode de comunicare (de exemplu: argumentare, brainstorming, conversație, chestionar, videoconferință, mesaj, e-mail, forum, comentarii pe platforme educaționale sau rețele sociale, infografic, prezentare, videoclip, dialog socratic, discuție, expozeu, interviu, problematizare, joc de rol, panel, focus grup, tehnica asertivității etc.)'
+  - Mijloace de comunicare (întâlniri, interviuri, dezbateri, discursuri, conferințe etc.)
+  - Instrumente de comunicare (corespondență, telefon, afiș, broșură etc.)
+- id: D2
+  area: om-societate
+  title: Comunicarea mediată tehnologic
+  items:
+  - 'Perspective teoretice: modelul transmiterii informației, pragmatica noilor media, teoria rețelelor etc'
+  - Tipuri și caracteristici ale comunicării mediate tehnologic (sincron/asincron, textualitate extinsă, blended learning etc.)
+  - Mijloace de comunicare digitală (comunicarea prin platforme digitale, servicii de comunicare digitală etc.)
+  - 'Instrumente digitale de comunicare (de exemplu: Power Point, Canva, Padlet, Google forms, Kahoot etc.)'
+- id: D3
+  area: om-societate
+  title: Bariere în comunicare
+  items:
+  - 'Consecințe (de exemplu: mesaje interpretate greșit, conflicte și tensiuni, pierderea încrederii între interlocutori, decizii eronate etc.)'
+  - Strategii pentru depășirea barierelor în comunicare (ascultare activă, empatie, claritate și simplitate în formularea ideilor, feedback constant, adaptare responsabilă la context etc.)
+concepte:
+- id: ped.v1a003xi-d1-1
+  domain: D1
+  title: Funcțiile comunicării educaționale (de cunoaștere, de formare, colaborativă, de evaluare etc.)
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  covers:
+  - D1.1
+- id: ped.v1a003xi-d1-2
+  domain: D1
+  title: Tipuri de comunicare (orală, scrisă, sincron, asincron, receptivă, expresivă, vizuală și multimodală, colaborativă etc. )
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.3
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v1a003xi-d1-1
+- id: ped.v1a003xi-d1-3
+  domain: D1
+  title: 'Tehnici și metode de comunicare (de exemplu: argumentare, brainstorming, conversație, chestionar, videoconferință, mesaj, e-mail, forum, comentarii pe platforme educaționale sau rețele sociale, infografic, prezentare, videoclip, dialog socratic, discuție, expozeu, interviu, problematizare, joc de rol, panel, focus grup, tehnica asertivității etc.)'
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v1a003xi-d1-2
+- id: ped.v1a003xi-d1-4
+  domain: D1
+  title: Mijloace de comunicare (întâlniri, interviuri, dezbateri, discursuri, conferințe etc.)
+  serves:
+  - XI.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v1a003xi-d1-3
+- id: ped.v1a003xi-d1-5
+  domain: D1
+  title: Instrumente de comunicare (corespondență, telefon, afiș, broșură etc.)
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.5
+  prerequisites:
+  - ped.v1a003xi-d1-4
+- id: ped.v1a003xi-d2-1
+  domain: D2
+  title: 'Perspective teoretice: modelul transmiterii informației, pragmatica noilor media, teoria rețelelor etc'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  covers:
+  - D2.1
+- id: ped.v1a003xi-d2-2
+  domain: D2
+  title: Tipuri și caracteristici ale comunicării mediate tehnologic (sincron/asincron, textualitate extinsă, blended learning etc.)
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v1a003xi-d2-1
+- id: ped.v1a003xi-d2-3
+  domain: D2
+  title: Mijloace de comunicare digitală (comunicarea prin platforme digitale, servicii de comunicare digitală etc.)
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v1a003xi-d2-2
+- id: ped.v1a003xi-d2-4
+  domain: D2
+  title: 'Instrumente digitale de comunicare (de exemplu: Power Point, Canva, Padlet, Google forms, Kahoot etc.)'
+  serves:
+  - XI.CS.1.4
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v1a003xi-d2-3
+- id: ped.v1a003xi-d3-1
+  domain: D3
+  title: 'Consecințe (de exemplu: mesaje interpretate greșit, conflicte și tensiuni, pierderea încrederii între interlocutori, decizii eronate etc.)'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.4
+  - XI.CS.2.3
+  covers:
+  - D3.1
+- id: ped.v1a003xi-d3-2
+  domain: D3
+  title: Strategii pentru depășirea barierelor în comunicare (ascultare activă, empatie, claritate și simplitate în formularea ideilor, feedback constant, adaptare responsabilă la context etc.)
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v1a003xi-d3-1

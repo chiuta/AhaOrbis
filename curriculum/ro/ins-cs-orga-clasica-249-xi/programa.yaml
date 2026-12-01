@@ -1,0 +1,379 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-orga-clasica-249-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Orgă clasică (instrument principal, instrument secundar), filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Orgă clasică (instrument principal, instrument secundar), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 249 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 249
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 249) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared against the page layout. Concept-to-CS links are the project's own layer (thematic). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited on 2026-12-01 against the page layout of the Monitorul Oficial text: the three content domains now carry all their bullets (5, 3 and 3 items), and the repertoire table (REPERTORIU, SUGESTII) is modelled as five domains D4-D8 (technical exercises, pre-classical, classical, romantic and 20th-century pieces) with one item per composer line (\"Composer – title\"); page headers and column bleed removed. Concept-to-CS links are thematic (project layer)."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Cunoașterea elementelor de bază ale limbajului organistic
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Redarea lucrării respectând stilul și elementele de tehnică instrumentală asigurând fluiditatea discursului muzical
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Aprofundarea deprinderilor de utilizare a elementelor de limbaj muzical
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Interpretarea creativă a lucrării coordonând mijloacele de expresie muzicală cunoscute
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Diversificarea și îmbogățirea paletei mijloacelor de exprimare în planul nuanțării și expresivității muzicale
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Optimizarea propriei interpretări
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - articulația
+  - tehnici de tușeu specifice stilului lucrării
+  - coordonare între mâini și picioare
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - trăsăturile sonore și stilistice specifice ale orgilor din diferite regiuni
+  - agogică
+  - dinamica
+  - tempo
+  - caracter
+- id: D3
+  area: Arte
+  title: Elemente de interpretare muzicală
+  items:
+  - stil personal și autentic în interpretare
+  - elemente expresive în interpretare pentru a transmite emoție, mesaj și caracter specifice lucrării muzicale
+  - adaptarea interpretării la propriile resurse
+- id: D4
+  area: Arte
+  title: 'Repertoriu (sugestii): Exerciții tehnice'
+  items:
+  - Clément Loret – 12 Études avec pédales
+- id: D5
+  area: Arte
+  title: 'Repertoriu (sugestii): Piese preclasice'
+  items:
+  - Pierre Du Mage – Premier livre d'orgue
+  - François Couperin – Pièces d'orgue
+  - Louis-Nicolas Clérambault – Livre d’orgue
+  - Johann Sebastian Bach – Corale cu cantus firmus ornamentat, Das alte Jahr vergangen ist BWV 614; O Mensch, bewein’ dein’ Sünde gross BWV 622; Wenn wir in höchsten Nöten sein BWV 641; Schmücke dich, o liebe Seele BWV 654; Nun komm, der Heiden Heiland BWV 659; Preludiu și fugă în re, BWV 539; Preludiu și fugă în Re BWV 532; Preludiu și fugă în Sol BWV 550
+  - Vincent Lübeck – Preludiu și fugă în re, Preludiu și fugă în Sol
+- id: D6
+  area: Arte
+  title: 'Repertoriu (sugestii): Piese clasice'
+  items:
+  - Wolfgang Amadeus Mozart – Londoner Skizzenbuch
+  - Carl Philipp Emanuel Bach – Presto in C minor H 230; Sonata în la minor Wq.70/4
+- id: D7
+  area: Arte
+  title: 'Repertoriu (sugestii): Piese romantice'
+  items:
+  - Josef Gabriel Rheinberger – Trios op. 49; Lamento op. 156 nr. 9
+  - Felix Mendelssohn–Bartholdy – Preludiu și fugă în re, op. 37 nr. 3
+  - Robert Schumann – 6 Studien in kanonischer Form, op. 56
+  - Johannes Brahms – Preludii de corale op. 122
+  - César Franck – Prelude, Fugue et Variation op. 18; Fantaisie in La
+  - Léon Boëllmann – Suite gothique, Op. 25
+  - Eugѐne Gigout – Toccata în si minor
+- id: D8
+  area: Arte
+  title: 'Repertoriu (sugestii): Piese din sec. XX'
+  items:
+  - Max Reger – Pastorale op. 59. nr. 2
+  - Max Reger – Toccata op. 59 nr. 5
+  - Dezső Antalffy-Zsiross – Scherzo
+  - Jean Langlais – Hommage à Frescobaldi
+  - Jehan Alain – Litanies, JA 119
+concepte:
+- id: ins.orga-clasica-249-xi-d1-1
+  domain: D1
+  title: articulația
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: ins.orga-clasica-249-xi-d1-2
+  domain: D1
+  title: tehnici de tușeu specifice stilului lucrării
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.orga-clasica-249-xi-d1-1
+- id: ins.orga-clasica-249-xi-d1-3
+  domain: D1
+  title: coordonare între mâini și picioare
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.orga-clasica-249-xi-d1-2
+- id: ins.orga-clasica-249-xi-d2-1
+  domain: D2
+  title: trăsăturile sonore și stilistice specifice ale orgilor din diferite regiuni
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.1
+- id: ins.orga-clasica-249-xi-d2-2
+  domain: D2
+  title: agogică
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.orga-clasica-249-xi-d2-1
+- id: ins.orga-clasica-249-xi-d2-3
+  domain: D2
+  title: dinamica
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.orga-clasica-249-xi-d2-2
+- id: ins.orga-clasica-249-xi-d2-4
+  domain: D2
+  title: tempo
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ins.orga-clasica-249-xi-d2-3
+- id: ins.orga-clasica-249-xi-d2-5
+  domain: D2
+  title: caracter
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - ins.orga-clasica-249-xi-d2-4
+- id: ins.orga-clasica-249-xi-d3-1
+  domain: D3
+  title: stil personal și autentic în interpretare
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.1
+- id: ins.orga-clasica-249-xi-d3-2
+  domain: D3
+  title: elemente expresive în interpretare pentru a transmite emoție, mesaj și caracter specifice lucrării muzicale
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.orga-clasica-249-xi-d3-1
+- id: ins.orga-clasica-249-xi-d3-3
+  domain: D3
+  title: adaptarea interpretării la propriile resurse
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.orga-clasica-249-xi-d3-2
+- id: ins.orga-clasica-249-xi-d4-1
+  domain: D4
+  title: Clément Loret – 12 Études avec pédales
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D4.1
+- id: ins.orga-clasica-249-xi-d5-1
+  domain: D5
+  title: Pierre Du Mage – Premier livre d'orgue
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D5.1
+- id: ins.orga-clasica-249-xi-d5-2
+  domain: D5
+  title: François Couperin – Pièces d'orgue
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ins.orga-clasica-249-xi-d5-1
+- id: ins.orga-clasica-249-xi-d5-3
+  domain: D5
+  title: Louis-Nicolas Clérambault – Livre d’orgue
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D5.3
+  prerequisites:
+  - ins.orga-clasica-249-xi-d5-2
+- id: ins.orga-clasica-249-xi-d5-4
+  domain: D5
+  title: Johann Sebastian Bach – Corale cu cantus firmus ornamentat, Das alte Jahr vergangen ist BWV 614; O Mensch, bewein’ dein’ Sünde gross BWV 622; Wenn wir in höchsten Nöten sein BWV 641; Schmücke dich, o liebe Seele BWV 654; Nun komm, der Heiden Heiland BWV 659; Preludiu și fugă în re, BWV 539; Preludiu și fugă în Re BWV 532; Preludiu și fugă în Sol BWV 550
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ins.orga-clasica-249-xi-d5-3
+- id: ins.orga-clasica-249-xi-d5-5
+  domain: D5
+  title: Vincent Lübeck – Preludiu și fugă în re, Preludiu și fugă în Sol
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D5.5
+  prerequisites:
+  - ins.orga-clasica-249-xi-d5-4
+- id: ins.orga-clasica-249-xi-d6-1
+  domain: D6
+  title: Wolfgang Amadeus Mozart – Londoner Skizzenbuch
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D6.1
+- id: ins.orga-clasica-249-xi-d6-2
+  domain: D6
+  title: Carl Philipp Emanuel Bach – Presto in C minor H 230; Sonata în la minor Wq.70/4
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ins.orga-clasica-249-xi-d6-1
+- id: ins.orga-clasica-249-xi-d7-1
+  domain: D7
+  title: Josef Gabriel Rheinberger – Trios op. 49; Lamento op. 156 nr. 9
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.1
+- id: ins.orga-clasica-249-xi-d7-2
+  domain: D7
+  title: Felix Mendelssohn–Bartholdy – Preludiu și fugă în re, op. 37 nr. 3
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.2
+  prerequisites:
+  - ins.orga-clasica-249-xi-d7-1
+- id: ins.orga-clasica-249-xi-d7-3
+  domain: D7
+  title: Robert Schumann – 6 Studien in kanonischer Form, op. 56
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.3
+  prerequisites:
+  - ins.orga-clasica-249-xi-d7-2
+- id: ins.orga-clasica-249-xi-d7-4
+  domain: D7
+  title: Johannes Brahms – Preludii de corale op. 122
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.4
+  prerequisites:
+  - ins.orga-clasica-249-xi-d7-3
+- id: ins.orga-clasica-249-xi-d7-5
+  domain: D7
+  title: César Franck – Prelude, Fugue et Variation op. 18; Fantaisie in La
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.5
+  prerequisites:
+  - ins.orga-clasica-249-xi-d7-4
+- id: ins.orga-clasica-249-xi-d7-6
+  domain: D7
+  title: Léon Boëllmann – Suite gothique, Op. 25
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.6
+  prerequisites:
+  - ins.orga-clasica-249-xi-d7-5
+- id: ins.orga-clasica-249-xi-d7-7
+  domain: D7
+  title: Eugѐne Gigout – Toccata în si minor
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.7
+  prerequisites:
+  - ins.orga-clasica-249-xi-d7-6
+- id: ins.orga-clasica-249-xi-d8-1
+  domain: D8
+  title: Max Reger – Pastorale op. 59. nr. 2
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D8.1
+- id: ins.orga-clasica-249-xi-d8-2
+  domain: D8
+  title: Max Reger – Toccata op. 59 nr. 5
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D8.2
+  prerequisites:
+  - ins.orga-clasica-249-xi-d8-1
+- id: ins.orga-clasica-249-xi-d8-3
+  domain: D8
+  title: Dezső Antalffy-Zsiross – Scherzo
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D8.3
+  prerequisites:
+  - ins.orga-clasica-249-xi-d8-2
+- id: ins.orga-clasica-249-xi-d8-4
+  domain: D8
+  title: Jean Langlais – Hommage à Frescobaldi
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D8.4
+  prerequisites:
+  - ins.orga-clasica-249-xi-d8-3
+- id: ins.orga-clasica-249-xi-d8-5
+  domain: D8
+  title: Jehan Alain – Litanies, JA 119
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D8.5
+  prerequisites:
+  - ins.orga-clasica-249-xi-d8-4

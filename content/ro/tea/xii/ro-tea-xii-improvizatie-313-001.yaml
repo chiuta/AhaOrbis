@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-improvizatie-313-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-xii-improvizatie-313-001
+title: 'Structura programei: Improvizație, clasa a XII-a'
+concepts:
+- tea.improvizatie-313-xii-d1-1
+- tea.improvizatie-313-xii-d2-1
+- tea.improvizatie-313-xii-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XII.CS.1.1: «Dezvoltarea abilităților psiho-cognitive prin identificarea intuitivă a potențialului creativ»?'
+  options:
+  - id: a
+    text: Realizarea unor proiecte de teatru de improvizație exersând abilitățile de relaționare (verbale și non-verbale) și comunicarea (intrapersonală, interpersonală, de grup și publică)
+    feedback: 'Aceasta este CG.2; competența specifică XII.CS.1.1 se leagă de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Utilizarea instrumentelor specifice Improvizației în situații scenice diverse dezvoltând imaginația și creativitatea
+  - id: c
+    text: Nu se leagă de nicio competență generală, deoarece competențele specifice sunt formulate separat și nu depind de ele în programă
+    feedback: Fiecare competență specifică din programă este legată de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, XII.CS.1.1 se leagă de CG.1: «Utilizarea instrumentelor specifice Improvizației în situații scenice diverse dezvoltând imaginația și creativitatea».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XII.CS.1.2: «Exersarea coerenței logice în vederea dobândirii unui comportament scenic autentic»?'
+  options:
+  - id: a
+    text: Realizarea unor proiecte de teatru de improvizație exersând abilitățile de relaționare (verbale și non-verbale) și comunicarea (intrapersonală, interpersonală, de grup și publică)
+    feedback: 'Aceasta este CG.2; competența specifică XII.CS.1.2 se leagă de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Utilizarea instrumentelor specifice Improvizației în situații scenice diverse dezvoltând imaginația și creativitatea
+  - id: c
+    text: Nu se leagă de nicio competență generală, deoarece competențele specifice sunt formulate separat și nu depind de ele în programă
+    feedback: Fiecare competență specifică din programă este legată de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, XII.CS.1.2 se leagă de CG.1: «Utilizarea instrumentelor specifice Improvizației în situații scenice diverse dezvoltând imaginația și creativitatea».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: Programa disciplinei **Improvizație**, clasa a XII-a, organizează conținutul pe domenii de conținut, iar fiecare competență specifică se leagă de o competență generală. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 3
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XII.CS.2.1: «Identificarea și formularea de scenarii inspirate din situații reale de viață și a problemelor sociale cu valoare teatrală»?'
+  options:
+  - id: a
+    text: Realizarea unor proiecte de teatru de improvizație exersând abilitățile de relaționare (verbale și non-verbale) și comunicarea (intrapersonală, interpersonală, de grup și publică)
+  - id: b
+    text: Utilizarea instrumentelor specifice Improvizației în situații scenice diverse dezvoltând imaginația și creativitatea
+    feedback: 'Aceasta este CG.1; competența specifică XII.CS.2.1 se leagă de CG.2.'
+    misconception: cg-confundata
+  - id: c
+    text: Nu se leagă de nicio competență generală, deoarece competențele specifice sunt formulate separat și nu depind de ele în programă
+    feedback: Fiecare competență specifică din programă este legată de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, XII.CS.2.1 se leagă de CG.2: «Realizarea unor proiecte de teatru de improvizație exersând abilitățile de relaționare (verbale și non-verbale) și comunicarea (intrapersonală, interpersonală, de grup și publică)».'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.2.1

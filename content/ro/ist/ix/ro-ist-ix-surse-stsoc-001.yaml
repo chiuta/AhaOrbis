@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-cs-stsoc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-ix-surse-stsoc-001
+title: Surse istorice și relația cauză-efect
+concepts:
+- ist.ix-d1-2
+misconceptions:
+- id: sursa-veche-secundara
+  description: Elevul consideră sursă primară orice text despre o epocă veche, indiferent de data la care a fost scris.
+- id: succesiune-cauza
+  description: Elevul confundă succesiunea în timp cu relația cauză-efect.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: 'Un denar de argint, bătut în timpul domniei lui Augustus și purtând portretul acestuia, este pentru istoric o sursă:'
+  options:
+  - id: a
+    text: secundară
+    feedback: O sursă secundară este realizată după epocă, pe baza altor surse; moneda a fost emisă chiar în epoca lui Augustus.
+    misconception: sursa-veche-secundara
+  - id: b
+    text: primară
+  - id: c
+    text: lipsită de valoare, pentru că nu conține un text lung
+    feedback: Și obiectele (monede, unelte, monumente) sunt surse istorice.
+  answer:
+    correct:
+    - b
+  on_correct: Moneda este un obiect creat în epoca studiată, deci o sursă primară materială.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Care dintre următoarele afirmații exprimă o relație cauză-efect?
+  options:
+  - id: a
+    text: Războaiele medice (490–479 î.Hr.) au avut loc înaintea Războiului peloponesiac (431–404 î.Hr.).
+    feedback: Aceasta este o succesiune în timp; din ea nu rezultă că un război l-a provocat pe celălalt.
+    misconception: succesiune-cauza
+  - id: b
+    text: Atena era o putere navală, iar Sparta una terestră.
+    feedback: Aceasta este o comparație între două cetăți, nu o relație cauză-efect.
+  - id: c
+    text: Inundațiile anuale ale Nilului depuneau mâl fertil, de aceea recoltele din Egipt erau bogate.
+  answer:
+    correct:
+    - c
+  on_correct: O cauză explică de ce s-a produs efectul; ordinea în timp singură nu este suficientă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: '**Sursele primare** provin din epoca studiată (monede, inscripții, papirusuri, scrisori, ruine); **sursele secundare** sunt scrise ulterior, pe baza altora (studii, sinteze, manuale). Un istoric pune fiecărei surse întrebări: cine a creat-o, când, în ce scop, pentru cine. Vechimea unui text nu îl face primar; contează momentul în care a fost creat în raport cu evenimentele.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: 'Un studiu publicat în 2010 despre monedele emise în timpul lui Augustus este o sursă:'
+  options:
+  - id: a
+    text: secundară
+  - id: b
+    text: primară
+    feedback: Studiul a fost scris la două milenii după Augustus, pe baza unor monede și a altor surse.
+    misconception: sursa-veche-secundara
+  - id: c
+    text: materială, ca și moneda însăși
+    feedback: Studiul este un text modern despre obiecte, nu un obiect din epocă.
+  answer:
+    correct:
+    - a
+  on_correct: 'Studiul este o sursă secundară: a fost scris mult după evenimente și analizează alte surse.'
+serves:
+- IX.CS.1.2
+- IX.CS.2.1

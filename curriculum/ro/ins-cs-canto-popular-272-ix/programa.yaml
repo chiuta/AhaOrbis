@@ -1,0 +1,2591 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-canto-popular-272-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Canto popular (disciplină principală de studiu și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Canto popular (disciplină principală de studiu și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 272 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 272
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 272) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links and prerequisites are the project's own layer, set by content (each concept serves the CS whose learning activities it covers; every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h and Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Repertoire restored on 2026-12-01 from the annex's REPERTORIU (SUGESTII) table (Monitorul Oficial 6458-6473, a single table shared by classes IX-XII): 37 domains D5-D41, one per folk region/zone (as titled in the source), 923 items (one per work or short group, prefixed with the table column: Cântec propriu-zis, Doină, Baladă / cântec epic, Repertoriu ocazional; the Antologie column, i.e. the collections, is not modelled); one concept per domain covering all its items, serving IX.CS.2.1, with the Modul I concept as prerequisite. The table was parsed from the text layer by column position and not compared line by line with the page images: wrapped lines may be split or merged imperfectly and place names in brackets are kept as printed."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Integrează elemente de limbaj muzical în dezvoltarea și aplicarea tehnicii vocale specifice cântului popular
+- id: CG.2
+  text: Interpretează expresiv respectând specificul genului
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Formează și consolidează noțiuni de tehnică vocală primară
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Cunoaște și înțelege procesul fonației
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Operează cu elemente de limbaj muzical
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Își formează capacitatea de interpretare expresivă și creativă a repertoriului propus
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Își formează timbralitatea vocală ca mijloc de exprimare emoțională
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Conștientizează rolul emoțiilor în interpretarea vocală pentru a exprima autentic trăirile emoționale
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică vocală specifică
+  items:
+  - prezentarea descriptivă a aparatului fonator
+  - formarea respirației profesionale costo-diafragmale
+  - tipuri de respirație
+  - formarea mecanismului susținerii vocale
+  - formarea unei intonații corecte pe vocale și consoane
+  - impostația naturală în cânt
+  - ornamentația specifică stilului pieselor (cântec propriu-zis, melodii ritual-ceremoniale, doină)
+  - omogenizarea cântului în toate registrele vocale
+- id: D2
+  area: Arte
+  title: Elemente de notație /cultură muzicală
+  items:
+  - descifrarea textelor muzicale simple
+  - analizarea motivelor, frazelor muzicale
+  - reproducerea după auz a unui fragment muzical specific
+  - sincronizarea silabelor textului poetic cu linia melodică
+  - conștientizarea și păstrarea ritmului giusto-silabic
+  - dicție și articulare a textului dat, în măsură
+- id: D3
+  area: Arte
+  title: Repertoriu vocal-tradițional
+  items:
+  - Cântecul propriu-zis (Modul I)
+  - Cântece din repertoriul ocazional (Modul II)
+  - Doina (Modul III)
+  - Cântecul propriu-zis (Modul IV)
+  - Cântecul propriu-zis (Modul V)
+- id: D4
+  area: Arte
+  title: Aspecte interpretative și interdisciplinare
+  items:
+  - elemente de dinamică pentru redarea expresivității în interpretare
+  - interpreți reprezentativi ai genului
+  - frazare, articulare, legatto și omogenizare a registrelor
+  - mesajul cântecului în propria interpretare
+- id: D5
+  area: Arte
+  title: 'Repertoriu (sugestii): Oltenia – Mehedinți'
+  items:
+  - 'Cântec propriu-zis: Sara când răsare luna'
+  - 'Cântec propriu-zis: Drag mi-e să sui vara-n munce'
+  - 'Cântec propriu-zis: Ce mi-o fost mai drag pe lume'
+  - 'Cântec propriu-zis: Trece mândra pe colnic'
+  - 'Cântec propriu-zis: De-aș fi ca luna pe cer'
+  - 'Cântec propriu-zis: Trandafir roșu ca noru'
+  - 'Doină: A trecut cucu pe-aici'
+  - 'Doină: Ponoare, Ponoare'
+  - 'Doină: Pământule păcătos'
+  - 'Baladă / cântec epic: Balada lui Tudor'
+  - 'Repertoriu ocazional: Colo sus pe lângă lună – colindă'
+  - 'Repertoriu ocazional: Hora de pomană'
+- id: D6
+  area: Arte
+  title: 'Repertoriu (sugestii): Oltenia – Gorj'
+  items:
+  - 'Cântec propriu-zis: Trecui aseară pe lună'
+  - 'Cântec propriu-zis: La fântâna cu doi brazi (Ciuperceni)'
+  - 'Cântec propriu-zis: Ce faci, moșule-n grădină? (Tismana)'
+  - 'Cântec propriu-zis: Pe dealul Zorleștilor (Căpreni)'
+  - 'Cântec propriu-zis: Foaie verde de-un gorun'
+  - 'Cântec propriu-zis: Măi femeie, măi nevastă'
+  - 'Cântec propriu-zis: Foaie verde samulastră'
+  - 'Cântec propriu-zis: Mândro, de dragostea noastră'
+  - 'Cântec propriu-zis: Foaie verde de trei mure'
+  - 'Cântec propriu-zis: Foaie verde, foi și-o fragă'
+  - 'Cântec propriu-zis: Foaie verde, trei spanace'
+  - 'Cântec propriu-zis: Foaie verde de-un bujor'
+  - 'Cântec propriu-zis: Hai, mândro, pitiș, pitiș'
+  - 'Cântec propriu-zis: La fântâna din făget'
+  - 'Cântec propriu-zis: Foaie verde trei smicele (Bălești)'
+  - 'Cântec propriu-zis: Murgule, coamă frumoasă'
+  - 'Cântec propriu-zis: Ceață, ceață, negureață'
+  - 'Cântec propriu-zis: Pasăre galbenă-n cioc'
+  - 'Cântec propriu-zis: Cucule, mare dușman'
+  - 'Cântec propriu-zis: Când trece neica prin poartă'
+  - 'Cântec propriu-zis: Trecui aseară pe lună'
+  - 'Cântec propriu-zis: Cine trece câmpu mare'
+  - 'Cântec propriu-zis: Pieri-re-ai, dorule azi'
+  - 'Cântec propriu-zis: Lund e drumu Gorjului'
+  - 'Cântec propriu-zis: La Jii, murgule, la Jii'
+  - 'Cântec propriu-zis: La stejarul de pe plai'
+  - 'Cântec propriu-zis: La gutuiul dintre vii'
+  - 'Cântec propriu-zis: Pe câmpul cu florile'
+  - 'Cântec propriu-zis: Mai treci neică și tu dealul'
+  - 'Cântec propriu-zis: Neică, ochișorii tăi'
+  - 'Cântec propriu-zis: Neicuță, de-atâta dor'
+  - 'Cântec propriu-zis: Neică, dacă ești viteaz'
+  - 'Cântec propriu-zis: Ca Gheorghe baiat mai rar'
+  - 'Cântec propriu-zis: Mândra mea sprâncene multe'
+  - 'Cântec propriu-zis: Uite dealul, uite via'
+  - 'Cântec propriu-zis: Ce-ai în gură, Mărioară'
+  - 'Cântec propriu-zis: Cum am vorbit noi aseară, Mărioară'
+  - 'Cântec propriu-zis: M-am jurat de mii de ori'
+  - 'Cântec propriu-zis: Fir-ai tu să fii de fată'
+  - 'Cântec propriu-zis: Mă dusei la horă-n sat'
+  - 'Cântec propriu-zis: Joacă hora-n poieniță'
+  - 'Cântec propriu-zis: Drag îmi e cerul cu ceață'
+  - 'Cântec propriu-zis: Aș ofta să-mi iese focu'
+  - 'Cântec propriu-zis: Am auzit o minciună'
+  - 'Cântec propriu-zis: Ascultă, gorjanule'
+  - 'Cântec propriu-zis: Uă, lele'
+  - 'Cântec propriu-zis: Cireșule, frunză rară'
+  - 'Cântec propriu-zis: Mă suii în dealul mare'
+  - 'Cântec propriu-zis: De n-ar fi mândra cu dor'
+  - 'Cântec propriu-zis: Departe ești, puișor'
+  - 'Cântec propriu-zis: Cine n-are dor pe vale'
+  - 'Cântec propriu-zis: Fir-ai să fii, Măriucă'
+  - 'Cântec propriu-zis: La gutuiul dintre vii'
+  - 'Doină: Când văzui că nu mai ninge (Runc)'
+  - 'Doină: Ceartă-mi-se ceartă (Căpreni)'
+  - 'Doină: Iosife, Iosife (Godinești)'
+  - 'Doină: Mă uitai spre răsărit'
+  - 'Doină: Primăvară, primavară'
+  - 'Doină: Și băgai cu cucu-n plug'
+  - 'Doină: Când aud cucu cântând'
+  - 'Doină: Ușurel trecui prin lume'
+  - 'Doină: Sus în deal în poieniță'
+  - 'Doină: Ș-am un cal de-i zic cocor'
+  - 'Doină: Bine-i când e primăvară'
+  - 'Baladă / cântec epic: Gruia lui Novac'
+  - 'Baladă / cântec epic: Toma Alimoș'
+  - 'Baladă / cântec epic: Cântecu lui Mihu (Tg. Jiu)'
+  - 'Baladă / cântec epic: Iancu Jianu (Berlești)'
+  - 'Baladă / cântec epic: Ilie haiducu'
+  - 'Baladă / cântec epic: Balada lui Mihu haiducu (Bălești)'
+  - 'Baladă / cântec epic: Milea (Bărbătești)'
+  - 'Baladă / cântec epic: Ghiță Cătănuță'
+  - 'Baladă / cântec epic: La nuntă la Vijulan (Godinești)'
+  - 'Baladă / cântec epic: Nevasta fugită (Arcani)'
+  - 'Baladă / cântec epic: Pe sub poală de pădure (Stănești)'
+  - 'Repertoriu ocazional: Zorile de dimineață'
+- id: D7
+  area: Arte
+  title: 'Repertoriu (sugestii): Oltenia – Vâlcea'
+  items:
+  - 'Cântec propriu-zis: Cântec soldățesc'
+  - 'Cântec propriu-zis: Mă uitai pe vale-n luncă'
+  - 'Cântec propriu-zis: Dete frunza, dete iarba (Mateești)'
+  - 'Cântec propriu-zis: Bine e de pădurar'
+  - 'Cântec propriu-zis: Pe unde iubeam odată'
+  - 'Cântec propriu-zis: Nu l-ar mai răbda pământu'
+  - 'Cântec propriu-zis: Frumos cântă cucu-n deal'
+  - 'Cântec propriu-zis: Dealu-i deal și valea-i vale'
+  - 'Cântec propriu-zis: Di, di, di, murgule, di'
+  - 'Cântec propriu-zis: Murgule, de când te-am luat'
+  - 'Cântec propriu-zis: Neicuță, de dorul tău'
+  - 'Cântec propriu-zis: Spune-mi, neică, mergi, nu mergi?'
+  - 'Cântec propriu-zis: Il cunosc pe șuierat'
+  - 'Cântec propriu-zis: Vino, neică, de m-auzi'
+  - 'Cântec propriu-zis: Mult mi-e drag mie Marin'
+  - 'Cântec propriu-zis: Fire-ai tu să fii de deal'
+  - 'Cântec propriu-zis: Lele, lele, ce dor greu'
+  - 'Cântec propriu-zis: Ieși, neicuță, până-n prag'
+  - 'Cântec propriu-zis: Se ceartă mândra cu luna'
+  - 'Cântec propriu-zis: Foaie verde de-o mălură'
+  - 'Doină: Doină'
+  - 'Doină: Fire-al naibii de făgui'
+  - 'Doină: Fire-al naibălui de deal'
+  - 'Doină: Spune mândro și te joară (Coltești)'
+  - 'Doină: Sui în deal, mî uit la deal'
+  - 'Doină: Maică decât mă făceai (Mateești)'
+  - 'Doină: Pricepui vara că vine (Muereasca)'
+  - 'Doină: Nimeni nu știe-a cânta (Galicea)'
+- id: D8
+  area: Arte
+  title: 'Repertoriu (sugestii): Oltenia – Dolj'
+  items:
+  - 'Cântec propriu-zis: A trecut neica pe cal'
+  - 'Cântec propriu-zis: Trimite, neică, trimite'
+  - 'Cântec propriu-zis: Busuioc de la Plenița'
+  - 'Cântec propriu-zis: Jianca'
+  - 'Baladă / cântec epic: Iovan Iorgovan'
+  - 'Baladă / cântec epic: Badu Cârciumarul'
+  - 'Baladă / cântec epic: Miu Haiducul, Ion ăl mare (Desa)'
+  - 'Baladă / cântec epic: Doicin Bolnavul'
+  - 'Baladă / cântec epic: Tanizlav (Rudari)'
+  - 'Baladă / cântec epic: Costea (Ciuperceni)'
+  - 'Repertoriu ocazional: Miresică, hai în tindă'
+  - 'Repertoriu ocazional: Pusei briciu să mă raz'
+  - 'Repertoriu ocazional: Nuneasca'
+- id: D9
+  area: Arte
+  title: 'Repertoriu (sugestii): Oltenia – Romanați (Partea sudică a județului Olt de astăzi, situată la vest de râul Olt)'
+  items:
+  - 'Cântec propriu-zis: Arde focu-n paie ude'
+  - 'Cântec propriu-zis: Coboară, mândro, pe vale'
+  - 'Cântec propriu-zis: Am o mândră mititică'
+  - 'Baladă / cântec epic: Iancu Jianu'
+  - 'Baladă / cântec epic: Vișina'
+  - 'Baladă / cântec epic: Cântecul nașului'
+  - 'Baladă / cântec epic: Ghiță Cătănuță'
+  - 'Baladă / cântec epic: Miul Haiducul'
+  - 'Baladă / cântec epic: Corbea'
+  - 'Baladă / cântec epic: Ivan Iorgovan'
+  - 'Baladă / cântec epic: Tanislav'
+  - 'Baladă / cântec epic: Surori la flori'
+  - 'Baladă / cântec epic: Constantin Brâncoveanu'
+  - 'Repertoriu ocazional: Cântec de stea (Căluiu)'
+  - 'Repertoriu ocazional: La tulpină la doi meri'
+  - 'Repertoriu ocazional: Steaua spre Răsărit strălucește'
+  - 'Repertoriu ocazional: Steaua sus răsare'
+  - 'Repertoriu ocazional: Trei crai de la răsărit'
+  - 'Repertoriu ocazional: În orașul Vetleem'
+  - 'Repertoriu ocazional: Seara de-astă seară'
+  - 'Repertoriu ocazional: Doamne, Iisuse'
+  - 'Repertoriu ocazional: Hristoase'
+  - 'Repertoriu ocazional: O, pricină minunată'
+  - 'Repertoriu ocazional: Adam, dacă a greșit'
+  - 'Repertoriu ocazional: Acum ceasul mi-a sosit'
+  - 'Repertoriu ocazional: O, amar și grea durere'
+  - 'Repertoriu ocazional: Domnul stat-a crai în țară'
+  - 'Repertoriu ocazional: La poartă la Țaligrad'
+  - 'Repertoriu ocazional: Ia, sculați, sculați'
+  - 'Repertoriu ocazional: Vasilca, fată frumoasă'
+- id: D10
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – Olt (Partea nordică a județului Olt de astăzi)'
+  items:
+  - 'Cântec propriu-zis: D-aoleo soare rotund'
+  - 'Cântec propriu-zis: La luncă, Ioană, la luncă'
+  - 'Cântec propriu-zis: Pe deal, pe la Isăroaia'
+  - 'Cântec propriu-zis: Oltule, pe malul tău'
+  - 'Cântec propriu-zis: Într-o joi de dimineață'
+  - 'Cântec propriu-zis: Mărioară de la munte'
+  - 'Cântec propriu-zis: Mândră, cărările mele'
+  - 'Cântec propriu-zis: Mierlița când e bolnavă'
+  - 'Cântec propriu-zis: Dunăre, Dunăre'
+  - 'Cântec propriu-zis: Trenule, mașină mica'
+  - 'Cântec propriu-zis: Puica mea de peste Olt'
+  - 'Cântec propriu-zis: De când Gheorghe-al meu s-a dus'
+  - 'Cântec propriu-zis: Mai ții minte, Gheorghe, bine'
+  - 'Cântec propriu-zis: Pe deal, pe la Comăneanu'
+  - 'Doină: Dragile nenii copile'
+  - 'Doină: Bate vântul, bate vântul'
+  - 'Baladă / cântec epic: Colea-ntre vâlcele (Soarele și luna)'
+  - 'Baladă / cântec epic: La un colt de pisculeț (Șarpele)'
+  - 'Baladă / cântec epic: Foc, pârjol din nou prin țară (Gruia lui Novac)'
+  - 'Baladă / cântec epic: Sttrigă Milea dintre lunci (Milea Voinicul)'
+  - 'Repertoriu ocazional: Ia-ți mireasă ziua bună'
+  - 'Repertoriu ocazional: Pusei briciul să mă raz'
+  - 'Repertoriu ocazional: Haida, haida, nune mare'
+  - 'Repertoriu ocazional: Soțioare, soțioare – Jelire'
+  - 'Repertoriu ocazional: Colindă de Crăciun (Afumați)'
+  - 'Repertoriu ocazional: Cântec de stea (Aluniș)'
+- id: D11
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – Argeș – Muscel'
+  items:
+  - 'Cântec propriu-zis: Fir-ai să fii măi băiete'
+  - 'Cântec propriu-zis: De-ai fi neichii drăguliță'
+  - 'Cântec propriu-zis: Trecui dealul sus la munte'
+  - 'Cântec propriu-zis: Bate vântul și-mi adie'
+  - 'Cântec propriu-zis: Măi, Ioane, de pe vale'
+  - 'Cântec propriu-zis: M-aș duce și eu la munte'
+  - 'Cântec propriu-zis: Mugurel de sălcioară'
+  - 'Cântec propriu-zis: Mai vin, puiule, la poartă'
+  - 'Cântec propriu-zis: Cine trece pe islaz'
+  - 'Cântec propriu-zis: Câte stele sunt pe cer'
+  - 'Cântec propriu-zis: Ia mai cântă, cucule'
+  - 'Cântec propriu-zis: Neică tot gândind la tine'
+  - 'Cântec propriu-zis: Foaie verde foi de nuci'
+  - 'Cântec propriu-zis: Ionico, Ionea'
+  - 'Cântec propriu-zis: Tudorițo nene'
+  - 'Cântec propriu-zis: I-auzi valea cum răsună'
+  - 'Cântec propriu-zis: Și ți-am zis, mândro, ți-am zis'
+  - 'Cântec propriu-zis: Nu știu, puiule, ce ai (Bughea de Sus)'
+  - 'Cântec propriu-zis: Am avut drăguț în sat (Albești)'
+  - 'Cântec propriu-zis: Greu e dorul și amar (Văleni)'
+  - 'Cântec propriu-zis: Spune-ți-aș, codrule, spune (Pitești)'
+  - 'Cântec propriu-zis: Frumos curgi, Argeș, la vale'
+  - 'Cântec propriu-zis: Cine-mi bate potecuța'
+  - 'Cântec propriu-zis: Neica vine și se duce'
+  - 'Cântec propriu-zis: Lele, lelișoara mea'
+  - 'Cântec propriu-zis: Pe vale, țațo, pe vale'
+  - 'Cântec propriu-zis: Măi, Ionele, puiule'
+  - 'Cântec propriu-zis: Cine-a zis dorului dor'
+  - 'Cântec propriu-zis: Drag mi-e mie să stau vara'
+  - 'Cântec propriu-zis: Suflă vântul, sufla tare'
+  - 'Cântec propriu-zis: Bate vântul'
+  - 'Cântec propriu-zis: Fântânioara'
+  - 'Cântec propriu-zis: Am avut drăguț în sat'
+  - 'Doină: Vin drăguță primavară (Voinești)'
+  - 'Doină: Pe colnicele din Rucăr (Albești)'
+  - 'Doină: De când maica m-a făcut (Pitești)'
+  - 'Doină: Bate vântu dinspre munte (Miroși)'
+  - 'Doină: Busuioc, floare cătată'
+  - 'Baladă / cântec epic: Scorpia (Bogați)'
+  - 'Baladă / cântec epic: Mai dincoace de Costești (Câmpulung)'
+  - 'Baladă / cântec epic: Radu lu Anghel (Bughea de Sus)'
+  - 'Repertoriu ocazional: Coroana de spini (colindă)'
+  - 'Repertoriu ocazional: Maica cu fiul (colindă)'
+  - 'Repertoriu ocazional: Colindă de Crăciun (Vălsănești)'
+  - 'Repertoriu ocazional: Colindă de Crăciun – Muscel (Slănic)'
+  - 'Repertoriu ocazional: De ginere și de mireasă'
+  - 'Repertoriu ocazional: Hora miresii (Bughea de Sus)'
+  - 'Repertoriu ocazional: Cântecu ginerlui (Albești)'
+- id: D12
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – Dâmbovița'
+  items:
+  - 'Cântec propriu-zis: O bătrână într-o gară'
+  - 'Cântec propriu-zis: Ți-o părea, puiule, bine'
+  - 'Cântec propriu-zis: De-aș avea fântână-n curte'
+  - 'Cântec propriu-zis: Nu știu dealul s-a lungit'
+  - 'Cântec propriu-zis: Nu sunt bolovani pe drum'
+  - 'Baladă / cântec epic: La fagul cu umbra deasă'
+  - 'Repertoriu ocazional: Colindă de Crăciun – Ici în zori, ici în gradină (Bezdead)'
+  - 'Repertoriu ocazional: Plugușor (Răsvadu)'
+  - 'Repertoriu ocazional: Colindă de Anul Nou (Fieni)'
+  - 'Repertoriu ocazional: Colindă de Sf. Vasile (Petroșița)'
+  - 'Repertoriu ocazional: Copiliță cu părinți'
+- id: D13
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – Prahova'
+  items:
+  - 'Cântec propriu-zis: Ce credeai tu neic-al meu'
+  - 'Cântec propriu-zis: Uite mama, Ionel'
+  - 'Cântec propriu-zis: Ghiocel din deal adus'
+  - 'Cântec propriu-zis: De s-ar face dealul șes'
+  - 'Cântec propriu-zis: Cântă cinteza-n lăstar'
+  - 'Cântec propriu-zis: Păsărică cenușie'
+  - 'Cântec propriu-zis: Când e soarele spre seara (Valea Doftanei)'
+  - 'Cântec propriu-zis: Mândro, tânără mai ești (Izvoarele)'
+  - 'Cântec propriu-zis: Prahovă, apă zglobie (Ploiești)'
+  - 'Cântec propriu-zis: Pelinaș, pelin amar (Brătășeanca)'
+  - 'Cântec propriu-zis: Vino, vară, vino iute'
+  - 'Cântec propriu-zis: Am și eu un dor pe lume (Mizil)'
+  - 'Cântec propriu-zis: Floricică din poiene'
+  - 'Cântec propriu-zis: M-au cerut la maica doi'
+  - 'Cântec propriu-zis: Cei trei brazi de la Sinaia (Pleașa)'
+  - 'Cântec propriu-zis: Măicuță, mama (Sinaia)'
+  - 'Cântec propriu-zis: Bate vântul, iarba crește'
+  - 'Cântec propriu-zis: La cireșul retezat (Negoiești)'
+  - 'Cântec propriu-zis: Păsărică de pe lac'
+  - 'Cântec propriu-zis: M-a chemat neica aseară (Gornet)'
+  - 'Cântec propriu-zis: Teiule, frunză rotundă (Plopeni)'
+  - 'Doină: De străină, of, ce sunt'
+  - 'Doină: La Ploiești pe-o mărgioară'
+  - 'Doină: Măi, puiule, pădurar'
+  - 'Doină: Maică, măiculița mea'
+  - 'Doină: Măi, bădiță, de pe grui'
+  - 'Doină: Mai am două doruri grele (Starchiojd)'
+  - 'Doină: Sărmanul copil străin (Valea Doftanei)'
+  - 'Baladă / cântec epic: Gruia lui Novac'
+  - 'Baladă / cântec epic: Toma Alimăș'
+  - 'Baladă / cântec epic: Miu Zglobiu'
+  - 'Baladă / cântec epic: Corbea'
+  - 'Baladă / cântec epic: Gheorghelaș'
+  - 'Baladă / cântec epic: Voinicel străin'
+  - 'Baladă / cântec epic: La poale de codru verde'
+  - 'Baladă / cântec epic: Ghiță Cătănuță'
+  - 'Baladă / cântec epic: Brumărelul'
+  - 'Baladă / cântec epic: Radu Anghel (Sinaia)'
+  - 'Repertoriu ocazional: Colindă de Crăciun (Valea Boului)'
+  - 'Repertoriu ocazional: Cântecul mirelui (Starchiojd)'
+  - 'Repertoriu ocazional: Ia-ți mireasă ziua bună (Sinaia)'
+  - 'Repertoriu ocazional: Florile dalbe (Brebu)'
+  - 'Repertoriu ocazional: Vasilca'
+  - 'Repertoriu ocazional: Astă seară-i seară mare (Brazi)'
+  - 'Repertoriu ocazional: Ia sculați, sculați (Comarnic)'
+- id: D14
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – Buzău'
+  items:
+  - 'Cântec propriu-zis: Cât e Siriul de mare'
+  - 'Cântec propriu-zis: Într-o joi de primavară'
+  - 'Cântec propriu-zis: Măi, Ionele, tu erai'
+  - 'Cântec propriu-zis: Hai, Buzău'
+  - 'Cântec propriu-zis: Mai am o zi și mă duc'
+  - 'Cântec propriu-zis: Mută-și, Gheorghe, cărarea (Gura Văii)'
+  - 'Cântec propriu-zis: Greu e dorul de purtat'
+  - 'Cântec propriu-zis: Așa dor mult ca la mine'
+  - 'Cântec propriu-zis: Asară și-alaltă sară (Brăești)'
+  - 'Cântec propriu-zis: Apă, apă din Buzău (Săgeata)'
+  - 'Cântec propriu-zis: Mi-a scris mândra din Siriu'
+  - 'Cântec propriu-zis: Azi e nor, mâine-i senin'
+  - 'Cântec propriu-zis: Prin pădure, prin brădet (Lunca Jariștei)'
+  - 'Cântec propriu-zis: Omul este ca și floarea (Pătârlagele)'
+  - 'Cântec propriu-zis: Astăzi neica n-a venit (Câmpeni)'
+  - 'Cântec propriu-zis: Buzău, apă blestemată (Pănătău)'
+  - 'Cântec propriu-zis: La Maria pe cerdac'
+  - 'Doină: De mic mă dusei cioban (Gura Teghii)'
+  - 'Doină: Primăvară, primavera (Scorțoasa)'
+  - 'Doină: Maică, norocelul meu (Buda)'
+  - 'Doină: Bade, când vii pe la noi (Lunca Jariștei)'
+  - 'Baladă / cântec epic: Miorița (Gura Văii, Scorțoasa)'
+  - 'Baladă / cântec epic: Gheorghelaș'
+  - 'Baladă / cântec epic: Volinaș (Lunca Jariștei)'
+  - 'Repertoriu ocazional: Drăgaica'
+  - 'Repertoriu ocazional: Ia-ți, mireasă, rămas bun'
+  - 'Repertoriu ocazional: Nuneasca (Cândești)'
+  - 'Repertoriu ocazional: La bărbieritul mirelui'
+  - 'Repertoriu ocazional: Cântarea bradului (Buda)'
+  - 'Repertoriu ocazional: Sus în vârf la nouă meri (Gura Teghii)'
+  - 'Repertoriu ocazional: Din cea zori, din cea grădină (Lunca Jariștei)'
+- id: D15
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – Teleorman'
+  items:
+  - 'Cântec propriu-zis: Când eram tânăr odată'
+  - 'Cântec propriu-zis: Cât oi trăi pe pământ'
+  - 'Cântec propriu-zis: Rădina nenii, Rădină (Videle)'
+  - 'Cântec propriu-zis: Cât trăiește om pă lume'
+  - 'Cântec propriu-zis: Leacuri de dragoste nu e (Frăsinet)'
+  - 'Cântec propriu-zis: Murguleț, căluțul meu (Sfințești)'
+  - 'Cântec propriu-zis: Pă uliță când apuci'
+  - 'Cântec propriu-zis: Se ceartă cucu cu corbu (Măldăieni)'
+  - 'Doină: Cât oi trăi pe pământ (Conțești)'
+  - 'Doină: Treceam vinery de la târg (Măldăieni)'
+  - 'Doină: N-așteptai să cânte cucu'
+  - 'Doină: Toată viaț-am fost haiduc (Videle)'
+  - 'Doină: Leatul la cinzeșitrei (N. Bălcescu)'
+  - 'Baladă / cântec epic: Miorița (Crângu)'
+  - 'Baladă / cântec epic: Pi la nouă sute șapte (Albești)'
+  - 'Baladă / cântec epic: Din și Constandin (Mavrodin)'
+  - 'Baladă / cântec epic: Stăncuța și Ioviță'
+  - 'Baladă / cântec epic: Costea (Videle)'
+  - 'Baladă / cântec epic: Șarpele'
+  - 'Baladă / cântec epic: Trei fete la flori'
+  - 'Baladă / cântec epic: Mizil Crai'
+  - 'Baladă / cântec epic: Cântecul nașului'
+  - 'Baladă / cântec epic: Corbea'
+  - 'Baladă / cântec epic: Radu Anghel'
+  - 'Baladă / cântec epic: Mihu haiducu'
+  - 'Baladă / cântec epic: Chiralina'
+  - 'Baladă / cântec epic: Ilincuța'
+  - 'Baladă / cântec epic: Tănizlav'
+  - 'Baladă / cântec epic: Voinicel strain'
+  - 'Baladă / cântec epic: Nevasta fugită'
+  - 'Baladă / cântec epic: Ghiță Cătănuță'
+  - 'Baladă / cântec epic: Ciobanul care și-a pierdut oile'
+  - 'Baladă / cântec epic: Miorița'
+  - 'Baladă / cântec epic: Tătaru și robii'
+- id: D16
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – Vlașca'
+  items:
+  - 'Cântec propriu-zis: Cuculețul'
+  - 'Cântec propriu-zis: Mândro, ce mai buze ai'
+  - 'Cântec propriu-zis: Voi, voi, voi, mandrele mele (Pietroșani)'
+  - 'Cântec propriu-zis: De dragoste, ca la Târnava (Botoroaga)'
+  - 'Cântec propriu-zis: Eu i-am spus nevestii mele (Târnava)'
+  - 'Cântec propriu-zis: Lele, lele și iar lele (Merenii de Sus)'
+  - 'Doină: De când maica m-a făcut (Clejani)'
+  - 'Doină: Puica neichii Mărioară (Băbăița)'
+  - 'Doină: La urechea podului (Merenii de Sus)'
+  - 'Doină: Când mi-aduc aminte, plâng (Pietroșani)'
+  - 'Baladă / cântec epic: Ăi trei frați cu nouă zmei (Ghimpați)'
+  - 'Baladă / cântec epic: Șarpele, Novac, Toma'
+  - 'Baladă / cântec epic: Dalimoș (Merenii de Sus)'
+  - 'Baladă / cântec epic: Radu Calomfirescu (Hotare)'
+  - 'Baladă / cântec epic: Corbea, Radu Anghel (Clejani)'
+  - 'Baladă / cântec epic: Voinicul și calul'
+  - 'Baladă / cântec epic: Căpitan'
+  - 'Baladă / cântec epic: Gheorghiță (Vidra)'
+  - 'Baladă / cântec epic: Când s-a-ncoronat Știrbei (Pietroșani)'
+  - 'Baladă / cântec epic: Soarele și luna'
+  - 'Baladă / cântec epic: Voica din Nadolii'
+  - 'Baladă / cântec epic: Corbea (Malu-Giurgiu)'
+  - 'Baladă / cântec epic: Șarpele (Greaca)'
+  - 'Baladă / cântec epic: Crivățu, puternicu'
+  - 'Baladă / cântec epic: Lidva cârciumărița (Giurgiu)'
+  - 'Baladă / cântec epic: Novac (Izvoarele)'
+  - 'Baladă / cântec epic: Toma Alimoș'
+  - 'Baladă / cântec epic: Logodnicii nefericiți (Frățești)'
+  - 'Baladă / cântec epic: Voinicul și calul (Hotare)'
+  - 'Baladă / cântec epic: Radu Anghel (Clejani)'
+  - 'Repertoriu ocazional: Mireșică, mireșea (Botoroaga)'
+  - 'Repertoriu ocazional: Iceas, Doamne-n ceaste case'
+  - 'Repertoriu ocazional: Întorcătoarea'
+  - 'Repertoriu ocazional: Junel bun'
+  - 'Repertoriu ocazional: Porânci, o, lerui, dai'
+  - 'Repertoriu ocazional: Scoală, domnul bun (Pietroșani)'
+  - 'Repertoriu ocazional: Colindă de Crăciun (Corbii Mari)'
+- id: D17
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – Bărăgan'
+  items:
+  - 'Cântec propriu-zis: La fântânița din poartă'
+  - 'Cântec propriu-zis: Măi neicuță, puișor'
+  - 'Cântec propriu-zis: Doi cai negri trag un car'
+  - 'Cântec propriu-zis: Intrai în codru călare'
+  - 'Cântec propriu-zis: Grâușor din Bărăgan'
+  - 'Cântec propriu-zis: Toată lumea are dor'
+  - 'Cântec propriu-zis: Floricică de cicoare'
+  - 'Cântec propriu-zis: Când eram pe Ialomița'
+  - 'Cântec propriu-zis: Ionel de peste deal'
+  - 'Cântec propriu-zis: Lele, foaie verde mărăcine'
+  - 'Cântec propriu-zis: Murgulețul (Vlad Țepeș)'
+  - 'Cântec propriu-zis: Are mama doar o fată'
+  - 'Cântec propriu-zis: Bărăgan, pământ cu flori'
+  - 'Doină: Luniță, luniță'
+  - 'Doină: Pe cumpănă la fântână'
+  - 'Doină: I-auzi mândro, pițigoiul'
+  - 'Baladă / cântec epic: Balada Dunării'
+  - 'Baladă / cântec epic: Pletea Perceatului'
+  - 'Baladă / cântec epic: Balada lui Gruia'
+  - 'Baladă / cântec epic: Bogatul și săracul (Lehliu)'
+  - 'Repertoriu ocazional: Chinurile lui Iisus (Colindă de Sf. Vasile)'
+  - 'Repertoriu ocazional: Cântecul miresii (Călărași)'
+  - 'Repertoriu ocazional: Colindă de Crăciun (Ialomița)'
+  - 'Repertoriu ocazional: Colindă de Anul Nou (Lupșani)'
+  - 'Repertoriu ocazional: Colindă de SF. Vasile (Ștefănești)'
+- id: D18
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – Brăila'
+  items:
+  - 'Cântec propriu-zis: Calu-i negru, omu-i negru (Șuțești)'
+  - 'Cântec propriu-zis: Măi, Ionele, poți să mori'
+  - 'Cântec propriu-zis: Cântec de război (Gropeni)'
+  - 'Cântec propriu-zis: Când pleci, bade, în armată (Șuțești)'
+  - 'Cântec propriu-zis: Biru-l dau (Brăila)'
+  - 'Doină: Cântec de înstrăinare (Gropeni)'
+  - 'Doină: Cântec de înstrăinare (Ariciu)'
+  - 'Baladă / cântec epic: Miorița (Galbenu)'
+  - 'Baladă / cântec epic: Drăgan din Bărăgan'
+  - 'Baladă / cântec epic: Cântecul pescarilor (Frecăței)'
+  - 'Baladă / cântec epic: Ghiță Cătănuța'
+  - 'Baladă / cântec epic: Badea haiducu'
+  - 'Baladă / cântec epic: Corbea'
+  - 'Baladă / cântec epic: Kiralina-Lina (Șușești)'
+  - 'Baladă / cântec epic: Ghimiș'
+  - 'Baladă / cântec epic: Șalga (Brăila)'
+  - 'Baladă / cântec epic: Vulcan (Tichilești)'
+  - 'Baladă / cântec epic: Nevasta fugită (Ariciu)'
+  - 'Baladă / cântec epic: La Sirel la Nămoloasa – cântec narativ (Gropeni)'
+  - 'Repertoriu ocazional: Bocet după soț (Gropeni)'
+  - 'Repertoriu ocazional: Bocet la părinți (Ariciu)'
+  - 'Repertoriu ocazional: Colindă de logodiți (Stanca)'
+  - 'Repertoriu ocazional: Colindă de fată mare'
+  - 'Repertoriu ocazional: Colinda pescarilor'
+  - 'Repertoriu ocazional: Colindă de flăcău (Gropeni)'
+  - 'Repertoriu ocazional: Cântec de joc la nuntă, pe drum (Șuțești)'
+  - 'Repertoriu ocazional: Coloianu (Gropeni)'
+- id: D19
+  area: Arte
+  title: 'Repertoriu (sugestii): Muntenia – București – Ilfov'
+  items:
+  - 'Baladă / cântec epic: Soarele și luna'
+  - 'Baladă / cântec epic: Chira, Chiralina (Tamași - Corbeanca)'
+  - 'Baladă / cântec epic: Trei surori la flori (Tamași)'
+  - 'Baladă / cântec epic: Cântarea nunului'
+  - 'Baladă / cântec epic: Ghimiș'
+  - 'Baladă / cântec epic: Codreanu'
+  - 'Baladă / cântec epic: Ilincuța Șandrului'
+  - 'Baladă / cântec epic: Manole'
+  - 'Baladă / cântec epic: Dobrișan (Brănești)'
+  - 'Baladă / cântec epic: Brumărel (Florești-Stoenești)'
+  - 'Repertoriu ocazional: Iisus în iesle (Colindă)'
+  - 'Repertoriu ocazional: Maica cu fiul (colindă)'
+  - 'Repertoriu ocazional: Răstignirea (cântec de stea)'
+  - 'Repertoriu ocazional: Hrănește-mi, hrănește- mi (Snagov)'
+  - 'Repertoriu ocazional: Colindă deAnul nou (Cosoba)'
+  - 'Repertoriu ocazional: Colindă de Sf. Vasile (Băneasa)'
+  - 'Repertoriu ocazional: Cântec de stea (Băneasa)'
+  - 'Repertoriu ocazional: Cântec de Florii (Câmpurelu)'
+- id: D20
+  area: Arte
+  title: 'Repertoriu (sugestii): Dobrogea'
+  items:
+  - 'Cântec propriu-zis: Mândră fată dobrogeană'
+  - 'Cântec propriu-zis: Măiculiță, Mare Neagră'
+  - 'Cântec propriu-zis: Foaie verde stuf de baltă'
+  - 'Cântec propriu-zis: Nufăr alb din ghiol cules'
+  - 'Cântec propriu-zis: Cântec pescăresc'
+  - 'Cântec propriu-zis: Ca badea flăcău mai rar'
+  - 'Cântec propriu-zis: Ciobănașul'
+  - 'Cântec propriu-zis: Ploscuță cu arnica roș'
+  - 'Cântec propriu-zis: Spală lelea rufele'
+  - 'Cântec propriu-zis: Hai, Dunărea mea'
+  - 'Cântec propriu-zis: Dobroge, măicuță bună'
+  - 'Cântec propriu-zis: Fetele din Dobrogea'
+  - 'Cântec propriu-zis: Dunăre potecă lină'
+  - 'Doină: Voinicel străin'
+- id: D21
+  area: Arte
+  title: 'Repertoriu (sugestii): Moldova – Bucovina'
+  items:
+  - 'Cântec propriu-zis: Alunaș cu-alune multe'
+  - 'Cântec propriu-zis: Nu știu luna pe cer suie'
+  - 'Cântec propriu-zis: De s-ar face dealul șes'
+  - 'Cântec propriu-zis: Copiliță de la Prut'
+  - 'Cântec propriu-zis: De la Crasna la Ciudei'
+  - 'Cântec propriu-zis: Bade-al meu la horă vine'
+  - 'Cântec propriu-zis: Știi tu bade cum ziceai'
+  - 'Cântec propriu-zis: Tot mă mustră bărbatu'
+  - 'Cântec propriu-zis: Bătrâneasca'
+  - 'Cântec propriu-zis: Huțulca'
+  - 'Cântec propriu-zis: Bălăceanca'
+  - 'Cântec propriu-zis: Lasă vântul să mă bată (Pârteștii de Sus)'
+  - 'Cântec propriu-zis: Cat la lună, luna-I sus (Horodnicul de Sus)'
+  - 'Cântec propriu-zis: Puica badii cea frumoasă (Marginea)'
+  - 'Cântec propriu-zis: Merg la apă cu-o cofiță (Vicovul de Sus)'
+  - 'Cântec propriu-zis: Puiuț c-a meu nu mai vezi (Stupca)'
+  - 'Cântec propriu-zis: Vine dorul prin gradină (Tișăuți)'
+  - 'Cântec propriu-zis: Pe cel deal, pe cea cărare (Rușii Mănăstioara)'
+  - 'Cântec propriu-zis: Nici aceea nu-I femeie (Doroteea-Plotonița)'
+  - 'Cântec propriu-zis: Sara bună mi-aș lua (Horodnicul de Jos)'
+  - 'Cântec propriu-zis: Am avut o mândră mica (Solca)'
+  - 'Cântec propriu-zis: Măi puiuli di diparti (Drăgoiești)'
+  - 'Cântec propriu-zis: Undi mergi, lele Catrină (Frătăuțul Nou)'
+  - 'Cântec propriu-zis: De s-ar face dealul șes (Dorna Candrenilor)'
+  - 'Cântec propriu-zis: Codruli, frunzî rotundî (Putna)'
+  - 'Cântec propriu-zis: Ardî-l focu maritat (Straja)'
+  - 'Cântec propriu-zis: Batrâneasca n-am giucat (Vicovu de Jos)'
+  - 'Cântec propriu-zis: Mă duceam nercurea-n sat (Gălănești)'
+  - 'Cântec propriu-zis: Străinel ca mini nu-i (Milișăuți)'
+  - 'Cântec propriu-zis: Dealuri urc și văi cobor'
+  - 'Cântec propriu-zis: Să jucâm bătuta, măi'
+  - 'Cântec propriu-zis: Tot ai zis, bădiț-așa'
+  - 'Doină: Cântă păsăruica-n salci'
+  - 'Doină: Plin îi codrul de voinici'
+  - 'Doină: Mult mă-ntreabă cucu vara'
+  - 'Doină: Ardea-ei lume într-un cias (Bucșoaia)'
+  - 'Doină: Am la inimioar-un schin (Arbore)'
+  - 'Doină: Făr să vreu mă depărtez (Soloneț)'
+  - 'Doină: Ista an n-a fost al meu (Horodnicul de Jos)'
+  - 'Doină: Catî, mamî, cui ma dai'
+  - 'Doină: Of, urât, urât, urât'
+  - 'Doină: Di la mama doi mă cer (Straja)'
+  - 'Doină: Mergi Ghițî la catani (Satu Mare)'
+  - 'Doină: Vini sara, un ma culc? (Bilca)'
+  - 'Doină: Cui nu-i placi fragi șî muri (Vicovu de Jos)'
+  - 'Doină: Hai, maico, la iarmaroc'
+  - 'Repertoriu ocazional: Bocet pentru o fată'
+  - 'Repertoriu ocazional: Cântec de pahar'
+  - 'Repertoriu ocazional: Cântecul fetelor'
+  - 'Repertoriu ocazional: Iertăciunea'
+  - 'Repertoriu ocazional: Plângi, mireasă și suspină (Rus-Poieni)'
+  - 'Repertoriu ocazional: Nupțial: Bunî sara, gospodinî'
+  - 'Repertoriu ocazional: Nupțial: Din ia sari ai barbat'
+  - 'Repertoriu ocazional: Nupțial: Vatajăi, chiuiț tari (Horodnic de Sus)'
+  - 'Repertoriu ocazional: Nupțial: Nireasucî cu cearcuț'
+  - 'Repertoriu ocazional: Nupțial: Ie- ț, copilă, iertaciuni (Baineț)'
+  - 'Repertoriu ocazional: Nupțial: Haida, haida, sî merjem (Straja)'
+  - 'Repertoriu ocazional: Funebru: Scoală-ti șî nu ti da (Vicovu de Jos)'
+  - 'Repertoriu ocazional: Funebru: Măi Vasâli, măi Vasâli (Straja)'
+- id: D22
+  area: Arte
+  title: 'Repertoriu (sugestii): Moldova – Botoșani'
+  items:
+  - 'Cântec propriu-zis: De mic am plecat cioban'
+  - 'Cântec propriu-zis: Ciobănaș la oi m-aș duce (Bajura)'
+  - 'Cântec propriu-zis: Ce mai faci, mândruțo, dragă? (Hilișeu-Horia)'
+  - 'Cântec propriu-zis: Tânără m-am măritat (Cordăreni)'
+  - 'Cântec propriu-zis: Ți-am fost, bădișor, drăguță (Săveni)'
+  - 'Cântec propriu-zis: Măi bădiță, bădișor (Văculești)'
+  - 'Cântec propriu-zis: Când vii, bade, pe la poartă (Tudora)'
+  - 'Cântec propriu-zis: Pe un munte nalt și verde (Săveni Dorohoi)'
+  - 'Cântec propriu-zis: Mă suii în prepeleac'
+  - 'Cântec propriu-zis: Măi, Ioane'
+  - 'Cântec propriu-zis: Mărie, Mărie, hăi'
+  - 'Cântec propriu-zis: Stejărel, frunză rotunda'
+  - 'Cântec propriu-zis: La vale, Ghiță, la vale'
+  - 'Cântec propriu-zis: Hora pe bătute (Mitoc)'
+  - 'Cântec propriu-zis: Am fost una la părinți (Caras Dorohoi)'
+  - 'Cântec propriu-zis: Cucule pribeag'
+  - 'Cântec propriu-zis: Cântec de dor (Mitoc)'
+  - 'Cântec propriu-zis: Bate vântul trestia (Costești-Tg Frumos)'
+  - 'Cântec propriu-zis: Bate vântul trestia (Flămânzi)'
+  - 'Cântec propriu-zis: De s-ar face dealul șes (Șendriceni)'
+  - 'Cântec propriu-zis: Mult mă mir și mult mă mir (Dobârceni)'
+  - 'Doină: Mândru-i codrul și- nverzit (Săveni)'
+  - 'Doină: Arză-v-ar focu, ciocoi (Cordăreni)'
+  - 'Doină: Pe cel vârf de munte verde (Bajura)'
+  - 'Doină: De cine mi-i dor și jale (Dobârceni)'
+  - 'Baladă / cântec epic: Corbac (Mitoc)'
+  - 'Repertoriu ocazional: Bună seara, gospodari (Burlești)'
+  - 'Repertoriu ocazional: De la noi, a treia casă (Hlipiceni)'
+  - 'Repertoriu ocazional: La poartă la Ștefan Vodă (Mitoc)'
+  - 'Repertoriu ocazional: Sub aripa cerului (Săveni)'
+  - 'Repertoriu ocazional: Boierașii nu-s pe-acasă (Mihălășeni)'
+  - 'Repertoriu ocazional: La capră (Dobârceni)'
+  - 'Repertoriu ocazional: Taci, mireasă, nu mai plânge (Cobâla)'
+  - 'Repertoriu ocazional: Cântecul miresei (Mitoc)'
+  - 'Repertoriu ocazional: La bărbieritul mirelui (Vlădeni Vale-Frumușica)'
+  - 'Repertoriu ocazional: Cântecul soacrei (Hănești)'
+  - 'Repertoriu ocazional: Noi venim să colindăm (Mitoc)'
+  - 'Repertoriu ocazional: Capra-cu strigături (Mitoc)'
+  - 'Repertoriu ocazional: Cântecul miresei (Dobârceni)'
+  - 'Repertoriu ocazional: Cântecul mirilor (Dorohoi)'
+  - 'Repertoriu ocazional: Cântec pentru mireasă (Zoițani)'
+- id: D23
+  area: Arte
+  title: 'Repertoriu (sugestii): Moldova – Iași'
+  items:
+  - 'Cântec propriu-zis: Știi tu Gheorghe ce mi-ai spus'
+  - 'Cântec propriu-zis: Pădure, verde pădure'
+  - 'Cântec propriu-zis: Cucule cu pene verzi'
+  - 'Cântec propriu-zis: Holercuță piparată (Tătăruși)'
+  - 'Cântec propriu-zis: Colo-n vale-ntr-o vâlcea (Costești – Tg Frumos)'
+  - 'Cântec propriu-zis: Of, lelițo, Mărioară (Poiana Dorohoi)'
+  - 'Cântec propriu-zis: La portița mândrei mele (Gănești)'
+  - 'Cântec propriu-zis: Hai,băbuțo, și-om juca (Horia)'
+  - 'Repertoriu ocazional: Jos la răsărit (Costești)'
+  - 'Repertoriu ocazional: Cântecul miresei (Podul Iloaiei)'
+- id: D24
+  area: Arte
+  title: 'Repertoriu (sugestii): Moldova – Neamț'
+  items:
+  - 'Cântec propriu-zis: Ciobănașul (Bicazul Ardelean)'
+  - 'Cântec propriu-zis: Mama mea când m-a făcut (Bușunei – Fărcașa)'
+  - 'Repertoriu ocazional: Gazde mari nu mai dormiți (Pângărați)'
+  - 'Repertoriu ocazional: Flori de măr cad la fereastră (Calu)'
+  - 'Repertoriu ocazional: Cântec de jale la îmbrăcatul miresei (Roman)'
+- id: D25
+  area: Arte
+  title: 'Repertoriu (sugestii): Moldova – Vaslui'
+  items:
+  - 'Cântec propriu-zis: Maică, două fete ai'
+  - 'Cântec propriu-zis: Cucu și mierla cânta'
+  - 'Cântec propriu-zis: Venii vremea să mă-nsor (Tăcuta)'
+  - 'Cântec propriu-zis: Cât îi muntele de nalt (Bușunei-Fărcașa)'
+  - 'Cântec propriu-zis: Trenule, n-ai avea parte'
+  - 'Cântec propriu-zis: Sărmanii băieți, flăcăi (Corni Albești)'
+  - 'Repertoriu ocazional: Bine sara n-a-nserat (Butucăria Telejna)'
+- id: D26
+  area: Arte
+  title: 'Repertoriu (sugestii): Moldova – Bacău'
+  items:
+  - 'Cântec propriu-zis: Doruțul meu'
+  - 'Cântec propriu-zis: Nu știu, Doamne, ce m-oi face'
+  - 'Cântec propriu-zis: Dorul meu nu-i călător'
+  - 'Cântec propriu-zis: Foaie verde trei migdale'
+  - 'Cântec propriu-zis: Bate vântul cetina'
+  - 'Cântec propriu-zis: Nu știu luna pe cer suie'
+  - 'Cântec propriu-zis: Cucule, mîi, cuculeț'
+  - 'Cântec propriu-zis: Spune, mama, ce să fac?'
+  - 'Cântec propriu-zis: Cimpoiul la nuntă'
+- id: D27
+  area: Arte
+  title: 'Repertoriu (sugestii): Moldova – Vrancea'
+  items:
+  - 'Cântec propriu-zis: Sărută-mă, Neculai'
+  - 'Cântec propriu-zis: Bată-l Dumnezeu să-l bată'
+  - 'Cântec propriu-zis: Cioc, cioc, cioc pe la fereastră'
+  - 'Cântec propriu-zis: Prin pădurea cu brazi verzi'
+  - 'Cântec propriu-zis: Trandafir crescut la poartă'
+  - 'Cântec propriu-zis: Constantin, Constantinică'
+  - 'Cântec propriu-zis: Mărioară, pui boboc'
+  - 'Cântec propriu-zis: Am iubit și eu un pui (Paltin)'
+  - 'Doină: Primăvara când sosește (Paltin)'
+  - 'Doină: De mic mă dusei cioban (Vișantea)'
+  - 'Doină: Tot pe deal, pe deal, pe deal (Paltin)'
+  - 'Doină: Sub poale de codru verde (Năruja)'
+  - 'Baladă / cântec epic: Miorița (Tulnici)'
+  - 'Baladă / cântec epic: Ștefan Vodă și Vrâncioaia'
+  - 'Baladă / cântec epic: Bahnă haiducul (Năruja)'
+  - 'Repertoriu ocazional: Noi umblăm și colindăm (Bârsești)'
+  - 'Repertoriu ocazional: Coborât-a coborât'
+  - 'Repertoriu ocazional: Vasâlca'
+  - 'Repertoriu ocazional: Olei roanda (Nereju)'
+  - 'Repertoriu ocazional: Azi Ajunu, mâni'
+  - 'Repertoriu ocazional: Crăciunu (Paltin)'
+  - 'Repertoriu ocazional: Nuneasca'
+  - 'Repertoriu ocazional: La iertăciunea miresii'
+  - 'Repertoriu ocazional: Gătitul miresii (Sunca)'
+  - 'Repertoriu ocazional: Bocete: Constantine'
+  - 'Repertoriu ocazional: Constantine (Bârsești)'
+  - 'Repertoriu ocazional: Mămică, mămică (Paltin)'
+- id: D28
+  area: Arte
+  title: 'Repertoriu (sugestii): Moldova – Covurlui-Tecuci'
+  items:
+  - 'Cântec propriu-zis: De la Dunăre mai sus'
+  - 'Cântec propriu-zis: Frunzuliță lozioară'
+  - 'Cântec propriu-zis: Badea-și face casă nouă'
+  - 'Cântec propriu-zis: Bate vântul de la deal'
+  - 'Cântec propriu-zis: Frunzuliță trei arginți'
+  - 'Cântec propriu-zis: Ghițișor, gură căscată'
+  - 'Doină: Doină'
+  - 'Doină: Foaie verde de- avrămeasă'
+  - 'Baladă / cântec epic: Chira, Chiralina'
+  - 'Repertoriu ocazional: Cerb s-o lăudatu (Galați)'
+  - 'Repertoriu ocazional: Mi-a născutu, mi-a crescutu (Galați)'
+  - 'Repertoriu ocazional: Colindă de Crăciun (Tecuci, Valea Rea)'
+- id: D29
+  area: Arte
+  title: 'Repertoriu (sugestii): Maramureș (Maramureșul istoric, Oaș, Lăpuș, Codru, Chioar)'
+  items:
+  - 'Cântec propriu-zis: De-ar fi dor pe cât urât (Ieud)'
+  - 'Cântec propriu-zis: Așa-mi zic tăți oamenii (Vișeul de jos)'
+  - 'Cântec propriu-zis: Mare ploaie-o fost az noapte (Glod)'
+  - 'Cântec propriu-zis: Ceteruică din tri lemne (Săpânța)'
+  - 'Cântec propriu-zis: Cât îi Maramureșul'
+  - 'Cântec propriu-zis: Sunt oșancă, bine-mi pare'
+  - 'Baladă / cântec epic: Pintea Viteazul (Dragomirești)'
+  - 'Baladă / cântec epic: Meșterul Siminic (Rogoz)'
+  - 'Baladă / cântec epic: Trei păcurărei pă munte (Rogoz)'
+  - 'Baladă / cântec epic: Pintea Viteazul (Valea Chioarului)'
+  - 'Baladă / cântec epic: Tomoiagă (Vișeul de mijloc)'
+  - 'Baladă / cântec epic: Tudor și Palagă (Dragomirești)'
+  - 'Repertoriu ocazional: Uită-te, mireasă bine (Busești)'
+  - 'Repertoriu ocazional: Mândru plâng ochii miresii (Băița de sub codru)'
+  - 'Repertoriu ocazional: Ieși afară soacră mare (Cornești)'
+- id: D30
+  area: Arte
+  title: 'Repertoriu (sugestii): Transilvania – Bistrița-Năsăud'
+  items:
+  - 'Baladă / cântec epic: Sub tufa de listră verde (Breaza)'
+  - 'Baladă / cântec epic: Fost-o-n lume doi drăguți (Braniștea)'
+  - 'Baladă / cântec epic: La curțile lui Vălean (Telciu)'
+  - 'Baladă / cântec epic: Bogatul și săracul (Salva)'
+- id: D31
+  area: Arte
+  title: 'Repertoriu (sugestii): Transilvania – Cluj'
+  items:
+  - 'Cântec propriu-zis: Badea-l meu de astă vară'
+  - 'Cântec propriu-zis: Când eram în vremea me’'
+  - 'Cântec propriu-zis: Măicuța când m-o făcut'
+  - 'Cântec propriu-zis: Strugurel bătut de brumă'
+  - 'Cântec propriu-zis: Suflă vântul peste munte'
+  - 'Cântec propriu-zis: Murguleț cu coama rară'
+  - 'Cântec propriu-zis: Pentru tine bade dragă'
+  - 'Cântec propriu-zis: Cine nu știe ce-i doru'
+  - 'Cântec propriu-zis: Mult mă-ntreabă iarba neagră'
+  - 'Cântec propriu-zis: Pădure, dragă pădure'
+  - 'Cântec propriu-zis: Codrule cu râuri line'
+  - 'Cântec propriu-zis: Boii mei când aud doina'
+  - 'Cântec propriu-zis: Treci, cucule, valea-n berc'
+  - 'Cântec propriu-zis: Colo-n vale- ntre hotară'
+  - 'Baladă / cântec epic: Vai săracu birișu (Gilău)'
+  - 'Baladă / cântec epic: Strigă Petrea-n gura mare (Mociu)'
+  - 'Baladă / cântec epic: Sub un pom mândru-nflorit (Mica)'
+  - 'Baladă / cântec epic: Pă su jie, pă su coastă (Mociu)'
+  - 'Baladă / cântec epic: Toderaș, fecior de crai (Bobâlna)'
+  - 'Baladă / cântec epic: Strigă Toma la fereastră (Adalin)'
+  - 'Repertoriu ocazional: Hora miresii'
+  - 'Repertoriu ocazional: Noi merem după mireasă'
+  - 'Repertoriu ocazional: Tri pomniță și-o cireașă'
+  - 'Repertoriu ocazional: Io mă duc mamă, mă duc'
+  - 'Repertoriu ocazional: Hora mortului'
+  - 'Repertoriu ocazional: Hora cununii'
+  - 'Repertoriu ocazional: Noi vinim pă pă drum de piatră'
+  - 'Repertoriu ocazional: Uă, Ioane, dragu’ meu'
+  - 'Repertoriu ocazional: Hora mortului'
+  - 'Repertoriu ocazional: Pă cumpănă fântânii'
+  - 'Repertoriu ocazional: Șede, maică mniresii'
+  - 'Repertoriu ocazional: Decât la-mpărat cătană'
+  - 'Repertoriu ocazional: Cântă cucu pă fântână'
+  - 'Repertoriu ocazional: Mă duc, maică-n cătănie'
+  - 'Repertoriu ocazional: Descântecă la mireasă'
+  - 'Repertoriu ocazional: De cântat după mort'
+  - 'Repertoriu ocazional: Cântărea mortului'
+  - 'Repertoriu ocazional: Noi vinim cu curuna'
+  - 'Repertoriu ocazional: Cine n-a uda cununa'
+  - 'Repertoriu ocazional: I-o mă duc mândră-n cătane'
+  - 'Repertoriu ocazional: Cântă cucu-n vârf de nuc'
+- id: D32
+  area: Arte
+  title: 'Repertoriu (sugestii): Transilvania – Sălaj'
+  items:
+  - 'Cântec propriu-zis: Nu-i frumos cine-i frumos (Șimleu)'
+  - 'Cântec propriu-zis: Măicuță, când m-ai făcut'
+  - 'Cântec propriu-zis: Mândră floare-i norocu'
+  - 'Cântec propriu-zis: Bătrânit-am și nu-i modru'
+  - 'Cântec propriu-zis: Leagănă-să frunza-n lemne'
+  - 'Cântec propriu-zis: Murgule cu coama rară'
+  - 'Repertoriu ocazional: Tătucule, țucu-te'
+  - 'Repertoriu ocazional: Draga me’, draga me’'
+  - 'Repertoriu ocazional: Bucură-te, țintirim'
+  - 'Repertoriu ocazional: Noi mergem după mireasă'
+  - 'Repertoriu ocazional: Năfrămuță-n colțu mesî'
+  - 'Repertoriu ocazional: Gată, maică cufărul'
+  - 'Repertoriu ocazional: Neamțule, la poartă ta'
+- id: D33
+  area: Arte
+  title: 'Repertoriu (sugestii): Transilvania – Alba'
+  items:
+  - 'Cântec propriu-zis: Mândră/Bade când noi ne iubeam (Horea)'
+  - 'Cântec propriu-zis: Când plecai de la Măncești (Arada)'
+  - 'Cântec propriu-zis: Dragu mi-I vara-n pădure (Bistra)'
+  - 'Cântec propriu-zis: Fetele din satu nost (Neagra)'
+  - 'Cântec propriu-zis: Hai și joacă, moș bătrân (Albac)'
+  - 'Doină: Pân pădure, pân făjet (Albac)'
+  - 'Doină: Azî vară, cotând de vaci (Gârda de Sus)'
+  - 'Doină: Mărită-te, mândra mea (Certege)'
+  - 'Doină: Șî ni-o spus frunza din vie (Sălciua)'
+  - 'Doină: Tăt trecând la mândra dialu (Iarba Rea)'
+  - 'Doină: Sărman norocelul meu'
+  - 'Doină: Mărg în lume după bine (Albac)'
+  - 'Doină: Vai de mine și de mine (Poiana Horia)'
+  - 'Doină: Mă luai pă lângă râu (Bistra)'
+  - 'Doină: A plecat moțul în țară'
+  - 'Doină: Dragu neu, codru, fârtate'
+  - 'Doină: Horea'
+  - 'Doină: Iancului (Câmpeni)'
+  - 'Doină: Pe dealu Feleacului (Vadu Moților)'
+  - 'Doină: Când oi merje eu la târg (Poiana Horia)'
+  - 'Doină: Haida. muiere, la plug (Horea)'
+  - 'Repertoriu ocazional: Toată oastea creștinească (Ciugud)'
+  - 'Repertoriu ocazional: Ce soare răsare'
+  - 'Repertoriu ocazional: Soră-leo, soră-leo, dragă (Cioara de Jos)'
+  - 'Repertoriu ocazional: Astăzi lumii s-a născut (Aiudul de Sus)'
+  - 'Repertoriu ocazional: Apă, apă, la curună (Certege)'
+  - 'Repertoriu ocazional: Zâuori, zâuori, zâuorele (Bucium Șasu)'
+  - 'Repertoriu ocazional: Draga noastră de nireasă (Câmpeni)'
+  - 'Repertoriu ocazional: Am o soacră ca și-o coasă (Gârda de Sus)'
+  - 'Repertoriu ocazional: Ia-țî mireasî ziua bună (Iarba Rea)'
+- id: D34
+  area: Arte
+  title: 'Repertoriu (sugestii): Transilvania – Mureș'
+  items:
+  - 'Cântec propriu-zis: Floarea de cicoare'
+  - 'Cântec propriu-zis: M-o certat măicuța iară'
+  - 'Cântec propriu-zis: Tragănă, mândră'
+  - 'Cântec propriu-zis: Câte rele sunt pe lume'
+  - 'Cântec propriu-zis: Chiva'
+  - 'Cântec propriu-zis: Bade,peană trandafir'
+  - 'Cântec propriu-zis: Săracă inima mea'
+  - 'Cântec propriu-zis: Vino, bade, luni seara'
+  - 'Cântec propriu-zis: Câtu-I muntele de nalt'
+  - 'Cântec propriu-zis: Plce-mi urda, place-mi cașul'
+  - 'Cântec propriu-zis: Eu plec, mândruțo, ca mâine'
+  - 'Cântec propriu-zis: De ți-oi fi, bădiță, dragă'
+  - 'Cântec propriu-zis: Feciorii de pe la noi'
+  - 'Cântec propriu-zis: Mută-ți, bade, cărarea'
+  - 'Cântec propriu-zis: Spune tu, mândruțo, spune'
+  - 'Cântec propriu-zis: Cât e Mureșul de mare'
+  - 'Doină: Mureș, Mureș, apă lină'
+  - 'Doină: Alăturea cu drumu'
+  - 'Doină: Foaie verde lemn uscat'
+  - 'Doină: Pusei șaua pe murgu'
+  - 'Baladă / cântec epic: Avram Iancu (Cașva)'
+  - 'Baladă / cântec epic: Se iubeau doi copii dragi (Toldal)'
+  - 'Repertoriu ocazional: Trandafir în cormu mesii'
+- id: D35
+  area: Arte
+  title: 'Repertoriu (sugestii): Transilvania – Țara Bârsei – Făgăraș'
+  items:
+  - 'Repertoriu ocazional: Ziori, ziori, dragi ziori (Porumbac)'
+  - 'Repertoriu ocazional: Trei crai de la răsărit (Țânțari)'
+  - 'Repertoriu ocazional: Cest om bun din casă'
+  - 'Repertoriu ocazional: Câte flori sunt pe pământ (Râșnov)'
+  - 'Repertoriu ocazional: Astăzi am văzut minune (Hărman)'
+- id: D36
+  area: Arte
+  title: 'Repertoriu (sugestii): Transilvania – Țara Hațegului – Pădureni'
+  items:
+  - 'Cântec propriu-zis: Cântec'
+  - 'Cântec propriu-zis: Pasăre galbenă-n iarbă (Feregi)'
+  - 'Cântec propriu-zis: Ce-ai gândit tu, bade-al meu (Lelese)'
+  - 'Doină: Scoală, badeo, din culcuș (Cerișor)'
+  - 'Doină: Pă drum merg, pă drum mă duc (Muncelul mic – Ilia)'
+  - 'Repertoriu ocazional: Pleacă june la vânatu (Hațeg)'
+  - 'Repertoriu ocazional: Sub cetate-n cea livadă (Cerbăl-Feregi)'
+  - 'Repertoriu ocazional: El se lăudă-re'
+  - 'Repertoriu ocazional: Fericean de-acest domn bunu'
+  - 'Repertoriu ocazional: Poruncit-o poruncit'
+  - 'Repertoriu ocazional: Maline, maline verde'
+  - 'Repertoriu ocazional: Daliană, fată d-albă (Leșnic)'
+  - 'Repertoriu ocazional: Sub cetate-n cea livadă'
+  - 'Repertoriu ocazional: Ceasta-i jupâneasă (Dobra)'
+  - 'Repertoriu ocazional: Bună sara, miezu nopții (Goleș)'
+  - 'Repertoriu ocazional: Strigă moartea la fereastră (Meria-Hațeg)'
+- id: D37
+  area: Arte
+  title: 'Repertoriu (sugestii): Transilvania – Sibiu'
+  items:
+  - 'Cântec propriu-zis: Uhăi, bade'
+  - 'Cântec propriu-zis: Vin ciobanii printer munți'
+  - 'Cântec propriu-zis: Drăguți brazi încetinați'
+  - 'Cântec propriu-zis: Place-mi urda, place-mi cașul'
+  - 'Cântec propriu-zis: Ce mi-i drag vara la munte (Poiana Sibiului)'
+  - 'Cântec propriu-zis: Pe izvor, pe izvoraș (Tilișca)'
+  - 'Cântec propriu-zis: De-aici pan la mandra-n curte (Săliște)'
+  - 'Cântec propriu-zis: Dragu mi-i, mândro, de tine (Sebeș)'
+  - 'Cântec propriu-zis: Tortoroiul (Poiana Sibiului)'
+  - 'Doină: Doină haiducească'
+  - 'Doină: Doină cătănească'
+  - 'Baladă / cântec epic: Strigă-un fecior dintre lunci (Alămor)'
+  - 'Repertoriu ocazional: Joacă Petre pe diploi (Ludoșul mare)'
+  - 'Repertoriu ocazional: Sus la poarta raiuluiu (Săsciori)'
+  - 'Repertoriu ocazional: Când s-a născut Fiul sfântu (Pianul de Sus)'
+  - 'Repertoriu ocazional: Astăzi am văzut minune (Daia – Târnava Mică)'
+  - 'Repertoriu ocazional: Umblă maica după fiu (Bia – Târnava Mică)'
+  - 'Repertoriu ocazional: Viersul morților'
+- id: D38
+  area: Arte
+  title: 'Repertoriu (sugestii): Crișana – Arad'
+  items:
+  - 'Cântec propriu-zis: Câtu-i Țara Crișului (Siclău)'
+  - 'Cântec propriu-zis: Niciun dor nu te apasă'
+  - 'Cântec propriu-zis: Place-mi a juca cu tine'
+  - 'Cântec propriu-zis: Bate-l, Doamne, omu prost'
+  - 'Cântec propriu-zis: Nu crede, bade, că-mi pasă'
+  - 'Cântec propriu-zis: Dă-i, Doamne, birăului (Ineu)'
+  - 'Doină: Doină haiducească'
+  - 'Doină: Du-te dor și iar te- ntoarnă'
+  - 'Doină: Spune, bade și te joară'
+  - 'Doină: Du-mă, Doamne, d- aice'
+  - 'Doină: Mare-i tina, mare-i smolu'
+  - 'Doină: Mândră-i nana, bat-o sfinții'
+  - 'Doină: Vai, maică, ți-a fi păcat (Ineu)'
+  - 'Repertoriu ocazional: Nu te supăra, mireasă'
+  - 'Repertoriu ocazional: Sui, mireasă, în căruț'
+  - 'Repertoriu ocazional: Frumoasă-i mireasa noastră (Ineu)'
+  - 'Repertoriu ocazional: Pogorând Cristos în lume'
+  - 'Repertoriu ocazional: Dimineața de Crăciun'
+  - 'Repertoriu ocazional: Colo josu, mai din josu (Săvârșin)'
+  - 'Repertoriu ocazional: Mirel calu-l potcovește'
+  - 'Repertoriu ocazional: Pe poiană cu flori dalbe (Ilteu)'
+- id: D39
+  area: Arte
+  title: 'Repertoriu (sugestii): Crișana – Bihor'
+  items:
+  - 'Cântec propriu-zis: Fire-ai, bade, rob la zmei'
+  - 'Cântec propriu-zis: Câte fete cu mărgele (Cheriu)'
+  - 'Cântec propriu-zis: Cine-o-nceput horile'
+  - 'Cântec propriu-zis: Mândră, Cât dai pe cercei'
+  - 'Cântec propriu-zis: S-a dus, badea-n cătănie (Lăzăreni)'
+  - 'Cântec propriu-zis: Din fereastră de la noi (Cimpanii de Sus)'
+  - 'Cântec propriu-zis: Pe sub pădurița deasă (Sebiș)'
+  - 'Cântec propriu-zis: Hai să mai zicem una (Buntești)'
+  - 'Cântec propriu-zis: Lele-n car, lele-n căruța (Urviș)'
+  - 'Cântec propriu-zis: Câtu-i fata de micuță (Delani)'
+  - 'Cântec propriu-zis: Câtu-I lumea pe sub soare (Cărăsău)'
+  - 'Cântec propriu-zis: Cât oi fi și oi trăi (Cresuia)'
+  - 'Cântec propriu-zis: Asta-i nana cu păpuci (Gruilung)'
+  - 'Cântec propriu-zis: De-ai fi, mândră, sâmbăta (Hidișelul de Jos)'
+  - 'Cântec propriu-zis: Inelul badii-i la mine (Șauieu)'
+  - 'Doină: Io nu cânt că știu cânta (Lăzăreni)'
+  - 'Doină: Tragănă, nană, tragănă'
+  - 'Doină: Nu fi maică supărată (Vadul Crișului)'
+  - 'Baladă / cântec epic: Balada mantului (Fiziș)'
+  - 'Baladă / cântec epic: Miorița (Beiuș)'
+  - 'Repertoriu ocazional: Noi merem după mireasă (Sârbești)'
+- id: D40
+  area: Arte
+  title: 'Repertoriu (sugestii): Banat – Banatul de Câmpie'
+  items:
+  - 'Cântec propriu-zis: Și-asară fu lună plină (Făget)'
+  - 'Cântec propriu-zis: Mânce-te, bade, amarul (Balinț)'
+  - 'Cântec propriu-zis: Mândra care-mi place mie (Timișoara)'
+  - 'Cântec propriu-zis: Auzit-a o minciună'
+  - 'Cântec propriu-zis: Mândro, Zorile se varsă'
+  - 'Cântec propriu-zis: Știi, mândro când ne iubeam'
+  - 'Cântec propriu-zis: Câte fete îs bocșene'
+  - 'Cântec propriu-zis: Trece neica cu cocia'
+  - "Cântec propriu-zis: Doru mi-i și mor de jele\x03"
+  - 'Cântec propriu-zis: Cine trece lunca deasă'
+  - 'Cântec propriu-zis: Câte mândre d-am avut, mă'
+  - 'Cântec propriu-zis: Însura m-aș și mi jele'
+  - 'Cântec propriu-zis: Câtu-i muntele de nalt'
+  - 'Doină: Bade, dorul dumitale'
+  - 'Doină: Cântă cucu (Sânnicolau Mare)'
+  - 'Doină: Pasăre și pitulicu'
+  - 'Doină: Când aud cucu cântând'
+  - 'Baladă / cântec epic: Ghiță Cătănuță (Boldur)'
+  - 'Repertoriu ocazional: Sub cel roșu răsărit'
+  - 'Repertoriu ocazional: Fata mândră tot întreabă'
+  - 'Repertoriu ocazional: Grea veste că ne-a sosit'
+  - 'Repertoriu ocazional: Pe cel câmp verde- nflorit (Lipova)'
+  - 'Repertoriu ocazional: Fii, soro, cu voie bună'
+  - 'Repertoriu ocazional: Mândru-i măru și chititu (cântec de cununie – Belotinț)'
+  - 'Repertoriu ocazional: Bocet la văr (Belotinț)'
+  - 'Repertoriu ocazional: Cântec funebru -„Zorile” (Cliciova)'
+  - 'Repertoriu ocazional: Colo sus la răsăritu (Nerău)'
+  - 'Repertoriu ocazional: Colinde: La Sfânta Duminecare'
+  - 'Repertoriu ocazional: Colinde: Sara-i marelui Dajunî (Slatina)'
+- id: D41
+  area: Arte
+  title: 'Repertoriu (sugestii): Banat – Banatul de Munte'
+  items:
+  - 'Cântec propriu-zis: Mândruță, poalele ciurate'
+  - 'Cântec propriu-zis: Argie focu-n paie ugie'
+  - 'Cântec propriu-zis: Foaie verde și-o negare'
+  - 'Cântec propriu-zis: Tot am zis mândrii mă duc (Ilidia)'
+  - 'Cântec propriu-zis: Trandafir de la fereastră (Sasca Montană)'
+  - 'Cântec propriu-zis: Asară, pe vremea cinii (Mercina)'
+  - 'Cântec propriu-zis: Strugurel negru din vie (Ramna)'
+  - 'Cântec propriu-zis: Bate-o, Doamne, nu mai dare (Slatina)'
+  - 'Cântec propriu-zis: Ce vii, bade, târzior (Armeniș)'
+  - 'Cântec propriu-zis: Sara când răsare luna (Măgura)'
+  - 'Cântec propriu-zis: Toată vara ți-am zis dodă (Bocșa Română)'
+  - 'Cântec propriu-zis: La fereastra casei mele'
+  - 'Cântec propriu-zis: Dă-mi mâinile să le sărut'
+  - 'Cântec propriu-zis: Dragoste, buruiană rea'
+  - 'Cântec propriu-zis: De ce m-ați dus de lângă voi'
+  - 'Cântec propriu-zis: Îți mai aduci aminte, doamnă'
+  - 'Cântec propriu-zis: Te-aștept pe-același drum de altădat'
+  - 'Cântec propriu-zis: E Rița, fecioara cu ochii sprințari'
+  - 'Cântec propriu-zis: Mai am un singur dor'
+  - 'Cântec propriu-zis: Oh! Vino lângă mine (Parfum de tei)'
+  - 'Cântec propriu-zis: Primăvara a sosit'
+  - 'Cântec propriu-zis: Pe umeri pletele-i curg râu'
+  - 'Cântec propriu-zis: Pocnind din bici pe lângă boi'
+  - 'Cântec propriu-zis: Sub fereastra cu zorele'
+  - 'Cântec propriu-zis: Car frumos cu patru boi'
+  - 'Cântec propriu-zis: Vioara'
+  - 'Cântec propriu-zis: Pe sub fereastră curge-un râu'
+  - 'Doină: Sîla-Sîmodiva și Dălea-Dămian (Caransebeș)'
+  - 'Doină: Jos la poalele codrului'
+  - 'Doină: Mult mă-ntreabă inima'
+  - 'Baladă / cântec epic: A lui Gruia lui Novac'
+  - 'Baladă / cântec epic: Ianăș'
+  - 'Baladă / cântec epic: Trei surori la flori (Macoviște)'
+  - 'Baladă / cântec epic: Miorița (Măgura)'
+  - 'Repertoriu ocazional: Pleacă Mirea la vânatu'
+  - 'Repertoriu ocazional: Țărmuraș de mare'
+  - 'Repertoriu ocazional: Mândru-i păcuraru (Povârgina)'
+  - 'Repertoriu ocazional: Taci, Gogoleo, nu mai plânge'
+  - 'Repertoriu ocazional: Fii soro, cu voie bună'
+  - 'Repertoriu ocazional: Mândru-i măru și chititu'
+  - 'Repertoriu ocazional: Cântec funebru „Zorile”'
+  - 'Repertoriu ocazional: Bocet la văr'
+concepte:
+- id: ins.canto-popular-272-ix-d1-1
+  domain: D1
+  title: Prezentarea descriptivă a aparatului fonator
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: ins.canto-popular-272-ix-d1-2
+  domain: D1
+  title: Formarea respirației profesionale costo-diafragmale
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.canto-popular-272-ix-d1-1
+- id: ins.canto-popular-272-ix-d1-3
+  domain: D1
+  title: Tipuri de respirație
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.canto-popular-272-ix-d1-1
+- id: ins.canto-popular-272-ix-d1-4
+  domain: D1
+  title: Formarea mecanismului susținerii vocale
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.canto-popular-272-ix-d1-2
+- id: ins.canto-popular-272-ix-d1-5
+  domain: D1
+  title: Formarea unei intonații corecte pe vocale și consoane
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.5
+  prerequisites:
+  - ins.canto-popular-272-ix-d1-4
+- id: ins.canto-popular-272-ix-d1-6
+  domain: D1
+  title: Impostația naturală în cânt
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - ins.canto-popular-272-ix-d1-4
+- id: ins.canto-popular-272-ix-d1-7
+  domain: D1
+  title: Ornamentația specifică stilului pieselor (cântec propriu-zis, melodii ritual-ceremoniale, doină)
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D1.7
+  prerequisites:
+  - ins.canto-popular-272-ix-d1-5
+- id: ins.canto-popular-272-ix-d1-8
+  domain: D1
+  title: Omogenizarea cântului în toate registrele vocale
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D1.8
+  prerequisites:
+  - ins.canto-popular-272-ix-d1-6
+- id: ins.canto-popular-272-ix-d2-1
+  domain: D2
+  title: Descifrarea textelor muzicale simple
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.1
+- id: ins.canto-popular-272-ix-d2-2
+  domain: D2
+  title: Analizarea motivelor, frazelor muzicale
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.canto-popular-272-ix-d2-1
+- id: ins.canto-popular-272-ix-d2-3
+  domain: D2
+  title: Reproducerea după auz a unui fragment muzical specific
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.canto-popular-272-ix-d2-1
+- id: ins.canto-popular-272-ix-d2-4
+  domain: D2
+  title: Sincronizarea silabelor textului poetic cu linia melodică
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.4
+  prerequisites:
+  - ins.canto-popular-272-ix-d2-1
+- id: ins.canto-popular-272-ix-d2-5
+  domain: D2
+  title: Conștientizarea și păstrarea ritmului giusto-silabic
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.5
+  prerequisites:
+  - ins.canto-popular-272-ix-d2-4
+- id: ins.canto-popular-272-ix-d2-6
+  domain: D2
+  title: Dicție și articulare a textului dat, în măsură
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.6
+  prerequisites:
+  - ins.canto-popular-272-ix-d2-4
+- id: ins.canto-popular-272-ix-d3-1
+  domain: D3
+  title: Cântecul propriu-zis (Modul I)
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D3.1
+  prerequisites:
+  - ins.canto-popular-272-ix-d1-6
+  - ins.canto-popular-272-ix-d2-4
+- id: ins.canto-popular-272-ix-d3-2
+  domain: D3
+  title: Cântece din repertoriul ocazional (Modul II)
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d3-3
+  domain: D3
+  title: Doina (Modul III)
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-2
+  - ins.canto-popular-272-ix-d1-7
+- id: ins.canto-popular-272-ix-d3-4
+  domain: D3
+  title: Cântecul propriu-zis (Modul IV)
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-3
+- id: ins.canto-popular-272-ix-d3-5
+  domain: D3
+  title: Cântecul propriu-zis (Modul V)
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-4
+- id: ins.canto-popular-272-ix-d4-1
+  domain: D4
+  title: Elemente de dinamică pentru redarea expresivității în interpretare
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D4.1
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d4-2
+  domain: D4
+  title: Interpreți reprezentativi ai genului
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D4.2
+- id: ins.canto-popular-272-ix-d4-3
+  domain: D4
+  title: Frazare, articulare, legatto și omogenizare a registrelor
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ins.canto-popular-272-ix-d1-8
+  - ins.canto-popular-272-ix-d4-1
+- id: ins.canto-popular-272-ix-d4-4
+  domain: D4
+  title: Mesajul cântecului în propria interpretare
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D4.4
+  prerequisites:
+  - ins.canto-popular-272-ix-d4-3
+  - ins.canto-popular-272-ix-d4-2
+- id: ins.canto-popular-272-ix-d5-1
+  domain: D5
+  title: 'Repertoriu (sugestii): Oltenia – Mehedinți'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4
+  - D5.5
+  - D5.6
+  - D5.7
+  - D5.8
+  - D5.9
+  - D5.10
+  - D5.11
+  - D5.12
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d6-1
+  domain: D6
+  title: 'Repertoriu (sugestii): Oltenia – Gorj'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D6.1
+  - D6.2
+  - D6.3
+  - D6.4
+  - D6.5
+  - D6.6
+  - D6.7
+  - D6.8
+  - D6.9
+  - D6.10
+  - D6.11
+  - D6.12
+  - D6.13
+  - D6.14
+  - D6.15
+  - D6.16
+  - D6.17
+  - D6.18
+  - D6.19
+  - D6.20
+  - D6.21
+  - D6.22
+  - D6.23
+  - D6.24
+  - D6.25
+  - D6.26
+  - D6.27
+  - D6.28
+  - D6.29
+  - D6.30
+  - D6.31
+  - D6.32
+  - D6.33
+  - D6.34
+  - D6.35
+  - D6.36
+  - D6.37
+  - D6.38
+  - D6.39
+  - D6.40
+  - D6.41
+  - D6.42
+  - D6.43
+  - D6.44
+  - D6.45
+  - D6.46
+  - D6.47
+  - D6.48
+  - D6.49
+  - D6.50
+  - D6.51
+  - D6.52
+  - D6.53
+  - D6.54
+  - D6.55
+  - D6.56
+  - D6.57
+  - D6.58
+  - D6.59
+  - D6.60
+  - D6.61
+  - D6.62
+  - D6.63
+  - D6.64
+  - D6.65
+  - D6.66
+  - D6.67
+  - D6.68
+  - D6.69
+  - D6.70
+  - D6.71
+  - D6.72
+  - D6.73
+  - D6.74
+  - D6.75
+  - D6.76
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d7-1
+  domain: D7
+  title: 'Repertoriu (sugestii): Oltenia – Vâlcea'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D7.1
+  - D7.2
+  - D7.3
+  - D7.4
+  - D7.5
+  - D7.6
+  - D7.7
+  - D7.8
+  - D7.9
+  - D7.10
+  - D7.11
+  - D7.12
+  - D7.13
+  - D7.14
+  - D7.15
+  - D7.16
+  - D7.17
+  - D7.18
+  - D7.19
+  - D7.20
+  - D7.21
+  - D7.22
+  - D7.23
+  - D7.24
+  - D7.25
+  - D7.26
+  - D7.27
+  - D7.28
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d8-1
+  domain: D8
+  title: 'Repertoriu (sugestii): Oltenia – Dolj'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D8.1
+  - D8.2
+  - D8.3
+  - D8.4
+  - D8.5
+  - D8.6
+  - D8.7
+  - D8.8
+  - D8.9
+  - D8.10
+  - D8.11
+  - D8.12
+  - D8.13
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d9-1
+  domain: D9
+  title: 'Repertoriu (sugestii): Oltenia – Romanați (Partea sudică a județului Olt de astăzi, situată la vest de râul Olt)'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D9.1
+  - D9.2
+  - D9.3
+  - D9.4
+  - D9.5
+  - D9.6
+  - D9.7
+  - D9.8
+  - D9.9
+  - D9.10
+  - D9.11
+  - D9.12
+  - D9.13
+  - D9.14
+  - D9.15
+  - D9.16
+  - D9.17
+  - D9.18
+  - D9.19
+  - D9.20
+  - D9.21
+  - D9.22
+  - D9.23
+  - D9.24
+  - D9.25
+  - D9.26
+  - D9.27
+  - D9.28
+  - D9.29
+  - D9.30
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d10-1
+  domain: D10
+  title: 'Repertoriu (sugestii): Muntenia – Olt (Partea nordică a județului Olt de astăzi)'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D10.1
+  - D10.2
+  - D10.3
+  - D10.4
+  - D10.5
+  - D10.6
+  - D10.7
+  - D10.8
+  - D10.9
+  - D10.10
+  - D10.11
+  - D10.12
+  - D10.13
+  - D10.14
+  - D10.15
+  - D10.16
+  - D10.17
+  - D10.18
+  - D10.19
+  - D10.20
+  - D10.21
+  - D10.22
+  - D10.23
+  - D10.24
+  - D10.25
+  - D10.26
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d11-1
+  domain: D11
+  title: 'Repertoriu (sugestii): Muntenia – Argeș – Muscel'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D11.1
+  - D11.2
+  - D11.3
+  - D11.4
+  - D11.5
+  - D11.6
+  - D11.7
+  - D11.8
+  - D11.9
+  - D11.10
+  - D11.11
+  - D11.12
+  - D11.13
+  - D11.14
+  - D11.15
+  - D11.16
+  - D11.17
+  - D11.18
+  - D11.19
+  - D11.20
+  - D11.21
+  - D11.22
+  - D11.23
+  - D11.24
+  - D11.25
+  - D11.26
+  - D11.27
+  - D11.28
+  - D11.29
+  - D11.30
+  - D11.31
+  - D11.32
+  - D11.33
+  - D11.34
+  - D11.35
+  - D11.36
+  - D11.37
+  - D11.38
+  - D11.39
+  - D11.40
+  - D11.41
+  - D11.42
+  - D11.43
+  - D11.44
+  - D11.45
+  - D11.46
+  - D11.47
+  - D11.48
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d12-1
+  domain: D12
+  title: 'Repertoriu (sugestii): Muntenia – Dâmbovița'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D12.1
+  - D12.2
+  - D12.3
+  - D12.4
+  - D12.5
+  - D12.6
+  - D12.7
+  - D12.8
+  - D12.9
+  - D12.10
+  - D12.11
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d13-1
+  domain: D13
+  title: 'Repertoriu (sugestii): Muntenia – Prahova'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D13.1
+  - D13.2
+  - D13.3
+  - D13.4
+  - D13.5
+  - D13.6
+  - D13.7
+  - D13.8
+  - D13.9
+  - D13.10
+  - D13.11
+  - D13.12
+  - D13.13
+  - D13.14
+  - D13.15
+  - D13.16
+  - D13.17
+  - D13.18
+  - D13.19
+  - D13.20
+  - D13.21
+  - D13.22
+  - D13.23
+  - D13.24
+  - D13.25
+  - D13.26
+  - D13.27
+  - D13.28
+  - D13.29
+  - D13.30
+  - D13.31
+  - D13.32
+  - D13.33
+  - D13.34
+  - D13.35
+  - D13.36
+  - D13.37
+  - D13.38
+  - D13.39
+  - D13.40
+  - D13.41
+  - D13.42
+  - D13.43
+  - D13.44
+  - D13.45
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d14-1
+  domain: D14
+  title: 'Repertoriu (sugestii): Muntenia – Buzău'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D14.1
+  - D14.2
+  - D14.3
+  - D14.4
+  - D14.5
+  - D14.6
+  - D14.7
+  - D14.8
+  - D14.9
+  - D14.10
+  - D14.11
+  - D14.12
+  - D14.13
+  - D14.14
+  - D14.15
+  - D14.16
+  - D14.17
+  - D14.18
+  - D14.19
+  - D14.20
+  - D14.21
+  - D14.22
+  - D14.23
+  - D14.24
+  - D14.25
+  - D14.26
+  - D14.27
+  - D14.28
+  - D14.29
+  - D14.30
+  - D14.31
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d15-1
+  domain: D15
+  title: 'Repertoriu (sugestii): Muntenia – Teleorman'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D15.1
+  - D15.2
+  - D15.3
+  - D15.4
+  - D15.5
+  - D15.6
+  - D15.7
+  - D15.8
+  - D15.9
+  - D15.10
+  - D15.11
+  - D15.12
+  - D15.13
+  - D15.14
+  - D15.15
+  - D15.16
+  - D15.17
+  - D15.18
+  - D15.19
+  - D15.20
+  - D15.21
+  - D15.22
+  - D15.23
+  - D15.24
+  - D15.25
+  - D15.26
+  - D15.27
+  - D15.28
+  - D15.29
+  - D15.30
+  - D15.31
+  - D15.32
+  - D15.33
+  - D15.34
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d16-1
+  domain: D16
+  title: 'Repertoriu (sugestii): Muntenia – Vlașca'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D16.1
+  - D16.2
+  - D16.3
+  - D16.4
+  - D16.5
+  - D16.6
+  - D16.7
+  - D16.8
+  - D16.9
+  - D16.10
+  - D16.11
+  - D16.12
+  - D16.13
+  - D16.14
+  - D16.15
+  - D16.16
+  - D16.17
+  - D16.18
+  - D16.19
+  - D16.20
+  - D16.21
+  - D16.22
+  - D16.23
+  - D16.24
+  - D16.25
+  - D16.26
+  - D16.27
+  - D16.28
+  - D16.29
+  - D16.30
+  - D16.31
+  - D16.32
+  - D16.33
+  - D16.34
+  - D16.35
+  - D16.36
+  - D16.37
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d17-1
+  domain: D17
+  title: 'Repertoriu (sugestii): Muntenia – Bărăgan'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D17.1
+  - D17.2
+  - D17.3
+  - D17.4
+  - D17.5
+  - D17.6
+  - D17.7
+  - D17.8
+  - D17.9
+  - D17.10
+  - D17.11
+  - D17.12
+  - D17.13
+  - D17.14
+  - D17.15
+  - D17.16
+  - D17.17
+  - D17.18
+  - D17.19
+  - D17.20
+  - D17.21
+  - D17.22
+  - D17.23
+  - D17.24
+  - D17.25
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d18-1
+  domain: D18
+  title: 'Repertoriu (sugestii): Muntenia – Brăila'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D18.1
+  - D18.2
+  - D18.3
+  - D18.4
+  - D18.5
+  - D18.6
+  - D18.7
+  - D18.8
+  - D18.9
+  - D18.10
+  - D18.11
+  - D18.12
+  - D18.13
+  - D18.14
+  - D18.15
+  - D18.16
+  - D18.17
+  - D18.18
+  - D18.19
+  - D18.20
+  - D18.21
+  - D18.22
+  - D18.23
+  - D18.24
+  - D18.25
+  - D18.26
+  - D18.27
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d19-1
+  domain: D19
+  title: 'Repertoriu (sugestii): Muntenia – București – Ilfov'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D19.1
+  - D19.2
+  - D19.3
+  - D19.4
+  - D19.5
+  - D19.6
+  - D19.7
+  - D19.8
+  - D19.9
+  - D19.10
+  - D19.11
+  - D19.12
+  - D19.13
+  - D19.14
+  - D19.15
+  - D19.16
+  - D19.17
+  - D19.18
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d20-1
+  domain: D20
+  title: 'Repertoriu (sugestii): Dobrogea'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D20.1
+  - D20.2
+  - D20.3
+  - D20.4
+  - D20.5
+  - D20.6
+  - D20.7
+  - D20.8
+  - D20.9
+  - D20.10
+  - D20.11
+  - D20.12
+  - D20.13
+  - D20.14
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d21-1
+  domain: D21
+  title: 'Repertoriu (sugestii): Moldova – Bucovina'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D21.1
+  - D21.2
+  - D21.3
+  - D21.4
+  - D21.5
+  - D21.6
+  - D21.7
+  - D21.8
+  - D21.9
+  - D21.10
+  - D21.11
+  - D21.12
+  - D21.13
+  - D21.14
+  - D21.15
+  - D21.16
+  - D21.17
+  - D21.18
+  - D21.19
+  - D21.20
+  - D21.21
+  - D21.22
+  - D21.23
+  - D21.24
+  - D21.25
+  - D21.26
+  - D21.27
+  - D21.28
+  - D21.29
+  - D21.30
+  - D21.31
+  - D21.32
+  - D21.33
+  - D21.34
+  - D21.35
+  - D21.36
+  - D21.37
+  - D21.38
+  - D21.39
+  - D21.40
+  - D21.41
+  - D21.42
+  - D21.43
+  - D21.44
+  - D21.45
+  - D21.46
+  - D21.47
+  - D21.48
+  - D21.49
+  - D21.50
+  - D21.51
+  - D21.52
+  - D21.53
+  - D21.54
+  - D21.55
+  - D21.56
+  - D21.57
+  - D21.58
+  - D21.59
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d22-1
+  domain: D22
+  title: 'Repertoriu (sugestii): Moldova – Botoșani'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D22.1
+  - D22.2
+  - D22.3
+  - D22.4
+  - D22.5
+  - D22.6
+  - D22.7
+  - D22.8
+  - D22.9
+  - D22.10
+  - D22.11
+  - D22.12
+  - D22.13
+  - D22.14
+  - D22.15
+  - D22.16
+  - D22.17
+  - D22.18
+  - D22.19
+  - D22.20
+  - D22.21
+  - D22.22
+  - D22.23
+  - D22.24
+  - D22.25
+  - D22.26
+  - D22.27
+  - D22.28
+  - D22.29
+  - D22.30
+  - D22.31
+  - D22.32
+  - D22.33
+  - D22.34
+  - D22.35
+  - D22.36
+  - D22.37
+  - D22.38
+  - D22.39
+  - D22.40
+  - D22.41
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d23-1
+  domain: D23
+  title: 'Repertoriu (sugestii): Moldova – Iași'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D23.1
+  - D23.2
+  - D23.3
+  - D23.4
+  - D23.5
+  - D23.6
+  - D23.7
+  - D23.8
+  - D23.9
+  - D23.10
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d24-1
+  domain: D24
+  title: 'Repertoriu (sugestii): Moldova – Neamț'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D24.1
+  - D24.2
+  - D24.3
+  - D24.4
+  - D24.5
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d25-1
+  domain: D25
+  title: 'Repertoriu (sugestii): Moldova – Vaslui'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D25.1
+  - D25.2
+  - D25.3
+  - D25.4
+  - D25.5
+  - D25.6
+  - D25.7
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d26-1
+  domain: D26
+  title: 'Repertoriu (sugestii): Moldova – Bacău'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D26.1
+  - D26.2
+  - D26.3
+  - D26.4
+  - D26.5
+  - D26.6
+  - D26.7
+  - D26.8
+  - D26.9
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d27-1
+  domain: D27
+  title: 'Repertoriu (sugestii): Moldova – Vrancea'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D27.1
+  - D27.2
+  - D27.3
+  - D27.4
+  - D27.5
+  - D27.6
+  - D27.7
+  - D27.8
+  - D27.9
+  - D27.10
+  - D27.11
+  - D27.12
+  - D27.13
+  - D27.14
+  - D27.15
+  - D27.16
+  - D27.17
+  - D27.18
+  - D27.19
+  - D27.20
+  - D27.21
+  - D27.22
+  - D27.23
+  - D27.24
+  - D27.25
+  - D27.26
+  - D27.27
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d28-1
+  domain: D28
+  title: 'Repertoriu (sugestii): Moldova – Covurlui-Tecuci'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D28.1
+  - D28.2
+  - D28.3
+  - D28.4
+  - D28.5
+  - D28.6
+  - D28.7
+  - D28.8
+  - D28.9
+  - D28.10
+  - D28.11
+  - D28.12
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d29-1
+  domain: D29
+  title: 'Repertoriu (sugestii): Maramureș (Maramureșul istoric, Oaș, Lăpuș, Codru, Chioar)'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D29.1
+  - D29.2
+  - D29.3
+  - D29.4
+  - D29.5
+  - D29.6
+  - D29.7
+  - D29.8
+  - D29.9
+  - D29.10
+  - D29.11
+  - D29.12
+  - D29.13
+  - D29.14
+  - D29.15
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d30-1
+  domain: D30
+  title: 'Repertoriu (sugestii): Transilvania – Bistrița-Năsăud'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D30.1
+  - D30.2
+  - D30.3
+  - D30.4
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d31-1
+  domain: D31
+  title: 'Repertoriu (sugestii): Transilvania – Cluj'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D31.1
+  - D31.2
+  - D31.3
+  - D31.4
+  - D31.5
+  - D31.6
+  - D31.7
+  - D31.8
+  - D31.9
+  - D31.10
+  - D31.11
+  - D31.12
+  - D31.13
+  - D31.14
+  - D31.15
+  - D31.16
+  - D31.17
+  - D31.18
+  - D31.19
+  - D31.20
+  - D31.21
+  - D31.22
+  - D31.23
+  - D31.24
+  - D31.25
+  - D31.26
+  - D31.27
+  - D31.28
+  - D31.29
+  - D31.30
+  - D31.31
+  - D31.32
+  - D31.33
+  - D31.34
+  - D31.35
+  - D31.36
+  - D31.37
+  - D31.38
+  - D31.39
+  - D31.40
+  - D31.41
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d32-1
+  domain: D32
+  title: 'Repertoriu (sugestii): Transilvania – Sălaj'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D32.1
+  - D32.2
+  - D32.3
+  - D32.4
+  - D32.5
+  - D32.6
+  - D32.7
+  - D32.8
+  - D32.9
+  - D32.10
+  - D32.11
+  - D32.12
+  - D32.13
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d33-1
+  domain: D33
+  title: 'Repertoriu (sugestii): Transilvania – Alba'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D33.1
+  - D33.2
+  - D33.3
+  - D33.4
+  - D33.5
+  - D33.6
+  - D33.7
+  - D33.8
+  - D33.9
+  - D33.10
+  - D33.11
+  - D33.12
+  - D33.13
+  - D33.14
+  - D33.15
+  - D33.16
+  - D33.17
+  - D33.18
+  - D33.19
+  - D33.20
+  - D33.21
+  - D33.22
+  - D33.23
+  - D33.24
+  - D33.25
+  - D33.26
+  - D33.27
+  - D33.28
+  - D33.29
+  - D33.30
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d34-1
+  domain: D34
+  title: 'Repertoriu (sugestii): Transilvania – Mureș'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D34.1
+  - D34.2
+  - D34.3
+  - D34.4
+  - D34.5
+  - D34.6
+  - D34.7
+  - D34.8
+  - D34.9
+  - D34.10
+  - D34.11
+  - D34.12
+  - D34.13
+  - D34.14
+  - D34.15
+  - D34.16
+  - D34.17
+  - D34.18
+  - D34.19
+  - D34.20
+  - D34.21
+  - D34.22
+  - D34.23
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d35-1
+  domain: D35
+  title: 'Repertoriu (sugestii): Transilvania – Țara Bârsei – Făgăraș'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D35.1
+  - D35.2
+  - D35.3
+  - D35.4
+  - D35.5
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d36-1
+  domain: D36
+  title: 'Repertoriu (sugestii): Transilvania – Țara Hațegului – Pădureni'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D36.1
+  - D36.2
+  - D36.3
+  - D36.4
+  - D36.5
+  - D36.6
+  - D36.7
+  - D36.8
+  - D36.9
+  - D36.10
+  - D36.11
+  - D36.12
+  - D36.13
+  - D36.14
+  - D36.15
+  - D36.16
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d37-1
+  domain: D37
+  title: 'Repertoriu (sugestii): Transilvania – Sibiu'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D37.1
+  - D37.2
+  - D37.3
+  - D37.4
+  - D37.5
+  - D37.6
+  - D37.7
+  - D37.8
+  - D37.9
+  - D37.10
+  - D37.11
+  - D37.12
+  - D37.13
+  - D37.14
+  - D37.15
+  - D37.16
+  - D37.17
+  - D37.18
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d38-1
+  domain: D38
+  title: 'Repertoriu (sugestii): Crișana – Arad'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D38.1
+  - D38.2
+  - D38.3
+  - D38.4
+  - D38.5
+  - D38.6
+  - D38.7
+  - D38.8
+  - D38.9
+  - D38.10
+  - D38.11
+  - D38.12
+  - D38.13
+  - D38.14
+  - D38.15
+  - D38.16
+  - D38.17
+  - D38.18
+  - D38.19
+  - D38.20
+  - D38.21
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d39-1
+  domain: D39
+  title: 'Repertoriu (sugestii): Crișana – Bihor'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D39.1
+  - D39.2
+  - D39.3
+  - D39.4
+  - D39.5
+  - D39.6
+  - D39.7
+  - D39.8
+  - D39.9
+  - D39.10
+  - D39.11
+  - D39.12
+  - D39.13
+  - D39.14
+  - D39.15
+  - D39.16
+  - D39.17
+  - D39.18
+  - D39.19
+  - D39.20
+  - D39.21
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d40-1
+  domain: D40
+  title: 'Repertoriu (sugestii): Banat – Banatul de Câmpie'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D40.1
+  - D40.2
+  - D40.3
+  - D40.4
+  - D40.5
+  - D40.6
+  - D40.7
+  - D40.8
+  - D40.9
+  - D40.10
+  - D40.11
+  - D40.12
+  - D40.13
+  - D40.14
+  - D40.15
+  - D40.16
+  - D40.17
+  - D40.18
+  - D40.19
+  - D40.20
+  - D40.21
+  - D40.22
+  - D40.23
+  - D40.24
+  - D40.25
+  - D40.26
+  - D40.27
+  - D40.28
+  - D40.29
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1
+- id: ins.canto-popular-272-ix-d41-1
+  domain: D41
+  title: 'Repertoriu (sugestii): Banat – Banatul de Munte'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D41.1
+  - D41.2
+  - D41.3
+  - D41.4
+  - D41.5
+  - D41.6
+  - D41.7
+  - D41.8
+  - D41.9
+  - D41.10
+  - D41.11
+  - D41.12
+  - D41.13
+  - D41.14
+  - D41.15
+  - D41.16
+  - D41.17
+  - D41.18
+  - D41.19
+  - D41.20
+  - D41.21
+  - D41.22
+  - D41.23
+  - D41.24
+  - D41.25
+  - D41.26
+  - D41.27
+  - D41.28
+  - D41.29
+  - D41.30
+  - D41.31
+  - D41.32
+  - D41.33
+  - D41.34
+  - D41.35
+  - D41.36
+  - D41.37
+  - D41.38
+  - D41.39
+  - D41.40
+  - D41.41
+  - D41.42
+  prerequisites:
+  - ins.canto-popular-272-ix-d3-1

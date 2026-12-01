@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-orv-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z1orvcp-d4-2
+id: ro-rel-cp-craciun-paste-001
+title: 'Crăciunul și Paștile: ce facem la fiecare sărbătoare'
+misconceptions:
+- id: carol-rugaciune
+  description: Elevul confundă un colind cu o rugăciune sau cu o cântare de Paști.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care dintre acestea este un colind?
+  options:
+  - id: a
+    text: „Astăzi S-a născut Hristos”
+  - id: b
+    text: „Hristos a înviat!”
+    feedback: Acesta este un salut și o cântare de Paști, nu un colind.
+    misconception: carol-rugaciune
+  - id: c
+    text: „Înger, îngerașul meu”
+    feedback: Aceasta este o rugăciune, nu un colind.
+    misconception: carol-rugaciune
+  answer:
+    correct:
+    - a
+  on_correct: Este un colind al Crăciunului.
+  serves:
+  - CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Crăciun sau Paști? Așază fiecare obicei la sărbătoarea lui.
+  items:
+  - id: i1
+    text: împodobirea bradului
+  - id: i2
+    text: colindul
+  - id: i3
+    text: ciocnirea ouălor roșii
+  - id: i4
+    text: salutul „Hristos a înviat!”
+  categories:
+  - id: c1
+    text: Crăciun
+  - id: c2
+    text: Paști
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Bradul și colindul țin de Crăciun, ouăle roșii și salutul pascal țin de Paști.
+  serves:
+  - CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'La **Crăciun** sărbătorim Nașterea Domnului în Betleem: împodobim bradul, colindăm și participăm la Sfânta Liturghie. La **Paști** sărbătorim Învierea Domnului: participăm la Sfânta Liturghie, ne salutăm cu „Hristos a înviat!” și ciocnim ouă roșii.'
+  serves:
+  - CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Potrivit Evangheliilor, unde a avut loc Nașterea Domnului?
+  options:
+  - id: a
+    text: În Ierusalim
+    feedback: Intrarea Domnului în Ierusalim este legată de Florii, nu de Nașterea Domnului.
+  - id: b
+    text: În Betleem
+  - id: c
+    text: În Betleem și în Ierusalim
+    feedback: Nașterea Domnului a avut loc în Betleem, nu și în Ierusalim.
+  answer:
+    correct:
+    - b
+  on_correct: Potrivit Evangheliilor, Nașterea Domnului a avut loc în Betleem.
+  serves:
+  - CS.3.2
+serves:
+- CS.3.2

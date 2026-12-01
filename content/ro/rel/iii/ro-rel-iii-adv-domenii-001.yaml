@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-adv-primar-iii
+grade: III
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10adviii-d2-1
+id: ro-rel-iii-adv-domenii-001
+title: 'Domeniile programei, clasa a III-a: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Deschizi programa de Religie pentru clasa a III-a (cultul adventist de ziua a șaptea). Ce titlu poartă al patrulea domeniu de conținut?
+  options:
+  - id: a
+    text: Experiențe din viața poporului lui Dumnezeu
+    feedback: Titlul acesta deschide al doilea domeniu, nu al patrulea.
+    misconception: domeniu-confuz
+  - id: b
+    text: Viața de creștin – o experiență a evlaviei practice
+  - id: c
+    text: Domnul Isus Hristos – învățător și vindecător
+    feedback: Titlul acesta deschide al treilea domeniu, nu al patrulea.
+    misconception: domeniu-confuz
+  answer:
+    correct:
+    - b
+  on_correct: Viața de creștin – o experiență a evlaviei practice este titlul domeniului aflat pe locul 4 în programa clasa a III-a.
+  serves:
+  - III.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Fiecare temă din clasa a III-a (cultul adventist de ziua a șaptea) se află într-un domeniu. Potrivește temele cu domeniile lor.
+  items:
+  - id: i1
+    text: Un Dumnezeu cu noi – Emanuel
+  - id: i3
+    text: Principii pentru viața personală și de familie
+  - id: i2
+    text: Pildele – un alt mod de a învăța pe oameni
+  - id: i4
+    text: Rugăciune și închinare
+  categories:
+  - id: c1
+    text: Domnul Isus Hristos – învățător și vindecător
+  - id: c2
+    text: Viața de creștin – o experiență a evlaviei practice
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Domnul Isus Hristos – învățător și vindecător” cuprinde temele „Un Dumnezeu cu noi – Emanuel” și „Pildele – un alt mod de a învăța pe oameni”; „Viața de creștin – o experiență a evlaviei practice” cuprinde temele „Principii pentru viața personală și de familie” și „Rugăciune și închinare”.
+  serves:
+  - III.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În clasa a III-a, la Religie (cultul adventist de ziua a șaptea), conținutul are patru domenii: primul **Dumnezeu revelat – Creator și Salvator** (de exemplu „Dumnezeu revelat prin Sfintele Scripturi”); al doilea **Experiențe din viața poporului lui Dumnezeu** (de exemplu „Învățături din istoria judecătorilor”); al treilea **Domnul Isus Hristos – învățător și vindecător** (de exemplu „Un Dumnezeu cu noi – Emanuel”); al patrulea **Viața de creștin – o experiență a evlaviei practice** (de exemplu „Principii pentru viața personală și de familie”). Un domeniu cuprinde mai multe teme, iar o temă aparține unui singur domeniu.'
+  serves:
+  - III.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Tema „Dumnezeu revelat prin Sfintele Scripturi” din programa de Religie (cultul adventist de ziua a șaptea) pentru clasa a III-a aparține domeniului...
+  options:
+  - id: a
+    text: Domnul Isus Hristos – învățător și vindecător
+    feedback: 'Nu: „Domnul Isus Hristos – învățător și vindecător” este al treilea domeniu și cuprinde alte teme, de exemplu „Un Dumnezeu cu noi – Emanuel”; tema „Dumnezeu revelat prin Sfintele Scripturi” se află în primul domeniu.'
+    misconception: domeniu-confuz
+  - id: b
+    text: Dumnezeu revelat – Creator și Salvator
+  - id: c
+    text: Experiențe din viața poporului lui Dumnezeu
+    feedback: 'Nu: „Experiențe din viața poporului lui Dumnezeu” este al doilea domeniu și cuprinde alte teme, de exemplu „Învățături din istoria judecătorilor”; tema „Dumnezeu revelat prin Sfintele Scripturi” se află în primul domeniu.'
+    misconception: domeniu-confuz
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Dumnezeu revelat prin Sfintele Scripturi” este în domeniul „Dumnezeu revelat – Creator și Salvator”, primul domeniu al programei pentru clasa a III-a.
+  serves:
+  - III.CS.3.1
+serves:
+- III.CS.3.1

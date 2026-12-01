@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-vii-asia-himalaya-001
+title: Himalaya și relieful Asiei
+lang: ro
+programme: ro-geo-gimnaziu-vii
+grade: VII
+concepts:
+- geo.vii-d1-1
+serves:
+- VII.CS.2.1
+- VII.CS.2.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: relief-asia
+  description: Elevul localizează cel mai înalt vârf al lumii într-un alt lanț muntos (Anzi sau Alpi).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.2.1
+  difficulty: 1
+  prompt: 'Cel mai înalt vârf de pe Pământ, Everest, se află în:'
+  options:
+  - id: a
+    text: Himalaya
+  - id: b
+    text: Anzi
+    feedback: Anzii sunt în America de Sud.
+    misconception: relief-asia
+  - id: c
+    text: Alpi
+    feedback: Alpii sunt în Europa.
+    misconception: relief-asia
+  answer:
+    correct:
+    - a
+  on_correct: Everest se află în Himalaya, în Asia.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.2.1
+  difficulty: 1
+  prompt: Pe ce continent se află Himalaya?
+  options:
+  - id: a
+    text: Asia
+  - id: b
+    text: Africa
+    feedback: Nu este în Africa.
+  - id: c
+    text: America de Nord
+    feedback: Himalaya este în Asia, nu în America de Nord.
+  answer:
+    correct:
+    - a
+  on_correct: Himalaya se află în Asia.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.2.1
+  prompt: '**Himalaya** (Asia) include cele mai înalte vârfuri ale lumii, între care **Everest** (aproximativ 8849 m).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.2.3
+  difficulty: 1
+  prompt: Care este altitudinea aproximativă a vârfului Everest?
+  options:
+  - id: a
+    text: aproximativ 6960 m
+    feedback: Aproximativ 6960 m are Aconcagua, cel mai înalt vârf din Anzi.
+    misconception: relief-asia
+  - id: b
+    text: aproximativ 8849 m
+  - id: c
+    text: aproximativ 4800 m
+    feedback: Aproximativ 4800 m are Mont Blanc, cel mai înalt vârf din Alpi.
+    misconception: relief-asia
+  answer:
+    correct:
+    - b
+  on_correct: Everest, în Himalaya, are aproximativ 8849 m.
+  review_card: true

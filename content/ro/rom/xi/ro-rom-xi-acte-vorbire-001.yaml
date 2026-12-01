@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-tc-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-xi-acte-vorbire-001
+title: Acte de vorbire directe și indirecte
+concepts:
+- rom.tcxi-d2-2
+misconceptions:
+- id: forma-intentie
+  description: Elevul interpretează enunțul după forma lui (interogativ = cerere de informație, elogios = laudă), nu după intenția din context.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - XI.CS.3.2
+  difficulty: 1
+  prompt: 'Într-un autobuz aglomerat, cineva spune: „Poți să te dai puțin mai încolo?” Ce face, de fapt, vorbitorul?'
+  options:
+  - id: a
+    text: Cere o informație despre capacitatea ta fizică.
+    feedback: Forma de întrebare ascunde o altă intenție.
+    misconception: forma-intentie
+  - id: b
+    text: Își exprimă mirarea.
+    feedback: Nu există semne de mirare în situație.
+  - id: c
+    text: Îți cere politicos să te muți.
+  answer:
+    correct:
+    - c
+  on_correct: Intenția este o cerere exprimată indirect, prin formă interogativă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Sortează enunțurile după tipul actului de vorbire.
+  items:
+  - id: i1
+    text: Închide fereastra!
+  - id: i2
+    text: Nu crezi că e frig aici?
+  - id: i3
+    text: Te rog să-mi dai pixul.
+  - id: i4
+    text: Ai un pix la îndemână?
+  categories:
+  - id: c1
+    text: act direct
+  - id: c2
+    text: act indirect
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Actul direct își arată intenția în formă; cel indirect o sugerează.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'Un **act de vorbire** este o acțiune făcută prin cuvinte: a cere, a promite, a întreba. Când forma enunțului corespunde intenției, actul este **direct**; când intenția este alta decât ce arată forma, actul este **indirect**. Contextul ne ajută să o descifrăm.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: '„Ce frumos ai aranjat camera!”, spus ironic de cineva în fața unui dezastru, este:'
+  options:
+  - id: a
+    text: un compliment sincer
+    feedback: Contextul arată că sensul este contrar.
+    misconception: forma-intentie
+  - id: b
+    text: o critică exprimată indirect
+  - id: c
+    text: o întrebare retorică
+    feedback: Nu există formă interogativă.
+  answer:
+    correct:
+    - b
+  on_correct: Intenția comunicativă se citește din context, nu numai din formă.
+  review_card: true
+serves:
+- XI.CS.3.2

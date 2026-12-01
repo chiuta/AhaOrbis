@@ -1,0 +1,260 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-primar-iv
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: primar
+  title: Matematică, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 4
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică, clasele a III-a și a IV-a
+    url: https://www.edums.ro/invprimar/MATEMATICA%20III%20IV%202014.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: x
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the mirror of annex 2 to OMEN 5003/02.12.2014 (school-inspectorate or ministry copy); diacritics normalised to comma-below. Hours per week as stated in the presentation note (IV: 4). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor relații / regularități din mediul apropiat
+- id: CG.2
+  text: Utilizarea numerelor în calcule
+- id: CG.3
+  text: Explorarea caracteristicilor geometrice ale unor obiecte localizate în mediul apropiat
+- id: CG.4
+  text: Utilizarea unor etaloane convenționale pentru măsurări și estimări
+- id: CG.5
+  text: Rezolvarea de probleme în situații familiare
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Explicarea unor modele / regularități, pentru crearea de raționamente proprii
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Generarea unor modele repetitive / regularități
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Recunoașterea numerelor naturale în concentrul 0- 1 000 000 și a fracțiilor cu numitori mai mici sau egali cu 10, respectiv egali cu 100
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Compararea numerelor naturale în concentrul 0 – 1000 000, respectiv a fracțiilor care au același numărător sau același numitor, mai mic sau egal cu 10 sau numitor egal cu 100
+- id: IV.CS.2.3
+  cg: CG.2
+  text: Ordonarea numerelor naturale în concentrul 0 – 1 000 000 și respectiv a fracțiilor care au același numărător sau același numitor, mai mic sau egal cu 10 sau numitor egal cu 100
+- id: IV.CS.2.4
+  cg: CG.2
+  text: Efectuarea de adunări și scăderi de numere naturale în concentrul 0 - 1 000 000 sau cu numere fracționare
+- id: IV.CS.2.5
+  cg: CG.2
+  text: Efectuarea de înmulțiri de numere în concentrul 0 - 1 000 000 când factorii au cel mult trei cifre și de împărțiri la numere de o cifră sau două cifre
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Localizarea unor obiecte în spațiu și a unor simboluri în diverse reprezentări
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Explorarea caracteristicilor, relațiilor și a proprietăților figurilor și corpurilor geometrice identificate în diferite contexte
+- id: IV.CS.4.1
+  cg: CG.4
+  text: Utilizarea unor instrumente și unități de măsură standardizate, în situații concrete, inclusiv pentru validarea unor transformări
+- id: IV.CS.4.2
+  cg: CG.4
+  text: Operarea cu unități de măsură standardizate, folosind transformări
+- id: IV.CS.5.1
+  cg: CG.5
+  text: Utilizarea terminologiei specifice și a unor simboluri matematice în rezolvarea și/sau compunerea de probleme cu raționamente diverse
+- id: IV.CS.5.2
+  cg: CG.5
+  text: Organizarea datelor în tabele și reprezentarea lor grafică
+- id: IV.CS.5.3
+  cg: CG.5
+  text: Rezolvarea de probleme cu operațiile aritmetice studiate, în concentrul 0 - 1 000 000
+domenii:
+- id: D1
+  area: Matematică
+  title: Numere și operații
+  items:
+  - 'Numerele naturale 0–1 000 000: formare, citire, scriere, comparare, ordonare, rotunjire'
+  - Cifrele romane până la M
+  - Adunarea și scăderea în 0–1 000 000
+  - Înmulțirea cu factori de până la trei cifre
+  - Împărțirea la numere de una sau două cifre, cu sau fără rest
+  - Ordinea operațiilor; parantezele rotunde și drepte
+  - Fracții subunitare, echiunitare și supraunitare; operații cu același numitor
+  - 'Procente: 25%, 50%, 75%'
+  - 'Probleme: metoda grafică, a comparației, a mersului invers'
+  - Șiruri și regularități
+- id: D2
+  area: Matematică
+  title: Elemente intuitive de geometrie
+  items:
+  - Coordonate pe grilă și hărți; drepte paralele și perpendiculare
+  - Unghiuri drept, ascuțit, obtuz; poligoane; simetrie; perimetru
+  - Corpuri geometrice, desfășurări; volumul cu cubul-unitate de 1 cm
+- id: D3
+  area: Matematică
+  title: Unități de măsură și instrumente
+  items:
+  - Lungimea, capacitatea și masa, cu transformări
+  - Timpul și banii
+- id: D4
+  area: Matematică
+  title: Organizarea datelor
+  items:
+  - Tabele și diagrame cu bare și liniare
+concepte:
+- id: mat.iv-numere-1000000
+  domain: D1
+  title: 'Numerele naturale 0–1 000 000: formare, citire, scriere, comparare, ordonare, rotunjire'
+  serves:
+  - IV.CS.2.1
+  - IV.CS.2.2
+  - IV.CS.2.3
+  covers:
+  - D1.1
+- id: mat.iv-cifre-romane
+  domain: D1
+  title: Cifrele romane până la M
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.iv-numere-1000000
+- id: mat.iv-adunare-scadere
+  domain: D1
+  title: Adunarea și scăderea în 0–1 000 000
+  serves:
+  - IV.CS.2.4
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.iv-cifre-romane
+- id: mat.iv-inmultire
+  domain: D1
+  title: Înmulțirea cu factori de până la trei cifre
+  serves:
+  - IV.CS.2.5
+  covers:
+  - D1.4
+  prerequisites:
+  - mat.iv-adunare-scadere
+- id: mat.iv-impartire
+  domain: D1
+  title: Împărțirea la numere de una sau două cifre, cu sau fără rest
+  serves:
+  - IV.CS.2.5
+  covers:
+  - D1.5
+  prerequisites:
+  - mat.iv-inmultire
+- id: mat.iv-ordinea-operatiilor
+  domain: D1
+  title: Ordinea operațiilor; parantezele rotunde și drepte
+  serves:
+  - IV.CS.2.4
+  - IV.CS.2.5
+  covers:
+  - D1.6
+  prerequisites:
+  - mat.iv-impartire
+- id: mat.iv-fractii
+  domain: D1
+  title: Fracții subunitare, echiunitare și supraunitare; operații cu același numitor
+  serves:
+  - IV.CS.2.1
+  - IV.CS.2.2
+  - IV.CS.2.3
+  - IV.CS.2.4
+  covers:
+  - D1.7
+  prerequisites:
+  - mat.iv-ordinea-operatiilor
+- id: mat.iv-procente
+  domain: D1
+  title: 'Procente: 25%, 50%, 75%'
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D1.8
+  prerequisites:
+  - mat.iv-fractii
+- id: mat.iv-probleme
+  domain: D1
+  title: 'Probleme: metoda grafică, a comparației, a mersului invers'
+  serves:
+  - IV.CS.5.1
+  - IV.CS.5.3
+  covers:
+  - D1.9
+  prerequisites:
+  - mat.iv-procente
+- id: mat.iv-regularitati
+  domain: D1
+  title: Șiruri și regularități
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.2
+  covers:
+  - D1.10
+  prerequisites:
+  - mat.iv-probleme
+- id: mat.iv-coordonate
+  domain: D2
+  title: Coordonate pe grilă și hărți; drepte paralele și perpendiculare
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.1
+- id: mat.iv-unghiuri-poligoane
+  domain: D2
+  title: Unghiuri drept, ascuțit, obtuz; poligoane; simetrie; perimetru
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.iv-coordonate
+- id: mat.iv-corpuri-volum
+  domain: D2
+  title: Corpuri geometrice, desfășurări; volumul cu cubul-unitate de 1 cm
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.iv-unghiuri-poligoane
+- id: mat.iv-lungime-capacitate-masa
+  domain: D3
+  title: Lungimea, capacitatea și masa, cu transformări
+  serves:
+  - IV.CS.4.1
+  - IV.CS.4.2
+  covers:
+  - D3.1
+- id: mat.iv-timp-bani
+  domain: D3
+  title: Timpul și banii
+  serves:
+  - IV.CS.4.1
+  - IV.CS.4.2
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.iv-lungime-capacitate-masa
+- id: mat.iv-tabele-diagrame
+  domain: D4
+  title: Tabele și diagrame cu bare și liniare
+  serves:
+  - IV.CS.5.2
+  covers:
+  - D4.1

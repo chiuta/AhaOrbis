@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-gc-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10gcii-d1-2
+id: ro-rel-ii-gc-teme-001
+title: Îngerii laudă pe Dumnezeu
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Tema „Îngerii laudă pe Dumnezeu” face parte, în programa de la clasa a II-a, din domeniul...
+  options:
+  - id: a
+    text: Să descoperim iubirea lui Dumnezeu
+  - id: b
+    text: Cu Isus Cristos să-L cunoaștem pe Tatăl
+    feedback: 'Acesta este celălalt domeniu al programei; în el se află, de exemplu, „Buna Vestire”.'
+    misconception: amestec-domenii
+  - id: c
+    text: Prin Spiritul Sfânt trăim în familia creștină
+    feedback: Acesta este alt domeniu al programei; în el se află, de exemplu, „Rusaliile – minunea limbilor”.
+  answer:
+    correct:
+    - a
+  on_correct: Tema este în domeniul „Să descoperim iubirea lui Dumnezeu”.
+  serves:
+  - II.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Îngerii laudă pe Dumnezeu
+  - id: i2
+    text: Dumnezeu – Creator și Tată
+  - id: i3
+    text: Buna Vestire
+  - id: i4
+    text: Închinarea păstorilor
+  categories:
+  - id: c1
+    text: Să descoperim iubirea lui Dumnezeu
+  - id: c2
+    text: Cu Isus Cristos să-L cunoaștem pe Tatăl
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două teme țin de „Să descoperim iubirea lui Dumnezeu”, ultimele două de „Cu Isus Cristos să-L cunoaștem pe Tatăl”.
+  serves:
+  - II.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Să descoperim iubirea lui Dumnezeu** (clasa a II-a), programa enumeră, printre altele: Dumnezeu – Creator și Tată; Îngerii laudă pe Dumnezeu; Omul – capabil de a cunoaște, de a gândi; Rugăciunea „Tatăl Nostru”; Păcatul – cauza rănii în inima omului.'
+  serves:
+  - II.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme NU face parte din domeniul „Să descoperim iubirea lui Dumnezeu”?
+  options:
+  - id: a
+    text: Dumnezeu – Creator și Tată
+    feedback: Este o temă a acestui domeniu.
+  - id: b
+    text: Buna Vestire
+  - id: c
+    text: Omul – capabil de a cunoaște, de a gândi
+    feedback: Este o temă a acestui domeniu.
+  answer:
+    correct:
+    - b
+  on_correct: „Buna Vestire” este în domeniul „Cu Isus Cristos să-L cunoaștem pe Tatăl”.
+  serves:
+  - II.CS.1.2
+serves:
+- II.CS.1.2

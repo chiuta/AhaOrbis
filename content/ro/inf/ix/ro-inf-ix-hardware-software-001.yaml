@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-inf-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-inf-ix-hardware-software-001
+title: 'Hardware și software: cine ce face?'
+concepts:
+- inf.ix-d3-1
+- inf.ix-d3-2
+misconceptions:
+- id: mai-mult-hw
+  description: Elevul crede că orice problemă de lentoare se rezolvă schimbând monitorul sau carcasa.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.3
+  difficulty: 1
+  prompt: Poți atinge tastatura, dar nu poți atinge un browser. De ce?
+  options:
+  - id: a
+    text: tastatura este hardware, browserul este software
+  - id: b
+    text: ambele sunt hardware, fiindcă se folosesc la calculator
+    feedback: Software-ul este format din programe, nu din piese fizice.
+  - id: c
+    text: ambele sunt software, fiindcă ajută la lucrul pe calculator
+    feedback: Tastatura este o componentă fizică, deci hardware.
+  answer:
+    correct:
+    - a
+  on_correct: Hardware = componente fizice; software = programe.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Hardware sau software?
+  items:
+  - id: i1
+    text: tastatura
+  - id: i2
+    text: browserul
+  - id: i3
+    text: procesorul
+  - id: i4
+    text: sistemul de operare
+  - id: i5
+    text: monitorul
+  - id: i6
+    text: editorul de text
+  categories:
+  - id: c1
+    text: hardware
+  - id: c2
+    text: software
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+      i5: c1
+      i6: c2
+  on_correct: Software-ul rulează pe hardware.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.3
+  prompt: '**Hardware**: componentele fizice (procesor, memorie, stocare). **Software**: programele care le folosesc (sistemul de operare, aplicațiile). Hardware-ul fără software nu face nimic util; software-ul are nevoie de hardware ca să ruleze.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.6.3
+  difficulty: 2
+  prompt: Calculatorul rulează greu mai multe aplicații deschise simultan. Ce schimbare hardware ajută cel mai direct?
+  options:
+  - id: a
+    text: o tastatură nouă
+    feedback: Tastatura nu influențează capacitatea de a rula mai multe programe simultan.
+    misconception: mai-mult-hw
+  - id: b
+    text: un monitor mai mare
+    feedback: Monitorul nu crește memoria de lucru.
+    misconception: mai-mult-hw
+  - id: c
+    text: mai multă memorie RAM
+  answer:
+    correct:
+    - c
+  on_correct: RAM-ul este memoria de lucru în care stau programele pornite.
+  review_card: true
+serves:
+- IX.CS.3.3
+- IX.CS.6.3

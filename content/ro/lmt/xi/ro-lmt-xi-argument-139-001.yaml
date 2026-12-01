@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-studiul-limbii-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-argument-139-001
+title: 'Fapt și opinie în argumentare (ucraineană)'
+concepts:
+- lmt.uk139-d2-1
+misconceptions:
+- id: fapt-opinie
+  description: Elevul confundă o opinie sau o apreciere cu un fapt verificabil și crede că un enunț rostit cu convingere este adevărat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Care enunț este un **fapt** verificabil?
+  options:
+  - id: a
+    text: Nipru străbate orașul Kiev.
+  - id: b
+    text: Nipru este cel mai frumos râu.
+    feedback: Este o apreciere subiectivă, nu poate fi verificată.
+    misconception: fapt-opinie
+  - id: c
+    text: Toți ar trebui să viziteze Nipru.
+    feedback: Exprimă o recomandare, adică o opinie.
+    misconception: fapt-opinie
+  answer:
+    correct:
+    - a
+  on_correct: Faptul se poate verifica în surse; opinia exprimă o atitudine.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Clasifică enunțurile.
+  items:
+  - id: i1
+    text: За даними перепису, у місті живе 2,9 млн осіб. (Potrivit recensământului, în oraș locuiesc 2,9 mil. persoane.)
+  - id: i2
+    text: На мою думку, це місто найкраще для життя. (În opinia mea, acesta e cel mai bun oraș de locuit.)
+  - id: i3
+    text: Бібліотека відкрита з 9:00 до 18:00. (Biblioteca e deschisă între 9:00 și 18:00.)
+  - id: i4
+    text: Читати вдома набагато цікавіше. (Citit acasă este mult mai interesant.)
+  categories:
+  - id: c1
+    text: fapt
+  - id: c2
+    text: opinie
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Faptele pot fi verificate; opiniile sunt marcate de formule precum „на мою думку” sau de evaluări.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'Analiza critică a unui discurs începe cu distincția dintre **fapt** (verificabil) și **opinie** (evaluare subiectivă). Un argument solid se sprijină pe fapte și date, nu doar pe formulări emoționale. Marcatori utili în ucraineană: „за даними…” (conform datelor…) pentru fapte, „на мою думку…” (în opinia mea…) pentru opinii. Observă și efectul asupra receptorului: tonul sigur nu face dintr-o opinie un fapt.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: Care argument susține mai convingător teza „Biblioteca trebuie să rămână deschisă seara”?
+  options:
+  - id: a
+    text: Toată lumea știe că seara este cel mai plăcut moment pentru citit.
+    feedback: Se bazează pe o impresie generală, nu pe o dovadă.
+    misconception: fapt-opinie
+  - id: b
+    text: Sunt sigur că bibliotecarii vor fi de acord.
+    feedback: Exprimă încrederea vorbitorului, nu un fapt.
+    misconception: fapt-opinie
+  - id: c
+    text: Programul de seară a avut 120 de cititori pe săptămână, conform registrului bibliotecii.
+  answer:
+    correct:
+    - c
+  on_correct: Argumentul bazat pe date verificabile are greutate mai mare.
+  review_card: true
+serves:
+- XI.CS.2.1

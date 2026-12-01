@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-educatie-timpurie-035-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-feedback-constructiv-035-001
+title: Feedbackul constructiv
+concepts:
+- ped.v2a035xii-d2-4
+misconceptions:
+- id: feedback
+  description: Elevul crede că feedbackul înseamnă doar critică sau doar laudă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: Care formulare reprezintă feedback constructiv pentru o activitate observată?
+  options:
+  - id: a
+    text: A fost o activitate slabă și dezorganizată, nu a ieșit nimic
+    feedback: Aprecierea generală nu spune ce să păstreze sau ce să schimbe.
+    misconception: feedback
+  - id: b
+    text: Ai dat instrucțiuni clare; data viitoare poți lăsa copiilor mai mult timp de răspuns
+  - id: c
+    text: A fost minunat, nu trebuie schimbat nimic la această activitate
+    feedback: Lauda fără detalii nu ajută la îmbunătățire.
+    misconception: feedback
+  answer:
+    correct:
+    - b
+  on_correct: Feedbackul constructiv este specific, respectuos și oferă o direcție de îmbunătățire.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.2.2
+  difficulty: 2
+  prompt: Așază fiecare formulare în categoria potrivită.
+  items:
+  - id: i1
+    text: Ai folosit materiale atractive; încearcă să ceri copiilor să explice ce au făcut
+  - id: i2
+    text: Nu e bine ce ai făcut
+  - id: i3
+    text: Ai respectat timpul și ai reluat ideile principale
+  - id: i4
+    text: Alți colegi se descurcă mai bine
+  categories:
+  - id: c1
+    text: Feedback constructiv
+  - id: c2
+    text: Feedback neconstructiv
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Specific, respectuos și orientat spre îmbunătățire.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.2
+  prompt: '**Feedbackul constructiv** descrie concret ce a mers bine și ce se poate îmbunătăți, este oferit respectuos, la timp și vizează activitatea, nu persoana. Poate avea forma: ce a mers bine, ce poate fi îmbunătățit, cum.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.2
+  difficulty: 2
+  prompt: Înainte de a oferi feedback unui coleg, ce este cel mai potrivit?
+  options:
+  - id: a
+    text: Să compar colegul cu alții
+    feedback: Compararea cu alții vizează persoana, nu activitatea.
+    misconception: feedback
+  - id: b
+    text: Să aștept câteva luni
+    feedback: Feedbackul își pierde utilitatea dacă este oferit mult prea târziu.
+    misconception: feedback
+  - id: c
+    text: Să mă bazez pe ce am observat concret
+  answer:
+    correct:
+    - c
+  on_correct: Feedbackul se sprijină pe observații concrete.
+  review_card: true
+serves:
+- XII.CS.2.2

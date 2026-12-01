@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-arhitectura-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-x-modulul-vectorului-001
+title: Modulul unui vector în plan
+concepts:
+- mat.arh-x-d1-1
+misconceptions:
+- id: modul-suma
+  description: Elevul adună coordonatele în loc să folosească teorema lui Pitagora pentru modul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'Modulul vectorului cu coordonatele $(a, b)$ în plan este:'
+  options:
+  - id: a
+    text: $\sqrt{a^2+b^2}$
+  - id: b
+    text: $a+b$
+    feedback: Modulul se calculează cu teorema lui Pitagora, nu prin adunarea coordonatelor.
+    misconception: modul-suma
+  - id: c
+    text: $a\cdot b$
+    feedback: Produsul coordonatelor nu este modulul.
+  answer:
+    correct:
+    - a
+  on_correct: Modulul este lungimea segmentului orientat.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Vectorul are coordonatele $(3, 4)$. Care este modulul lui?
+  answer:
+    value: 5
+  verify:
+    sympy: sqrt(3**2+4**2)
+  hints:
+  - Aplică $\sqrt{a^2+b^2}$.
+  on_correct: $\sqrt{3^2+4^2}=\sqrt{25}=5$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: 'Vectorii se adună pe componente: $(a,b)+(c,d)=(a+c,\,b+d)$. Modulul $|(a,b)|=\sqrt{a^2+b^2}$ măsoară lungimea vectorului, de exemplu a unei grinzi reprezentate în plan.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Vectorul are coordonatele $(5, 12)$. Care este modulul lui?
+  answer:
+    value: 13
+  verify:
+    sympy: sqrt(5**2+12**2)
+  hints:
+  - $5^2+12^2=169$.
+  on_correct: $\sqrt{25+144}=\sqrt{169}=13$.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2

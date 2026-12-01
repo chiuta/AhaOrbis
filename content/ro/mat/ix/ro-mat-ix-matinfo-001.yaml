@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-matinfo-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-ix-matinfo-001
+title: 'Funcția de gradul al II-lea: vârful parabolei'
+concepts:
+- mat.ix-d3-7
+misconceptions:
+- id: vf-semn
+  description: Elevul calculează abscisa vârfului ca $b/(2a)$, uitând semnul minus.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: Care este abscisa vârfului parabolei $y=x^2-4x+3$?
+  options:
+  - id: a
+    text: $-2$
+    feedback: Formula este $x_v=-\dfrac{b}{2a}$, cu semnul minus.
+    misconception: vf-semn
+  - id: b
+    text: $4$
+    feedback: Aceasta este $-b$, fără împărțirea la $2a$.
+  - id: c
+    text: $2$
+  answer:
+    correct:
+    - c
+  on_correct: $x_v=-\dfrac{-4}{2\cdot1}=2$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Care este ordonata vârfului parabolei $f(x)=x^2-6x+5$?
+  answer:
+    value: -4
+  verify:
+    sympy: 3**2-6*3+5
+  hints:
+  - 'Mai întâi află abscisa vârfului: $x_v=-b/(2a)$.'
+  - Apoi calculează $f(x_v)$.
+  on_correct: $x_v=3$, iar $f(3)=9-18+5=-4$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.3
+  prompt: Pentru $f(x)=ax^2+bx+c$ cu $a\ne0$, vârful parabolei are abscisa $x_v=-\dfrac{b}{2a}$. Dacă $a>0$, vârful este punct de minim, iar dacă $a<0$, de maxim.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Care este valoarea minimă a funcției $f(x)=x^2-8x+7$?
+  answer:
+    value: -9
+  verify:
+    sympy: 4**2-8*4+7
+  hints:
+  - Valoarea minimă se atinge în vârf, pentru că $a>0$.
+  on_correct: $x_v=4$, iar $f(4)=16-32+7=-9$.
+  review_card: true
+serves:
+- IX.CS.2.3
+- IX.CS.3.3

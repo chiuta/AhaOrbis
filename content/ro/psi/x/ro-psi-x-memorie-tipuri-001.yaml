@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-psi-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-psi-x-memorie-tipuri-001
+title: Tipurile memoriei
+concepts:
+- psi.u5psix-d2-4
+misconceptions:
+- id: memorie-unica
+  description: Elevul crede că memoria este un singur «depozit» și nu face diferența dintre tipuri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Citești un număr de telefon și îl ții minte doar cât să-l formezi. Ce tip de memorie folosești?
+  options:
+  - id: a
+    text: Memoria de lungă durată
+    feedback: Informația rămâne acolo mult timp; aici ea se uită repede după apel.
+    misconception: memorie-unica
+  - id: b
+    text: Memoria pe termen scurt (de lucru)
+  - id: c
+    text: Memoria senzorială
+    feedback: Ea păstrează impresiile doar fracțiuni de secundă, înainte de a fi prelucrate.
+    misconception: memorie-unica
+  answer:
+    correct:
+    - b
+  on_correct: Memoria pe termen scurt reține puține elemente pentru scurt timp și le folosește imediat.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Potrivește tipul de memorie cu descrierea lui.
+  left:
+  - id: l1
+    text: Memoria senzorială
+  - id: l2
+    text: Memoria pe termen scurt
+  - id: l3
+    text: Memoria de lungă durată
+  right:
+  - id: r1
+    text: păstrează impresiile pentru fracțiuni de secundă
+  - id: r2
+    text: reține puține elemente pentru un timp scurt
+  - id: r3
+    text: păstrează informația pe perioade lungi
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Tipurile de memorie diferă prin durată și capacitate.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Memoria are mai multe tipuri: **senzorială** (fracțiuni de secundă), **pe termen scurt / de lucru** (puține elemente, scurt timp) și **de lungă durată**. Informația trece prin ele doar dacă este observată, repetată sau legată de ceea ce știm deja.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.2
+  difficulty: 2
+  prompt: Ai un test peste o săptămână. Ce strategie ajută cel mai mult fixarea în memoria de lungă durată?
+  options:
+  - id: a
+    text: Te testezi singur din memorie, în mai multe zile
+  - id: b
+    text: Recitești o singură dată, în noaptea dinainte
+    feedback: Concentrarea într-o singură seară fixează mai slab decât reluările repartizate în timp.
+  - id: c
+    text: Subliniezi tot textul și nu mai revii
+    feedback: Subliniatul fără reluare activă nu verifică ce ai reținut.
+  answer:
+    correct:
+    - a
+  on_correct: Reluarea activă, repartizată în timp, este o strategie de învățare eficientă.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.3.2

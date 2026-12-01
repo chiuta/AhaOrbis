@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-san-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-san-vii-organizare-timp-001
+title: Organizează-ți timpul de învățat
+misconceptions:
+- id: timp-gresit
+  description: Elevul nu alternează efortul cu odihna și amână sarcinile.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.2.1
+  difficulty: 1
+  prompt: Ai de învățat la 3 materii în seara aceasta. Care plan este mai bun?
+  options:
+  - id: a
+    text: trei ore la rând fără pauză
+    feedback: Pauzele ajută atenția; fără ele oboseala crește.
+    misconception: timp-gresit
+  - id: b
+    text: 30–40 de minute pe materie, cu pauze scurte între ele
+  - id: c
+    text: încep târziu și învăț tot dintr-o suflare
+    feedback: Amânarea duce la supraîncărcare și oboseală.
+    misconception: timp-gresit
+  answer:
+    correct:
+    - b
+  on_correct: Efortul se împarte și se alternează cu pauze.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - VII.CS.2.1
+  difficulty: 2
+  prompt: Pune pașii în ordinea potrivită pentru a-ți organiza timpul.
+  items:
+  - id: e1
+    text: Listez ce am de făcut
+  - id: e2
+    text: Estimez cât durează fiecare sarcină
+  - id: e3
+    text: Încep cu sarcina cea mai grea, când sunt odihnit
+  - id: e4
+    text: Fac pauze scurte între sarcini
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Un plan bun are listă, estimări, ordine și pauze.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.2.1
+  prompt: 'Pentru a-ți **doza efortul intelectual**: împarte sarcinile în părți mici, fă **pauze**, dormi suficient și lasă timp pentru mișcare. Observă când ești cel mai odihnit și alege atunci sarcinile grele.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.2.1
+  difficulty: 2
+  prompt: Care semn arată că ai nevoie de pauză?
+  options:
+  - id: a
+    text: nu mă mai pot concentra și citesc același rând de mai multe ori
+  - id: b
+    text: tocmai am început să învăț și mă simt odihnit
+    feedback: La început atenția este de obicei bună; pauza se face când apare oboseala.
+    misconception: timp-gresit
+  - id: c
+    text: am terminat tot ce aveam de făcut pentru azi
+    feedback: Dacă ai terminat, nu mai ai nevoie de pauză din cauza efortului.
+    misconception: timp-gresit
+  answer:
+    correct:
+    - a
+  on_correct: Pierderea concentrării este semn de oboseală.
+  review_card: true
+concepts:
+- san.vii-d2-2
+serves:
+- VII.CS.2.1

@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-vii-lucru-mecanic-simplu-001
+title: Lucrul mecanic al unei forțe constante
+lang: ro
+programme: ro-fiz-gimnaziu-vii
+grade: VII
+concepts:
+- fiz.d3-1
+serves:
+- VII.CS.4.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: lucru-forta-deplasare
+  description: Elevul consideră că lucrul mecanic depinde doar de forță.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - VII.CS.4.1
+  difficulty: 1
+  prompt: O forță de **40 N** deplasează un corp pe **5 m**, în direcția forței. Care este lucrul mecanic, în J?
+  answer:
+    value: 200
+  verify:
+    sympy: 40*5
+  hints:
+  - Înmulțește forța cu deplasarea.
+  on_correct: L = 40 · 5 = 200 J.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.4.1
+  difficulty: 1
+  prompt: 'Dacă dublezi deplasarea la aceeași forță, lucrul mecanic:'
+  options:
+  - id: a
+    text: rămâne același
+    feedback: L este proporțional cu deplasarea.
+    misconception: lucru-forta-deplasare
+  - id: b
+    text: se dublează
+  - id: c
+    text: se înjumătățește
+    feedback: Cu cât deplasarea este mai mare, cu atât lucrul mecanic (L = F·d) este mai mare.
+  answer:
+    correct:
+    - b
+  on_correct: L = F·d.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.4.1
+  prompt: '**Lucrul mecanic** al unei forțe constante, paralele cu deplasarea: $L = F\cdot d$. Unitatea este **joule** (J).'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.4.1
+  difficulty: 2
+  prompt: Un lucru mecanic de **300 J** este efectuat pe o deplasare de **6 m**. Care este forța, în N?
+  answer:
+    value: 50
+  verify:
+    sympy: 300/6
+  hints:
+  - Din $L = F d$ afli F.
+  on_correct: F = 300/6 = 50 N.
+  review_card: true

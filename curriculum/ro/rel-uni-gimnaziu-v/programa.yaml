@@ -1,0 +1,205 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie unitarian, clasa a V-a, OMEN 3393/2017). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-uni-gimnaziu-v
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul unitarian, clasa a V-a
+  grades:
+  - V
+  hours_per_week:
+    V: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul unitarian, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/2017; copie publicată pe rocnee.eu, fișierul 3393_RELIGII MINORITĂȚI.pdf)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/gimnazial/21102024/3393_RELIGII%20MINORIT%C4%82%C8%9AI.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017, anexa nr. 2
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the ministry-published PDF compilation of the Religie programmes for the minority cults (3393_RELIGII MINORITĂȚI.pdf, hosted on rocnee.eu, the site of the național curriculum and assessment centre). The cult's section opens with 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a V-a: the three general competences, all specific competences of this class (verbatim, spelling normalised to comma-below diacritics) and the topic titles of the content table in its four domains (the bullet lines; the bracketed sub-points and the confessional details were not transcribed, the titles were restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities and the methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor în viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Analizarea elementelor conotative ale limbajului religios
+- id: V.CS.1.2
+  cg: CG.1
+  text: Utilizarea termenilor specifici religiei și istoriei religiei în diferite situații de comunicare orală și scrisă
+- id: V.CS.1.3
+  cg: CG.1
+  text: Analizarea comparativă a unor concepte, principii moral-religioase și forme de exprimare a acestora
+- id: V.CS.2.1
+  cg: CG.2
+  text: Definirea sensului și importanței crezului unitarian pentru viața creștinului
+- id: V.CS.2.2
+  cg: CG.2
+  text: Susținerea importanței de a aparține la o comunitate religioasă în plan personal și social
+- id: V.CS.3.1
+  cg: CG.3
+  text: Prezentarea semnificației caracterului personal al credinței
+- id: V.CS.3.2
+  cg: CG.3
+  text: Recunoașterea diversității și a importanței cooperării cu ceilalți pentru rezolvarea unor probleme teoretice și practice
+domenii:
+- id: D1
+  area: om-societate
+  title: Modalitățile de cunoaștere a lui Dumnezeu
+  items:
+  - Formele credinței laice
+  - Formele primitive ale credinței
+  - Relația dintre mitologie și realitatea istorică
+  - Formele superstițiilor
+  - Divinitățile antice
+  - Credința în Dumnezeu
+- id: D2
+  area: om-societate
+  title: Importanța Bibliei în cunoașterea lui Dumnezeu
+  items:
+  - Concepțiile biblice ale Genezei
+  - Concepțiile științifice ale Genezei
+  - Concepția unitarienilor despre Geneză
+- id: D3
+  area: om-societate
+  title: Atitudinea omului creat față de Dumnezeu și de semeni
+  items:
+  - Formele monoteismului
+  - Formele politeismului
+- id: D4
+  area: om-societate
+  title: Viața comunității unitariene
+  items:
+  - Crez
+  - Ceremonii
+  - Confirmare
+concepte:
+- id: rel.v-d1-1
+  domain: D1
+  title: Formele credinței laice
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.1
+- id: rel.v-d1-2
+  domain: D1
+  title: Formele primitive ale credinței
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.v-d1-1
+- id: rel.v-d1-3
+  domain: D1
+  title: Relația dintre mitologie și realitatea istorică
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.v-d1-2
+- id: rel.v-d1-4
+  domain: D1
+  title: Formele superstițiilor
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.v-d1-3
+- id: rel.v-d1-5
+  domain: D1
+  title: Divinitățile antice
+  serves:
+  - V.CS.1.3
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.v-d1-4
+- id: rel.v-d1-6
+  domain: D1
+  title: Credința în Dumnezeu
+  serves:
+  - V.CS.1.3
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.v-d1-5
+- id: rel.v-d2-1
+  domain: D2
+  title: Concepțiile biblice ale Genezei
+  serves:
+  - V.CS.2.1
+  covers:
+  - D2.1
+- id: rel.v-d2-2
+  domain: D2
+  title: Concepțiile științifice ale Genezei
+  serves:
+  - V.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.v-d2-1
+- id: rel.v-d2-3
+  domain: D2
+  title: Concepția unitarienilor despre Geneză
+  serves:
+  - V.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.v-d2-2
+- id: rel.v-d3-1
+  domain: D3
+  title: Formele monoteismului
+  serves:
+  - V.CS.2.2
+  covers:
+  - D3.1
+- id: rel.v-d3-2
+  domain: D3
+  title: Formele politeismului
+  serves:
+  - V.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.v-d3-1
+- id: rel.v-d4-1
+  domain: D4
+  title: Crez
+  serves:
+  - V.CS.3.1
+  covers:
+  - D4.1
+- id: rel.v-d4-2
+  domain: D4
+  title: Ceremonii
+  serves:
+  - V.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.v-d4-1
+- id: rel.v-d4-3
+  domain: D4
+  title: Confirmare
+  serves:
+  - V.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.v-d4-2

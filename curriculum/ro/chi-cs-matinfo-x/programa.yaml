@@ -1,0 +1,722 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-chi-cs-matinfo-x
+  country: RO
+  lang: ro
+  discipline: chi
+  variant: tc+cs
+  title: Chimie, clasele IX–XII, profilul real, specializarea matematică-informatică (TC+CS) – clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Chimie, clasele a IX-a – a XII-a, filiera teoretică, profilul real, specializarea matematică-informatică – anexa nr. 31
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 31
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All 6 CG, all 29 CS of class X, the weekly hours (from the table in the presentation note: 2 h in total for the class) and the content table of class X were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 31). The CG headlines are as listed above the CS; CS texts stop before the learning-activity examples. Content items are the rows of the 'Conținuturi' column, wrapped lines re-joined and sub-bullets appended to their item. Domain boundaries were checked on the rendered page images (cell borders visible) and the item list is complete. The final 'NOTĂ' of the table is not modelled. Concept-to-CS links are the project's own layer (each concept serves the CS its content item really supports; every CS is served). Source is the edupedu.ro copy of the Monitorul Oficial."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor substanțe, fenomene chimice, procese, procedee întâlnite în viața de zi cu zi
+- id: CG.2
+  text: Explicarea comportării unor substanțe chimice sau sisteme chimice în funcție de structura lor
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în formularea explicațiilor, în rezolvarea de probleme, în conducerea investigațiilor și în raportarea de rezultate
+- id: CG.4
+  text: Exprimarea informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată, în limbajul specific chimiei
+- id: CG.5
+  text: Rezolvarea de probleme în scopul stabilirii unor corelații relevante, demonstrând raționamente deductive și inductive
+- id: CG.6
+  text: Propunerea unor măsuri de prevenire a consecințelor proceselor și acțiunii produselor chimice asupra propriei persoane și asupra mediului, pentru dezvoltare durabilă și sustenabilă
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Recunoașterea unor fenomene chimice din viața cotidiană, în care sunt care implicate substanțe organice
+- id: X.CS.1.2
+  cg: CG.1
+  text: Recunoașterea principalelor particularități de structură ale unui compus organic
+- id: X.CS.1.3
+  cg: CG.1
+  text: Identificarea în viața cotidiană a unor substanțe organice solubile/ insolubile în apă/ solvenți organici
+- id: X.CS.1.4
+  cg: CG.1
+  text: Identificarea tipului unei reacții chimice din chimia organică după unul sau mai multe criterii de clasificare
+- id: X.CS.1.5
+  cg: CG.1
+  text: Identificarea grupelor funcționale din structura unor compuși organici de uz cotidian
+- id: X.CS.2.1
+  cg: CG.2
+  text: Explicarea apartenenței unui compus organic unei anumite clase de compuși, după diferite criterii
+- id: X.CS.2.2
+  cg: CG.2
+  text: Compararea valorilor unor proprietăți fizice ale termenilor din aceeași serie omoloagă/ din clase diferite de compuși organici
+- id: X.CS.2.3
+  cg: CG.2
+  text: Explicarea influenței structurii unui compus organic asupra solubilității în diferiți solvenți
+- id: X.CS.2.4
+  cg: CG.2
+  text: Descrierea caracteristicilor reacțiilor specifice compușilor organici studiați
+- id: X.CS.3.1
+  cg: CG.3
+  text: Utilizarea algoritmilor de stabilire a formulelor procentuale, brute, moleculare și de structură a compușilor organici
+- id: X.CS.3.2
+  cg: CG.3
+  text: Utilizarea algoritmilor de stabilire a denumirii compușilor organici
+- id: X.CS.3.3
+  cg: CG.3
+  text: Utilizarea conceptelor referitoare la solubilitatea compușilor organici în prezentarea rezultatelor activităților experimentale/ referatelor/ proiectelor
+- id: X.CS.3.4
+  cg: CG.3
+  text: Utilizarea conceptelor specifice în descrierea reacțiilor la care poate participa un compus organic
+- id: X.CS.3.5
+  cg: CG.3
+  text: Utilizarea conceptelor specifice pentru caracterizarea unor compuși organici cu importanță biologică
+- id: X.CS.4.1
+  cg: CG.4
+  text: Descrierea anumitor caracteristici de structură ale unui compus organic în limbaj specific chimiei
+- id: X.CS.4.2
+  cg: CG.4
+  text: Exprimarea în limbaj specific chimiei a comportării compușilor organici studiați, în diferite contexte
+- id: X.CS.4.3
+  cg: CG.4
+  text: Descrierea solubilității unui compus organic într-un anumit solvent în limbaj specific chimiei
+- id: X.CS.4.4
+  cg: CG.4
+  text: Exprimarea în limbaj specific a corelației dintre tipul de reacție chimică la care poate participa un compus organic și structura acestuia
+- id: X.CS.4.5
+  cg: CG.4
+  text: Prezentarea unor proiecte/ referate despre compușii organici cu importanță biologică utilizând limbaj specific chimiei
+- id: X.CS.5.1
+  cg: CG.5
+  text: Aplicarea algoritmilor de stabilire a formulei moleculare/ structurii unui compus organic pentru rezolvarea unor probleme
+- id: X.CS.5.2
+  cg: CG.5
+  text: Aplicarea algoritmilor de stabilire a izomerilor unui compus organic
+- id: X.CS.5.3
+  cg: CG.5
+  text: Justificarea alegerii unui solvent pentru dizolvarea unui anumit compus organic în cadrul unui experiment/ în viața cotidiană
+- id: X.CS.5.4
+  cg: CG.5
+  text: Rezolvarea unor probleme de calcul stoechiometric pe baza ecuației fiecărui tip de reacție studiată
+- id: X.CS.5.5
+  cg: CG.5
+  text: Rezolvarea unor situații-problemă referitoare la procesele de fermentație în viața cotidiană
+- id: X.CS.6.1
+  cg: CG.6
+  text: Crearea unor portofolii/ referate/ proiecte/ studii de caz în care sunt evidențiate efectele unor compuși organici rezultați din industria farmaceutică/ alimentară/ chimică/ textilă asupra organismului uman și a mediului înconjurător
+- id: X.CS.6.2
+  cg: CG.6
+  text: Propunerea unor alternative legate de utilizarea combustibililor fosili pentru asigurarea dezvoltării durabile
+- id: X.CS.6.3
+  cg: CG.6
+  text: Propunerea unor soluții pentru reducerea poluării cauzate de utilizarea solvenților organici
+- id: X.CS.6.4
+  cg: CG.6
+  text: Evaluarea consecințelor reacțiilor de ardere/ polimerizare/ substituție asupra organismelor vii și asupra mediului
+- id: X.CS.6.5
+  cg: CG.6
+  text: Promovarea unui stil de viață sănătos având în vedere consumul de glucide/ grăsimi/ proteine/ vitamine/ medicamente
+domenii:
+- id: D1
+  area: Științe
+  title: Introducere în studiul chimiei organice
+  items:
+  - Elemente organogene; valența elementelor organogene în compușii organici
+  - 'Legătura covalentă simplă: C-H, C-C, C-N, C-O, C-Cl, O-H'
+  - 'Legătura covalentă multiplă: C=C, C=O, C≡C, C≡N'
+  - 'Catene; clasificare: catene aciclice și ciclice, catene liniare și ramificate, catene saturate și nesaturate'
+  - Tipul atomilor de carbon în funcție de numărul de legături covalente pe care le realizează cu alți atomi de carbon
+  - Heterocatene
+  - 'Hibridizare: tipuri de hibridizare a atomilor de carbon, de azot și de oxigen'
+  - Geometria moleculelor (inclusiv lungimi de legături și valori ale unghiurilor) pentru metan, etan, etenă și etină
+  - Polaritatea legăturilor covalente din compușii organici
+  - Formula procentuală masică, formula brută, formula moleculară și formula de structură (plană restrânsă) a unui compus organic
+  - Nesaturarea echivalentă
+  - Determinare prin calcul din formula moleculară a unei substanțe
+  - Relația dintre valoarea nesaturării echivalente și formula de structură a unei substanțe
+  - Determinarea nesaturării echivalente din formula de structură
+  - Izomerie de constituție
+  - 'Stereoizomerie: izomerie geometrică (cis-trans)'
+  - 'Clasificarea compușilor organici: hidrocarburi - saturate, nesaturate, arene, compuși organici cu funcțiuni (simple și mixte) - compuși halogenați, compuși hidroxilici, compuși carbonilici, compuși carboxilici, aminoacizi, zaharide'
+- id: D2
+  area: Științe
+  title: Hidrocarburi
+  items:
+  - 'Surse naturale de hidrocarburi: petrolul și gazele naturale'
+  - Obținerea acetilenei din carbid
+  - 'Alcani: denumirea IUPAC a alcanilor C1-C10, serie omoloagă, formulă generală, radicali monovalenți pentru C1-C4, radicali divalenți pentru C1-C2, izomerie de catenă, proprietăți fizice: stare de agregare, variația temperaturilor de fierbere în seria omoloagă, miros (pentru alcanii gazoși)'
+  - 'Alchene și alchine: denumirea IUPAC a alchenelor și alchinelor, radicali monovalenți (vinil și alil), serie omoloagă, formulă generală, izomerie de catenă și de poziție, proprietăți fizice: stare de agregare, izomeria geometrică a alchenelor (cis-trans)'
+  - 'Arene mononucleare: benzenul, toluenul, stirenul: denumire, formulă de structură, radicali monovalenți: fenil, benzil, radicali divalenți: benziliden, radicali trivalenți: benzilidin; formulă de structură, stare de agregare, utilizări'
+- id: D3
+  area: Științe
+  title: Compuși organici cu funcțiuni
+  items:
+  - 'Structura grupelor funcționale: grupa halogeno, grupa hidroxil, grupa amino, grupa carbonil, grupa carboxil, grupa eterică (zaharoza), grupa esterică (trigliceride), grupa amidică (legătură peptidică)'
+  - 'Compuși organici cu funcțiuni simple: compuși monohalogenați cu 1 și 2 atomi de carbon în moleculă, denumire; compuși monohidroxilici saturați (C1-C3), glicerina și fenolul, denumire, acțiunea biologică a metanolului și etanolului'
+  - 'Compuși carbonilici saturați: formaldehida, aldehida acetică, acetona formule de structură, denumire, utilizări'
+  - 'Compuși carboxilici: acidul acetic formulă de structură, denumire, utilizări'
+  - 'Compuși organici cu funcțiuni mixte: acidul salicilic: formulă de structură, denumire, utilizări'
+  - 'Aminoacizi: formulă generală pentru aminoacizii monoaminomonocarboxilici, cazuri particulare - glicină, alanină, leucină, tirozină: formule de structură, acțiune biologică'
+  - 'Glucoza: formulă de structură aciclică'
+- id: D4
+  area: Științe
+  title: Solubilitatea compușilor organici pe baza asemănării structurale solvent-solvat
+  items:
+  - Solvenți organici; substanțe organice solubile în apă
+  - Solubilitatea în apă și în solvenți organici a hidrocarburilor C1-C4, a benzenului, metanolului, etanolului, glicerinei, acidului acetic, formaldehidei, aldehidei acetice, acetonei, glucozei și a aminoacizilor
+- id: D5
+  area: Științe
+  title: Reacții ale hidrocarburilor
+  items:
+  - 'Reacția de substituție - reacție caracteristică hidrocarburilor saturate: clorurarea metanului cu obținere de clorometan, diclorometan, cloroform și tetraclorură de carbon, halogenarea propanului (cu clor și brom) cu obținere de compuși monohalogenați, halogenarea benzenului, a toluenului (la nucleu și la catena laterală), alchilarea cu compuși halogenați a benzenului, nitrarea benzenului, nitrarea toluenului'
+  - Orientarea la nucleul aromatic; substituenți de ordinul I și de ordinul II - nitrarea fenolului și a acidului benzoic
+  - 'Reacția de transpoziție: reacția de izomerizare a n-butanului'
+  - 'Reacția de adiție – reacție caracteristică hidrocarburilor nesaturate: adiția hidrogenului la alchenele C2-C4, adiția hidrogenului la acetilenă (hidrogenare totală), adiția bromului la alchenele C2-C3; adiția acidului clorhidric și a apei la alchenele C2-C4; regula lui Markovnikov; adiția acidului clorhidric la acetilenă cu obținerea clorurii de vinil, adiția acidului cianhidric la acetilenă cu obținerea acrilonitrilului'
+  - Reacția de polimerizare pentru obținerea polietenei, polistirenului, policlorurii de vinil și poliacrilonitrilului
+  - 'Reacția de eliminare: deshidratarea etanolului și dehidrohalogenarea cloroetanului'
+  - Descompunerea termică a alcanilor C2-C4
+  - 'Reacții de oxidare a hidrocarburilor: reacția de ardere a alcanilor C1-C5, a acetilenei; reacții de oxidare ale alchenelor - oxidare blândă și oxidare energică; reacția de oxidare a benzenului, reacția de oxidare a toluenului la catena laterală'
+  - Putere calorică; combustibili
+- id: D6
+  area: Științe
+  title: Compuși organici în viața de zi cu zi
+  items:
+  - 'Surse naturale, proprietăți fizice, utilizări și importanță, pentru: glucoză, fructoză, zaharoză, amidon, celuloză, glicogen'
+  - 'Fermentația alcoolică a glucozei: ecuația reacției, importanță'
+  - 'Fermentația acetică a etanolului: ecuația reacției, importanță'
+  - Fermentația lactică
+  - De la aminoacizi la proteine; surse naturale de proteine; denaturarea proteinelor; importanță
+  - 'Grăsimi: clasificare, surse naturale de grăsimi, importanță'
+  - 'Săpunuri: palmitatul de sodiu, palmitatul de potasiu: formulă de structură; acțiunea de spălare a săpunurilor'
+  - 'Vitamina C și vitamina D: corelație structură – solubilitate, surse naturale, importanță'
+  - 'Medicamente: aspirină, paracetamol, ibuprofen - grupe funcționale din structura acestora, importanță'
+concepte:
+- id: chi.x-d1-1
+  domain: D1
+  title: Elemente organogene; valența elementelor organogene în compușii organici
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  covers:
+  - D1.1
+- id: chi.x-d1-2
+  domain: D1
+  title: 'Legătura covalentă simplă: C-H, C-C, C-N, C-O, C-Cl, O-H'
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  covers:
+  - D1.2
+  prerequisites:
+  - chi.x-d1-1
+- id: chi.x-d1-3
+  domain: D1
+  title: 'Legătura covalentă multiplă: C=C, C=O, C≡C, C≡N'
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  covers:
+  - D1.3
+  prerequisites:
+  - chi.x-d1-2
+- id: chi.x-d1-4
+  domain: D1
+  title: 'Catene; clasificare: catene aciclice și ciclice, catene liniare și ramificate, catene saturate și nesaturate'
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  covers:
+  - D1.4
+  prerequisites:
+  - chi.x-d1-3
+- id: chi.x-d1-5
+  domain: D1
+  title: Tipul atomilor de carbon în funcție de numărul de legături covalente pe care le realizează cu alți atomi de carbon
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  covers:
+  - D1.5
+  prerequisites:
+  - chi.x-d1-4
+- id: chi.x-d1-6
+  domain: D1
+  title: Heterocatene
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - chi.x-d1-5
+- id: chi.x-d1-7
+  domain: D1
+  title: 'Hibridizare: tipuri de hibridizare a atomilor de carbon, de azot și de oxigen'
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  covers:
+  - D1.7
+  prerequisites:
+  - chi.x-d1-6
+- id: chi.x-d1-8
+  domain: D1
+  title: Geometria moleculelor (inclusiv lungimi de legături și valori ale unghiurilor) pentru metan, etan, etenă și etină
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  covers:
+  - D1.8
+  prerequisites:
+  - chi.x-d1-7
+- id: chi.x-d1-9
+  domain: D1
+  title: Polaritatea legăturilor covalente din compușii organici
+  serves:
+  - X.CS.1.2
+  - X.CS.2.3
+  covers:
+  - D1.9
+  prerequisites:
+  - chi.x-d1-8
+- id: chi.x-d1-10
+  domain: D1
+  title: Formula procentuală masică, formula brută, formula moleculară și formula de structură (plană restrânsă) a unui compus organic
+  serves:
+  - X.CS.3.1
+  - X.CS.5.1
+  covers:
+  - D1.10
+  prerequisites:
+  - chi.x-d1-9
+- id: chi.x-d1-11
+  domain: D1
+  title: Nesaturarea echivalentă
+  serves:
+  - X.CS.3.1
+  - X.CS.5.1
+  covers:
+  - D1.11
+  prerequisites:
+  - chi.x-d1-10
+- id: chi.x-d1-12
+  domain: D1
+  title: Determinare prin calcul din formula moleculară a unei substanțe
+  serves:
+  - X.CS.3.1
+  - X.CS.5.1
+  covers:
+  - D1.12
+  prerequisites:
+  - chi.x-d1-11
+- id: chi.x-d1-13
+  domain: D1
+  title: Relația dintre valoarea nesaturării echivalente și formula de structură a unei substanțe
+  serves:
+  - X.CS.4.1
+  - X.CS.5.1
+  - X.CS.5.2
+  covers:
+  - D1.13
+  prerequisites:
+  - chi.x-d1-12
+- id: chi.x-d1-14
+  domain: D1
+  title: Determinarea nesaturării echivalente din formula de structură
+  serves:
+  - X.CS.5.1
+  - X.CS.5.2
+  covers:
+  - D1.14
+  prerequisites:
+  - chi.x-d1-13
+- id: chi.x-d1-15
+  domain: D1
+  title: Izomerie de constituție
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  - X.CS.5.2
+  covers:
+  - D1.15
+  prerequisites:
+  - chi.x-d1-14
+- id: chi.x-d1-16
+  domain: D1
+  title: 'Stereoizomerie: izomerie geometrică (cis-trans)'
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  - X.CS.5.2
+  covers:
+  - D1.16
+  prerequisites:
+  - chi.x-d1-15
+- id: chi.x-d1-17
+  domain: D1
+  title: 'Clasificarea compușilor organici: hidrocarburi - saturate, nesaturate, arene, compuși organici cu funcțiuni (simple și mixte) - compuși halogenați, compuși hidroxilici, compuși carbonilici, compuși carboxilici, aminoacizi, zaharide'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D1.17
+  prerequisites:
+  - chi.x-d1-16
+- id: chi.x-d2-1
+  domain: D2
+  title: 'Surse naturale de hidrocarburi: petrolul și gazele naturale'
+  serves:
+  - X.CS.1.1
+  - X.CS.6.2
+  covers:
+  - D2.1
+- id: chi.x-d2-2
+  domain: D2
+  title: Obținerea acetilenei din carbid
+  serves:
+  - X.CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - chi.x-d2-1
+- id: chi.x-d2-3
+  domain: D2
+  title: 'Alcani: denumirea IUPAC a alcanilor C1-C10, serie omoloagă, formulă generală, radicali monovalenți pentru C1-C4, radicali divalenți pentru C1-C2, izomerie de catenă, proprietăți fizice: stare de agregare, variația temperaturilor de fierbere în seria omoloagă, miros (pentru alcanii gazoși)'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  - X.CS.4.2
+  - X.CS.5.2
+  covers:
+  - D2.3
+  prerequisites:
+  - chi.x-d2-2
+- id: chi.x-d2-4
+  domain: D2
+  title: 'Alchene și alchine: denumirea IUPAC a alchenelor și alchinelor, radicali monovalenți (vinil și alil), serie omoloagă, formulă generală, izomerie de catenă și de poziție, proprietăți fizice: stare de agregare, izomeria geometrică a alchenelor (cis-trans)'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  - X.CS.4.2
+  - X.CS.5.2
+  covers:
+  - D2.4
+  prerequisites:
+  - chi.x-d2-3
+- id: chi.x-d2-5
+  domain: D2
+  title: 'Arene mononucleare: benzenul, toluenul, stirenul: denumire, formulă de structură, radicali monovalenți: fenil, benzil, radicali divalenți: benziliden, radicali trivalenți: benzilidin; formulă de structură, stare de agregare, utilizări'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  - X.CS.4.1
+  covers:
+  - D2.5
+  prerequisites:
+  - chi.x-d2-4
+- id: chi.x-d3-1
+  domain: D3
+  title: 'Structura grupelor funcționale: grupa halogeno, grupa hidroxil, grupa amino, grupa carbonil, grupa carboxil, grupa eterică (zaharoza), grupa esterică (trigliceride), grupa amidică (legătură peptidică)'
+  serves:
+  - X.CS.1.5
+  - X.CS.2.1
+  - X.CS.4.1
+  covers:
+  - D3.1
+- id: chi.x-d3-2
+  domain: D3
+  title: 'Compuși organici cu funcțiuni simple: compuși monohalogenați cu 1 și 2 atomi de carbon în moleculă, denumire; compuși monohidroxilici saturați (C1-C3), glicerina și fenolul, denumire, acțiunea biologică a metanolului și etanolului'
+  serves:
+  - X.CS.1.5
+  - X.CS.2.1
+  - X.CS.3.2
+  - X.CS.4.2
+  - X.CS.6.1
+  covers:
+  - D3.2
+  prerequisites:
+  - chi.x-d3-1
+- id: chi.x-d3-3
+  domain: D3
+  title: 'Compuși carbonilici saturați: formaldehida, aldehida acetică, acetona formule de structură, denumire, utilizări'
+  serves:
+  - X.CS.1.5
+  - X.CS.2.1
+  - X.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - chi.x-d3-2
+- id: chi.x-d3-4
+  domain: D3
+  title: 'Compuși carboxilici: acidul acetic formulă de structură, denumire, utilizări'
+  serves:
+  - X.CS.1.5
+  - X.CS.2.1
+  - X.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - chi.x-d3-3
+- id: chi.x-d3-5
+  domain: D3
+  title: 'Compuși organici cu funcțiuni mixte: acidul salicilic: formulă de structură, denumire, utilizări'
+  serves:
+  - X.CS.1.5
+  - X.CS.3.2
+  covers:
+  - D3.5
+  prerequisites:
+  - chi.x-d3-4
+- id: chi.x-d3-6
+  domain: D3
+  title: 'Aminoacizi: formulă generală pentru aminoacizii monoaminomonocarboxilici, cazuri particulare - glicină, alanină, leucină, tirozină: formule de structură, acțiune biologică'
+  serves:
+  - X.CS.1.5
+  - X.CS.3.5
+  - X.CS.4.5
+  covers:
+  - D3.6
+  prerequisites:
+  - chi.x-d3-5
+- id: chi.x-d3-7
+  domain: D3
+  title: 'Glucoza: formulă de structură aciclică'
+  serves:
+  - X.CS.1.5
+  - X.CS.3.5
+  - X.CS.4.5
+  covers:
+  - D3.7
+  prerequisites:
+  - chi.x-d3-6
+- id: chi.x-d4-1
+  domain: D4
+  title: Solvenți organici; substanțe organice solubile în apă
+  serves:
+  - X.CS.1.3
+  - X.CS.5.3
+  - X.CS.6.3
+  covers:
+  - D4.1
+- id: chi.x-d4-2
+  domain: D4
+  title: Solubilitatea în apă și în solvenți organici a hidrocarburilor C1-C4, a benzenului, metanolului, etanolului, glicerinei, acidului acetic, formaldehidei, aldehidei acetice, acetonei, glucozei și a aminoacizilor
+  serves:
+  - X.CS.1.3
+  - X.CS.2.3
+  - X.CS.3.3
+  - X.CS.4.3
+  - X.CS.5.3
+  covers:
+  - D4.2
+  prerequisites:
+  - chi.x-d4-1
+- id: chi.x-d5-1
+  domain: D5
+  title: 'Reacția de substituție - reacție caracteristică hidrocarburilor saturate: clorurarea metanului cu obținere de clorometan, diclorometan, cloroform și tetraclorură de carbon, halogenarea propanului (cu clor și brom) cu obținere de compuși monohalogenați, halogenarea benzenului, a toluenului (la nucleu și la catena laterală), alchilarea cu compuși halogenați a benzenului, nitrarea benzenului, nitrarea toluenului'
+  serves:
+  - X.CS.1.4
+  - X.CS.2.4
+  - X.CS.3.4
+  - X.CS.4.2
+  - X.CS.4.4
+  - X.CS.5.4
+  covers:
+  - D5.1
+- id: chi.x-d5-2
+  domain: D5
+  title: Orientarea la nucleul aromatic; substituenți de ordinul I și de ordinul II - nitrarea fenolului și a acidului benzoic
+  serves:
+  - X.CS.2.4
+  - X.CS.3.4
+  - X.CS.4.4
+  covers:
+  - D5.2
+  prerequisites:
+  - chi.x-d5-1
+- id: chi.x-d5-3
+  domain: D5
+  title: 'Reacția de transpoziție: reacția de izomerizare a n-butanului'
+  serves:
+  - X.CS.1.4
+  - X.CS.2.4
+  covers:
+  - D5.3
+  prerequisites:
+  - chi.x-d5-2
+- id: chi.x-d5-4
+  domain: D5
+  title: 'Reacția de adiție – reacție caracteristică hidrocarburilor nesaturate: adiția hidrogenului la alchenele C2-C4, adiția hidrogenului la acetilenă (hidrogenare totală), adiția bromului la alchenele C2-C3; adiția acidului clorhidric și a apei la alchenele C2-C4; regula lui Markovnikov; adiția acidului clorhidric la acetilenă cu obținerea clorurii de vinil, adiția acidului cianhidric la acetilenă cu obținerea acrilonitrilului'
+  serves:
+  - X.CS.1.4
+  - X.CS.2.4
+  - X.CS.3.4
+  - X.CS.4.4
+  - X.CS.5.4
+  covers:
+  - D5.4
+  prerequisites:
+  - chi.x-d5-3
+- id: chi.x-d5-5
+  domain: D5
+  title: Reacția de polimerizare pentru obținerea polietenei, polistirenului, policlorurii de vinil și poliacrilonitrilului
+  serves:
+  - X.CS.1.4
+  - X.CS.5.4
+  - X.CS.6.4
+  covers:
+  - D5.5
+  prerequisites:
+  - chi.x-d5-4
+- id: chi.x-d5-6
+  domain: D5
+  title: 'Reacția de eliminare: deshidratarea etanolului și dehidrohalogenarea cloroetanului'
+  serves:
+  - X.CS.1.4
+  - X.CS.2.4
+  - X.CS.5.4
+  covers:
+  - D5.6
+  prerequisites:
+  - chi.x-d5-5
+- id: chi.x-d5-7
+  domain: D5
+  title: Descompunerea termică a alcanilor C2-C4
+  serves:
+  - X.CS.1.4
+  - X.CS.2.4
+  covers:
+  - D5.7
+  prerequisites:
+  - chi.x-d5-6
+- id: chi.x-d5-8
+  domain: D5
+  title: 'Reacții de oxidare a hidrocarburilor: reacția de ardere a alcanilor C1-C5, a acetilenei; reacții de oxidare ale alchenelor - oxidare blândă și oxidare energică; reacția de oxidare a benzenului, reacția de oxidare a toluenului la catena laterală'
+  serves:
+  - X.CS.1.4
+  - X.CS.2.4
+  - X.CS.3.4
+  - X.CS.5.4
+  - X.CS.6.4
+  covers:
+  - D5.8
+  prerequisites:
+  - chi.x-d5-7
+- id: chi.x-d5-9
+  domain: D5
+  title: Putere calorică; combustibili
+  serves:
+  - X.CS.1.1
+  - X.CS.6.2
+  - X.CS.6.4
+  covers:
+  - D5.9
+  prerequisites:
+  - chi.x-d5-8
+- id: chi.x-d6-1
+  domain: D6
+  title: 'Surse naturale, proprietăți fizice, utilizări și importanță, pentru: glucoză, fructoză, zaharoză, amidon, celuloză, glicogen'
+  serves:
+  - X.CS.1.1
+  - X.CS.3.5
+  - X.CS.4.5
+  - X.CS.6.5
+  covers:
+  - D6.1
+- id: chi.x-d6-2
+  domain: D6
+  title: 'Fermentația alcoolică a glucozei: ecuația reacției, importanță'
+  serves:
+  - X.CS.1.1
+  - X.CS.3.5
+  - X.CS.5.5
+  covers:
+  - D6.2
+  prerequisites:
+  - chi.x-d6-1
+- id: chi.x-d6-3
+  domain: D6
+  title: 'Fermentația acetică a etanolului: ecuația reacției, importanță'
+  serves:
+  - X.CS.1.1
+  - X.CS.5.5
+  covers:
+  - D6.3
+  prerequisites:
+  - chi.x-d6-2
+- id: chi.x-d6-4
+  domain: D6
+  title: Fermentația lactică
+  serves:
+  - X.CS.1.1
+  - X.CS.5.5
+  covers:
+  - D6.4
+  prerequisites:
+  - chi.x-d6-3
+- id: chi.x-d6-5
+  domain: D6
+  title: De la aminoacizi la proteine; surse naturale de proteine; denaturarea proteinelor; importanță
+  serves:
+  - X.CS.3.5
+  - X.CS.4.5
+  - X.CS.6.5
+  covers:
+  - D6.5
+  prerequisites:
+  - chi.x-d6-4
+- id: chi.x-d6-6
+  domain: D6
+  title: 'Grăsimi: clasificare, surse naturale de grăsimi, importanță'
+  serves:
+  - X.CS.3.5
+  - X.CS.4.5
+  - X.CS.6.1
+  - X.CS.6.5
+  covers:
+  - D6.6
+  prerequisites:
+  - chi.x-d6-5
+- id: chi.x-d6-7
+  domain: D6
+  title: 'Săpunuri: palmitatul de sodiu, palmitatul de potasiu: formulă de structură; acțiunea de spălare a săpunurilor'
+  serves:
+  - X.CS.3.5
+  - X.CS.6.1
+  covers:
+  - D6.7
+  prerequisites:
+  - chi.x-d6-6
+- id: chi.x-d6-8
+  domain: D6
+  title: 'Vitamina C și vitamina D: corelație structură – solubilitate, surse naturale, importanță'
+  serves:
+  - X.CS.2.3
+  - X.CS.3.5
+  - X.CS.4.5
+  - X.CS.6.5
+  covers:
+  - D6.8
+  prerequisites:
+  - chi.x-d6-7
+- id: chi.x-d6-9
+  domain: D6
+  title: 'Medicamente: aspirină, paracetamol, ibuprofen - grupe funcționale din structura acestora, importanță'
+  serves:
+  - X.CS.1.5
+  - X.CS.4.5
+  - X.CS.6.1
+  - X.CS.6.5
+  covers:
+  - D6.9
+  prerequisites:
+  - chi.x-d6-8

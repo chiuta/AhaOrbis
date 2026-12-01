@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-174-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-x-rmm-174-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- rmm.tc-174-d1-1
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru, cel de zi cu zi, se potrivește în orice mesaj.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Pentru un stagiu de practică, scrii un e-mail către angajator. Cum începi mesajul?
+  options:
+  - id: a
+    text: Bună ziua, vă scriu în legătură cu postul de stagiar.
+    misconception: registru-unic
+  - id: b
+    text: Salut, am văzut că aveți un job, dați-mi detalii!
+    feedback: Tonul este prea familiar pentru un contact profesional.
+  - id: c
+    text: Hei, mai aveți locuri la stagiu sau nu?
+    feedback: Formularea colocvială nu se potrivește unui mesaj către un angajator.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: În contextul profesional, mesajul începe cu un salut politicos și cu scopul clar.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează formulările după situația de comunicare în care se potrivesc.
+  items:
+  - id: i1
+    text: Vă mulțumesc pentru timpul acordat.
+  - id: i2
+    text: Mă bucur să vă cunosc.
+  - id: i3
+    text: Hai, la o cafea după cursuri?
+  - id: i4
+    text: Mișto, ne auzim!
+  categories:
+  - id: c1
+    text: discuție profesională (interviu, e-mail)
+  - id: c2
+    text: discuție personală (între prieteni)
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: În viața profesională folosești limbajul standard și adresarea respectuoasă; în viața personală se acceptă expresii colocviale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Mesajele pe care le înțelegi și le produci în viața personală, socială sau profesională pot fi formulate în **limbaj standard** sau **colocvial**. În contexte profesionale folosești limbajul standard, adresarea la plural de politețe, termeni preciși și un ton neutru; în relațiile personale, expresiile colocviale sunt firești.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care formulare este potrivită într-un e-mail către secretariat, prin care soliciți o adeverință de elev?
+  options:
+  - id: a
+    text: Vă rog să îmi eliberați o adeverință de elev.
+    misconception: registru-unic
+  - id: b
+    text: Dați-mi și mie o adeverință, repede!
+    feedback: Tonul de poruncă nu este politicos într-un mesaj către secretariat.
+  - id: c
+    text: Ai adeverința aia, te rog, că am nevoie?
+    feedback: Adresarea la persoana a doua singular este prea familiară pentru secretariat.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: Cererea politicoasă, în limbaj standard, este potrivită într-un context administrativ.
+  review_card: true
+serves:
+- X.CS.1.1

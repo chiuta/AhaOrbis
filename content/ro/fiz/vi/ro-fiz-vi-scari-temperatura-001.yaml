@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-vi-scari-temperatura-001
+title: Scări de temperatură
+lang: ro
+programme: ro-fiz-gimnaziu-vi
+grade: VI
+concepts:
+- fiz.d3-1
+serves:
+- VI.CS.1.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: puncte-fixe-celsius
+  description: Elevul confundă punctele de referință ale scării Celsius (0 °C înghețul, 100 °C fierberea apei).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: 'La presiune normală, apa pură fierbe la:'
+  options:
+  - id: a
+    text: 100 °C
+  - id: b
+    text: 0 °C
+    feedback: La 0 °C apa îngheață.
+    misconception: puncte-fixe-celsius
+  - id: c
+    text: 50 °C
+    feedback: 50 °C este o temperatură intermediară; apa fierbe la 100 °C.
+  answer:
+    correct:
+    - a
+  on_correct: Punctele fixe ale scării Celsius.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Temperatura crește de la **12 °C** la **30 °C**. Cu câte grade Celsius a crescut?
+  answer:
+    value: 18
+  verify:
+    sympy: 30-12
+  hints:
+  - Fă diferența.
+  on_correct: 30 − 12 = 18 °C.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.1
+  prompt: '**Temperatura** măsoară starea termică a unui corp. Se măsoară cu **termometrul**, în grade Celsius (°C) sau kelvin (K). Apa îngheață la 0 °C și fierbe la 100 °C, la presiune normală.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Ce instrument folosești pentru a afla temperatura aerului?
+  options:
+  - id: a
+    text: barometru
+    feedback: Măsoară presiunea atmosferică.
+  - id: b
+    text: dinamometru
+    feedback: Dinamometrul măsoară forțe, nu temperatura.
+  - id: c
+    text: termometru
+  answer:
+    correct:
+    - c
+  on_correct: Termometrul măsoară temperatura.
+  review_card: true

@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted. NEEDS NATIVE-SPEAKER REVIEW: the target-language text was written by an AI and not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-l2-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-l2-rutina-001
+title: 'La rutina diaria: descrierea unei zile obișnuite (spaniolă)'
+concepts:
+- lmo.l2-d2-2
+- lmo.l2-d3-5
+misconceptions:
+- id: verb-gresit
+  description: Elevul confundă verbul rutinei zilnice cu un alt verb asemănător (se trezește / se culcă / mănâncă).
+- id: moment-gresit
+  description: Elevul confundă momentul zilei (dimineață, amiază, seară) în descrierea rutinei.
+- id: raspuns-incomplet
+  description: Elevul răspunde incomplet, fără ora cerută în întrebare.
+- id: structura-gresita
+  description: Elevul alege o structură greșită a propoziției pentru rutina zilnică.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Cum spui în spaniolă *Mă scol la șapte*?
+  options:
+  - id: a
+    text: Me acuesto a las siete.
+    feedback: '*Me acuesto* înseamnă „mă culc”, nu „mă scol”.'
+    misconception: verb-gresit
+  - id: b
+    text: Como a las siete.
+    feedback: '*Como* înseamnă „mănânc”, nu „mă scol”.'
+    misconception: verb-gresit
+  - id: c
+    text: Me levanto a las siete.
+  answer:
+    correct:
+    - c
+  on_correct: '*Me levanto* înseamnă „mă scol / mă ridic din pat”; *a las siete* = la ora șapte.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care propoziție descrie o rutină de seară?
+  options:
+  - id: a
+    text: Por la mañana desayuno café.
+    feedback: '*Por la mañana* înseamnă „dimineața”, nu „seara”.'
+    misconception: moment-gresit
+  - id: b
+    text: Por la noche ceno con mi familia.
+  - id: c
+    text: Al mediodía voy a clase.
+    feedback: '*Al mediodía* înseamnă „la amiază”, nu „seara”.'
+    misconception: moment-gresit
+  answer:
+    correct:
+    - b
+  on_correct: '*Por la noche* înseamnă „seara / noaptea”: *cenar* = a lua cina.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: 'Verbele reflexive (*levantarse*, *acostarse*) cer pronumele reflexiv *me* la persoana I singular: *me levanto*, *me acuesto*.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  difficulty: 1
+  prompt: Primești întrebarea *¿A qué hora empiezas las clases?* Care răspuns scris este potrivit?
+  options:
+  - id: a
+    text: Las clases.
+    feedback: Răspunsul nu are verb și nu spune ora cerută în întrebare.
+    misconception: raspuns-incomplet
+  - id: b
+    text: Empiezo las clases a las ocho.
+  - id: c
+    text: Ocho clases empiezo.
+    feedback: Ordinea cuvintelor nu este corectă în spaniolă; ora se exprimă cu *a las ocho*.
+    misconception: structura-gresita
+  answer:
+    correct:
+    - b
+  on_correct: '*Empiezo las clases a las ocho* este o propoziție completă și răspunde la întrebarea despre oră.'
+serves:
+- IX.CS.2.1
+- IX.CS.3.3

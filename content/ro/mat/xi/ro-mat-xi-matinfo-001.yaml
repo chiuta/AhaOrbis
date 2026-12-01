@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-matinfo-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-matinfo-001
+title: Derivata și panta tangentei
+concepts:
+- mat.xi-d6-1
+- mat.xi-d6-2
+misconceptions:
+- id: derivata-putere
+  description: Elevul derivează $x^n$ ca $x^{n-1}$, uitând factorul $n$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.6
+  difficulty: 1
+  prompt: Care este derivata funcției $f(x)=x^2+3x$?
+  options:
+  - id: a
+    text: $2x+3$
+  - id: b
+    text: $x+3$
+    feedback: "Ai uitat factorul 2: $(x^2)'=2x$, nu $x$."
+    misconception: derivata-putere
+  - id: c
+    text: $2x$
+    feedback: "Termenul $3x$ nu dispare: derivata este liniară, $(3x)'=3$."
+  answer:
+    correct:
+    - a
+  on_correct: $(x^2+3x)'=2x+3$, prin liniaritatea derivatei.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.6
+  difficulty: 2
+  prompt: Fie $f(x)=x^3-3x$. Cât este $f'(2)$?
+  answer:
+    value: 9
+  verify:
+    sympy: 3*2**2-3
+  hints:
+  - "Derivează termen cu termen: $f'(x)=3x^2-3$."
+  on_correct: $f'(2)=3\cdot4-3=9$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.4.6
+  prompt: "Regulile de derivare permit analiza variației unei funcții: derivata este liniară, $(x^n)'=n\\,x^{n-1}$, iar semnul lui $f'$ arată creșterea ($f'>0$) sau descreșterea ($f'<0$) lui $f$. Punctele în care $f'(x)=0$ sunt candidate la extrem."
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.6
+  difficulty: 3
+  prompt: Pentru ce valoare a lui $x$ se anulează derivata funcției $f(x)=x^2-6x+5$ (punctul de extrem al parabolei)?
+  answer:
+    value: 3
+  verify:
+    sympy: 6/2
+  hints:
+  - $f'(x)=2x-6$.
+  - Rezolvă ecuația $f'(x)=0$.
+  on_correct: $f'(x)=2x-6=0$, deci $x=3$; la stânga lui 3 funcția scade, la dreapta crește.
+  review_card: true
+serves:
+- XI.CS.3.6
+- XI.CS.4.6

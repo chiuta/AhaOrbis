@@ -1,0 +1,79 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-iv-durate-001
+title: Durate de note și măsura
+misconceptions:
+- id: durata-note
+  description: Elevul nu raportează durata notelor la pătrime.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - IV.CS.1.2
+  difficulty: 1
+  prompt: O **doime** durează cât **2 pătrimi**. Câte pătrimi durează **3 doimi**?
+  answer:
+    value: 6
+  verify:
+    sympy: 3*2
+  hints:
+  - Înmulțește 3 cu 2.
+  on_correct: $3 \cdot 2 = 6$ pătrimi.
+  on_wrong:
+  - match: 3
+    feedback: Ai numărat doimile, nu pătrimile.
+    misconception: durata-note
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IV.CS.1.2
+  difficulty: 1
+  prompt: O **notă întreagă** durează cât **4 pătrimi**. Câte pătrimi durează **două note întregi**?
+  answer:
+    value: 8
+  verify:
+    sympy: 2*4
+  hints:
+  - Adună 4 de două ori.
+  on_correct: $2 \cdot 4 = 8$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.2.2
+  prompt: 'Durate: **întreagă** = 4 pătrimi, **doime** = 2 pătrimi, **pătrime** = 1, **optime** = jumătate de pătrime. Măsura de 4 timpi are 4 pătrimi.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.2.2
+  difficulty: 2
+  prompt: O măsură de **4 timpi** conține o doime și restul pătrimi. Câte **pătrimi** mai încap după doime?
+  answer:
+    value: 2
+  verify:
+    sympy: 4-2
+  hints:
+  - Gândește-te cât din măsură ocupă doimea.
+  on_correct: $4 - 2 = 2$ pătrimi.
+  review_card: true
+concepts:
+- mus.iv-notatie
+serves:
+- IV.CS.1.2
+- IV.CS.2.2

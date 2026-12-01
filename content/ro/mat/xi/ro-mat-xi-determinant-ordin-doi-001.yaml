@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-tehnic-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-determinant-ordin-doi-001
+title: Determinantul unei matrice de ordin 2
+concepts:
+- mat.teh-xi-d2-1
+misconceptions:
+- id: semn-determinant
+  description: Elevul adună produsele diagonalelor în loc să le scadă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.2
+  difficulty: 1
+  prompt: 'Pentru o matrice cu prima linie $a, b$ și a doua linie $c, d$, determinantul este:'
+  options:
+  - id: a
+    text: $ad+bc$
+    feedback: Produsele diagonalelor se scad, nu se adună.
+    misconception: semn-determinant
+  - id: b
+    text: $ad-bc$
+  - id: c
+    text: $ac-bd$
+    feedback: 'Se înmulțesc elementele de pe diagonale: $a$ cu $d$ și $b$ cu $c$.'
+  answer:
+    correct:
+    - b
+  on_correct: Diagonala principală minus diagonala secundară.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.2.2
+  difficulty: 1
+  prompt: Matrice cu prima linie **2, 3** și a doua linie **1, 4**. Care este determinantul?
+  answer:
+    value: 5
+  verify:
+    sympy: 2*4-3*1
+  hints:
+  - Calculează $2\cdot 4$ și scade $3\cdot 1$.
+  on_correct: $2\cdot 4-3\cdot 1=5$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: Determinantul unei matrice de ordin 2 este produsul elementelor de pe diagonala principală minus produsul elementelor de pe diagonala secundară. Un determinant nenul arată că sistemul liniar asociat are soluție unică.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.2.2
+  difficulty: 1
+  prompt: Matrice cu prima linie **5, 2** și a doua linie **3, 4**. Care este determinantul?
+  answer:
+    value: 14
+  verify:
+    sympy: 5*4-2*3
+  hints:
+  - Aceeași regulă.
+  on_correct: $5\cdot 4-2\cdot 3=14$.
+  review_card: true
+serves:
+- XI.CS.1.2
+- XI.CS.2.2

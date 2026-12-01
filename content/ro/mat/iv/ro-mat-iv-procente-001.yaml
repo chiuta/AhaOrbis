@@ -1,0 +1,78 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-iv-procente-001
+title: Reduceri la magazin
+misconceptions:
+- id: procent-numar
+  description: Elevul crede că 50% dintr-un număr este 50.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - IV.CS.2.1
+  difficulty: 1
+  prompt: Un tricou costă **80 de lei**. Reducerea este de **50%** din preț. Câți lei reprezintă reducerea?
+  answer:
+    value: 40
+  verify:
+    sympy: 80/2
+  hints:
+  - 50% înseamnă jumătate.
+  on_correct: '$50\% = \frac{1}{2}$, deci $80 : 2 = 40$ lei.'
+  on_wrong:
+  - match: 50
+    feedback: 50% este jumătate din număr, nu 50 de lei.
+    misconception: procent-numar
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IV.CS.2.1
+  difficulty: 1
+  prompt: Cât reprezintă **25%** din **120**?
+  answer:
+    value: 30
+  verify:
+    sympy: 120/4
+  hints:
+  - 25% înseamnă un sfert.
+  on_correct: '$25\% = \frac{1}{4}$, deci $120 : 4 = 30$.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.2.1
+  prompt: 'Procentele frecvente: **50%** este jumătate, **25%** este un sfert, **75%** sunt trei sferturi.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.2.1
+  difficulty: 2
+  prompt: Cât reprezintă **75%** din **200**?
+  answer:
+    value: 150
+  verify:
+    sympy: 200*3/4
+  hints:
+  - 75% sunt trei sferturi.
+  on_correct: $\frac{3}{4} \cdot 200 = 150$.
+  review_card: true
+concepts:
+- mat.iv-procente
+serves:
+- IV.CS.2.1

@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-pen-primar-iii
+grade: III
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10peniii-d1-2
+id: ro-rel-iii-pen-teme-001
+title: 'Domeniile programei: Iubirea lui Dumnezeu și răspunsul omului'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul penticostal, clasa a III-a, tema „Bucuria de a trăi” face parte din domeniul...
+  options:
+  - id: a
+    text: Viața creștinului împreună cu semenii
+    feedback: Tema aparține altui domeniu al programei.
+    misconception: domenii-confuzie
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c
+    text: Dumnezeu se face cunoscut omului
+    feedback: Tema aparține altui domeniu al programei.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - b
+  on_correct: Tema face parte din domeniul „Iubirea lui Dumnezeu și răspunsul omului”.
+  serves:
+  - III.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Bucuria de a trăi
+  - id: i2
+    text: Iertarea de la Dumnezeu
+  - id: i3
+    text: Despre viața veșnică
+  - id: i4
+    text: Când un om devine creștin
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Bucuria de a trăi” și „Despre viața veșnică” țin de „Iubirea lui Dumnezeu și răspunsul omului”, iar „Iertarea de la Dumnezeu” și „Când un om devine creștin” de „Dumnezeu se face cunoscut omului”.
+  serves:
+  - III.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Iubirea lui Dumnezeu și răspunsul omului** cuprinde teme precum: Viața omului, darul lui Dumnezeu; Bucuria de a trăi; Omul în relație cu natura.'
+  serves:
+  - III.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Dumnezeu se face cunoscut omului”?
+  options:
+  - id: a
+    text: Bucuria de a trăi
+    feedback: Aceasta aparține altui domeniu.
+  - id: b
+    text: Despre Învierea Domnului
+    feedback: Aceasta aparține domeniului „Mari sărbători creștine”.
+  - id: c
+    text: Iertarea de la Dumnezeu
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Iertarea de la Dumnezeu” este în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - III.CS.1.2
+serves:
+- III.CS.1.2

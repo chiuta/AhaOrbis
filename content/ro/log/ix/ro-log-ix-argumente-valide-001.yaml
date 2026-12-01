@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-log-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-log-ix-argumente-valide-001
+title: Valid nu înseamnă adevărat
+concepts:
+- log.d2-1
+misconceptions:
+- id: concluzie-adevarata-deci-valid
+  description: Elevul consideră valid un argument doar pentru că concluzia i se pare adevărată.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Toți câinii sunt animale. Pisica este animal. **Deci pisica este câine.** Concluzia decurge din premise?
+  options:
+  - id: a
+    text: Da
+    feedback: Premisele nu conduc la concluzie, deci argumentul este nevalid.
+  - id: b
+    text: Nu
+  - id: c
+    text: Nu se poate spune, pentru că depinde dacă pisicile sunt câini
+    feedback: Validitatea depinde de forma argumentului, nu de ce știm despre pisici; această formă nu garantează concluzia.
+  answer:
+    correct:
+    - b
+  on_correct: Din „toți A sunt B” și „C este B” nu rezultă „C este A”.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Dacă plouă, solul e ud. Solul e ud. **Deci a plouat.** Argumentul este:'
+  options:
+  - id: a
+    text: valid
+    feedback: Solul poate fi ud și din alte cauze.
+    misconception: concluzie-adevarata-deci-valid
+  - id: b
+    text: adevărat
+    feedback: „Adevărat” se spune despre propoziții; un argument este valid sau nevalid, iar acesta are o formă greșită.
+  - id: c
+    text: nevalid
+  answer:
+    correct:
+    - c
+  on_correct: Afirmarea consecventului este o eroare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Un argument este **valid** dacă, presupunând premisele adevărate, concluzia nu poate fi falsă. **Modus ponens**: *Dacă P atunci Q; P; deci Q*. **Afirmarea consecventului** (*Dacă P atunci Q; Q; deci P*) este o eroare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Care contraexemplu arată eroarea din „Dacă a plouat, solul e ud. Solul e ud. Deci a plouat.”?
+  options:
+  - id: a
+    text: Solul poate fi ud și pentru că a fost udat cu furtunul
+  - id: b
+    text: Ploaia este un fenomen natural care apare în anumite perioade ale anului
+    feedback: Adevărat, dar nu arată de ce raționamentul este greșit.
+  - id: c
+    text: Argumentul este corect, pentru că ploaia udă solul
+    feedback: Aceasta repetă premisa; nu oferă un caz cu premise adevărate și concluzie falsă.
+  answer:
+    correct:
+    - a
+  on_correct: Contraexemplul arată premise adevărate și concluzie falsă.
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.3.3

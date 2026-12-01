@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-pen-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10penii-d1-1
+id: ro-rel-ii-pen-teme-001
+title: 'Domeniile programei: Omul ființă creată de Dumnezeu'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul penticostal, clasa a II-a, tema „Dumnezeu ne iubește pe toți” face parte din domeniul...
+  options:
+  - id: a
+    text: Trăirea vieții creștine
+    feedback: Acesta este alt domeniu al programei.
+    misconception: domenii-confuzie
+  - id: b
+    text: Omul ființă creată de Dumnezeu
+  answer:
+    correct:
+    - b
+  on_correct: Tema face parte din domeniul „Omul ființă creată de Dumnezeu”.
+  serves:
+  - II.CS.1.1
+  - II.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Dumnezeu ne iubește pe toți
+  - id: i2
+    text: Iubirea, sentimentul cel mai înalt al omului
+  - id: i3
+    text: Isus Hristos S-a făcut om, din iubire
+  - id: i4
+    text: Dărnicia, dovadă a iubirii noastre față de Dumnezeu
+  categories:
+  - id: c1
+    text: Omul ființă creată de Dumnezeu
+  - id: c2
+    text: Trăirea vieții creștine
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Dumnezeu ne iubește pe toți” și „Isus Hristos S-a făcut om, din iubire” țin de „Omul ființă creată de Dumnezeu”, iar „Iubirea, sentimentul cel mai înalt al omului” și „Dărnicia, dovadă a iubirii noastre față de Dumnezeu” de „Trăirea vieții creștine”.
+  serves:
+  - II.CS.1.1
+  - II.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Omul ființă creată de Dumnezeu** cuprinde teme precum: Dumnezeu ne iubește pe toți; Dumnezeu ne ajută să Îl cunoaștem și să Îl iubim; Isus Hristos S-a făcut om, din iubire.'
+  serves:
+  - II.CS.1.1
+  - II.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Trăirea vieții creștine”?
+  options:
+  - id: a
+    text: Iubirea, sentimentul cel mai înalt al omului
+  - id: b
+    text: Dumnezeu ne iubește pe toți
+    feedback: Aceasta aparține altui domeniu.
+  - id: c
+    text: Isus Hristos S-a făcut om, din iubire
+    feedback: Aceasta aparține altui domeniu.
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Iubirea, sentimentul cel mai înalt al omului” este în domeniul „Trăirea vieții creștine”.
+  serves:
+  - II.CS.1.1
+  - II.CS.3.2
+serves:
+- II.CS.1.1
+- II.CS.3.2

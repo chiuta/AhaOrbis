@@ -1,0 +1,135 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-tambal-321-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Țambal (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Țambal (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 321 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 321
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 321) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give 3 h Instrument principal and 2 h Instrument secundar (classes IX–XII; annex introduction). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Second-pass re-verification (2026-12-01): the content table was compared against the Monitorul Oficial text (the annex has its own heading wording); domain items are now the individual first-level bullets of the table (previously several bullets of a domain were merged into one item), and the concept-to-CS links were re-assigned by topic. Counts after the 2026-12-01 re-verification: 3 domains, 22 content items, 3 concepts, 6 specific competences."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operează cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorifică potențialul creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Citește la prima vedere o partitură muzicală.
+- id: X.CS.1.2
+  cg: CG.1
+  text: Execută elemente de limbaj din textul muzical corelându-le cu tehnica instrumentală corespunzătoare.
+- id: X.CS.1.3
+  cg: CG.1
+  text: Corelează execuția agogică cu indicațiile din partitură.
+- id: X.CS.2.1
+  cg: CG.2
+  text: Își dezvoltă expresivitatea artistică prin diverse procedee de emisie, atac și frazare.
+- id: X.CS.2.2
+  cg: CG.2
+  text: Își dezvoltă capacitatea interpretativă muzicală coerentă în diferite stiluri și perioade muzicale.
+- id: X.CS.2.3
+  cg: CG.2
+  text: Își dezvoltă atitudinea și prezența scenică.
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - capacitatea de memorare și concentrare
+  - capabilitatea de a interpreta liber în caracter rubato
+  - asimilarea unor noțiuni de improvizație
+  - continuarea activității de dezvoltare a deprinderilor profesional-interpretative
+  - perfecționarea tehnicii, agilității la instrument (tușeul, glissando)
+  - urmărirea mișcării artistice, mimica, plastica mîinilor, coordonarea liberă a mișcărilor, autocontrolul
+  - perfecționarea tehnicii ricoșetului, aplicaturii, sistemului de pedalizare
+  - cantilena, expresivitatea sunetului (tremolo)
+  - dinamică și articulație
+  - notele ornamentale, specificul, diversitatea și caracterul melismelor
+  - însușirea tehnicii acordurilor; acompaniamentul
+  - interpretarea pe două portative
+  - interpretarea în ansamblu
+  - analiza auditivă a calității sunetului emis, intonației, ritmului
+  - lectura la prima vedere; îngrijirea țambalului, acordajul
+- id: D2
+  area: Arte
+  title: Elemente de notație și cultură muzicală
+  items:
+  - utilizarea corectă a tehnicilor de articulație și emisie pentru dezvoltarea unei frazări corecte stilistic
+  - conștientizarea deprinderilor ineficiente în actul interpretării
+  - autoevaluarea ca parte esențială a procesului interpretativ
+- id: D3
+  area: Arte
+  title: 'Aspecte interpretative'
+  items:
+  - timbralitate și dinamică în redarea caracterului zonei interpretate
+  - agilitatea ca parte a tehnicii instrumentale
+  - identificarea de elemente melodice comune în cadrul structurii lucrărilor
+  - diversitatea metro-ritmică specifică zonei repertoriului studiat
+concepte:
+- id: ins.tambal-321-x-d1-1
+  domain: D1
+  title: Elemente de tehnică instrumentală
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  - X.CS.2.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+  - D1.7
+  - D1.8
+  - D1.9
+  - D1.10
+  - D1.11
+  - D1.12
+  - D1.13
+  - D1.14
+  - D1.15
+- id: ins.tambal-321-x-d2-1
+  domain: D2
+  title: Elemente de notație și cultură muzicală
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  prerequisites:
+  - ins.tambal-321-x-d1-1
+- id: ins.tambal-321-x-d3-1
+  domain: D3
+  title: Aspecte interpretative
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  prerequisites:
+  - ins.tambal-321-x-d1-1

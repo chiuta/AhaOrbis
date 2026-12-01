@@ -1,0 +1,274 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie cultul ortodox de rit vechi V–VIII, OMEN 3393/2017 annex 2, ministry-published copy on rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-rv-gimnaziu-v
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul ortodox de rit vechi, clasa a V-a
+  grades:
+  - V
+  hours_per_week:
+    V: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul ortodox de rit vechi, clasele a V-a – a VIII-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017 (Monitorul Oficial nr. 164 bis/07.03.2017); copie publicată de Centrul Național de Politici și Evaluare în Educație (rocnee.eu, fișierul „3393_RELIGII MINORITĂȚI”)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/gimnazial/21102024/3393_RELIGII%20MINORIT%C4%82%C8%9AI.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017, anexa nr. 2
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file published by the ministry's curriculum centre (rocnee.eu, page 'Programe școlare – Învățământ gimnazial'), which collects Annex 2 to OMEN 3393/28.02.2017 for the minority cults; the cult's section is headed 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393 / 28.02.2017', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a V-a: the three general competences, the eight specific competences of this class (own wording, spelling normalised to comma-below diacritics) and the topic titles of the content table (main bullet titles only, the explanations in parentheses are not itemised). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the parenthesised explanations of the topics, methodological suggestions, the Ukrainian-language parallel text where present. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Explicarea rolului personalităților din Vechiul Testament în devenirea umanității/istoria mântuirii
+- id: V.CS.1.2
+  cg: CG.1
+  text: Descrierea unor aspecte caracteristice religiei proprii, utilizând concepte specifice
+- id: V.CS.1.3
+  cg: CG.1
+  text: Identificarea mesajului moral-religios din texte sau suporturi expresive date (biblice, religioase, literare, plastice, istorice)
+- id: V.CS.2.1
+  cg: CG.2
+  text: Exprimarea unor aprecieri personale privind semnificația morală a comportamentului persoanelor din textele studiate
+- id: V.CS.2.2
+  cg: CG.2
+  text: Selectarea unor reguli de comportament moral-religios din diferite contexte de viață, din perspectiva unor criterii date
+- id: V.CS.3.1
+  cg: CG.3
+  text: Evidențierea unor elemente definitorii ale propriei identități religioase
+- id: V.CS.3.2
+  cg: CG.3
+  text: Identificarea unor responsabilități față de sine și față de comunitate, după repere date, prin raportare la valorile moral-religioase
+- id: V.CS.3.3
+  cg: CG.3
+  text: Prezentarea modalităților de celebrare a diferitelor sărbători și tradiții religioase, în viața personală și în comunitățile de apartenență
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Crearea lumii
+  - 'Prima familie: Adam și Eva'
+  - Prietenia lui Dumnezeu cu Noe și Avraam
+  - Iosif și frații săi – model de iertare
+  - Moise, omul care a vorbit cu Dumnezeu
+  - De la regele David la Împăratul Hristos
+  - Slujba în biserică
+- id: D2
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - 'Decalogul: importanța lui în viața omului'
+  - Răspunsul omului la chemarea lui Dumnezeu
+  - Mărturisirea credinței în Vechiul Testament
+  - Calitățile omului și slujirea lui Dumnezeu
+  - Postul și rugăciunea în biserică; despre închinăciuni
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Respectul, în lumina credinței
+  - Slujirea propriului popor
+  - Ajutorul oferit semenilor; Sfântul Nicolae
+  - Dialogul despre credința în Dumnezeu
+- id: D4
+  area: om-societate
+  title: Viața comunității și sărbătorile creștine
+  items:
+  - Sărbătoarea – timp sfințitor și de bucurie
+  - Relația dintre sărbătorile religioase și alte sărbători
+  - Calendarul creștin ortodox de rit vechi
+concepte:
+- id: rel.z13rvv-d1-1
+  domain: D1
+  title: Crearea lumii
+  serves:
+  - V.CS.1.1
+  - V.CS.1.2
+  covers:
+  - D1.1
+- id: rel.z13rvv-d1-2
+  domain: D1
+  title: 'Prima familie: Adam și Eva'
+  serves:
+  - V.CS.1.2
+  - V.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z13rvv-d1-1
+- id: rel.z13rvv-d1-3
+  domain: D1
+  title: Prietenia lui Dumnezeu cu Noe și Avraam
+  serves:
+  - V.CS.1.1
+  - V.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z13rvv-d1-2
+- id: rel.z13rvv-d1-4
+  domain: D1
+  title: Iosif și frații săi – model de iertare
+  serves:
+  - V.CS.1.1
+  - V.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z13rvv-d1-3
+- id: rel.z13rvv-d1-5
+  domain: D1
+  title: Moise, omul care a vorbit cu Dumnezeu
+  serves:
+  - V.CS.1.2
+  - V.CS.1.3
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z13rvv-d1-4
+- id: rel.z13rvv-d1-6
+  domain: D1
+  title: De la regele David la Împăratul Hristos
+  serves:
+  - V.CS.1.1
+  - V.CS.1.3
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z13rvv-d1-5
+- id: rel.z13rvv-d1-7
+  domain: D1
+  title: Slujba în biserică
+  serves:
+  - V.CS.1.1
+  - V.CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.z13rvv-d1-6
+- id: rel.z13rvv-d2-1
+  domain: D2
+  title: 'Decalogul: importanța lui în viața omului'
+  serves:
+  - V.CS.2.2
+  covers:
+  - D2.1
+- id: rel.z13rvv-d2-2
+  domain: D2
+  title: Răspunsul omului la chemarea lui Dumnezeu
+  serves:
+  - V.CS.1.2
+  - V.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z13rvv-d2-1
+- id: rel.z13rvv-d2-3
+  domain: D2
+  title: Mărturisirea credinței în Vechiul Testament
+  serves:
+  - V.CS.1.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z13rvv-d2-2
+- id: rel.z13rvv-d2-4
+  domain: D2
+  title: Calitățile omului și slujirea lui Dumnezeu
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z13rvv-d2-3
+- id: rel.z13rvv-d2-5
+  domain: D2
+  title: Postul și rugăciunea în biserică; despre închinăciuni
+  serves:
+  - V.CS.1.1
+  - V.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z13rvv-d2-4
+- id: rel.z13rvv-d3-1
+  domain: D3
+  title: Respectul, în lumina credinței
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D3.1
+- id: rel.z13rvv-d3-2
+  domain: D3
+  title: Slujirea propriului popor
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z13rvv-d3-1
+- id: rel.z13rvv-d3-3
+  domain: D3
+  title: Ajutorul oferit semenilor; Sfântul Nicolae
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z13rvv-d3-2
+- id: rel.z13rvv-d3-4
+  domain: D3
+  title: Dialogul despre credința în Dumnezeu
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z13rvv-d3-3
+- id: rel.z13rvv-d4-1
+  domain: D4
+  title: Sărbătoarea – timp sfințitor și de bucurie
+  serves:
+  - V.CS.3.3
+  covers:
+  - D4.1
+- id: rel.z13rvv-d4-2
+  domain: D4
+  title: Relația dintre sărbătorile religioase și alte sărbători
+  serves:
+  - V.CS.3.2
+  - V.CS.3.3
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z13rvv-d4-1
+- id: rel.z13rvv-d4-3
+  domain: D4
+  title: Calendarul creștin ortodox de rit vechi
+  serves:
+  - V.CS.3.1
+  - V.CS.3.3
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z13rvv-d4-2

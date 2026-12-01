@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-ix-lucru-mecanic-forta-001
+title: Lucrul mecanic al unei forțe constante
+lang: ro
+programme: ro-fiz-tc-ix
+grade: IX
+concepts:
+- fiz.lucru-mecanic
+serves:
+- IX.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: lucru-forta
+  description: Elevul crede că forța care susține un obiect nemișcat efectuează lucru mecanic.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Ții o geantă nemișcată în mână. Efectuezi lucru mecanic asupra ei?
+  options:
+  - id: a
+    text: da, pentru că aplici o forță
+    feedback: Lucrul mecanic cere și deplasare.
+    misconception: lucru-forta
+  - id: b
+    text: da, pentru că te obosești
+    feedback: Oboseala nu este criteriul fizic.
+  - id: c
+    text: nu, pentru că nu există deplasare
+  answer:
+    correct:
+    - c
+  on_correct: Fără deplasare nu se efectuează lucru mecanic.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: O forță de **50 N** deplasează un corp pe **4 m**, pe direcția forței. Care este lucrul mecanic, în J?
+  answer:
+    value: 200
+  verify:
+    sympy: 50*4
+  hints:
+  - Forța și deplasarea au aceeași direcție.
+  on_correct: $L = F\cdot d = 50\cdot 4 = 200$ J.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: '**Lucrul mecanic** al unei forțe constante: $L = F d \cos\alpha$. Unitatea de măsură este **joule** (J). Dacă forța este perpendiculară pe deplasare, lucrul mecanic este zero.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 3
+  prompt: Un satelit se mișcă pe o orbită circulară; forța centripetă este perpendiculară pe deplasare. Ce lucru mecanic efectuează?
+  options:
+  - id: a
+    text: pozitiv
+    feedback: Pentru unghi de 90° cosinusul este zero.
+  - id: b
+    text: zero
+  - id: c
+    text: negativ
+    feedback: Forța nu se opune deplasării.
+  answer:
+    correct:
+    - b
+  on_correct: cos 90° = 0.
+  review_card: true

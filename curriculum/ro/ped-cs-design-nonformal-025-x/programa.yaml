@@ -1,0 +1,300 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-design-nonformal-025-x
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Pedagogie – Designul activităților nonformale, clasa a X-a (CS, profil pedagogic)
+  grades:
+  - X
+  hours_per_week:
+    X: 2
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 025: Programa școlară pentru disciplina Pedagogie - Designul activităților nonformale, clasa a X-a (CS, filiera vocațională, profilul pedagogic, pedagogia educației nonformale) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_025_Designul_activit%C4%83%C8%9Bilor_nonformale_%20Cl%20X_CS_Pedaogic_Pedagogia_educa%C8%9Biei_nonformale.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 025 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu (profil pedagogic, pedagogia educației nonformale); it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos left as in the annex; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (sub-points are folded into the item, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). 'x.CS.n.m' codes, the domain-to-competence links and the concept-to-CS links are the project's own layer. The lesson is AI-drafted and unreviewed; a teacher-training practitioner must review it. Audit 2026-12-01: content items re-extracted from the ruled content table of the consultation PDF (the numbered item lines, one item per numbered line, sub-bullets and activity examples not modelled; domain titles cleaned of numbering) and compared with the source text; the concept layer was rebuilt one concept per item. Replaces the earlier condensed item titles."
+competente_generale:
+- id: CG.1
+  text: Analizează concepte, teorii și modele pedagogice pentru a interpreta rolul educației, în dezvoltarea umană
+- id: CG.2
+  text: Desfășoară activități educaționale în funcție de specializare, adaptate nevoilor de învățare ale beneficiarilor, pe baza documentelor de proiectare
+- id: CG.3
+  text: Evaluează activități educaționale derulate, pentru diferite categorii de educabili
+- id: CG.4
+  text: Utilizează critic și responsabil resurse educaționale variate, pentru învățare și dezvoltare
+- id: CG.5
+  text: Comunică eficient cu beneficiarii, părinții și alți factori interesați, pentru construirea unui mediu de învățare sigur și incluziv
+- id: CG.6
+  text: Analizează critic cariera în domeniul educației, din perspectiva eticii profesionale
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Identifică particularitățile educației nonformale în contextul complementarității cu educația formală și educația informală
+- id: X.CS.1.2
+  cg: CG.1
+  text: Analizează modele teoretice ale învățării pentru a explica rolul educației nonformale în dezvoltarea personalității
+- id: X.CS.1.3
+  cg: CG.1
+  text: Diferențiază specificul educației nonformale în funcție de categoriile principale de furnizori de educație nonformală
+- id: X.CS.2.1
+  cg: CG.2
+  text: Identifică nevoile de învățare nonformală ale diferitelor categorii de beneficiari prin elaborarea și aplicarea de instrumente de investigare adaptate
+- id: X.CS.2.2
+  cg: CG.2
+  text: Elaborează strategii de învățare nonformală valorificând metode, tehnici, mijloace și instrumente specifice educației nonformale în contexte instituționale diferite
+- id: X.CS.2.3
+  cg: CG.2
+  text: Planifică activități nonformale definind obiective clare, resurse adecvate și etape de derulare, adaptate particularităților și intereselor grupului-țintă/participanților
+- id: X.CS.3.1
+  cg: CG.3
+  text: Utilizează metode de evaluare formativă și sumativă specifice contextelor nonformale, pentru a analiza participarea, implicarea și progresul elevilor/tinerilor/grupului țintă/participanților.(11)
+- id: X.CS.3.2
+  cg: CG.3
+  text: Analizează eficiența activităților educaționale desfășurate în contexte de educație nonformală, în raport cu nevoile și caracteristicile educabililor
+- id: X.CS.3.3
+  cg: CG.3
+  text: Adaptează designul activităților nonformale pe baza analizei rezultatelor evaluării și a feedback-ului educabililor, integrând soluții inovative în vederea creșterii impactului educațional
+- id: X.CS.4.1
+  cg: CG.4
+  text: Utilizează resurse educaționale tradiționale și digitale, evaluând relevanța și adecvarea acestora cu obiectivele și contextul activității nonformale
+- id: X.CS.4.2
+  cg: CG.4
+  text: Selectează în mod critic resurse educaționale pentru educație nonformală aplicând strategii de literație, pentru optimizarea activităților educaționale
+- id: X.CS.5.1
+  cg: CG.5
+  text: Analizează activitatea educațională ca proces de comunicare specific diferitelor categorii de activități și beneficiari de educație nonformală
+- id: X.CS.5.2
+  cg: CG.5
+  text: Utilizează tehnici de comunicare empatică și asertivă, adaptate particularităților grupului, pentru a facilita relații de încredere, incluziune și cooperare în cadrul activităților nonformale
+- id: X.CS.5.3
+  cg: CG.5
+  text: Dezvoltarea unui climat de învățare incluziv și sigur, aplicând strategii de gestionare a grupului și promovând respectul reciproc, participarea egală și valorizarea diversității în cadrul activităților nonformale
+- id: X.CS.6.1
+  cg: CG.6
+  text: Identifică normele etice aplicabile procesului de instruire și evaluare specific activităților de educație nonformală
+- id: X.CS.6.2
+  cg: CG.6
+  text: Analizează critic propriile competențe de proiectare, conducere și evaluare a activităților de educație nonformală din perspectiva eticii profesionale
+domenii:
+- id: D1
+  area: om-societate
+  title: Fundamentele educației nonformale
+  items:
+  - Conceptul de educație nonformală, definiție și caracteristici
+  - Principii ale educație nonformale
+  - Obiective ale educației nonformale
+  - Climatul învățării în context nonformal
+  - Rolul educației nonformale în dezvoltarea personală și socială
+- id: D2
+  area: om-societate
+  title: Contexte instituționale de realizare a educației nonformale / Beneficiari și nevoi de învățare
+  items:
+  - Categorii de beneficiari ai educației nonformale. Nevoile de învățare, metode și instrumente de identificare
+  - Comunicarea cu beneficiarii educației nonformale
+  - Instituții de educație nonformală
+  - Tipuri de activități de educație nonformală
+- id: D3
+  area: om-societate
+  title: Metodologia activităților de educație nonformală
+  items:
+  - 'Metode de instruire și formare: definire concepte (metodă, tehnică)'
+  - Metode de instruire și formare utilizate în educația nonformală. Clasificare și descriere a principalelor metode de educație nonformală
+  - Resurse materiale pentru educație nonformală. Integrarea noilor tehnologii informaționale și de comunicare în educația nonformală (NTIC)
+  - Forme de organizare a grupului de beneficiari în cadrul activităților de educație nonformală
+- id: D4
+  area: om-societate
+  title: Proiectarea activităților de educație nonformală
+  items:
+  - Structura activităților de educație nonformală
+  - Etapele proiectării unei activități nonformale
+  - Elaborarea obiectivelor pentru activități de educație nonformală
+  - 'Documente de proiectare: plan de activitate, proiect educațional'
+- id: D5
+  area: om-societate
+  title: Evaluarea activităților de educație nonformală
+  items:
+  - Forme de evaluare
+  - Metode și instrumente de evaluare
+  - Analiza și valorificarea rezultatelor evaluării
+concepte:
+- id: ped.v2a025x-d1-1
+  domain: D1
+  title: Conceptul de educație nonformală, definiție și caracteristici
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: ped.v2a025x-d1-2
+  domain: D1
+  title: Principii ale educație nonformale
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v2a025x-d1-1
+- id: ped.v2a025x-d1-3
+  domain: D1
+  title: Obiective ale educației nonformale
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v2a025x-d1-2
+- id: ped.v2a025x-d1-4
+  domain: D1
+  title: Climatul învățării în context nonformal
+  serves:
+  - X.CS.6.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v2a025x-d1-3
+- id: ped.v2a025x-d1-5
+  domain: D1
+  title: Rolul educației nonformale în dezvoltarea personală și socială
+  serves:
+  - X.CS.6.2
+  covers:
+  - D1.5
+  prerequisites:
+  - ped.v2a025x-d1-4
+- id: ped.v2a025x-d2-1
+  domain: D2
+  title: Categorii de beneficiari ai educației nonformale. Nevoile de învățare, metode și instrumente de identificare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: ped.v2a025x-d2-2
+  domain: D2
+  title: Comunicarea cu beneficiarii educației nonformale
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v2a025x-d2-1
+- id: ped.v2a025x-d2-3
+  domain: D2
+  title: Instituții de educație nonformală
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v2a025x-d2-2
+- id: ped.v2a025x-d2-4
+  domain: D2
+  title: Tipuri de activități de educație nonformală
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v2a025x-d2-3
+- id: ped.v2a025x-d3-1
+  domain: D3
+  title: 'Metode de instruire și formare: definire concepte (metodă, tehnică)'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: ped.v2a025x-d3-2
+  domain: D3
+  title: Metode de instruire și formare utilizate în educația nonformală. Clasificare și descriere a principalelor metode de educație nonformală
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v2a025x-d3-1
+- id: ped.v2a025x-d3-3
+  domain: D3
+  title: Resurse materiale pentru educație nonformală. Integrarea noilor tehnologii informaționale și de comunicare în educația nonformală (NTIC)
+  serves:
+  - X.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v2a025x-d3-2
+- id: ped.v2a025x-d3-4
+  domain: D3
+  title: Forme de organizare a grupului de beneficiari în cadrul activităților de educație nonformală
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v2a025x-d3-3
+- id: ped.v2a025x-d4-1
+  domain: D4
+  title: Structura activităților de educație nonformală
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.1
+- id: ped.v2a025x-d4-2
+  domain: D4
+  title: Etapele proiectării unei activități nonformale
+  serves:
+  - X.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v2a025x-d4-1
+- id: ped.v2a025x-d4-3
+  domain: D4
+  title: Elaborarea obiectivelor pentru activități de educație nonformală
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v2a025x-d4-2
+- id: ped.v2a025x-d4-4
+  domain: D4
+  title: 'Documente de proiectare: plan de activitate, proiect educațional'
+  serves:
+  - X.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v2a025x-d4-3
+- id: ped.v2a025x-d5-1
+  domain: D5
+  title: Forme de evaluare
+  serves:
+  - X.CS.5.1
+  covers:
+  - D5.1
+- id: ped.v2a025x-d5-2
+  domain: D5
+  title: Metode și instrumente de evaluare
+  serves:
+  - X.CS.5.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v2a025x-d5-1
+- id: ped.v2a025x-d5-3
+  domain: D5
+  title: Analiza și valorificarea rezultatelor evaluării
+  serves:
+  - X.CS.5.3
+  covers:
+  - D5.3
+  prerequisites:
+  - ped.v2a025x-d5-2

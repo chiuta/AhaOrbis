@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-primar-ii
+grade: II
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-ii-sunete-001
+title: Înalt și jos
+misconceptions:
+- id: inalt-tare
+  description: Elevul confundă înălțimea sunetului cu intensitatea.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - II.CS.1.2
+  difficulty: 1
+  prompt: Sunetul unui **fluier** este înalt sau jos?
+  options:
+  - id: a
+    text: înalt
+  - id: b
+    text: nu se poate stabili
+    feedback: Fluierul dă sunete înalte, ușor de recunoscut.
+  - id: c
+    text: jos
+    feedback: Fluierul dă sunete înalte.
+    misconception: inalt-tare
+  answer:
+    correct:
+    - a
+  on_correct: Fluierul dă sunete înalte.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - II.CS.1.1
+  difficulty: 1
+  prompt: Un sunet **înalt** înseamnă același lucru cu un sunet **tare**?
+  options:
+  - id: a
+    text: da
+    feedback: Înălțimea și intensitatea sunt calități diferite.
+    misconception: inalt-tare
+  - id: b
+    text: nu
+  - id: c
+    text: doar uneori
+    feedback: Înălțimea și intensitatea sunt calități diferite ale sunetului, în orice situație.
+    misconception: inalt-tare
+  answer:
+    correct:
+    - b
+  on_correct: Înălțimea (înalt/jos) și intensitatea (tare/încet) sunt calități diferite ale sunetului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - II.CS.1.1
+  prompt: Sunetele pot fi **lungi** sau **scurte**, **înalte** sau **joase**, **tari** sau **încete**. Le recunoaștem ascultând atent.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - II.CS.1.1
+  difficulty: 2
+  prompt: Un sunet **tare** este întotdeauna un sunet **înalt**?
+  options:
+  - id: a
+    text: nu
+  - id: b
+    text: da
+    feedback: 'Tare și înalt sunt lucruri diferite: un sunet poate fi tare și jos sau încet și înalt.'
+  - id: c
+    text: da, la instrumentele muzicale
+    feedback: 'Tare și înalt sunt lucruri diferite, și la instrumente: un sunet poate fi tare și jos.'
+    misconception: inalt-tare
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect. Tare și înalt sunt lucruri diferite: un sunet poate fi tare și jos sau încet și înalt.'
+  review_card: true
+concepts:
+- mus.ii-sunete
+serves:
+- II.CS.1.1
+- II.CS.1.2

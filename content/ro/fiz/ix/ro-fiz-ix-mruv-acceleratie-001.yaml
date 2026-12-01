@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-ix-mruv-acceleratie-001
+title: Accelerația în mișcarea rectilinie uniform variată
+lang: ro
+programme: ro-fiz-tc-ix
+grade: IX
+concepts:
+- fiz.mruv
+serves:
+- IX.CS.3.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: acceleratie-viteza
+  description: Elevul confundă accelerația cu viteza.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.3
+  difficulty: 1
+  prompt: Un automobil pornește din repaus și crește viteza egal în fiecare secundă. Ce se menține constant?
+  options:
+  - id: a
+    text: viteza
+    feedback: Viteza crește.
+    misconception: acceleratie-viteza
+  - id: b
+    text: accelerația
+  - id: c
+    text: distanța parcursă în fiecare secundă
+    feedback: Distanța parcursă pe secundă crește odată cu viteza.
+  answer:
+    correct:
+    - b
+  on_correct: Variația de viteză pe unitatea de timp este constantă.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.3
+  difficulty: 1
+  prompt: Viteza unui mobil crește de la **0** la **20 m/s** în **5 s**. Care este accelerația, în m/s²?
+  answer:
+    value: 4
+  verify:
+    sympy: 20/5
+  hints:
+  - Accelerația este variația vitezei împărțită la timp.
+  on_correct: a = Δv/Δt = 20/5 = 4 m/s².
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.3
+  prompt: 'În **MRUV** accelerația $a$ este constantă: $a = \Delta v / \Delta t$, $v = v_0 + a t$, iar distanța este $d = v_0 t + a t^2/2$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  difficulty: 3
+  prompt: Un mobil pornește din repaus cu **a = 2 m/s²**. Ce distanță parcurge în **10 s**, în metri?
+  answer:
+    value: 100
+  verify:
+    sympy: 2*10**2/2
+  hints:
+  - Pornește din repaus, deci $v_0 = 0$.
+  on_correct: $d = a t^2/2 = 2\cdot 100/2 = 100$ m.
+  review_card: true

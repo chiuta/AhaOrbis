@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-clasic-repertoriu-individual-170-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-ix-prez-170-001
+title: Pașii pregătirii unei prezentări artistice
+concepts:
+- dan.cs-dans-clasic-repertoriu-individual-170-d1-1
+misconceptions:
+- id: reflectie-inutila
+  description: Elevul crede că reflecția după prezentare este inutilă sau necesară doar profesorului.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele pregătirii unei prezentări de dans.
+  items:
+  - id: e1
+    text: Încălzirea
+  - id: e2
+    text: Învățarea fragmentelor
+  - id: e3
+    text: Repetiția generală a întregului
+  - id: e4
+    text: Prezentarea
+  - id: e5
+    text: Reflecția după prezentare
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Pregătirea trece de la încălzire la învățare, repetiție, prezentare și reflecție.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Sortează activitățile după momentul în care au loc față de prezentare.
+  items:
+  - id: i1
+    text: Încălzirea
+  - id: i2
+    text: Repetiția
+  - id: i3
+    text: Autoevaluarea
+  - id: i4
+    text: Discuția cu colegii despre cum a decurs prezentarea
+  categories:
+  - id: c1
+    text: înainte de prezentare
+  - id: c2
+    text: după prezentare
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Încălzirea și repetiția pregătesc prezentarea; autoevaluarea și discuția despre ea au loc după prezentare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Această lecție este o **schiță structurală**: nu predă tehnică de dans, ci ordinea etapelor. Tehnica se învață cu ajutorul unui profesor de specialitate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: De ce contează reflecția după o prezentare?
+  options:
+  - id: a
+    text: Nu contează, pentru că prezentarea s-a terminat
+    feedback: Fără reflecție nu vezi ce poți îmbunătăți data viitoare.
+    misconception: reflectie-inutila
+  - id: b
+    text: Are nevoie de ea doar profesorul, nu și elevul
+    feedback: Autoevaluarea îl ajută și pe elev să progreseze.
+    misconception: reflectie-inutila
+  - id: c
+    text: Ajută la a vedea ce a mers bine și ce se poate îmbunătăți
+  answer:
+    correct:
+    - c
+  on_correct: Reflecția după prezentare arată ce a mers bine și ce poți îmbunătăți, deci susține progresul.
+  review_card: true
+serves:
+- IX.CS.1.1

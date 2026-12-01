@@ -1,0 +1,122 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-ix-identitatea-fundamentala-001
+title: Identitatea fundamentală a trigonometriei
+concepts:
+- trig.formule-baza
+misconceptions:
+- id: cos-egal-1-minus-sin
+  description: Elevul scrie cos x = 1 − sin x în loc de $\cos^2 x = 1 − \sin^2 x$.
+- id: semn-ignorat-cadran
+  description: Elevul ignoră semnul funcției trigonometrice în cadranul dat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.5
+  difficulty: 1
+  prompt: Care este identitatea fundamentală a trigonometriei?
+  options:
+  - id: a
+    text: $\sin^2 x + \cos^2 x = 1$
+  - id: b
+    text: $\sin x + \cos x = 1$
+    feedback: Pentru x = 45° suma este $\sqrt{2}$, nu 1.
+  - id: c
+    text: $\sin x · \cos x = 1$
+    feedback: Produsul este cel mult $\frac{1}{2}$.
+  answer:
+    correct:
+    - a
+  on_correct: $\sin^2 x + \cos^2 x = 1$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.5
+  difficulty: 2
+  prompt: x este în cadranul I și $\sin x = \frac{3}{5}$. Cât este cos x?
+  answer:
+    value: 0.8
+  verify:
+    sympy: sqrt(1-9/25)
+  hints:
+  - Folosește $\cos^2 x = 1 − \sin^2 x$.
+  - Cosinusul este pozitiv în cadranul I.
+  on_correct: $\cos^2 x = \frac{16}{25}$, deci $\cos x = \frac{4}{5}$.
+  on_wrong:
+  - match: 0.4
+    feedback: '0,4 = 1 − 0,6. Relația este între pătrate: $\cos^2 x = 1 − \sin^2 x$.'
+    misconception: cos-egal-1-minus-sin
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.5
+  difficulty: 2
+  prompt: x este în cadranul I și $\sin x = \frac{3}{5}$. Cât este tg x?
+  answer:
+    value: 0.75
+  verify:
+    sympy: 3/4
+  hints:
+  - tg x = sin x / cos x.
+  - Folosește cos x = 0,8.
+  on_correct: $tg x = \frac{3/5}{4/5} = \frac{3}{4}$.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.5
+  prompt: $\sin^2 x + \cos^2 x = 1$, deci $\cos x = ± \sqrt{1 − \sin^2 x}$, iar semnul se alege după cadran. $tg x = \frac{\sin x}{\cos x}$.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.5
+  difficulty: 2
+  prompt: Dacă $\sin x = \frac{1}{2}$, cât este $\cos^2 x$?
+  answer:
+    value: 0.75
+  verify:
+    sympy: 1-1/4
+  hints:
+  - Folosește $\cos^2 x = 1 − \sin^2 x$.
+  - Calculează $\sin^2 x$.
+  on_correct: $1 − \frac{1}{4} = \frac{3}{4}$.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.5
+  difficulty: 3
+  prompt: x este în cadranul II și $\sin x = \frac{3}{5}$. Cât este cos x?
+  answer:
+    value: -0.8
+  verify:
+    sympy: -sqrt(1-9/25)
+  hints:
+  - Află |cos x| din identitatea fundamentală.
+  - În cadranul II cosinusul este negativ.
+  on_correct: $\cos x = −\frac{4}{5}$.
+  on_wrong:
+  - match: 0.8
+    feedback: În cadranul II cosinusul este negativ.
+    misconception: semn-ignorat-cadran
+serves:
+- IX.CS.3.5

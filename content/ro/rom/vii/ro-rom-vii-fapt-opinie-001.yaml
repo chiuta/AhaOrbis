@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-vii-fapt-opinie-001
+title: Fapt sau opinie? Ce putem verifica
+concepts:
+- rom.d1-2
+misconceptions:
+- id: opinie-fapt
+  description: Elevul consideră fapt orice enunț rostit cu convingere sau care conține o informație.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.2
+  difficulty: 1
+  prompt: Care enunț este un **fapt**?
+  options:
+  - id: a
+    text: Capitala României este București.
+  - id: b
+    text: București este cel mai frumos oraș.
+    feedback: '„Cel mai frumos” depinde de gustul fiecăruia: este opinie.'
+    misconception: opinie-fapt
+  - id: c
+    text: Toți se vor muta la București.
+    feedback: Este o presupunere, nu o informație verificabilă.
+  answer:
+    correct:
+    - a
+  on_correct: Un fapt poate fi verificat.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.1.2
+  difficulty: 2
+  prompt: Care enunț este o **opinie**?
+  options:
+  - id: a
+    text: Filmul acesta este plictisitor.
+  - id: b
+    text: Filmul durează două ore.
+    feedback: 'Durata se poate verifica: este fapt.'
+    misconception: opinie-fapt
+  - id: c
+    text: Filmul a fost lansat în 2019.
+    feedback: 'Data lansării se poate verifica: este fapt.'
+  answer:
+    correct:
+    - a
+  on_correct: „Plictisitor” exprimă o apreciere personală.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.2
+  prompt: '**Fapt:** informație care poate fi verificată. **Opinie:** apreciere personală, care depinde de cel care vorbește. Indicii pentru opinie: „cred că”, „cel mai”, „frumos”, „plictisitor”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.2
+  difficulty: 2
+  prompt: Care enunț amestecă un fapt cu o opinie?
+  options:
+  - id: a
+    text: Apa fierbe la 100 °C la nivelul mării, la presiune normală.
+    feedback: Este doar un fapt.
+  - id: b
+    text: Apa fierbe la 100 °C la nivelul mării, deci ceaiul este cea mai bună băutură.
+  - id: c
+    text: Ceaiul este cea mai bună băutură din lume pentru oricine.
+    feedback: Este doar o opinie.
+    misconception: opinie-fapt
+  answer:
+    correct:
+    - b
+  on_correct: Prima parte este fapt, a doua este opinie.
+  review_card: true
+serves:
+- VII.CS.1.2

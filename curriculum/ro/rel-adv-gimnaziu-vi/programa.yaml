@@ -1,0 +1,198 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie adventist de ziua a șaptea, OMEN 3393/2017) read through the ministry-site copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-adv-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul adventist de ziua a șaptea, clasa a VI-a
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele a V-a – a VIII-a, cultul adventist de ziua a șaptea, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/07.03.2017); copie de pe site-ul Centrului Național de Politici și Evaluare în Educație (rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/gimnazial/21102024/3393_RELIGII%20MINORIT%C4%82%C8%9AI.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the ministry-site copy of Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017 (file '3393_RELIGII MINORITĂȚI.pdf', rocnee.eu, supplied by the user from his browser); the section of cultul adventist de ziua a șaptea was read; not compared with the Monitorul Oficial page itself. Read for this class: the three general competences, all specific competences (verbatim, spelling normalised to comma-below diacritics) and the content table of this cult (domain titles and the main item titles; bracketed sub-themes are cut from titles longer than 120 characters, restored to the full wording of the source where the source text could be matched). The examples of learning activities and the methodological suggestions were not extracted. 1 hour per week (stated in the presentation note). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Prezentarea evenimentelor referitoare la viața și activitatea Mântuitorului Isus Hristos, pe baza textelor biblice
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Integrarea conceptelor religioase în prezentarea orală sau în scris a unor evenimente religioase, istorice, culturale studiate
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Selectarea de informații adecvate din surse și mijloace variate de informare, pentru prezentarea unor fapte și evenimente cu relevanță moral-religioasă
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Identificarea unor modele spirituale, în diferite texte (biblice, religioase, laice) studiate
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Relaționarea pozitivă cu colegii pentru rezolvarea unor activități, sarcini de învățare, situații-problemă, utilizând reguli de comportament moral-religios
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Analizarea modurilor de manifestare a diversității religioase în viața personală, a grupurilor și a comunității de apartenență
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Exprimarea de opinii personale cu privire la idei, fapte și evenimente spirituale din viața proprie și a comunității
+- id: VI.CS.3.3
+  cg: CG.3
+  text: Prezentarea modului de celebrare a diferitelor sărbători, în viața personală și în comunitățile de apartenență
+domenii:
+- id: D1
+  area: om-societate
+  title: Domnul Isus Hristos – Dumnezeul întrupat
+  items:
+  - Emanuel – Dumnezeu cu noi
+  - Pregătirea pentru lucrare (botezul lui Isus; ispitirile; alegerea primilor ucenici)
+  - Împlinirea nevoilor oamenilor (nunta din Cana; întâlnirea cu femeia samariteană; fericirile)
+- id: D2
+  area: om-societate
+  title: Domnul Isus Hristos - Împărat și Domn
+  items:
+  - Momente finale ale trăirii pe pământ (intrarea în Ierusalim; Cina cea de taină; judecata lui Hristos)
+  - Pregătirea creștinului pentru împlinirea speranței
+  - Lucrarea din cer
+- id: D3
+  area: om-societate
+  title: Viața de creștin – viață practică
+  items:
+  - Cetățeni ai Împărăției (sarea pământului; lumina lumii; să nu judeci; să-ți iubești vrăjmașii)
+  - Răspândirea Evangheliei
+  - Principii pentru viața personală și de familie (ce înseamnă iubirea de Dumnezeu; ce înseamnă iubirea de aproape)
+  - Creștinul și semenii (de ce sunt importante blândețea și bunătatea)
+- id: D4
+  area: om-societate
+  title: Biserica primară și lucrarea lui Dumnezeu în ea
+  items:
+  - Misiune
+  - Puterea rugăciunii (transformarea ucenicilor în urmași gata să-și dea viața pentru Hristos; vindecări; minuni)
+  - Pavel, un exemplu de urmat
+concepte:
+- id: rel.vi-d1-1
+  domain: D1
+  title: Emanuel – Dumnezeu cu noi
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.1
+- id: rel.vi-d1-2
+  domain: D1
+  title: Pregătirea pentru lucrare (botezul lui Isus; ispitirile; alegerea primilor ucenici)
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.vi-d1-1
+- id: rel.vi-d1-3
+  domain: D1
+  title: Împlinirea nevoilor oamenilor (nunta din Cana; întâlnirea cu femeia samariteană; fericirile)
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.vi-d1-2
+- id: rel.vi-d2-1
+  domain: D2
+  title: Momente finale ale trăirii pe pământ (intrarea în Ierusalim; Cina cea de taină; judecata lui Hristos)
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D2.1
+- id: rel.vi-d2-2
+  domain: D2
+  title: Pregătirea creștinului pentru împlinirea speranței
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.vi-d2-1
+- id: rel.vi-d2-3
+  domain: D2
+  title: Lucrarea din cer
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.vi-d2-2
+- id: rel.vi-d3-1
+  domain: D3
+  title: Cetățeni ai Împărăției (sarea pământului; lumina lumii; să nu judeci; să-ți iubești vrăjmașii)
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D3.1
+- id: rel.vi-d3-2
+  domain: D3
+  title: Răspândirea Evangheliei
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.vi-d3-1
+- id: rel.vi-d3-3
+  domain: D3
+  title: Principii pentru viața personală și de familie (ce înseamnă iubirea de Dumnezeu; ce înseamnă iubirea de aproape)
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.vi-d3-2
+- id: rel.vi-d3-4
+  domain: D3
+  title: Creștinul și semenii (de ce sunt importante blândețea și bunătatea)
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.vi-d3-3
+- id: rel.vi-d4-1
+  domain: D4
+  title: Misiune
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D4.1
+- id: rel.vi-d4-2
+  domain: D4
+  title: Puterea rugăciunii (transformarea ucenicilor în urmași gata să-și dea viața pentru Hristos; vindecări; minuni)
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.vi-d4-1
+- id: rel.vi-d4-3
+  domain: D4
+  title: Pavel, un exemplu de urmat
+  serves:
+  - VI.CS.3.3
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.vi-d4-2

@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-cs-filologie-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-x-aliteratie-asonanta-001
+title: 'Figuri de sunet: aliterația și asonanța'
+concepts:
+- rom.fx-d2-2
+misconceptions:
+- id: aliteratie-asonanta
+  description: Elevul confundă aliterația (repetarea consoanelor) cu asonanța (repetarea vocalelor).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.2
+  difficulty: 1
+  prompt: „Șoapta șerpuiește șovăielnic.” Care figură de sunet apare?
+  options:
+  - id: a
+    text: asonanță (repetarea vocalei)
+    feedback: Aici se repetă o consoană.
+    misconception: aliteratie-asonanta
+  - id: b
+    text: antiteză
+    feedback: Nu există opoziție de sens.
+  - id: c
+    text: aliterație (repetarea consoanei ș)
+  answer:
+    correct:
+    - c
+  on_correct: Repetarea aceleiași consoane este aliterație.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.3.2
+  difficulty: 2
+  prompt: Sortează secvențele după sunetul care se repetă cel mai vizibil.
+  items:
+  - id: i1
+    text: Zarva zilei zădărnicește zborul
+  - id: i2
+    text: Un fum tulbure urcă pustiu
+  - id: i3
+    text: Vântul vuiește vijelios
+  - id: i4
+    text: Liniștea mării înfiorată
+  categories:
+  - id: c1
+    text: aliterație
+  - id: c2
+    text: asonanță
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Aliterația repetă consoane; asonanța repetă vocale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.2
+  prompt: '**Figurile de sunet** creează expresivitate prin repetarea sunetelor: **aliterația** repetă consoane, **asonanța** repetă vocale. Ele susțin ritmul și sugerează stări (de exemplu, șuierătoare pentru vânt).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.2
+  difficulty: 1
+  prompt: 'Într-un vers se repetă intenționat aceeași vocală (de exemplu „a”). Ce figură de sunet apare?'
+  options:
+  - id: a
+    text: asonanță
+  - id: b
+    text: aliterație
+    feedback: Aliterația repetă consoane, nu vocale.
+  - id: c
+    text: comparație
+    feedback: Comparația leagă două elemente printr-un termen de comparație; nu are legătură cu sunetele.
+  answer:
+    correct:
+    - a
+  on_correct: Repetarea unei vocale este asonanță.
+  review_card: true
+serves:
+- X.CS.3.2

@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-bap-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-sinceritate-001
+title: Sinceritate sau ipocrizie?
+concepts:
+- rel.bap-d4-3
+misconceptions:
+- id: sinceritate-brutala
+  description: Elevul crede că sinceritatea înseamnă să spui orice, oricând, fără să-ți pese de celălalt.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Găsești pe stradă un portofel cu acte și bani. Care este alegerea cinstită?
+  options:
+  - id: a
+    text: Păstrez banii și arunc portofelul cu actele
+    feedback: Banii nu sunt ai tăi.
+  - id: b
+    text: Încerc să dau portofelul proprietarului sau îl predau la poliție
+  - id: c
+    text: Nu fac nimic și plec mai departe
+    feedback: Poți ajuta, iar a ignora situația nu rezolvă nimic.
+  answer:
+    correct:
+    - b
+  on_correct: Cinstea înseamnă să nu iei ce nu îți aparține.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Ai uitat tema acasă. Care răspuns către profesor este sincer?
+  options:
+  - id: a
+    text: „Mi-a mâncat-o câinele.”
+    feedback: Este o minciună.
+  - id: b
+    text: „Am uitat-o acasă și o aduc mâine.”
+  - id: c
+    text: „Nu am avut cum, nu e vina mea.”
+    feedback: Nu îți asumi responsabilitatea.
+  answer:
+    correct:
+    - b
+  on_correct: Sincer înseamnă adevărat și asumat.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: '**Sinceritatea** înseamnă să spui adevărul și să te porți în acord cu ceea ce gândești. **Ipocrizia** înseamnă să pari altfel decât ești. Sinceritatea se spune cu respect pentru celălalt: nu înseamnă să rănești pe cineva fără motiv.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Un coleg te întreabă ce părere ai despre proiectul lui, care are greșeli. Ce răspuns este sincer și respectuos?
+  options:
+  - id: a
+    text: „Ideea e bună; ai greșit la calcule, hai să le corectăm.”
+  - id: b
+    text: „E groaznic, nu te pricepi deloc la așa ceva.”
+    feedback: Răspunsul este dur, nu util.
+    misconception: sinceritate-brutala
+  - id: c
+    text: „E perfect, bravo!” (deși nu crezi chiar asta)
+    feedback: Este o minciună, deci ipocrizie.
+  answer:
+    correct:
+    - a
+  on_correct: Spui adevărul cu respect și ajuți.
+  review_card: true
+serves:
+- IX.CS.2.2

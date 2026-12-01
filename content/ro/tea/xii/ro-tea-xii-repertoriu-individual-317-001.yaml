@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-repertoriu-individual-317-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-xii-repertoriu-individual-317-001
+title: 'Structura programei: Repertoriu individual, clasa a XII-a'
+concepts:
+- tea.repertoriu-individual-317-xii-d1-1
+- tea.repertoriu-individual-317-xii-d2-1
+misconceptions:
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: În clasa a XII-a, cât este alocarea săptămânală a disciplinei Repertoriu individual în programa oficială?
+  options:
+  - id: a
+    text: 1 oră
+  - id: b
+    text: 2 ore
+    feedback: 'Verifică tabelul de timp al programei: 1 oră.'
+    misconception: ore-confundate
+  - id: c
+    text: 3 ore
+    feedback: Programa clasei a XII-a prevede 1 oră pe săptămână, nu 3 ore.
+    misconception: ore-confundate
+  answer:
+    correct:
+    - a
+  on_correct: Clasa a XII-a are 1 oră pe săptămână la această disciplină.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a XII-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'XII.CS.2.1: Execuția autonomă a procesului de asumare a mecanismelor de gândire'
+  - id: i2
+    text: 'XII.CS.3.1: Dezvoltarea mijloacelor de expresie vocală'
+  - id: i3
+    text: 'XII.CS.1.2: Selecția critică a textelor considerate adecvate pentru constituirea unui repertoriu individual și a unui moment scenic în urma unei analize aprofundate'
+  - id: i4
+    text: 'XII.CS.1.1: Organizarea autonomă a procesului de lectură și cercetare-documentare'
+  categories:
+  - id: c1
+    text: 'CG.1: Cercetarea pentru selecția unor texte cu potențial scenic în vederea alcătuirii repertoriului individual'
+  - id: c2
+    text: 'CG.2: Operarea cu instrumente specifice artei actorului în lucrul individual'
+  - id: c3
+    text: 'CG.3: Utilizarea mijloacelor de expresie specifice artei actorului'
+  answer:
+    assign:
+      i1: c2
+      i2: c3
+      i3: c1
+      i4: c1
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: XII.CS.2.1 la CG.2; XII.CS.3.1 la CG.3; XII.CS.1.2 la CG.1; XII.CS.1.1 la CG.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Reține structura clasei a XII-a la **Repertoriu individual**: competențe generale, apoi competențe specifice (8 în total; pe grupuri: CG.1: 3, CG.2: 3, CG.3: 2), apoi domenii de conținut. Un exemplu de lectură a codului: XII.CS.1.2 = clasa XII, grupul 1 (CG.1). Orele: 1 oră/săptămână. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 3
+  prompt: Câte competențe specifice din clasa a XII-a se leagă de competența generală CG.1, la Repertoriu individual?
+  options:
+  - id: a
+    text: '2'
+    feedback: Recitiți lista competențelor specifice; totalul corect este 3.
+    misconception: numar-confundat
+  - id: b
+    text: '4'
+    feedback: Sunt 3, nu 4.
+    misconception: numar-confundat
+  - id: c
+    text: '3'
+  answer:
+    correct:
+    - c
+  on_correct: În clasa a XII-a, 3 competențe specifice se leagă de CG.1.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.1.3

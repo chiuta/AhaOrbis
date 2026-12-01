@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-adv-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10advi-d3-1
+- rel.z10advi-d3-2
+- rel.z10advi-d1-1
+id: ro-rel-i-adv-domenii-001
+title: 'Domeniile programei de Religie (adventist de ziua a șaptea), clasa I: unde se așază temele'
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - I.CS.1.1
+  difficulty: 1
+  prompt: Profesorul de Religie pregătește lecția „Domnul Iisus Hristos – un Dumnezeu pentru noi și cu noi” (cultul adventist de ziua a șaptea, clasa I). Sub ce domeniu al programei o trece în planificare?
+  options:
+  - id: a
+    text: Prezența lui Dumnezeu în mijlocul poporului Său
+  - id: b
+    text: Dumnezeu – Părintele nostru Creator și Eliberator
+    feedback: Aici se grupează teme precum „Dumnezeu – Creatorul tuturor lucrurilor”; domeniul „Dumnezeu – Părintele nostru Creator și Eliberator” nu este cel căutat.
+    misconception: amestec-domenii
+  - id: c
+    text: Relația cu semenii – Domnul Iisus Hristos, Modelul suprem
+    feedback: Aici se grupează teme precum „Istoria vieții Domnului Iisus prezentată în Evanghelii – un model valabil și astăzi”; domeniul „Relația cu semenii – Domnul Iisus Hristos, Modelul suprem” nu este cel căutat.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Domnul Iisus Hristos – un Dumnezeu pentru noi și cu noi” se planifică în domeniul „Prezența lui Dumnezeu în mijlocul poporului Său” (al treilea din 4).
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - I.CS.1.2
+  difficulty: 2
+  prompt: Fiecare temă din programa de Religie (cultul adventist de ziua a șaptea, clasa I) aparține unui singur domeniu. Alege domeniul potrivit pentru fiecare temă.
+  items:
+  - id: i1
+    text: Vestirea nașterii lui Ioan Botezătorul și a Domnului Hristos
+  - id: i2
+    text: Istoria vieții Domnului Iisus prezentată în Evanghelii – un model valabil și astăzi
+  - id: i3
+    text: Iisus în relație cu Tatăl ceresc
+  - id: i4
+    text: Un Dumnezeu preocupat de nevoile neamului omenesc
+  categories:
+  - id: c1
+    text: Prezența lui Dumnezeu în mijlocul poporului Său
+  - id: c2
+    text: Relația cu semenii – Domnul Iisus Hristos, Modelul suprem
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c1
+  on_correct: Domeniul „Prezența lui Dumnezeu în mijlocul poporului Său” cuprinde aici „Un Dumnezeu preocupat de nevoile neamului omenesc” și „Vestirea nașterii lui Ioan Botezătorul și a Domnului Hristos”; domeniul „Relația cu semenii – Domnul Iisus Hristos, Modelul suprem” cuprinde „Istoria vieții Domnului Iisus prezentată în Evanghelii – un model valabil și astăzi” și „Iisus în relație cu Tatăl ceresc”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - I.CS.1.1
+  prompt: 'Pentru clasa I (cultul adventist de ziua a șaptea), programa de Religie grupează cele 22 teme în 4 domenii: „Dumnezeu – Părintele nostru Creator și Eliberator” (5 teme); „Personajele biblice – experiențe minunate alături de Dumnezeu” (7 teme); „Prezența lui Dumnezeu în mijlocul poporului Său” (6 teme); „Relația cu semenii – Domnul Iisus Hristos, Modelul suprem” (4 teme). Reține un reper: în domeniul „Dumnezeu – Părintele nostru Creator și Eliberator” prima temă este „Dumnezeu – Creatorul tuturor lucrurilor”, iar ultima „Credincioșie și salvare”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - I.CS.1.1
+  difficulty: 2
+  prompt: Pentru domeniul „Dumnezeu – Părintele nostru Creator și Eliberator” (clasa I, cultul adventist de ziua a șaptea), ce temă poate fi inclusă în planificare?
+  options:
+  - id: a
+    text: Magii și fuga în Egipt
+    feedback: Tema „Magii și fuga în Egipt” este în domeniul „Prezența lui Dumnezeu în mijlocul poporului Său”, nu în „Dumnezeu – Părintele nostru Creator și Eliberator”.
+    misconception: amestec-domenii
+  - id: b
+    text: Dumnezeu – Creatorul tuturor lucrurilor
+  - id: c
+    text: Istoria familiilor patriarhilor
+    feedback: Tema „Istoria familiilor patriarhilor” este în domeniul „Personajele biblice – experiențe minunate alături de Dumnezeu”, nu în „Dumnezeu – Părintele nostru Creator și Eliberator”.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - b
+  on_correct: „Dumnezeu – Creatorul tuturor lucrurilor” este o temă a domeniului „Dumnezeu – Părintele nostru Creator și Eliberator”, primul domeniu din programă.
+serves:
+- I.CS.1.1
+- I.CS.1.2

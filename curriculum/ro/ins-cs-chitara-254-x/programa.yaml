@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-chitara-254-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Chitară (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Chitară (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 254 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 254
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 254) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared with the page layout. Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited on 2026-12-01 against the page layout of the source: domains are the printed content-table rows and items their first-level bullets (3 domains, 8 items; page headers, specialisation-column text and the repertoire tables are not content); concept-to-CS links are assigned by theme (project layer), no longer a rotation."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Perfecționarea tehnicii de mână stângă și dreaptă în adaptata la interpretări diferite
+- id: X.CS.1.2
+  cg: CG.1
+  text: Aplicarea semnelor de expresie, tempo și dinamică în interpretare
+- id: X.CS.1.3
+  cg: CG.1
+  text: Analiza formelor muzicale ale lucrărilor interpretate
+- id: X.CS.2.1
+  cg: CG.2
+  text: Exprimarea intențiilor muzicale prin frazare, dinamică și calitatea sunetului
+- id: X.CS.2.2
+  cg: CG.2
+  text: Dezvoltarea expresivității prin vibrato, legato și tehnici de mână dreaptă
+- id: X.CS.2.3
+  cg: CG.2
+  text: Pregătirea în vederea prezentării repertoriului abordat în fața publicului
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - controlul mâinii drepte în executarea de arpegii complexe, pasaje scalare și acorduri simultane
+  - dezvoltarea preciziei mâinii stângi în primele sapte poziții, vibrato expresiv și glissando
+  - 'tehnica mâinii stângi: vibrato expresiv, schimbări de poziție sigure și precise, acorduri complexe (3–5 sunete simultan)'
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - citirea partiturii complexe, cu semne de expresie multiple
+  - recunoaștere auditivă a intervalelor și progresiilor armonice complexe
+  - frazarea, evidențierea punctului culminant și ornamentația în discursul interpretativ
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - audierea critică a interpretărilor consacrate și analiza detaliată a tehnicii și expresivității
+  - corelarea muzicii cu literatura și arta epocii (teme și stiluri)
+concepte:
+- id: ins.chitara-254-x-d1-1
+  domain: D1
+  title: Elemente de tehnică instrumentală
+  serves:
+  - X.CS.1.1
+  - X.CS.2.2
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+- id: ins.chitara-254-x-d2-1
+  domain: D2
+  title: Elemente de limbaj muzical
+  serves:
+  - X.CS.1.2
+  - X.CS.1.3
+  - X.CS.2.1
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+- id: ins.chitara-254-x-d3-1
+  domain: D3
+  title: Aspecte culturale muzicale și interdisciplinare
+  serves:
+  - X.CS.2.3
+  covers:
+  - D3.1
+  - D3.2

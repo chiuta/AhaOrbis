@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-cde-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10cdei-d2-1
+id: ro-rel-i-cde-domenii-001
+title: 'Domeniile programei, clasa I: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie (cultul creștin după evanghelie, clasa I), tema „Omul este ființa care crede în Dumnezeu” face parte din domeniul...
+  options:
+  - id: a
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Omul este ființa care are nevoie de Dumnezeu”.
+    misconception: domeniu-confuz
+  - id: b
+    text: Dumnezeu se face cunoscut omului
+  - id: c
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Omul se roagă lui Dumnezeu pentru sine și pentru alții”.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Omul este ființa care crede în Dumnezeu” apare în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - I.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: 'La clasa I, așază fiecare temă în domeniul programei de Religie din care face parte: „Iubirea lui Dumnezeu și răspunsul omului” sau „Viața creștinului împreună cu semenii”.'
+  items:
+  - id: i1
+    text: Omul este ființa care are nevoie de Dumnezeu
+  - id: i2
+    text: Îi pot aduce laudă lui Dumnezeu pentru creația Sa
+  - id: i3
+    text: Omul se roagă lui Dumnezeu pentru sine și pentru alții
+  - id: i4
+    text: Să-nveți să te rogi tu însuți
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Viața creștinului împreună cu semenii
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Omul este ființa care are nevoie de Dumnezeu” și „Îi pot aduce laudă lui Dumnezeu pentru creația Sa” țin de domeniul „Iubirea lui Dumnezeu și răspunsul omului”; „Omul se roagă lui Dumnezeu pentru sine și pentru alții” și „Să-nveți să te rogi tu însuți” țin de domeniul „Viața creștinului împreună cu semenii”.
+  serves:
+  - I.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În clasa I, programa de Religie (cultul creștin după evanghelie) are 48 teme, împărțite în patru domenii: „Iubirea lui Dumnezeu și răspunsul omului” – 17 teme; „Dumnezeu se face cunoscut omului” – 9 teme; „Viața creștinului împreună cu semenii” – 14 teme; „Mari sărbători creștine” – 8 teme. Prima temă a programei este „Omul este ființa care are nevoie de Dumnezeu”, iar ultima este „Cântările Învierii”. Orice temă o poți așeza căutând mai întâi domeniul în care apare.'
+  serves:
+  - I.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: La clasa I, în care dintre cele patru domenii ale programei de Religie se află tema „Cântările Învierii”?
+  options:
+  - id: a
+    text: Mari sărbători creștine
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Omul este ființa care are nevoie de Dumnezeu”.
+  - id: c
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Omul se roagă lui Dumnezeu pentru sine și pentru alții”.
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Cântările Învierii” încheie programa din clasa I, în domeniul „Mari sărbători creștine”.
+  serves:
+  - I.CS.3.1
+serves:
+- I.CS.3.1

@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-dictie-314-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-x-dictie-314-001
+title: 'Structura programei: Dicție, clasa a X-a'
+concepts:
+- tea.dictie-314-x-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'Pregătești anul final de studiu la Dicție (clasa a X-a) și verifici cum se leagă X.CS.1.1 («Aplică tehnica respirației costo-diafragmatice (toracic-inferioare) susținând un text») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: 'CG.2: Îmbunătățește claritatea și expresivitatea vorbirii'
+    feedback: 'CG.2 este o altă competență generală a programei de Dicție; X.CS.1.1 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.3: Ajustează performanța verbo-vocală'
+    feedback: 'CG.3 este o altă competență generală a programei de Dicție; X.CS.1.1 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.1: Utilizează tehnici de respirație și emisie vocală'
+  answer:
+    correct:
+    - c
+  on_correct: 'La Dicție, în clasa a X-a, X.CS.1.1 este legată de CG.1, adică «Utilizează tehnici de respirație și emisie vocală».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: 'În programa de Dicție pentru clasa a X-a, competența specifică X.CS.1.2 are textul «Calibrează plasarea sunetului cu caracteristicile acestuia». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: 'CG.2: Îmbunătățește claritatea și expresivitatea vorbirii'
+    feedback: 'Acesta este textul lui CG.2; în programa de Dicție, X.CS.1.2 nu se leagă de CG.2, ci de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.3: Ajustează performanța verbo-vocală'
+    feedback: 'Acesta este textul lui CG.3; în programa de Dicție, X.CS.1.2 nu se leagă de CG.3, ci de CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.1: Utilizează tehnici de respirație și emisie vocală'
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: în programa de Dicție pentru clasa a X-a, X.CS.1.2 se leagă de CG.1, «Utilizează tehnici de respirație și emisie vocală».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: '**Dicție**, clasa a X-a, este organizată în 3 competențe generale, 8 competențe specifice și 4 domenii de conținut (D1–D4). O competență specifică precum X.CS.1.3 («Experimentează libertatea vocală») nu stă singură, ci se leagă de CG.1. Folosește această structură când alegi tema și competențele de exersat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 3
+  prompt: 'La planificarea unei teme de Dicție pentru clasa a X-a, trebuie precizată competența generală vizată de X.CS.1.3: «Experimentează libertatea vocală». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: 'CG.1: Utilizează tehnici de respirație și emisie vocală'
+  - id: b
+    text: 'CG.3: Ajustează performanța verbo-vocală'
+    feedback: 'Textul indică CG.3, dar în programa clasei a X-a competența X.CS.1.3 aparține lui CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.2: Îmbunătățește claritatea și expresivitatea vorbirii'
+    feedback: 'Textul indică CG.2, dar în programa clasei a X-a competența X.CS.1.3 aparține lui CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Pentru Dicție, clasa a X-a, X.CS.1.3 contribuie la CG.1: «Utilizează tehnici de respirație și emisie vocală».'
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

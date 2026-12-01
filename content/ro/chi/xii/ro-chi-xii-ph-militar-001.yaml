@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-militar-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-xii-ph-militar-001
+title: pH-ul soluțiilor de baze tari
+concepts:
+- chi.xii-d4-4
+misconceptions:
+- id: ph-baza-direct
+  description: Elevul leagă greșit pH și pOH (diferență sau produs în loc de sumă) sau calculează pH-ul unei baze tari direct ca -lg c.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.3.4
+  difficulty: 1
+  prompt: La $25\ ^\circ\mathrm{C}$, în orice soluție apoasă, produsul ionic al apei este $K_w=10^{-14}$. Ce relație leagă pH-ul și pOH-ul soluției?
+  options:
+  - id: a
+    text: $\mathrm{pH}-\mathrm{pOH}=14$
+    feedback: 'Diferența nu este constantă: dacă pH-ul crește, pOH-ul scade, deci suma lor rămâne 14.'
+    misconception: ph-baza-direct
+  - id: b
+    text: $\mathrm{pH}+\mathrm{pOH}=14$
+  - id: c
+    text: $\mathrm{pH}\cdot\mathrm{pOH}=14$
+    feedback: Logaritmarea produsului $[\mathrm{H_3O^+}]\cdot[\mathrm{HO^-}]=10^{-14}$ dă o sumă, nu un produs.
+  answer:
+    correct:
+    - b
+  on_correct: Din $[\mathrm{H_3O^+}]\cdot[\mathrm{HO^-}]=10^{-14}$ rezultă $\mathrm{pH}+\mathrm{pOH}=14$ la $25\ ^\circ\mathrm{C}$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.5.4
+  difficulty: 2
+  prompt: Care este pH-ul unei soluții de hidroxid de sodiu $10^{-2}\ \text{mol/L}$ (bază tare monoprotică) la $25\ ^\circ\mathrm{C}$?
+  answer:
+    value: 12
+  verify:
+    sympy: 14+log(10**-2,10)
+  hints:
+  - Baza tare este disociată total, deci $[\mathrm{HO^-}]$ este egală cu concentrația bazei; calculează întâi pOH.
+  on_correct: $\mathrm{pOH}=-\lg10^{-2}=2$, deci $\mathrm{pH}=14-2=12$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.4
+  prompt: 'Pentru o bază tare monoprotică, disociată total, $[\mathrm{HO^-}]=c_{\text{bază}}$. Se calculează $\mathrm{pOH}=-\lg c$, apoi $\mathrm{pH}=14-\mathrm{pOH}$ la $25\ ^\circ\mathrm{C}$. Soluțiile cu $\mathrm{pH}>7$ sunt bazice. Aceeași metodă, în sens invers, se aplică acizilor tari: acolo pH-ul rezultă direct din $-\lg c$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.5.4
+  difficulty: 3
+  prompt: Se dizolvă $4\ \text{g}$ de hidroxid de sodiu ($M=40\ \text{g/mol}$) în apă, până la $1\ \text{L}$ de soluție. Care este pH-ul soluției la $25\ ^\circ\mathrm{C}$?
+  answer:
+    value: 13
+  verify:
+    sympy: 14+log((4/40)/1,10)
+  hints:
+  - 'Află mai întâi concentrația molară: $c=n/V=m/(M\cdot V)$.'
+  on_correct: $c=4/(40\cdot1)=0{,}1\ \text{mol/L}$, $\mathrm{pOH}=1$, deci $\mathrm{pH}=14-1=13$.
+serves:
+- XII.CS.3.4
+- XII.CS.5.4

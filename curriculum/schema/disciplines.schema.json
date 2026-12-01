@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:heurion:schema:disciplines:0.2",
+  "title": "Heurion discipline registry (schema 0.2)",
+  "type": "object",
+  "required": ["schema", "areas", "disciplines"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "heurion/disciplines@0.2" },
+    "basis": { "type": "string" },
+    "areas": {
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["id", "ro", "en"], "additionalProperties": false,
+        "properties": { "id": { "type": "string", "pattern": "^[a-z]+(-[a-z]+)*$" }, "ro": { "type": "string" }, "en": { "type": "string" } } }
+    },
+    "disciplines": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["code", "ro", "en", "area", "levels", "status", "step_profile", "authoring"],
+        "additionalProperties": false,
+        "properties": {
+          "code": { "type": "string", "pattern": "^[a-z]{2,4}$", "description": "Used in lesson ids and programme.discipline. Never reused." },
+          "ro": { "type": "string" },
+          "en": { "type": "string" },
+          "area": { "type": "string" },
+          "levels": {
+            "type": "array", "minItems": 1,
+            "items": { "type": "object", "required": ["level", "grades"], "additionalProperties": false,
+              "properties": { "level": { "enum": ["primar", "gimnaziu", "liceu"] }, "grades": { "type": "string" } } }
+          },
+          "status": { "enum": ["seeded", "planned", "later", "out-of-scope"], "description": "seeded = a programme file exists (official, or a marked outline) with at least one draft lesson; planned = in scope for v1.x; later = in scope, after planned ones; out-of-scope = deliberately excluded (reason in authoring)." },
+          "step_profile": { "type": "array", "minItems": 1, "items": { "enum": ["explain","numeric","expression","choice","reorder","match","categorize","fill","text","select-text","hotspot","manipulate","plot","code","reflect"] } },
+          "widgets": { "type": "array", "items": { "type": "string" } },
+          "authoring": { "type": "string", "description": "What is hard or risky about teaching this discipline in the format; what reviewers must check." },
+          "review_panel": { "enum": ["standard", "extended"], "description": "extended = sensitive or contested subject matter (spec 08 §8.8)." },
+          "variants": { "type": "array", "items": { "type": "string" } },
+          "verify": { "type": "boolean", "description": "true = grade ranges/names must be reconciled with the framework plans (OMEC 4350/2025 and the gimnaziu/primar plans) by the curriculum steward." }
+        }
+      }
+    }
+  }
+}

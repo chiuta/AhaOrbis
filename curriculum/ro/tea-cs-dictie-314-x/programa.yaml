@@ -1,0 +1,209 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-dictie-314-x
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Dicție, filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Dicție, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 314 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 314
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 8 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 314) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the cadre plan, Anexa nr. 15 la OMEC 4350/2025 (plan-cadru liceal vocațional, arta actorului): Dicție = 1 in IX and X. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    X: 1
+competente_generale:
+- id: CG.1
+  text: Utilizează tehnici de respirație și emisie vocală
+- id: CG.2
+  text: Îmbunătățește claritatea și expresivitatea vorbirii
+- id: CG.3
+  text: Ajustează performanța verbo-vocală
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Aplică tehnica respirației costo-diafragmatice (toracic-inferioare) susținȃnd un text
+- id: X.CS.1.2
+  cg: CG.1
+  text: Calibrează plasarea sunetului cu caracteristicile acestuia
+- id: X.CS.1.3
+  cg: CG.1
+  text: Experimentează libertatea vocală
+- id: X.CS.2.1
+  cg: CG.2
+  text: Adaptează caracteristicile vorbirii utilizând un text dat
+- id: X.CS.2.2
+  cg: CG.2
+  text: Urmărește fluența și libertatea vorbirii
+- id: X.CS.2.3
+  cg: CG.2
+  text: Dezvoltă expresivitatea verbo-vocală
+- id: X.CS.3.1
+  cg: CG.3
+  text: Dezvoltă principii specifice de pregătire (încălzire)
+- id: X.CS.3.2
+  cg: CG.3
+  text: Adaptează normele generale de antrenament la nevoile propri
+domenii:
+- id: D1
+  area: Arte
+  title: Tehnici de respirație și emisie vocală
+  items:
+  - respirația condusă. tehnica inspirației mixte (buco-nazală); comportamentele aparatului fonator în timpul antrenamentului asumat în mod conștient; poziționarea sunetului; frecvența sunetului; amplitudinea sunetului; acoperirea sunetului.
+- id: D2
+  area: Arte
+  title: Expresivitatea vorbirii
+  items:
+  - tonalitatea vorbirii
+  - intensitatea vorbirii
+  - tempoul vorbirii
+  - volubilitatea
+  - pauza
+  - logica textului
+- id: D3
+  area: Arte
+  title: Improvizație și libertate verbo-vocală
+  items:
+  - libertatea verbo-vocală
+  - improvizația verbo-vocală
+  - relația dintre libertate și constrângeri în arta actorului
+- id: D4
+  area: Arte
+  title: Antrenamentul și pregătirea pentru performanța verbo-vocală arta actorului
+  items:
+  - 'pregătirea (încălzirea): principii și rol'
+  - etapele generale ale antrenamentului
+  - importanța rutinei
+  - rolul autocorectării în progresul individual
+concepte:
+- id: tea.dictie-314-x-d1-1
+  domain: D1
+  title: Tehnici de respirație și emisie vocală
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: tea.dictie-314-x-d2-1
+  domain: D2
+  title: tonalitatea vorbirii
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: tea.dictie-314-x-d2-2
+  domain: D2
+  title: intensitatea vorbirii
+  serves:
+  - X.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - tea.dictie-314-x-d2-1
+- id: tea.dictie-314-x-d2-3
+  domain: D2
+  title: tempoul vorbirii
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - tea.dictie-314-x-d2-2
+- id: tea.dictie-314-x-d2-4
+  domain: D2
+  title: volubilitatea
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - tea.dictie-314-x-d2-3
+- id: tea.dictie-314-x-d2-5
+  domain: D2
+  title: pauza
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.5
+  prerequisites:
+  - tea.dictie-314-x-d2-4
+- id: tea.dictie-314-x-d2-6
+  domain: D2
+  title: logica textului
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.6
+  prerequisites:
+  - tea.dictie-314-x-d2-5
+- id: tea.dictie-314-x-d3-1
+  domain: D3
+  title: libertatea verbo-vocală
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.1
+- id: tea.dictie-314-x-d3-2
+  domain: D3
+  title: improvizația verbo-vocală
+  serves:
+  - X.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - tea.dictie-314-x-d3-1
+- id: tea.dictie-314-x-d3-3
+  domain: D3
+  title: relația dintre libertate și constrângeri în arta actorului
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - tea.dictie-314-x-d3-2
+- id: tea.dictie-314-x-d4-1
+  domain: D4
+  title: 'pregătirea (încălzirea): principii și rol'
+  serves:
+  - X.CS.1.3
+  covers:
+  - D4.1
+- id: tea.dictie-314-x-d4-2
+  domain: D4
+  title: etapele generale ale antrenamentului
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.2
+  prerequisites:
+  - tea.dictie-314-x-d4-1
+- id: tea.dictie-314-x-d4-3
+  domain: D4
+  title: importanța rutinei
+  serves:
+  - X.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - tea.dictie-314-x-d4-2
+- id: tea.dictie-314-x-d4-4
+  domain: D4
+  title: rolul autocorectării în progresul individual
+  serves:
+  - X.CS.2.3
+  covers:
+  - D4.4
+  prerequisites:
+  - tea.dictie-314-x-d4-3

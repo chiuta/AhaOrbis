@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-istoria-teatrului-romanesc-si-universal-316-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-xi-istoria-teatrului-romanesc-si-universal-316-001
+title: 'Structura programei: Istoria teatrului românesc și universal, clasa a XI-a'
+concepts:
+- tea.istoria-teatrului-romanesc-si-universal-316-xi-d1-1
+- tea.istoria-teatrului-romanesc-si-universal-316-xi-d1-2
+- tea.istoria-teatrului-romanesc-si-universal-316-xi-d1-3
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'La planificarea unei teme de Istoria teatrului românesc și universal pentru clasa a XI-a, trebuie precizată competența generală vizată de XI.CS.1.1: «Abordarea interdisciplinară a artelor, pentru a înțelege legătura dintre artă, cultură și societate». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare
+  - id: b
+    text: Interpretarea critică a unor informații utilizând achiziții specifice domeniului teatral
+    feedback: 'Textul indică CG.2, dar în programa clasei a XI-a competența XI.CS.1.1 aparține lui CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: Participarea la activități ce presupun responsabilitate în luarea deciziilor, contribuind la dezvoltarea personală
+    feedback: 'Textul indică CG.3, dar în programa clasei a XI-a competența XI.CS.1.1 aparține lui CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Pentru Istoria teatrului românesc și universal, clasa a XI-a, XI.CS.1.1 contribuie la CG.1: «Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'Pregătești anul final de studiu la Istoria teatrului românesc și universal (clasa a XI-a) și verifici cum se leagă XI.CS.1.2 («Înțelegerea limbajului teatral, interpretând textul dramatic și mijloacelor artistice utilizate în spectacol») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: Interpretarea critică a unor informații utilizând achiziții specifice domeniului teatral
+    feedback: 'CG.2 este o altă competență generală a programei de Istoria teatrului românesc și universal; XI.CS.1.2 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare
+  - id: c
+    text: Participarea la activități ce presupun responsabilitate în luarea deciziilor, contribuind la dezvoltarea personală
+    feedback: 'CG.3 este o altă competență generală a programei de Istoria teatrului românesc și universal; XI.CS.1.2 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'La Istoria teatrului românesc și universal, în clasa a XI-a, XI.CS.1.2 este legată de CG.1, adică «Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.3
+  prompt: 'Pentru **Istoria teatrului românesc și universal** (clasa a XI-a) programa îmbină 3 competențe generale cu 10 competențe specifice; conținutul se așază în 9 domenii de conținut (D1–D9). Exemplu de legătură: XI.CS.1.3, «Identificarea schimbărilor în structurile dramatice, tipurile de personaje și stilurile de interpretare», aparține lui CG.1. În planificarea unei teme, pornești de la domeniu și ajungi la competențele exersate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 3
+  prompt: 'Programa de Istoria teatrului românesc și universal (clasa a XI-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează XI.CS.1.3, «Identificarea schimbărilor în structurile dramatice, tipurile de personaje și stilurile de interpretare»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare
+  - id: b
+    text: Participarea la activități ce presupun responsabilitate în luarea deciziilor, contribuind la dezvoltarea personală
+    feedback: 'CG.3 acoperă alt aspect al pregătirii la Istoria teatrului românesc și universal; competența «Identificarea schimbărilor în structurile dramatice, tipurile de personaje și stilurile de interpretare» este sub CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: Interpretarea critică a unor informații utilizând achiziții specifice domeniului teatral
+    feedback: 'CG.2 acoperă alt aspect al pregătirii la Istoria teatrului românesc și universal; competența «Identificarea schimbărilor în structurile dramatice, tipurile de personaje și stilurile de interpretare» este sub CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'XI.CS.1.3 se află sub CG.1, «Operarea cu elemente de limbaj specific, abordând creații dramatice și spectaculare», în programa de Istoria teatrului românesc și universal a clasei a XI-a.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

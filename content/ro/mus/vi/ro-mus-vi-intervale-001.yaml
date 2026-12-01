@@ -1,0 +1,89 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-vi-intervale-001
+title: 'Intervale: câte trepte cuprinde?'
+concepts:
+- mus.d2-1
+misconceptions:
+- id: numara-extreme
+  description: Elevul nu numără și treptele de capăt când calculează un interval.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.2.1
+  difficulty: 1
+  prompt: Câte trepte are intervalul de **octavă** (numărând și notele extreme)?
+  options:
+  - id: a
+    text: șapte
+    feedback: "Se numără și treptele de capăt: do–do' are opt trepte."
+    misconception: numara-extreme
+  - id: b
+    text: opt
+  - id: c
+    text: șase
+    feedback: Octava cuprinde opt trepte, nu șase.
+  answer:
+    correct:
+    - b
+  on_correct: 'Octava: do re mi fa sol la si do.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.2.1
+  difficulty: 1
+  prompt: Intervalul **do–sol** cuprinde, numărând și extremele (do, re, mi, fa, sol), câte trepte?
+  answer:
+    value: 5
+  verify:
+    sympy: 5-1+1
+  hints:
+  - Numără treptele de la do până la sol, inclusiv.
+  on_correct: 'Do–sol are 5 trepte: este o cvintă.'
+  on_wrong:
+  - match: 4
+    feedback: '4 înseamnă că nu ai numărat și una dintre extreme: do, re, mi, fa, sol sunt 5 trepte.'
+    misconception: numara-extreme
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.2.1
+  prompt: '**Intervalul** se numește după numărul de trepte cuprinse, inclusiv extremele: secundă (2), terță (3), cvartă (4), cvintă (5), sextă (6), septimă (7), octavă (8).'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.2.1
+  difficulty: 1
+  prompt: Intervalul **do–la** cuprinde, numărând și extremele, câte trepte?
+  answer:
+    value: 6
+  verify:
+    sympy: 6-1+1
+  hints:
+  - Numără treptele de la do până la la, inclusiv.
+  on_correct: 'Do–la are 6 trepte: este o sextă.'
+  review_card: true
+  on_wrong:
+  - match: 5
+    feedback: '5 înseamnă că nu ai numărat și una dintre extreme: do, re, mi, fa, sol, la sunt 6 trepte.'
+    misconception: numara-extreme
+serves:
+- VI.CS.2.1

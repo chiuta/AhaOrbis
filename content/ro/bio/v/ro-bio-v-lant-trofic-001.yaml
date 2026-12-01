@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-bio-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-bio-v-lant-trofic-001
+title: 'Lanțul trofic: cine pe cine hrănește?'
+concepts:
+- bio.v-d1-2
+misconceptions:
+- id: planta-consumator
+  description: Elevul consideră plantele verzi consumatori, nu producători.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Ce rol are iarba într-un lanț trofic?
+  options:
+  - id: a
+    text: 'Consumator primar: se hrănește numai cu alte viețuitoare'
+    feedback: Plantele verzi sunt producători; consumatorii se hrănesc cu alte viețuitoare.
+    misconception: planta-consumator
+  - id: b
+    text: 'Descompunător: descompune resturile organice moarte din sol'
+    feedback: Descompunătorii sunt, de exemplu, ciupercile și bacteriile care descompun materia moartă.
+  - id: c
+    text: 'Producător: își formează singură substanțele organice prin fotosinteză'
+  answer:
+    correct:
+    - c
+  on_correct: Producătorii stau la baza lanțului trofic.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - V.CS.3.1
+  difficulty: 1
+  prompt: 'Încadrează fiecare organism în rolul lui:'
+  items:
+  - id: i1
+    text: Iarba
+  - id: i2
+    text: Iepurele
+  - id: i3
+    text: Vulpea
+  - id: i4
+    text: Ciuperca ce crește pe un trunchi putrezit
+  categories:
+  - id: c1
+    text: Producători
+  - id: c2
+    text: Consumatori
+  - id: c3
+    text: Descompunători
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c3
+  on_correct: Producători, consumatori și descompunători formează împreună circuitul materiei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.1
+  prompt: '**Lanțul trofic** arată sensul în care trece hrana și energia: producător → consumator de ordinul I → consumator de ordinul II. Descompunătorii închid circuitul materiei.'
+- id: s4
+  type: reorder
+  phase: transfer
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: 'Ordonează lanțul trofic, de la producător la consumatorul final:'
+  items:
+  - id: e1
+    text: Iarba
+  - id: e2
+    text: Iepurele
+  - id: e3
+    text: Vulpea
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: 'Iarba → iepurele → vulpea: săgeata arată sensul hranei.'
+  review_card: true
+serves:
+- V.CS.1.1
+- V.CS.2.1
+- V.CS.2.2
+- V.CS.3.1

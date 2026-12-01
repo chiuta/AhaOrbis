@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed. Needs review by a native speaker / authorised German teacher.
+schema: heurion/lesson@0.2
+lang: ro
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-formule-salut-de-001
+title: 'Salutul în limba germană: ce spui și când'
+programme: ro-lmo-g89-ix-xii
+grade: IX
+concepts:
+- lmo.g89-d1-1
+misconceptions:
+- id: salut-moment
+  description: Elevul alege formula de salut sau de rămas-bun fără să țină cont de momentul zilei și de situație (ex. „Guten Morgen” seara, „Gute Nacht” la salut).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - CS.1.1.1
+  - CS.1.4.1
+  - CS.2.2.1
+  - CS.2.5.1
+  difficulty: 1
+  prompt: Intri în clasă dimineața. Cum îți saluți profesorul în germană?
+  options:
+  - id: a
+    text: Gute Nacht!
+    feedback: „Gute Nacht” se spune la culcare, nu la salut.
+    misconception: salut-moment
+  - id: b
+    text: Guten Morgen!
+  - id: c
+    text: Auf Wiedersehen!
+    feedback: Este formulă de rămas-bun, nu de salut.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: „Guten Morgen” se spune dimineața.'
+- id: s2
+  type: choice
+  phase: discover
+  serves: *id001
+  difficulty: 1
+  prompt: Ajungi la o prietenă seara, la ora 19. Ce formulă de salut este potrivită?
+  options:
+  - id: a
+    text: Guten Morgen!
+    feedback: Dimineața, nu seara.
+    misconception: salut-moment
+  - id: b
+    text: Guten Abend!
+  - id: c
+    text: Gute Nacht!
+    feedback: Se spune la plecare, înainte de somn.
+    misconception: salut-moment
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: „Guten Abend” se spune seara.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: '**Formule de salut:** „Guten Morgen” (dimineața), „Guten Tag” (ziua), „Guten Abend” (seara), „Gute Nacht” (la culcare), „Auf Wiedersehen” (la despărțire). Alege formula după momentul zilei.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: Părăsești magazinul după ce ai cumpărat ceva. Ce îi spui vânzătorului?
+  options:
+  - id: a
+    text: Auf Wiedersehen!
+  - id: b
+    text: Guten Morgen!
+    feedback: Este formulă de salut de dimineață, nu de despărțire.
+    misconception: salut-moment
+  - id: c
+    text: Guten Abend!
+    feedback: Se spune doar seara, la salut.
+    misconception: salut-moment
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: „Auf Wiedersehen”.'
+serves:
+- CS.1.1.1
+- CS.1.4.1
+- CS.2.2.1
+- CS.2.5.1

@@ -1,0 +1,471 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-protectia-mediului-112-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Protecția mediului, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 112: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Protecția mediului (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_112_Protectia%20mediului_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 112 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (42 content headings in 3 module domains, extracted automatically from the text layer, sub-items, resource lists and methodological suggestions dropped, items cut at about 170 characters; the assignment of headings to modules follows the order of the tables and may be imperfect). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 4: Protejarea mediului înconjurător împotriva poluării'
+- id: CG.2
+  text: 'URÎ 5: Gospodărirea apelor'
+- id: CG.3
+  text: 'URÎ 6: Măsurarea mărimilor tehnice în domeniul protecției mediului'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Poluarea și protecția mediului (104 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Elemente de gospodărire a apelor (52 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Măsurarea mărimilor tehnice (104 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Poluarea și protecția mediului'
+  items:
+  - Degradarea mediului înconjurător
+  - Fenomenul de poluare a apelor naturale
+  - Surse de poluare a apelor naturale
+  - 'Agenți poluanți ai apelor naturale: fizici, chimici (organici și anorganici), biologici, termici, solizi, lichizi, gazoși'
+  - 'Modul de dispersie a poluanților apelor: evacuare în emisar, curenți transversali, turbulență, scurgeri în sol'
+  - Impactul poluării apelor asupra mediului
+  - Fenomenul de poluare a solului
+  - Surse de poluare a solului
+  - Agenți poluanți ai solului
+  - 'Modul de dispersie a poluanților solului: direct, indirect'
+  - Impactul poluării solului asupra mediului
+  - Fenomenul de poluare a aerului
+  - Compoziția naturală a aerului
+  - Surse de poluare a aerului
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Elemente de gospodărire a apelor'
+  items:
+  - Gospodărirea apelor
+  - Definiție. Scop
+  - Gospodărirea durabilă a apelor
+  - Gospodărirea calitativă și cantitativă a apelor
+  - Definiție
+  - Definiție. Clasificare
+  - Pregătirea practică are o importanță deosebită în atingerea rezultatelor învățării
+  - Cadrul didactic are libertatea de a decide asupra numărului de ore alocate fiecărei teme. Această decizie trebuie luată pe baza unei evaluări atente, ținând cont de resursele materiale disponibile, de nivelul inițial de cunoștințe al elevilor, de ritmul lor de asimilare a informațiilor și de relevanța temei în cadrul specializării.
+  - Activitățile de învățare vizează
+  - Cadrul didactic are libertatea de a alege metodele, tehnicile și activitățile de învățare cele mai eficiente
+  - Acestea trebuie să asigure o pregătire de bază solidă pentru dobândirea cunoștințelor, abilităților și
+  - 'În selecția strategiilor didactice, este obligatoriu să se țină cont de diversitatea elevilor. Metodele de învățare vor fi adaptate pentru a răspunde celor trei stiluri principale de învățare: - vizual;'
+  - Pentru a avea o eficiență maximă și a acoperi cele 3 tipuri de învățare propunem utilizarea următoarelor metode și mijloace de învățare
+  - 'Pentru a asigura o învățare eficientă, care centrează elevul și ține cont de stilurile individuale (inclusiv adaptarea pentru elevii cu CES), și pentru a garanta dobândirea cunoștințelor, abilităților și atitudinilor cerute de SPP, se recomandă următoarele strategii: - implementarea unor tehnici de predare-învățare active, cum ar fi învățarea prin descoperire, problematizarea și învățarea prin cooperare.'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Măsurarea mărimilor tehnice'
+  items:
+  - Mărimi fizice și unități de măsură
+  - Ecuații dimensionale
+  - Metode și mijloace de măsurare
+  - Măsurarea mărimilor geometrice
+  - Măsurarea lungimilor. Instrumente de măsurat lungimi
+  - Măsurarea timpului
+  - Măsurarea temperaturii
+  - Măsurarea masei
+  - Măsurarea densității
+  - Măsurarea nivelului apelor de suprafață
+  - Măsurarea vitezei apei râurilor
+  - Debitul apei curgătoare
+  - Debitul solid (scurgerea solidă)
+  - Măsurarea presiunii
+concepte:
+- id: prf.112x-d1-1
+  domain: D1
+  title: Degradarea mediului înconjurător
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.112x-d1-2
+  domain: D1
+  title: Fenomenul de poluare a apelor naturale
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.112x-d1-1
+- id: prf.112x-d1-3
+  domain: D1
+  title: Surse de poluare a apelor naturale
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.112x-d1-2
+- id: prf.112x-d1-4
+  domain: D1
+  title: 'Agenți poluanți ai apelor naturale: fizici, chimici (organici și anorganici), biologici, termici, solizi, lichizi, gazoși'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.112x-d1-3
+- id: prf.112x-d1-5
+  domain: D1
+  title: 'Modul de dispersie a poluanților apelor: evacuare în emisar, curenți transversali, turbulență, scurgeri în sol'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.112x-d1-4
+- id: prf.112x-d1-6
+  domain: D1
+  title: Impactul poluării apelor asupra mediului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.112x-d1-5
+- id: prf.112x-d1-7
+  domain: D1
+  title: Fenomenul de poluare a solului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.112x-d1-6
+- id: prf.112x-d1-8
+  domain: D1
+  title: Surse de poluare a solului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.112x-d1-7
+- id: prf.112x-d1-9
+  domain: D1
+  title: Agenți poluanți ai solului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.112x-d1-8
+- id: prf.112x-d1-10
+  domain: D1
+  title: 'Modul de dispersie a poluanților solului: direct, indirect'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - prf.112x-d1-9
+- id: prf.112x-d1-11
+  domain: D1
+  title: Impactul poluării solului asupra mediului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.11
+  prerequisites:
+  - prf.112x-d1-10
+- id: prf.112x-d1-12
+  domain: D1
+  title: Fenomenul de poluare a aerului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.12
+  prerequisites:
+  - prf.112x-d1-11
+- id: prf.112x-d1-13
+  domain: D1
+  title: Compoziția naturală a aerului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.13
+  prerequisites:
+  - prf.112x-d1-12
+- id: prf.112x-d1-14
+  domain: D1
+  title: Surse de poluare a aerului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.14
+  prerequisites:
+  - prf.112x-d1-13
+- id: prf.112x-d2-1
+  domain: D2
+  title: Gospodărirea apelor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.112x-d2-2
+  domain: D2
+  title: Definiție. Scop
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.112x-d2-1
+- id: prf.112x-d2-3
+  domain: D2
+  title: Gospodărirea durabilă a apelor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.112x-d2-2
+- id: prf.112x-d2-4
+  domain: D2
+  title: Gospodărirea calitativă și cantitativă a apelor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.112x-d2-3
+- id: prf.112x-d2-5
+  domain: D2
+  title: Definiție
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.112x-d2-4
+- id: prf.112x-d2-6
+  domain: D2
+  title: Definiție. Clasificare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.112x-d2-5
+- id: prf.112x-d2-7
+  domain: D2
+  title: Pregătirea practică are o importanță deosebită în atingerea rezultatelor învățării
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.112x-d2-6
+- id: prf.112x-d2-8
+  domain: D2
+  title: Cadrul didactic are libertatea de a decide asupra numărului de ore alocate fiecărei teme. Această decizie trebuie luată pe baza unei evaluări atente, ținând cont de resursele materiale disponibile, de nivelul inițial de cunoștințe al elevilor, de ritmul lor de asimilare a informațiilor și de relevanța temei în cadrul specializării.
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.8
+  prerequisites:
+  - prf.112x-d2-7
+- id: prf.112x-d2-9
+  domain: D2
+  title: Activitățile de învățare vizează
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.9
+  prerequisites:
+  - prf.112x-d2-8
+- id: prf.112x-d2-10
+  domain: D2
+  title: Cadrul didactic are libertatea de a alege metodele, tehnicile și activitățile de învățare cele mai eficiente
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.10
+  prerequisites:
+  - prf.112x-d2-9
+- id: prf.112x-d2-11
+  domain: D2
+  title: Acestea trebuie să asigure o pregătire de bază solidă pentru dobândirea cunoștințelor, abilităților și
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.11
+  prerequisites:
+  - prf.112x-d2-10
+- id: prf.112x-d2-12
+  domain: D2
+  title: 'În selecția strategiilor didactice, este obligatoriu să se țină cont de diversitatea elevilor. Metodele de învățare vor fi adaptate pentru a răspunde celor trei stiluri principale de învățare: - vizual;'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.12
+  prerequisites:
+  - prf.112x-d2-11
+- id: prf.112x-d2-13
+  domain: D2
+  title: Pentru a avea o eficiență maximă și a acoperi cele 3 tipuri de învățare propunem utilizarea următoarelor metode și mijloace de învățare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.13
+  prerequisites:
+  - prf.112x-d2-12
+- id: prf.112x-d2-14
+  domain: D2
+  title: 'Pentru a asigura o învățare eficientă, care centrează elevul și ține cont de stilurile individuale (inclusiv adaptarea pentru elevii cu CES), și pentru a garanta dobândirea cunoștințelor, abilităților și atitudinilor cerute de SPP, se recomandă următoarele strategii: - implementarea unor tehnici de predare-învățare active, cum ar fi învățarea prin descoperire, problematizarea și învățarea prin cooperare.'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.14
+  prerequisites:
+  - prf.112x-d2-13
+- id: prf.112x-d3-1
+  domain: D3
+  title: Mărimi fizice și unități de măsură
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.112x-d3-2
+  domain: D3
+  title: Ecuații dimensionale
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.112x-d3-1
+- id: prf.112x-d3-3
+  domain: D3
+  title: Metode și mijloace de măsurare
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.112x-d3-2
+- id: prf.112x-d3-4
+  domain: D3
+  title: Măsurarea mărimilor geometrice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.112x-d3-3
+- id: prf.112x-d3-5
+  domain: D3
+  title: Măsurarea lungimilor. Instrumente de măsurat lungimi
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.112x-d3-4
+- id: prf.112x-d3-6
+  domain: D3
+  title: Măsurarea timpului
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.112x-d3-5
+- id: prf.112x-d3-7
+  domain: D3
+  title: Măsurarea temperaturii
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.112x-d3-6
+- id: prf.112x-d3-8
+  domain: D3
+  title: Măsurarea masei
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.112x-d3-7
+- id: prf.112x-d3-9
+  domain: D3
+  title: Măsurarea densității
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.112x-d3-8
+- id: prf.112x-d3-10
+  domain: D3
+  title: Măsurarea nivelului apelor de suprafață
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.112x-d3-9
+- id: prf.112x-d3-11
+  domain: D3
+  title: Măsurarea vitezei apei râurilor
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.11
+  prerequisites:
+  - prf.112x-d3-10
+- id: prf.112x-d3-12
+  domain: D3
+  title: Debitul apei curgătoare
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.12
+  prerequisites:
+  - prf.112x-d3-11
+- id: prf.112x-d3-13
+  domain: D3
+  title: Debitul solid (scurgerea solidă)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.13
+  prerequisites:
+  - prf.112x-d3-12
+- id: prf.112x-d3-14
+  domain: D3
+  title: Măsurarea presiunii
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.14
+  prerequisites:
+  - prf.112x-d3-13

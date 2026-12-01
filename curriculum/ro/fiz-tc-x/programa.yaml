@@ -1,0 +1,313 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (consultation set of 21.05.2026, annex 69), class X. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-fiz-tc-x
+  country: RO
+  lang: ro
+  discipline: fiz
+  variant: tc
+  title: Fizică, clasa a X-a, trunchi comun (TC), filiera teoretică (profilul umanist), filiera tehnologică, filiera vocațională (profilurile artistic, pedagogic, sportiv, teologic)
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 69: Programa școlară pentru disciplina Fizică, clasa a X-a, trunchi comun (TC) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_069_Fizica_cls_X_TC.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 from the text layer of annex 69 of the 21 May 2026 public-consultation set for the new high-school programmes (rocnee.eu PDF, copy supplied by the user; pdftotext -layout and word coordinates), so the status stays draft-consultation: not an approved text, no order number, and later versions may differ. Read for class X: the five general competences (headline sentence only), all 18 specific competences (verbatim; extraction line-break hyphens repaired, the learning-activity examples are not modelled) and the content table (domain names and leaf item titles; sub-numbering dropped, '*' optional marks dropped, key concepts not modelled; in the source some item numbers repeat or skip, which is kept as is). Weekly hours = TC + CS from Tabel 1 of the annex (1 h). The five/four mandatory laboratory works are not modelled. Concept-to-CS links are the project's own layer. The lesson is an AI draft and needs a physics teacher's review. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Investighează științific structuri, stări și fenomene fizice pentru a formula concluzii bazate pe dovezi, în contexte variate
+- id: CG.2
+  text: Explică științific fenomene fizice și aplicații ale acestora pentru a transfera cunoașterea în contexte reale
+- id: CG.3
+  text: Rezolvă probleme și situații-problemă pentru a fundamenta soluții eficiente, sigure și sustenabile
+- id: CG.4
+  text: Comunică eficient informații, raționamente și concluzii științifice, utilizând limbajul specific fizicii, pentru a susține decizii argumentate
+- id: CG.5
+  text: Evaluează impactul științei și tehnologiei asupra individului, societății și mediului pentru a adopta comportamente etice și responsabile
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Explorează proprietăți și fenomene fizice, în contexte familiare, pentru a formula întrebări de investigat și ipoteze.
+- id: X.CS.1.2
+  cg: CG.1
+  text: Proiectează investigații experimentale și teoretice simple pentru a testa ipoteze cu privire la proprietăți și fenomene fizice.
+- id: X.CS.1.3
+  cg: CG.1
+  text: Realizează experimente și documentări, utilizând instrumente și procedee corespunzătoare, pentru a colecta și organiza date experimentale și teoretice relevante.
+- id: X.CS.1.4
+  cg: CG.1
+  text: Prelucrează ghidat date obținute din investigații experimentale și teoretice pentru a formula concluzii argumentate științific.
+- id: X.CS.2.1
+  cg: CG.2
+  text: Selectează aspectele relevante ale fenomenelor observate pentru a justifica relații cauzale
+- id: X.CS.2.2
+  cg: CG.2
+  text: Utilizează legi și principii fizice pentru a susține explicații ale fenomenelor fizice studiate
+- id: X.CS.2.3
+  cg: CG.2
+  text: Construiește reprezentări calitative/cantitative pentru a evidenția relații între mărimi fizice
+- id: X.CS.2.4
+  cg: CG.2
+  text: Explică în limbaj științific fenomene fizice pentru a analiza efectele lor în situații reale
+- id: X.CS.3.1
+  cg: CG.3
+  text: Analizează informațiile dintr-o problemă definită pentru a stabili variabilele de care depinde soluția.
+- id: X.CS.3.2
+  cg: CG.3
+  text: Utilizează scheme, tabele, grafice sau modele matematice pentru a justifica ipotezele de lucru.
+- id: X.CS.3.3
+  cg: CG.3
+  text: Aplică principii, legi și teoreme ale fizicii pentru a rezolva probleme definite în contexte variate.
+- id: X.CS.3.4
+  cg: CG.3
+  text: Analizează rezultatele obținute în urma rezolvării problemelor pentru a argumenta corectitudinea și coerența soluțiilor.
+- id: X.CS.4.1
+  cg: CG.4
+  text: Utilizează limbajul specific fizicii și convențiile internaționale pentru a exprima coerent explicații și raționamente științifice.
+- id: X.CS.4.2
+  cg: CG.4
+  text: Reprezintă date și rezultate prin tabele și grafice pentru a susține comunicarea coerentă a concluziilor.
+- id: X.CS.4.3
+  cg: CG.4
+  text: Redactează rapoarte de laborator și proiecte științifice structurate pentru a evidenția logica investigațiilor și validitatea concluziilor.
+- id: X.CS.4.4
+  cg: CG.4
+  text: Prezintă oral sau în scris raționamente pentru a argumenta soluții la probleme definite.
+- id: X.CS.5.1
+  cg: CG.5
+  text: Identifică efecte pozitive și negative ale aplicațiilor științifice și tehnologice pentru a explica impactul acestora asupra individului, societății și mediului.
+- id: X.CS.5.2
+  cg: CG.5
+  text: Analizează situații generate de progresul științific pentru a identifica dilemele etice asociate acestora.
+domenii:
+- id: D1
+  area: Științe
+  title: Termodinamica
+  items:
+  - Agitația termică
+  - Mărimi fizice caracteristice structurii discrete a substanței
+  - Fenomene de suprafață și fenomene capilare
+  - Noțiuni termodinamice de bază
+  - Modelul gazului ideal. Ecuația termică de stare
+  - Transformări simple ale gazului ideal
+  - Energia internă. Lucrul mecanic și căldura
+  - Principiul I al termodinamicii și aplicarea acestuia la transformările simple ale gazului ideal
+  - Mașini termice
+  - Principiul al II-lea al termodinamicii. Formularea Carnot
+- id: D2
+  area: Științe
+  title: Electricitate
+  items:
+  - Interacțiunea electrostatică. Câmpul electrostatic
+  - Intensitatea curentului electric
+  - Tensiunea electromotoare. Tensiunea la borne. Tensiunea interioară
+  - Rezistența electrică
+  - Legile lui Ohm
+  - Teoremele lui Kirchhoff
+  - Gruparea rezistoarelor
+  - Reostatul. Potențiometrul
+  - Gruparea surselor de tensiune
+  - Energia și puterea într-un circuit electric. Randament
+  - Efecte fiziologice ale curentului electric; dispozitive de protecție (siguranțe, împământare); reguli de prevenire a accidentelor
+concepte:
+- id: fiz.tcx-d1-1
+  domain: D1
+  title: Agitația termică
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.1
+- id: fiz.tcx-d1-2
+  domain: D1
+  title: Mărimi fizice caracteristice structurii discrete a substanței
+  serves:
+  - X.CS.2.3
+  - X.CS.4.3
+  covers:
+  - D1.2
+  prerequisites:
+  - fiz.tcx-d1-1
+- id: fiz.tcx-d1-3
+  domain: D1
+  title: Fenomene de suprafață și fenomene capilare
+  serves:
+  - X.CS.2.1
+  - X.CS.2.4
+  covers:
+  - D1.3
+  prerequisites:
+  - fiz.tcx-d1-2
+- id: fiz.tcx-d1-4
+  domain: D1
+  title: Noțiuni termodinamice de bază
+  serves:
+  - X.CS.4.2
+  covers:
+  - D1.4
+  prerequisites:
+  - fiz.tcx-d1-3
+- id: fiz.tcx-d1-5
+  domain: D1
+  title: Modelul gazului ideal. Ecuația termică de stare
+  serves:
+  - X.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - fiz.tcx-d1-4
+- id: fiz.tcx-d1-6
+  domain: D1
+  title: Transformări simple ale gazului ideal
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - fiz.tcx-d1-5
+- id: fiz.tcx-d1-7
+  domain: D1
+  title: Energia internă. Lucrul mecanic și căldura
+  serves:
+  - X.CS.4.1
+  covers:
+  - D1.7
+  prerequisites:
+  - fiz.tcx-d1-6
+- id: fiz.tcx-d1-8
+  domain: D1
+  title: Principiul I al termodinamicii și aplicarea acestuia la transformările simple ale gazului ideal
+  serves:
+  - X.CS.2.2
+  - X.CS.5.1
+  - X.CS.5.2
+  covers:
+  - D1.8
+  prerequisites:
+  - fiz.tcx-d1-7
+- id: fiz.tcx-d1-9
+  domain: D1
+  title: Mașini termice
+  serves:
+  - X.CS.4.4
+  covers:
+  - D1.9
+  prerequisites:
+  - fiz.tcx-d1-8
+- id: fiz.tcx-d1-10
+  domain: D1
+  title: Principiul al II-lea al termodinamicii. Formularea Carnot
+  serves:
+  - X.CS.1.1
+  - X.CS.1.4
+  covers:
+  - D1.10
+  prerequisites:
+  - fiz.tcx-d1-9
+- id: fiz.tcx-d2-1
+  domain: D2
+  title: Interacțiunea electrostatică. Câmpul electrostatic
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.1
+- id: fiz.tcx-d2-2
+  domain: D2
+  title: Intensitatea curentului electric
+  serves:
+  - X.CS.3.4
+  covers:
+  - D2.2
+  prerequisites:
+  - fiz.tcx-d2-1
+- id: fiz.tcx-d2-3
+  domain: D2
+  title: Tensiunea electromotoare. Tensiunea la borne. Tensiunea interioară
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - fiz.tcx-d2-2
+- id: fiz.tcx-d2-4
+  domain: D2
+  title: Rezistența electrică
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - fiz.tcx-d2-3
+- id: fiz.tcx-d2-5
+  domain: D2
+  title: Legile lui Ohm
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - fiz.tcx-d2-4
+- id: fiz.tcx-d2-6
+  domain: D2
+  title: Teoremele lui Kirchhoff
+  serves:
+  - X.CS.3.3
+  covers:
+  - D2.6
+  prerequisites:
+  - fiz.tcx-d2-5
+- id: fiz.tcx-d2-7
+  domain: D2
+  title: Gruparea rezistoarelor
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - fiz.tcx-d2-6
+- id: fiz.tcx-d2-8
+  domain: D2
+  title: Reostatul. Potențiometrul
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.8
+  prerequisites:
+  - fiz.tcx-d2-7
+- id: fiz.tcx-d2-9
+  domain: D2
+  title: Gruparea surselor de tensiune
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.9
+  prerequisites:
+  - fiz.tcx-d2-8
+- id: fiz.tcx-d2-10
+  domain: D2
+  title: Energia și puterea într-un circuit electric. Randament
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.10
+  prerequisites:
+  - fiz.tcx-d2-9
+- id: fiz.tcx-d2-11
+  domain: D2
+  title: Efecte fiziologice ale curentului electric; dispozitive de protecție (siguranțe, împământare); reguli de prevenire a accidentelor
+  serves:
+  - X.CS.3.1
+  covers:
+  - D2.11
+  prerequisites:
+  - fiz.tcx-d2-10

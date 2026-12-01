@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-oboi-257-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-oboi-257-001
+title: 'Oboi, clasa a XI-a: trestia dublă, intonația și timbrul în ansamblu'
+concepts:
+- ins.oboi-257-xi-d1-1
+- ins.oboi-257-xi-d2-1
+- ins.oboi-257-xi-d3-1
+misconceptions:
+- id: oboi-solo
+  description: Elevul crede că intonația și timbrul oboiului se reglează doar individual, fără raportare la ansamblul de cameră sau la orchestră.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce îi dă oboiului sonoritatea specifică și cere control atent al ambușurii și respirației?
+  options:
+  - id: a
+    text: trestia dublă
+  - id: b
+    text: trestia simplă, ca la clarinet
+    feedback: Oboiul folosește trestie dublă, nu simplă.
+    misconception: oboi-solo
+  - id: c
+    text: muștiucul cu cupă, ca la trompetă
+    feedback: Muștiucul cu cupă aparține alămurilor.
+    misconception: oboi-solo
+  answer:
+    correct:
+    - a
+  on_correct: Trestia dublă determină ambușura și timbrul oboiului.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Sortează elementele după rolul lor în fluiditatea discursului muzical la oboi.
+  items:
+  - id: i1
+    text: frazare cu respirație economisită
+  - id: i2
+    text: susținerea sunetului fără oscilații
+  - id: i3
+    text: legato între degetări diferite
+  - id: i4
+    text: staccato curat cu limba
+  categories:
+  - id: c1
+    text: respirație și sunet
+  - id: c2
+    text: articulație și degete
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Fluiditatea combină controlul aerului cu precizia articulației și a degetelor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.3
+  prompt: În muzica de cameră și în orchestră, oboiul oferă de obicei **nota de acordaj (la)**, iar ceilalți instrumentiști se acordă după el. Pentru **intonația și timbrul** în context de ansamblu, îți adaptezi înălțimea la acordurile partenerilor și amestecul sonorității la cel al suflătorilor vecini.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Ești în duo cu un flaut și simți o ușoară diferență de intonație pe aceeași notă. Ce faci?
+  options:
+  - id: a
+    text: cânt mai tare, ca să nu se audă diferența
+    feedback: Volumul nu rezolvă problema de intonație.
+    misconception: oboi-solo
+  - id: b
+    text: ascult flautul și îmi ajustez ușor intonația la a lui
+  - id: c
+    text: mențin intonația mea, indiferent de partener
+    feedback: În ansamblu, intonația se reglează reciproc.
+    misconception: oboi-solo
+  answer:
+    correct:
+    - b
+  on_correct: În ansamblu, intonația se ajustează prin ascultare.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-cs-filologie-176-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-xii-rmm-176-001
+title: Structura unui argument
+concepts:
+- rmm.tc-cs-filologie-176-d1-1
+misconceptions:
+- id: parere-argument
+  description: Elevul crede că o apreciere generală, un rezumat sau o informație fără legătură cu teza este un argument într-un eseu despre un text literar.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Teza este: «În Luceafărul, Hyperion este imaginea geniului singuratic.» Care enunț este un argument?'
+  options:
+  - id: a
+    text: Luceafărul este o poezie foarte frumoasă și cunoscută.
+    feedback: Este o apreciere, fără motiv legat de teză.
+    misconception: parere-argument
+  - id: b
+    text: Eminescu a scris multe poezii și proză, între care Luceafărul.
+    feedback: Informația este adevărată, dar nu susține teza.
+    misconception: parere-argument
+  - id: c
+    text: Hyperion se simte în „lumea mea”, „nemuritor și rece”, deci singur.
+  answer:
+    correct:
+    - c
+  on_correct: Argumentul din text leagă teza de un citat și îl interpretează.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 3
+  prompt: Pune în ordine părțile unui eseu argumentativ despre un text literar.
+  items:
+  - id: e2
+    text: Argumentul 1, cu citat comentat
+  - id: e5
+    text: Concluzia
+  - id: e1
+    text: Teza
+  - id: e4
+    text: Contraargumentul și răspunsul la el
+  - id: e3
+    text: Argumentul 2, cu citat comentat
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Eseul pornește de la teză, o sprijină cu citate comentate, discută o interpretare opusă și se încheie cu o concluzie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Într-un eseu despre un text literar, dovada principală este **citatul comentat**: reproduci scurt un fragment, apoi explici ce arată el despre teză. Rezumatul întâmplărilor și aprecierile („este frumos”) nu sunt argumente. Concluzia reia teza fără să copieze propozițiile anterioare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 3
+  prompt: Ce fragment susține cel mai bine teza despre singurătatea geniului?
+  options:
+  - id: a
+    text: 'Citatul „Nemuritor și rece”: „rece” sugerează distanța de oameni.'
+  - id: b
+    text: Un rezumat al întregii povești, fără nicio legătură cu teza.
+    feedback: Rezumatul nu argumentează teza.
+    misconception: parere-argument
+  - id: c
+    text: Părerea unui coleg că poezia este lungă.
+    feedback: Opinia despre lungime nu are legătură cu teza.
+    misconception: parere-argument
+  answer:
+    correct:
+    - a
+  on_correct: Citatul comentat este dovada textuală care susține teza.
+  review_card: true
+serves:
+- XII.CS.1.1

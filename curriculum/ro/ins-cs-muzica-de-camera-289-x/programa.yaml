@@ -1,0 +1,175 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-muzica-de-camera-289-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Muzică de cameră, filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Muzică de cameră, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 289 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 289
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 4 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 289) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Muzică de cameră = 1 wherever it appears (sections I and II.1). Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item. Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item."
+  hours_per_week:
+    X: 1
+competente_generale:
+- id: CG.1
+  text: Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului
+- id: CG.2
+  text: Cultivarea sensibilității estetice și a expresivității artistice
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Dezvoltarea capacității de a cânta în ansamblu coordonând intonația, ritmul și expresia muzicală cu ceilalți membri ai formației
+- id: X.CS.1.2
+  cg: CG.1
+  text: Respectarea stilului și caracterului lucrărilor camerale din diferite perioade și genuri muzicale
+- id: X.CS.2.1
+  cg: CG.2
+  text: Participarea activă și responsabilă la repetiții și la interpretările publice.
+- id: X.CS.2.2
+  cg: CG.2
+  text: Dezvoltarea spiritului de colaborare și a empatiei artistice, necesare în interpretarea colectivă
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente tehnice instrumentale
+  items:
+  - descifrarea partiturii respectând elementele de limbaj specific
+  - ascultare interactivă pentru a menține echilibrul sonor al ansamblului
+- id: D2
+  area: Arte
+  title: Elemente de structură muzicală
+  items:
+  - evidențierea elementelor morfologice sintactice și de formă ale stilurilor muzicale
+  - înțelegerea stilurilor lucrărilor
+  - remarcarea invariațiilor stilistice
+  - adaptarea cunoștințelor stilistice la repertoriul în studiu
+- id: D3
+  area: Arte
+  title: Interpretare în ansamblu
+  items:
+  - sincronizarea elementelor de limbaj muzical (melodia, ritmul, tempoul, nuanțele, frazarea, combinațiile timbrale)
+  - descifrarea partiturii respectând elementele de limbaj specific
+  - adaptarea expresiei personale la cerințele interpretării de grup
+  - ascultarea interactivă pentru a menține echilibrul sonor al ansamblului
+- id: D4
+  area: Arte
+  title: Elemente de conduită
+  items:
+  - participarea activă și responsabilă la organizarea repetițiilor și a interpretărilor publice
+  - sincronizarea cântatului în ansamblu
+  - asumarea responsabilităților individuale și de grup, prin respectarea disciplinei de repetiție și contribuția activă la coeziunea formației
+  - comunicare muzicală și expresivă în cadrul ansamblului, prin gestică, privire și frazare comună
+concepte:
+- id: ins.muzica-de-camera-289-x-d1-1
+  domain: D1
+  title: descifrarea partiturii respectând elementele de limbaj specific
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: ins.muzica-de-camera-289-x-d1-2
+  domain: D1
+  title: ascultare interactivă pentru a menține echilibrul sonor al ansamblului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+- id: ins.muzica-de-camera-289-x-d2-1
+  domain: D2
+  title: evidențierea elementelor morfologice sintactice și de formă ale stilurilor muzicale
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: ins.muzica-de-camera-289-x-d2-2
+  domain: D2
+  title: înțelegerea stilurilor lucrărilor
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.2
+- id: ins.muzica-de-camera-289-x-d2-3
+  domain: D2
+  title: remarcarea invariațiilor stilistice
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.3
+- id: ins.muzica-de-camera-289-x-d2-4
+  domain: D2
+  title: adaptarea cunoștințelor stilistice la repertoriul în studiu
+  serves:
+  - X.CS.1.1
+  covers:
+  - D2.4
+- id: ins.muzica-de-camera-289-x-d3-1
+  domain: D3
+  title: sincronizarea elementelor de limbaj muzical (melodia, ritmul, tempoul, nuanțele, frazarea, combinațiile timbrale)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.1
+- id: ins.muzica-de-camera-289-x-d3-2
+  domain: D3
+  title: descifrarea partiturii respectând elementele de limbaj specific
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.2
+- id: ins.muzica-de-camera-289-x-d3-3
+  domain: D3
+  title: adaptarea expresiei personale la cerințele interpretării de grup
+  serves:
+  - X.CS.1.1
+  covers:
+  - D3.3
+- id: ins.muzica-de-camera-289-x-d3-4
+  domain: D3
+  title: ascultarea interactivă pentru a menține echilibrul sonor al ansamblului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D3.4
+- id: ins.muzica-de-camera-289-x-d4-1
+  domain: D4
+  title: participarea activă și responsabilă la organizarea repetițiilor și a interpretărilor publice
+  serves:
+  - X.CS.2.2
+  covers:
+  - D4.1
+- id: ins.muzica-de-camera-289-x-d4-2
+  domain: D4
+  title: sincronizarea cântatului în ansamblu
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.2
+- id: ins.muzica-de-camera-289-x-d4-3
+  domain: D4
+  title: asumarea responsabilităților individuale și de grup, prin respectarea disciplinei de repetiție și contribuția activă la coeziunea formației
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.3
+- id: ins.muzica-de-camera-289-x-d4-4
+  domain: D4
+  title: comunicare muzicală și expresivă în cadrul ansamblului, prin gestică, privire și frazare comună
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.4

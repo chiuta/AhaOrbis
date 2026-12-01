@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-geo-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-geo-x-spor-natural-001
+title: 'Spor natural: cât crește (sau scade) o populație?'
+concepts:
+- geo.x-d2-4
+misconceptions:
+- id: promila-procent
+  description: Elevul confundă promila (‰) cu procentul (%) și obține un număr de zece ori prea mare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.4.4
+  difficulty: 1
+  prompt: Cum se calculează **sporul natural** al unei populații?
+  options:
+  - id: a
+    text: Natalitate plus mortalitate
+    feedback: Mortalitatea reduce populația, deci se scade, nu se adună.
+  - id: b
+    text: Imigranți minus emigranți
+    feedback: Aceasta este sporul migratoriu, nu cel natural.
+  - id: c
+    text: Natalitate minus mortalitate
+  answer:
+    correct:
+    - c
+  on_correct: Sporul natural = natalitate − mortalitate, ambele raportate la 1000 de locuitori.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.4.4
+  difficulty: 1
+  prompt: O țară are natalitatea de $18\,‰$ și mortalitatea de $8\,‰$. Cât este sporul natural, în ‰?
+  answer:
+    value: 10
+  verify:
+    sympy: 18-8
+  hints:
+  - Scade mortalitatea din natalitate.
+  on_correct: $18-8=10\,‰$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.4.4
+  prompt: Ratele demografice se exprimă în **promile** (‰), adică la 1000 de locuitori. Un spor natural de $5\,‰$ înseamnă $5$ persoane la fiecare $1000$ de locuitori, într-un an. Sporul total al populației mai ține cont și de migrații.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.5.2
+  difficulty: 2
+  prompt: O țară are $2\,000\,000$ de locuitori și un spor natural de $5\,‰$. Cu câți locuitori crește populația într-un an, doar prin spor natural?
+  answer:
+    value: 10000
+  verify:
+    sympy: 2000000*5/1000
+  hints:
+  - Împarte populația la 1000, apoi înmulțește cu 5.
+  on_correct: $2\,000\,000/1000\cdot5=10\,000$ de persoane.
+  on_wrong:
+  - match: 100000
+    feedback: '100 000 ar rezulta dacă ai folosi 5% în loc de 5‰: promila înseamnă la 1000, nu la 100.'
+    misconception: promila-procent
+  review_card: true
+serves:
+- X.CS.4.4
+- X.CS.5.2

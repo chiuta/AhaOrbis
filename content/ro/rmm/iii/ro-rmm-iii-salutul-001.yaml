@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-minoritati-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-iii-salutul-001
+title: Bună ziua! La revedere!
+concepts:
+- rmm.iii-d1-2
+misconceptions:
+- id: salut-la-plecare
+  description: Elevul folosește salutul de sosire la despărțire.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.1.2
+  difficulty: 1
+  prompt: Intri în clasă dimineața. Ce spui?
+  options:
+  - id: a
+    text: La revedere!
+    feedback: Se spune când pleci.
+    misconception: salut-la-plecare
+  - id: b
+    text: Noapte bună!
+    feedback: Se spune seara, înainte de culcare.
+  - id: c
+    text: Bună dimineața!
+  answer:
+    correct:
+    - c
+  on_correct: Bună dimineața! este salutul potrivit.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - III.CS.2.4
+  difficulty: 2
+  prompt: Potrivește fiecare formulă cu momentul ei.
+  left:
+  - id: l1
+    text: Bună ziua!
+  - id: l2
+    text: La revedere!
+  - id: l3
+    text: Mulțumesc!
+  - id: l4
+    text: Mă numesc Ana.
+  right:
+  - id: r1
+    text: când întâlnești pe cineva
+  - id: r2
+    text: când pleci
+  - id: r3
+    text: când primești ceva
+  - id: r4
+    text: când te prezinți
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare formulă are rolul ei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.2.4
+  prompt: 'Pentru a te prezenta poți spune: **Mă numesc** … sau **Eu sunt** …. Salutul de sosire este *Bună ziua!*, iar cel de plecare este *La revedere!*.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - III.CS.2.4
+  difficulty: 1
+  prompt: Cum te prezinți profesorului?
+  options:
+  - id: a
+    text: Mulțumesc, Dan.
+    feedback: Aceasta este o formulă de mulțumire, nu de prezentare.
+  - id: b
+    text: Mă numesc Dan.
+  - id: c
+    text: La revedere, Dan.
+    feedback: Aceasta este o formulă de despărțire, nu de prezentare.
+  answer:
+    correct:
+    - b
+  on_correct: „Mă numesc Dan.” este formula de prezentare potrivită.
+  review_card: true
+serves:
+- III.CS.1.2
+- III.CS.2.4

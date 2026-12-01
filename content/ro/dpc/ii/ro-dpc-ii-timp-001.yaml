@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-primar-ii
+grade: II
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dpc-ii-timp-001
+title: Cum folosim timpul? Programul zilei
+misconceptions:
+- id: ordine-program
+  description: Elevul nu alternează munca și odihna și își planifică greșit timpul zilei.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - II.CS.3.1
+  difficulty: 2
+  prompt: 'Pune activitățile în ordinea potrivită pentru o după-amiază: după o scurtă odihnă, întâi lucrăm, apoi ne jucăm.'
+  items:
+  - id: e1
+    text: Mă întorc de la școală
+  - id: e2
+    text: Mă odihnesc puțin
+  - id: e3
+    text: Îmi fac tema
+  - id: e4
+    text: Mă joc afară
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: O zi bună alternează efortul cu odihna.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - II.CS.3.1
+  difficulty: 1
+  prompt: Ce se potrivește după 30 de minute de temă?
+  options:
+  - id: a
+    text: O pauză scurtă
+  - id: b
+    text: Încă 3 ore de temă fără pauză
+    feedback: Fără pauze obosim și învățăm mai greu.
+    misconception: ordine-program
+  - id: c
+    text: Să nu mai fac nimic toată ziua
+    feedback: Trebuie să finalizăm sarcinile și să avem timp liber.
+    misconception: ordine-program
+  answer:
+    correct:
+    - a
+  on_correct: Alternăm efortul cu relaxarea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - II.CS.3.1
+  prompt: Un **program zilnic** spune ce facem și când. Alternăm **timpul de lucru** cu **timpul liber** și ne uităm la ceas, ca să terminăm sarcinile la timp.
+- id: s4
+  type: categorize
+  phase: transfer
+  serves:
+  - II.CS.3.1
+  difficulty: 2
+  prompt: Sortează activitățile.
+  items:
+  - id: i1
+    text: Fac tema la matematică
+  - id: i2
+    text: Mă joc cu prietenii
+  - id: i3
+    text: Citesc lecția de mâine
+  - id: i4
+    text: Mă uit la un desen animat
+  categories:
+  - id: c1
+    text: Timp de lucru
+  - id: c2
+    text: Timp liber
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Programul are și lucru, și relaxare.
+  review_card: true
+concepts:
+- dpc.ii-timp
+serves:
+- II.CS.3.1

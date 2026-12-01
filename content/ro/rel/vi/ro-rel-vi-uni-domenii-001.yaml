@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-vi-uni-domenii-001
+title: 'Domeniile programei: Modalitățile de cunoaștere a lui Dumnezeu'
+lang: ro
+programme: ro-rel-uni-gimnaziu-vi
+grade: VI
+concepts:
+- rel.vi-d1-6
+- rel.vi-d2-3
+serves:
+- VI.CS.1.3
+- VI.CS.2.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - VI.CS.1.3
+  difficulty: 1
+  prompt: La Religie, cultul unitarian, elevii clasei a VI-a studiază tema „Dumnezeu este duh”. În ce domeniu al programei intră?
+  options:
+  - id: a
+    text: Modalitățile de cunoaștere a lui Dumnezeu
+  - id: b
+    text: Importanța Bibliei în cunoașterea lui Dumnezeu
+    feedback: 'Nu: tema nu face parte din domeniul „Importanța Bibliei în cunoașterea lui Dumnezeu”. Caut-o în „Modalitățile de cunoaștere a lui Dumnezeu”.'
+    misconception: domenii-confuzie
+  - id: c
+    text: Atitudinea omului creat față de Dumnezeu și față de semeni
+    feedback: 'Nu: tema nu face parte din domeniul „Atitudinea omului creat față de Dumnezeu și față de semeni”. Caut-o în „Modalitățile de cunoaștere a lui Dumnezeu”.'
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema aparține domeniului „Modalitățile de cunoaștere a lui Dumnezeu”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: &id002
+  - VI.CS.2.1
+  difficulty: 2
+  prompt: Grupează temele în domeniile programei unitariene.
+  items:
+  - id: i1
+    text: Dumnezeu este duh
+  - id: i2
+    text: Perspectiva diacronică
+  - id: i3
+    text: Împărăția lui Dumnezeu
+  - id: i4
+    text: Dascălii Noului Testament și învățătura lor
+  categories:
+  - id: c1
+    text: Modalitățile de cunoaștere a lui Dumnezeu
+  - id: c2
+    text: Importanța Bibliei în cunoașterea lui Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Două teme țin de „Modalitățile de cunoaștere a lui Dumnezeu”, iar celelalte două de „Importanța Bibliei în cunoașterea lui Dumnezeu”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'Programa unitariană pentru clasa a VI-a împarte temele pe domenii. Domeniul **Modalitățile de cunoaștere a lui Dumnezeu** intră, printre altele, cu: Parabolele lui Iisus: evenimente, dialoguri; Evenimentele vieții lui Iisus; Tipuri de texte biblice.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id002
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din același domeniu cu tema „Perspectiva diacronică”?
+  options:
+  - id: a
+    text: Dascălii Noului Testament și învățătura lor
+  - id: b
+    text: Evenimentele vieții lui Iisus
+    feedback: Tema „Evenimentele vieții lui Iisus” este în domeniul „Modalitățile de cunoaștere a lui Dumnezeu”, nu în „Importanța Bibliei în cunoașterea lui Dumnezeu”.
+    misconception: domenii-confuzie
+  - id: c
+    text: Tipuri de texte biblice
+    feedback: Tema „Tipuri de texte biblice” este în domeniul „Modalitățile de cunoaștere a lui Dumnezeu”, nu în „Importanța Bibliei în cunoașterea lui Dumnezeu”.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: 'Tema „Dascălii Noului Testament și învățătura lor” este în același domeniu cu „Perspectiva diacronică”: „Importanța Bibliei în cunoașterea lui Dumnezeu”.'
+  review_card: true

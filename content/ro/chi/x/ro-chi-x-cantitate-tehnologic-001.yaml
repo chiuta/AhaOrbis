@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-tehnologic-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-x-cantitate-tehnologic-001
+title: Cantitatea de substanță și masa molară
+concepts:
+- chi.x-d1-10
+misconceptions:
+- id: kg-cu-g-mol
+  description: Elevul împarte masa exprimată în kilograme la masa molară în $\text{g/mol}$, fără să transforme unitățile.
+- id: n-inmultire
+  description: Elevul calculează cantitatea de substanță înmulțind masa cu masa molară, în loc să le împartă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: O butelie conține $5{,}8\ \text{kg}$ de butan $\mathrm{C_4H_{10}}$ ($M=58\ \text{g/mol}$). Care este primul pas corect pentru a afla cantitatea de substanță?
+  options:
+  - id: a
+    text: Se înmulțește $5{,}8$ cu $58$
+    feedback: 'Cantitatea de substanță se obține prin împărțire: $n=m/M$.'
+    misconception: n-inmultire
+  - id: b
+    text: Se împarte direct $5{,}8$ la $58$
+    feedback: Masa este în kg, iar $M$ în $\text{g/mol}$; unitățile trebuie aduse la același sistem înainte de împărțire.
+    misconception: kg-cu-g-mol
+  - id: c
+    text: 'Se transformă masa în grame: $5800\ \text{g}$'
+  answer:
+    correct:
+    - c
+  on_correct: 'Se lucrează cu aceleași unități: $5{,}8\ \text{kg}=5800\ \text{g}$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Câți moli de butan sunt în $5{,}8\ \text{kg}$ ($M=58\ \text{g/mol}$)?
+  answer:
+    value: 100
+  verify:
+    sympy: 5800/58
+  hints:
+  - 'Folosește masa în grame: $5800\ \text{g}$.'
+  on_correct: $n=5800/58=100\ \text{mol}$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: În practica industrială masele se exprimă adesea în kg sau în tone. Se poate lucra cu grame și mol, sau cu kilograme și kilomoli ($1\ \text{kmol}=1000\ \text{mol}$); valoarea numerică a masei molare este aceeași, în $\text{g/mol}$ sau în $\text{kg/kmol}$. Relația rămâne $n=m/M$.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: O instalație dozează $50\ \text{mol}$ de etanol ($M=46\ \text{g/mol}$). Câte kilograme de etanol reprezintă?
+  answer:
+    value: 2.3
+  verify:
+    sympy: 50*46/1000
+  hints:
+  - Calculează întâi masa în grame, apoi transformă-o în kg.
+  on_correct: $m=50\cdot46=2300\ \text{g}=2{,}3\ \text{kg}$.
+serves:
+- X.CS.1.1
+- X.CS.3.1

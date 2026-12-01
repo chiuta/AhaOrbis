@@ -1,0 +1,874 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-chi-cs-sn-ix
+  country: RO
+  lang: ro
+  discipline: chi
+  variant: tc+cs
+  title: Chimie, clasele IX–XII, profilul real, specializarea științe ale naturii (TC+CS) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 3
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Chimie, clasele a IX-a – a XII-a, filiera teoretică, profilul real, specializarea științe ale naturii – anexa nr. 32
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 32
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Re-verified on 2026-12-01 against the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 32): the 6 CG, the CS of class IX and the content table of class IX. 36 CS: the 35 earlier ones (compared word for word) plus IX.CS.1.6 'Identificarea modului în care proprietățile gazelor influențează diverse fenomene din viața de zi cu zi', which the source prints with the typo 'X. CS 1.6' at the end of the CG 1 block of class IX (class X has only CS 1.1–1.5) and which the earlier extraction missed. Weekly hours resolved earlier from the table in the presentation note (3 h in total for the class). 7 domains and 62 items (the rows of the 'Conținuturi' column, sub-bullets appended to their item) were checked against the table; the final 'NOTĂ' of the table is not modelled. 62 concepts, one per item (ids chi.ix-dN-k cover DN.k); each serves the CS it supports by content instead of the earlier rotation (so, for example, the oxidation-number rules serve CS 1.2 and 3.1, VSEPR and hybridisation serve CS 3.4, the gas-law items serve CS 1.6, 2.6, 3.6, 4.6, 5.6 and 6.6), and prerequisites are the order of the table with a few cross-domain links. Source is the edupedu.ro copy of the Monitorul Oficial."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor substanțe, fenomene chimice, procese întâlnite în viața de zi cu zi
+- id: CG.2
+  text: Explicarea comportării unor substanțe chimice sau sisteme chimice în funcție de structura lor
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în formularea explicațiilor, în rezolvarea de probleme, în conducerea investigațiilor și în raportarea de rezultate
+- id: CG.4
+  text: Exprimarea informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată, în limbajul specific chimiei
+- id: CG.5
+  text: Rezolvarea de probleme în scopul stabilirii unor corelații relevante, demonstrând raționamente deductive și inductive
+- id: CG.6
+  text: Propunerea unor măsuri de prevenire a consecințelor proceselor și acțiunii produselor chimice asupra propriei persoane și asupra mediului, pentru dezvoltare durabilă și sustenabilă
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Identificarea tipului unei reacții chimice după unul sau mai multe criterii de clasificare
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Recunoașterea unor reacții cu modificarea numărului de oxidare întâlnite în procese naturale sau tehnologice/ industriale
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Recunoașterea unor proprietăți ale elementelor în funcție de configurația electronică
+- id: IX.CS.1.4
+  cg: CG.1
+  text: Identificarea tipurilor legăturilor chimice/ interacțiunilor intermoleculare în diferite specii chimice
+- id: IX.CS.1.5
+  cg: CG.1
+  text: Identificarea domeniilor de utilizare a unor soluții în contexte cotidiene, având în vedere proprietățile acestora
+- id: IX.CS.1.6
+  cg: CG.1
+  text: Identificarea modului în care proprietățile gazelor influențează diverse fenomene din viața de zi cu zi
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Compararea reacțiilor în funcție de caracteristicile lor
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Reprezentarea proceselor chimice care au loc în reacții cu modificarea numărului de oxidare
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Explicarea unor proprietăți ale substanțelor pe baza structurii învelișului electronic al elementelor chimice
+- id: IX.CS.2.4
+  cg: CG.2
+  text: Explicarea proprietăților/ comportării substanțelor în funcție de natura legăturii chimice/ interacțiunii intermoleculare
+- id: IX.CS.2.5
+  cg: CG.2
+  text: Explicarea proceselor care au loc la dizolvare și a factorilor care influențează solubilitatea unei substanțe
+- id: IX.CS.2.6
+  cg: CG.2
+  text: Explicarea variației parametrilor de stare a unui gaz la modificarea valorii unuia dintre aceștia
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Utilizarea algoritmilor de stabilire a numărului de oxidare și a coeficienților stoechiometrici ai ecuației unei reacții
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Utilizarea conceptelor specifice și a algoritmilor în activități experimentale în care sunt implicate reacții cu modificarea numărului de oxidare
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Reprezentarea grafică a configurației electronice pentru diferite specii chimice utilizând notații specifice chimiei
+- id: IX.CS.3.4
+  cg: CG.3
+  text: Utilizarea modelelor/ algoritmilor pentru reprezentarea formării ionilor/ moleculelor și pentru denumirea substanțelor
+- id: IX.CS.3.5
+  cg: CG.3
+  text: Utilizarea conceptelor/ algoritmilor în realizarea unor experimente pentru prepararea unor soluții de diferite concentrații
+- id: IX.CS.3.6
+  cg: CG.3
+  text: Utilizarea conceptelor specifice chimiei pentru caracterizarea stării gazoase
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Explicarea caracteristicilor unei reacții chimice în limbaj specific
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Formularea, în termeni specifici chimiei, a explicațiilor și concluziilor privind desfășurarea reacțiilor cu modificarea numărului de oxidare
+- id: IX.CS.4.3
+  cg: CG.4
+  text: Elaborarea concluziilor, utilizând terminologia specifică, după analiza și soluționarea unei situații-problemă
+- id: IX.CS.4.4
+  cg: CG.4
+  text: Utilizarea limbajului specific în studiul proprietăților/ comportării unei substanțe în funcție de tipul de legătură chimică/ interacțiune intermoleculară
+- id: IX.CS.4.5
+  cg: CG.4
+  text: Formularea concluziilor rezultate din date experimentale/ dintr-un demers investigativ în care sunt implicate soluții, în limbaj specific
+- id: IX.CS.4.6
+  cg: CG.4
+  text: Exprimarea, în limbaj chimic, a ecuației de stare a gazului ideal și a relațiilor dintre parametrii de stare în rezolvarea problemelor care descriu comportarea gazelor
+- id: IX.CS.5.1
+  cg: CG.5
+  text: Aplicarea algoritmilor în rezolvarea unor probleme de calcul stoechiometric pe baza ecuației unei reacții chimice
+- id: IX.CS.5.2
+  cg: CG.5
+  text: Rezolvarea problemelor de calcul stoechiometric pe baza ecuației unei reacții redox
+- id: IX.CS.5.3
+  cg: CG.5
+  text: Rezolvarea unor situații-problemă având în vedere corelația dintre structura substanțelor și proprietăți ale acestora
+- id: IX.CS.5.4
+  cg: CG.5
+  text: Justificarea comportamentului chimic/ proprietăților substanțelor, în funcție de tipul de legătură chimică/ interacțiune intermoleculară
+- id: IX.CS.5.5
+  cg: CG.5
+  text: Integrarea relațiilor matematice în rezolvarea unor probleme de calcul referitoare la concentrația molară, coeficientul de solubilitate, pH-ul soluțiilor apoase de acizi și baze tari
+- id: IX.CS.5.6
+  cg: CG.5
+  text: Rezolvarea de probleme în care sunt implicate transformări de stare ale gazelor
+- id: IX.CS.6.1
+  cg: CG.6
+  text: Evaluarea efectelor unor reacții chimice care pot avea loc între diferite substanțe utilizate frecvent în viața cotidiană
+- id: IX.CS.6.2
+  cg: CG.6
+  text: Propunerea unor soluții pentru diminuarea impactului unor produse chimice asupra mediului
+- id: IX.CS.6.3
+  cg: CG.6
+  text: Evaluarea riscurilor asociate utilizării necorespunzătoare a unor produse chimice
+- id: IX.CS.6.4
+  cg: CG.6
+  text: Justificarea implicațiilor pe care le are apa asupra vieții, prin proprietățile sale determinate de interacțiunile intermoleculare
+- id: IX.CS.6.5
+  cg: CG.6
+  text: Evaluarea impactului și efectelor utilizării soluțiilor acide/ bazice asupra mediului și sănătății
+- id: IX.CS.6.6
+  cg: CG.6
+  text: Elaborarea unor măsuri pentru prevenirea accidentelor care pot apărea în timpul utilizării substanțelor gazoase
+domenii:
+- id: D1
+  area: Științe
+  title: Clasificarea reacțiilor în chimia anorganică
+  items:
+  - Reacții fără/ cu modificarea numărului de oxidare
+  - Număr de oxidare
+  - Reguli de determinare a numărului de oxidare
+  - Reacții exoterme și reacții endoterme
+  - Reacții lente, reacții rapide; catalizatori
+  - Reacții ireversibile, reacții reversibile
+- id: D2
+  area: Științe
+  title: Reacții cu modificarea numărului de oxidare
+  items:
+  - Oxidare, reducere
+  - Agent reducător, agent oxidant
+  - Stabilirea coeficienților ecuației unei reacții redox
+  - Caracterul oxidant al permanganatului de potasiu și al dicromatului de potasiu
+  - Caracterul reducător al carbonului, hidrogenului și monoxidului de carbon
+  - 'Aplicații: pile electrice (pila Daniell, acumulatorul cu plumb, bateria litiu-ion) – construcție și funcționare; reprezentarea convențională a pilei Daniell'
+  - Electroliza topiturii de clorură de sodiu
+- id: D3
+  area: Științe
+  title: Învelișul de electroni al atomului; Caracter metalic; Caracter nemetalic
+  items:
+  - Orbitali, substraturi; ocuparea cu electroni a straturilor și substraturilor; geometria orbitalilor s și p
+  - Configurația electronică a elementelor chimice din perioadele 1, 2, 3 și 4 ale Tabelului periodic
+  - Corelații între configurația electronică a elementelor chimice din perioadele 1, 2, 3 și 4 și poziția acestora în Tabelul periodic
+  - Rază atomică; variația razei atomice pentru elementele chimice din grupele principale
+  - Rază ionică; comparație cu raza atomului din care provine ionul respectiv (pentru elemente chimice din grupele principale)
+  - Caracter metalic; variația caracterului metalic (sodiu, magneziu, aluminiu)
+  - Caracter nemetalic; variația caracterului nemetalic în grupă și perioadă (pentru clor, brom, iod și pentru azot, oxigen, fluor)
+- id: D4
+  area: Științe
+  title: Legături chimice
+  items:
+  - Clasificarea legăturilor chimice
+  - Legătura ionică
+  - 'Compuși ionici – formarea compușilor: fluorură de sodiu, fluorură de calciu, clorură de sodiu, oxid de sodiu, oxid de calciu'
+  - 'Proprietățile substanțelor ionice: stare de agregare, temperatură de topire, variația temperaturilor de topire pentru: fluorură de sodiu, clorură de sodiu; fluorură de sodiu, fluorură de potasiu; fluorură de sodiu, oxid de magneziu; fluorură de sodiu, fluorură de magneziu, fluorură de aluminiu'
+  - 'Cristalul de clorură de sodiu: caracterizare'
+  - 'Proprietăți fizice ale clorurii de sodiu: stare de agregare, temperatură de topire, conductibilitate electrică, comportare la lovire'
+  - Legătura covalentă
+  - Legătura covalentă nepolară; molecule de hidrogen, de clor și de azot
+  - Electronegativitatea
+  - Legătura covalentă polară; molecule de acid clorhidric, de apă, de amoniac, de metan, de dioxid de carbon, de clorometan, de metilamină și de metanol
+  - 'Molecule nepolare: molecula de hidrogen, de clor, de azot, de dioxid de carbon și de tetraclorură de carbon'
+  - 'Molecule polare: molecula de acid clorhidric, de apă, de amoniac, de metanol și de metilamină'
+  - 'Noțiuni de stereochimie; modelul repulsiei perechilor de electroni din stratul de valență (VSEPR): BX3, CX4, apă, amoniac și dioxid de carbon'
+  - Legături covalente simple, duble, triple; lungimile acestor legături
+  - Legătura covalentă sigma și legătura pi
+  - Moleculele de etan, de etenă, de acetilenă și de tetraclorură de carbon
+  - Hibridizarea atomului de carbon; tipuri de hibridizare
+  - Tipul de hibridizare în funcție de numărul de legături sigma și pi realizate de atomul de carbon
+  - 'Legătura covalentă-coordinativă: formarea ionilor hidroniu și amoniu'
+  - 'Combinații complexe: reactivul Tollens, reactivul Schweizer, tetrahidroxozincatul de sodiu (structură, denumire și obținere)'
+  - Legătura metalică
+  - 'Influența delocalizării electronilor asupra proprietăților fizice ale metalelor: conductibilitatea electrică și termică, maleabilitatea și ductilitatea'
+- id: D5
+  area: Științe
+  title: Interacțiuni intermoleculare
+  items:
+  - Legătură dipol-dipol, legătură de hidrogen, forțe London
+  - Influența interacțiunilor intermoleculare asupra temperaturii de topire, temperaturii de fierbere și asupra solubilității
+  - Solubilitatea metanolului, etanolului și a zaharozei în apă; proprietăți fizice ale apei
+- id: D6
+  area: Științe
+  title: Soluții
+  items:
+  - Soluții apoase utilizate în viața cotidiană
+  - Efecte termice la dizolvare în apă
+  - Dizolvarea substanțelor ionice în apă
+  - Dizolvarea substanțelor cu molecule polare în apă
+  - Solvenți polari și solvenți nepolari
+  - Solubilitatea unei substanțe
+  - Factori care influențează solubilitatea unei substanțe; coeficient de solubilitate; calcule
+  - Concentrația molară a unei soluții
+  - Ionizarea în soluție apoasă a acizilor monoprotici tari și a bazelor monoprotice tari; produsul ionic al apei
+  - Calculul pH-ul soluțiilor apoase ale acizilor tari monoprotici și baze tari monoprotice
+  - Reacția de neutralizare dintre un acid tare monoprotic și o bază tare monoprotică
+  - Prepararea unor soluții apoase cu anumite concentrații procentuale și molare, inclusiv din cristalohidrați
+- id: D7
+  area: Științe
+  title: Starea gazoasă
+  items:
+  - Caracterizarea stării gazoase
+  - Parametri de stare; legea presiunilor parțiale
+  - Ecuația de stare a gazului ideal
+  - Fracție molară, masă molară medie
+  - 'Densitatea gazelor: densitate absolută și densitate relativă; calcule'
+concepte:
+- id: chi.ix-d1-1
+  domain: D1
+  title: Reacții fără/ cu modificarea numărului de oxidare
+  serves:
+  - IX.CS.1.1
+  - IX.CS.4.1
+  - IX.CS.6.1
+  covers:
+  - D1.1
+- id: chi.ix-d1-2
+  domain: D1
+  title: Număr de oxidare
+  serves:
+  - IX.CS.1.2
+  - IX.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - chi.ix-d1-1
+- id: chi.ix-d1-3
+  domain: D1
+  title: Reguli de determinare a numărului de oxidare
+  serves:
+  - IX.CS.1.2
+  - IX.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - chi.ix-d1-2
+- id: chi.ix-d1-4
+  domain: D1
+  title: Reacții exoterme și reacții endoterme
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  - IX.CS.4.1
+  - IX.CS.6.1
+  covers:
+  - D1.4
+  prerequisites:
+  - chi.ix-d1-3
+- id: chi.ix-d1-5
+  domain: D1
+  title: Reacții lente, reacții rapide; catalizatori
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  - IX.CS.4.1
+  covers:
+  - D1.5
+  prerequisites:
+  - chi.ix-d1-4
+- id: chi.ix-d1-6
+  domain: D1
+  title: Reacții ireversibile, reacții reversibile
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  - IX.CS.4.1
+  covers:
+  - D1.6
+  prerequisites:
+  - chi.ix-d1-5
+- id: chi.ix-d2-1
+  domain: D2
+  title: Oxidare, reducere
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.2
+  - IX.CS.4.2
+  covers:
+  - D2.1
+  prerequisites:
+  - chi.ix-d1-2
+- id: chi.ix-d2-2
+  domain: D2
+  title: Agent reducător, agent oxidant
+  serves:
+  - IX.CS.2.2
+  - IX.CS.4.2
+  covers:
+  - D2.2
+  prerequisites:
+  - chi.ix-d2-1
+- id: chi.ix-d2-3
+  domain: D2
+  title: Stabilirea coeficienților ecuației unei reacții redox
+  serves:
+  - IX.CS.3.1
+  - IX.CS.5.1
+  - IX.CS.5.2
+  covers:
+  - D2.3
+  prerequisites:
+  - chi.ix-d2-2
+- id: chi.ix-d2-4
+  domain: D2
+  title: Caracterul oxidant al permanganatului de potasiu și al dicromatului de potasiu
+  serves:
+  - IX.CS.2.2
+  - IX.CS.3.2
+  - IX.CS.5.2
+  - IX.CS.6.3
+  covers:
+  - D2.4
+  prerequisites:
+  - chi.ix-d2-3
+- id: chi.ix-d2-5
+  domain: D2
+  title: Caracterul reducător al carbonului, hidrogenului și monoxidului de carbon
+  serves:
+  - IX.CS.2.2
+  - IX.CS.3.2
+  - IX.CS.5.2
+  covers:
+  - D2.5
+  prerequisites:
+  - chi.ix-d2-4
+- id: chi.ix-d2-6
+  domain: D2
+  title: Aplicații
+  serves:
+  - IX.CS.2.2
+  - IX.CS.3.2
+  - IX.CS.4.2
+  - IX.CS.5.2
+  - IX.CS.6.2
+  covers:
+  - D2.6
+  prerequisites:
+  - chi.ix-d2-5
+- id: chi.ix-d2-7
+  domain: D2
+  title: Electroliza topiturii de clorură de sodiu
+  serves:
+  - IX.CS.1.2
+  - IX.CS.3.2
+  - IX.CS.4.2
+  covers:
+  - D2.7
+  prerequisites:
+  - chi.ix-d2-6
+- id: chi.ix-d3-1
+  domain: D3
+  title: Orbitali, substraturi; ocuparea cu electroni a straturilor și substraturilor; geometria orbitalilor s și p
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D3.1
+- id: chi.ix-d3-2
+  domain: D3
+  title: Configurația electronică a elementelor chimice din perioadele 1, 2, 3 și 4 ale Tabelului periodic
+  serves:
+  - IX.CS.1.3
+  - IX.CS.3.3
+  covers:
+  - D3.2
+  prerequisites:
+  - chi.ix-d3-1
+- id: chi.ix-d3-3
+  domain: D3
+  title: Corelații între configurația electronică a elementelor chimice din perioadele 1, 2, 3 și 4 și poziția acestora în Tabelul periodic
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.3
+  - IX.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - chi.ix-d3-2
+- id: chi.ix-d3-4
+  domain: D3
+  title: Rază atomică; variația razei atomice pentru elementele chimice din grupele principale
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - chi.ix-d3-3
+- id: chi.ix-d3-5
+  domain: D3
+  title: Rază ionică; comparație cu raza atomului din care provine ionul respectiv
+  serves:
+  - IX.CS.2.3
+  - IX.CS.3.3
+  covers:
+  - D3.5
+  prerequisites:
+  - chi.ix-d3-4
+- id: chi.ix-d3-6
+  domain: D3
+  title: Caracter metalic; variația caracterului metalic
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.3
+  covers:
+  - D3.6
+  prerequisites:
+  - chi.ix-d3-5
+- id: chi.ix-d3-7
+  domain: D3
+  title: Caracter nemetalic; variația caracterului nemetalic în grupă și perioadă
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.3
+  - IX.CS.4.3
+  covers:
+  - D3.7
+  prerequisites:
+  - chi.ix-d3-6
+- id: chi.ix-d4-1
+  domain: D4
+  title: Clasificarea legăturilor chimice
+  serves:
+  - IX.CS.1.4
+  - IX.CS.5.4
+  covers:
+  - D4.1
+  prerequisites:
+  - chi.ix-d3-3
+- id: chi.ix-d4-2
+  domain: D4
+  title: Legătura ionică
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D4.2
+  prerequisites:
+  - chi.ix-d4-1
+- id: chi.ix-d4-3
+  domain: D4
+  title: Compuși ionici – formarea compușilor
+  serves:
+  - IX.CS.3.4
+  covers:
+  - D4.3
+  prerequisites:
+  - chi.ix-d4-2
+- id: chi.ix-d4-4
+  domain: D4
+  title: Proprietățile substanțelor ionice
+  serves:
+  - IX.CS.2.4
+  - IX.CS.5.3
+  - IX.CS.5.4
+  covers:
+  - D4.4
+  prerequisites:
+  - chi.ix-d4-3
+- id: chi.ix-d4-5
+  domain: D4
+  title: Cristalul de clorură de sodiu
+  serves:
+  - IX.CS.5.3
+  covers:
+  - D4.5
+  prerequisites:
+  - chi.ix-d4-4
+- id: chi.ix-d4-6
+  domain: D4
+  title: Proprietăți fizice ale clorurii de sodiu
+  serves:
+  - IX.CS.2.4
+  - IX.CS.5.3
+  - IX.CS.5.4
+  covers:
+  - D4.6
+  prerequisites:
+  - chi.ix-d4-5
+- id: chi.ix-d4-7
+  domain: D4
+  title: Legătura covalentă
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D4.7
+  prerequisites:
+  - chi.ix-d4-6
+- id: chi.ix-d4-8
+  domain: D4
+  title: Legătura covalentă nepolară; molecule de hidrogen, de clor și de azot
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D4.8
+  prerequisites:
+  - chi.ix-d4-7
+- id: chi.ix-d4-9
+  domain: D4
+  title: Electronegativitatea
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D4.9
+  prerequisites:
+  - chi.ix-d4-8
+- id: chi.ix-d4-10
+  domain: D4
+  title: Legătura covalentă polară; molecule de acid clorhidric, de apă, de amoniac, de metan, de dioxid de carbon, de clorometan, de metilamină și de metanol
+  serves:
+  - IX.CS.1.4
+  - IX.CS.2.4
+  - IX.CS.4.4
+  covers:
+  - D4.10
+  prerequisites:
+  - chi.ix-d4-9
+- id: chi.ix-d4-11
+  domain: D4
+  title: Molecule nepolare
+  serves:
+  - IX.CS.2.4
+  - IX.CS.4.4
+  covers:
+  - D4.11
+  prerequisites:
+  - chi.ix-d4-10
+- id: chi.ix-d4-12
+  domain: D4
+  title: Molecule polare
+  serves:
+  - IX.CS.2.4
+  - IX.CS.4.4
+  covers:
+  - D4.12
+  prerequisites:
+  - chi.ix-d4-11
+- id: chi.ix-d4-13
+  domain: D4
+  title: Noțiuni de stereochimie; modelul repulsiei perechilor de electroni din stratul de valență
+  serves:
+  - IX.CS.3.4
+  covers:
+  - D4.13
+  prerequisites:
+  - chi.ix-d4-12
+- id: chi.ix-d4-14
+  domain: D4
+  title: Legături covalente simple, duble, triple; lungimile acestor legături
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D4.14
+  prerequisites:
+  - chi.ix-d4-13
+- id: chi.ix-d4-15
+  domain: D4
+  title: Legătura covalentă sigma și legătura pi
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D4.15
+  prerequisites:
+  - chi.ix-d4-14
+- id: chi.ix-d4-16
+  domain: D4
+  title: Moleculele de etan, de etenă, de acetilenă și de tetraclorură de carbon
+  serves:
+  - IX.CS.3.4
+  covers:
+  - D4.16
+  prerequisites:
+  - chi.ix-d4-15
+- id: chi.ix-d4-17
+  domain: D4
+  title: Hibridizarea atomului de carbon; tipuri de hibridizare
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D4.17
+  prerequisites:
+  - chi.ix-d4-16
+- id: chi.ix-d4-18
+  domain: D4
+  title: Tipul de hibridizare în funcție de numărul de legături sigma și pi realizate de atomul de carbon
+  serves:
+  - IX.CS.1.4
+  - IX.CS.3.4
+  covers:
+  - D4.18
+  prerequisites:
+  - chi.ix-d4-17
+- id: chi.ix-d4-19
+  domain: D4
+  title: Legătura covalentă-coordinativă
+  serves:
+  - IX.CS.3.4
+  covers:
+  - D4.19
+  prerequisites:
+  - chi.ix-d4-18
+- id: chi.ix-d4-20
+  domain: D4
+  title: Combinații complexe
+  serves:
+  - IX.CS.3.4
+  - IX.CS.6.3
+  covers:
+  - D4.20
+  prerequisites:
+  - chi.ix-d4-19
+- id: chi.ix-d4-21
+  domain: D4
+  title: Legătura metalică
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D4.21
+  prerequisites:
+  - chi.ix-d4-20
+- id: chi.ix-d4-22
+  domain: D4
+  title: Influența delocalizării electronilor asupra proprietăților fizice ale metalelor
+  serves:
+  - IX.CS.2.4
+  - IX.CS.5.3
+  - IX.CS.5.4
+  covers:
+  - D4.22
+  prerequisites:
+  - chi.ix-d4-21
+- id: chi.ix-d5-1
+  domain: D5
+  title: Legătură dipol-dipol, legătură de hidrogen, forțe London
+  serves:
+  - IX.CS.1.4
+  - IX.CS.4.4
+  - IX.CS.6.4
+  covers:
+  - D5.1
+  prerequisites:
+  - chi.ix-d4-12
+- id: chi.ix-d5-2
+  domain: D5
+  title: Influența interacțiunilor intermoleculare asupra temperaturii de topire, temperaturii de fierbere și asupra solubilității
+  serves:
+  - IX.CS.2.4
+  - IX.CS.4.4
+  - IX.CS.5.4
+  - IX.CS.6.4
+  covers:
+  - D5.2
+  prerequisites:
+  - chi.ix-d5-1
+- id: chi.ix-d5-3
+  domain: D5
+  title: Solubilitatea metanolului, etanolului și a zaharozei în apă; proprietăți fizice ale apei
+  serves:
+  - IX.CS.2.4
+  - IX.CS.2.5
+  - IX.CS.6.4
+  covers:
+  - D5.3
+  prerequisites:
+  - chi.ix-d5-2
+- id: chi.ix-d6-1
+  domain: D6
+  title: Soluții apoase utilizate în viața cotidiană
+  serves:
+  - IX.CS.1.5
+  - IX.CS.6.2
+  covers:
+  - D6.1
+- id: chi.ix-d6-2
+  domain: D6
+  title: Efecte termice la dizolvare în apă
+  serves:
+  - IX.CS.6.3
+  covers:
+  - D6.2
+  prerequisites:
+  - chi.ix-d6-1
+- id: chi.ix-d6-3
+  domain: D6
+  title: Dizolvarea substanțelor ionice în apă
+  serves:
+  - IX.CS.2.5
+  covers:
+  - D6.3
+  prerequisites:
+  - chi.ix-d6-2
+  - chi.ix-d5-1
+- id: chi.ix-d6-4
+  domain: D6
+  title: Dizolvarea substanțelor cu molecule polare în apă
+  serves:
+  - IX.CS.2.5
+  covers:
+  - D6.4
+  prerequisites:
+  - chi.ix-d6-3
+- id: chi.ix-d6-5
+  domain: D6
+  title: Solvenți polari și solvenți nepolari
+  serves:
+  - IX.CS.1.5
+  - IX.CS.2.5
+  covers:
+  - D6.5
+  prerequisites:
+  - chi.ix-d6-4
+- id: chi.ix-d6-6
+  domain: D6
+  title: Solubilitatea unei substanțe
+  serves:
+  - IX.CS.2.5
+  covers:
+  - D6.6
+  prerequisites:
+  - chi.ix-d6-5
+- id: chi.ix-d6-7
+  domain: D6
+  title: Factori care influențează solubilitatea unei substanțe; coeficient de solubilitate; calcule
+  serves:
+  - IX.CS.2.5
+  - IX.CS.5.5
+  covers:
+  - D6.7
+  prerequisites:
+  - chi.ix-d6-6
+- id: chi.ix-d6-8
+  domain: D6
+  title: Concentrația molară a unei soluții
+  serves:
+  - IX.CS.3.5
+  - IX.CS.5.1
+  - IX.CS.5.5
+  covers:
+  - D6.8
+  prerequisites:
+  - chi.ix-d6-7
+- id: chi.ix-d6-9
+  domain: D6
+  title: Ionizarea în soluție apoasă a acizilor monoprotici tari și a bazelor monoprotice tari; produsul ionic al apei
+  serves:
+  - IX.CS.1.5
+  - IX.CS.4.5
+  - IX.CS.6.5
+  covers:
+  - D6.9
+  prerequisites:
+  - chi.ix-d6-8
+- id: chi.ix-d6-10
+  domain: D6
+  title: Calculul pH-ul soluțiilor apoase ale acizilor tari monoprotici și baze tari monoprotice
+  serves:
+  - IX.CS.4.5
+  - IX.CS.5.5
+  - IX.CS.6.5
+  covers:
+  - D6.10
+  prerequisites:
+  - chi.ix-d6-9
+- id: chi.ix-d6-11
+  domain: D6
+  title: Reacția de neutralizare dintre un acid tare monoprotic și o bază tare monoprotică
+  serves:
+  - IX.CS.1.5
+  - IX.CS.4.5
+  - IX.CS.6.1
+  - IX.CS.6.5
+  covers:
+  - D6.11
+  prerequisites:
+  - chi.ix-d6-10
+- id: chi.ix-d6-12
+  domain: D6
+  title: Prepararea unor soluții apoase cu anumite concentrații procentuale și molare, inclusiv din cristalohidrați
+  serves:
+  - IX.CS.3.5
+  - IX.CS.4.3
+  - IX.CS.5.1
+  covers:
+  - D6.12
+  prerequisites:
+  - chi.ix-d6-11
+- id: chi.ix-d7-1
+  domain: D7
+  title: Caracterizarea stării gazoase
+  serves:
+  - IX.CS.1.6
+  - IX.CS.3.6
+  - IX.CS.6.6
+  covers:
+  - D7.1
+- id: chi.ix-d7-2
+  domain: D7
+  title: Parametri de stare; legea presiunilor parțiale
+  serves:
+  - IX.CS.1.6
+  - IX.CS.2.6
+  - IX.CS.3.6
+  - IX.CS.4.6
+  - IX.CS.5.6
+  - IX.CS.6.6
+  covers:
+  - D7.2
+  prerequisites:
+  - chi.ix-d7-1
+- id: chi.ix-d7-3
+  domain: D7
+  title: Ecuația de stare a gazului ideal
+  serves:
+  - IX.CS.1.6
+  - IX.CS.2.6
+  - IX.CS.4.6
+  - IX.CS.5.6
+  covers:
+  - D7.3
+  prerequisites:
+  - chi.ix-d7-2
+- id: chi.ix-d7-4
+  domain: D7
+  title: Fracție molară, masă molară medie
+  serves:
+  - IX.CS.3.6
+  - IX.CS.4.6
+  covers:
+  - D7.4
+  prerequisites:
+  - chi.ix-d7-3
+- id: chi.ix-d7-5
+  domain: D7
+  title: Densitatea gazelor
+  serves:
+  - IX.CS.3.6
+  - IX.CS.4.6
+  - IX.CS.6.6
+  covers:
+  - D7.5
+  prerequisites:
+  - chi.ix-d7-4

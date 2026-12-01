@@ -1,0 +1,122 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dpc-tc-ix
+  country: RO
+  lang: ro
+  discipline: dpc
+  variant: tc
+  title: Dezvoltare personală și consiliere în carieră, clasele IX–XII, trunchi comun (TC) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Dezvoltare personală și consiliere în carieră, TC, clasele a IX-a – a XII-a – anexa nr. 23
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 23
+  status: official
+  verification_note: "CG and CS read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 23, class IX); the approved text supersedes the consultation draft this programme was first built from. Weekly hours and content domains checked against the annex. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Valorificarea autocunoașterii și a abilităților socio-emoționale în vederea dezvoltării personale și a carierei
+- id: CG.2
+  text: Optimizarea strategiilor de învățare și de management al carierei într-o lume aflată în continuă schimbare
+- id: CG.3
+  text: Adoptarea unui stil de viață sănătos și echilibrat prin alegeri informate și comportamente responsabile față de sine și comunitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Explorarea resurselor personale și a impactului acestora asupra sinelui, educației și carierei
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Utilizarea optimă a abilităților de relaționare și comunicare în contexte personale și sociale diverse
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Aplicarea unor tehnici, metode și strategii optime de învățare, utile în procesul dezvoltării personale și a carierei
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Explorarea factorilor care influențează alegerile personale și de carieră
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Identificarea factorilor care influențează sănătatea și echilibrul personal
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Analizarea relației dintre obiceiurile zilnice și starea de sănătate fizică și mintală
+domenii:
+- id: D1
+  area: Consiliere și orientare
+  title: Autocunoaștere și dezvoltare socio-emoțională
+  items:
+  - Autocunoaștere și dezvoltare personală
+  - Dezvoltare socio-emoțională
+- id: D2
+  area: Consiliere și orientare
+  title: Managementul învățării și al dezvoltării carierei
+  items:
+  - Managementul învățării
+  - Managementul carierei
+- id: D3
+  area: Consiliere și orientare
+  title: Stil de viață sănătos, echilibrat și sustenabil
+  items:
+  - Calitatea stilului de viață
+  - Comportamente responsabile față de sine și comunitate
+concepte:
+- id: dpc.d1-1
+  domain: D1
+  title: Autocunoaștere și dezvoltare personală
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: dpc.d1-2
+  domain: D1
+  title: Dezvoltare socio-emoțională
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - dpc.d1-1
+- id: dpc.d2-1
+  domain: D2
+  title: Managementul învățării
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: dpc.d2-2
+  domain: D2
+  title: Managementul carierei
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - dpc.d2-1
+- id: dpc.d3-1
+  domain: D3
+  title: Calitatea stilului de viață
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D3.1
+- id: dpc.d3-2
+  domain: D3
+  title: Comportamente responsabile față de sine și comunitate
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - dpc.d3-1

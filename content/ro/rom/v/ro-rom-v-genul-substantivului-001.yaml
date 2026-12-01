@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-v-genul-substantivului-001
+title: 'Genul substantivului: masculin, feminin sau neutru?'
+concepts:
+- rom.d4-5
+misconceptions:
+- id: gen-sens
+  description: Elevul stabilește genul fără proba singular–plural (după sensul cuvântului sau după articolul „un” de la singular).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.4.1
+  difficulty: 1
+  prompt: Spunem „un scaun, două scaune”. Ce gen are substantivul **scaun**?
+  options:
+  - id: a
+    text: masculin
+    feedback: 'Masculinul are la plural forma de masculin: doi băieți. La „scaun” spunem două scaune.'
+    misconception: gen-sens
+  - id: b
+    text: feminin
+    feedback: 'Femininul are „o” la singular: o masă. La „scaun” nu spunem „o scaun”.'
+  - id: c
+    text: neutru
+  answer:
+    correct:
+    - c
+  on_correct: 'Scaun: un scaun (masculin) – două scaune (feminin) = neutru.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - V.CS.4.1
+  difficulty: 2
+  prompt: Care dintre substantive este **feminin**?
+  options:
+  - id: a
+    text: creion (un creion, două creioane)
+    feedback: 'Creion are „un” la singular și „două” la plural: neutru.'
+  - id: b
+    text: elev (un elev, doi elevi)
+    feedback: 'Elev: un elev, doi elevi – masculin.'
+  - id: c
+    text: masă (o masă, două mese)
+  answer:
+    correct:
+    - c
+  on_correct: 'O masă – două mese: feminin.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.4.1
+  prompt: 'Genul se verifică prin **probă**: **masculin** – un …, doi …; **feminin** – o …, două …; **neutru** – un …, două … Genul nu depinde de sensul cuvântului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.4.1
+  difficulty: 2
+  prompt: Ce gen are substantivul **caiet** (un caiet, două caiete)?
+  options:
+  - id: a
+    text: masculin
+    feedback: La plural spunem „două caiete”, nu „doi caiete”.
+    misconception: gen-sens
+  - id: b
+    text: neutru
+  - id: c
+    text: feminin
+    feedback: La singular spunem „un caiet”, nu „o caiet”.
+  answer:
+    correct:
+    - b
+  on_correct: 'Caiet: un caiet – două caiete = neutru.'
+  review_card: true
+serves:
+- V.CS.4.1

@@ -1,0 +1,125 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (not the approved text). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-efs-tc-x
+  country: RO
+  lang: ro
+  discipline: efs
+  variant: tc
+  title: Educație fizică și sport, clasele IX–XII, trunchi comun (TC) – clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Educație fizică și sport, clasele IX–XII, trunchi comun (TC) – 2025, anexă fără număr
+    url: https://edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Educatie_fizica_si_sport_TC_IX_XII.pdf
+    edition_label: consultation-2025
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read from the consultation-stage document on edu.ro (blank order and annex numbers) through a summarising reader, cut at 100000 of 204467 characters; the class X CS wording was reported (the codes repeat across classes with different wording) and is marked (rezumat). The sport-specific content lists (athletics, badminton, basketball, sport dance, football) were not modelled and the sports after football were not read; the six content items are generic. Concept-to-CS links are the project's own design layer. The approved edition may differ: compare and replace before any pilot. Checked on 2026-11-30 against the full text of the Monitorul Oficial volumes of OMEC 6930/2025 (nr. 4 bis) and OMEC 3716/2026 (nr. 410 bis, annexes 1-321): no Educație fizică și sport programme for the common trunk appears in them, so the approved text was not found and this programme stays a consultation draft."
+competente_generale:
+- id: CG.1
+  text: Practicarea disciplinelor sportive în contexte autonome și independente, pentru optimizarea armoniei corporale și consolidarea unui stil de viață sănătos (rezumat)
+- id: CG.2
+  text: Participarea la activități sportive competiționale și necompetiționale, curriculare și extracurriculare, cu fair-play și în siguranță, pentru integrare socială (rezumat)
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Participarea la activități fizice pentru menținerea posturii corecte și a greutății corporale optime (rezumat)
+- id: X.CS.1.2
+  cg: CG.1
+  text: Selectarea metodelor și a mijloacelor de instruire pentru dezvoltarea calităților motrice, în vederea unei vieți active și echilibrate (rezumat)
+- id: X.CS.1.3
+  cg: CG.1
+  text: Utilizarea deprinderilor sportive în activități independente, ca expresie a unui stil de viață sănătos (rezumat)
+- id: X.CS.2.1
+  cg: CG.2
+  text: Efectuarea deprinderilor sportive în situații curriculare și extracurriculare, competiționale (rezumat)
+- id: X.CS.2.2
+  cg: CG.2
+  text: Utilizarea deprinderilor motrice sportive în contexte extracurriculare, necompetiționale (rezumat)
+- id: X.CS.2.3
+  cg: CG.2
+  text: Utilizarea achizițiilor motrice specifice în activități multiculturale și incluzive, pentru cooperare și respect reciproc (rezumat)
+domenii:
+- id: D1
+  area: Educație fizică, sport și sănătate
+  title: Cunoștințe teoretice de specialitate
+  items:
+  - Regulamente, metode de antrenament, istoric și tradiție
+- id: D2
+  area: Educație fizică, sport și sănătate
+  title: Calități motrice specifice disciplinelor sportive
+  items:
+  - Viteză, forță, rezistență, coordonare, mobilitate
+- id: D3
+  area: Educație fizică, sport și sănătate
+  title: Tehnică și tactică
+  items:
+  - Procedee tehnice și acțiuni tactice ale disciplinei sportive alese
+- id: D4
+  area: Educație fizică, sport și sănătate
+  title: Sănătate și armonie corporală
+  items:
+  - Postură, greutate corporală și dezvoltare fizică armonioasă
+- id: D5
+  area: Educație fizică, sport și sănătate
+  title: Stil de viață sănătos
+  items:
+  - Activitate fizică independentă și necompetițională
+- id: D6
+  area: Educație fizică, sport și sănătate
+  title: Multiculturalitate și incluziune
+  items:
+  - Cooperare, fair-play și respect în activitățile sportive
+concepte:
+- id: efs.x-d1-1
+  domain: D1
+  title: Regulamente, metode de antrenament, istoric și tradiție
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.1
+- id: efs.x-d2-1
+  domain: D2
+  title: Viteză, forță, rezistență, coordonare, mobilitate
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: efs.x-d3-1
+  domain: D3
+  title: Procedee tehnice și acțiuni tactice ale disciplinei sportive alese
+  serves:
+  - X.CS.1.3
+  - X.CS.2.1
+  covers:
+  - D3.1
+- id: efs.x-d4-1
+  domain: D4
+  title: Postură, greutate corporală și dezvoltare fizică armonioasă
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.1
+- id: efs.x-d5-1
+  domain: D5
+  title: Activitate fizică independentă și necompetițională
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D5.1
+- id: efs.x-d6-1
+  domain: D6
+  title: Cooperare, fair-play și respect în activitățile sportive
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.1

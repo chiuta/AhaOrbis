@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-mus-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10dcp-d4-1
+id: ro-rel-cp-mus-bayram-001
+title: Cum sărbătoresc Kurban Bayram și Ramazan Bayram
+misconceptions:
+- id: bayram-clase
+  description: Elevul amestecă temele sărbătorilor din clasa pregătitoare cu cele din clasa I.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În clasa pregătitoare, domeniul „Mari sărbători islamice” începe cu tema...
+  options:
+  - id: a
+    text: Cum sărbătoresc Kurban Bayram
+  - id: b
+    text: Slujba de Vineri
+    feedback: Aceasta este o temă din clasa I.
+    misconception: bayram-clase
+  - id: c
+    text: Colinde în luna Ramazan; colindul în ziua de Bayram
+    feedback: Aceasta este a treia temă a domeniului, nu prima.
+  answer:
+    correct:
+    - a
+  on_correct: Prima temă a domeniului este „Cum sărbătoresc Kurban Bayram”.
+  serves:
+  - CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în clasa în care apar.
+  items:
+  - id: i1
+    text: Cum sărbătoresc Kurban Bayram
+  - id: i2
+    text: Cum sărbătoresc Ramazan Bayram
+  - id: i3
+    text: Slujba de Vineri
+  - id: i4
+    text: Nopțile de Kandil
+  categories:
+  - id: c1
+    text: Clasa pregătitoare
+  - id: c2
+    text: Clasa I
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Cele două Bayram sunt teme din clasa pregătitoare; slujba de Vineri și nopțile de Kandil sunt din clasa I.
+  serves:
+  - CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Domeniul **Mari sărbători islamice** al clasei pregătitoare cuprinde patru teme: cum sărbătoresc Kurban Bayram, cum sărbătoresc Ramazan Bayram, colinde în luna Ramazan și colindul în ziua de Bayram, și Noaptea sfântă – Noaptea Kadir în luna Ramazan.'
+  serves:
+  - CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre ele este o temă a clasei pregătitoare?
+  options:
+  - id: a
+    text: Sărbătorim împreună – Ramazan Bayram și Kurban Bayram
+    feedback: Aceasta este o temă din clasa I.
+  - id: b
+    text: Noaptea sfântă – Noaptea Kadir în luna Ramazan
+  - id: c
+    text: Slujba de Vineri
+    feedback: Aceasta este o temă din clasa I.
+  answer:
+    correct:
+    - b
+  on_correct: Noaptea Kadir este în lista clasei pregătitoare.
+  serves:
+  - CS.3.1
+serves:
+- CS.3.1

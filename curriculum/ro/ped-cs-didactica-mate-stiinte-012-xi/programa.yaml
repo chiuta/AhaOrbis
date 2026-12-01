@@ -1,0 +1,319 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-didactica-mate-stiinte-012-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Didactica activităților de matematică și științe, clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 12: Programa școlară pentru disciplina Didactica activităților de matematică și științe, clasa a XI-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_012_Didactica_activit%C4%83%C8%9Bilor_de_%20matematic%C4%83_%20%C8%99i_%20%C8%99tiin%C8%9Be_XII_CS_Educa%C8%9Bie%20_timpurie%20educa%C8%9Biei.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 12 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); sub-items kept inside the item). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Intended for: specializarea educație timpurie. Hours per week as stated in the annex. The lesson is AI-drafted and unreviewed; a teacher-training practitioner must review it. Audit 2026-12-01: content items re-extracted from the ruled content table of the consultation PDF (the numbered item lines, one item per numbered line, sub-bullets and activity examples not modelled; domain titles cleaned of numbering) and compared with the source text; the concept layer was rebuilt one concept per item. Replaces the earlier condensed item titles."
+competente_generale:
+- id: CG.1
+  text: Proiectarea demersului didactic specific predării activităților matematicii și științelor naturii în educația timpurie, în acord cu curriculumul în vigoare și cu particularitățile de vârstă, diversitatea și nevoile individuale ale copiilor
+- id: CG.2
+  text: Utilizarea structurilor de organizare a demersului didactic, a strategiilor didactice, inclusiv a resurselor educaționale moderne (digitale) în activitățile matematice și de științe ale naturii în educația timpurie
+- id: CG.3
+  text: Aplicarea strategiilor de evaluare la nivel antepreșcolar și preșcolar, în activitățile matematice și de științe ale naturii, în acord cu principiile didacticii moderne și cu nevoile de dezvoltare ale copiilor
+- id: CG.4
+  text: Evaluarea propriei activității derulate în lucrul cu antepreșcolarii/preșcolarii în domeniul matematicii și științelor naturii, privind transferul comportamentelor responsabile și etice față de sine și față de mediul înconjurător
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Analiza conținuturilor cuprinse în Curriculumul pentru educație timpurie, referitoare la activitățile matematice și de științe ale naturii
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Formularea obiectivelor operaționale, selectarea conținuturilor pentru activitățile de matematică și științe ale naturii, necesare conceperii unor secvențe de activități sau a unor activități monodisciplinare sau integrate respectând particularitățile de vârstă și ritmul propriu al copiilor
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Aplicarea conceptelor pedagogice în proiectarea unor secvențe de activități sau a unor activități specifice celor cu conținut matematic și științe ale naturii, cu respectarea Reperelor fundamentale de
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Identificarea strategiilor, cu predilecție a celor interactive, în formarea comportamentelor de matematică și științe ale naturii, în concordanță cu Reperele fundamentale de învățarea și dezvoltarea timpurie a copilului de la naștere la 7 ani (în vigoare) și cu cele precizate în Curriculum pentru educație timpurie
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Utilizarea resurselor digitale și multimedia în activitățile matematice și de științe ale naturii.
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Adaptarea metodelor și a resurselor materiale cu nevoile copiilor, cu referire și la cei cu ritm lent de învățare, dar și pentru cei cu CES.
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Identificarea formelor de evaluare și a funcțiilor acestora, specifice activităților matematice și de științe ale naturii, raportat nivelului antepreșcolar și preșcolar
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Proiectarea unor instrumente de evaluare adaptate obiectivelor activității desfășurate.
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Utilizarea feedbackului constructiv pentru asigurarea progresul în învățare a copilului
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Formularea elementelor comportamentului etic în concordanță cu specificul educației timpurii, prin activități cu conținut matematic și al celor specifice științelor naturii
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Explorarea mediului și utilizarea relațiilor matematice în contexte cotidiene, în vederea formării unor comportamente responsabile și etice
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Reflectarea critică asupra propriei activități didactice și identificarea ariilor de îmbunătățire a acesteia, în raport cu activitatea copiilor
+domenii:
+- id: D1
+  area: om-societate
+  title: Curriculum și planificare didactică pentru activitățile matematice și de științe ale naturii în educația timpurie
+  items:
+  - Structura curriculumului național. Domeniile de dezvoltare și exemple de activități de învățare adaptate matematicii și științelor ale naturii
+  - Planificarea didactică. Planificarea calendaristică a comportamentelor prevăzute în Curriculum pentru educație timpurie, corelate cu Reperele de învățare de la naștere la 7 ani, în domeniul matematicii/științe ale naturii, respectiv eșalonarea conținuturilor funcție de specificul vârstei
+  - Dimensiuni ale dezvoltării copiilor și învățarea interdisciplinară. Adaptarea activităților de matematică/științe ale naturii la copiii antepreșcolari și preșcolari
+  - 'Fundamente teoretice ale formării conceptelor matematice și științe ale naturii, în educația timpurie. Organizarea conținuturilor axate pe dezvoltarea gândirii logice prin parcurgerea etapelor de reprezentare: acțional, iconic, simbolic. Erori frecvente: grăbirea simbolizării, sărirea etapei iconice Exemple de activități care includ: numerație, clasificare, seriere, identificarea proprietăților obiectelor, forme geometrice, grupare, volume, măsurări nestandardizate observarea fenomenelor naturii și experimentarea simplă a acestora'
+- id: D2
+  area: om-societate
+  title: Proiectarea și aplicarea strategiilor didactice și a resurselor educaționale în activitățile matematice și de științe ale naturii în educația timpurie
+  items:
+  - Proiectarea activităților didactice. Planificare pe activități tematice. Definirea obiectivelor operaționale și a comportamentelor specifice fiecărei activități. Proiectarea unei activități monodisciplinare și integrate
+  - 'Metode moderne și tradiționale utilizate în activități matematice și de științe ale naturii. Metode activ-participative și prin descoperire: manipulare directă, utilizarea metodelor vizuale și tactile în formarea deprinderilor, experimentul, microexperimentul, observarea, problematizarea, jocul, investigația. Adaptarea activităților de matematică/de științe ale naturii pentru copii cu cerințe educaționale speciale (CES)'
+  - 'Mijloace și materiale didactice pentru domeniul matematică și științe ale naturii: resurse naturale, instrumente pentru experimente simple, truse și materiale specifice activităților matematice și de cunoaștere a mediului. Resurse digitale adaptate specificului vârstei. Utilizarea mediului fizic și a spațiului clasei ca resursă educațională. Progresia acțional–iconic–simbolic (A– I–S)'
+  - 'Organizarea și desfășurarea activităților matematice în creșe și grădinițe: exerciții cu materiale individuale, jocuri logico-matematice și joc liber sau dirijat, asigurând dezvoltarea competențelor matematice autentice adaptate vârstei timpurii'
+  - 'Explorarea mediului prin activități practice: copiii manipulează obiecte sau materiale din mediul înconjurător, observă plante, animale și fenomene ale naturii, identifică proprietăți ale obiectelor, compară și clasifică elemente, exersând observarea, investigarea, povestirea, lectura după imagini, memorizarea, jocul didactic dezvoltând atât gândirea științifică, cât și comportamente responsabile față de mediul înconjurător'
+  - Metodologia formării conceptelor matematice și de științe ale naturii (cunoașterea mediului)
+- id: D3
+  area: om-societate
+  title: Evaluarea și feedback-ul în educația timpurie pentru domeniul matematicii și științelor naturii
+  items:
+  - 'Tipuri de evaluare și funcțiile lor: Evaluare inițială, formativă și sumativă în activități de matematică și de științe ale naturii. Identificarea progresului copiilor și funcțiile evaluării. Orientarea procesului de învățare, feedback-ul, optimizarea activităților didactice'
+  - 'Tehnici și instrumente de evaluare: Observarea sistematică a copiilor în activități de matematică și de științe ale naturii. Portofolii, fișe de progres, fișe de evaluare adaptate vârstei și domeniului matematic/științe ale naturii. Analiza erorilor frecvente: confuzii în numerație, clasificare, înșiruire, observare și interpretări greșite ale fenomenelor naturii Fișe de lucru și resurse didactice pentru observare și dezvoltarea gândirii logice'
+  - 'Feedback educațional și adaptarea activităților didactice: Oferirea de feedback clar și constructiv pentru consolidarea conceptelor matematice și de științe ale naturii. Adaptarea și ajustarea activităților didactice pe baza rezultatelor evaluării, pentru a susține progresul fiecărui copil'
+  - 'Integrarea evaluării în proiectarea activităților didactice: Corelarea instrumentelor și a tehnicilor de evaluare cu obiectivele activităților matematice și de științe ale naturii. Dezvoltarea gândirii logice, a observării și a capacității de explorare prin activități aplicative /investigative și a jocurilor didactice'
+- id: D4
+  area: om-societate
+  title: Explorarea matematicii și a mediului pentru dezvoltarea comportamentelor responsabile și etice
+  items:
+  - 'Valori și norme etice în predarea matematicii și științelor naturii: Respectarea principiilor etice în organizarea și desfășurarea activităților didactice. Promovarea unui climat pozitiv de învățare și responsabilitate în raport cu copiii și familia. Protecția mediului'
+  - Explorarea și manipularea obiectelor din mediul înconjurător pentru dezvoltarea capacității de observare și investigare
+  - Participarea la activități practice de protejare a mediului și a resurselor, exersând comportamente responsabile
+  - Exersarea comportamentelor etice și sociale prin activități simple de grup și jocuri dirijate
+  - Reflecția și autoevaluarea propriilor acțiuni și comportamente cu sprijinul educatorului, pentru consolidarea comportamentelor responsabile și etice
+  - Utilizarea aplicațiilor educative bazate pe AI pentru explorarea matematicii și a mediului înconjurător, cu accent pe exersarea comportamentelor responsabile și etice în utilizarea, de către copii, a tehnologiei și a resurselor digitale
+  - 'Instrumente de autoevaluare și reflecție profesională: Jurnal de reflecție, fișă de observare a activității didactice, jurnal reflexiv privind activitățile specifice acestei discipline, analiza propriei activități'
+concepte:
+- id: ped.v1a012xi-d1-1
+  domain: D1
+  title: Structura curriculumului național. Domeniile de dezvoltare și exemple de activități de învățare adaptate matematicii și științelor ale naturii
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  - XI.CS.3.3
+  covers:
+  - D1.1
+- id: ped.v1a012xi-d1-2
+  domain: D1
+  title: Planificarea didactică. Planificarea calendaristică a comportamentelor prevăzute în Curriculum pentru educație timpurie, corelate cu Reperele de învățare de la naștere la 7 ani, în domeniul matematicii/științe ale naturii, respectiv eșalonarea conținuturilor funcție de specificul vârstei
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.3
+  - XI.CS.4.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v1a012xi-d1-1
+- id: ped.v1a012xi-d1-3
+  domain: D1
+  title: Dimensiuni ale dezvoltării copiilor și învățarea interdisciplinară. Adaptarea activităților de matematică/științe ale naturii la copiii antepreșcolari și preșcolari
+  serves:
+  - XI.CS.1.3
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v1a012xi-d1-2
+- id: ped.v1a012xi-d1-4
+  domain: D1
+  title: 'Fundamente teoretice ale formării conceptelor matematice și științe ale naturii, în educația timpurie. Organizarea conținuturilor axate pe dezvoltarea gândirii logice prin parcurgerea etapelor de reprezentare: acțional, iconic, simbolic. Erori frecvente: grăbirea simbolizării, sărirea etapei iconice Exemple de activități care includ: numerație, clasificare, seriere, identificarea proprietăților obiectelor, forme geometrice, grupare, volume, măsurări nestandardizate observarea fenomenelor naturii și experimentarea simplă a acestora'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.2
+  - XI.CS.4.3
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v1a012xi-d1-3
+- id: ped.v1a012xi-d2-1
+  domain: D2
+  title: Proiectarea activităților didactice. Planificare pe activități tematice. Definirea obiectivelor operaționale și a comportamentelor specifice fiecărei activități. Proiectarea unei activități monodisciplinare și integrate
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.1
+  covers:
+  - D2.1
+- id: ped.v1a012xi-d2-2
+  domain: D2
+  title: 'Metode moderne și tradiționale utilizate în activități matematice și de științe ale naturii. Metode activ-participative și prin descoperire: manipulare directă, utilizarea metodelor vizuale și tactile în formarea deprinderilor, experimentul, microexperimentul, observarea, problematizarea, jocul, investigația. Adaptarea activităților de matematică/de științe ale naturii pentru copii cu cerințe educaționale speciale (CES)'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v1a012xi-d2-1
+- id: ped.v1a012xi-d2-3
+  domain: D2
+  title: 'Mijloace și materiale didactice pentru domeniul matematică și științe ale naturii: resurse naturale, instrumente pentru experimente simple, truse și materiale specifice activităților matematice și de cunoaștere a mediului. Resurse digitale adaptate specificului vârstei. Utilizarea mediului fizic și a spațiului clasei ca resursă educațională. Progresia acțional–iconic–simbolic (A– I–S)'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.3.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v1a012xi-d2-2
+- id: ped.v1a012xi-d2-4
+  domain: D2
+  title: 'Organizarea și desfășurarea activităților matematice în creșe și grădinițe: exerciții cu materiale individuale, jocuri logico-matematice și joc liber sau dirijat, asigurând dezvoltarea competențelor matematice autentice adaptate vârstei timpurii'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.4.1
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v1a012xi-d2-3
+- id: ped.v1a012xi-d2-5
+  domain: D2
+  title: 'Explorarea mediului prin activități practice: copiii manipulează obiecte sau materiale din mediul înconjurător, observă plante, animale și fenomene ale naturii, identifică proprietăți ale obiectelor, compară și clasifică elemente, exersând observarea, investigarea, povestirea, lectura după imagini, memorizarea, jocul didactic dezvoltând atât gândirea științifică, cât și comportamente responsabile față de mediul înconjurător'
+  serves:
+  - XI.CS.2.2
+  - XI.CS.4.2
+  covers:
+  - D2.5
+  prerequisites:
+  - ped.v1a012xi-d2-4
+- id: ped.v1a012xi-d2-6
+  domain: D2
+  title: 'Metodologia formării conceptelor matematice și de științe ale naturii (cunoașterea mediului)'
+  serves:
+  - XI.CS.2.3
+  - XI.CS.4.3
+  covers:
+  - D2.6
+  prerequisites:
+  - ped.v1a012xi-d2-5
+- id: ped.v1a012xi-d3-1
+  domain: D3
+  title: 'Tipuri de evaluare și funcțiile lor: Evaluare inițială, formativă și sumativă în activități de matematică și de științe ale naturii. Identificarea progresului copiilor și funcțiile evaluării. Orientarea procesului de învățare, feedback-ul, optimizarea activităților didactice'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  - XI.CS.3.3
+  covers:
+  - D3.1
+- id: ped.v1a012xi-d3-2
+  domain: D3
+  title: 'Tehnici și instrumente de evaluare: Observarea sistematică a copiilor în activități de matematică și de științe ale naturii. Portofolii, fișe de progres, fișe de evaluare adaptate vârstei și domeniului matematic/științe ale naturii. Analiza erorilor frecvente: confuzii în numerație, clasificare, înșiruire, observare și interpretări greșite ale fenomenelor naturii Fișe de lucru și resurse didactice pentru observare și dezvoltarea gândirii logice'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.3
+  - XI.CS.4.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v1a012xi-d3-1
+- id: ped.v1a012xi-d3-3
+  domain: D3
+  title: 'Feedback educațional și adaptarea activităților didactice: Oferirea de feedback clar și constructiv pentru consolidarea conceptelor matematice și de științe ale naturii. Adaptarea și ajustarea activităților didactice pe baza rezultatelor evaluării, pentru a susține progresul fiecărui copil'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v1a012xi-d3-2
+- id: ped.v1a012xi-d3-4
+  domain: D3
+  title: 'Integrarea evaluării în proiectarea activităților didactice: Corelarea instrumentelor și a tehnicilor de evaluare cu obiectivele activităților matematice și de științe ale naturii. Dezvoltarea gândirii logice, a observării și a capacității de explorare prin activități aplicative /investigative și a jocurilor didactice'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.2
+  - XI.CS.4.3
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v1a012xi-d3-3
+- id: ped.v1a012xi-d4-1
+  domain: D4
+  title: 'Valori și norme etice în predarea matematicii și științelor naturii: Respectarea principiilor etice în organizarea și desfășurarea activităților didactice. Promovarea unui climat pozitiv de învățare și responsabilitate în raport cu copiii și familia. Protecția mediului'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.2
+  covers:
+  - D4.1
+- id: ped.v1a012xi-d4-2
+  domain: D4
+  title: Explorarea și manipularea obiectelor din mediul înconjurător pentru dezvoltarea capacității de observare și investigare
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.3
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v1a012xi-d4-1
+- id: ped.v1a012xi-d4-3
+  domain: D4
+  title: Participarea la activități practice de protejare a mediului și a resurselor, exersând comportamente responsabile
+  serves:
+  - XI.CS.1.3
+  - XI.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v1a012xi-d4-2
+- id: ped.v1a012xi-d4-4
+  domain: D4
+  title: Exersarea comportamentelor etice și sociale prin activități simple de grup și jocuri dirijate
+  serves:
+  - XI.CS.2.1
+  - XI.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v1a012xi-d4-3
+- id: ped.v1a012xi-d4-5
+  domain: D4
+  title: Reflecția și autoevaluarea propriilor acțiuni și comportamente cu sprijinul educatorului, pentru consolidarea comportamentelor responsabile și etice
+  serves:
+  - XI.CS.2.2
+  - XI.CS.4.3
+  covers:
+  - D4.5
+  prerequisites:
+  - ped.v1a012xi-d4-4
+- id: ped.v1a012xi-d4-6
+  domain: D4
+  title: Utilizarea aplicațiilor educative bazate pe AI pentru explorarea matematicii și a mediului înconjurător, cu accent pe exersarea comportamentelor responsabile și etice în utilizarea, de către copii, a tehnologiei și a resurselor digitale
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D4.6
+  prerequisites:
+  - ped.v1a012xi-d4-5
+- id: ped.v1a012xi-d4-7
+  domain: D4
+  title: 'Instrumente de autoevaluare și reflecție profesională: Jurnal de reflecție, fișă de observare a activității didactice, jurnal reflexiv privind activitățile specifice acestei discipline, analiza propriei activități'
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D4.7
+  prerequisites:
+  - ped.v1a012xi-d4-6

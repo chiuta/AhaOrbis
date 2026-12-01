@@ -1,0 +1,232 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-harpa-255-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Harpă (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Harpă (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 255 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 255
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 255) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Repair pass 2026-12-01: the content table rows were split into the source bullets (D1 four items, D3 five items) and compared with the Monitorul Oficial text of annex 255. Re-verification 2026-12-01 against the text of annex 255, class IX: the content domains are 4+4+5 items as in the source; the repertoire list, which had been fused into one domain, is now the three source categories (Metode/culegeri, Studii tehnice/de concert, Piese/sonatine; one item each) = 6 domains, 16 items, 16 concepts (concept ids d1-1 and d3-1 kept, d1-2 to d1-4 and d3-2 to d3-5 added). Spacing after commas and colons repaired in CG.1, CS 1.2 and two items; source misspellings such as \"Identificarea structurii a unei lucrări\" kept. Concept serves lists now name the CS that each item supports."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: 'Recunoașterea și redarea elementelor de limbaj muzical: înălțime, durată, formule, ritmice, măsuri, scări sonore'
+- id: IX.CS.1.2
+  cg: CG.1
+  text: 'Conștientizarea construcției muzicale: formă, armonie, polifonie'
+- id: IX.CS.1.3
+  cg: CG.1
+  text: 'Identificarea structurii a unei lucrări muzicale: motiv, frază, strofă, secvență'
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Dezvoltarea agilității și mobilității
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Obținerea unei sonorități de calitate și a unei abilități tehnice de virtuozitate
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Formarea capacității de interpretare în ansambluri și orchestre
+domenii:
+- id: D1
+  area: Arte
+  title: Limbaj muzical
+  items:
+  - 'elemente de limbaj: tonalități, ritm, metru, tempo, dinamica, cezura, articulație muzicală, agogica'
+  - repertoriu baroc, clasic, romantic, modern, românesc
+  - citirea la prima vedere urmărind respectarea indicațiilor din partitură și recunoașterea semnelor specifice
+  - Structuri muzicale simple (motiv, frază, perioadă)
+- id: D2
+  area: Arte
+  title: Tehnică instrumentală
+  items:
+  - Dezvoltarea tehnicii instrumentale
+  - Game, arpegii în tonalități până la 5 alterații
+  - Coordonarea pedalelor
+  - Controlul articulației și al sonorității
+- id: D3
+  area: Arte
+  title: Interpretare și expresivitate
+  items:
+  - tehnici de concentrare și de gestionarea emoțiilor
+  - 'construirea unei interpretări personale: intenție artistică, coerență, mesaj'
+  - stiluri interpretative specifice (baroc, clasic, romantic, modern)
+  - dezvoltarea prezenței scenice și a capacității de comunicare prin muzică
+  - reflecție critică asupra propriei evoluții interpretative
+- id: D4
+  area: Arte
+  title: 'Metode/culegeri'
+  items:
+  - 'Henriette Renie, Methode pour harpe vol.1,2; Marcel Rubin, Culegere de studii și piese vol.2; Carlos Salzedo, Daily Dozen; Nicholas Charles Bochsa, 110 Exercices Journaliers (Revision: Catherine Michel); Ruth Konhauser,Helga Storck, Orchester Probspiel,Edition Schott'
+- id: D5
+  area: Arte
+  title: Studii tehnice/de concert
+  items:
+  - Nicholas Charles Bochsa, Studii caiet 3,op.62- studiile:1,4,8,10,14,17,21,24; Alphonse Hasselmans, Studii de concert; Studiul de concert în Sib op.37; Albert Zabel, Marguerite Douleureuse au Rouet op.26; Albert Zabel, La source op.44; John Thomas - Studii vol.1, studiile 1,3
+- id: D6
+  area: Arte
+  title: Piese/sonatine
+  items:
+  - Francois-Joseph Naderman-Sonatina IV; Felix Godefroid - Fantezia ”Le desir” op.201; Alphonse Hasselmans - Petite valse; Georg Friedrich Handel, Passacaglia*(trans.Tiny Beon); Marcel Tournier, Berceuse Russe; Marcel Tournier, Suita nr.1 ”Trois Images” op.29; Tiberiu Brediceanu,Colind și Hora ca în Banat; Carmen Petra Basacopol, Suita op.10; Carmen Petra Basacopol, Mica Sirenă; Carl Philipp Emanuel Bach - Solfegietto; Johann Sebastian Bach/Marcel Grandjany, Studiile 1,2 op.45
+concepte:
+- id: ins.harpa-255-ix-d1-1
+  domain: D1
+  title: 'elemente de limbaj: tonalități, ritm, metru, tempo, dinamica, cezura, articulație muzicală, agogica'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: ins.harpa-255-ix-d1-2
+  domain: D1
+  title: repertoriu baroc, clasic, romantic, modern, românesc
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.harpa-255-ix-d1-1
+- id: ins.harpa-255-ix-d1-3
+  domain: D1
+  title: citirea la prima vedere urmărind respectarea indicațiilor din partitură și recunoașterea semnelor specifice
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.harpa-255-ix-d1-2
+- id: ins.harpa-255-ix-d1-4
+  domain: D1
+  title: Structuri muzicale simple (motiv, frază, perioadă)
+  serves:
+  - IX.CS.1.2
+  - IX.CS.1.3
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.harpa-255-ix-d1-3
+- id: ins.harpa-255-ix-d2-1
+  domain: D2
+  title: Dezvoltarea tehnicii instrumentale
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D2.1
+- id: ins.harpa-255-ix-d2-2
+  domain: D2
+  title: Game, arpegii în tonalități până la 5 alterații
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.harpa-255-ix-d2-1
+- id: ins.harpa-255-ix-d2-3
+  domain: D2
+  title: Coordonarea pedalelor
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.harpa-255-ix-d2-2
+- id: ins.harpa-255-ix-d2-4
+  domain: D2
+  title: Controlul articulației și al sonorității
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ins.harpa-255-ix-d2-3
+- id: ins.harpa-255-ix-d3-1
+  domain: D3
+  title: tehnici de concentrare și de gestionarea emoțiilor
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.1
+- id: ins.harpa-255-ix-d3-2
+  domain: D3
+  title: 'construirea unei interpretări personale: intenție artistică, coerență, mesaj'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.harpa-255-ix-d3-1
+- id: ins.harpa-255-ix-d3-3
+  domain: D3
+  title: stiluri interpretative specifice (baroc, clasic, romantic, modern)
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.harpa-255-ix-d3-2
+- id: ins.harpa-255-ix-d3-4
+  domain: D3
+  title: dezvoltarea prezenței scenice și a capacității de comunicare prin muzică
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.harpa-255-ix-d3-3
+- id: ins.harpa-255-ix-d3-5
+  domain: D3
+  title: reflecție critică asupra propriei evoluții interpretative
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ins.harpa-255-ix-d3-4
+- id: ins.harpa-255-ix-d4-1
+  domain: D4
+  title: 'Metode/culegeri'
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D4.1
+- id: ins.harpa-255-ix-d5-1
+  domain: D5
+  title: Studii tehnice/de concert
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D5.1
+- id: ins.harpa-255-ix-d6-1
+  domain: D6
+  title: Piese/sonatine
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.2
+  covers:
+  - D6.1

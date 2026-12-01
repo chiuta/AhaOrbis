@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-bulgara-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-registru-bg-001
+title: Structura unui argument
+concepts:
+- lmt.bulgara-d3-1
+misconceptions:
+- id: parere-argument
+  description: Elevul crede că o afirmație fără motiv sau o idee susținută prin «toți spun așa» este un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.3.1
+  difficulty: 1
+  prompt: 'Teza este: «Alfabetul chirilic merită cunoscut.» Care enunț o susține printr-un argument?'
+  options:
+  - id: a
+    text: Alfabetul chirilic merită cunoscut, pentru că toți spun că e important.
+    feedback: Apelul la «toți spun» nu este un motiv verificabil.
+    misconception: parere-argument
+  - id: b
+    text: Alfabetul chirilic merită cunoscut, pentru că permite citirea textelor scrise în bulgară, sârbă sau rusă.
+  - id: c
+    text: Alfabetul chirilic merită cunoscut.
+    feedback: Este doar o repetare a tezei, fără motiv.
+    misconception: parere-argument
+  answer:
+    correct:
+    - b
+  on_correct: Argumentul leagă teza de un motiv (*pentru că…*) pe care îl putem verifica.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Pune în ordine părțile unui text argumentativ despre alfabetul chirilic.
+  items:
+  - id: e4
+    text: 'Concluzia: cunoașterea lui ne apropie de culturi vecine'
+  - id: e2
+    text: 'Argumentul 1: se folosește și azi pentru bulgară, sârbă și rusă'
+  - id: e1
+    text: 'Teza: alfabetul chirilic este o punte între culturi'
+  - id: e3
+    text: 'Argumentul 2: româna s-a scris cu litere chirilice până în jurul anului 1860'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Teza deschide textul, argumentele cu exemple o susțin, iar concluzia reia ideea cu alte cuvinte.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.1
+  prompt: 'Un argument are trei părți: *teza* (ce susții), *motivul* (de ce) și *exemplul* sau dovada. Un text bun anticipează și un **contraargument** («unii spun că alfabetul latin ajunge») la care răspunzi cu un motiv. Concluzia reia teza, fără să repete aceleași cuvinte.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.3.4
+  difficulty: 2
+  prompt: Ce completează cel mai bine teza «Proverbele păstrează experiența unei comunități»?
+  options:
+  - id: a
+    text: încă o dată teza, cu alte cuvinte
+    feedback: Repetarea nu aduce un motiv nou.
+    misconception: parere-argument
+  - id: b
+    text: o culegere de proverbe despre muncă, citată cu sursa ei
+  - id: c
+    text: faptul că unui coleg îi plac proverbele
+    feedback: Gustul unei persoane nu dovedește teza.
+    misconception: parere-argument
+  answer:
+    correct:
+    - b
+  on_correct: Un exemplu cu sursă poate fi verificat și susține teza.
+  review_card: true
+serves:
+- XII.CS.3.1
+- XII.CS.3.4

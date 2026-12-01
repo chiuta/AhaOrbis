@@ -1,0 +1,78 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-primar-ii
+grade: II
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-ii-silabisire-001
+title: Silabe și vocale
+misconceptions:
+- id: silabe-litere
+  description: Elevul numără literele în loc de silabe.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - II.CS.1.3
+  difficulty: 1
+  prompt: Câte silabe are cuvântul **televizor**?
+  answer:
+    value: 4
+  verify:
+    sympy: '4'
+  hints:
+  - Bate din palme la fiecare parte rostită.
+  on_correct: te-le-vi-zor are 4 silabe.
+  on_wrong:
+  - match: 9
+    feedback: Ai numărat literele. Numărăm silabele.
+    misconception: silabe-litere
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - II.CS.1.3
+  difficulty: 1
+  prompt: Câte **vocale** are cuvântul **carte**?
+  answer:
+    value: 2
+  verify:
+    sympy: '2'
+  hints:
+  - Vocalele sunt a, e, i, o, u, ă, â, î.
+  on_correct: carte are vocalele a și e.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - II.CS.1.3
+  prompt: 'Sunetele sunt **vocale** (a, e, i, o, u, ă, â, î) sau **consoane**. Fiecare silabă are cel puțin o vocală: **pă-du-re**.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - II.CS.1.3
+  difficulty: 1
+  prompt: Câte vocale are cuvântul **pădure**?
+  answer:
+    value: 3
+  verify:
+    sympy: '3'
+  hints:
+  - 'Desparte cuvântul în silabe: pă-du-re, apoi numără vocalele din fiecare silabă.'
+  on_correct: 'pădure are 3 vocale: ă, u, e.'
+  review_card: true
+concepts:
+- rom.ii-fonetica-silabisire
+serves:
+- II.CS.1.3

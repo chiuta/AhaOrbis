@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z11rci-d1-2
+id: ro-rel-i-rc-teme-001
+title: 'Domeniile programei: Dumnezeu în întâmpinarea omului'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul romano-catolic de limba română, clasa I, tema „Omul este iubit de Dumnezeu” face parte din domeniul...
+  options:
+  - id: a
+    text: Dumnezeu în întâmpinarea omului
+  - id: b
+    text: Răspunsul omului dat lui Dumnezeu
+    feedback: Tema aparține altui domeniu al programei.
+    misconception: domenii-confuzie
+  - id: c
+    text: Misterele creștine de la prefigurare la celebrare
+    feedback: Este alt domeniu al programei; în el sunt, de exemplu, „Cina cea de Taină” și „Învierea lui Isus”.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema face parte din domeniul „Dumnezeu în întâmpinarea omului”.
+  serves:
+  - I.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Bunavestire
+  - id: i2
+    text: Omul crede în Dumnezeu
+  - id: i3
+    text: Omul este iubit de Dumnezeu
+  - id: i4
+    text: Omul îl laudă pe Dumnezeu
+  categories:
+  - id: c1
+    text: Dumnezeu în întâmpinarea omului
+  - id: c2
+    text: Răspunsul omului dat lui Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Bunavestire” și „Omul este iubit de Dumnezeu” țin de „Dumnezeu în întâmpinarea omului”, iar „Omul crede în Dumnezeu” și „Omul îl laudă pe Dumnezeu” de „Răspunsul omului dat lui Dumnezeu”.
+  serves:
+  - I.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Dumnezeu în întâmpinarea omului** cuprinde teme precum: Omul descoperă frumusețea creației lui Dumnezeu; Omul este iubit de Dumnezeu; Bunavestire.'
+  serves:
+  - I.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Răspunsul omului dat lui Dumnezeu”?
+  options:
+  - id: a
+    text: Omul crede în Dumnezeu
+  - id: b
+    text: Omul este iubit de Dumnezeu
+    feedback: Aceasta aparține altui domeniu.
+  - id: c
+    text: Bunavestire
+    feedback: Este o temă din domeniul „Dumnezeu în întâmpinarea omului”.
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Omul crede în Dumnezeu” este în domeniul „Răspunsul omului dat lui Dumnezeu”.
+  serves:
+  - I.CS.1.2
+serves:
+- I.CS.1.2

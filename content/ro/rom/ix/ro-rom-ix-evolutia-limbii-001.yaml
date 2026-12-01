@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-ix-evolutia-limbii-001
+title: De unde vin cuvintele limbii române?
+concepts:
+- rom.evolutia-limbii
+misconceptions:
+- id: toate-slave
+  description: Elevul crede că vocabularul de bază al limbii române provine în mare parte din slavă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Din ce limbă provine cuvântul **pâine**?
+  options:
+  - id: a
+    text: latină (*panis*)
+  - id: b
+    text: slavă
+    feedback: Pâine vine din latină. Din slavă provin alte cuvinte, ca *a iubi*.
+    misconception: toate-slave
+  - id: c
+    text: turcă
+    feedback: Cuvântul nu este de origine turcă.
+  answer:
+    correct:
+    - a
+  on_correct: 'Pâine vine din latinescul *panis*: face parte din fondul latin.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Încadrează cuvintele după originea lor.
+  items:
+  - id: i1
+    text: apă
+  - id: i2
+    text: lup
+  - id: i3
+    text: a iubi
+  - id: i4
+    text: slab
+  categories:
+  - id: c1
+    text: de origine latină
+  - id: c2
+    text: de origine slavă
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Fondul principal al limbii române este de origine latină; slavii au dat un număr mare de cuvinte, adesea din viața socială și bisericească.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: Limba română s-a format din **latina populară**, apoi a primit împrumuturi din alte limbi (slavă, greacă, turcă, maghiară, franceză, engleză). Cuvintele de bază (*apă, pâine, om, lup*) sunt de origine latină.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.2
+  difficulty: 2
+  prompt: Ce arată existența unor cuvinte regionale alături de cele din limba standard?
+  options:
+  - id: a
+    text: că limba variază în timp și în spațiu
+  - id: b
+    text: că unele regiuni vorbesc greșit
+    feedback: Variația regională nu este greșeală; limba standard este o normă comună.
+  - id: c
+    text: că regionalismele trebuie eliminate din orice limbă
+    feedback: Regionalismele sunt o formă firească de variație a limbii; nu sunt „defecte” care trebuie eliminate.
+  answer:
+    correct:
+    - a
+  on_correct: Limba standard este o normă comună, iar variația regională este firească.
+  review_card: true
+serves:
+- IX.CS.3.1
+- IX.CS.3.2

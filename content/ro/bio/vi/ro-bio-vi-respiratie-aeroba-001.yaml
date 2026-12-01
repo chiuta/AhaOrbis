@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-bio-vi-respiratie-aeroba-001
+title: Respirația aerobă
+lang: ro
+programme: ro-bio-gimnaziu-vi
+grade: VI
+concepts:
+- bio.vi-d1-3
+serves:
+- VI.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: reactanti-produsi
+  description: Elevul confundă substanțele consumate cu cele produse în respirația aerobă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: 'În respirația aerobă se consumă:'
+  options:
+  - id: a
+    text: dioxid de carbon și apă
+    feedback: Acestea se produc.
+    misconception: reactanti-produsi
+  - id: b
+    text: oxigen și glucoză
+  - id: c
+    text: numai apă
+    feedback: Se consumă și oxigen.
+  answer:
+    correct:
+    - b
+  on_correct: Respirația aerobă consumă oxigen și glucoză și eliberează energie.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.1.2
+  difficulty: 2
+  prompt: Care sunt produșii respirației aerobe?
+  options:
+  - id: a
+    text: oxigen și glucoză, adică substanțele inițiale
+    feedback: Acestea sunt substanțe consumate.
+    misconception: reactanti-produsi
+  - id: b
+    text: numai energie sub formă de căldură
+    feedback: Se formează și CO₂ și apă.
+  - id: c
+    text: dioxid de carbon, apă și energie
+  answer:
+    correct:
+    - c
+  on_correct: C₆H₁₂O₆ + O₂ → CO₂ + H₂O + energie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.2
+  prompt: '**Respirația aerobă**: glucoză + oxigen → dioxid de carbon + apă + energie. Are loc în celule, în **mitocondrii**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.2
+  difficulty: 2
+  prompt: Unde are loc respirația celulară aerobă?
+  options:
+  - id: a
+    text: în mitocondrii
+  - id: b
+    text: în cloroplaste
+    feedback: Acolo are loc fotosinteza.
+  - id: c
+    text: în ribozomi
+    feedback: Ribozomii sintetizează proteine.
+  answer:
+    correct:
+    - a
+  on_correct: Respirația aerobă are loc în mitocondrii.
+  review_card: true

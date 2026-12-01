@@ -1,0 +1,285 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie adventist de ziua a șaptea, clasa I; OMEN 3418/2013, copy from rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-adv-primar-i
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul adventist de ziua a șaptea, clasa I
+  grades:
+  - I
+  hours_per_week:
+    I: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul adventist de ziua a șaptea, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013 (copie publicată pe rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%203418_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file 'OMEN 3418_RELIGII.pdf' published on rocnee.eu (Programe școlare – Învățământ primar), received from the user. The file holds the text of order 3418/19.03.2013 and, as annex 2, the programmes for all cults; the title page of the cult's programme says 'Aprobată prin ordin al ministrului Nr. 3418/19.03.2013', hence status official; the copy was NOT compared with the Monitorul Oficial. 1 hour per week (stated in the presentation note). Read for clasa I: the three general competences, the seven specific competences of this class (own column of the three-column table), and the topic titles of the content table, transcribed by hand from the raw text (bold topic headings and main bullets; text in parentheses and sub-points cut; domain assignment of a row follows the table layout). Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în contexte de viață uzuale
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: I.CS.1.1
+  cg: CG.1
+  text: Descrierea unor aspecte de bază ale credinței religioase, prin apelul la experiența proprie
+- id: I.CS.1.2
+  cg: CG.1
+  text: Identificarea caracteristicilor comportamentale ale unui creștin, pe baza valorificării unor situații din viața de zi cu zi și a exemplelor unor persoane din Biblie
+- id: I.CS.1.3
+  cg: CG.1
+  text: Aplicarea unor reguli de comportament moral-creștin într-o serie de contexte de viață reale sau imaginare
+- id: I.CS.2.1
+  cg: CG.2
+  text: Manifestarea interesului pentru asumarea unor responsabilități în cadrul grupurilor din care face parte
+- id: I.CS.2.2
+  cg: CG.2
+  text: Observarea unor elemente de diversitate în cadrul diferitelor grupuri
+- id: I.CS.3.1
+  cg: CG.3
+  text: Explicarea semnificației unor evenimente religioase din viața comunității
+- id: I.CS.3.2
+  cg: CG.3
+  text: Prezentarea unor sărbători și evenimente cu conținuturi și semnificații religioase, cu incidență asupra vieții familiei și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu – Părintele nostru Creator și Eliberator
+  items:
+  - Dumnezeu – Creatorul tuturor lucrurilor
+  - Creațiunea familiei – un act al iubirii
+  - Alegere și responsabilitate – în grădina Edenului
+  - Originea diferențelor
+  - Credincioșie și salvare
+- id: D2
+  area: om-societate
+  title: Personajele biblice – experiențe minunate alături de Dumnezeu
+  items:
+  - Istoria familiilor patriarhilor
+  - Primii patriarhi și virtuțile creștine ilustrate în viața lor
+  - Modele de virtute – viața lui Abraam, Isaac și Iacov
+  - Iosif – încercare și înălțare
+  - Istoria Bisericii ilustrată prin familiile patriarhilor
+  - Isaac – o alegere binecuvântată
+  - 'Iacov și Esau: doi fii, două popoare'
+- id: D3
+  area: om-societate
+  title: Prezența lui Dumnezeu în mijlocul poporului Său
+  items:
+  - Domnul Iisus Hristos – un Dumnezeu pentru noi și cu noi
+  - Un Dumnezeu preocupat de nevoile neamului omenesc
+  - Vestirea nașterii lui Ioan Botezătorul și a Domnului Hristos
+  - Magii și fuga în Egipt
+  - Copilăria lui Isus – un model pentru noi
+  - Familia lui Isus și vizita la Templu
+- id: D4
+  area: om-societate
+  title: Relația cu semenii – Domnul Iisus Hristos, Modelul suprem
+  items:
+  - Istoria vieții Domnului Iisus prezentată în Evanghelii – un model valabil și astăzi
+  - Iisus în relație cu Tatăl ceresc
+  - Primele minuni ale lui Isus
+  - Isus și semenii
+concepte:
+- id: rel.z10advi-d1-1
+  domain: D1
+  title: Dumnezeu – Creatorul tuturor lucrurilor
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10advi-d1-2
+  domain: D1
+  title: Creațiunea familiei – un act al iubirii
+  serves:
+  - I.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10advi-d1-1
+- id: rel.z10advi-d1-3
+  domain: D1
+  title: Alegere și responsabilitate – în grădina Edenului
+  serves:
+  - I.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10advi-d1-2
+- id: rel.z10advi-d1-4
+  domain: D1
+  title: Originea diferențelor
+  serves:
+  - I.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10advi-d1-3
+- id: rel.z10advi-d1-5
+  domain: D1
+  title: Credincioșie și salvare
+  serves:
+  - I.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10advi-d1-4
+- id: rel.z10advi-d2-1
+  domain: D2
+  title: Istoria familiilor patriarhilor
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10advi-d2-2
+  domain: D2
+  title: Primii patriarhi și virtuțile creștine ilustrate în viața lor
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10advi-d2-1
+- id: rel.z10advi-d2-3
+  domain: D2
+  title: Modele de virtute – viața lui Abraam, Isaac și Iacov
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10advi-d2-2
+- id: rel.z10advi-d2-4
+  domain: D2
+  title: Iosif – încercare și înălțare
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10advi-d2-3
+- id: rel.z10advi-d2-5
+  domain: D2
+  title: Istoria Bisericii ilustrată prin familiile patriarhilor
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10advi-d2-4
+- id: rel.z10advi-d2-6
+  domain: D2
+  title: Isaac – o alegere binecuvântată
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z10advi-d2-5
+- id: rel.z10advi-d2-7
+  domain: D2
+  title: 'Iacov și Esau: doi fii, două popoare'
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.z10advi-d2-6
+- id: rel.z10advi-d3-1
+  domain: D3
+  title: Domnul Iisus Hristos – un Dumnezeu pentru noi și cu noi
+  serves:
+  - I.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z10advi-d3-2
+  domain: D3
+  title: Un Dumnezeu preocupat de nevoile neamului omenesc
+  serves:
+  - I.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10advi-d3-1
+- id: rel.z10advi-d3-3
+  domain: D3
+  title: Vestirea nașterii lui Ioan Botezătorul și a Domnului Hristos
+  serves:
+  - I.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10advi-d3-2
+- id: rel.z10advi-d3-4
+  domain: D3
+  title: Magii și fuga în Egipt
+  serves:
+  - I.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10advi-d3-3
+- id: rel.z10advi-d3-5
+  domain: D3
+  title: Copilăria lui Isus – un model pentru noi
+  serves:
+  - I.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10advi-d3-4
+- id: rel.z10advi-d3-6
+  domain: D3
+  title: Familia lui Isus și vizita la Templu
+  serves:
+  - I.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z10advi-d3-5
+- id: rel.z10advi-d4-1
+  domain: D4
+  title: Istoria vieții Domnului Iisus prezentată în Evanghelii – un model valabil și astăzi
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10advi-d4-2
+  domain: D4
+  title: Iisus în relație cu Tatăl ceresc
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10advi-d4-1
+- id: rel.z10advi-d4-3
+  domain: D4
+  title: Primele minuni ale lui Isus
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10advi-d4-2
+- id: rel.z10advi-d4-4
+  domain: D4
+  title: Isus și semenii
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10advi-d4-3

@@ -1,0 +1,425 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie creștin după evanghelie, clasa a III-a; OMEN 5001/2014, copy from rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-cde-primar-iii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul creștin după evanghelie, clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul creștin după evanghelie, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file 'OMEN 5001_RELIGII.pdf' published on rocnee.eu (Programe școlare – Învățământ primar), received from the user. The file begins with the text of order 5001/02.12.2014, whose Art. 3 approves the III–IV programmes of annex 3, hence status official; the copy was NOT compared with the Monitorul Oficial. 1 hour per week (stated in the presentation note). Read for clasa a III-a: the three general competences, the seven specific competences of this class (own column of the two-column table) and the topic titles of the content table (headings and main bullets; Biblical references, parentheses and sub-points cut; domain assignment of a row follows the table layout). Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Analizarea unor opinii cu semnificație religioasă, exprimate în raport cu anumite situații de viață
+- id: III.CS.1.2
+  cg: CG.1
+  text: Identificarea principalelor îndatoriri ale unui creștin în relație cu semenii, pe baza valorificării unor experiențe din viața cotidiană
+- id: III.CS.1.3
+  cg: CG.1
+  text: Formularea unor reguli de comportament moral-creștin, cu ajutorul profesorului, pentru diferite contexte de viață
+- id: III.CS.2.1
+  cg: CG.2
+  text: Exersarea unor roluri în cadrul grupurilor de apartenență
+- id: III.CS.2.2
+  cg: CG.2
+  text: Descrierea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: III.CS.3.1
+  cg: CG.3
+  text: Analizarea semnificației unor evenimente religioase din viața comunității
+- id: III.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu semnificații religioase, din viața familiei și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Caracterul lui Dumnezeu
+  - Vreau să știu cum se comportă Dumnezeu
+  - Vreau să învăț să mă comport asemenea Lui
+- id: D2
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Dumnezeu mă iubește – Pilda fiului risipitor
+  - Dumnezeu este bun cu mine
+  - Dumnezeu îmi iartă păcatele – Pilda robului nemilostiv
+  - Dumnezeu este trist când eu nu ascult
+  - Dumnezeu este drept
+  - Dumnezeu răsplătește ascultarea; Jertfirea lui Isaac
+  - Dumnezeu pedepsește neascultarea; Vițelul de aur
+  - Răspunsul omului – credință, ascultare și mulțumire
+  - Credința „fără fapte este moartă”
+  - Orbul Bartimeu
+  - Vindecarea unui mut
+  - Ascultarea
+  - Mulțumirea – Cei 10 leproși
+  - Creștinul face mereu voia lui Dumnezeu
+  - Creștinul se roagă lui Dumnezeu
+  - Creștinul studiază Biblia
+  - Creștinul iubește pe Dumnezeu
+  - Creștinul iubește pe semenul său – Pilda samariteanului milos
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Respectul
+  - Respectul față de părinți
+  - Respectul pentru liderii religioși
+  - Elisei și copiii
+  - Integritatea
+  - Adevăr și minciună
+  - Spun întotdeauna adevărul
+  - Creștinul se împotrivește stricăciunii morale
+  - Creștinul arată altora calea către cer
+  - Excelența – „Faceți totul ca pentru Domnul”
+  - Cum vorbim despre Dumnezeu
+  - Cum vorbim despre semenii noștri
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Nașterea și botezul Domnului Isus
+  - Patimile și moartea Domnului Isus
+  - Învierea și Înălțarea Domnului Isus
+concepte:
+- id: rel.z10cdeiii-d1-1
+  domain: D1
+  title: Caracterul lui Dumnezeu
+  serves:
+  - III.CS.1.3
+  covers:
+  - D1.1
+- id: rel.z10cdeiii-d1-2
+  domain: D1
+  title: Vreau să știu cum se comportă Dumnezeu
+  serves:
+  - III.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10cdeiii-d1-1
+- id: rel.z10cdeiii-d1-3
+  domain: D1
+  title: Vreau să învăț să mă comport asemenea Lui
+  serves:
+  - III.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10cdeiii-d1-2
+- id: rel.z10cdeiii-d2-1
+  domain: D2
+  title: Dumnezeu mă iubește – Pilda fiului risipitor
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10cdeiii-d2-2
+  domain: D2
+  title: Dumnezeu este bun cu mine
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10cdeiii-d2-1
+- id: rel.z10cdeiii-d2-3
+  domain: D2
+  title: Dumnezeu îmi iartă păcatele – Pilda robului nemilostiv
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10cdeiii-d2-2
+- id: rel.z10cdeiii-d2-4
+  domain: D2
+  title: Dumnezeu este trist când eu nu ascult
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10cdeiii-d2-3
+- id: rel.z10cdeiii-d2-5
+  domain: D2
+  title: Dumnezeu este drept
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10cdeiii-d2-4
+- id: rel.z10cdeiii-d2-6
+  domain: D2
+  title: Dumnezeu răsplătește ascultarea; Jertfirea lui Isaac
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z10cdeiii-d2-5
+- id: rel.z10cdeiii-d2-7
+  domain: D2
+  title: Dumnezeu pedepsește neascultarea; Vițelul de aur
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.z10cdeiii-d2-6
+- id: rel.z10cdeiii-d2-8
+  domain: D2
+  title: Răspunsul omului – credință, ascultare și mulțumire
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.8
+  prerequisites:
+  - rel.z10cdeiii-d2-7
+- id: rel.z10cdeiii-d2-9
+  domain: D2
+  title: Credința „fără fapte este moartă”
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.9
+  prerequisites:
+  - rel.z10cdeiii-d2-8
+- id: rel.z10cdeiii-d2-10
+  domain: D2
+  title: Orbul Bartimeu
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.10
+  prerequisites:
+  - rel.z10cdeiii-d2-9
+- id: rel.z10cdeiii-d2-11
+  domain: D2
+  title: Vindecarea unui mut
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.11
+  prerequisites:
+  - rel.z10cdeiii-d2-10
+- id: rel.z10cdeiii-d2-12
+  domain: D2
+  title: Ascultarea
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.12
+  prerequisites:
+  - rel.z10cdeiii-d2-11
+- id: rel.z10cdeiii-d2-13
+  domain: D2
+  title: Mulțumirea – Cei 10 leproși
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.13
+  prerequisites:
+  - rel.z10cdeiii-d2-12
+- id: rel.z10cdeiii-d2-14
+  domain: D2
+  title: Creștinul face mereu voia lui Dumnezeu
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.14
+  prerequisites:
+  - rel.z10cdeiii-d2-13
+- id: rel.z10cdeiii-d2-15
+  domain: D2
+  title: Creștinul se roagă lui Dumnezeu
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.15
+  prerequisites:
+  - rel.z10cdeiii-d2-14
+- id: rel.z10cdeiii-d2-16
+  domain: D2
+  title: Creștinul studiază Biblia
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.16
+  prerequisites:
+  - rel.z10cdeiii-d2-15
+- id: rel.z10cdeiii-d2-17
+  domain: D2
+  title: Creștinul iubește pe Dumnezeu
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.17
+  prerequisites:
+  - rel.z10cdeiii-d2-16
+- id: rel.z10cdeiii-d2-18
+  domain: D2
+  title: Creștinul iubește pe semenul său – Pilda samariteanului milos
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.18
+  prerequisites:
+  - rel.z10cdeiii-d2-17
+- id: rel.z10cdeiii-d3-1
+  domain: D3
+  title: Respectul
+  serves:
+  - III.CS.2.1
+  covers:
+  - D3.1
+- id: rel.z10cdeiii-d3-2
+  domain: D3
+  title: Respectul față de părinți
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10cdeiii-d3-1
+- id: rel.z10cdeiii-d3-3
+  domain: D3
+  title: Respectul pentru liderii religioși
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10cdeiii-d3-2
+- id: rel.z10cdeiii-d3-4
+  domain: D3
+  title: Elisei și copiii
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10cdeiii-d3-3
+- id: rel.z10cdeiii-d3-5
+  domain: D3
+  title: Integritatea
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10cdeiii-d3-4
+- id: rel.z10cdeiii-d3-6
+  domain: D3
+  title: Adevăr și minciună
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z10cdeiii-d3-5
+- id: rel.z10cdeiii-d3-7
+  domain: D3
+  title: Spun întotdeauna adevărul
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.z10cdeiii-d3-6
+- id: rel.z10cdeiii-d3-8
+  domain: D3
+  title: Creștinul se împotrivește stricăciunii morale
+  serves:
+  - III.CS.2.2
+  covers:
+  - D3.8
+  prerequisites:
+  - rel.z10cdeiii-d3-7
+- id: rel.z10cdeiii-d3-9
+  domain: D3
+  title: Creștinul arată altora calea către cer
+  serves:
+  - III.CS.1.2
+  covers:
+  - D3.9
+  prerequisites:
+  - rel.z10cdeiii-d3-8
+- id: rel.z10cdeiii-d3-10
+  domain: D3
+  title: Excelența – „Faceți totul ca pentru Domnul”
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.10
+  prerequisites:
+  - rel.z10cdeiii-d3-9
+- id: rel.z10cdeiii-d3-11
+  domain: D3
+  title: Cum vorbim despre Dumnezeu
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.11
+  prerequisites:
+  - rel.z10cdeiii-d3-10
+- id: rel.z10cdeiii-d3-12
+  domain: D3
+  title: Cum vorbim despre semenii noștri
+  serves:
+  - III.CS.1.2
+  covers:
+  - D3.12
+  prerequisites:
+  - rel.z10cdeiii-d3-11
+- id: rel.z10cdeiii-d4-1
+  domain: D4
+  title: Nașterea și botezul Domnului Isus
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.1
+- id: rel.z10cdeiii-d4-2
+  domain: D4
+  title: Patimile și moartea Domnului Isus
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10cdeiii-d4-1
+- id: rel.z10cdeiii-d4-3
+  domain: D4
+  title: Învierea și Înălțarea Domnului Isus
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10cdeiii-d4-2

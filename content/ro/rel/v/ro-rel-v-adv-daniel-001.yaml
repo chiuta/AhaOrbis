@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-v-adv-daniel-001
+title: Viața lui Daniel în programa clasei a V-a
+lang: ro
+programme: ro-rel-adv-gimnaziu-v
+grade: V
+concepts:
+- rel.v-d2-1
+serves:
+- V.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: exemple-amestecate
+  description: Elevul amestecă exemple biblice care aparțin altor personaje sau altor teme.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Care dintre aceste situații biblice este legată de viața lui Daniel și a prietenilor săi, temă din programa clasei a V-a?
+  options:
+  - id: a
+    text: Căderea zidurilor Ierihonului
+    feedback: Este un episod din timpul lui Iosua, nu din viața lui Daniel.
+    misconception: exemple-amestecate
+  - id: b
+    text: Drumul spre Emaus
+    feedback: Drumul spre Emaus este un episod din Noul Testament, cu ucenicii lui Isus, nu din viața lui Daniel.
+    misconception: exemple-amestecate
+  - id: c
+    text: Daniel în groapa cu lei
+  answer:
+    correct:
+    - c
+  on_correct: Daniel a fost aruncat în groapa cu lei pentru că a rămas credincios lui Dumnezeu.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - V.CS.1.1
+  difficulty: 2
+  prompt: Potrivește personajul cu tema din conținuturile clasei a V-a.
+  left:
+  - id: l1
+    text: Daniel
+  - id: l2
+    text: Mardoheu și Estera
+  - id: l3
+    text: Ezra și Neemia
+  right:
+  - id: r1
+    text: groapa cu lei
+  - id: r2
+    text: atașamentul față de propriul popor
+  - id: r3
+    text: planuri de restaurare
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Aceste personaje sunt legate de temele din conținuturile cultului adventist pentru clasa a V-a.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.1
+  prompt: Programa clasei a V-a are tema „Învățături din viața lui Daniel și a prietenilor săi”. În relatarea biblică, viața lui Daniel este legată de **ascultarea de Dumnezeu, nu de oameni**, de **groapa cu lei** și de cei trei prieteni ai lui, aruncați în cuptorul aprins din Câmpia Dura.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Cu ce idee este legată în programa clasei a V-a tema despre alegerile lui Mardoheu și ale Esterei?
+  options:
+  - id: a
+    text: Atașamentul față de propriul popor
+  - id: b
+    text: Groapa cu lei din Babilon
+    feedback: Groapa cu lei este legată de Daniel, nu de Mardoheu și Estera.
+    misconception: exemple-amestecate
+  - id: c
+    text: Reforma religioasă a regelui Iosia
+    feedback: Reforma lui Iosia este un episod din istoria regilor lui Iuda, fără legătură cu Mardoheu și Estera.
+    misconception: exemple-amestecate
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Atașamentul față de propriul popor; alegerile făcute de Mardoheu și Estera” este în domeniul „A trăi împreună cu ceilalți. Modele din Vechiul Testament”.
+  review_card: true

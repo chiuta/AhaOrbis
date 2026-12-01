@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-matinfo-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-ix-oxidare-matinfo-001
+title: Numărul de oxidare în combinații cu oxigen
+concepts:
+- chi.ix-d1-2
+- chi.ix-d1-3
+misconceptions:
+- id: no-suma-neutra
+  description: Elevul crede că suma numerelor de oxidare dintr-o moleculă neutră este egală cu sarcina ionului, nu cu zero.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Care este suma numerelor de oxidare ale tuturor atomilor dintr-o moleculă neutră?
+  options:
+  - id: a
+    text: $0$
+  - id: b
+    text: $+1$
+    feedback: Suma este zero pentru o moleculă neutră; $+1$ ar fi sarcina unui cation.
+    misconception: no-suma-neutra
+  - id: c
+    text: $-2$
+    feedback: Valoarea $-2$ este numărul de oxidare uzual al oxigenului, nu suma.
+  answer:
+    correct:
+    - a
+  on_correct: În moleculă neutră suma numerelor de oxidare este $0$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: 'Care este numărul de oxidare al manganului în $\mathrm{KMnO_4}$ (K: $+1$, O: $-2$)?'
+  answer:
+    value: 7
+  verify:
+    sympy: 8-1
+  hints:
+  - 'Scrie ecuația: $(+1)+x+4\cdot(-2)=0$.'
+  on_correct: $1+x-8=0$, deci $x=+7$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: '**Număr de oxidare**: sarcina formală pe care ar avea-o un atom dacă electronii legăturilor ar fi atribuiți atomului mai electronegativ. Pentru o specie neutră suma numerelor de oxidare este $0$; pentru un ion, este egală cu sarcina ionului. Oxigenul are de regulă $-2$, iar hidrogenul $+1$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: 'Care este numărul de oxidare al cromului în $\mathrm{K_2Cr_2O_7}$ (K: $+1$, O: $-2$)?'
+  answer:
+    value: 6
+  verify:
+    sympy: (14-2)/2
+  hints:
+  - Scrie suma numerelor de oxidare pentru cei doi atomi de crom și egalează-o cu zero.
+  on_correct: $2\cdot1+2x+7\cdot(-2)=0$, deci $x=+6$.
+serves:
+- IX.CS.3.1

@@ -1,0 +1,284 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (annex 78, rocnee.eu, 21.05.2026; no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ist-cs-stsoc-x
+  country: RO
+  lang: ro
+  discipline: ist
+  variant: tc+cs
+  title: Istorie. Istorie universală, clasa a X-a, TC+CS – filiera teoretică, profilul umanist, științe sociale
+  grades:
+  - X
+  hours_per_week:
+    X: 3
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 78: Programa școlară pentru disciplina Istorie. Istorie universală, clasa a X-a, TC+CS, științe sociale (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_078_%C8%98tiin%C8%9Be_sociale_X_TC%2BCS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as text (pdftotext of the PDF downloaded from rocnee.eu, 21.05.2026 consultation set): presentation note, general competences, all specific competences (statement only, verbatim except extraction spacing repaired), and the content table. The programme is a consultation draft with no order number, so status stays draft-consultation and the text may change before approval. Content items are a condensation by the project of the 'Conținuturi' table (first-level topics; sub-bullets, the practical-work lists and the learning-activity examples are not itemised). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Hours: 1 TC + 2 CS = 3 per week for science-sociale in class X (presentation note: 'respectiv 2 ore (clasa a X-a) pentru curriculum de specialitate'). The CS extensions in the content table are not itemised separately; the topic titles are the same as in annex 77. Annex 77's PDF name refers to math-info/vocational/technological, but its title page is the History TC programme for all filiere. The lesson is AI-drafted and needs review by a biology/history/social-studies teacher."
+competente_generale:
+- id: CG.1
+  text: Analizarea evenimentelor și proceselor istorice, folosind reperele de timp și spațiu, conceptele și limbajul specific istoriei, pentru a elabora explicații și interpretări argumentate
+- id: CG.2
+  text: Formularea de argumente și judecăți de valoare folosind informațiile din surse care prezintă perspective multiple asupra evenimentelor și proceselor istorice
+- id: CG.3
+  text: Valorificarea experienței istorice și a diversității culturale pentru argumentarea atitudinilor civice
+- id: CG.4
+  text: Utilizarea gândirii critice și a strategiilor de învățare autonomă, colaborativă și continuă folosind exemple din istorie
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Utilizarea conceptelor istorice în descrierea evenimentelor și proceselor istorice desfășurate în contexte naționale și internaționale
+- id: X.CS.1.2
+  cg: CG.1
+  text: Compararea evenimentelor și proceselor istorice similare din perioade sau spații diferite (naționale și internaționale) folosind diferite criterii
+- id: X.CS.2.1
+  cg: CG.2
+  text: Corelarea informațiilor din surse multiple pentru a formula opinii
+- id: X.CS.2.2
+  cg: CG.2
+  text: Clasificarea informațiilor oferite de surse istorice după criterii diverse pentru a realiza comparații
+- id: X.CS.3.1
+  cg: CG.3
+  text: Compararea aspectelor de organizare politică, socială și economică în diverse epoci istorice
+- id: X.CS.3.2
+  cg: CG.3
+  text: Motivarea necesității respectării drepturilor fundamentale ale omului, folosind fapte istorice
+- id: X.CS.4.1
+  cg: CG.4
+  text: Realizarea de prezentări pe teme istorice, utilizând diverse mijloace, inclusiv digitale și de IA
+- id: X.CS.4.2
+  cg: CG.4
+  text: Relatarea faptelor și proceselor istorice pe baza unor repere date
+domenii:
+- id: D1
+  area: Om și societate
+  title: Modernitatea – o nouă viziune asupra lumii
+  items:
+  - Iluminismul și noile idei despre om și societate
+  - De la monarhii absolute la guvernări reformatoare în secolul al XVIII-lea
+  - 'Revoluțiile atlantice: Anglia, coloniile engleze din America de Nord, Franța'
+  - De la Napoleon I la Congresul de la Viena
+- id: D2
+  area: Om și societate
+  title: Secolul națiunilor
+  items:
+  - Ideologii politice și curente culturale în secolul al XIX-lea
+  - 'Revoluțiile de la 1848–1849: libertate, unitate și schimbare'
+  - Formarea statelor moderne din Europa în a doua jumătate a secolului al XIX-lea
+  - Al doilea val al revoluției științifice și industriale
+- id: D3
+  area: Om și societate
+  title: Mondializare, cooperare și conflict la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea
+  items:
+  - Expansiunea economică și comercială
+  - Diplomație și rivalitate colonială
+  - Conflictul care a schimbat lumea – „Marele Război”
+  - Conferința de Pace – noile frontiere. Societatea Națiunilor
+- id: D4
+  area: Om și societate
+  title: Democrație și totalitarism. Al Doilea Război Mondial
+  items:
+  - Dinamica statelor democratice
+  - 'Regimurile totalitare interbelice: comunism, fascism, nazism'
+  - Al Doilea Război Mondial – un conflict global
+  - Noua ordine mondială și ONU
+- id: D5
+  area: Om și societate
+  title: De la „Războiul Rece” la istoria recentă
+  items:
+  - „Războiul Rece” – un nou sistem internațional
+  - Lumea postbelică între reconstrucția democratică și evoluția regimurilor comuniste
+  - Statul bunăstării sociale, culturile postbelice
+  - Aspecte ale ordinii mondiale la începutul secolului al XXI-lea
+concepte:
+- id: ist.x-tcs-d1-1
+  domain: D1
+  title: Iluminismul și noile idei despre om și societate
+  serves:
+  - X.CS.1.1
+  - X.CS.4.1
+  covers:
+  - D1.1
+- id: ist.x-tcs-d1-2
+  domain: D1
+  title: De la monarhii absolute la guvernări reformatoare în secolul al XVIII-lea
+  serves:
+  - X.CS.1.2
+  - X.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ist.x-tcs-d1-1
+- id: ist.x-tcs-d1-3
+  domain: D1
+  title: 'Revoluțiile atlantice: Anglia, coloniile engleze din America de Nord, Franța'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ist.x-tcs-d1-2
+- id: ist.x-tcs-d1-4
+  domain: D1
+  title: De la Napoleon I la Congresul de la Viena
+  serves:
+  - X.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ist.x-tcs-d1-3
+- id: ist.x-tcs-d2-1
+  domain: D2
+  title: Ideologii politice și curente culturale în secolul al XIX-lea
+  serves:
+  - X.CS.1.1
+  - X.CS.3.1
+  covers:
+  - D2.1
+- id: ist.x-tcs-d2-2
+  domain: D2
+  title: 'Revoluțiile de la 1848–1849: libertate, unitate și schimbare'
+  serves:
+  - X.CS.1.2
+  - X.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ist.x-tcs-d2-1
+- id: ist.x-tcs-d2-3
+  domain: D2
+  title: Formarea statelor moderne din Europa în a doua jumătate a secolului al XIX-lea
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ist.x-tcs-d2-2
+- id: ist.x-tcs-d2-4
+  domain: D2
+  title: Al doilea val al revoluției științifice și industriale
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ist.x-tcs-d2-3
+- id: ist.x-tcs-d3-1
+  domain: D3
+  title: Expansiunea economică și comercială
+  serves:
+  - X.CS.2.1
+  - X.CS.4.1
+  covers:
+  - D3.1
+- id: ist.x-tcs-d3-2
+  domain: D3
+  title: Diplomație și rivalitate colonială
+  serves:
+  - X.CS.2.2
+  - X.CS.4.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ist.x-tcs-d3-1
+- id: ist.x-tcs-d3-3
+  domain: D3
+  title: Conflictul care a schimbat lumea – „Marele Război”
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ist.x-tcs-d3-2
+- id: ist.x-tcs-d3-4
+  domain: D3
+  title: Conferința de Pace – noile frontiere. Societatea Națiunilor
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ist.x-tcs-d3-3
+- id: ist.x-tcs-d4-1
+  domain: D4
+  title: Dinamica statelor democratice
+  serves:
+  - X.CS.2.1
+  - X.CS.4.1
+  covers:
+  - D4.1
+- id: ist.x-tcs-d4-2
+  domain: D4
+  title: 'Regimurile totalitare interbelice: comunism, fascism, nazism'
+  serves:
+  - X.CS.2.2
+  - X.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ist.x-tcs-d4-1
+- id: ist.x-tcs-d4-3
+  domain: D4
+  title: Al Doilea Război Mondial – un conflict global
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ist.x-tcs-d4-2
+- id: ist.x-tcs-d4-4
+  domain: D4
+  title: Noua ordine mondială și ONU
+  serves:
+  - X.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ist.x-tcs-d4-3
+- id: ist.x-tcs-d5-1
+  domain: D5
+  title: „Războiul Rece” – un nou sistem internațional
+  serves:
+  - X.CS.1.1
+  - X.CS.3.1
+  covers:
+  - D5.1
+- id: ist.x-tcs-d5-2
+  domain: D5
+  title: Lumea postbelică între reconstrucția democratică și evoluția regimurilor comuniste
+  serves:
+  - X.CS.1.2
+  - X.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ist.x-tcs-d5-1
+- id: ist.x-tcs-d5-3
+  domain: D5
+  title: Statul bunăstării sociale, culturile postbelice
+  serves:
+  - X.CS.2.1
+  - X.CS.4.1
+  covers:
+  - D5.3
+  prerequisites:
+  - ist.x-tcs-d5-2
+- id: ist.x-tcs-d5-4
+  domain: D5
+  title: Aspecte ale ordinii mondiale la începutul secolului al XXI-lea
+  serves:
+  - X.CS.2.2
+  - X.CS.4.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ist.x-tcs-d5-3

@@ -1,0 +1,324 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-alimentatie-104-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Turism și alimentație, alimentație, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 104: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Turism și alimentație, alimentație (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_104_Turism_%C8%99i_alimenta%C8%9Bie_CS_X_Alimentatie.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 104 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 4 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (27 content headings in 4 module domains, extracted automatically from the text layer, sub-items, resource lists and methodological suggestions dropped, items cut at about 170 characters; the assignment of headings to modules follows the order of the tables and may be imperfect). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision. Repair pass 2026-12-01: domains realigned to the four modules of the source (II Administrarea firmei = 6 headings, III Sortimentul de preparate și băuturi = 12 headings incl. the missing rule of associating beverages with dishes, IV Sisteme de servire = 3 headings: mise-en-place, sisteme de servire, debarasare); duplicated accounting and administration items removed; concept-to-CS links aligned to the modules."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 3: Utilizarea metodelor, procedeelor și principiilor contabilității'
+- id: CG.2
+  text: 'URÎ 9: Administrarea firmei'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Contablitate generală (52 ore pe an)'
+- id: X.CS.1.2
+  cg: CG.1
+  text: 'Modulul II: Administrarea firmei (52 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul III: Sortimentul de preparate și băuturi (104 ore pe an)'
+- id: X.CS.2.2
+  cg: CG.2
+  text: 'Modulul IV: Sisteme de servire (52 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Contablitate generală'
+  items:
+  - 'Procedeele comune disciplinelor economice: a) Evaluarea (definiție, importanță, componente; metode de evaluare: evaluarea la data intrării în entitate; evaluarea la inventar și prezentarea elementelor în bilanț; evaluarea la data ieșirii din entitate; reevaluarea în contabilitate)'
+  - 'Procedeele comune disciplinelor economice: b) Calculația (definiție, importanță; exemple de calculații); c) Inventarierea (definiție, importanță, scop, obiect; clasificarea inventarierii; principiile inventarierii; organizarea și desfășurarea inventarierii; documentele utilizate în inventarierea gestiunilor)'
+  - Principiile contabile generale
+  - 'Procedeele specifice metodei contabilității: a) Bilanțul contabil (situația poziției financiare): definiție, importanță, funcții, structură (active, datorii și capitaluri proprii); tipuri de modificări bilanțiere; situația performanței financiare (cheltuieli, venituri, rezultate); b) Contul – instrument de înregistrare, calcul și control: definiție, importanță, structură, formă; planul de conturi general; regulile de funcționare a conturilor; dubla înregistrare și corespondența conturilor; analiza contabilă; formula și articolul contabil; c) Balanța de verificare: definiție, importanță, funcții; clasificarea balanțelor de verificare; întocmirea balanțelor de verificare; tipuri de erori relevate și nerelevate de balanța de verificare'
+  - 'Prețurile mărfurilor, definiție, caracteristici, clasificare: a) Prețurile en gros; b) Prețurile en detail; c) Reducerile de preț'
+  - 'Documentele specifice operațiilor economice cu mărfuri: a) Documente de intrare/recepție mărfuri: factură (e-Factură); notă de recepție constatare de diferențe (NIR-CD); b) Documente de livrare/vânzare: factura (e-Factură); aviz de însoțire a mărfii; borderou de vânzare; bon fiscal; chitanță; registrul de casă; c) Documente de evidență, mișcare internă și control al gestiunii: raport de gestiune zilnic; fișa de magazie; bon de predare–primire / transfer / restituire'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Administrarea firmei'
+  items:
+  - 'Întreprinderea – veriga de bază a economiei: trăsături caracteristice ale întreprinderii; clasificarea întreprinderilor; oportunități pentru activitățile personale, profesionale și/sau de afaceri; oportunități de dezvoltare a întreprinderii determinate de patrimoniul cultural local, național, european și mondial; etica în afaceri'
+  - 'Procesul de înființare și funcționare al întreprinderii: etapele înființării întreprinderii; documente necesare înființării unei întreprinderi; organizarea structurală a întreprinderii (definire; tipologia structurilor organizatorice; tendințe contemporane în organizarea structurală a întreprinderii; proiectarea și elaborarea structurii organizatorice; factori de influență privind realizarea structurii organizatorice)'
+  - 'Funcțiunile întreprinderii și sistemul informațional: funcțiunile întreprinderii (funcțiunea de cercetare-dezvoltare; funcțiunea de producție; funcțiunea de marketing; funcțiunea comercializare; funcțiunea financiar-contabilă; funcțiunea de personal); sistemul informațional la nivelul întreprinderii (definire; componentele sistemului informațional; fluxurile și circuitele informaționale la nivelul întreprinderii)'
+  - 'Managementul resurselor umane: selecția personalului; salarizarea personalului; categorii de personal; drepturi și obligații ale personalului; motivarea și evaluarea personalului; managementului carierei'
+  - 'Procesul de planificare și evaluare în întreprindere: procesului de planificare a activității; procesului de evaluare a activității; elemente specifice statisticii în activitatea economică: mărimile medii, indicii statistici și reprezentările grafice; planul de afacere – instrument al dezvoltării strategice'
+  - 'Identitatea vizuală a întreprinderii: elemente specifice identității vizuale: antet, siglă, slogan, misiune, viziune etc.; modalități de promovare a identității vizuale la nivel de întreprindere'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Sortimentul de preparate și băuturi'
+  items:
+  - 'Dozarea materiilor prime: calcule specifice de determinare a cantităților de materii prime necesare conform rețetei și numărului de porții: adunări, scăderi, calcul procentual, împărțiri, înmulțiri; aparate și ustensile pentru cântărirea și măsurarea volumetrică a materiilor prime: cântare, balanțe, pahare și căni gradate, cilindrii gradați etc.'
+  - 'Procese tehnologice de obținere a semipreparatelor culinare și de patiserie-cofetărie: operații de prelucrare termică și asezonare; metode de remediere a defectelor; metode de păstrare a semipreparatelor și de conservare; verificarea organoleptică a semipreparatelor'
+  - 'Sortimentul de semipreparate culinare și de patiserie-cofetărie: semipreparate culinare: fonduri, sosuri reci, sosuri calde, umpluturi, panade; aluaturi: aluat dospit, opărit, fraged, foietaj (franțuzesc); semipreparate de cofetărie: siropuri, blaturi, foi, creme simple (pe bază de lapte, pe bază de grăsimi), baroturi simple, fondant'
+  - 'Procese tehnologice de obținere a preparatelor culinare și a produselor de cofetărie-patiserie cu grad redus de complexitate: operații de prelucrare termică și asezonare; metode de remediere a defectelor; verificarea organoleptică a preparatelor'
+  - 'Sortimentele de preparate culinare și de produse de patiserie-cofetărie: gustări reci: pe bază de umpluturi; gustări calde pe bază de aluaturi: aluat opărit, aluat foietaj, aluat fraged; preparate lichide: supe limpezi, îngroșate, ciorbe, borșuri; preparate din pește; preparate servite ca prim fel: din legume, din crupe, paste făinoase și brânză; preparate de bază din legume cu sos; preparate din carne de măcelărie cu legume și sos; preparate din carne tocată: tocături în legume; preparate din carne de pasăre cu sos alb și roșu; preparate simple din subproduse comestibile; dulciuri de bucătărie; produse simple din aluaturi; prăjituri și torturi simple cu blat alb și colorat, barotate și acoperite cu cremă'
+  - 'Calitatea semipreparatelor, preparatelor culinare, produselor de cofetărie-patiserie cu grad redus de complexitate și a băuturilor: indici de calitate ai semipreparatelor, preparatelor culinare, produselor de cofetărie-patiserie și a băuturilor; valoarea nutritivă și energetică a semipreparatelor, preparatelor culinare, produselor de cofetărie-patiserie și a băuturilor'
+  - 'Norme și reglementări specifice: norme de igienă în timpul prelucrării și păstrării semipreparatelor, preparatelor culinare, produselor de cofetărie-patiserie și a băuturilor; norme de siguranță și securitate a muncii în bucătărie și laboratoarele de patiserie și cofetărie'
+  - 'Finisarea preparatelor culinare, produselor de cofetărie-patiserie și a băuturilor: tehnici de montare a preparatelor culinare, a produselor de cofetărie-patiserie și a băuturilor pe/în obiectele de inventar specifice; decorarea preparatelor culinare, a produselor de cofetărie-patiserie și a băuturilor'
+  - 'Criterii de clasificare a băuturilor: concentrația alcoolică, conținut de zahăr, tehnologia de obținere, locul și rolul în de preparate și băuturi; sortimentele de băuturi'
+  - 'Caracteristici ale băuturilor identificate prin analiza organoleptică: aspect – limpiditate, culoare, gust, aromă, miros, degajarea CO2'
+  - 'Reguli privind procesul de degustare a băuturilor: ordinea de degustare a băuturilor, temperatura, tipuri de pahare folosite, modalități de degustare'
+  - 'Reguli de asociere a băuturilor cu preparatele servite: compoziția preparatelor, locul în meniu, preferințele consumatorilor, obiceiuri și tradiții de consum, tipul și durata mesei'
+- id: D4
+  area: Tehnologii
+  title: 'Modulul IV: Sisteme de servire'
+  items:
+  - 'Realizarea mise-en-place-ului: obiectele de inventar necesare efectuării mise-en-place-ului; operațiile specifice realizării mise-en-place-ului: aerisirea sălii, ștergerea prafului, fixarea meselor, a moltonului, aducerea fețelor de masă și așezarea pe mese, aducerea și așezarea pe mese a farfuriilor, tacâmurilor, paharelor, aducerea și așezarea pe mese a șervetelor (șervețelelor) și a altor obiecte de servire; tipuri de mise-en-place: mise-en-place simplu de întâmpinare; mise-en-pace pentru micul dejun; mise-en-place pentru dejun/cina- meniu simplu/semicomplet/complet'
+  - 'Sisteme de servire – caracteristici, avantaje și dezavantaje, criterii de selectare a sistemului: sistemul de servire direct (englez) - cu cleștele de pe platou, cu lușul din supieră, la farfurie, la gheridon, cu căruciorul; sistemul de servire indirect (francez); sisteme de servire speciale: autoservirea; servirea la domiciliu (prin casele de comenzi); roomservice (servirea la cameră); servirea prin intermediul automatelor; servirea prin intermediul roboților; servirea în mijloace de transport (aeriene, navale, terestre)'
+  - 'Tehnici specifice de debarasare pentru: farfurii, tacâmuri, pahare, olivieră etc. (în funcție de meniul comandat); etapele și modalitățile de transport la oficiu a obiectelor debarasate: pe tavă, pe antebrațul stâng, pe cărucior'
+concepte:
+- id: prf.104x-d1-1
+  domain: D1
+  title: 'Procedeele comune disciplinelor economice: a) Evaluarea'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.104x-d1-2
+  domain: D1
+  title: 'Procedeele comune disciplinelor economice: b) Calculația; c) Inventarierea'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.104x-d1-1
+- id: prf.104x-d1-3
+  domain: D1
+  title: Principiile contabile generale
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.104x-d1-2
+- id: prf.104x-d1-4
+  domain: D1
+  title: 'Procedeele specifice metodei contabilității: bilanțul, contul, balanța de verificare'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.104x-d1-3
+- id: prf.104x-d1-5
+  domain: D1
+  title: 'Prețurile mărfurilor, definiție, caracteristici, clasificare'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.104x-d1-4
+- id: prf.104x-d1-6
+  domain: D1
+  title: 'Documentele specifice operațiilor economice cu mărfuri'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.104x-d1-5
+- id: prf.104x-d3-1
+  domain: D2
+  title: Întreprinderea – veriga de bază a economiei
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: prf.104x-d3-2
+  domain: D2
+  title: Procesul de înființare și funcționare al întreprinderii
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.104x-d3-1
+- id: prf.104x-d3-3
+  domain: D2
+  title: Funcțiunile întreprinderii și sistemul informațional
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.104x-d3-2
+- id: prf.104x-d3-4
+  domain: D2
+  title: Managementul resurselor umane
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.104x-d3-3
+- id: prf.104x-d3-5
+  domain: D2
+  title: Procesul de planificare și evaluare în întreprindere
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.104x-d3-4
+- id: prf.104x-d3-6
+  domain: D2
+  title: Identitatea vizuală a întreprinderii
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.104x-d3-5
+- id: prf.104x-d4-4
+  domain: D3
+  title: Dozarea materiilor prime
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.1
+- id: prf.104x-d4-5
+  domain: D3
+  title: Procese tehnologice de obținere a semipreparatelor culinare și de patiserie-cofetărie
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.104x-d4-4
+- id: prf.104x-d4-6
+  domain: D3
+  title: Sortimentul de semipreparate culinare și de patiserie-cofetărie
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.104x-d4-5
+- id: prf.104x-d4-8
+  domain: D3
+  title: Procese tehnologice de obținere a preparatelor culinare și a produselor de cofetărie-patiserie cu grad redus de complexitate
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.104x-d4-6
+- id: prf.104x-d4-9
+  domain: D3
+  title: Sortimentele de preparate culinare și de produse de patiserie-cofetărie
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.104x-d4-8
+- id: prf.104x-d4-10
+  domain: D3
+  title: Calitatea semipreparatelor, preparatelor culinare, produselor de cofetărie-patiserie cu grad redus de complexitate și a băuturilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.104x-d4-9
+- id: prf.104x-d4-11
+  domain: D3
+  title: Norme și reglementări specifice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.104x-d4-10
+- id: prf.104x-d4-12
+  domain: D3
+  title: Finisarea preparatelor culinare, produselor de cofetărie-patiserie și a băuturilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.104x-d4-11
+- id: prf.104x-d4-13
+  domain: D3
+  title: 'Criterii de clasificare a băuturilor'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.104x-d4-12
+- id: prf.104x-d4-14
+  domain: D3
+  title: 'Caracteristici ale băuturilor identificate prin analiza organoleptică: aspect – limpiditate, culoare, gust, aromă, miros, degajarea CO2'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.104x-d4-13
+- id: prf.104x-d4-7
+  domain: D3
+  title: Reguli privind procesul de degustare a băuturilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.11
+  prerequisites:
+  - prf.104x-d4-14
+- id: prf.104x-d3-12
+  domain: D3
+  title: Reguli de asociere a băuturilor cu preparatele servite
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.12
+  prerequisites:
+  - prf.104x-d4-7
+- id: prf.104x-d4-15
+  domain: D4
+  title: Realizarea mise-en-place-ului
+  serves:
+  - X.CS.2.2
+  covers:
+  - D4.1
+- id: prf.104x-d4-16
+  domain: D4
+  title: Sisteme de servire – caracteristici, avantaje și dezavantaje, criterii de selectare a sistemului
+  serves:
+  - X.CS.2.2
+  covers:
+  - D4.2
+  prerequisites:
+  - prf.104x-d4-15
+- id: prf.104x-d4-17
+  domain: D4
+  title: Tehnici specifice de debarasare și transport la oficiu al obiectelor debarasate
+  serves:
+  - X.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - prf.104x-d4-16

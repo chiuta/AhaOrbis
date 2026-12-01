@@ -1,0 +1,291 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-electric-93-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Electric, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 93: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Electric (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_093_Electric_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 93 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (24 content headings in 3 module domains: 9 + 7 + 8, each with its sub-bullets joined by semicolons; the minimum-resource lists, SPP outcome codes and methodological suggestions are left out). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 4: Măsurarea mărimilor electrice în curent alternativ'
+- id: CG.2
+  text: 'URÎ 5: Montarea și întreținerea aparatelor electrice de joasă tensiune'
+- id: CG.3
+  text: 'URÎ 6: Montarea și întreținerea mașinilor electrice'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Măsurări electrice în curent alternativ (78 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Aparate electrice (78 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Mașini electrice (104 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Măsurări electrice în curent alternativ'
+  items:
+  - 'Curentul electric alternativ: Inducția electromagnetică (definire fenomen, montaje experimentale, legea inducției electromagnetice); Generarea tensiunii electromotoare alternative sinusoidale (principiul generatorului de c.a. monofazat/trifazat); Mărimi caracteristice curentului alternativ monofazat/trifazat (definire, relații matematice, unități de măsură): valoarea instantanee, valoarea efectivă, amplitudinea, perioada, frecvența, pulsația, faza, faza inițială; Vizualizarea semnalelor alternative sinusoidale cu osciloscopul real/virtual; Reprezentarea convențională a mărimilor alternative sinusoidale; Puteri electrice în curent alternativ: puterea aparentă, puterea activă, puterea reactivă'
+  - Soft-uri educaționale pentru simularea funcționării generatorului de c.a. monofazat și vizualizarea semnalelor alternative
+  - 'Circuite electrice de c.a. monofazat (definire, unități de măsură și relații de calcul pentru mărimile caracteristice; scheme electrice): Elemente de circuit în curent alternativ: rezistoare, bobine, condensatoare; Circuite electrice simple cu rezistoare, bobine și condensatoare conectate în serie și/sau paralel'
+  - Soft-uri educaționale pentru simularea comportării elementelor de circuit în curent alternativ
+  - Soft-uri educaționale pentru simularea funcționării circuitelor de curent alternativ monofazat
+  - 'Măsurarea mărimilor electrice în circuite de c.a. monofazat (aparate de măsurat utilizate, reglaje pregătitoare ale aparatelor, scheme de montaj, citirea indicațiilor aparatelor, relații de calcul, prelucrarea și interpretarea rezultatelor): Măsurarea intensității curentului electric alternativ cu ampermetrul și multimetrul; Măsurarea tensiunii electrice alternative cu voltmetrul și multimetrul/osciloscop; Măsurarea puterii electrice în circuite de c.a. monofazat: Măsurarea puterii aparente cu montajul volt-ampermetric, Măsurarea puterii active cu wattmetrul, Măsurarea puterii reactive cu varmetrul, Măsurarea indirectă a puterii reactive; Măsurarea energiei electrice active cu contorul; Măsurarea impedanțelor: Măsurarea impedanțelor prin metoda substituției, Punți de c.a. pentru măsurarea capacității, Punți de c.a. pentru măsurarea inductanței'
+  - Soft-uri educaționale pentru simularea măsurării mărimilor electrice în circuitele de c.a.
+  - Norme SSM și PSI specifice măsurării mărimilor electrice în curent alternativ
+  - 'Extinderea domeniului de măsurare al aparatelor analogice în c.a. monofazat (scheme de montaj, relații de calcul): Extinderea domeniului de măsurare al ampermetrelor cu transformatoare de măsurat de curent; Extinderea domeniului de măsurare al voltmetrelor cu transformatoare de măsurat de tensiune'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Aparate electrice'
+  items:
+  - 'Aparate electrice de joasă tensiune (clasificare, rol funcțional, mărimi nominale, subansambluri constructive, notații și semne convenționale, utilizări): aparate de conectare; aparate de comandă; aparate de reglare; aparate de semnalizare; aparate de protecție; aparate pentru automatizări; aparate pentru instalații electrice de iluminat și prize'
+  - Surse de informare și documentare pentru aparate electrice de joasă tensiune
+  - 'Lucrări de montare și executare a conexiunilor aparatelor electrice de j.t., conform fișelor tehnologice: operații de montare și executare a conexiunilor; materiale, SDV-uri, aparate de măsură și control necesare; operații de verificare a funcționării; fișa tehnologică; norme SSM și PSI'
+  - Modalități de avertizare a pericolelor la locul de muncă (semnale de avertizare)
+  - Norme de protecția mediului și de gestionare a deșeurilor
+  - 'Solicitările aparatelor electrice de j.t. (cauze, efecte, metode/măsuri de limitare): electrice; termice; electrodinamice; datorate mediului'
+  - 'Lucrări de întreținere a aparatelor electrice de joasă tensiune, conform fișelor tehnologice: operații de demontare/montare a aparatelor electrice de joasă tensiune; operații de verificare a funcționării; materiale, SDV-uri, aparate de măsură și control necesare; fișa tehnologică; norme SSM și PSI'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Mașini electrice'
+  items:
+  - 'Mașini electrice: Noțiuni generale cu privire la mașinile electrice (transformatoare monofazate și trifazate, mașini electrice de c.c., mașini electrice de c.a. asincrone și sincrone): definire; clasificare; semne convenționale; domenii de utilizare; mărimi nominale'
+  - 'Construcția mașinilor electrice: transformatoare electrice (monofazate și trifazate); mașini electrice de curent continuu; mașini electrice de curent alternativ (asincrone, sincrone)'
+  - Surse de informare și documentare pentru mașini electrice
+  - 'Lucrări de montare și executare a conexiunilor mașinilor electrice, conform fișelor tehnologice: operații de montare și executare a conexiunilor; operații de verificare a funcționării; materiale, SDV-uri, aparate de măsură și control necesare; fișe tehnologice; norme SSM și PSI'
+  - 'Operații de verificare la punerea în funcțiune a mașinilor electrice: verificarea rezistenței de izolație a înfășurărilor; măsurarea parametrilor de funcționare (intensitatea curentului electric, tensiunea electrică, frecvența tensiunii, turația etc.)'
+  - Modalități de avertizare a pericolelor la locul de muncă (semnale de avertizare)
+  - 'Lucrări de întreținere a mașinilor electrice, conform fișelor tehnologice: operații de demontare/montare a mașinilor electrice; operații de verificare a funcționării prin valorile măsurate ale mărimilor caracteristice; materiale, SDV-uri, aparate de măsură și control necesare; fișe tehnologice; norme SSM și PSI'
+  - 'Norme de protecția mediului și de gestionare a deșeurilor: modalități de recuperare și refolosire a materialelor în cadrul lucrărilor de montare/întreținere a mașinilor electrice'
+concepte:
+- id: prf.093x-d1-1
+  domain: D1
+  title: 'Curentul electric alternativ: inducție, mărimi caracteristice, puteri'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.093x-d1-2
+  domain: D1
+  title: Simularea generatorului de c.a. monofazat și vizualizarea semnalelor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.093x-d1-1
+- id: prf.093x-d1-3
+  domain: D1
+  title: 'Circuite electrice de c.a. monofazat: elemente de circuit, serie și paralel'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.093x-d1-2
+- id: prf.093x-d1-4
+  domain: D1
+  title: Simularea elementelor de circuit în curent alternativ
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.093x-d1-3
+- id: prf.093x-d1-5
+  domain: D1
+  title: Simularea circuitelor de curent alternativ monofazat
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.093x-d1-4
+- id: prf.093x-d1-6
+  domain: D1
+  title: Măsurarea mărimilor electrice în circuite de c.a. monofazat
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.093x-d1-5
+- id: prf.093x-d1-7
+  domain: D1
+  title: Simularea măsurării mărimilor electrice în circuite de c.a.
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.093x-d1-6
+- id: prf.093x-d1-8
+  domain: D1
+  title: Norme SSM și PSI la măsurarea mărimilor în curent alternativ
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.093x-d1-7
+- id: prf.093x-d1-9
+  domain: D1
+  title: Extinderea domeniului de măsurare cu transformatoare de măsurat
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.093x-d1-8
+- id: prf.093x-d2-1
+  domain: D2
+  title: 'Aparate electrice de joasă tensiune: clasificare și utilizări'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.093x-d2-2
+  domain: D2
+  title: Surse de informare pentru aparatele electrice de joasă tensiune
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.093x-d2-1
+- id: prf.093x-d2-3
+  domain: D2
+  title: Montarea aparatelor electrice de joasă tensiune și executarea conexiunilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.093x-d2-2
+- id: prf.093x-d2-4
+  domain: D2
+  title: Semnale de avertizare a pericolelor la locul de muncă
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.093x-d2-3
+- id: prf.093x-d2-5
+  domain: D2
+  title: Protecția mediului și gestionarea deșeurilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.093x-d2-4
+- id: prf.093x-d2-6
+  domain: D2
+  title: Solicitările aparatelor electrice de joasă tensiune
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.093x-d2-5
+- id: prf.093x-d2-7
+  domain: D2
+  title: Întreținerea aparatelor electrice de joasă tensiune
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.093x-d2-6
+- id: prf.093x-d3-1
+  domain: D3
+  title: 'Mașini electrice: noțiuni generale'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.093x-d3-2
+  domain: D3
+  title: Construcția mașinilor electrice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.093x-d3-1
+- id: prf.093x-d3-3
+  domain: D3
+  title: Surse de informare pentru mașinile electrice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.093x-d3-2
+- id: prf.093x-d3-4
+  domain: D3
+  title: Montarea mașinilor electrice și executarea conexiunilor
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.093x-d3-3
+- id: prf.093x-d3-5
+  domain: D3
+  title: Verificarea mașinilor electrice la punerea în funcțiune
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.093x-d3-4
+- id: prf.093x-d3-6
+  domain: D3
+  title: Semnale de avertizare a pericolelor la locul de muncă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.093x-d3-5
+- id: prf.093x-d3-7
+  domain: D3
+  title: Întreținerea mașinilor electrice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.093x-d3-6
+- id: prf.093x-d3-8
+  domain: D3
+  title: 'Protecția mediului: recuperarea și refolosirea materialelor'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.093x-d3-7

@@ -1,0 +1,427 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-sport-nonformal-068-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Sport (educație nonformală), clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 068: Programa școlară pentru disciplina Sport (educație nonformală), clasa a XI-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_068_Sport_CS_%20Cl%20XI_XII_%20Pedagogia%20_educa%C8%9Biei_nonformale.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 068 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched; the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled).
+competente_generale:
+- id: CG.1
+  text: timp liber, în vederea menținerii unui stil de viață activ și sănătos. Participarea la activitățile motrice sportiv-recreative variate, în contexte de educație
+- id: CG.2
+  text: Participarea la activitățile motrice sportiv-recreative și de timp liber variate, în contexte
+- id: CG.3
+  text: motrice sportiv-recreative și de timp liber.
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Participarea la activități motrice-sportive, cu respectarea regulilor de bază și adaptarea conduitei motrice la sarcini individuale și de grup.
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Practicarea sistematică a activităților motrice sportiv-recreative și de timp liber, în condiții de autonomie.
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Îndeplinirea unor roluri de bază în pregătirea și desfășurarea unor activități motrice, în condiții de siguranță
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Utilizarea unor instrumente de consemnare și reflecție pentru aprecierea desfășurării unei activități motrice.
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Participarea la activități motrice sportiv-recreative cu caracter multicultural
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Practicarea unor activități motrice cu caracter incluziv
+domenii:
+- id: D1
+  area: om-societate
+  title: Activități motrice sportiv-recreative, în aer liber
+  items:
+  - Jocuri și activități motrice în aer liber
+  - Trasee aplicativ-utilitare
+  - Orientare turistică
+  - Jocuri de sezon în aer liber
+  - Excursii în diferite zone geografice
+  - Drumeții
+- id: D2
+  area: om-societate
+  title: Activități motrice sportiv-recreative în interior
+  items:
+  - Jocuri cu mingea, adaptate spațiului interior
+  - Ștafete
+  - Trasee aplicativ-utilitare de interior
+  - Activități recreative de interior
+  - Activități motrice în sală
+  - Jocuri motrice, de interior, pentru grupuri mici
+- id: D3
+  area: om-societate
+  title: Activități motrice ludice
+  items:
+  - Jocuri de socializare și cunoaștere
+  - Jocuri de cooperare
+  - Jocuri de energizare și dinamizare
+  - Jocuri de atenție și reacție
+  - Jocuri de cabană
+  - Jocuri de societate cu componentă motrică
+  - Jocuri de mișcare tematice, pe muzică
+  - Jocuri de sezon
+  - Poliatloane recreative
+- id: D4
+  area: om-societate
+  title: Activități de expresie corporală
+  items:
+  - Gimnastică aerobică
+  - Step aerobic
+  - Pilates
+  - Stretching pe fond muzical
+  - Pantomimă
+  - Euritmie
+  - Dansuri tradiționale
+- id: D5
+  area: om-societate
+  title: Multiculturalitate și incluziune
+  items:
+  - Jocuri interculturale
+  - Activități motrice incluzive introductive
+- id: D6
+  area: om-societate
+  title: Organizarea, siguranța și evaluarea activităților motrice sportiv-recreative
+  items:
+  - Roluri de bază în activitate
+  - Pregătirea spațiului și a materialelor
+  - Explicarea și aplicarea regulilor
+  - Siguranță și măsuri de prevenție
+  - Fișa de activitate și jurnalul de reflecție
+  - Organizarea unei activități motrice
+concepte:
+- id: ped.v3a068xi-d1-1
+  domain: D1
+  title: 'Jocuri și activități motrice în aer liber'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.2
+  covers:
+  - D1.1
+- id: ped.v3a068xi-d1-2
+  domain: D1
+  title: Trasee aplicativ-utilitare
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a068xi-d1-1
+- id: ped.v3a068xi-d1-3
+  domain: D1
+  title: Orientare turistică
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a068xi-d1-2
+- id: ped.v3a068xi-d1-4
+  domain: D1
+  title: Jocuri de sezon în aer liber
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v3a068xi-d1-3
+- id: ped.v3a068xi-d1-5
+  domain: D1
+  title: Excursii în diferite zone geografice
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - ped.v3a068xi-d1-4
+- id: ped.v3a068xi-d1-6
+  domain: D1
+  title: Drumeții
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - ped.v3a068xi-d1-5
+- id: ped.v3a068xi-d2-1
+  domain: D2
+  title: Jocuri cu mingea, adaptate spațiului interior
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.1
+- id: ped.v3a068xi-d2-2
+  domain: D2
+  title: Ștafete
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a068xi-d2-1
+- id: ped.v3a068xi-d2-3
+  domain: D2
+  title: Trasee aplicativ-utilitare de interior
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v3a068xi-d2-2
+- id: ped.v3a068xi-d2-4
+  domain: D2
+  title: Activități recreative de interior
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v3a068xi-d2-3
+- id: ped.v3a068xi-d2-5
+  domain: D2
+  title: Activități motrice în sală
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.5
+  prerequisites:
+  - ped.v3a068xi-d2-4
+- id: ped.v3a068xi-d2-6
+  domain: D2
+  title: Jocuri motrice, de interior, pentru grupuri mici
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.6
+  prerequisites:
+  - ped.v3a068xi-d2-5
+- id: ped.v3a068xi-d3-1
+  domain: D3
+  title: Jocuri de socializare și cunoaștere
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.1
+- id: ped.v3a068xi-d3-2
+  domain: D3
+  title: Jocuri de cooperare
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a068xi-d3-1
+- id: ped.v3a068xi-d3-3
+  domain: D3
+  title: Jocuri de energizare și dinamizare
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v3a068xi-d3-2
+- id: ped.v3a068xi-d3-4
+  domain: D3
+  title: Jocuri de atenție și reacție
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v3a068xi-d3-3
+- id: ped.v3a068xi-d3-5
+  domain: D3
+  title: Jocuri de cabană
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.5
+  prerequisites:
+  - ped.v3a068xi-d3-4
+- id: ped.v3a068xi-d3-6
+  domain: D3
+  title: Jocuri de societate cu componentă motrică
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - ped.v3a068xi-d3-5
+- id: ped.v3a068xi-d3-7
+  domain: D3
+  title: Jocuri de mișcare tematice, pe muzică
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.7
+  prerequisites:
+  - ped.v3a068xi-d3-6
+- id: ped.v3a068xi-d3-8
+  domain: D3
+  title: Jocuri de sezon
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.8
+  prerequisites:
+  - ped.v3a068xi-d3-7
+- id: ped.v3a068xi-d3-9
+  domain: D3
+  title: Poliatloane recreative
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.9
+  prerequisites:
+  - ped.v3a068xi-d3-8
+- id: ped.v3a068xi-d4-1
+  domain: D4
+  title: Gimnastică aerobică
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.1
+- id: ped.v3a068xi-d4-2
+  domain: D4
+  title: Step aerobic
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v3a068xi-d4-1
+- id: ped.v3a068xi-d4-3
+  domain: D4
+  title: Pilates
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v3a068xi-d4-2
+- id: ped.v3a068xi-d4-4
+  domain: D4
+  title: Stretching pe fond muzical
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v3a068xi-d4-3
+- id: ped.v3a068xi-d4-5
+  domain: D4
+  title: Pantomimă
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.5
+  prerequisites:
+  - ped.v3a068xi-d4-4
+- id: ped.v3a068xi-d4-6
+  domain: D4
+  title: Euritmie
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.6
+  prerequisites:
+  - ped.v3a068xi-d4-5
+- id: ped.v3a068xi-d4-7
+  domain: D4
+  title: Dansuri tradiționale
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.7
+  prerequisites:
+  - ped.v3a068xi-d4-6
+- id: ped.v3a068xi-d5-1
+  domain: D5
+  title: Jocuri interculturale
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D5.1
+- id: ped.v3a068xi-d5-2
+  domain: D5
+  title: Activități motrice incluzive introductive
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v3a068xi-d5-1
+- id: ped.v3a068xi-d6-1
+  domain: D6
+  title: Roluri de bază în activitate
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D6.1
+- id: ped.v3a068xi-d6-2
+  domain: D6
+  title: Pregătirea spațiului și a materialelor
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D6.2
+  prerequisites:
+  - ped.v3a068xi-d6-1
+- id: ped.v3a068xi-d6-3
+  domain: D6
+  title: Explicarea și aplicarea regulilor
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D6.3
+  prerequisites:
+  - ped.v3a068xi-d6-2
+- id: ped.v3a068xi-d6-4
+  domain: D6
+  title: Siguranță și măsuri de prevenție
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D6.4
+  prerequisites:
+  - ped.v3a068xi-d6-3
+- id: ped.v3a068xi-d6-5
+  domain: D6
+  title: Fișa de activitate și jurnalul de reflecție
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D6.5
+  prerequisites:
+  - ped.v3a068xi-d6-4
+- id: ped.v3a068xi-d6-6
+  domain: D6
+  title: Organizarea unei activități motrice
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D6.6
+  prerequisites:
+  - ped.v3a068xi-d6-5

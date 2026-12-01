@@ -1,0 +1,122 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-x-teorema-sinusurilor-001
+title: Teorema sinusurilor
+concepts:
+- mat.x-d1-2
+misconceptions:
+- id: raport-inversat
+  description: Elevul inversează raportul și scrie $b = \frac{a · \sin A}{\sin B}$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: În triunghiul ABC cu raza cercului circumscris R, ce este egal cu $\frac{a}{\sin A}$?
+  options:
+  - id: a
+    text: $\frac{b}{\sin A}$
+    feedback: 'Latura trebuie să corespundă unghiului opus: b cu sin B.'
+  - id: b
+    text: $a · \sin A$
+    feedback: Este un raport, nu un produs.
+  - id: c
+    text: 2R
+  answer:
+    correct:
+    - c
+  on_correct: $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Într-un triunghi, a = 10, A = 30° și B = 90°. Cât este b?
+  answer:
+    value: 20
+  verify:
+    sympy: 10*sin(pi/2)/sin(pi/6)
+  hints:
+  - Scrie $\frac{a}{\sin A} = \frac{b}{\sin B}$.
+  - $\sin 30° = \frac{1}{2}$ și $\sin 90° = 1$.
+  on_correct: $b = \frac{10 · 1}{1/2} = 20$.
+  on_wrong:
+  - match: 5
+    feedback: '5 = 10 · sin 30° / sin 90°. Raportul este inversat: $b = \frac{a \sin B}{\sin A}$.'
+    misconception: raport-inversat
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.2
+  - X.CS.6.3
+  difficulty: 2
+  prompt: BC = 6 și A = 30°. Cât este raza R a cercului circumscris?
+  answer:
+    value: 6
+  verify:
+    sympy: 6/(2*sin(pi/6))
+  hints:
+  - Folosește $\frac{a}{\sin A} = 2R$.
+  - $\sin 30° = \frac{1}{2}$.
+  on_correct: $2R = 12$, deci R = 6.
+  on_wrong:
+  - match: 12
+    feedback: 12 este 2R, nu R.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: 'Teorema sinusurilor: $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R$. O latură este întotdeauna asociată cu unghiul opus.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: BC = 8 și R = 8. Cât este sin A?
+  answer:
+    value: 0.5
+  verify:
+    sympy: 8/(2*8)
+  hints:
+  - Folosește $\frac{a}{\sin A} = 2R$.
+  - Înlocuiește a și R.
+  on_correct: $\sin A = \frac{8}{16} = \frac{1}{2}$.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  - X.CS.6.3
+  difficulty: 3
+  prompt: a = 4, A = 30° și B = 45°. Cât este $b^2$?
+  answer:
+    value: 32
+  verify:
+    sympy: (4*sin(pi/4)/sin(pi/6))**2
+  hints:
+  - Află b din teorema sinusurilor.
+  - $b = \frac{4 · \sqrt{2}/2}{1/2}$.
+  on_correct: $b = 4\sqrt{2}$, deci $b^2 = 32$.
+serves:
+- X.CS.1.2
+- X.CS.6.3

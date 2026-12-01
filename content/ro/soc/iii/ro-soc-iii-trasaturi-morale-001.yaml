@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-soc-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-soc-iii-trasaturi-morale-001
+title: 'Trăsături morale: bunătate și răutate'
+concepts:
+- soc.iii-d1-2
+misconceptions:
+- id: curaj-fara-frica
+  description: Elevul crede că a fi curajos înseamnă a nu te teme niciodată.
+steps:
+- id: s1
+  type: match
+  phase: hook
+  serves:
+  - III.CS.1.2
+  difficulty: 1
+  prompt: Potrivește fiecare trăsătură morală cu opusul ei.
+  left:
+  - id: l1
+    text: Bunătatea
+  - id: l2
+    text: Respectul
+  - id: l3
+    text: Sinceritatea
+  - id: l4
+    text: Curajul
+  right:
+  - id: r1
+    text: Răutatea
+  - id: r2
+    text: Lipsa de respect
+  - id: r3
+    text: Nesinceritatea
+  - id: r4
+    text: Lașitatea
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: 'Trăsăturile morale pot fi privite în perechi opuse: ele ne ajută să judecăm comportamentele.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - III.CS.1.2
+  difficulty: 1
+  prompt: Pune fiecare comportament în categoria potrivită.
+  items:
+  - id: i1
+    text: Împarți gustarea cu un coleg care nu are
+  - id: i2
+    text: Râzi de un coleg care a greșit
+  - id: i3
+    text: Ajuți un copil mai mic să-și lege șireturile
+  - id: i4
+    text: Iei jucăria altui copil și o ascunzi
+  categories:
+  - id: c1
+    text: Bunătate
+  - id: c2
+    text: Răutate
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Bunătatea se vede în fapte care îi ajută pe ceilalți, răutatea în fapte care îi rănesc.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.1.2
+  prompt: '**Trăsăturile morale** (bunătatea, respectul, sinceritatea, curajul, modestia) arată cum se poartă o persoană cu ceilalți. Le recunoaștem în fapte: în familie, la școală, în grupul de prieteni.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - III.CS.1.2
+  difficulty: 2
+  prompt: Ce înseamnă să fii curajos?
+  options:
+  - id: a
+    text: Să nu te temi niciodată de nimic
+    feedback: Și oamenii curajoși se pot teme; curajul înseamnă să acționezi corect în ciuda fricii.
+    misconception: curaj-fara-frica
+  - id: b
+    text: Să faci ce este corect chiar dacă ți-e teamă
+  - id: c
+    text: Să te cerți cu ceilalți
+    feedback: A te certa nu este curaj; curajul înseamnă să acționezi corect, nu să-i rănești pe ceilalți.
+  answer:
+    correct:
+    - b
+  on_correct: Curajul înseamnă să faci ce e corect, chiar dacă ți-e teamă.
+  review_card: true
+serves:
+- III.CS.1.2

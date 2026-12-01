@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-psihologia-educatiei-030-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-motivatia-invatarii-030-001
+title: Motivația intrinsecă și extrinsecă
+concepts:
+- ped.v2a030xii-d6-4
+misconceptions:
+- id: motivatii
+  description: Elevul nu distinge motivația intrinsecă de cea extrinsecă sau nu știe ce acțiuni sprijină interesul propriu al elevilor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Un elev citește despre planete pentru că este curios și îi place subiectul. Ce tip de motivație este?
+  options:
+  - id: a
+    text: Motivație extrinsecă
+    feedback: Motivația extrinsecă vine din recompense sau presiuni externe.
+    misconception: motivatii
+  - id: b
+    text: Motivație intrinsecă
+  - id: c
+    text: Lipsă de motivație
+    feedback: Interesul propriu arată prezența motivației, nu absența ei.
+    misconception: motivatii
+  answer:
+    correct:
+    - b
+  on_correct: Motivația intrinsecă vine din interesul și plăcerea față de activitatea însăși.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Așază fiecare situație în categoria potrivită.
+  items:
+  - id: i1
+    text: Învăț pentru că mă pasionează subiectul
+  - id: i2
+    text: Învăț pentru a primi un premiu
+  - id: i3
+    text: Rezolv probleme de logică din plăcere
+  - id: i4
+    text: Învăț ca să nu fiu certat
+  categories:
+  - id: c1
+    text: Motivație intrinsecă
+  - id: c2
+    text: Motivație extrinsecă
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Sursa motivației (interioară sau exterioară) face diferența.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: '**Motivația intrinsecă** pornește din interes, curiozitate și plăcere. **Motivația extrinsecă** pornește din factori externi: note, recompense, evitarea unei sancțiuni. Ambele pot apărea în învățare, iar cadrul didactic poate sprijini trecerea spre motivația intrinsecă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.4.2
+  difficulty: 2
+  prompt: Care dintre acțiunile cadrului didactic susține motivația intrinsecă?
+  options:
+  - id: a
+    text: Folosește exclusiv amenințarea cu note mici
+    feedback: Presiunea externă poate stimula conformarea, dar nu susține interesul propriu.
+    misconception: motivatii
+  - id: b
+    text: Propune sarcini cu sens, cu alegeri și feedback util
+  - id: c
+    text: Elimină orice feedback pentru a nu influența elevii
+    feedback: Feedbackul util ajută elevii să își vadă progresul.
+    misconception: motivatii
+  answer:
+    correct:
+    - b
+  on_correct: Sarcinile cu sens, alegerea și feedbackul util susțin interesul propriu.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.4.2

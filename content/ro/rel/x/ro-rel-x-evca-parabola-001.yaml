@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-evca-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-evca-parabola-001
+title: 'Ce contează cu adevărat: bogatul nechibzuit și talanții'
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: bogatie-pacat
+  description: Elevul crede că parabola bogatului nechibzuit condamnă recolta sau munca în sine, nu încrederea doar în bunuri.
+- id: talant-pierdut
+  description: Elevul crede că slujitorul din parabola talanților este condamnat pentru că a pierdut talantul, nu pentru că nu l-a folosit.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce plănuiește omul bogat după recolta bogată (Luca 12:16-19)?
+  options:
+  - id: a
+    text: Să împartă recolta celor săraci
+    feedback: Aceasta este ce lipsește din planul lui; el se gândește doar la sine.
+  - id: b
+    text: Să zidească hambare mai mari
+  - id: c
+    text: Să vândă ogorul și să plece în altă țară
+    feedback: Textul nu spune așa ceva; el vrea să își strângă recolta și să se odihnească.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: bogatul se gândește doar la propria siguranță.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce îi spune Dumnezeu bogatului (Luca 12:20)?
+  options:
+  - id: a
+    text: Bravo, ai muncit bine și vei avea mulți ani de odihnă
+    feedback: 'Dumnezeu îi spune opusul: viața lui se va sfârși chiar în acea noapte.'
+  - id: b
+    text: Să se mai gândească încă un an înainte de a construi
+    feedback: Textul nu conține această replică.
+  - id: c
+    text: Nebunule, în noaptea aceasta ți se va cere sufletul
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: bunurile strânse nu îi pot garanta viața.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Isus spune parabola **bogatului nechibzuit** (**Luca 12:13-21**) cuiva care îi cere să împartă o moștenire, cu avertismentul: „viața cuiva nu stă în belșugul bunurilor sale”. Problema bogatului nu este recolta, ci faptul că își pune încrederea doar în bunuri și nu este „bogat față de Dumnezeu” (12:21). Întrebarea „ce vreau să ating în viața mea?” cere și întrebarea „ce contează cu adevărat?”. Saul din Tars, care va deveni apostolul Pavel, scrie că ceea ce socotea câștig a ajuns pentru el pierdere de dragul lui Hristos (Filipeni 3:7).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Care este greșeala omului bogat?
+  options:
+  - id: a
+    text: A avut o recoltă mult prea mare pentru ogorul său
+    feedback: Recolta este prezentată ca un fapt, fără a fi condamnată.
+    misconception: bogatie-pacat
+  - id: b
+    text: A muncit prea mult în ogor
+    feedback: Textul nu condamnă munca, ci felul în care el își sprijină viața.
+    misconception: bogatie-pacat
+  - id: c
+    text: Și-a pus încrederea doar în bunurile sale
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: greșeala este încrederea exclusivă în bunuri.'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: De ce este învinuit slujitorul care a îngropat talantul (Matei 25:14-30)?
+  options:
+  - id: a
+    text: Nu a folosit ce i-a fost încredințat
+  - id: b
+    text: A pierdut talantul la joc
+    feedback: Textul spune că l-a îngropat și l-a înapoiat întreg; nu l-a pierdut.
+    misconception: talant-pierdut
+  - id: c
+    text: A cerut un talant mai mare decât ceilalți
+    feedback: Textul nu prezintă o astfel de cerere; el are o frică pe care o folosește ca scuză.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: darurile primite aduc responsabilitatea de a fi folosite.'
+  review_card: true
+serves:
+- X.CS.1.1

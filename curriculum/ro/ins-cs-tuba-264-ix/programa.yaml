@@ -1,0 +1,214 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-tuba-264-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Tubă (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Tubă (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 264 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 264
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 264) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched and where the text layer garbled glyphs. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-verified 2026-12-01 against the layout text of pages 368-369 (content table D1-D3: every bullet an item; repertoire tables as D4-D7, one item per table block; domain titles as printed)."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Analizarea elementelor de limbaj din textul muzical, corelate cu tehnica instrumentală corespunzătoare
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Descifrarea partiturii muzicale, la prima vedere
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Redarea textului muzical corelată cu elemente de tehnică instrumentală, asigurând fluiditatea discursului muzical
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Interpretarea textului muzical, punând în evidență forma acestuia
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Redarea lucrării în studiu, respectând elementele de tehnică instrumentală specifice stilului
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Diferențierea în audiție a diverselor interpretări, în scopul adoptării propriei versiuni
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de notație/cultura muzicală
+  items:
+  - 'intonația funcțională: game, intervale diatonice și cromatice.'
+  - egalizarea tonurilor și a semitonurilor în intonație ascendentă și descendentă.
+  - ritm, metru, tempo.
+  - dinamica și nuanțarea naturală.
+  - participarea activă și pasivă la recitaluri, concerte, concursuri, producții și audiții.
+  - valori ritmice, pauze, măsuri compuse, tempo.
+  - 'semne de articulare și expresie: legato, staccato, accent, dinamică.'
+  - tehnici de orientare vizuală în partitură (anticiparea frazei). exerciții de citire ritmico-melodică.
+  - tehnici de respirație și concentrare pentru interpretarea fluidă la prima vedere.
+- id: D2
+  area: Arte
+  title: Elemente de tehnică instrumentală specifică
+  items:
+  - controlul respirației și al fluxului de aer.
+  - 'articulația: legato, staccato, tenuto.'
+  - nuanțare dinamică și agogică.
+  - tehnici de frazare și respirație expresivă.
+  - exerciții pentru continuitatea și omogenitatea timbrului.
+  - redarea expresivă a caracterului muzical (liric, dansant, solemn etc.).
+  - 'corelarea vitezei și a presiunii coloanei de aer în instrument. sincronizarea deprinderilor motrice: mișcări musculare în procesul respirator, mișcările mușchiului limbii, agilitatea mâinilor.'
+  - exerciții cu game majore și minore.
+  - game majore și minore până la 4 alterații.
+  - arpegii.
+  - 'tehnici de emisie sonoră în stilul preclasic: legato: controlul fluxului de aer și al ambușurii. non legato: articulația simplă – staccato, portato, detaché. ornamente specifice stilului preclasic.'
+  - 'tehnici de emisie sonoră pentru stilul clasic:'
+  - 'legato: realizarea unei legături fluente și echilibrate între sunete, prin controlul ambușurii și al fluxului de aer.'
+  - 'articulația simplă: staccato, portato, tenuto, detaché, articulația dublă.'
+- id: D3
+  area: Arte
+  title: Aspecte interpretative
+  items:
+  - 'stil preclasic:'
+  - elemente de structură a melodiei (motiv – temă).
+  - 'forme simple: monopartită, bipartită, tripartită.'
+  - 'forme muzicale specifice clasicismului:'
+  - elemente de structură a melodiei (motiv – temă).
+  - forma de lied.
+  - forma de sonată.
+  - rondo, menuet, tema cu variațiuni.
+  - audiții comparate
+- id: D4
+  area: Arte
+  title: Studii
+  items:
+  - 'Richard Kietzer – Caietul I: Studiile 1–35; Ernst Teuchert – Studii 1–14; Ciro Fanciali – Metodă, Partea I; Vladislav Mikhailovich Blazhevich – Școala de interpretare la tubă; Vladimir Vladimirovich Lebedev – Școala de interpretare la tubă; Stepan Grigorevich Balasanian – 25 Studii; Désiré Dondeyne – 5 Piese de Concert; Studii de orchestră – fragmente orchestrale pentru tubă'
+- id: D5
+  area: Arte
+  title: Sonate
+  items:
+  - Benedetto Marcello – Sonata 1; Vasile Jianu – Sonatină; Ralph Valentino – Sonata în sol minor
+- id: D6
+  area: Arte
+  title: Concerte
+  items:
+  - Karl Peter Bruchmann – Concert; Wolfgang Amadeus Mozart – Concertul nr. 1 (transcripție de la corn)
+- id: D7
+  area: Arte
+  title: Alte lucrări
+  items:
+  - Tiberiu Brediceanu – Doină și joc; Girolamo Frescobaldi – Toccata; Joseph Haydn – Allegro; Johann Sebastian Bach – Coral
+concepte:
+- id: ins.tuba-264-ix-d1-1
+  domain: D1
+  title: Elemente de notație/cultura muzicală
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+  - D1.7
+  - D1.8
+  - D1.9
+- id: ins.tuba-264-ix-d2-1
+  domain: D2
+  title: Elemente de tehnică instrumentală specifică
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.2
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  - D2.6
+  - D2.7
+  - D2.8
+  - D2.9
+  - D2.10
+  - D2.11
+  - D2.12
+  - D2.13
+  - D2.14
+  prerequisites:
+  - ins.tuba-264-ix-d1-1
+- id: ins.tuba-264-ix-d3-1
+  domain: D3
+  title: Aspecte interpretative
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  - D3.5
+  - D3.6
+  - D3.7
+  - D3.8
+  - D3.9
+  prerequisites:
+  - ins.tuba-264-ix-d2-1
+- id: ins.tuba-264-ix-d4-1
+  domain: D4
+  title: Studii
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.1
+  covers:
+  - D4.1
+  prerequisites:
+  - ins.tuba-264-ix-d3-1
+- id: ins.tuba-264-ix-d5-1
+  domain: D5
+  title: Sonate
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.1
+  covers:
+  - D5.1
+  prerequisites:
+  - ins.tuba-264-ix-d4-1
+- id: ins.tuba-264-ix-d6-1
+  domain: D6
+  title: Concerte
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.1
+  covers:
+  - D6.1
+  prerequisites:
+  - ins.tuba-264-ix-d5-1
+- id: ins.tuba-264-ix-d7-1
+  domain: D7
+  title: Alte lucrări
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.1
+  covers:
+  - D7.1
+  prerequisites:
+  - ins.tuba-264-ix-d6-1

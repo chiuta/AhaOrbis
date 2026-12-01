@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-canto-clasic-271-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xii-canto-clasic-271-001
+title: 'Structura programei: Canto clasic, clasa a XII-a'
+concepts:
+- ins.canto-clasic-271-xii-d1-1
+- ins.canto-clasic-271-xii-d2-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Pregătești anul final de studiu la Canto clasic (clasa a XII-a) și verifici cum se leagă XII.CS.1.1 («Controlul posturii și al respirației») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: 'CG.2: Valorificarea capacităților tehnice și de interpretare vocală'
+    feedback: CG.2 este o altă competență generală a programei de Canto clasic; XII.CS.1.1 rămâne legată de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.1: Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale'
+  - id: c
+    text: 'Niciuna: în programă, competențele specifice nu se leagă de competențele generale'
+    feedback: Orice competență specifică din programa de Canto clasic are o competență generală; pentru XII.CS.1.1 aceasta este CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'La Canto clasic, în clasa a XII-a, XII.CS.1.1 este legată de CG.1, adică «Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: 'În programa de Canto clasic pentru clasa a XII-a, competența specifică XII.CS.1.2 are textul «Fonația și articulația corectă». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: 'CG.2: Valorificarea capacităților tehnice și de interpretare vocală'
+    feedback: Acesta este textul lui CG.2; în programa de Canto clasic, XII.CS.1.2 nu se leagă de CG.2, ci de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.1: Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale'
+  - id: c
+    text: 'Niciuna: în programă, competențele specifice nu se leagă de competențele generale'
+    feedback: Fiecare competență specifică din programa de Canto clasic se leagă de o competență generală; XII.CS.1.2 este sub CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programa de Canto clasic pentru clasa a XII-a, XII.CS.1.2 se leagă de CG.1, «Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: '**Canto clasic**, clasa a XII-a, este organizată în 2 competențe generale, 5 competențe specifice și 2 domenii de conținut (D1–D2). O competență specifică precum XII.CS.2.1 («Corelarea elementelor de limbaj muzical cu tehnica vocală») nu stă singură, ci se leagă de CG.2. Folosește această structură când alegi tema și competențele de exersat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 3
+  prompt: 'La planificarea unei teme de Canto clasic pentru clasa a XII-a, trebuie precizată competența generală vizată de XII.CS.2.1: «Corelarea elementelor de limbaj muzical cu tehnica vocală». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: 'CG.2: Valorificarea capacităților tehnice și de interpretare vocală'
+  - id: b
+    text: 'Niciuna: în programă, competențele specifice nu se leagă de competențele generale'
+    feedback: Programa de Canto clasic (clasa a XII-a) nu lasă competențe specifice nelegate; XII.CS.2.1 aparține lui CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.1: Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale'
+    feedback: Textul indică CG.1, dar în programa clasei a XII-a competența XII.CS.2.1 aparține lui CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Pentru Canto clasic, clasa a XII-a, XII.CS.2.1 contribuie la CG.2: «Valorificarea capacităților tehnice și de interpretare vocală».'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.2.1

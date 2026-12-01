@@ -1,0 +1,159 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-acordeon-268-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Acordeon, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Acordeon, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 268 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 268
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 268) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched and where the text layer garbled glyphs. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-verified 2026-12-01 against the layout text of page 446 (content table D1-D3, every bullet an item; the two-column REPERTORIU table modelled as D4 Studii and D5 Piese și cărți, one item per column; page footer and column bleed removed)."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbajului muzical în vederea interpretării unor lucrări muzicale
+- id: CG.2
+  text: Valorificarea capacităților tehnice și de interpretare instrumentală
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Explorarea capacităților tehnice și expresive ale instrumentului
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea elementelor de limbaj muzical
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Cunoașterea elementelor de limbaj muzical
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Redarea elementelor de limbaj muzical specifice în interpretarea textului muzical
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Recunoașterea caracterului unei lucrări muzicale
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Realizarea tehnică și expresivă a unei lucrări muzicale specifice acordeonului
+domenii:
+- id: D1
+  area: Arte
+  title: Tehnică instrumentală
+  items:
+  - egalitate ritmică și dinamică
+  - exerciții de burduf
+  - egalitate ritmică și dinamică
+  - operarea cu modurile diferite de atac (staccato,legato, articulato)
+  - dezvoltare a agilității
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - tehnică tip hanon si de broderii (mordent, tril, apogiatura) pe întreaga claviatură
+  - adaptarea problemelor ritmice la contextul muzical
+  - citire la prima vedere a unui text muzical în funcție de stilul fiecărei lucrări
+  - articularea corectă a sunetelor și respectarea semnelor de digitație
+  - game majore și minore până la 7 alterații
+  - acorduri și arpegii
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - caracteristicile stilistice repertoriale
+  - alegerea mijloacelor de exprimare adecvate
+  - audiții comparate
+  - acompanierea de piese în diferite stiluri muzicale
+  - încadrarea elementelor de limbaj muzical în fraze muzicale
+  - descoperirea mesaje muzicale simple din piese accesibile
+  - exprimarea verbală asupra opțiunii interpretative
+  - interpretarea de piese populare în diferite mișcări
+- id: D4
+  area: Arte
+  title: Studii
+  items:
+  - E. Dvileanski, Studii pentru acordeon; Czerny, Studii adaptate pentru acordeon; Burmuller, Studii adaptate pentru acordeon; Sidarikov, Studii pentru acordeon; Ostroimov, Studii pentru acordeon; Londonov, Studii pentru acordeon; Album acordeon (moscova 1979) vol4,5,si 6, Studii pentru acordeon
+- id: D5
+  area: Arte
+  title: Piese și cărți
+  items:
+  - Sonate de Scarlatti; Invențiuni la două și trei voci de J.S. Bach; Preludii și fugi de J.S. Bach; Piese polifonice Zolotariov; Piese de concert pentru acordeon vol.1,2,3 și 4; E. Derbenco, Tramvaiul vechi; E. Doga, Suita Paris Cascade; G.Sviridov, Vals; Hora, melodie populară; I. Cati, Triptic de concert; I. Haendel, Sarabanda; I. Iașkevici, Sonatina; I.S.Bach, Aria; Moldova, melodie populară; S. Rachmaninov, Polca italiana; Wonderful world of accordion vol.2-5; Metode pentru acordeon vol.1-5; Piese de Richard Galliano; Piese de Astor Piazzolla; Vol. Akkordeon Pur – Standard jazz 1 si 2, Richard Galliano, Astor Piazzolla; Melodii populare pentru acordeon de M. Dolonton; Celebri acordeoniști ai tuturor timpurilor de M. Dolonton; Piese populare de Marcel Budală și Vasile Pandelescu
+concepte:
+- id: ins.acordeon-268-ix-d1-1
+  domain: D1
+  title: Tehnică instrumentală
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+- id: ins.acordeon-268-ix-d2-1
+  domain: D2
+  title: Elemente de limbaj muzical
+  serves:
+  - IX.CS.1.2
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  - D2.6
+  prerequisites:
+  - ins.acordeon-268-ix-d1-1
+- id: ins.acordeon-268-ix-d3-1
+  domain: D3
+  title: Aspecte culturale muzicale și interdisciplinare
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.1
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  - D3.5
+  - D3.6
+  - D3.7
+  - D3.8
+  prerequisites:
+  - ins.acordeon-268-ix-d2-1
+- id: ins.acordeon-268-ix-d4-1
+  domain: D4
+  title: Studii
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.3
+  covers:
+  - D4.1
+  prerequisites:
+  - ins.acordeon-268-ix-d3-1
+- id: ins.acordeon-268-ix-d5-1
+  domain: D5
+  title: Piese și cărți
+  serves:
+  - IX.CS.2.3
+  - IX.CS.2.2
+  covers:
+  - D5.1
+  prerequisites:
+  - ins.acordeon-268-ix-d4-1

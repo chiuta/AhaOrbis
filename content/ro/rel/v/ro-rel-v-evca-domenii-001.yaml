@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-v-evca-domenii-001
+title: Domeniile programei de Religie, clasa a V-a
+lang: ro
+programme: ro-rel-evca-gimnaziu-v
+grade: V
+concepts:
+- rel.v-d1-1
+serves:
+- V.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Deschizi programa de Religie pentru clasa a V-a (cultul evanghelic C.A.). Ce titlu poartă primul domeniu de conținut?
+  options:
+  - id: a
+    text: Dumnezeu se face cunoscut omului
+  - id: b
+    text: Viața creștinului împreună cu semenii
+    feedback: Titlul acesta deschide al treilea domeniu, nu primul.
+    misconception: ordine
+  - id: c
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Titlul acesta deschide al doilea domeniu, nu primul.
+    misconception: ordine
+  answer:
+    correct:
+    - a
+  on_correct: Dumnezeu se face cunoscut omului este titlul domeniului aflat pe locul 1 în programa clasa a V-a.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Fiecare temă din clasa a V-a (cultul evanghelic C.A.) se află într-un domeniu. Potrivește temele cu domeniile lor.
+  items:
+  - id: i1
+    text: Respectul, în lumina credinței
+  - id: i3
+    text: Prietenia lui Dumnezeu cu Avraam
+  - id: i2
+    text: Atașamentul față de propriul popor
+  - id: i4
+    text: Moise, omul care a vorbit cu Dumnezeu
+  categories:
+  - id: c1
+    text: Viața creștinului împreună cu semenii
+  - id: c2
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Viața creștinului împreună cu semenii” cuprinde temele „Respectul, în lumina credinței” și „Atașamentul față de propriul popor”; „Dumnezeu se face cunoscut omului” cuprinde temele „Prietenia lui Dumnezeu cu Avraam” și „Moise, omul care a vorbit cu Dumnezeu”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'În clasa a V-a, la Religie (cultul evanghelic C.A.), conținutul are patru domenii: primul **Dumnezeu se face cunoscut omului** (de exemplu „Prietenia lui Dumnezeu cu Avraam”); al doilea **Iubirea lui Dumnezeu și răspunsul omului** (de exemplu „Răspunsul omului la chemarea lui Dumnezeu”); al treilea **Viața creștinului împreună cu semenii** (de exemplu „Respectul, în lumina credinței”); al patrulea **Viața comunității și sărbătorile religioase** (de exemplu „Sărbătoarea, timp sfânt și bucurie a vieții”). Un domeniu cuprinde mai multe teme, iar o temă aparține unui singur domeniu.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: 'Tema „Prietenia lui Dumnezeu cu Avraam” din programa de Religie (cultul evanghelic C.A.) pentru clasa a V-a aparține domeniului...'
+  options:
+  - id: a
+    text: Dumnezeu se face cunoscut omului
+  - id: b
+    text: Viața creștinului împreună cu semenii
+    feedback: 'Nu: „Viața creștinului împreună cu semenii” este al treilea domeniu și cuprinde alte teme, de exemplu „Respectul, în lumina credinței”; tema „Prietenia lui Dumnezeu cu Avraam” se află în primul domeniu.'
+    misconception: domeniu
+  - id: c
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: 'Nu: „Iubirea lui Dumnezeu și răspunsul omului” este al doilea domeniu și cuprinde alte teme, de exemplu „Răspunsul omului la chemarea lui Dumnezeu”; tema „Prietenia lui Dumnezeu cu Avraam” se află în primul domeniu.'
+    misconception: domeniu
+  answer:
+    correct:
+    - a
+  on_correct: 'Tema „Prietenia lui Dumnezeu cu Avraam” este în domeniul „Dumnezeu se face cunoscut omului”, primul domeniu al programei pentru clasa a V-a.'
+  review_card: true

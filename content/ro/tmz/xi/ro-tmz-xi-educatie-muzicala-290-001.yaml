@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-educatie-muzicala-290-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-xi-educatie-muzicala-290-001
+title: 'Structura programei: Educație muzicală, clasa a XI-a'
+concepts:
+- tmz.educatie-muzicala-290-xi-d2-1
+- tmz.educatie-muzicala-290-xi-d3-1
+- tmz.educatie-muzicala-290-xi-d3-2
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: 'La Educație muzicală, în clasa a XI-a: care cod de competență specifică este în afara lui CG.1, «Exprimarea ideilor și emoțiilor prin interpretarea muzicală»?'
+  options:
+  - id: a
+    text: XI.CS.3.1
+  - id: b
+    text: XI.CS.1.1
+    feedback: 'XI.CS.1.1 este o competență specifică a lui CG.1: «Utilizarea elementelor de limbaj muzical în interpretări proprii, ca formă de exprimare artistică și comunicare emoțională».'
+    misconception: cg-confundata
+  - id: c
+    text: XI.CS.1.2
+    feedback: 'XI.CS.1.2 este o competență specifică a lui CG.1: «Analizarea elementelor de agogică și dinamică pentru înțelegerea și argumentarea expresivității interpretării muzicale».'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'XI.CS.3.1 se leagă de CG.3, nu de CG.1: «Analizarea expresivității muzicii în raport cu mișcarea scenică și intenția dramaturgică, prin audiție activă și reflecție critică».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Adună competențele specifice din toate grupele competențelor generale ale clasei a XI-a la Educație muzicală. Care este totalul?
+  options:
+  - id: a
+    text: '5'
+    feedback: Aduni 2 + 2 + 2 și obții 6, nu 5.
+  - id: b
+    text: '6'
+  - id: c
+    text: '7'
+    feedback: Aduni 2 + 2 + 2 și obții 6, nu 7.
+  answer:
+    correct:
+    - b
+  on_correct: Programa clasei a XI-a are 6 competențe specifice (2 + 2 + 2), repartizate pe 3 competențe generale cu competențe specifice.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'Programa de **Educație muzicală** pentru clasa a XI-a leagă fiecare competență specifică de o singură competență generală. În total sunt 3 competențe generale și 6 competențe specifice. Cheia este codul: în XI.CS.2.1, „2” arată CG.2, iar „1” este numărul de ordine în interiorul ei. Disciplina are 1 ore pe săptămână în clasa a XI-a.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.2
+  difficulty: 3
+  prompt: 'Tema pregătită la Educație muzicală în clasa a XI-a urmărește CG.3: «Aprecierea critică a muzicii prin audiție activă și exprimare creativă». Ce competență specifică din programă sprijină această tema?'
+  options:
+  - id: a
+    text: Interpretarea semnificațiilor culturale și simbolice ale muzicii în creații scenice moderne și contemporane, prin corelarea cu teme identitare, sociale și spirituale
+    feedback: Această competență specifică este XI.CS.2.2, din CG.2, nu din CG.3.
+    misconception: cg-confundata
+  - id: b
+    text: Realizarea unor interpretări critice și produse artistice interdisciplinare care evidențiază rolul muzicii în comunicarea emoțională și simbolică a spectacolului contemporan
+  - id: c
+    text: Analizarea modului în care muzica susține expresia scenică și construcția emoțională în dans și teatru, în contexte istorice și culturale diferite
+    feedback: Această competență specifică este XI.CS.2.1, din CG.2, nu din CG.3.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'XI.CS.3.2 se află sub CG.3: «Realizarea unor interpretări critice și produse artistice interdisciplinare care evidențiază rolul muzicii în comunicarea emoțională și simbolică a spectacolului contemporan».'
+  review_card: true
+serves:
+- XI.CS.2.1
+- XI.CS.3.1
+- XI.CS.3.2

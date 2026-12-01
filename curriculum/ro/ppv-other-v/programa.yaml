@@ -1,0 +1,158 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (optional discipline Pregătiți pentru viață, clasa a V-a, OMEN 5863/2017 annex 3, third-party copy). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ppv-other-v
+  country: RO
+  lang: ro
+  discipline: ppv
+  variant: other
+  title: Pregătiți pentru viață. Educație pentru viață și comunitate (opțional), clasa a V-a
+  grades:
+  - V
+  hours_per_week:
+    V: 1
+  source:
+    publisher: Ministerul Educației Naționale (copie publicată pe lifelearning.ro, site al promotorilor opționalului)
+    document: Programa școlară pentru disciplina opțională Pregătiți pentru viață. Educație pentru viață și comunitate, clasele a V-a – a VIII-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5863/28.12.2017
+    url: https://lifelearning.ro/wp-content/uploads/2020/02/PREGATITI_Programa_0-VIII_cu_aprecieri_FINALE.pdf
+    order: Ordinul ministrului educației naționale nr. 5863/28.12.2017, anexa nr. 3
+    edition_label: omen-5863-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy published on a third-party site (lifelearning.ro; the PDF also carries three endorsement paragraphs by university professors before the programme). The title page of the annex says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5863/28.12.2017', hence status official; the copy was NOT compared with the Monitorul Oficial or the ministry file, and not checked against portal document 197292. Read for class V only: the three general competences, the specific competences of this class (own wording, spelling normalised to comma-below diacritics; the exact count is as printed) and the bullets of the content table (main sentences; sub-points after 'Forme de manifestare' and parentheses abridged; titles cut at about 170 characters; the domain labels are vertically centred in the table, so bullets were assigned to domains by position). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the endorsement texts. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; the programme deals with family life and sexuality education, so review by a teacher or counsellor is needed."
+competente_generale:
+- id: CG.1
+  text: Manifestarea unor atitudini pozitive față de sine și față de mediul fizic și social
+- id: CG.2
+  text: Aplicarea adecvată a unor norme de relaționare dezirabile în contexte de viață variate
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva specificului vârstei pubertății și a adolescenței
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Identificarea unor schimbări corporale și emoționale care încep la debutul pubertății
+- id: V.CS.1.2
+  cg: CG.1
+  text: Analizarea rolului relațiilor pozitive cu ceilalți, în diferite contexte (familie, grup de prieteni, comunitate locală)
+- id: V.CS.2.1
+  cg: CG.2
+  text: Identificarea unor valori, atitudini și norme care fundamentează relațiile de prietenie
+- id: V.CS.2.2
+  cg: CG.2
+  text: Analizarea unor modalități de depășire a situațiilor critice ce se manifestă în relațiile de prietenie
+- id: V.CS.3.1
+  cg: CG.3
+  text: Descrierea importanței și a consecințelor ce decurg din apartenența la diferite grupuri
+- id: V.CS.3.2
+  cg: CG.3
+  text: Formularea de aprecieri privind rutine și obiceiuri sănătoase/nesănătoase de igienă și alimentație, din viața personală
+domenii:
+- id: D1
+  area: consiliere
+  title: 'Eu și ceilalți: familia, prietenii, comunitatea'
+  items:
+  - 'Prietenia. Trăsăturile de caracter ale unui bun prieten. Aprecierea corectă a prietenilor: calități și defecte'
+  - Valori care fundamentează o prietenie sănătoasă. Acceptarea diferenței; dreptate și respect; respectarea promisiunilor făcute
+  - Influența grupului de prieteni. Presiunea grupului și reacții la aceasta
+  - Atitudini de risc în relațiile de prietenie
+  - Implicarea în activități de voluntariat; importanță, aspecte practice
+  - Universalitatea prieteniei. Niveluri ale manifestării prieteniei pentru pace
+- id: D2
+  area: consiliere
+  title: Schimbările din viața personală. Gestionarea unor aspecte specifice pubertății și adolescenței
+  items:
+  - Imaginea de sine. Schimbări corporale și psihologice ce anunță debutul pubertății. Ritmuri personale ale dezvoltării
+  - Dezvoltarea psiho-sexuală a fetelor și a băieților; manifestări specifice în termeni de prietenie și în viața cotidiană
+  - Relația dintre sport, mișcare fizică, nutriție și sănătate – aspecte specifice la debutul pubertății.
+  - Gestionarea eficientă a timpului personal; moduri adecvate de petrecere a timpului liber
+concepte:
+- id: ppv.z17v-d1-1
+  domain: D1
+  title: 'Prietenia. Trăsăturile de caracter ale unui bun prieten. Aprecierea corectă a prietenilor: calități și defecte'
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.1
+- id: ppv.z17v-d1-2
+  domain: D1
+  title: Valori care fundamentează o prietenie sănătoasă. Acceptarea diferenței; dreptate și respect; respectarea promisiunilor făcute
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ppv.z17v-d1-1
+- id: ppv.z17v-d1-3
+  domain: D1
+  title: Influența grupului de prieteni. Presiunea grupului și reacții la aceasta
+  serves:
+  - V.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ppv.z17v-d1-2
+- id: ppv.z17v-d1-4
+  domain: D1
+  title: Atitudini de risc în relațiile de prietenie
+  serves:
+  - V.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ppv.z17v-d1-3
+- id: ppv.z17v-d1-5
+  domain: D1
+  title: Implicarea în activități de voluntariat; importanță, aspecte practice
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - ppv.z17v-d1-4
+- id: ppv.z17v-d1-6
+  domain: D1
+  title: Universalitatea prieteniei. Niveluri ale manifestării prieteniei pentru pace
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - ppv.z17v-d1-5
+- id: ppv.z17v-d2-1
+  domain: D2
+  title: Imaginea de sine. Schimbări corporale și psihologice ce anunță debutul pubertății. Ritmuri personale ale dezvoltării
+  serves:
+  - V.CS.1.1
+  covers:
+  - D2.1
+- id: ppv.z17v-d2-2
+  domain: D2
+  title: Dezvoltarea psiho-sexuală a fetelor și a băieților; manifestări specifice în termeni de prietenie și în viața cotidiană
+  serves:
+  - V.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ppv.z17v-d2-1
+- id: ppv.z17v-d2-3
+  domain: D2
+  title: Relația dintre sport, mișcare fizică, nutriție și sănătate – aspecte specifice la debutul pubertății. Abordări sănătoase și nesănătoase în privința dietei, a îngrijirii p
+  serves:
+  - V.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ppv.z17v-d2-2
+- id: ppv.z17v-d2-4
+  domain: D2
+  title: Gestionarea eficientă a timpului personal; moduri adecvate de petrecere a timpului liber
+  serves:
+  - V.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ppv.z17v-d2-3

@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-stiinte-014-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-etape-investigatie-001
+title: Etapele unei investigații științifice simple
+concepts:
+- ped.v1a014xi-d2-4
+misconceptions:
+- id: confuzie-etape
+  description: 'Elevul nu respectă logica investigației: ghicește în loc să observe sau schimbă mai multe condiții deodată.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cum poți afla dacă o plantă crește mai bine la lumină sau la întuneric?
+  options:
+  - id: a
+    text: Cu un experiment, comparând două plante
+  - id: b
+    text: Prin ghicit
+    feedback: Ghicitul nu produce dovezi.
+    misconception: confuzie-etape
+  - id: c
+    text: Doar citind o carte, fără observații
+    feedback: Cartea poate ajuta, dar nu înlocuiește observația directă.
+    misconception: confuzie-etape
+  answer:
+    correct:
+    - a
+  on_correct: Experimentul comparativ oferă dovezi.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Ordonează etapele unei investigații.
+  items:
+  - id: e1
+    text: formularea întrebării
+  - id: e2
+    text: formularea unei ipoteze
+  - id: e3
+    text: experimentul și observarea
+  - id: e4
+    text: formularea concluziei
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Investigația pornește de la întrebare și se încheie cu concluzia bazată pe date.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  prompt: 'O investigație simplă are etape: **întrebare**, **ipoteză**, **experiment**, **observare** și **concluzie**. Elevii învață să separe ce văd de ce presupun.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Elevii pun două plante, una la lumină și una în dulap, dar le dau cantități diferite de apă. Ce greșeală au făcut?
+  options:
+  - id: a
+    text: Nu au folosit deloc plante
+    feedback: Au folosit plante.
+    misconception: confuzie-etape
+  - id: b
+    text: Au schimbat două condiții deodată
+  - id: c
+    text: Au observat prea mult în timpul zilei
+    feedback: Observarea nu este greșeala.
+    misconception: confuzie-etape
+  answer:
+    correct:
+    - b
+  on_correct: Într-un experiment corect se schimbă o singură condiție.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

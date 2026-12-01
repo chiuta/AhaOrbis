@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ref-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z2refi-d2-1
+id: ro-rel-i-ref-dumnezeu-cu-mine-001
+title: Dumnezeu este cu mine
+misconceptions:
+- id: dificultate-fara-dumnezeu
+  description: Elevul crede că Dumnezeu este aproape doar în momentele bune.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În domeniul „Mereu cu Dumnezeu”, programa clasei I spune că Dumnezeu este cu mine...
+  options:
+  - id: a
+    text: doar când sunt fericit și totul îmi merge bine
+    feedback: Programa include și situațiile de dificultate.
+    misconception: dificultate-fara-dumnezeu
+  - id: b
+    text: doar când sunt la biserică, în timpul slujbei
+    feedback: Programa numește și munca, și sărbătorile, și situațiile de dificultate.
+    misconception: dificultate-fara-dumnezeu
+  - id: c
+    text: și când lucrez, și la sărbători, și în situații de dificultate
+  answer:
+    correct:
+    - c
+  on_correct: Programa numește toate cele trei contexte.
+  serves:
+  - I.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază fiecare situație în contextul ei din programă.
+  items:
+  - id: i1
+    text: bucuria roadelor muncii
+  - id: i2
+    text: botezul
+  - id: i3
+    text: mă tem
+  - id: i4
+    text: am rămas singur
+  categories:
+  - id: c1
+    text: Cu ocazia sărbătorilor sau a muncii
+  - id: c2
+    text: În situații de dificultate
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Programa pune munca și sărbătorile într-un context, temerile și singurătatea în altul.
+  serves:
+  - I.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Programa clasei I are tema **Dumnezeu este cu mine**: când lucrez (bucuria muncii, ajut acasă și la școală, învăț), cu ocazia sărbătorilor (botezul, cununia, ziua de naștere, sfințirea duminicii, mersul la biserică) și în situații de dificultate (mă tem, sunt nefericit, sunt bolnav, am pierdut pe cineva sau ceva).'
+  serves:
+  - I.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Mersul la biserică este în programă un exemplu de...
+  options:
+  - id: a
+    text: ocazie de sărbătoare
+  - id: b
+    text: situație de muncă
+    feedback: Programa îl trece printre ocaziile de sărbătoare, nu printre cele de muncă.
+  - id: c
+    text: situație de dificultate
+    feedback: Programa îl trece printre ocaziile de sărbătoare.
+  answer:
+    correct:
+    - a
+  on_correct: Este menționat printre ocaziile de sărbătoare.
+  serves:
+  - I.CS.3.1
+serves:
+- I.CS.3.1

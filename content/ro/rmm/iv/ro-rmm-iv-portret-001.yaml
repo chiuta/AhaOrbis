@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-minoritati-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-iv-portret-001
+title: Portretul unui personaj
+concepts:
+- rmm.iv-d1-5
+misconceptions:
+- id: portret-actiune
+  description: Elevul descrie ce face personajul, nu cum arată sau cum este.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.2.1
+  difficulty: 1
+  prompt: 'Descrii un personaj din desene animate: „Are păr roșu și ochi mari.” Ce faci?'
+  options:
+  - id: a
+    text: Descriu cum arată personajul
+  - id: b
+    text: Povestesc ce va face mâine
+    feedback: Aceasta este povestire, nu descriere.
+    misconception: portret-actiune
+  - id: c
+    text: Povestesc ce a făcut ieri
+    feedback: Aceasta este povestire, nu descriere.
+    misconception: portret-actiune
+  answer:
+    correct:
+    - a
+  on_correct: Descrierea spune cum arată sau cum este cineva.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IV.CS.2.1
+  difficulty: 2
+  prompt: Trăsături fizice sau acțiuni?
+  items:
+  - id: i1
+    text: are ochi albaștri
+  - id: i2
+    text: aleargă prin parc
+  - id: i3
+    text: este înalt
+  - id: i4
+    text: sare peste gard
+  categories:
+  - id: c1
+    text: Cum arată
+  - id: c2
+    text: Ce face
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: 'Portretul folosește trăsături: cum arată și cum este.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.2.1
+  prompt: 'Pentru un **portret** spunem: cum arată personajul (păr, ochi, înălțime) și câteva trăsături de caracter (curajos, bun). Folosim întrebări de sprijin: *Cum arată? Cum este?*'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IV.CS.2.1
+  difficulty: 1
+  prompt: Care propoziție face parte dintr-un portret?
+  options:
+  - id: a
+    text: Ana are părul lung și este veselă.
+  - id: b
+    text: Ana aleargă prin parc după mingea ei.
+    feedback: Aceasta spune ce face Ana, nu cum arată sau cum este.
+  - id: c
+    text: Ana a mers ieri la școală cu colegii ei.
+    feedback: Aceasta spune ce a făcut Ana.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: spune cum arată și cum este Ana.'
+  review_card: true
+serves:
+- IV.CS.2.1

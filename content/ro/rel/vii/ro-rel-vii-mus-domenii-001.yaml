@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-vii-mus-domenii-001
+title: Domeniile programei de Religie, clasa a VII-a
+lang: ro
+programme: ro-rel-mus-gimnaziu-vii
+grade: VII
+concepts:
+- rel.vii-d1-1
+serves:
+- VII.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Domeniile programei de Religie (cultul musulman, clasa a VII-a) apar într-o ordine fixă. Care domeniu ocupă locul 1?
+  options:
+  - id: a
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+    feedback: Pe acest titlu îl găsești pe locul 3, nu pe locul 1.
+    misconception: ordine
+  - id: b
+    text: Allah se face cunoscut omului
+  - id: c
+    text: Iubirea lui Allah și răspunsul omului
+    feedback: Pe acest titlu îl găsești pe locul 2, nu pe locul 1.
+    misconception: ordine
+  answer:
+    correct:
+    - b
+  on_correct: Pe locul 1 se află domeniul „Allah se face cunoscut omului”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Alege pentru fiecare temă domeniul programei pentru clasa a VII-a în care apare ea.
+  items:
+  - id: i1
+    text: Minciuna și înșelătoria
+  - id: i3
+    text: Primul mescid „Mescid-i Nevebi”/ Mescidul Profetului
+  - id: i2
+    text: Bârfa și calomnia
+  - id: i4
+    text: Lăcaș de cult și de educație
+  categories:
+  - id: c1
+    text: Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate
+  - id: c2
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: 'Corect: „Minciuna și înșelătoria”, „Bârfa și calomnia” aparțin domeniului „Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate”, iar „Primul mescid „Mescid-i Nevebi”/ Mescidul Profetului”, „Lăcaș de cult și de educație” domeniului „Viața Preasfântului Mohammed, pildă pentru toți oamenii”.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'La clasa a VII-a (cultul musulman), domeniile programei de Religie sunt: primul **Allah se face cunoscut omului** (de exemplu „Credința în Allah”); al doilea **Iubirea lui Allah și răspunsul omului** (de exemplu „Abluțiunea”); al treilea **Viața Preasfântului Mohammed, pildă pentru toți oamenii** (de exemplu „Primul mescid „Mescid-i Nevebi”/ Mescidul Profetului”); al patrulea **Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate** (de exemplu „Minciuna și înșelătoria”). Ordinea domeniilor din programă nu se schimbă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: În programa pentru clasa a VII-a (cultul musulman), tema „Abluțiunea” este tratată în domeniul...
+  options:
+  - id: a
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+    feedback: 'Nu: „Viața Preasfântului Mohammed, pildă pentru toți oamenii” este al treilea domeniu și cuprinde alte teme, de exemplu „Primul mescid „Mescid-i Nevebi”/ Mescidul Profetului”; tema „Abluțiunea” se află în al doilea domeniu.'
+    misconception: domeniu
+  - id: b
+    text: Iubirea lui Allah și răspunsul omului
+  - id: c
+    text: Allah se face cunoscut omului
+    feedback: 'Nu: „Allah se face cunoscut omului” este primul domeniu și cuprinde alte teme, de exemplu „Credința în Allah”; tema „Abluțiunea” se află în al doilea domeniu.'
+    misconception: domeniu
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Abluțiunea” este în domeniul „Iubirea lui Allah și răspunsul omului”, al doilea domeniu al programei pentru clasa a VII-a.
+  review_card: true

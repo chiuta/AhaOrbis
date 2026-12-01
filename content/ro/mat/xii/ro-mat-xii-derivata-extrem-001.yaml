@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-tehnic-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xii-derivata-extrem-001
+title: Derivata și monotonia
+concepts:
+- mat.teh-xii-d1-1
+misconceptions:
+- id: semn-derivata
+  description: Elevul confundă semnul derivatei cu monotonia funcției sau crede că f este crescătoare când f' este mare, nu când f' este pozitivă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: "Dacă $f'(x)>0$ pe un interval, atunci pe acel interval funcția $f$ este:"
+  options:
+  - id: a
+    text: descrescătoare
+    feedback: Semnul pozitiv al derivatei arată creștere.
+    misconception: semn-derivata
+  - id: b
+    text: constantă
+    feedback: O funcție constantă are derivata egală cu zero.
+    misconception: semn-derivata
+  - id: c
+    text: crescătoare
+  answer:
+    correct:
+    - c
+  on_correct: Derivata pozitivă înseamnă funcție crescătoare.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Fie $f(x)=x^3-3x$. Calculează $f'(2)$.
+  answer:
+    value: 9
+  verify:
+    sympy: 3*2**2-3
+  hints:
+  - $f'(x)=3x^2-3$.
+  on_correct: $f'(2)=3\cdot 4-3=9$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: "Pentru $f(x)=x^n$, derivata este $f'(x)=n x^{n-1}$. Semnul derivatei pe un interval arată monotonia funcției: pozitiv înseamnă crescătoare, negativ înseamnă descrescătoare."
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Fie $f(x)=x^2+5x$. Calculează $f'(3)$.
+  answer:
+    value: 11
+  verify:
+    sympy: 2*3+5
+  hints:
+  - $f'(x)=2x+5$.
+  on_correct: $f'(3)=2\cdot 3+5=11$.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.3.1

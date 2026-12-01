@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-san-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-san-iii-dulciuri-001
+title: 'Dulciurile: cât și când?'
+misconceptions:
+- id: exces-dulciuri
+  description: Elevul nu leagă excesul de dulciuri de consecințele lui asupra sănătății.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.1.2
+  difficulty: 1
+  prompt: Care obicei ajută alimentația sănătoasă?
+  options:
+  - id: a
+    text: Dulciurile înlocuiesc masa de prânz
+    feedback: Dulciurile nu pot înlocui mesele, pentru că nu oferă tot ce are nevoie corpul.
+    misconception: exces-dulciuri
+  - id: b
+    text: Dulciurile se mănâncă rar, în cantități mici
+  - id: c
+    text: Cu cât mai multe dulciuri, cu atât mai bine
+    feedback: Excesul de dulciuri strică dinții și poate dăuna sănătății.
+    misconception: exces-dulciuri
+  answer:
+    correct:
+    - b
+  on_correct: Dulciurile se limitează.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - III.CS.1.2
+  difficulty: 1
+  prompt: Care este o consecință a excesului de dulciuri?
+  options:
+  - id: a
+    text: apariția cariilor
+  - id: b
+    text: oasele cresc mai repede
+    feedback: Dulciurile nu fac oasele să crească.
+    misconception: exces-dulciuri
+  - id: c
+    text: vederea se îmbunătățește
+    feedback: Nu există o astfel de legătură.
+    misconception: exces-dulciuri
+  answer:
+    correct:
+    - a
+  on_correct: Zahărul în exces afectează dinții.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.1.2
+  prompt: 'O alimentație sănătoasă este **variată**: legume, fructe, lactate, proteine și cereale. **Excesul de dulciuri** poate duce la carii și la creștere în greutate. Mișcarea și odihna completează alimentația.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - III.CS.1.2
+  difficulty: 2
+  prompt: Ce alegi pentru gustarea de după-amiază, pentru o zi sănătoasă?
+  options:
+  - id: a
+    text: trei batoane de ciocolată
+    feedback: Prea multe dulciuri la o gustare nu sunt o alegere sănătoasă.
+    misconception: exces-dulciuri
+  - id: b
+    text: doar suc din cutie
+    feedback: Sucul cu zahăr nu înlocuiește fructele.
+    misconception: exces-dulciuri
+  - id: c
+    text: un iaurt cu fructe
+  answer:
+    correct:
+    - c
+  on_correct: Iaurtul cu fructe este o gustare echilibrată.
+  review_card: true
+concepts:
+- san.iii-d6-3
+serves:
+- III.CS.1.2

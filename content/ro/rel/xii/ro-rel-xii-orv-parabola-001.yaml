@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-orv-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-orv-parabola-001
+title: Omul, chip al lui Dumnezeu și purtător de grijă
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: om-stapan-absolut
+  description: Elevul crede că omul, ca vârf al creației, poate dispune de natură fără răspundere.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce spune Geneza 1:27 despre crearea omului?
+  options:
+  - id: a
+    text: că a fost creat după chipul lui Dumnezeu
+  - id: b
+    text: că a apărut înaintea tuturor celorlalte vietăți, în prima zi
+    feedback: Omul este creat în ziua a șasea, după celelalte făpturi.
+  - id: c
+    text: că a fost creat fără nicio legătură cu Dumnezeu, ca simplu animal
+    feedback: Textul spune contrariul, că are chipul lui Dumnezeu.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: omul poartă chipul lui Dumnezeu.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce rol îi dă Dumnezeu omului în Geneza 2:15, în grădina Edenului?
+  options:
+  - id: a
+    text: să stăpânească grădina fără nicio limită
+    feedback: Textul vorbește despre lucrare și păzire, nu despre stăpânire fără limită.
+    misconception: om-stapan-absolut
+  - id: b
+    text: să o lucreze și să o păzească
+  - id: c
+    text: să o părăsească
+    feedback: Omul este așezat în grădină, nu trimis să o părăsească.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: omul primește grădina spre lucrare și păzire.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'În tradiția ortodoxă, inclusiv în ortodoxia de rit vechi, omul este numit **vârful creației** pentru că poartă **chipul** lui Dumnezeu și este chemat spre **asemănare** cu El. Mulți Părinți fac deosebirea: chipul este dat de la creare, iar asemănarea este țelul urcușului duhovnicesc. De aceea, a fi vârf al creației înseamnă **răspundere** față de lume, nu stăpânire fără limite.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Cum înțelege tradiția ortodoxă deosebirea dintre „chip” și „asemănare”?
+  options:
+  - id: a
+    text: Chipul și asemănarea sunt același lucru, fără nicio deosebire de sens
+    feedback: 'Părinții fac deseori o nuanță: chipul e dat, asemănarea e țintă.'
+  - id: b
+    text: Chipul este dat; asemănarea este țelul urcușului duhovnicesc
+  - id: c
+    text: Asemănarea este dată de la naștere, iar chipul se câștigă prin avere și rang
+    feedback: Nu avuția, ci viața duhovnicească este măsura în tradiția ortodoxă.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: chipul este dar, asemănarea este drum.'
+  review_card: true
+serves:
+- XII.CS.1.1

@@ -1,0 +1,137 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-canto-clasic-271-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Canto clasic (disciplină principală de studiu și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Canto clasic (disciplină principală de studiu și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 271 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 271
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 271) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h and Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item. Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale
+- id: CG.2
+  text: Valorificarea capacităților tehnice și de interpretare vocală
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Controlul posturii și al respirației
+- id: X.CS.1.2
+  cg: CG.1
+  text: Fonația și articulația corectă
+- id: X.CS.1.3
+  cg: CG.1
+  text: Formarea deprinderilor de utilizare a elementelor de limbaj
+- id: X.CS.2.1
+  cg: CG.2
+  text: Corelarea elementelor de limbaj muzical cu tehnica vocală
+- id: X.CS.2.2
+  cg: CG.2
+  text: Interpretarea unui studiu de dificultate ușoară și a unui lied
+- id: X.CS.2.3
+  cg: CG.2
+  text: Deprinderea elementelor cu rol determinant în dezvoltarea sensibilității și expresivității muzicale
+domenii:
+- id: D1
+  area: Arte
+  title: Tehnica vocală
+  items:
+  - extinderea registrului vocal
+  - respirație diafragmatică și controlul fluxului de aer
+  - postură corectă și controlarea musculaturii implicate în emiterea vocii
+  - fonare și articulare clară pe intervale mici
+  - controlul respirației și al dinamicii sunetului
+  - adaptarea tehnicii la cerințele stilului muzical
+- id: D2
+  area: Arte
+  title: Interpretare vocală
+  items:
+  - Citirea partiturii la prima vedere și exerciții de solfegiu
+  - Analiza frazelor muzicale și a textului pentru expresivitate
+  - Recitaluri, producții
+concepte:
+- id: ins.canto-clasic-271-x-d1-1
+  domain: D1
+  title: extinderea registrului vocal
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  - X.CS.2.3
+  covers:
+  - D1.1
+- id: ins.canto-clasic-271-x-d1-2
+  domain: D1
+  title: respirație diafragmatică și controlul fluxului de aer
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+- id: ins.canto-clasic-271-x-d1-3
+  domain: D1
+  title: postură corectă și controlarea musculaturii implicate în emiterea vocii
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+- id: ins.canto-clasic-271-x-d1-4
+  domain: D1
+  title: fonare și articulare clară pe intervale mici
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.4
+- id: ins.canto-clasic-271-x-d1-5
+  domain: D1
+  title: controlul respirației și al dinamicii sunetului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+- id: ins.canto-clasic-271-x-d1-6
+  domain: D1
+  title: adaptarea tehnicii la cerințele stilului muzical
+  serves:
+  - X.CS.2.1
+  covers:
+  - D1.6
+- id: ins.canto-clasic-271-x-d2-1
+  domain: D2
+  title: Citirea partiturii la prima vedere și exerciții de solfegiu
+  serves:
+  - X.CS.1.2
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D2.1
+- id: ins.canto-clasic-271-x-d2-2
+  domain: D2
+  title: Analiza frazelor muzicale și a textului pentru expresivitate
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.2
+- id: ins.canto-clasic-271-x-d2-3
+  domain: D2
+  title: Recitaluri, producții
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3

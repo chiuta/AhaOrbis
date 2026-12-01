@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-rom-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-familii-limbi-001
+title: Din ce familie face parte limba rromani?
+concepts:
+- lmt.rom-d3-2
+- lmt.rom-d4-2
+misconceptions:
+- id: rromani-dialect-roman
+  description: Elevul crede că limba rromani este un dialect al limbii române.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.4.2
+  difficulty: 1
+  prompt: 'Limba rromani face parte din ramura:'
+  options:
+  - id: a
+    text: romanică, ca româna și franceza
+    feedback: Ramura romanică include româna, nu rromani.
+    misconception: rromani-dialect-roman
+  - id: b
+    text: slavă, ca bulgara și ucraineana
+    feedback: Ramura slavă include bulgara și ucraineana, nu rromani.
+  - id: c
+    text: indo-ariană (indică) a familiei indo-europene
+  answer:
+    correct:
+    - c
+  on_correct: Rromani provine din limbi indo-ariene din India.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.4.2
+  difficulty: 2
+  prompt: Potrivește limba cu ramura din care face parte.
+  left:
+  - id: l1
+    text: Rromani
+  - id: l2
+    text: Română
+  - id: l3
+    text: Bulgară
+  - id: l4
+    text: Germană
+  right:
+  - id: r1
+    text: indo-ariană
+  - id: r2
+    text: romanică
+  - id: r3
+    text: slavă
+  - id: r4
+    text: germanică
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Limbile se grupează în familii după originea comună.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.4.2
+  prompt: 'Limba rromani își are originea în limbile indo-ariene din India. În timpul migrației și al secolelor de conviețuire, vorbitorii ei au preluat cuvinte din limbile popoarelor cu care au intrat în contact. De aceea lexicul ei are straturi: indian, prebalcanic, balcanic și neologic.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.2
+  difficulty: 2
+  prompt: De ce are limba rromani și cuvinte de origine balcanică?
+  options:
+  - id: a
+    text: Pentru că vorbitorii ei au trăit secole în contact cu popoare din Balcani
+  - id: b
+    text: Pentru că este un dialect regional al limbii române
+    feedback: Rromani este o limbă de sine stătătoare, de origine indo-ariană.
+    misconception: rromani-dialect-roman
+  - id: c
+    text: Pentru că a apărut inițial chiar în Balcani, în Evul Mediu
+    feedback: Originea ei este în India.
+  answer:
+    correct:
+    - a
+  on_correct: Contactul îndelungat explică împrumuturile.
+  review_card: true
+serves:
+- IX.CS.4.2

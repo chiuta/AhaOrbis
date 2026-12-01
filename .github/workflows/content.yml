@@ -1,0 +1,66 @@
+# SPDX-License-Identifier: MPL-2.0
+# Validates curriculum, disciplines, lessons, packs, licences and sign-offs.
+# Runs on untrusted pull requests: read-only token, no secrets, no third-party actions,
+# hash-locked dependencies, and untrusted values only ever reach the shell through env vars.
+name: content
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: content-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    # The label must exist on the provider (spec 06 §6.1: a missing label queues the job forever).
+    # The first step fails fast if the runner is not Ubuntu 26.04.
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    steps:
+      # actions/checkout v6.1.0, pinned to its commit (spec 07 §7.4); Dependabot keeps it current.
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Runner is Ubuntu 26.04; Node.js, where present, is at least 24 (spec 06 §6.1)
+        run: |
+          . /etc/os-release
+          test "$ID" = ubuntu && test "$VERSION_ID" = "26.04" || { echo "runner is $PRETTY_NAME, not Ubuntu 26.04" >&2; exit 1; }
+          if command -v node >/dev/null 2>&1; then
+            node -e 'if (Number(process.versions.node.split(".")[0]) < 24) { console.error("Node " + process.version + " is older than 24"); process.exit(1) }'
+          fi
+      - name: Python and hash-locked tools
+        run: |
+          python3 -c 'import sys; assert sys.version_info >= (3, 13), sys.version'
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet --require-hashes -r tools/requirements.txt
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+      - name: Validate curriculum, disciplines, lessons
+        run: python3 -I tools/validate/validate.py --coverage
+      - name: Validator self-test (every invalid fixture fails for its declared reason)
+        run: python3 -I tools/validate/validate.py --selftest
+      - name: Pack signing self-test
+        run: python3 -I tools/pack/pack.py --selftest
+      - name: DCO self-test
+        run: python3 -I tools/ci/check_dco.py --selftest
+      - name: Generated files are up to date
+        run: |
+          python3 -I tools/gen/mk_lesson_schema.py
+          python3 -I tools/gen/mk_disciplines_doc.py
+          python3 -I tools/gen/mk_site.py
+          # `git status` (not only `git diff`) so that a generator creating a new file also fails the check
+          test -z "$(git status --porcelain -- content/schema/lesson.schema.json site spec/11-disciplines.md)" || {
+            git status --short -- content/schema/lesson.schema.json site spec/11-disciplines.md >&2
+            echo "generated files are out of date: run tools/gen/*.py and commit" >&2
+            exit 1
+          }
+      - name: REUSE (licences)
+        run: reuse lint
+      - name: DCO sign-off on pull request commits
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 -I tools/ci/check_dco.py "$BASE_SHA" "$HEAD_SHA"

@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-evca-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10evcaiv-d2-1
+id: ro-rel-iv-evca-domenii-001
+title: 'Domeniile programei, clasa a IV-a: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Programa de Religie (cultul evanghelic C.A., clasa a IV-a) are patru domenii de conținut. Care dintre ele este al treilea?
+  options:
+  - id: a
+    text: Mari sărbători creștine
+    feedback: Acesta este al patrulea domeniu al programei, nu al treilea.
+    misconception: domeniu-confuz
+  - id: b
+    text: Relația omului cu Dumnezeu
+  - id: c
+    text: Omul, copilul lui Dumnezeu
+    feedback: Acesta este primul domeniu al programei, nu al treilea.
+    misconception: domeniu-confuz
+  answer:
+    correct:
+    - b
+  on_correct: Al treilea domeniu al programei pentru clasa a IV-a este „Relația omului cu Dumnezeu”.
+  serves:
+  - IV.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte în programa de Religie (cultul evanghelic C.A., clasa a IV-a).
+  items:
+  - id: i1
+    text: Sărbătorim Crăciunul
+  - id: i3
+    text: Omul este fidel față de Dumnezeu
+  - id: i2
+    text: Îngerii, vestitorii păcii
+  - id: i4
+    text: Ce unește și ce desparte Bisericile?
+  categories:
+  - id: c1
+    text: Mari sărbători creștine
+  - id: c2
+    text: Relația omului cu Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Temele „Sărbătorim Crăciunul” și „Îngerii, vestitorii păcii” țin de „Mari sărbători creștine”, iar „Omul este fidel față de Dumnezeu” și „Ce unește și ce desparte Bisericile?” de „Relația omului cu Dumnezeu”.
+  serves:
+  - IV.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Programa de Religie (cultul evanghelic C.A.) pentru clasa a IV-a grupează temele în patru domenii, în această ordine: primul **Omul, copilul lui Dumnezeu** (de exemplu „Darurile lui Dumnezeu”); al doilea **Obligațiile omului față de sine, față de semeni și față de lumea creată** (de exemplu „Prin Iisus căpătăm speranță pentru această viață. Fericirile”); al treilea **Relația omului cu Dumnezeu** (de exemplu „Omul este fidel față de Dumnezeu”); al patrulea **Mari sărbători creștine** (de exemplu „Sărbătorim Crăciunul”). Când vezi o temă nouă, caută-o mai întâi în domeniul ei.'
+  serves:
+  - IV.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: La care domeniu se află tema „Răspândirea Evangheliei”?
+  options:
+  - id: a
+    text: Relația omului cu Dumnezeu
+    feedback: 'Nu: „Relația omului cu Dumnezeu” este al treilea domeniu și cuprinde alte teme, de exemplu „Omul este fidel față de Dumnezeu”; tema „Răspândirea Evangheliei” se află în al patrulea domeniu.'
+    misconception: domeniu-confuz
+  - id: b
+    text: Mari sărbători creștine
+  - id: c
+    text: Omul, copilul lui Dumnezeu
+    feedback: 'Nu: „Omul, copilul lui Dumnezeu” este primul domeniu și cuprinde alte teme, de exemplu „Darurile lui Dumnezeu”; tema „Răspândirea Evangheliei” se află în al patrulea domeniu.'
+    misconception: domeniu-confuz
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Răspândirea Evangheliei” este în domeniul „Mari sărbători creștine”, al patrulea domeniu al programei pentru clasa a IV-a.
+  serves:
+  - IV.CS.3.1
+serves:
+- IV.CS.3.1

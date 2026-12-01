@@ -1,0 +1,193 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-flaut-256-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Flaut (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Flaut (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 256 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 256
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 256) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Second-pass re-verification (2026-12-01): the content table was compared against the Monitorul Oficial text; domain items are now the individual first-level bullets of the table (previously several bullets of a domain were merged into one item), and the concept-to-CS links were re-assigned by topic. CG.1 restored to the wording of the general-competences list (the class header of the source repeats a stray heading from another discipline). Counts after the 2026-12-01 re-verification: 8 domains, 26 content items, 8 concepts, 6 specific competences."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Formarea și perfecționarea mijloacelor tehnice necesare unei interpretări sigure și expresive; Aplicarea corectă a principiilor tehnicii de bază a flautului
+- id: X.CS.1.2
+  cg: CG.1
+  text: Dezvoltarea sensibilității auditive și a intonației juste în context solistic și de ansamblu
+- id: X.CS.1.3
+  cg: CG.1
+  text: Dezvoltarea tehnicii și a capacității de expresie muzicală și interpretativ
+- id: X.CS.2.1
+  cg: CG.2
+  text: Analizarea textului muzical și formarea deprinderilor de studiu individual eficient; Interpretarea textului muzical, respectând indicațiile din partitură
+- id: X.CS.2.2
+  cg: CG.2
+  text: Dezvoltarea expresivității artistice, coordonând mijloacele de expresie muzicală
+- id: X.CS.2.3
+  cg: CG.2
+  text: Oferirea unei libertăți creative și a unei capacități crescute de imaginație interpretativă
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală specifică
+  items:
+  - 'intonația funcțională: emisie sonoră, păstrarea unei intonații corecte în diferite dinamici și registre'
+  - elemente de limbaj precum egalizarea semitonurilor și a tonurilor în intonație - ascendent și descendent
+  - tehnica instrumentală de virtuozitate
+  - tempo, egalitate în execuție - deopotrivă ca ritm și egalitate sonoră între silabele utilizate pentru articulație
+  - 'varietatea articulațiilor constă în gradul de incisivitate pe care un tip de articulație îl are în funcție de silabele utilizate. Ex: da-da, du-du, ta-ta, tu-tu, ka-ka, ku-ku, tü-tü etc.'
+  - realizarea legato-ului muzical ca formă superioară de expresivizare muzicală
+  - tehnici de emisie sonoră specifice instrumentului
+  - corelarea vitezei și a presiunii de aer în instrument
+  - vibrato
+  - 'sincronizarea deprinderilor motrice: mișcări musculare în procesul respirator, mișcările mușchiului limbii, agilitatea degetelor, sincronizarea mișcării articulației cu cea a degetelor'
+- id: D2
+  area: Arte
+  title: Aspecte interpretative
+  items:
+  - repertoriul universal preclasic, clasic, romantic, sec. XX și românesc
+  - tempo, metru, ritm, formule ritmice simple, complexe și polirtimi
+  - dinamica îmbogățită și diversificată
+  - dinamica în redarea textului muzical
+  - 'mijloace tehnice de expresie: nuanță, cezură, agogică, dinamică'
+  - elemente de structură ale melodiei (motiv- temă)
+  - mijloace tehnice de redare a elementelor de sintaxă-frazare
+  - articulație variată (tu, ku, tu-ku, ta, ka, ta-ka, du, gu, du-gu etc. sau doar cu aer - ha)
+  - 'combinații diverse: staccato, legato, tenuto etc.'
+  - mijloace de expresie
+- id: D3
+  area: Arte
+  title: Exerciții zilnice
+  items:
+  - Marcel Moyse- Exercices journaliers - A, B, C, D, E, F, G, H; Marcel Moyse- De la Sonorité; Marcel Moyse- 480 de Exerciții; Marcel Moyse- Ecole de l'articulation; Claude-Paul Taffanel - Philippe Gaubert - 17 Grands exercices journaliers de mécanisme; Claude-Paul Taffanel - 24 variațiuni pentru gamele de Moyse E. J. 4; Mathieu-André Reichert - Seven Daily Exercises, op. 5; Philippe Bernold - Technique d'Embouchure; Anton Bernhard Fürstenau - 24 de studii, capricii si preludii, op. 125
+- id: D4
+  area: Arte
+  title: Studii tehnico-melodice
+  items:
+  - Ernesto Köhler - Studies for flute, op. 33, no. 2; Ernesto Köhler - 25 Studii romantice, op. 66; Louis-François-Philippe Drouet - 25 Studies; Theobald Böhm - 24 Capricii pentru flaut solo, op. 26; Sigfrid Theodor Karg-Elert - 30 Capricii, op. 107; Moyse-Kreutzer - 20 Studii; Peter-Lukas Graf - 20 Basic Studies for Flutists; Adolf Terschak - Studii; J. Hahoncker - 12 studii op. 5 și studii op. 6 caietul I; Johann Sebastian Bach - studii din transcrieri, din solo-uri de sonate și partite; Benoit Tranquille Berbiguier - 18 studii; Giuseppe Gariboldi - 15 studii moderne, elegante și progresive; Jules Auguste Demersseman - Studii melodice caietul I; N. PAGANINI- Capriciile 5 și 18- Transcripție de J. Herman sau P. Gallois
+- id: D5
+  area: Arte
+  title: Sonate
+  items:
+  - Johann Sebastian Bach - Sonate (la alegere - în funcție de nivelul elevului/elevei); Johann Sebastian Bach - Suita în si minor; Georg Philipp Telemann - Sonata în Do M; Ludwig van Beethoven - Sonata în Si bemol M; Joseph Haydn - Sonata în Sol M; Francis Poulenc - Sonata pentru flaut și pian; Tudor Ciortea - Sonată pentru flaut și pian; Antonio Lucio Vivaldi - Sonate (la alegere - în funcție de nivelul elevului/elevei); Pietro Antonio Locatelli - Sonate (la alegere - în funcție de nivelul elevului/elevei); George Frideric Handel - Sonate (la alegere - în funcție de nivelul elevului/elevei); Carl Philipp Emanuel Bach - Hamburger Sonata în Sol Major; Carl Philipp Emanuel Bach - Sonata pentru flaut solo; Giovanni Benedetto Platti - Sonata nr. 1, Sonata nr. 2; Hermann Zanke - Sonata pentru flaut și pian
+- id: D6
+  area: Arte
+  title: Concerte
+  items:
+  - Johann Adolph Hasse - Concert pentru flaut; Wolfgang Amadeus Mozart - Concert pentru flaut și harpă, în Do M; Franz Ignaz Danzi- Concert pentru flaut, în re m; François Devienne - Concert pentru flaut nr. 2; Johann Joachim Quantz - Concert pentru flaut, în Sol M; Giuseppe Saverio Raffaele Mercadante - Concert pentru flaut, în mi m; Friedrich Schwindel- Concert pentru flaut, în Re M; Theodoor Verhey - Concert pentru flaut, în re m; Carl Philipp Stamitz - Concert pentru flaut, în Sol M; Cécile Louise Stéphanie Chaminade - Concertino, op. 107; Antonio Lucio Vivaldi - Tempesta di mare, RV 96; André Ernest Modeste Grétry - Concertul pentru flaut, în Do M; Joseph Haydn - Concertul pentru flaut, în Re Major; Domenico Gaetano Maria Donizett - Concertino
+- id: D7
+  area: Arte
+  title: Piese din repertoriul universal
+  items:
+  - Johann Joachim Quantz- Arioso und Presto; Niccolò Paganini - 24 capricii pentru flaut solo (în funcție de nivel); Piotr Ilici Ceaikovski - Aria lui Lensky, din „Eugene Onegin”; François Borne - Fantaisie brillante sur „Carmen”; Carl Heinrich Carsten Reinecke - Ballade, op. 288; Philippe Gaubert- Ballade; Gabriel Fauré - Fantaisie, op. 79; Jacques François Antoine Marie Ibert - Piesă pentru flaut solo; Jacques François Antoine Marie Ibert - Jeux; Achille-Claude Debussy - Syrinx; Eugène Joseph Bozza - Image; Giulio Briccialdi - Il Carnavale di Venezia; Georg Philipp Telemann - 12 fantezii pentru flaut solo (la alegere, după nivelul elevului / elevei); Charles-Marie Widor- Suită pentru flaut și pian; Claude-Paul Taffanel - Andante pastoral și Scherzettino; Wolfgang Amadeus Mozart- Menuet, în Sol M; Giuseppe Saverio Raffaele Mercadante- Temă cu variațiuni pe aria „La ci darem la mano”; Achille-Claude Debussy - Claire de lune; Albert Charles Paul Marie Roussel - Aria; Albert Franz Doppler - Fantaisie Pastorale Hongroise
+- id: D8
+  area: Arte
+  title: Piese din repertoriul românesc
+  items:
+  - Carmen Petra Basacopol - Suită pentru flaut și pian; Paul Constantinescu - Cântec vechi; Petre. Elinescu - Introducere și Dansul vrăjitoarelor; Marțian Negrea - Martie; Marțian Negrea - Sara-n poartă; Nicolae Kirculescu - Drumul izvorului; H. Popescu - Capriciu rustic; Vasile Jianu - Andantino pastorale, Preludiu și Rigaudon
+concepte:
+- id: ins.flaut-256-x-d1-1
+  domain: D1
+  title: Elemente de tehnică instrumentală specifică
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  - X.CS.2.1
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+  - D1.7
+  - D1.8
+  - D1.9
+  - D1.10
+- id: ins.flaut-256-x-d2-1
+  domain: D2
+  title: Aspecte interpretative
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  - D2.6
+  - D2.7
+  - D2.8
+  - D2.9
+  - D2.10
+  prerequisites:
+  - ins.flaut-256-x-d1-1
+- id: ins.flaut-256-x-d3-1
+  domain: D3
+  title: Exerciții zilnice
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  covers:
+  - D3.1
+- id: ins.flaut-256-x-d4-1
+  domain: D4
+  title: Studii tehnico-melodice
+  serves:
+  - X.CS.1.3
+  - X.CS.2.1
+  covers:
+  - D4.1
+- id: ins.flaut-256-x-d5-1
+  domain: D5
+  title: Sonate
+  serves:
+  - X.CS.2.2
+  covers:
+  - D5.1
+- id: ins.flaut-256-x-d6-1
+  domain: D6
+  title: Concerte
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.1
+- id: ins.flaut-256-x-d7-1
+  domain: D7
+  title: Piese din repertoriul universal
+  serves:
+  - X.CS.2.2
+  - X.CS.2.3
+  covers:
+  - D7.1
+- id: ins.flaut-256-x-d8-1
+  domain: D8
+  title: Piese din repertoriul românesc
+  serves:
+  - X.CS.2.3
+  covers:
+  - D8.1

@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-eco-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-eco-xi-analiza-swot-001
+title: Analiza SWOT a unei afaceri mici
+concepts:
+- eco.u5ecoxi-d2-2
+misconceptions:
+- id: swot-intern-extern
+  description: Elevul confundă factorii interni (puncte tari/slabe) cu cei externi (oportunități/amenințări).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: 'Într-o analiză SWOT pentru o mică cafenea, apariția unui concurent mare în aceeași stradă este:'
+  options:
+  - id: a
+    text: Un punct tare
+    feedback: Punctele tari sunt avantaje interne ale firmei, nu evenimente din mediu.
+    misconception: swot-intern-extern
+  - id: b
+    text: O amenințare
+  - id: c
+    text: O oportunitate
+    feedback: Oportunitățile sunt condiții externe favorabile; concurentul nou o dezavantajează.
+  answer:
+    correct:
+    - b
+  on_correct: 'Concurența nouă este un factor extern nefavorabil: amenințare.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.3.1
+  difficulty: 2
+  prompt: Potrivește litera SWOT cu un exemplu.
+  left:
+  - id: l1
+    text: Punct tare (S)
+  - id: l2
+    text: Punct slab (W)
+  - id: l3
+    text: Oportunitate (O)
+  - id: l4
+    text: Amenințare (T)
+  right:
+  - id: r1
+    text: personal bine pregătit
+  - id: r2
+    text: lipsa unui capital de început suficient
+  - id: r3
+    text: un nou eveniment care aduce clienți în zonă
+  - id: r4
+    text: creșterea prețului materiilor prime
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: SWOT separă factorii interni de cei externi.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.1
+  prompt: '**Analiza SWOT** ordonează factorii care influențează o afacere: **puncte tari** și **puncte slabe** (interne), **oportunități** și **amenințări** (externe). Ea ajută la decizia de a înființa sau nu o firmă și la gestionarea riscurilor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.4.1
+  difficulty: 1
+  prompt: Antreprenorul observă că toți angajații au experiență în servire. Cum se încadrează acest fapt în SWOT?
+  options:
+  - id: a
+    text: Amenințare
+    feedback: O amenințare vine din exterior; experiența angajaților este internă.
+    misconception: swot-intern-extern
+  - id: b
+    text: Oportunitate
+    feedback: Oportunitatea este externă firmei.
+    misconception: swot-intern-extern
+  - id: c
+    text: Punct tare
+  answer:
+    correct:
+    - c
+  on_correct: 'Experiența personalului este un avantaj intern: punct tare.'
+  review_card: true
+serves:
+- XI.CS.3.1
+- XI.CS.4.1

@@ -1,0 +1,161 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-duet-clasic-294-xi
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Duet clasic, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Duet clasic, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 294 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 294
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 8 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 294) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), as in the source; they were not compared line by line against the page. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+  hours_per_week:
+    XI: 1
+competente_generale:
+- id: CG.1
+  text: Utilizează elemente tehnice fundamentale ale duetului clasic, dezvoltându-și controlul echilibrului și principiile parteneriatului
+- id: CG.2
+  text: Dezvoltă tehnicile specifice duetului clasic, respectând principiile posturale și demonstrând coordonare, forță, expresivitate și atitudine scenică
+- id: CG.3
+  text: Interpretează fragmente de pas de deux sau duet clasic demonstrând expresivitate, control tehnic și încredere reciprocă
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Identificarea și aplicarea pozițiilor de bază și a principiilor de echilibru în duet
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Exersează echilibrul pentru piruete incomplete (1/2, 1/4, 3/4 rotație)
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Exersează pozițiile fundamentale de cădere și revenire în duet
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Găsește punctul de echilibru pentru piruete complete în pereche
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Exersează promenade (tour lent) în diverse poziții
+- id: XI.CS.3.1
+  cg: CG.3
+  text: "Utilizează corect principiile turațiilor specifice duetului clasic"
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Aplică elementele studiate într-o secvență scenică simplă
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Manifestă încredere, coordonare și expresivitate în exerciții
+domenii:
+- id: D1
+  area: Arte
+  title: Controlul echilibrului și al axului corporal
+  items:
+  - găsirea punctului de echilibru (axul comun) cu două mâini pe talie, în mișcări mici și mari – relevé, développé, penchée, attitude, arabesque
+  - găsirea echilibrului pentru piruete incomplete (1/4, 1/2, 3/4 rotație), cu menținerea posturii și aliniamentului corporal
+  - exersarea pozițiilor fundamentale de cădere și revenire în duet – din poziția a V-a, în pointe, cu suport și priză corectă.
+- id: D2
+  area: Arte
+  title: Tehnica turației și a echilibrului în mișcare
+  items:
+  - pregătirea și execuția piruetelor complete (en dehors și en dedans) în duet, din pozițiile fundamentale IV–V și din attitude croisé
+  - promenades (tour lent) în diverse poziții – arabesque, attitude, à la seconde – cu sprijin pe două mâini, o mână sau palmă în palmă
+  - 'exersarea echilibrului în tranzițiile de mișcare: cădere–ridicare, ridicare din podea, revenire în arabesque sau poziția a V-a.'
+- id: D3
+  area: Arte
+  title: Coordonare, expresivitate și atitudine scenică în duet
+  items:
+  - 'principiile turațiilor clasice în duet: piruete en dehors și en de dans cu sprijin, promenade combinată cu rotație completă'
+  - manifestarea expresivității și a coordonării corporale în exerciții de cădere și ridicare controlată, în funcție de caracterul muzicii
+  - interpretarea unei mini-secvențe scenice (8 măsuri) care să includă echilibru, piruetă, cădere etc. inspirată din adagio-uri clasice („Paquita”, „Corsarul”, „Don Quijote”).
+concepte:
+- id: dan.duet-clasic-294-xi-d1-1
+  domain: D1
+  title: găsirea punctului de echilibru (axul comun) cu două mâini pe talie, în mișcări mici și mari – relevé, développé, penchée, attitude, arabesque
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.1
+  - XI.CS.3.2
+  covers:
+  - D1.1
+- id: dan.duet-clasic-294-xi-d1-2
+  domain: D1
+  title: găsirea echilibrului pentru piruete incomplete (1/4, 1/2, 3/4 rotație), cu menținerea posturii și aliniamentului corporal
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - dan.duet-clasic-294-xi-d1-1
+- id: dan.duet-clasic-294-xi-d1-3
+  domain: D1
+  title: exersarea pozițiilor fundamentale de cădere și revenire în duet – din poziția a V-a, în pointe, cu suport și priză corectă.
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - dan.duet-clasic-294-xi-d1-2
+- id: dan.duet-clasic-294-xi-d2-1
+  domain: D2
+  title: pregătirea și execuția piruetelor complete (en dehors și en dedans) în duet, din pozițiile fundamentale IV–V și din attitude croisé
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.1
+- id: dan.duet-clasic-294-xi-d2-2
+  domain: D2
+  title: promenades (tour lent) în diverse poziții – arabesque, attitude, à la seconde – cu sprijin pe două mâini, o mână sau palmă în palmă
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - dan.duet-clasic-294-xi-d2-1
+- id: dan.duet-clasic-294-xi-d2-3
+  domain: D2
+  title: 'exersarea echilibrului în tranzițiile de mișcare: cădere–ridicare, ridicare din podea, revenire în arabesque sau poziția a V-a.'
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - dan.duet-clasic-294-xi-d2-2
+- id: dan.duet-clasic-294-xi-d3-1
+  domain: D3
+  title: 'principiile turațiilor clasice în duet: piruete en dehors și en de dans cu sprijin, promenade combinată cu rotație completă'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.1
+- id: dan.duet-clasic-294-xi-d3-2
+  domain: D3
+  title: manifestarea expresivității și a coordonării corporale în exerciții de cădere și ridicare controlată, în funcție de caracterul muzicii
+  serves:
+  - XI.CS.1.3
+  - XI.CS.3.3
+  covers:
+  - D3.2
+  prerequisites:
+  - dan.duet-clasic-294-xi-d3-1
+- id: dan.duet-clasic-294-xi-d3-3
+  domain: D3
+  title: interpretarea unei mini-secvențe scenice (8 măsuri) care să includă echilibru, piruetă, cădere etc. inspirată din adagio-uri clasice („Paquita”, „Corsarul”, „Don Quijote”).
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.3
+  prerequisites:
+  - dan.duet-clasic-294-xi-d3-2

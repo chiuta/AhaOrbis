@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-vi-rchu-domenii-001
+title: 'Domeniile programei de Religie (romano-catolic de limba maghiară), clasa a VI-a: unde se așază temele'
+lang: ro
+programme: ro-rel-rc-hu-gimnaziu-vi
+grade: VI
+concepts:
+- rel.vi-d3-1
+- rel.vi-d3-2
+- rel.vi-d1-1
+- rel.vi-d2-1
+serves:
+- VI.CS.1.1
+- VI.CS.1.2
+- VI.CS.2.2
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.2.2
+  difficulty: 1
+  prompt: 'Cultul romano-catolic de limba maghiară, clasa a VI-a: în ce domeniu de conținut al programei se studiază tema „Către Isus urmând-o pe Maria”?'
+  options:
+  - id: a
+    text: Omul creștin în mijlocul semenilor
+    feedback: Domeniul „Omul creștin în mijlocul semenilor” (al patrulea din programă) cuprinde alte teme, de exemplu „De aceea a venit, ca noi să avem viață”.
+    misconception: amestec-domenii
+  - id: b
+    text: Viața omului în Cristos
+  - id: c
+    text: Dumnezeu revelat omului ca iubire milostivă
+    feedback: Domeniul „Dumnezeu revelat omului ca iubire milostivă” (primul din programă) cuprinde alte teme, de exemplu „A crea „mai departe” cu suflet curat și cu corp imaculat”.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programă, „Către Isus urmând-o pe Maria” se află sub „Viața omului în Cristos”, alături de alte 6 teme.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VI.CS.2.2
+  difficulty: 2
+  prompt: Împarte cele patru teme între domeniile „Viața omului în Cristos” și „Omul creștin în mijlocul semenilor”, după programa de Religie (cultul romano-catolic de limba maghiară, clasa a VI-a).
+  items:
+  - id: i1
+    text: Valorile ne îmbogățesc
+  - id: i2
+    text: A deveni sarea pământului, lumina lumii
+  - id: i3
+    text: „Trăiesc… dar nu mai trăiesc eu, ci Hristos trăiește în mine” – sărbătoarea sufletului
+  - id: i4
+    text: De aceea a venit, ca noi să avem viață
+  categories:
+  - id: c1
+    text: Viața omului în Cristos
+  - id: c2
+    text: Omul creștin în mijlocul semenilor
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Două teme („A deveni sarea pământului, lumina lumii”; „Valorile ne îmbogățesc”) țin de „Viața omului în Cristos”, iar celelalte două („De aceea a venit, ca noi să avem viață”; „„Trăiesc… dar nu mai trăiesc eu, ci Hristos trăiește în mine” – sărbătoarea sufletului”) de „Omul creștin în mijlocul semenilor”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.1
+  prompt: 'În programa clasei (cultul romano-catolic de limba maghiară, clasa a VI-a) conținutul este împărțit în 4 domenii, cu 20 teme în total: „Dumnezeu revelat omului ca iubire milostivă” (4 teme); „Răspunsul omului dat iubirii lui Dumnezeu” (6 teme); „Viața omului în Cristos” (7 teme); „Omul creștin în mijlocul semenilor” (3 teme). Exemplu: „A crea „mai departe” cu suflet curat și cu corp imaculat” deschide domeniul „Dumnezeu revelat omului ca iubire milostivă”, iar „Adevărata Lumină a venit în lume. O sărbătoresc cu inima curată” îl încheie.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.2
+  difficulty: 2
+  prompt: Care dintre aceste teme NU face parte din domeniul „Dumnezeu revelat omului ca iubire milostivă” (programa clasei, cultul romano-catolic de limba maghiară)?
+  options:
+  - id: a
+    text: Înmulțirea talanților
+  - id: b
+    text: Promisiunea noii inimi și a noului suflet
+    feedback: Această temă face parte din domeniul „Dumnezeu revelat omului ca iubire milostivă”, iar întrebarea cere tema care nu face parte din el.
+    misconception: amestec-domenii
+  - id: c
+    text: A crea „mai departe” cu suflet curat și cu corp imaculat
+    feedback: Această temă face parte din domeniul „Dumnezeu revelat omului ca iubire milostivă”, iar întrebarea cere tema care nu face parte din el.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: „Înmulțirea talanților” este în domeniul „Răspunsul omului dat iubirii lui Dumnezeu”, nu în „Dumnezeu revelat omului ca iubire milostivă”.

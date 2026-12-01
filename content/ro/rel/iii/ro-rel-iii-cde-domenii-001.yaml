@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-cde-primar-iii
+grade: III
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10cdeiii-d2-1
+id: ro-rel-iii-cde-domenii-001
+title: 'Domeniile programei, clasa a III-a: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie (cultul creștin după evanghelie, clasa a III-a), tema „Dumnezeu mă iubește – Pilda fiului risipitor” face parte din domeniul...
+  options:
+  - id: a
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Caracterul lui Dumnezeu”.
+    misconception: domeniu-confuz
+  - id: b
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Respectul”.
+  - id: c
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Dumnezeu mă iubește – Pilda fiului risipitor” apare în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - III.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: 'La clasa a III-a, așază fiecare temă în domeniul programei de Religie din care face parte: „Iubirea lui Dumnezeu și răspunsul omului” sau „Viața creștinului împreună cu semenii”.'
+  items:
+  - id: i1
+    text: Caracterul lui Dumnezeu
+  - id: i2
+    text: Vreau să știu cum se comportă Dumnezeu
+  - id: i3
+    text: Respectul
+  - id: i4
+    text: Respectul față de părinți
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Viața creștinului împreună cu semenii
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Caracterul lui Dumnezeu” și „Vreau să știu cum se comportă Dumnezeu” țin de domeniul „Iubirea lui Dumnezeu și răspunsul omului”; „Respectul” și „Respectul față de părinți” țin de domeniul „Viața creștinului împreună cu semenii”.
+  serves:
+  - III.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În clasa a III-a, programa de Religie (cultul creștin după evanghelie) are 36 teme, împărțite în patru domenii: „Iubirea lui Dumnezeu și răspunsul omului” – 3 teme; „Dumnezeu se face cunoscut omului” – 18 teme; „Viața creștinului împreună cu semenii” – 12 teme; „Mari sărbători creștine” – 3 teme. Prima temă a programei este „Caracterul lui Dumnezeu”, iar ultima este „Învierea și Înălțarea Domnului Isus”. Orice temă o poți așeza căutând mai întâi domeniul în care apare.'
+  serves:
+  - III.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: La clasa a III-a, în care dintre cele patru domenii ale programei de Religie se află tema „Învierea și Înălțarea Domnului Isus”?
+  options:
+  - id: a
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Domeniul „Iubirea lui Dumnezeu și răspunsul omului” cuprinde alte teme, de exemplu „Caracterul lui Dumnezeu”.
+  - id: b
+    text: Mari sărbători creștine
+  - id: c
+    text: Viața creștinului împreună cu semenii
+    feedback: Domeniul „Viața creștinului împreună cu semenii” cuprinde alte teme, de exemplu „Respectul”.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Învierea și Înălțarea Domnului Isus” încheie programa din clasa a III-a, în domeniul „Mari sărbători creștine”.
+  serves:
+  - III.CS.3.1
+serves:
+- III.CS.3.1

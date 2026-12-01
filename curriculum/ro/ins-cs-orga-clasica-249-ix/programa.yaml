@@ -1,0 +1,312 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-orga-clasica-249-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Orgă clasică (instrument principal, instrument secundar), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Orgă clasică (instrument principal, instrument secundar), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 249 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 249
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 249) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (assigned by lexical overlap between each concept and each CS with its learning-activity examples, so that every CS is served; not an official link). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited 2026-12-01: domain, item and concept layer re-extracted from the page layout of the annex and compared with the rendered page; items are the bullets of the content table (repertoire suggestions as one domain per category, one item per work); concept-to-CS links are lexical, not official."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Cunoașterea instrumentului
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Cunoașterea mișcărilor de bază ale limbajului organistic
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Realizarea combinațiilor de elemente melodice, armonice, ritmice
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Interpretarea textului muzical, punând în evidență forma acestuia
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Redarea lucrării respectând stilul și elementele de tehnică instrumentală
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Interpretarea creativă a lucrării, coordonând mijloacele de expresie muzicală
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - elemente de construcție ale instrumentului
+  - registrele orgii
+  - interdependență a mâinilor
+  - moduri de atac
+  - tehnica pedalierului
+  - coordonarea între mâini și picioare
+  - articulația
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - analiza textelor muzicale
+  - stiluri muzicale și elemente stilistice
+  - textura muzicală
+  - formele muzicale
+  - elemente melodice, armonice, ritmice ale discursului muzical
+- id: D3
+  area: Arte
+  title: Elemente de interpretare muzicală
+  items:
+  - echilibrul sonor între manuale și pedalier
+  - dinamica și frazarea muzicală
+  - diferențierea caracterului expresiv al lucrărilor muzicale studiate
+  - interpretare
+- id: D4
+  area: Arte
+  title: Exerciții tehnice
+  items:
+  - Hermann Keller - Die Kunst des Orgelspiels
+  - Christian Heinrich Rinck - Practische Orgelschule op. 55
+- id: D5
+  area: Arte
+  title: Piese preclasice
+  items:
+  - Johann Sebastian Bach - Orgelbüchlein BWV 599, 619, 626, 629, 639, 642
+  - Johann Sebastian Bach - 8 Kleine Präludien und Fugen
+  - Dieterich Buxtehude - Toccate și fugi (manualiter)
+  - Johann Pachelbel - Toccata în Fa major
+  - Georg Andreas Sorge - 11 Orgeltrios
+  - Louis–Claude Daquin - Livre de Noëls
+  - Domenico Zipoli - Pastorale
+- id: D6
+  area: Arte
+  title: Piese clasice
+  items:
+  - Wolfgang Amadeus Mozart - Andante în Fa major (manualiter)
+  - Joseph Haydn - Flötenuhrstücke
+- id: D7
+  area: Arte
+  title: Piese romantice
+  items:
+  - Léon Boëllmann - Heures mystiques op. 29, op. 30
+  - Franz Liszt - Introit
+  - Franz Liszt - Preludium
+  - Franz Liszt - Ave maris stella
+  - Franz Liszt - Mișcări din mise pentru orgă
+  - Felix Mendelssohn–Bartholdy - Andante în Re major
+  - Felix Mendelssohn–Bartholdy - Preludiu în re minor
+  - Felix Mendelssohn–Bartholdy - Allegro moderato maestoso
+  - César Franck - L’Organiste vol. 1, 2
+- id: D8
+  area: Arte
+  title: Piese din sec. XX
+  items:
+  - Max Reger - Preludii de corale, op. 135a
+  - Zoltán Kodály - Epigrame (aranjate pentru orgă)
+  - Zsolt Gárdonyi - Choralimprovisationen
+concepte:
+- id: ins.orga-clasica-249-ix-d1-1
+  domain: D1
+  title: elemente de construcție ale instrumentului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.2
+  covers:
+  - D1.1
+- id: ins.orga-clasica-249-ix-d1-2
+  domain: D1
+  title: registrele orgii
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.orga-clasica-249-ix-d1-1
+- id: ins.orga-clasica-249-ix-d1-3
+  domain: D1
+  title: interdependență a mâinilor
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.orga-clasica-249-ix-d1-2
+- id: ins.orga-clasica-249-ix-d1-4
+  domain: D1
+  title: moduri de atac
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.orga-clasica-249-ix-d1-3
+- id: ins.orga-clasica-249-ix-d1-5
+  domain: D1
+  title: tehnica pedalierului
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - ins.orga-clasica-249-ix-d1-4
+- id: ins.orga-clasica-249-ix-d1-6
+  domain: D1
+  title: coordonarea între mâini și picioare
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D1.6
+  prerequisites:
+  - ins.orga-clasica-249-ix-d1-5
+- id: ins.orga-clasica-249-ix-d1-7
+  domain: D1
+  title: articulația
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - ins.orga-clasica-249-ix-d1-6
+- id: ins.orga-clasica-249-ix-d2-1
+  domain: D2
+  title: analiza textelor muzicale
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: ins.orga-clasica-249-ix-d2-2
+  domain: D2
+  title: stiluri muzicale și elemente stilistice
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+- id: ins.orga-clasica-249-ix-d2-3
+  domain: D2
+  title: textura muzicală
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.3
+- id: ins.orga-clasica-249-ix-d2-4
+  domain: D2
+  title: formele muzicale
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D2.4
+- id: ins.orga-clasica-249-ix-d2-5
+  domain: D2
+  title: elemente melodice, armonice, ritmice ale discursului muzical
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.5
+- id: ins.orga-clasica-249-ix-d3-1
+  domain: D3
+  title: echilibrul sonor între manuale și pedalier
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.3
+  covers:
+  - D3.1
+- id: ins.orga-clasica-249-ix-d3-2
+  domain: D3
+  title: dinamica și frazarea muzicală
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D3.2
+- id: ins.orga-clasica-249-ix-d3-3
+  domain: D3
+  title: diferențierea caracterului expresiv al lucrărilor muzicale studiate
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D3.3
+- id: ins.orga-clasica-249-ix-d3-4
+  domain: D3
+  title: interpretare
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D3.4
+- id: ins.orga-clasica-249-ix-d4-1
+  domain: D4
+  title: Exerciții tehnice
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D4.1
+  - D4.2
+- id: ins.orga-clasica-249-ix-d5-1
+  domain: D5
+  title: Piese preclasice
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4
+  - D5.5
+  - D5.6
+  - D5.7
+- id: ins.orga-clasica-249-ix-d6-1
+  domain: D6
+  title: Piese clasice
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D6.1
+  - D6.2
+- id: ins.orga-clasica-249-ix-d7-1
+  domain: D7
+  title: Piese romantice
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D7.1
+  - D7.2
+  - D7.3
+  - D7.4
+  - D7.5
+  - D7.6
+  - D7.7
+  - D7.8
+  - D7.9
+- id: ins.orga-clasica-249-ix-d8-1
+  domain: D8
+  title: Piese din sec. XX
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D8.1
+  - D8.2
+  - D8.3

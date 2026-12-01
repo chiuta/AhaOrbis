@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-degram-et-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-de-majuscule-001
+title: Substantivele germane se scriu cu majusculă
+concepts:
+- lmt.degram-et-d2-1
+misconceptions:
+- id: minuscula-subst
+  description: Elevul scrie substantivele germane cu literă mică, ca în română.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care propoziție este scrisă corect în germană?
+  options:
+  - id: a
+    text: Ich sehe einen Hund im Garten.
+  - id: b
+    text: Ich sehe einen hund im garten.
+    feedback: În germană toate substantivele (*Hund*, *Garten*) se scriu cu majusculă.
+    misconception: minuscula-subst
+  - id: c
+    text: ich sehe einen Hund im Garten.
+    feedback: Începutul propoziției are majusculă.
+  answer:
+    correct:
+    - a
+  on_correct: '*Hund* și *Garten* sunt substantive, deci majusculă.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Sortează cuvintele după scriere.
+  items:
+  - id: i1
+    text: Haus
+  - id: i2
+    text: Tisch
+  - id: i3
+    text: laufen
+  - id: i4
+    text: schnell
+  categories:
+  - id: c1
+    text: majusculă
+  - id: c2
+    text: literă mică
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Substantivele au majusculă; verbele și adjectivele, litera mică.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: 'În germană **substantivele** se scriu cu majusculă. Verbele și adjectivele se scriu cu literă mică, dar devin substantive când sunt precedate de articol: *das Lesen* (cititul).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Care variantă este corectă?
+  options:
+  - id: a
+    text: Das lesen macht Spaß.
+    feedback: Verbul substantivat *Lesen* se scrie cu majusculă.
+    misconception: minuscula-subst
+  - id: b
+    text: das Lesen macht spaß.
+    feedback: '*Spaß* este substantiv, deci majusculă.'
+    misconception: minuscula-subst
+  - id: c
+    text: Das Lesen macht Spaß.
+  answer:
+    correct:
+    - c
+  on_correct: '*Lesen* substantivat și *Spaß* au majusculă.'
+  review_card: true
+serves:
+- IX.CS.2.1

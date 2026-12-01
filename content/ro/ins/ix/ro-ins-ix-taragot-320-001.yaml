@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-taragot-320-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-taragot-320-001
+title: 'Structura programei: Taragot, clasa a IX-a'
+concepts:
+- ins.taragot-320-ix-d1-1
+- ins.taragot-320-ix-d2-1
+- ins.taragot-320-ix-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'În programa de Taragot (clasa a IX-a), competența specifică IX.CS.1.1 este formulată astfel: «Formarea deprinderilor de tehnică instrumentală în intonație». Cu ce competență generală se leagă?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+  - id: b
+    text: 'Nicio competență generală: IX.CS.1.1 este independentă de ele'
+    feedback: Fiecare competență specifică din programa de Taragot se leagă de o competență generală; IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+    feedback: Aceasta este formularea lui CG.2, dar IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programa de Taragot, IX.CS.1.1 aparține CG.1, adică «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Care dintre competențele specifice ale programei de Taragot (clasa a IX-a) se leagă de CG.1: «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale»?'
+  options:
+  - id: a
+    text: Realizarea tehnică a textului muzical specifice zonei muzicale studiate
+    feedback: Aceasta este IX.CS.2.2, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Identificarea elementelor de limbaj muzical
+  - id: c
+    text: Descifrarea unei partituri la prima vedere
+    feedback: Aceasta este IX.CS.2.1, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: IX.CS.1.2 se leagă de CG.1. Împreună cu IX.CS.1.2, aceeași competență generală mai cuprinde: IX.CS.1.1, IX.CS.1.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: 'Programa disciplinei **Taragot**, clasa a IX-a, are două competențe generale și șase competențe specifice. Disciplina are 3 ore pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (3 competențe specifice: IX.CS.1.1–IX.CS.1.3); CG.2 (3 competențe specifice: IX.CS.2.1–IX.CS.2.3). Conținutul este organizat în trei domenii: **Elemente de tehnică instrumentală**; **Elemente de limbaj muzical**; **Aspecte culturale muzicale și interdisciplinare muzică**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: În programa de Taragot pentru clasa a IX-a, IX.CS.1.3 se leagă de CG.1. Câte competențe specifice se leagă în total de CG.1?
+  options:
+  - id: a
+    text: trei
+  - id: b
+    text: patru
+    feedback: Programa are trei competențe specifice sub CG.1, nu patru.
+  - id: c
+    text: două
+    feedback: Programa are trei competențe specifice sub CG.1, nu două.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: CG.1 cuprinde trei competențe specifice, printre care IX.CS.1.3.'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

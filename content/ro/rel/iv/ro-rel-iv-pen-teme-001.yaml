@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-pen-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10peniv-d1-1
+id: ro-rel-iv-pen-teme-001
+title: 'Domeniile programei: Iubirea lui Dumnezeu și răspunsul omului'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul penticostal, clasa a IV-a, tema „Lumea în care trăim” face parte din domeniul...
+  options:
+  - id: a
+    text: Viața creștinului împreună cu semenii
+    feedback: Tema aparține altui domeniu al programei.
+    misconception: domenii-confuzie
+  - id: b
+    text: Dumnezeu se face cunoscut omului
+    feedback: Acesta este alt domeniu al programei.
+    misconception: domenii-confuzie
+  - id: c
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  answer:
+    correct:
+    - c
+  on_correct: Tema face parte din domeniul „Iubirea lui Dumnezeu și răspunsul omului”.
+  serves:
+  - IV.CS.1.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Lumea în care trăim
+  - id: i2
+    text: Proorocii au pregătit calea Domnului
+  - id: i3
+    text: Biblia arată calea spre Dumnezeu
+  - id: i4
+    text: Apostolii și Evangheliștii au vestit învățătura Domnului
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Lumea în care trăim” și „Biblia arată calea spre Dumnezeu” țin de „Iubirea lui Dumnezeu și răspunsul omului”, iar „Proorocii au pregătit calea Domnului” și „Apostolii și Evangheliștii au vestit învățătura Domnului” de „Dumnezeu se face cunoscut omului”.
+  serves:
+  - IV.CS.1.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Iubirea lui Dumnezeu și răspunsul omului** cuprinde teme precum: Lumea în care trăim; Fiecare om își caută propria cale prin viață; Biblia arată calea spre Dumnezeu.'
+  serves:
+  - IV.CS.1.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Dumnezeu se face cunoscut omului”?
+  options:
+  - id: a
+    text: Importanța exemplului personal de iubire creștină
+    feedback: Aceasta aparține altui domeniu.
+  - id: b
+    text: Proorocii au pregătit calea Domnului
+  - id: c
+    text: Lumea în care trăim
+    feedback: Aceasta aparține altui domeniu.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Proorocii au pregătit calea Domnului” este în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - IV.CS.1.1
+serves:
+- IV.CS.1.1

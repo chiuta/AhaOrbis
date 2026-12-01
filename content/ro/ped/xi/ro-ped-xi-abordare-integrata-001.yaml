@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactici-alternative-primar-019-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-abordare-integrata-001
+title: Abordarea integrată într-o temă de învățare
+concepts:
+- ped.v1a019xi-d2-1
+misconceptions:
+- id: confuzie-abordare
+  description: Elevul crede că abordarea integrată elimină disciplinele sau evaluarea ori o confundă cu predarea strict pe discipline sau frontală.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: O învățătoare lucrează tema „toamna” la română, matematică și arte. Ce abordare folosește?
+  options:
+  - id: a
+    text: Abordarea strict pe discipline
+    feedback: Aici disciplinele se leagă prin temă.
+    misconception: confuzie-abordare
+  - id: b
+    text: Abordarea frontală exclusivă
+    feedback: Nu descrie legătura dintre discipline.
+    misconception: confuzie-abordare
+  - id: c
+    text: Abordarea integrată
+  answer:
+    correct:
+    - c
+  on_correct: Tema comună leagă mai multe discipline.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește disciplina cu o activitate din tema „toamna”.
+  left:
+  - id: l1
+    text: Matematică
+  - id: l2
+    text: Limba română
+  - id: l3
+    text: Arte plastice
+  right:
+  - id: r1
+    text: numărarea și gruparea frunzelor
+  - id: r2
+    text: descrierea unui peisaj de toamnă
+  - id: r3
+    text: colaj cu frunze
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Tema comună dă coerență activității.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  prompt: '**Abordarea integrată** leagă disciplinele prin teme care au sens pentru elevi. Alternativele educaționale oferă și ele idei de organizare a clasei, iar profesorul poate selecta ce se potrivește contextului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Care este un avantaj al abordării integrate?
+  options:
+  - id: a
+    text: Elevii văd legături între cunoștințe
+  - id: b
+    text: Dispar toate disciplinele
+    feedback: Disciplinele rămân, dar sunt legate.
+    misconception: confuzie-abordare
+  - id: c
+    text: Nu mai este nevoie de evaluare
+    feedback: Evaluarea rămâne necesară.
+    misconception: confuzie-abordare
+  answer:
+    correct:
+    - a
+  on_correct: Legăturile între discipline sprijină înțelegerea.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

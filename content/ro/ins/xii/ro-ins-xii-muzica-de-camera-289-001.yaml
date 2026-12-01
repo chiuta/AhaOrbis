@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-muzica-de-camera-289-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xii-muzica-de-camera-289-001
+title: 'Structura programei: Muzică de cameră, clasa a XII-a'
+concepts:
+- ins.muzica-de-camera-289-xii-d1-1
+misconceptions:
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: La Muzică de cameră, clasa a XII-a, ce competență specifică se subordonează competenței generale CG.1?
+  options:
+  - id: a
+    text: Manifestarea spiritului de echipă și a responsabilității artistice în activitățile concertistice.
+    feedback: 'Cod XII.CS.2.2: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  - id: b
+    text: Dezvoltarea capacității de analiză muzicală de bază a partiturilor camerale, în scopul susținerii interpretării artistice
+  - id: c
+    text: Argumentarea deciziilor interpretative pe baza analizei muzicale și a contextului stilistic.
+    feedback: 'Cod XII.CS.2.1: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - b
+  on_correct: Potrivit programei, CG.1 include XII.CS.1.1.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Câte competențe specifice din clasa a XII-a se leagă de competența generală CG.1, la Muzică de cameră?
+  options:
+  - id: a
+    text: '1'
+    feedback: Recitiți lista competențelor specifice; totalul corect este 2.
+    misconception: numar-confundat
+  - id: b
+    text: '3'
+    feedback: Sunt 2, nu 3.
+    misconception: numar-confundat
+  - id: c
+    text: '2'
+  answer:
+    correct:
+    - c
+  on_correct: CG.1 grupează 2 competențe specifice.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Programa pentru clasa a XII-a la **Muzică de cameră** nu enumeră competențele la întâmplare: cele 4 competențe specifice sunt ordonate pe competențe generale (CG.1: 2, CG.2: 2). Cifra de după «CS» din cod îți spune grupul; de pildă XII.CS.1.2 face parte din CG.1. Timp alocat: 1 oră pe săptămână. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 3
+  prompt: La Muzică de cameră, clasa a XII-a, ce competență specifică se subordonează competenței generale CG.2?
+  options:
+  - id: a
+    text: Argumentarea deciziilor interpretative pe baza analizei muzicale și a contextului stilistic.
+  - id: b
+    text: Coordonarea expresivă, ritmică și intonațională cu ceilalți membri ai formației
+    feedback: 'Cod XII.CS.1.2: altă competență generală (CG.1).'
+    misconception: cs-alt-cg
+  - id: c
+    text: Dezvoltarea capacității de analiză muzicală de bază a partiturilor camerale, în scopul susținerii interpretării artistice
+    feedback: 'Cod XII.CS.1.1: altă competență generală (CG.1).'
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - a
+  on_correct: Potrivit programei, CG.2 include XII.CS.2.1.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.2.1

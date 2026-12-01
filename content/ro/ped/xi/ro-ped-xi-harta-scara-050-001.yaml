@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-geografiei-primar-050-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-harta-scara-050-001
+title: Harta și scara ei
+concepts:
+- ped.v3a050xi-d2-2
+misconceptions:
+- id: conf-harta-scara
+  description: Elevul confundă scara hărții cu alte elemente ale hărții sau greșește transformarea centimetrilor în kilometri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce arată scara unei hărți?
+  options:
+  - id: a
+    text: Raportul dintre distanța pe hartă și distanța reală
+  - id: b
+    text: Culoarea folosită pentru relief pe hartă
+    feedback: 'Culorile reprezintă relieful; scara arată cât de mult este micșorată realitatea pe hartă.'
+    misconception: conf-harta-scara
+  - id: c
+    text: Anul în care a fost desenată harta respectivă
+    feedback: 'Anul realizării hărții nu are legătură cu scara.'
+    misconception: conf-harta-scara
+  answer:
+    correct:
+    - a
+  on_correct: 'Scara arată raportul dintre distanța de pe hartă și distanța reală.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Hartă
+  - id: l2
+    text: Punct cardinal
+  - id: l3
+    text: Scară numerică
+  - id: l4
+    text: Scară grafică
+  right:
+  - id: r1
+    text: reprezentare redusă a unei suprafețe
+  - id: r2
+    text: direcție de orientare (N, S, E, V)
+  - id: r3
+    text: raport exprimat prin numere, de exemplu 1:100 000
+  - id: r4
+    text: segment gradat care arată direct distanțele reale
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: Harta reprezintă micșorat o suprafață; **scara** spune de câte ori este micșorată. Scara poate fi **numerică** (de exemplu 1:100 000) sau **grafică** (un segment gradat). La scara 1:100 000, 1 cm pe hartă înseamnă 100 000 cm în realitate, adică 1 km.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Pe o hartă cu scara 1:100 000, un segment de 1 cm reprezintă în realitate:'
+  options:
+  - id: a
+    text: 10 km
+    feedback: '10 km ar corespunde scării 1:1 000 000; la 1:100 000, 1 cm înseamnă 100 000 cm, adică 1 km.'
+    misconception: conf-harta-scara
+  - id: b
+    text: 100 m
+    feedback: '100 m ar corespunde scării 1:10 000; la 1:100 000, 1 cm înseamnă 100 000 cm, adică 1 km.'
+    misconception: conf-harta-scara
+  - id: c
+    text: 1 km
+  answer:
+    correct:
+    - c
+  on_correct: '1 cm pe hartă = 100 000 cm în realitate = 1 000 m = 1 km.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

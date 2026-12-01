@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-soz-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-soz-xi-etica-cercetarii-001
+title: Etica cercetării sociologice
+concepts:
+- soz.u5sozxi-d1-3
+misconceptions:
+- id: etica-termeni
+  description: Elevul confundă principiile etice ale cercetării (anonimitate, confidențialitate, consimțământ informat) și le amestecă cu noțiuni din alte domenii (plagiat, eșantionare).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.3
+  difficulty: 1
+  prompt: Un chestionar este completat fără nume, iar rezultatele sunt prezentate doar agregat. Ce principiu etic este respectat?
+  options:
+  - id: a
+    text: Anonimitatea
+  - id: b
+    text: Consimțământul informat
+    feedback: Consimțământul înseamnă că participantul acceptă după ce a aflat scopul cercetării.
+    misconception: etica-termeni
+  - id: c
+    text: Plagiatul
+    feedback: Plagiatul este o încălcare, nu un principiu respectat.
+    misconception: etica-termeni
+  answer:
+    correct:
+    - a
+  on_correct: Anonimitatea înseamnă că identitatea participanților nu poate fi asociată cu răspunsurile.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Potrivește principiul etic cu sensul lui.
+  left:
+  - id: l1
+    text: Confidențialitate
+  - id: l2
+    text: Anonimitate
+  - id: l3
+    text: Consimțământ informat
+  - id: l4
+    text: Corectitudine academică
+  right:
+  - id: r1
+    text: datele personale nu sunt dezvăluite altora
+  - id: r2
+    text: răspunsurile nu pot fi legate de o persoană
+  - id: r3
+    text: participantul acceptă după ce a fost informat despre scop
+  - id: r4
+    text: sursele sunt citate, fără plagiat
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Etica protejează participanții și credibilitatea cercetării.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.3
+  prompt: O cercetare sociologică respectă **confidențialitatea**, **anonimitatea** și **consimțământul informat**, protejează minorii și evită **plagiatul**. Fără aceste reguli, datele nu sunt de încredere și participanții pot fi afectați.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 1
+  prompt: Înainte de un interviu, elevul explică scopul cercetării și întreabă dacă persoana acceptă să participe. Ce respectă?
+  options:
+  - id: a
+    text: Citarea corectă a surselor
+    feedback: Citarea surselor ține de corectitudinea academică, nu de relația cu persoana intervievată.
+    misconception: etica-termeni
+  - id: b
+    text: Consimțământul informat
+  - id: c
+    text: Alegerea eșantionului
+    feedback: Eșantionarea este alegerea persoanelor studiate, nu un principiu etic.
+    misconception: etica-termeni
+  answer:
+    correct:
+    - b
+  on_correct: Acceptul dat după informare este consimțământul informat.
+  review_card: true
+serves:
+- XI.CS.1.3

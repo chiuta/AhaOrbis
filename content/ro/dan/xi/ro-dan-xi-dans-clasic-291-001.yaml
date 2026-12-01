@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-clasic-291-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-dans-clasic-291-001
+title: 'Structura programei: Dans clasic, clasa a XI-a'
+concepts:
+- dan.dans-clasic-291-xi-d1-1
+- dan.dans-clasic-291-xi-d2-1
+- dan.dans-clasic-291-xi-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'În programa de Dans clasic pentru clasa a XI-a, competența specifică XI.CS.1.1 are textul «Execută corect și conștient exercițiile de la bară și la mijloc, demonstrând stabilitate, echilibru, coordonare și control corporal în toate segmentele mișcării». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu
+  - id: b
+    text: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu
+    feedback: Acesta este textul lui CG.2; în programa de Dans clasic, XI.CS.1.1 nu se leagă de CG.2, ci de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic
+    feedback: Acesta este textul lui CG.3; în programa de Dans clasic, XI.CS.1.1 nu se leagă de CG.3, ci de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programa de Dans clasic pentru clasa a XI-a, XI.CS.1.1 se leagă de CG.1, «Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'Programa de Dans clasic (clasa a XI-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează XI.CS.1.2, «Integrează elemente de tehnică avansată: piruete multiple, adagio complex, sărituri compuse, toate formele de entrechat în studiile și variațiile proprii nivelului clasei»?'
+  options:
+  - id: a
+    text: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu
+    feedback: 'CG.2 acoperă alt aspect al pregătirii la Dans clasic; competența «Integrează elemente de tehnică avansată: piruete multiple, adagio complex, sărituri compuse, toate formele de entrechat în studiile și variațiile proprii nivelului clasei» este sub CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic
+    feedback: 'CG.3 acoperă alt aspect al pregătirii la Dans clasic; competența «Integrează elemente de tehnică avansată: piruete multiple, adagio complex, sărituri compuse, toate formele de entrechat în studiile și variațiile proprii nivelului clasei» este sub CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu
+  answer:
+    correct:
+    - c
+  on_correct: 'XI.CS.1.2 se află sub CG.1, «Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu», în programa de Dans clasic a clasei a XI-a.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.3
+  prompt: '**Dans clasic**, clasa a XI-a: programa are 3 competențe generale și 9 competențe specifice, iar conținutul este împărțit în 4 domenii de conținut (D1–D4). Fiecare competență specifică se leagă de o competență generală; de exemplu, XI.CS.1.3 («Analizează critic propria evoluție, identificând punctele forte și aspectele care necesită îmbunătățire, pe baza observațiilor profesorului și autoevaluării continue») se leagă de CG.1. Când pregătești o temă, încadreaz-o întâi în domeniul ei, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 3
+  prompt: 'Pregătești anul final de studiu la Dans clasic (clasa a XI-a) și verifici cum se leagă XI.CS.1.3 («Analizează critic propria evoluție, identificând punctele forte și aspectele care necesită îmbunătățire, pe baza observațiilor profesorului și autoevaluării continue») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu
+    feedback: CG.2 este o altă competență generală a programei de Dans clasic; XI.CS.1.3 rămâne legată de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic
+    feedback: CG.3 este o altă competență generală a programei de Dans clasic; XI.CS.1.3 rămâne legată de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu
+  answer:
+    correct:
+    - c
+  on_correct: 'La Dans clasic, în clasa a XI-a, XI.CS.1.3 este legată de CG.1, adică «Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu».'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

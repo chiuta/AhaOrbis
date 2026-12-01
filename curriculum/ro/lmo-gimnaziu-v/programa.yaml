@@ -1,0 +1,243 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Limba modernă 1, OMEN 3393/2017) read through a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmo-gimnaziu-v
+  country: RO
+  lang: ro
+  discipline: lmo
+  variant: gimnaziu
+  title: Limba modernă 1, clasa a V-a
+  grades:
+  - V
+  hours_per_week:
+    V: 2
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Limba modernă 1, clasele a V-a – a VIII-a, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/07.03.2017); copie de pe un site terț
+    url: https://aradenglish.wordpress.com/wp-content/uploads/2014/09/programa-limba-moderna1.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from a third-party copy whose heading reads Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017; not compared with the Monitorul Oficial page itself. Read for this class: the four general competences, all CS (verbatim, spelling normalised to comma-below diacritics) and the three-domain content table (learning supports, communication contexts/vocabulary, functional grammar). Not extracted: the methodological suggestions and the per-language grammar annexes. 2 hours per week (stated in the programme's presentation note). The programme is language-neutral: one text for every modern language taught as L1 in lower secondary. The intensive-L1 variant is a different programme and is not covered here. Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since. On 2026-12-01 the concept-to-CS links that shared no vocabulary with the competence they pointed to (while another CS of the programme did) were re-pointed to the CS with the highest shared vocabulary; links without lexical evidence were left as they were."
+competente_generale:
+- id: CG.1
+  text: Receptarea de mesaje orale în situații de comunicare uzuală
+- id: CG.2
+  text: Exprimarea orală în situații de comunicare uzuală
+- id: CG.3
+  text: Receptarea de mesaje scrise în situații de comunicare uzuală
+- id: CG.4
+  text: Redactarea de mesaje în situații de comunicare uzuală
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Identificarea sensului global al unor mesaje și dialoguri uzuale, clar articulate
+- id: V.CS.1.2
+  cg: CG.1
+  text: Identificarea semnificației unor schimburi verbale uzuale și clar articulate, în situația în care interlocutorul oferă ajutor pentru a facilita înțelegerea
+- id: V.CS.1.3
+  cg: CG.1
+  text: Manifestarea curiozității față de unele elemente specifice spațiului cultural al limbii studiate
+- id: V.CS.2.1
+  cg: CG.2
+  text: Prezentarea simplă a unei persoane / a unui personaj
+- id: V.CS.2.2
+  cg: CG.2
+  text: Stabilirea de contacte sociale pe baza unor formule conversaționale simple (salut, bun rămas, prezentare, mulțumire, instrucțiuni)
+- id: V.CS.2.3
+  cg: CG.2
+  text: Exprimarea preferințelor
+- id: V.CS.2.4
+  cg: CG.2
+  text: Manifestarea disponibilității pentru participarea la dialog
+- id: V.CS.3.1
+  cg: CG.3
+  text: Identificarea informațiilor din panouri și semne aflate în locuri publice pentru facilitarea orientării
+- id: V.CS.3.2
+  cg: CG.3
+  text: Extragerea informațiilor dintr-un text scurt, însoțit de ilustrații
+- id: V.CS.3.3
+  cg: CG.3
+  text: Identificarea informațiilor din mesaje scrise simple de la prieteni sau de la colegi
+- id: V.CS.3.4
+  cg: CG.3
+  text: Manifestarea curiozității pentru lectura de orientare
+- id: V.CS.4.1
+  cg: CG.4
+  text: Redactarea de mesaje simple și scurte
+- id: V.CS.4.2
+  cg: CG.4
+  text: Descrierea unor aspecte ale vieții cotidiene (oameni, locuri, școală, familie, hobby-uri), folosind propoziții scurte
+- id: V.CS.4.3
+  cg: CG.4
+  text: Manifestarea disponibilității pentru schimbul de mesaje scrise simple
+domenii:
+- id: D1
+  area: limba-comunicare
+  title: Suporturi de învățare
+  items:
+  - Semne și indicatoare curente (locuri publice)
+  - Anunțuri sau mesaje scrise în locuri publice
+  - Pagini web ale unor locații turistice, planuri de oraș / muzeu, pliante, hărți, afișe turistice
+- id: D2
+  area: limba-comunicare
+  title: Sugestii de contexte de comunicare/ vocabular
+  items:
+  - 'Domenii de prioritate imediată: propria persoană, cumpărături, activități curente, timp liber, preferințe, relații sociale'
+  - Personaje preferate
+  - Orașe și locuri din spațiul cultural respectiv
+  - Sărbători naționale
+- id: D3
+  area: limba-comunicare
+  title: Gramatică funcțională (acte de vorbire / funcții ale limbii, inclusiv convenții socio-culturale)
+  items:
+  - A cere și a oferi informații
+  - A cere scuze
+  - A mulțumi
+  - A da un ordin
+  - A exprima preferințe
+  - A descrie persoane, locuri
+  - A relata la timpul prezent
+  - A participa la schimburi verbale orale/ scrise simple
+concepte:
+- id: lmo.l1-v-d1-1
+  domain: D1
+  title: Semne și indicatoare curente (locuri publice)
+  serves:
+  - V.CS.3.1
+  covers:
+  - D1.1
+- id: lmo.l1-v-d1-2
+  domain: D1
+  title: Anunțuri sau mesaje scrise în locuri publice
+  serves:
+  - V.CS.1.1
+  - V.CS.3.1
+  - V.CS.3.3
+  - V.CS.3.4
+  - V.CS.4.1
+  covers:
+  - D1.2
+  prerequisites:
+  - lmo.l1-v-d1-1
+- id: lmo.l1-v-d1-3
+  domain: D1
+  title: Pagini web ale unor locații turistice, planuri de oraș / muzeu, pliante, hărți, afișe turistice
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - lmo.l1-v-d1-2
+- id: lmo.l1-v-d2-1
+  domain: D2
+  title: 'Domenii de prioritate imediată: propria persoană, cumpărături, activități curente, timp liber, preferințe, relații sociale'
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D2.1
+- id: lmo.l1-v-d2-2
+  domain: D2
+  title: Personaje preferate
+  serves:
+  - V.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - lmo.l1-v-d2-1
+- id: lmo.l1-v-d2-3
+  domain: D2
+  title: Orașe și locuri din spațiul cultural respectiv
+  serves:
+  - V.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - lmo.l1-v-d2-2
+- id: lmo.l1-v-d2-4
+  domain: D2
+  title: Sărbători naționale
+  serves:
+  - V.CS.2.3
+  covers:
+  - D2.4
+  prerequisites:
+  - lmo.l1-v-d2-3
+- id: lmo.l1-v-d3-1
+  domain: D3
+  title: A cere și a oferi informații
+  serves:
+  - V.CS.1.3
+  - V.CS.3.2
+  covers:
+  - D3.1
+- id: lmo.l1-v-d3-2
+  domain: D3
+  title: A cere scuze
+  serves:
+  - V.CS.1.3
+  covers:
+  - D3.2
+  prerequisites:
+  - lmo.l1-v-d3-1
+- id: lmo.l1-v-d3-3
+  domain: D3
+  title: A mulțumi
+  serves:
+  - V.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - lmo.l1-v-d3-2
+- id: lmo.l1-v-d3-4
+  domain: D3
+  title: A da un ordin
+  serves:
+  - V.CS.1.3
+  covers:
+  - D3.4
+  prerequisites:
+  - lmo.l1-v-d3-3
+- id: lmo.l1-v-d3-5
+  domain: D3
+  title: A exprima preferințe
+  serves:
+  - V.CS.2.3
+  covers:
+  - D3.5
+  prerequisites:
+  - lmo.l1-v-d3-4
+- id: lmo.l1-v-d3-6
+  domain: D3
+  title: A descrie persoane, locuri
+  serves:
+  - V.CS.4.2
+  covers:
+  - D3.6
+  prerequisites:
+  - lmo.l1-v-d3-5
+- id: lmo.l1-v-d3-7
+  domain: D3
+  title: A relata la timpul prezent
+  serves:
+  - V.CS.2.2
+  covers:
+  - D3.7
+  prerequisites:
+  - lmo.l1-v-d3-6
+- id: lmo.l1-v-d3-8
+  domain: D3
+  title: A participa la schimburi verbale orale/ scrise simple
+  serves:
+  - V.CS.2.4
+  - V.CS.4.3
+  covers:
+  - D3.8
+  prerequisites:
+  - lmo.l1-v-d3-7

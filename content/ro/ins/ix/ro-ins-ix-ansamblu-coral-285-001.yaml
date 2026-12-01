@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-ansamblu-coral-285-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-ansamblu-coral-285-001
+title: 'Structura programei: Ansamblu coral, clasa a IX-a'
+concepts:
+- ins.ansamblu-coral-285-ix-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'În programa de Ansamblu coral (clasa a IX-a), competența specifică IX.CS.1.1 este formulată astfel: «Interpretează partiturile corale pe solfegiu și pe text». Cu ce competență generală se leagă?'
+  options:
+  - id: a
+    text: Transferă cunoștințele și tehnicile de cânt coral în contextul situațiilor specifice
+    feedback: Aceasta este formularea lui CG.2, dar IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Operează cu elemente specifice de limbaj, în abordarea creațiilor muzicale de gen
+  - id: c
+    text: Dobândește deprinderi de muncă în echipă
+    feedback: Aceasta este formularea lui CG.3, dar IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programa de Ansamblu coral, IX.CS.1.1 aparține CG.1, adică «Operează cu elemente specifice de limbaj, în abordarea creațiilor muzicale de gen».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Care dintre competențele specifice ale programei de Ansamblu coral (clasa a IX-a) se leagă de CG.1: «Operează cu elemente specifice de limbaj, în abordarea creațiilor muzicale de gen»?'
+  options:
+  - id: a
+    text: Operează cu diverse elemente de structură muzicală
+  - id: b
+    text: Redă vocal universuri sonore în limbi de cultură universală
+    feedback: Aceasta este IX.CS.2.1, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Utilizează corect, coerent și expresiv tehnicile de cânt vocal
+    feedback: Aceasta este IX.CS.2.2, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: IX.CS.1.2 se leagă de CG.1. Împreună cu IX.CS.1.2, aceeași competență generală mai cuprinde: IX.CS.1.1, IX.CS.1.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: 'Programa disciplinei **Ansamblu coral**, clasa a IX-a, are trei competențe generale și nouă competențe specifice. Disciplina are 3 ore pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (3 competențe specifice: IX.CS.1.1–IX.CS.1.3); CG.2 (3 competențe specifice: IX.CS.2.1–IX.CS.2.3); CG.3 (3 competențe specifice: IX.CS.3.1–IX.CS.3.3). Conținutul este organizat în patru domenii: **Elemente de limbaj verbo-muzical**; **Elemente de structură muzicală**; **Elemente de interpretare muzicală**; **Tehnici de interpretare vocală**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: La Ansamblu coral, clasa a IX-a, elementul de conținut «agogică» sprijină competența specifică IX.CS.1.3. În ce domeniu al programei se încadrează?
+  options:
+  - id: a
+    text: Elemente de structură muzicală
+    feedback: Domeniul «Elemente de structură muzicală» cuprinde alte elemente (de exemplu «motivul muzical»); «agogică» este în «Elemente de limbaj verbo-muzical».
+  - id: b
+    text: Elemente de limbaj verbo-muzical
+  - id: c
+    text: Elemente de interpretare muzicală
+    feedback: Domeniul «Elemente de interpretare muzicală» cuprinde alte elemente (de exemplu «indicații dirijorale»); «agogică» este în «Elemente de limbaj verbo-muzical».
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: «agogică» face parte din domeniul «Elemente de limbaj verbo-muzical».'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

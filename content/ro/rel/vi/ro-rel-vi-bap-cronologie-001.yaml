@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-vi-bap-cronologie-001
+title: Viața Domnului Isus în ordine
+lang: ro
+programme: ro-rel-bap-gimnaziu-vi
+grade: VI
+concepts:
+- rel.vi-d1-1
+serves:
+- VI.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu respectă ordinea cronologică a evenimentelor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Care temă urmează, în conținuturi, după „Nașterea și copilăria lui Isus Hristos”?
+  options:
+  - id: a
+    text: Înălțarea Domnului Isus la cer
+    feedback: Înălțarea Domnului Isus la cer apare mai departe în șir, după jertfa de pe cruce și biruința asupra morții.
+    misconception: ordine
+  - id: b
+    text: Țara Sfântă în vremea Domnului Isus
+    feedback: Aceasta este tema care precedă nașterea în șirul conținuturilor, nu cea care urmează.
+    misconception: ordine
+  - id: c
+    text: Începutul propovăduirii lui Isus Hristos
+  answer:
+    correct:
+    - c
+  on_correct: Temele urmează cronologia vieții lui Isus.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - VI.CS.1.1
+  difficulty: 2
+  prompt: Pune temele în ordinea din programă.
+  items:
+  - id: e1
+    text: Țara Sfântă în vremea Domnului Isus
+  - id: e2
+    text: Nașterea și copilăria lui Isus Hristos
+  - id: e3
+    text: Începutul propovăduirii lui Isus Hristos
+  - id: e4
+    text: Dovezi ale dumnezeirii lui Isus Hristos
+  - id: e5
+    text: Înălțarea Domnului Isus la cer
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Ordinea urmează viața și lucrarea Domnului Isus.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.1
+  prompt: Competența cere o **prezentare cronologică** a principalelor evenimente din viața și lucrarea Domnului Isus; conținuturile încep cu **Țara Sfântă în vremea Domnului Isus**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Cu ce temă încep conținuturile clasei a VI-a?
+  options:
+  - id: a
+    text: Înălțarea Domnului Isus la cer
+    feedback: Aceasta este una dintre ultimele teme ale primului domeniu, nu prima.
+    misconception: ordine
+  - id: b
+    text: Țara Sfântă în vremea Domnului Isus
+  - id: c
+    text: Nașterea și copilăria lui Isus Hristos
+    feedback: Aceasta urmează după tema despre Țara Sfântă; nu este prima.
+    misconception: ordine
+  answer:
+    correct:
+    - b
+  on_correct: Prima temă este despre Țara Sfântă.
+  review_card: true

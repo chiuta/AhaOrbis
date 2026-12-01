@@ -1,0 +1,114 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-pedagogie-digitala-047-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-fapt-opinie-047-001
+title: Fapt și opinie în mesajele media
+concepts:
+- ped.v3a047xii-d1-1
+- ped.v3a047xii-d5-2
+misconceptions:
+- id: conf-fapt-opinie
+  description: Elevul inversează sau neagă diferența dintre fapt (verificabil) și opinie (părere), sau crede că o informație este adevărată după aprecieri sau distribuiri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Care este diferența dintre un fapt și o opinie într-un mesaj media?
+  options:
+  - id: a
+    text: Faptul poate fi verificat, opinia exprimă o părere
+  - id: b
+    text: Opinia poate fi verificată, faptul exprimă o părere
+    feedback: 'Invers: faptul se poate verifica cu dovezi, iar opinia exprimă o părere.'
+    misconception: conf-fapt-opinie
+  - id: c
+    text: Nu există nicio diferență
+    feedback: 'Există diferență: faptul se verifică, opinia exprimă o părere.'
+    misconception: conf-fapt-opinie
+  answer:
+    correct:
+    - a
+  on_correct: 'Faptul poate fi verificat, iar opinia exprimă o părere sau o evaluare.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Dezinformare
+  - id: l2
+    text: Informare eronată
+  - id: l3
+    text: Amprentă digitală
+  - id: l4
+    text: Căutare laterală
+  right:
+  - id: r1
+    text: informație falsă răspândită cu intenția de a induce în eroare
+  - id: r2
+    text: informație falsă transmisă fără intenția de a înșela
+  - id: r3
+    text: urmele pe care le lăsăm prin activitatea online
+  - id: r4
+    text: verificarea unei surse prin consultarea altor surse despre ea
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  prompt: Un **fapt** poate fi verificat cu dovezi; o **opinie** exprimă o părere sau o evaluare. În mesajele media cele două se amestecă des, de aceea verificăm sursa și căutăm confirmarea în alte surse independente.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Vezi o știre șocantă pe o rețea socială. Care este un bun prim pas de verificare?
+  options:
+  - id: a
+    text: Caut aceeași informație în alte surse independente
+  - id: b
+    text: O distribui, ca alții să o verifice
+    feedback: 'Distribuirea unei informații neverificate poate răspândi dezinformarea.'
+    misconception: conf-fapt-opinie
+  - id: c
+    text: O cred dacă are multe aprecieri
+    feedback: 'Numărul de aprecieri nu dovedește că informația este adevărată.'
+    misconception: conf-fapt-opinie
+  answer:
+    correct:
+    - a
+  on_correct: 'Compararea cu alte surse independente este un prim pas de verificare.'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2

@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-x-alcani-001
+title: 'Alcanii: formula generală și formula moleculară'
+concepts:
+- chi.x-d2-2
+misconceptions:
+- id: alcan-alchena
+  description: Elevul confundă formula generală a alcanilor ($C_nH_{2n+2}$) cu cea a alchenelor ($C_nH_{2n}$).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Care este formula moleculară a alcanului cu **4 atomi de carbon**?
+  options:
+  - id: a
+    text: C₄H₁₀
+  - id: b
+    text: C₄H₈
+    feedback: C₄H₈ are formula $C_nH_{2n}$, specifică unei alchene.
+    misconception: alcan-alchena
+  - id: c
+    text: C₄H₁₂
+    feedback: Cu 4 atomi de carbon, un alcan nu poate avea mai mult de 10 atomi de hidrogen.
+  answer:
+    correct:
+    - a
+  on_correct: 'Alcanii au formula generală $C_nH_{2n+2}$: pentru $n=4$ obținem $C_4H_{10}$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.1
+  - X.CS.5.1
+  difficulty: 2
+  prompt: Un alcan are masa molară $30$ g/mol și conține $80\%$ carbon (procente de masă). Câți atomi de carbon are molecula? ($A_C=12$)
+  answer:
+    value: 2
+  verify:
+    sympy: 30*0.8/12
+  hints:
+  - Masa de carbon dintr-un mol este $80\%$ din $30$ g.
+  - Împarte masa de carbon la $12$.
+  on_correct: '$30\cdot0{,}8=24$ g carbon, adică $24/12=2$ atomi: etanul, $C_2H_6$.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.2
+  prompt: '**Alcanii** sunt hidrocarburi saturate aciclice cu formula generală $C_nH_{2n+2}$. Fiecare termen diferă de precedentul printr-o grupă $-CH_2-$ (serie omoloagă), iar punctele de fierbere cresc odată cu numărul de atomi de carbon.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Câți atomi de hidrogen are alcanul cu **5 atomi de carbon**?
+  answer:
+    value: 12
+  verify:
+    sympy: 2*5+2
+  hints:
+  - Folosește $C_nH_{2n+2}$ cu $n=5$.
+  on_correct: $2\cdot5+2=12$, deci pentanul este $C_5H_{12}$.
+  review_card: true
+serves:
+- X.CS.2.2
+- X.CS.3.1
+- X.CS.5.1

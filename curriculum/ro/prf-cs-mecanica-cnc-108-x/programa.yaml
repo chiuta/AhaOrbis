@@ -1,0 +1,508 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-mecanica-cnc-108-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Mecanică, operator la mașini cu comandă numerică, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 108: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Mecanică, operator la mașini cu comandă numerică (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_108_X_Mecanica_Op%20MCN.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 108 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 4 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (45 content headings in 4 module domains: 10 + 14 + 14 + 7; sub-points of the numbered outlines are joined in the item or listed by title, the minimum-resource lists, SPP outcome codes and methodological suggestions are left out). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 5: Realizarea desenului tehnic pentru organe de mașini; URÎ 8: Realizarea desenelor de ansamblu'
+- id: CG.2
+  text: 'URÎ 4: Măsurarea mărimilor tehnice specifice proceselor industriale'
+- id: CG.3
+  text: 'URÎ 11: Montarea sistemelor mecanice pentru transmiterea și transformarea mișcării'
+- id: CG.4
+  text: 'URÎ 7: Fabricarea reperelor pe mașini unelte convenționale'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Desen tehnic aplicat (78 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Măsurări tehnice (52 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Transmisii mecanice și mecanisme (52 ore pe an)'
+- id: X.CS.4.1
+  cg: CG.4
+  text: 'Modulul IV: Tehnologia așchierii pe mașini unelte convenționale (78 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Desen tehnic aplicat'
+  items:
+  - 'Reprezentarea și cotarea organelor de asamblare și a asamblărilor folosite în construcția de mașini: Reprezentarea asamblărilor nituite; Reprezentarea asamblărilor sudate; Reprezentarea asamblărilor filetate; Reprezentarea asamblărilor prin pene; Reprezentarea asamblărilor cu elemente elastice'
+  - 'Reprezentarea și cotarea organelor de transmitere a mișcării de rotație și a puterii mecanice: Reprezentarea și cotarea arborilor și axelor; Reprezentarea asamblărilor prin caneluri (arbori și butuci canelați); Reprezentarea lagărelor; Reprezentarea roților dințate și roților pentru curea, cablu și lanț; Reprezentarea angrenajelor; Reprezentarea transmisiilor prin elemente flexibile'
+  - Reguli de reprezentare pentru desenele de ansamblu
+  - Poziționarea pieselor componente
+  - 'Cotarea desenelor de ansamblu: Cotarea dimensiunilor de gabarit; Cotarea dimensiunilor de legătură; Cotarea dimensiunilor nominale și câmpurile de toleranță; Cotarea dimensiunilor realizate la montare; Cotarea dimensiunilor pozițiilor extreme'
+  - 'Tabelul de componență, indicatorul redus și inscripționarea desenelor de ansamblu: Tabelul de componență; Indicatorul redus; Inscripționarea desenelor de ansamblu'
+  - 'Întocmirea desenului de ansamblu după model (releveu): Identificarea unui ansamblu model; Stabilirea poziției de reprezentare a unui ansamblu model; Întocmirea schițelor pieselor componente; Întocmirea schiței de ansamblu; Întocmirea desenului de ansamblu la scară; Întocmirea desenelor la scară pentru toate piesele componente; Reprezentarea unor ansambluri și a pieselor componente; Extragerea de piese dintr-un desen de ansamblu'
+  - Notarea pe desen a materialelor pentru executarea pieselor componente dintr-un ansamblu
+  - 'Citirea și interpretarea desenelor tehnice: Citirea desenelor de execuție; Citirea desenelor de ansamblu și de montaj'
+  - 'Desene speciale: Desene de construcții metalice; Desene de operații; Scheme cinematice; Desene de instalații industriale'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Măsurări tehnice'
+  items:
+  - 'Noțiuni fundamentale din teoria măsurătorilor: mărimi fizice; unități de măsură; Sistemul Internațional de Unități de măsură; multiplii și submultiplii; procesul de măsurare: mijloace de măsurare, metode de măsurare; erori de măsurare - tipuri, cauze, relații matematice de determinare'
+  - 'Măsurarea și controlul dimensiunilor liniare: unități de măsură; măsuri terminale, instrumente de măsurare a lungimilor: șublere, micrometre, comparatoare'
+  - Măsurarea și controlul unghiurilor (noțiunea de unghi, unități de măsură, mijloace de măsurare și control a unghiurilor, măsurarea și controlul unghiurilor cu raportoare și cu măsuri terminale)
+  - 'Măsurarea și controlul suprafețelor (noțiunea de suprafață, unități de măsură, mijloace de măsurare și control a ariei suprafețelor: planimetre)'
+  - 'Măsurarea maselor (noțiunea de masă, unități de măsură, mijloace de măsurare și control a maselor: balanțe); Măsurarea forțelor (noțiunea de forță, unități de măsură, mijloace de măsurare și control a forțelor: dinamometre)'
+  - 'Măsurarea presiunilor (noțiunea de presiune, unități de măsură, mijloace de măsurare și control a presiunilor în funcție de valoarea presiunii: barometru, manometru, vaccumetru)'
+  - 'Măsurarea debitului (noțiunea de debit, unități de măsură, mijloace de măsurare și control a debitului: debitmetre, apometre)'
+  - 'Măsurarea mărimilor cinematice: măsurarea vitezei (noțiunea de viteză liniară și unghiulară, unități de măsură, mijloace de măsurare și control a vitezei liniare și unghiulare); măsurarea turației (noțiunea de turație, unități de măsură, mijloace de măsurare și control a turației: turometru); măsurarea accelerației (noțiunea de accelerație, unități de măsură, mijloace de măsurare și control a accelerației: accelerometre)'
+  - 'Măsurarea temperaturii (scări de temperatură, unități de măsură, mijloace de măsurare și control a temperaturii: termometre)'
+  - 'Măsurarea și controlul filetelor: elementele filetelor; instrumente folosite la măsurarea și controlul filetelor: calibre, micrometre, șublere, comparatoare, șabloane; Măsurarea și controlul roților dințate: instrumente de măsurare și control a roților dințate: șublere, micrometre, șabloane, calibre'
+  - 'Mijloace de măsurat și verificat mărimi electrice: aparate analogice pentru măsurarea mărimilor electrice (principiul general de funcționare, tipuri constructive, simboluri folosite pentru marcare, caracteristici tehnice și metrologice, domenii de măsurare); aparate digitale pentru măsurarea mărimilor electrice (principiul general de funcționare, tipuri constructive, simboluri folosite pentru marcare, caracteristici tehnice și metrologice, domenii de măsurare)'
+  - 'Măsurarea intensității curentului electric: unități de măsură, metode de măsurare directe și indirecte, aparate pentru măsurarea intensității: ampermetre de curent continuu, ampermetre de curent alternativ, multimetre analogice sau digitale, montarea ampermetrelor în circuit; măsurarea tensiunii electrice: unități de măsură, metode de măsurare, aparate pentru măsurarea tensiunii: voltmetre de tensiune continuă, voltmetre de tensiune alternativă, multimetre analogice sau digitale, montarea voltmetrelor în circuit; măsurarea rezistenței electrice: unități de măsură, metode de măsurare: directă, indirectă, aparate pentru măsurarea rezistenței: ohmetre analogice sau digitale, megaohmetre, multimetre analogice și digitale; măsurarea puterii electrice: unități de măsură, metode de măsurare, aparate pentru măsurarea puterii electrice: wattmetre; măsurarea energiei active: unități de măsură, aparate pentru măsurarea energiei: contoare de energie electrică'
+  - Norme de SSM, de protecția mediului și PSI specifice operațiilor de măsurare și control utilizate pentru realizarea pieselor conform documentației tehnice
+  - 'Precizia prelucrării și a asamblării pieselor: precizia dimensională (dimensiuni, abateri, toleranțe; ajustaje); precizia formei geometrice a suprafețelor, abateri de formă; precizia poziției suprafețelor, abateri de poziție; rugozitatea suprafețelor'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Transmisii mecanice și mecanisme'
+  items:
+  - 'Transmisii mecanice: (definiție, clasificare, caracteristici principale ale transmisiilor mecanice)'
+  - 'Transmisii prin curele și cabluri: elemente componente: curele de transmisie și cabluri (definiție, clasificare, tipuri constructive, avantaje și dezavantaje, materiale de execuție); principiul de funcționare (rol, exemple de transmisii prin curea și cablu, clasificare, domenii de utilizare, variatoare de turație cu curea); montarea și demontarea transmisiilor cu curele și a transmisiilor prin cabluri, verificarea montajului, recomandări de exploatare; norme referitoare la SSM, PSI și protecția mediului'
+  - 'Transmisii prin lanțuri: elemente componente: lanțuri, roțile pentru lanțuri (definiție, clasificarea lanțurilor, materiale de execuție, avantaje); principiul de funcționare (rol, exemple de transmisii prin lanțuri, avantajele și dezavantajele utilizării acestor transmisii, domenii de utilizare); montarea și demontarea transmisiilor prin lanțuri, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Transmisii prin roți de fricțiune: elemente componente: roți de fricțiune (materiale de execuție, tipuri constructive); principiul de funcționare (rol, avantajele și dezavantajele utilizării acestor transmisii, domenii de utilizare, clasificare, elemente de calcul, variatoare și inversoare de turație); montarea și demontarea transmisiilor cu roți de fricțiune, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Transmisii cu roți dințate: elemente componente: roți dințate (clasificare, elementele geometrice ale roților dințate și ale unui angrenaj, materiale de execuție); principiul de funcționare (rol, definiția angrenajului, avantajele și dezavantajele utilizării transmisiei prin angrenare, clasificarea angrenajelor dințate, domenii de utilizare); angrenaje cu roți dințate cilindrice; angrenaje cu roți dințate conice; angrenaje cu șurub - melc și roată melcată; montarea și demontarea transmisiilor cu roți dințate, defecte apărute la asamblarea roților dințate, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Mecanisme: definiție, elemente componente ale unui mecanism, clasificarea mecanismelor, elemente cinematice, lanțuri cinematice'
+  - 'Mecanisme pentru transformarea mișcării de rotație în mișcare rectilinie continuă: mecanismul șurub - piuliță: elemente componente, materiale utilizate; avantaje și dezavantaje, schema de funcționare, clasificare; exemple de utilizare: cricul, menghina, presa manuală pentru îndreptat bare și profile, micrometrul; montarea și demontarea mecanismelor șurub - piuliță, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Mecanismul pinion-cremalieră: elemente componente, materiale utilizate; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor pinion - cremalieră, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Mecanisme pentru transformarea mișcării de rotație în mișcare rectilinie alternativă: mecanismul bielă-manivelă: schema mecanismului bielă-manivelă, elemente componente, roluri funcționale; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor bielă-manivelă (montarea pistoanelor, montarea bielei, montarea arborelui, montarea volanților), verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Mecanismul cu culisă: elemente componente; tipuri de mecanisme cu culisă: cu culisă oscilantă, cu culisă rotativă, cu culisă de translație; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor cu culisă, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Mecanisme de transformare a mișcării de rotație continuă în mișcare de rotație intermitentă: mecanismul cu clichet: schema mecanismului cu clichet, elemente componente, materiale utilizate; tipuri de mecanisme cu clichet; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor cu clichet, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Mecanismul cu cruce de Malta: schema mecanismului cu cruce de Malta, elemente componente, materiale utilizate; tipuri de mecanisme cu cruce de Malta; avantajele și dezavantajele utilizării acestor mecanisme; domenii de utilizare; montarea și demontarea mecanismelor cu cruce de Malta, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Mecanisme diverse: mecanisme cu came: variante constructive, avantajele și dezavantajele mecanismelor cu came, elemente componente, materiale utilizate; domenii de utilizare; montarea și demontarea mecanismelor cu came, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+  - 'Mecanisme patrulatere: variante constructive, avantajele și dezavantajele mecanismelor patrulatere, elemente componente, materiale utilizate; domenii de utilizare; montarea și demontarea mecanismelor patrulatere, verificarea montajului, recomandări de exploatare; norme specifice referitoare la SSM, PSI și protecția mediului'
+- id: D4
+  area: Tehnologii
+  title: 'Modulul IV: Tehnologia așchierii pe mașini unelte convenționale'
+  items:
+  - 'Mașini specifice prelucrării prin strunjire, frezare, rectificare: parametrii de fabricație: datele tehnologice; geometria tăietoare; forța de așchiere; productivitatea așchierii și cea a mașinilor și utilajelor; volumul de așchii în unitatea de timp; timp de bază; costuri de fabricație'
+  - 'Scule așchietoare utilizate la strunjire, frezare, rectificare: părți componente, mărimi caracteristice; materiale folosite pentru confecționarea sculelor; construcția sculelor așchietoare'
+  - 'Procesul de așchiere: tipuri de așchii; mișcări executate în procesul de așchiere; parametrii regimului de așchiere, alegerea parametrilor regimului de așchiere; adaosuri de prelucrare; tipuri de suprafețe prelucrate prin așchiere'
+  - 'Documentația tehnică: fișa tehnologică de execuție a piesei; schema cinematică; cărți tehnice'
+  - 'Dispozitive și verificatoare utilizate la prelucrarea prin strunjire, frezare, rectificare: schemele așezării pieselor în dispozitive; baze (baze inițiale, baze de așezare, baze de măsurare, baze tehnologice, baze constructive), erori de bazare, stabilirea bazelor necesare prelucrării; clasificarea dispozitivelor; elementele component ale dispozitivelor: elemente de așezare, elemente de strângere, elemente de indexare, corpul dispozitivului; dispozitive universale: menghine, mese rotative, capete divizoare, universalul, altele; sisteme de prindere a sculei pe mașini de strunjit, frezat, rectificat; sisteme de prindere a piesei pe mașini de strunjit, frezat, rectificat'
+  - 'Tehnologia de realizare a pieselor pe mașini de strunjit, frezat, rectificat: tehnologia prelucrării prin așchiere pe mașini de strunjit (prelucrarea suprafețelor plane, a suprafețelor de rotație exterioare, a suprafețelor de rotație interioare și a filetelor prin strunjire); pe mașini de frezat (prelucrarea suprafețelor plane și a canalelor de pană prin frezare); pe mașini de rectificat (prelucrarea suprafețelor plane, a suprafețelor de rotație exterioare și interioare prin rectificare), fiecare cu: scheme tehnologice utilizate, mașini unelte folosite, scule și dispozitive, alegerea parametrilor regimului de așchiere, verificarea și controlul suprafețelor prelucrate, norme de sănătate și securitate în muncă, protecția mediului, PSI'
+  - 'Prelucrări artistice: bijuterii, obiecte decorative prin operații de strunjire, frezare, rectificare (piese prelucrate, mașini unelte folosite, scule și dispozitive, parametrii regimului de așchiere, verificarea și controlul pieselor prelucrate, norme de sănătate și securitate în muncă, protecția mediului, PSI)'
+concepte:
+- id: prf.108x-d1-1
+  domain: D1
+  title: Reprezentarea și cotarea organelor de asamblare și a asamblărilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.108x-d1-2
+  domain: D1
+  title: Reprezentarea și cotarea organelor de transmitere a mișcării și a puterii
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.108x-d1-1
+- id: prf.108x-d1-3
+  domain: D1
+  title: Reguli de reprezentare pentru desenele de ansamblu
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.108x-d1-2
+- id: prf.108x-d1-4
+  domain: D1
+  title: Poziționarea pieselor componente într-un desen de ansamblu
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.108x-d1-3
+- id: prf.108x-d1-5
+  domain: D1
+  title: Cotarea desenelor de ansamblu
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.108x-d1-4
+- id: prf.108x-d1-6
+  domain: D1
+  title: Tabelul de componență, indicatorul redus și inscripționarea
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.108x-d1-5
+- id: prf.108x-d1-7
+  domain: D1
+  title: Întocmirea desenului de ansamblu după model (releveu)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.108x-d1-6
+- id: prf.108x-d1-8
+  domain: D1
+  title: Notarea materialelor pieselor componente pe desen
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.108x-d1-7
+- id: prf.108x-d1-9
+  domain: D1
+  title: Citirea și interpretarea desenelor tehnice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.108x-d1-8
+- id: prf.108x-d1-10
+  domain: D1
+  title: 'Desene speciale: construcții metalice, operații, scheme cinematice, instalații'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - prf.108x-d1-9
+- id: prf.108x-d2-1
+  domain: D2
+  title: Noțiuni fundamentale din teoria măsurătorilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.108x-d2-2
+  domain: D2
+  title: Măsurarea și controlul dimensiunilor liniare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.108x-d2-1
+- id: prf.108x-d2-3
+  domain: D2
+  title: Măsurarea și controlul unghiurilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.108x-d2-2
+- id: prf.108x-d2-4
+  domain: D2
+  title: Măsurarea și controlul suprafețelor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.108x-d2-3
+- id: prf.108x-d2-5
+  domain: D2
+  title: Măsurarea maselor și a forțelor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.108x-d2-4
+- id: prf.108x-d2-6
+  domain: D2
+  title: Măsurarea presiunilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.108x-d2-5
+- id: prf.108x-d2-7
+  domain: D2
+  title: Măsurarea debitului
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.108x-d2-6
+- id: prf.108x-d2-8
+  domain: D2
+  title: Măsurarea mărimilor cinematice (viteză, turație, accelerație)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.8
+  prerequisites:
+  - prf.108x-d2-7
+- id: prf.108x-d2-9
+  domain: D2
+  title: Măsurarea temperaturii
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.9
+  prerequisites:
+  - prf.108x-d2-8
+- id: prf.108x-d2-10
+  domain: D2
+  title: Măsurarea și controlul filetelor și al roților dințate
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.10
+  prerequisites:
+  - prf.108x-d2-9
+- id: prf.108x-d2-11
+  domain: D2
+  title: Aparate analogice și digitale pentru mărimi electrice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.11
+  prerequisites:
+  - prf.108x-d2-10
+- id: prf.108x-d2-12
+  domain: D2
+  title: Măsurarea curentului, tensiunii, rezistenței, puterii și energiei electrice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.12
+  prerequisites:
+  - prf.108x-d2-11
+- id: prf.108x-d2-13
+  domain: D2
+  title: Norme de SSM, protecția mediului și PSI la măsurare și control
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.13
+  prerequisites:
+  - prf.108x-d2-12
+- id: prf.108x-d2-14
+  domain: D2
+  title: Precizia prelucrării și a asamblării pieselor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.14
+  prerequisites:
+  - prf.108x-d2-13
+- id: prf.108x-d3-1
+  domain: D3
+  title: 'Transmisii mecanice: definiție, clasificare, caracteristici'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.108x-d3-2
+  domain: D3
+  title: Transmisii prin curele și cabluri
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.108x-d3-1
+- id: prf.108x-d3-3
+  domain: D3
+  title: Transmisii prin lanțuri
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.108x-d3-2
+- id: prf.108x-d3-4
+  domain: D3
+  title: Transmisii prin roți de fricțiune
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.108x-d3-3
+- id: prf.108x-d3-5
+  domain: D3
+  title: Transmisii cu roți dințate
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.108x-d3-4
+- id: prf.108x-d3-6
+  domain: D3
+  title: 'Mecanisme: definiție, elemente, clasificare'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.108x-d3-5
+- id: prf.108x-d3-7
+  domain: D3
+  title: Mecanismul șurub-piuliță
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.108x-d3-6
+- id: prf.108x-d3-8
+  domain: D3
+  title: Mecanismul pinion-cremalieră
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.108x-d3-7
+- id: prf.108x-d3-9
+  domain: D3
+  title: Mecanismul bielă-manivelă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.108x-d3-8
+- id: prf.108x-d3-10
+  domain: D3
+  title: Mecanismul cu culisă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.108x-d3-9
+- id: prf.108x-d3-11
+  domain: D3
+  title: Mecanismul cu clichet
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.11
+  prerequisites:
+  - prf.108x-d3-10
+- id: prf.108x-d3-12
+  domain: D3
+  title: Mecanismul cu cruce de Malta
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.12
+  prerequisites:
+  - prf.108x-d3-11
+- id: prf.108x-d3-13
+  domain: D3
+  title: Mecanisme cu came
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.13
+  prerequisites:
+  - prf.108x-d3-12
+- id: prf.108x-d3-14
+  domain: D3
+  title: Mecanisme patrulatere
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.14
+  prerequisites:
+  - prf.108x-d3-13
+- id: prf.108x-d4-2
+  domain: D4
+  title: 'Mașini-unelte pentru strunjire, frezare, rectificare: parametrii de fabricație'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.1
+- id: prf.108x-d4-3
+  domain: D4
+  title: Scule așchietoare pentru strunjire, frezare, rectificare
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - prf.108x-d4-2
+- id: prf.108x-d4-1
+  domain: D4
+  title: Procesul de așchiere și parametrii regimului de așchiere
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - prf.108x-d4-3
+- id: prf.108x-d4-4
+  domain: D4
+  title: 'Documentația tehnică: fișa tehnologică, schema cinematică, cărți tehnice'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.4
+  prerequisites:
+  - prf.108x-d4-1
+- id: prf.108x-d4-5
+  domain: D4
+  title: Dispozitive și verificatoare pentru strunjire, frezare, rectificare
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.5
+  prerequisites:
+  - prf.108x-d4-4
+- id: prf.108x-d4-6
+  domain: D4
+  title: Tehnologia de realizare a pieselor pe strung, freză, mașină de rectificat
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.6
+  prerequisites:
+  - prf.108x-d4-5
+- id: prf.108x-d4-7
+  domain: D4
+  title: 'Prelucrări artistice: bijuterii și obiecte decorative'
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.7
+  prerequisites:
+  - prf.108x-d4-6

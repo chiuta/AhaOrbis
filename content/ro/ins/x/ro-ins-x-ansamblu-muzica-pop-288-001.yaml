@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-ansamblu-muzica-pop-288-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-ansamblu-muzica-pop-288-001
+title: 'Structura programei: Ansamblu muzică pop, clasa a X-a'
+concepts:
+- ins.ansamblu-muzica-pop-288-x-d1-2
+- ins.ansamblu-muzica-pop-288-x-d1-4
+- ins.ansamblu-muzica-pop-288-x-d1-5
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: În tabelul competențelor din programa de Ansamblu muzică pop (clasa a X-a), rândul X.CS.2.2 — «Construiește coerent interpretarea prin integrarea elementelor muzicale, dramatice și expresive» — este plasat sub care competență generală?
+  options:
+  - id: a
+    text: Transferarea cunoștințelor și a tehnicilor de cânt în ansamblul orchestral în contextul situațiilor specifice, prin aplicarea cunoștințelor de tehnică instrumentală, de frazare și de echilibru sonor în contextul ansamblului
+  - id: b
+    text: Operarea cu elemente de limbaj specific ansamblului de muzică pop
+    feedback: Aceasta este CG.1; X.CS.2.2 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea capacității de colaborare și sincronizare muzicală în cadrul formației de muzică jazz/pop
+    feedback: Aceasta este CG.3; X.CS.2.2 se leagă de CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Rândul X.CS.2.2 este sub CG.2: «Transferarea cunoștințelor și a tehnicilor de cânt în ansamblul orchestral în contextul situațiilor specifice, prin aplicarea cunoștințelor de tehnică instrumentală, de frazare și de echilibru sonor în contextul ansamblului».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.3.2
+  difficulty: 2
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică X.CS.3.2: «Manifestă atitudine responsabilă și deschisă în activitățile de grup și de ansamblu»?'
+  options:
+  - id: a
+    text: Dezvoltarea capacității de colaborare și sincronizare muzicală în cadrul formației de muzică jazz/pop
+  - id: b
+    text: Operarea cu elemente de limbaj specific ansamblului de muzică pop
+    feedback: Aceasta este CG.1; X.CS.3.2 se leagă de CG.3.
+    misconception: cg-confundata
+  - id: c
+    text: Transferarea cunoștințelor și a tehnicilor de cânt în ansamblul orchestral în contextul situațiilor specifice, prin aplicarea cunoștințelor de tehnică instrumentală, de frazare și de echilibru sonor în contextul ansamblului
+    feedback: Aceasta este CG.2; X.CS.3.2 se leagă de CG.3.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programa clasei a X-a, X.CS.3.2 se leagă de CG.3: «Dezvoltarea capacității de colaborare și sincronizare muzicală în cadrul formației de muzică jazz/pop».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: 'Pe scurt, despre programa de **Ansamblu muzică pop** din clasa a X-a (anexa nr. 288): 3 competențe generale, 9 competențe specifice, 3 domenii de conținut. Disciplina are 3 ore pe săptămână în această clasă. Codul X.CS.2.1 se descompune așa: X = clasa, CS = competență specifică, 2 = grupul (CG.2), 1 = poziția în grup. Înainte de orice exercițiu, spune în ce domeniu stă tema, apoi care competență specifică o acoperă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 3
+  prompt: Din ce domeniu de conținut al programei de Ansamblu muzică pop, clasa a X-a, face parte «Relația acord - melodie»?
+  options:
+  - id: a
+    text: Noțiuni muzicale generale
+  - id: b
+    text: Limbajul muzical tonal și modal. Ritmul muzical
+    feedback: «Relația acord - melodie» nu se află în domeniul «Limbajul muzical tonal și modal. Ritmul muzical»; caută-l în «Noțiuni muzicale generale».
+  - id: c
+    text: Pattern-uri ritmice și meloritmice
+    feedback: «Relația acord - melodie» nu se află în domeniul «Pattern-uri ritmice și meloritmice»; caută-l în «Noțiuni muzicale generale».
+  answer:
+    correct:
+    - a
+  on_correct: «Relația acord - melodie» face parte din domeniul «Noțiuni muzicale generale».
+  review_card: true
+serves:
+- X.CS.1.2
+- X.CS.2.1
+- X.CS.2.2
+- X.CS.3.2

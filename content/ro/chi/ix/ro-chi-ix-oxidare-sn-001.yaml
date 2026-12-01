@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-sn-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-ix-oxidare-sn-001
+title: Numărul de oxidare în combinații cu oxigen
+concepts:
+- chi.ix-d1-3
+- chi.ix-d1-1
+misconceptions:
+- id: ion-ca-neutru
+  description: Elevul crede că suma numerelor de oxidare dintr-un ion poliatomic este $0$, ca la o moleculă neutră, în loc să fie egală cu sarcina ionului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: În laborator se folosește o soluție de acid sulfuric, care conține ionul sulfat $\mathrm{SO_4^{2-}}$. Care este suma numerelor de oxidare ale atomilor din acest ion?
+  options:
+  - id: a
+    text: $0$
+    feedback: Suma este $0$ doar pentru o specie neutră; ionul sulfat are sarcina $2-$.
+    misconception: ion-ca-neutru
+  - id: b
+    text: $-2$
+  - id: c
+    text: $+6$
+    feedback: Valoarea $+6$ este numărul de oxidare al sulfului, nu suma pentru tot ionul.
+  answer:
+    correct:
+    - b
+  on_correct: 'Pentru un ion, suma numerelor de oxidare este egală cu sarcina ionului: $-2$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: 'Care este numărul de oxidare al sulfului în ionul $\mathrm{SO_4^{2-}}$ (O: $-2$)?'
+  answer:
+    value: 6
+  verify:
+    sympy: -2+8
+  hints:
+  - Scrie ecuația $x+4\cdot(-2)=-2$, pentru că ionul are sarcina $2-$.
+  on_correct: $x-8=-2$, deci $x=+6$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: '**Număr de oxidare**: sarcina formală a unui atom dintr-o combinație. Pentru o moleculă neutră suma numerelor de oxidare este $0$; pentru un ion poliatomic (de exemplu $\mathrm{SO_4^{2-}}$, $\mathrm{NO_3^-}$, $\mathrm{ClO_3^-}$) suma este egală cu sarcina ionului. Oxigenul are de regulă $-2$. Aceste reguli se folosesc la identificarea speciilor care se oxidează sau se reduc într-o reacție.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: 'Care este numărul de oxidare al clorului în ionul clorat $\mathrm{ClO_3^-}$ (O: $-2$)?'
+  answer:
+    value: 5
+  verify:
+    sympy: -1+6
+  hints:
+  - Suma numerelor de oxidare este egală cu sarcina ionului, adică $-1$.
+  on_correct: $x+3\cdot(-2)=-1$, deci $x=+5$.
+serves:
+- IX.CS.1.1

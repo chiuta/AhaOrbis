@@ -1,0 +1,295 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ist-cs-stsoc-ix
+  country: RO
+  lang: ro
+  discipline: ist
+  variant: tc+cs
+  title: Istorie. Istorie universală, clasa a IX-a, TC+CS, filiera teoretică, profilul umanist, specializarea științe sociale
+  grades:
+  - IX
+  hours_per_week:
+    IX: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Istorie. Istorie universală, clasa a IX-a, trunchi comun și curriculum de specialitate (TC+CS), filiera teoretică, profilul umanist, specializarea științe sociale – anexa nr. 37
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 37
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: All 4 CG, all 8 CS of class IX, the weekly hours (from the presentation note) and the content table (numbered domains and numbered content headings) were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 37). Items are the numbered headings (e.g. 2.1); the bullets under them, the case studies and the methodological suggestions are not modelled. CS texts stop before the learning-activity examples. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Source is the edupedu.ro copy of the Monitorul Oficial.
+competente_generale:
+- id: CG.1
+  text: Analizarea evenimentelor și proceselor istorice, folosind reperele de timp și spațiu, conceptele și limbajul specific istoriei, pentru a elabora explicații și interpretări argumentate
+- id: CG.2
+  text: Formularea de argumente și judecăți de valoare folosind informațiile din surse care prezintă perspective multiple asupra evenimentelor și proceselor istorice
+- id: CG.3
+  text: Valorificarea experienței istorice și a diversității culturale pentru argumentarea atitudinilor civice
+- id: CG.4
+  text: Utilizarea gândirii critice și a strategiilor de învățare autonomă, colaborativă și continuă folosind exemple din istorie
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Utilizarea reperelor de timp și spațiu în relatarea evenimentelor și proceselor istorice din epocile studiate
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Explicarea relației cauză-efect într-o succesiune de evenimente și procese istorice
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Recunoașterea tipurilor de surse istorice pentru a le valorifica în diverse contexte de viață
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Extragerea informațiilor din surse diferite pe baza unor repere istorice
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Descrierea evoluției formelor de organizare politică în epoci istorice diferite
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Recunoașterea elementelor civice și culturale care contribuie la identitatea Europei contemporane
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Selectarea surselor necesare pentru prezentarea unui eveniment și/sau proces istoric
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Organizarea informațiilor din mai multe surse pentru realizarea unui proiect
+domenii:
+- id: D1
+  area: Om și societate
+  title: Laboratorul istoriei
+  items:
+  - Timp, spațiu istoric, concepte
+  - Surse istorice
+- id: D2
+  area: Om și societate
+  title: Zorii civilizației
+  items:
+  - Repere ale Preistoriei
+  - Mesopotamia și Egiptul Antic. Structuri politice, societate și economie
+  - Cultura Orientului Antic
+- id: D3
+  area: Om și societate
+  title: 'Originile civilizației europene: modele politice și culturale în lumea greco-romană'
+  items:
+  - Colonizarea greacă. Polisul și formele de guvernare –
+  - Grecii între alianțe și războaie. Alexandru Macedon
+  - 'Roma antică. De la Regalitate la Imperiu: expansiune și romanizare'
+  - Modele culturale în lumea greco-romană
+- id: D4
+  area: Om și societate
+  title: Geneza lumii medievale
+  items:
+  - Impactul marilor migrații. Europa Apuseană de la
+  - 'Imperiul Bizantin: instituții, religie și cultură'
+  - Islamul și expansiunea arabă
+- id: D5
+  area: Om și societate
+  title: Credință, putere și cunoaștere în lumea medievală
+  items:
+  - Societate, mentalități și viață cotidiană. Lumea urbană
+  - Biserica în Evul Mediu
+  - Cruciadele. Ciocnirea civilizațiilor
+  - 'Evoluții politice: centralizarea statală'
+  - Timpul catedralelor. Moștenirea culturală a Europei medievale
+  - 'Declinul Evului Mediu: războaie, foamete, epidemii'
+- id: D6
+  area: Om și societate
+  title: Lumea în mișcare. Tranziția spre Modernitate
+  items:
+  - Cursa pentru mirodenii. Marile descoperiri geografice
+  - Omul - măsura tuturor lucrurilor. Umanismul și
+  - Reforma religioasă și impactul ei asupra Europei
+  - Statul sunt Eu! Absolutismul monarhic
+concepte:
+- id: ist.ix-d1-1
+  domain: D1
+  title: Timp, spațiu istoric, concepte
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: ist.ix-d1-2
+  domain: D1
+  title: Surse istorice
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ist.ix-d1-1
+- id: ist.ix-d2-1
+  domain: D2
+  title: Repere ale Preistoriei
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: ist.ix-d2-2
+  domain: D2
+  title: Mesopotamia și Egiptul Antic. Structuri politice, societate și economie
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ist.ix-d2-1
+- id: ist.ix-d2-3
+  domain: D2
+  title: Cultura Orientului Antic
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ist.ix-d2-2
+- id: ist.ix-d3-1
+  domain: D3
+  title: Colonizarea greacă. Polisul și formele de guvernare –
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D3.1
+- id: ist.ix-d3-2
+  domain: D3
+  title: Grecii între alianțe și războaie. Alexandru Macedon
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ist.ix-d3-1
+- id: ist.ix-d3-3
+  domain: D3
+  title: 'Roma antică. De la Regalitate la Imperiu: expansiune și romanizare'
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ist.ix-d3-2
+- id: ist.ix-d3-4
+  domain: D3
+  title: Modele culturale în lumea greco-romană
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ist.ix-d3-3
+- id: ist.ix-d4-1
+  domain: D4
+  title: Impactul marilor migrații. Europa Apuseană de la
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D4.1
+- id: ist.ix-d4-2
+  domain: D4
+  title: 'Imperiul Bizantin: instituții, religie și cultură'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ist.ix-d4-1
+- id: ist.ix-d4-3
+  domain: D4
+  title: Islamul și expansiunea arabă
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ist.ix-d4-2
+- id: ist.ix-d5-1
+  domain: D5
+  title: Societate, mentalități și viață cotidiană. Lumea urbană
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D5.1
+- id: ist.ix-d5-2
+  domain: D5
+  title: Biserica în Evul Mediu
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ist.ix-d5-1
+- id: ist.ix-d5-3
+  domain: D5
+  title: Cruciadele. Ciocnirea civilizațiilor
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D5.3
+  prerequisites:
+  - ist.ix-d5-2
+- id: ist.ix-d5-4
+  domain: D5
+  title: 'Evoluții politice: centralizarea statală'
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ist.ix-d5-3
+- id: ist.ix-d5-5
+  domain: D5
+  title: Timpul catedralelor. Moștenirea culturală a Europei medievale
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D5.5
+  prerequisites:
+  - ist.ix-d5-4
+- id: ist.ix-d5-6
+  domain: D5
+  title: 'Declinul Evului Mediu: războaie, foamete, epidemii'
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D5.6
+  prerequisites:
+  - ist.ix-d5-5
+- id: ist.ix-d6-1
+  domain: D6
+  title: Cursa pentru mirodenii. Marile descoperiri geografice
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D6.1
+- id: ist.ix-d6-2
+  domain: D6
+  title: Omul - măsura tuturor lucrurilor. Umanismul și
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ist.ix-d6-1
+- id: ist.ix-d6-3
+  domain: D6
+  title: Reforma religioasă și impactul ei asupra Europei
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D6.3
+  prerequisites:
+  - ist.ix-d6-2
+- id: ist.ix-d6-4
+  domain: D6
+  title: Statul sunt Eu! Absolutismul monarhic
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D6.4
+  prerequisites:
+  - ist.ix-d6-3

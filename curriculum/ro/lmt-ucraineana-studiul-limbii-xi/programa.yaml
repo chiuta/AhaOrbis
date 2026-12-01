@@ -1,0 +1,347 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted; a teacher / native speaker of the language must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-ucraineana-studiul-limbii-xi
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: tc
+  title: Limba și literatura ucraineană maternă, Studiul limbii (TC), clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 139A: Programa școlară Limba și literatura ucraineană maternă, Studiul limbii (TC), clasa a XI-a (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_139A_Limba_si_literatura_ucraineana_XI_Studiul_limbii_TC.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the copy of the project published on rocnee.eu on 21 May 2026 (Anexa nr. 139A); it is a consultation draft with no order number, so the status stays draft-consultation and it was not compared with any approved text. The file has an A (Romanian translation) and a B (original-language) version; built from A, B not read. Taken over: the general competences, all specific competences (16 CS; spelling normalised to comma-below diacritics, extraction spacing repaired) and the content domains as the project's condensation (domain names and item titles; some sub-items of the 'Conținuturi' table appear as separate items; the specialisation (CS) column and the deepening activities were not extracted). Not extracted: the activity examples, the methodological suggestions and the references. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The class is stated by the file name and the class headers. The lesson is AI-drafted, written in Romanian, and needs review by a teacher of this programme. Weekly hours (XI: 2) set on 2026-11-30 by interpretation of the cadre plans: in all 23 plans of OMEC 6932/2025 (Monitorul Oficial 5 bis/8.I.2026), Anexa 1, cadre plans 1.1–1.23 for liceu teaching in minority languages, the trunchi comun (TC) rows 'Limba și literatura română' and 'Limba și literatura maternă' have 3/3/2/2 hours in classes IX/X/XI/XII; the programme text itself says the discipline has the same number of hours as Limba și literatura română. The programme copy does not state hours; the value is the TC baseline and is not checked against the Monitorul Oficial page images. Re-audited on 2026-12-01 against the layout text of annex 139A (class XI table): the items are now the bullets of the trunchi comun column only (the specialisation-column activities and the \"Observații\" paragraphs that had been interleaved into the items were removed); the fifth domain of the table, Scriere și redactare (6 bullets), which was missing, was added as D5; domains D1-D5 carry 6, 3, 5, 5 and 6 items; concept-to-CS links are thematic (project layer)."
+  hours_per_week:
+    XI: 2
+competente_generale:
+- id: CG.1
+  text: Receptarea mesajului oral și scris în diferite situații de comunicare
+- id: CG.2
+  text: Utilizarea corectă și conștientă a limbii materne în contexte funcționale și culturale
+- id: CG.3
+  text: Interacțiunea orală și scrisă în contexte cotidiene, școlare și culturale
+- id: CG.4
+  text: Aplicarea corectă și funcțională a regulilor limbii, folosind un vocabular adecvat și structuri variate
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Aprecierea structurii și a strategiilor discursive ale textelor, în raport cu eficiența și adecvarea mesajului la scopul și contextul comunicării.
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Analizarea critică a relevanței, credibilității și coerenței informațiilor din surse variate, pentru fundamentarea unui punct de vedere argumentat.
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Examinarea intenției comunicative, a atitudinii autorului și a dimensiunii etice a discursului, în vederea aprecierii impactului mesajului asupra receptorului.
+- id: XI.CS.1.4
+  cg: CG.1
+  text: Evaluează critic mesajele media pentru a aprecia credibilitatea, responsabilitatea și impactul lor social.
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Analizarea critică a utilizării limbajului în raport cu contextul, normele și efectele produse asupra receptorului.
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Aprecierea calității textelor scrise din perspectiva structurii, coerenței și adecvării stilistice.
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Examinarea expresivității și a eficienței limbajului în texte creative și reflexive.
+- id: XI.CS.2.4
+  cg: CG.2
+  text: Aprecierea modului de utilizare a resurselor lingvistice și informaționale în redactarea textelor.
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Analizarea critică a participării la interacțiuni orale și scrise din perspectiva eficienței și cooperării
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Aprecierea strategiilor de ascultare activă, clarificare și feedback utilizate în comunicare.
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Examinarea argumentării și a poziționării în situații de acord și dezacord.
+- id: XI.CS.3.4
+  cg: CG.3
+  text: Aprecierea adecvării limbajului la registre și contexte diverse.
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Evaluarea corectitudinii și adecvării utilizării normelor limbii în contexte complexe de comunicare.
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Analizarea rolului structurilor lingvistice în construirea sensului și a expresivității mesajului.
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Evaluarea eficienței utilizării resurselor lingvistice în discursuri orale și scrise.
+- id: XI.CS.4.4
+  cg: CG.4
+  text: Aprecierea semnificației elementelor culturale și interculturale în discursuri literare și sociale
+domenii:
+- id: D1
+  area: limba-comunicare
+  title: Comunicare orală
+  items:
+  - analiza relației dintre emițător, mesaj, receptor, cod, canal și context, cu identificarea factorilor care influențează eficiența comunicării
+  - evaluarea structurii mesajului oral (introducere–dezvoltare–concluzie) din perspectiva coerenței, progresiei logice și adecvării la scopul comunicativ
+  - examinarea modului de formulare a opiniilor și a punctelor de vedere argumentate, inclusiv utilizarea acordului și dezacordului nuanțat
+  - analiza interacțiunilor orale organizate (dezbatere, masă rotundă, interviu), cu accent pe roluri, reguli și cooperare
+  - aprecierea adecvării registrelor și strategiilor discursive la contexte educaționale, culturale și digitale
+  - evaluarea mesajelor orale cu scop cultural și civic, inclusiv a discursurilor media audio-video (interviuri, reportaje, podcasturi), din perspectiva impactului asupra receptorului
+- id: D2
+  area: limba-comunicare
+  title: Lectură
+  items:
+  - identificarea intenției autorului și a scopului comunicativ
+  - distincția dintre fapt și opinie, analiza argumentelor și a strategiilor discursive
+  - evaluarea credibilității și relevanței informațiilor
+- id: D3
+  area: limba-comunicare
+  title: Elemente de construcție a comunicării
+  items:
+  - aplicarea consecventă a normelor de ortografie și punctuație în texte funcționale și argumentative
+  - utilizarea structurilor morfosintactice complexe (acorduri, timpuri verbale, frază dezvoltată)
+  - analiza coerenței și coeziunii textuale (conectori, reluări, progresia informației)
+  - valorificarea resurselor lexicale și semantice (sinonimie, polisemie, sens figurat)
+  - aprecierea mijloacelor expresive și a valorii lor în funcție de context și intenție comunicativă
+- id: D4
+  area: limba-comunicare
+  title: Elemente de interculturalitate
+  items:
+  - analiza modului în care limba reflectă identitatea culturală și socială
+  - compararea perspectivelor culturale din texte literare, nonliterare și media
+  - evaluarea reprezentărilor culturale și a stereotipurilor în discursul public
+  - utilizarea limbajului adecvat în contexte interculturale și civice
+  - reflecții asupra rolului comunicării în promovarea toleranței și a responsabilității sociale
+- id: D5
+  area: limba-comunicare
+  title: Scriere și redactare
+  items:
+  - scrierea ca proces conștient, cu accent pe planificare strategică, revizuire și editare
+  - redactarea de texte funcționale și informative complexe (e-mail formal, cerere, articol informativ, raport scurt, sinteză)
+  - elaborarea de texte argumentative și reflexive, cu structură logică și poziționare explicită
+  - organizarea textului prin paragrafe tematice, conectori logici și progresia ideilor
+  - adaptarea stilului și registrului la scopul comunicării și publicul-țintă
+  - evaluarea critică a textelor proprii și ale colegilor, pe baza unor criterii explicite
+concepte:
+- id: lmt.uk139-d1-1
+  domain: D1
+  title: analiza relației dintre emițător, mesaj, receptor, cod, canal și context, cu identificarea factorilor care influențează eficiența comunicării
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D1.1
+- id: lmt.uk139-d1-2
+  domain: D1
+  title: evaluarea structurii mesajului oral (introducere–dezvoltare–concluzie) din perspectiva coerenței, progresiei logice și adecvării la scopul comunicativ
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.uk139-d1-1
+- id: lmt.uk139-d1-3
+  domain: D1
+  title: examinarea modului de formulare a opiniilor și a punctelor de vedere argumentate, inclusiv utilizarea acordului și dezacordului nuanțat
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D1.3
+  prerequisites:
+  - lmt.uk139-d1-2
+- id: lmt.uk139-d1-4
+  domain: D1
+  title: analiza interacțiunilor orale organizate (dezbatere, masă rotundă, interviu), cu accent pe roluri, reguli și cooperare
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - lmt.uk139-d1-3
+- id: lmt.uk139-d1-5
+  domain: D1
+  title: aprecierea adecvării registrelor și strategiilor discursive la contexte educaționale, culturale și digitale
+  serves:
+  - XI.CS.3.4
+  covers:
+  - D1.5
+  prerequisites:
+  - lmt.uk139-d1-4
+- id: lmt.uk139-d1-6
+  domain: D1
+  title: evaluarea mesajelor orale cu scop cultural și civic, inclusiv a discursurilor media audio-video (interviuri, reportaje, podcasturi), din perspectiva impactului asupra receptorului
+  serves:
+  - XI.CS.1.4
+  covers:
+  - D1.6
+  prerequisites:
+  - lmt.uk139-d1-5
+- id: lmt.uk139-d2-1
+  domain: D2
+  title: identificarea intenției autorului și a scopului comunicativ
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.1
+- id: lmt.uk139-d2-2
+  domain: D2
+  title: distincția dintre fapt și opinie, analiza argumentelor și a strategiilor discursive
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.uk139-d2-1
+- id: lmt.uk139-d2-3
+  domain: D2
+  title: evaluarea credibilității și relevanței informațiilor
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.uk139-d2-2
+- id: lmt.uk139-d3-1
+  domain: D3
+  title: aplicarea consecventă a normelor de ortografie și punctuație în texte funcționale și argumentative
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D3.1
+- id: lmt.uk139-d3-2
+  domain: D3
+  title: utilizarea structurilor morfosintactice complexe (acorduri, timpuri verbale, frază dezvoltată)
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.uk139-d3-1
+- id: lmt.uk139-d3-3
+  domain: D3
+  title: analiza coerenței și coeziunii textuale (conectori, reluări, progresia informației)
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - lmt.uk139-d3-2
+- id: lmt.uk139-d3-4
+  domain: D3
+  title: valorificarea resurselor lexicale și semantice (sinonimie, polisemie, sens figurat)
+  serves:
+  - XI.CS.4.3
+  covers:
+  - D3.4
+  prerequisites:
+  - lmt.uk139-d3-3
+- id: lmt.uk139-d3-5
+  domain: D3
+  title: aprecierea mijloacelor expresive și a valorii lor în funcție de context și intenție comunicativă
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.5
+  prerequisites:
+  - lmt.uk139-d3-4
+- id: lmt.uk139-d4-1
+  domain: D4
+  title: analiza modului în care limba reflectă identitatea culturală și socială
+  serves:
+  - XI.CS.4.4
+  covers:
+  - D4.1
+- id: lmt.uk139-d4-2
+  domain: D4
+  title: compararea perspectivelor culturale din texte literare, nonliterare și media
+  serves:
+  - XI.CS.4.4
+  covers:
+  - D4.2
+  prerequisites:
+  - lmt.uk139-d4-1
+- id: lmt.uk139-d4-3
+  domain: D4
+  title: evaluarea reprezentărilor culturale și a stereotipurilor în discursul public
+  serves:
+  - XI.CS.4.4
+  covers:
+  - D4.3
+  prerequisites:
+  - lmt.uk139-d4-2
+- id: lmt.uk139-d4-4
+  domain: D4
+  title: utilizarea limbajului adecvat în contexte interculturale și civice
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D4.4
+  prerequisites:
+  - lmt.uk139-d4-3
+- id: lmt.uk139-d4-5
+  domain: D4
+  title: reflecții asupra rolului comunicării în promovarea toleranței și a responsabilității sociale
+  serves:
+  - XI.CS.4.4
+  covers:
+  - D4.5
+  prerequisites:
+  - lmt.uk139-d4-4
+- id: lmt.uk139-d5-1
+  domain: D5
+  title: scrierea ca proces conștient, cu accent pe planificare strategică, revizuire și editare
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D5.1
+- id: lmt.uk139-d5-2
+  domain: D5
+  title: redactarea de texte funcționale și informative complexe (e-mail formal, cerere, articol informativ, raport scurt, sinteză)
+  serves:
+  - XI.CS.2.4
+  covers:
+  - D5.2
+  prerequisites:
+  - lmt.uk139-d5-1
+- id: lmt.uk139-d5-3
+  domain: D5
+  title: elaborarea de texte argumentative și reflexive, cu structură logică și poziționare explicită
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D5.3
+  prerequisites:
+  - lmt.uk139-d5-2
+- id: lmt.uk139-d5-4
+  domain: D5
+  title: organizarea textului prin paragrafe tematice, conectori logici și progresia ideilor
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D5.4
+  prerequisites:
+  - lmt.uk139-d5-3
+- id: lmt.uk139-d5-5
+  domain: D5
+  title: adaptarea stilului și registrului la scopul comunicării și publicul-țintă
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D5.5
+  prerequisites:
+  - lmt.uk139-d5-4
+- id: lmt.uk139-d5-6
+  domain: D5
+  title: evaluarea critică a textelor proprii și ale colegilor, pe baza unor criterii explicite
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D5.6
+  prerequisites:
+  - lmt.uk139-d5-5

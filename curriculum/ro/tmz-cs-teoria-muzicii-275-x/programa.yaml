@@ -1,0 +1,236 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-teoria-muzicii-275-x
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Teoria muzicii (nivel mediu), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Teoria muzicii (nivel mediu), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 275 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 275
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 8 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 275) and extracted by script. Domains are the left column of the content table and items all of its bullets (continuation lines joined; second-level markers kept as part of the item), re-extracted by script on 2026-12-01 from the same text layer after the earlier extraction was found to hold only fragments of the bullets; every item was matched against the annex text after normalising whitespace, case and diacritics, and ambiguous table layouts were checked on rendered pages. Concept-to-CS links are the project's own layer (each concept serves the CS whose wording and learning-activity examples share the most vocabulary with it, and every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex states 2 hours per week for secția instrumentală (corzi grave, suflat, percuție), nivel mediu (annex 275, introduction). Assumption: the value applies to every class IX–XII."
+  hours_per_week:
+    X: 2
+competente_generale:
+- id: CG.1
+  text: Identificarea elementelor de limbaj muzical în creațiile abordate
+- id: CG.2
+  text: Operarea cu elemente de limbaj muzical
+- id: CG.3
+  text: Valorificarea creativă a elementelor de limbaj muzical
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Sistematizarea unor elemente de limbaj muzical
+- id: X.CS.1.2
+  cg: CG.1
+  text: Descifrarea exemplelor muzicale, asocierea semnului cu sunetul
+- id: X.CS.1.3
+  cg: CG.1
+  text: Identificarea formulelor metro-ritmice și a structurii metrice
+- id: X.CS.2.1
+  cg: CG.2
+  text: Recunoașterea auditivă a elementelor de limbaj
+- id: X.CS.2.2
+  cg: CG.2
+  text: Reprezentarea grafică a elementelor de limbaj
+- id: X.CS.2.3
+  cg: CG.2
+  text: Aplicarea cunoștințelor de limbaj muzical
+- id: X.CS.3.1
+  cg: CG.3
+  text: Recunoașterea în creații muzicale
+- id: X.CS.3.2
+  cg: CG.3
+  text: Corelarea elementelor de limbaj în compoziții originale
+domenii:
+- id: D1
+  area: Arte
+  title: Sunetul muzical
+  items:
+  - definirea sunetului muzical și a zgomotului
+  - 'proprietăți fizice ale sunetului: frecvența, continuitate în timp, amplitudinea, forma spectrală a vibrației'
+  - 'proprietățile fiziologice ale sunetului muzical: înălțime, durată, intensitate, timbru.'
+- id: D2
+  area: Arte
+  title: Elemente de notație muzicală
+  items:
+  - notația înălțimii
+  - notația duratei
+  - notația intensității
+  - notația timbrului
+- id: D3
+  area: Arte
+  title: Intervale
+  items:
+  - 'teoria intervalelor: criterii de clasificare'
+  - intervale caracteristice
+  - tonalitățile și variantele în care se găsesc intervalele perfecte, mari și mici
+  - tonalitățile și variantele în care se găsesc intervalele caracteristice (mărite și micșorate)
+- id: D4
+  area: Arte
+  title: Sistemul tonal-funcțional
+  items:
+  - variantele majorului și minorului
+  - acordul de 3 sunete
+  - funcțiile armonice în tonalitate (tonică, dominantă și subdominantă)
+  - 'cadențe tonale: cadența autentică simplă, plagală și autentică compusă'
+- id: D5
+  area: Arte
+  title: Sistemul modal
+  items:
+  - 'scări modale: bitonii, bicordii, tricordii, tritonii, tetratonii și tetracordii'
+- id: D6
+  area: Arte
+  title: Problematica metro-ritmică
+  items:
+  - elemente constitutive ale ritmului muzical
+  - diviziunea normală și excepțională a valorilor binare (ortografia germană și franceză)
+concepte:
+- id: tmz.teoria-muzicii-275-x-d1-1
+  domain: D1
+  title: definirea sunetului muzical și a zgomotului
+  serves:
+  - X.CS.1.2
+  - X.CS.1.3
+  covers:
+  - D1.1
+- id: tmz.teoria-muzicii-275-x-d1-2
+  domain: D1
+  title: 'proprietăți fizice ale sunetului: frecvența, continuitate în timp, amplitudinea, forma spectrală a vibrației'
+  serves:
+  - X.CS.1.2
+  - X.CS.2.3
+  covers:
+  - D1.2
+- id: tmz.teoria-muzicii-275-x-d1-3
+  domain: D1
+  title: 'proprietățile fiziologice ale sunetului muzical: înălțime, durată, intensitate, timbru.'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D1.3
+- id: tmz.teoria-muzicii-275-x-d2-1
+  domain: D2
+  title: notația înălțimii
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: tmz.teoria-muzicii-275-x-d2-2
+  domain: D2
+  title: notația duratei
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.2
+- id: tmz.teoria-muzicii-275-x-d2-3
+  domain: D2
+  title: notația intensității
+  serves:
+  - X.CS.1.2
+  - X.CS.3.1
+  covers:
+  - D2.3
+- id: tmz.teoria-muzicii-275-x-d2-4
+  domain: D2
+  title: notația timbrului
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.4
+- id: tmz.teoria-muzicii-275-x-d3-1
+  domain: D3
+  title: 'teoria intervalelor: criterii de clasificare'
+  serves:
+  - X.CS.2.2
+  covers:
+  - D3.1
+- id: tmz.teoria-muzicii-275-x-d3-2
+  domain: D3
+  title: intervale caracteristice
+  serves:
+  - X.CS.2.2
+  covers:
+  - D3.2
+- id: tmz.teoria-muzicii-275-x-d3-3
+  domain: D3
+  title: tonalitățile și variantele în care se găsesc intervalele perfecte, mari și mici
+  serves:
+  - X.CS.2.2
+  covers:
+  - D3.3
+- id: tmz.teoria-muzicii-275-x-d3-4
+  domain: D3
+  title: tonalitățile și variantele în care se găsesc intervalele caracteristice (mărite și micșorate)
+  serves:
+  - X.CS.2.2
+  covers:
+  - D3.4
+- id: tmz.teoria-muzicii-275-x-d4-1
+  domain: D4
+  title: variantele majorului și minorului
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.1
+- id: tmz.teoria-muzicii-275-x-d4-2
+  domain: D4
+  title: acordul de 3 sunete
+  serves:
+  - X.CS.1.2
+  covers:
+  - D4.2
+- id: tmz.teoria-muzicii-275-x-d4-3
+  domain: D4
+  title: funcțiile armonice în tonalitate (tonică, dominantă și subdominantă)
+  serves:
+  - X.CS.2.1
+  - X.CS.2.3
+  covers:
+  - D4.3
+- id: tmz.teoria-muzicii-275-x-d4-4
+  domain: D4
+  title: 'cadențe tonale: cadența autentică simplă, plagală și autentică compusă'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D4.4
+- id: tmz.teoria-muzicii-275-x-d5-1
+  domain: D5
+  title: 'scări modale: bitonii, bicordii, tricordii, tritonii, tetratonii și tetracordii'
+  serves:
+  - X.CS.2.3
+  covers:
+  - D5.1
+- id: tmz.teoria-muzicii-275-x-d6-1
+  domain: D6
+  title: elemente constitutive ale ritmului muzical
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  - X.CS.3.2
+  covers:
+  - D6.1
+- id: tmz.teoria-muzicii-275-x-d6-2
+  domain: D6
+  title: diviziunea normală și excepțională a valorilor binare (ortografia germană și franceză)
+  serves:
+  - X.CS.2.1
+  - X.CS.3.2
+  covers:
+  - D6.2

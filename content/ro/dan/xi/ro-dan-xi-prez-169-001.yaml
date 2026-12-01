@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-istoria-baletului-169-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-prez-169-001
+title: Pașii pregătirii unei prezentări artistice
+concepts:
+- dan.cs-istoria-baletului-169-d1-1
+misconceptions:
+- id: roluri-confundate
+  description: Elevul confundă rolurile de compozitor, coregraf și libretist dintr-o creație de balet.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Ordonează pașii pregătirii unei fișe de prezentare despre un balet.
+  items:
+  - id: e4
+    text: Alegerea a două-trei noțiuni de explicat (libret, partitură, coregrafie)
+  - id: e1
+    text: Identificarea titlului și a premierei
+  - id: e5
+    text: Exersarea expunerii în fața unui coleg
+  - id: e3
+    text: Rezumarea acțiunii pe acte
+  - id: e2
+    text: 'Aflarea autorilor: compozitor, coregraf, libretist'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Fișa pornește de la datele de bază, apoi autori, acțiune, noțiuni specifice și exersare.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Pentru baletul Giselle (1841), asociază fiecare nume cu rolul său.
+  items:
+  - id: i1
+    text: Adolphe Adam
+  - id: i2
+    text: Jean Coralli
+  - id: i3
+    text: Théophile Gautier
+  - id: i4
+    text: Jules Perrot
+  categories:
+  - id: c1
+    text: compozitor
+  - id: c2
+    text: coregraf
+  - id: c3
+    text: libretist
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c2
+  on_correct: Adam a scris muzica, Coralli și Perrot au creat coregrafia, iar Gautier a contribuit la libret.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Această lecție este o **schiță structurală**: nu predă tehnică de dans, ci organizarea pregătirii. Termeni operaționali: **libretul** este argumentul narativ, **partitura** este muzica notată, **coregrafia** este compoziția mișcărilor dansate. Fiecare creator are un rol distinct în apariția unui balet.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cine stabilește mișcările și structura dansată a unui balet?
+  options:
+  - id: a
+    text: Compozitorul
+    feedback: Compozitorul scrie muzica; mișcările le stabilește coregraful.
+    misconception: roluri-confundate
+  - id: b
+    text: Libretistul
+    feedback: Libretistul scrie argumentul narativ, nu mișcările.
+    misconception: roluri-confundate
+  - id: c
+    text: Coregraful
+  answer:
+    correct:
+    - c
+  on_correct: Coregraful compune mișcările și structura dansată.
+  review_card: true
+serves:
+- XI.CS.1.1

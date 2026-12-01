@@ -1,0 +1,129 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-ix-tabel-de-adevar-001
+title: 'Propoziții: conjuncție, disjuncție, implicație'
+concepts:
+- logica.operatori
+misconceptions:
+- id: fals-implica-fals
+  description: Elevul crede că implicația $p → q$ este falsă ori de câte ori p este falsă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: 'Fie p: „2 este par” (adevărată) și q: „3 este par” (falsă). Care este valoarea de adevăr a lui $p ∧ q$?'
+  options:
+  - id: a
+    text: Adevărată
+    feedback: Conjuncția este adevărată doar dacă ambele propoziții sunt adevărate.
+  - id: b
+    text: Falsă
+  - id: c
+    text: Nu se poate stabili
+    feedback: Valorile lui p și q sunt date, deci se poate stabili.
+  answer:
+    correct:
+    - b
+  on_correct: A ∧ F = F.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Dacă p este falsă și q este adevărată, care este valoarea lui $p → q$?
+  options:
+  - id: a
+    text: Adevărată
+  - id: b
+    text: Falsă
+    feedback: O implicație este falsă doar în cazul A → F. Dacă premisa este falsă, implicația este adevărată.
+    misconception: fals-implica-fals
+  - id: c
+    text: Depinde de contextul propozițiilor
+    feedback: Valoarea implicației depinde numai de valorile de adevăr ale lui p și q.
+  answer:
+    correct:
+    - a
+  on_correct: F → A = A.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: În tabelul de adevăr al implicației $p → q$ sunt 4 rânduri. În câte dintre ele implicația este falsă?
+  answer:
+    value: 1
+  verify:
+    sympy: '1'
+  hints:
+  - Implicația este falsă doar când premisa este adevărată și concluzia falsă.
+  - Numără rândurile de tip A → F.
+  on_correct: Doar rândul p = A, q = F.
+  on_wrong:
+  - match: 2
+    feedback: Rândurile cu p falsă dau implicația adevărată.
+    misconception: fals-implica-fals
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  - IX.CS.3.1
+  prompt: $p ∧ q$ este adevărată doar când ambele sunt adevărate. $p ∨ q$ este falsă doar când ambele sunt false. $p → q$ este falsă doar pentru A → F.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Câte rânduri are tabelul de adevăr al unei formule cu trei propoziții p, q, r?
+  answer:
+    value: 8
+  verify:
+    sympy: 2**3
+  hints:
+  - Fiecare propoziție are 2 valori posibile.
+  - Înmulțește numărul de valori posibile.
+  on_correct: $2 · 2 · 2 = 8$.
+- id: s6
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 3
+  prompt: Care formulă este adevărată pentru orice valori ale lui p?
+  options:
+  - id: a
+    text: $p ∧ ¬p$
+    feedback: 'Aceasta este o contradicție: nu poate fi adevărată.'
+  - id: b
+    text: $p ∨ ¬p$
+  - id: c
+    text: $p → ¬p$
+    feedback: Dacă p este adevărată, formula este falsă.
+  answer:
+    correct:
+    - b
+  on_correct: $p ∨ ¬p$ este tautologie.
+serves:
+- IX.CS.2.1
+- IX.CS.3.1

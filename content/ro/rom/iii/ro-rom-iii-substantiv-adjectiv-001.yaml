@@ -1,0 +1,92 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-iii-substantiv-adjectiv-001
+title: Cine este și cum este?
+misconceptions:
+- id: substantiv-adjectiv
+  description: Elevul confundă substantivul (numește) cu adjectivul (spune cum este).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.3.5
+  difficulty: 1
+  prompt: În **pisica neagră**, care cuvânt spune *cum este* pisica?
+  options:
+  - id: a
+    text: neagră
+  - id: b
+    text: pisica
+    feedback: '„Pisica” numește ființa: este substantiv.'
+    misconception: substantiv-adjectiv
+  answer:
+    correct:
+    - a
+  on_correct: '„Neagră” spune cum este: adjectiv.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - III.CS.3.5
+  difficulty: 1
+  prompt: În **Un copil vesel aleargă**, care cuvânt arată ce face copilul?
+  options:
+  - id: a
+    text: copil
+    feedback: '„Copil” numește ființa: substantiv.'
+    misconception: substantiv-adjectiv
+  - id: b
+    text: aleargă
+  - id: c
+    text: vesel
+    feedback: '„Vesel” spune cum este: adjectiv.'
+    misconception: substantiv-adjectiv
+  answer:
+    correct:
+    - b
+  on_correct: '„Aleargă” arată acțiunea: verb.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.3.5
+  prompt: '**Substantivul** numește ființe, lucruri, fenomene (*pisică, masă*). **Adjectivul** spune cum sunt (*neagră, mare*). **Verbul** arată ce fac sau ce se întâmplă (*doarme, aleargă*).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - III.CS.3.5
+  difficulty: 2
+  prompt: Care cuvânt din **Masa este mare** este adjectiv?
+  options:
+  - id: a
+    text: mare
+  - id: b
+    text: masa
+    feedback: '„Masa” numește un lucru: substantiv.'
+  - id: c
+    text: este
+    feedback: „Este” este verb.
+  answer:
+    correct:
+    - a
+  on_correct: '„Mare” spune cum este masa: adjectiv.'
+  review_card: true
+concepts:
+- rom.iii-clase-morfologice
+serves:
+- III.CS.3.5

@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-mus-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-mus-parabola-001
+title: Sensul existenței în Coran
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: viata-fara-scop
+  description: Elevul crede că, în învățătura islamică, existența omului este întâmplătoare, fără scop.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Potrivit versetului 51:56 din Coran, pentru ce au fost creați oamenii?
+  options:
+  - id: a
+    text: Fără un scop anume
+    feedback: În tradiția islamică, existența are un scop, cel arătat în acest verset.
+    misconception: viata-fara-scop
+  - id: b
+    text: Ca să Îl adore pe Allah
+  - id: c
+    text: Ca să adune cât mai multă avere
+    feedback: Versetul vorbește despre adorarea lui Allah, nu despre avere.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în Coran, omul este creat pentru a-L adora pe Dumnezeu.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce rol primește omul în versetul 2:30, „un urmaș (halifa) pe pământ”?
+  options:
+  - id: a
+    text: Administrator responsabil
+  - id: b
+    text: Stăpân fără nicio răspundere față de Allah
+    feedback: Termenul de halifa implică o răspundere față de Cel care l-a pus.
+  - id: c
+    text: Simplu spectator al lumii, fără rol activ
+    feedback: Versetul îi dă omului un rol activ.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: omul este urmaș al lui Allah pe pământ, cu răspundere.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'În tradiția islamică, existența are sens: omul este creat pentru adorare (**ibada**), care cuprinde întreaga viață: credința, rugăciunea, faptele bune și purtarea. Programa amintește două versete: **6:59** (Allah cunoaște cele nevăzute; nicio frunză nu cade fără știrea Lui) și **31:27** (dacă toți copacii ar fi condeie și marea cerneală, cuvintele lui Allah tot nu s-ar sfârși). Ele arată limitele cunoașterii omenești față de cunoașterea lui Allah.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Ce ilustrează imaginea din versetul 31:27, cu marea drept cerneală?
+  options:
+  - id: a
+    text: Că natura trebuie venerată ca divină
+    feedback: În islam natura este creație, nu divinitate.
+  - id: b
+    text: Că omul poate cuprinde toată cunoașterea cu destulă scriere
+    feedback: 'Versetul spune opusul: cuvintele lui Allah nu s-ar sfârși.'
+  - id: c
+    text: Că cuvintele și cunoașterea lui Allah sunt nemărginite
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: imaginea arată cât este de nemărginită cunoașterea lui Allah.'
+  review_card: true
+serves:
+- XI.CS.1.1

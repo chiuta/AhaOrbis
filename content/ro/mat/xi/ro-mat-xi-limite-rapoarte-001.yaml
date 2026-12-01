@@ -1,0 +1,123 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-limite-rapoarte-001
+title: Limite de funcții raționale
+concepts:
+- mat.xi-d2-3
+misconceptions:
+- id: raport-tinde-la-zero
+  description: Elevul crede că orice raport de polinoame tinde la 0 când x → ∞.
+- id: zero-pe-zero-nul
+  description: Elevul crede că forma 0/0 este egală cu 0.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.2
+  difficulty: 1
+  prompt: Cât este $\lim_{x→∞} \frac{2x + 1}{x + 5}$?
+  options:
+  - id: a
+    text: '2'
+  - id: b
+    text: '0'
+    feedback: Raportul nu tinde la 0 când gradele sunt egale. Compară coeficienții termenilor dominanți.
+    misconception: raport-tinde-la-zero
+  - id: c
+    text: ∞
+    feedback: Numărătorul și numitorul cresc în același ritm.
+  answer:
+    correct:
+    - a
+  on_correct: 'Limita este raportul coeficienților dominanți: 2.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: Cât este $\lim_{x→∞} \frac{3x^2 + x}{2x^2 − 5}$?
+  answer:
+    value: 1.5
+  verify:
+    sympy: 3/2
+  hints:
+  - Împarte numărătorul și numitorul la $x^2$.
+  - Termenii în $\frac{1}{x}$ tind la 0.
+  on_correct: $\lim = \frac{3}{2}$.
+  on_wrong:
+  - match: 0
+    feedback: Gradele sunt egale, deci limita este raportul coeficienților.
+    misconception: raport-tinde-la-zero
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: Cât este $\lim_{x→3} \frac{x^2 − 9}{x − 3}$?
+  answer:
+    value: 6
+  verify:
+    sympy: 3+3
+  hints:
+  - Pentru x = 3 obții 0/0, nedeterminare.
+  - Factorizează $x^2 − 9 = (x − 3)(x + 3)$ și simplifică.
+  on_correct: $\frac{(x−3)(x+3)}{x−3} = x + 3 → 6$.
+  on_wrong:
+  - match: 0
+    feedback: '0/0 nu este egal cu 0: este o nedeterminare. Simplifică.'
+    misconception: zero-pe-zero-nul
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  prompt: 'La $x → ∞$, o fracție de polinoame depinde de grad: grad egal ⇒ raportul coeficienților dominanți; grad mai mic la numărător ⇒ 0. Pentru 0/0 se simplifică prin factorizare.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: Cât este $\lim_{x→∞} \frac{5x^3 − x}{x^3 + 2x^2}$?
+  answer:
+    value: 5
+  verify:
+    sympy: 5/1
+  hints:
+  - Gradele sunt egale.
+  - Raportul coeficienților dominanți.
+  on_correct: $\frac{5}{1} = 5$.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.2.2
+  difficulty: 3
+  prompt: Cât este $\lim_{x→2} \frac{x^2 − 4}{x^2 − 3x + 2}$?
+  answer:
+    value: 4
+  verify:
+    sympy: (2+2)/(2-1)
+  hints:
+  - 'Factorizează: $x^2 − 3x + 2 = (x − 1)(x − 2)$.'
+  - Simplifică factorul $x − 2$ și înlocuiește x = 2.
+  on_correct: $\frac{x+2}{x−1} → \frac{4}{1} = 4$.
+serves:
+- XI.CS.2.2

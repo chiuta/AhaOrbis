@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-other-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-intentie-001
+title: Ce vrea cel care vorbește? Intenția mesajului
+concepts:
+- lmo.l2-d3-1
+misconceptions:
+- id: intentie-forma
+  description: Elevul stabilește intenția după forma sau după cuvintele enunțului (întrebare, „Would you like…”, „Could you…”), nu după ce urmărește vorbitorul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: 'Cineva spune: *Would you like to come to my party on Saturday?* Ce urmărește?'
+  options:
+  - id: a
+    text: o informare
+    feedback: 'Vorbitorul nu doar dă o informație: te cheamă undeva.'
+    misconception: intentie-forma
+  - id: b
+    text: o invitație
+  - id: c
+    text: o solicitare de bani
+    feedback: Nu cere nimic material.
+  answer:
+    correct:
+    - b
+  on_correct: '*Would you like to…?* este o formulă de invitație.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Încadrează enunțurile după intenția comunicativă.
+  items:
+  - id: i1
+    text: The shop opens at nine.
+  - id: i2
+    text: Can you help me, please?
+  - id: i3
+    text: Let's go to the cinema tonight!
+  - id: i4
+    text: The train is late.
+  - id: i5
+    text: Open the window, please.
+  categories:
+  - id: c1
+    text: informare
+  - id: c2
+    text: solicitare
+  - id: c3
+    text: invitație
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c1
+      i5: c2
+  on_correct: Întreabă-te ce vrea vorbitorul să se întâmple după ce a vorbit.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: "**Informare**: spui un fapt (*The shop opens at nine.*). **Solicitare**: ceri ceva sau o acțiune (*Can you help me?*). **Invitație**: propui o activitate comună (*Would you like to…?*, *Let's…*). Intenția se citește din ce urmărește vorbitorul, nu doar din forma enunțului."
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: '*Where is the station, please?* este mai ales...'
+  options:
+  - id: a
+    text: o invitație la o activitate
+    feedback: Nu propune o activitate comună.
+    misconception: intentie-forma
+  - id: b
+    text: o informare despre un loc
+    feedback: Vorbitorul cere informația, nu o dă.
+  - id: c
+    text: o solicitare de informație
+  answer:
+    correct:
+    - c
+  on_correct: 'Ceri o informație: solicitare.'
+  review_card: true
+serves:
+- IX.CS.2.2

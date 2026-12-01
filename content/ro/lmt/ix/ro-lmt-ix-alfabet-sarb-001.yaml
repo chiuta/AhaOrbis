@@ -1,0 +1,89 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-sr-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-alfabet-sarb-001
+title: 'Alfabetul chirilic sârb: 30 de litere'
+concepts:
+- lmt.sr-d2-1
+misconceptions:
+- id: sarb-rus
+  description: Elevul crede că alfabetul chirilic sârb este identic cu cel rus.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Câte litere are alfabetul chirilic sârb standard?
+  options:
+  - id: a
+    text: '33'
+    feedback: 33 este numărul literelor din alfabetul rus.
+    misconception: sarb-rus
+  - id: b
+    text: '26'
+    feedback: 26 este numărul literelor din alfabetul latin de bază.
+  - id: c
+    text: '30'
+  answer:
+    correct:
+    - c
+  on_correct: Alfabetul chirilic sârb are 30 de litere.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Alfabetul sârb are 30 de litere, dintre care 5 notează vocale (а, е, и, о, у). Câte litere notează consoane?
+  answer:
+    value: 25
+  verify:
+    sympy: 30-5
+  hints:
+  - Scade cele 5 vocale din totalul de 30.
+  on_correct: $30-5=25$ litere de consoane.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: Reforma lui Vuk Karadžić (secolul al XIX-lea) a urmărit ca fiecare sunet să aibă o singură literă și fiecare literă un singur sunet. De aceea, ortografia sârbă este în mare măsură fonetică.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care dintre aceste litere există în alfabetul chirilic sârb, dar nu și în cel rus?
+  options:
+  - id: a
+    text: Я
+    feedback: Я este o literă rusă; nu există în alfabetul sârb.
+    misconception: sarb-rus
+  - id: b
+    text: Ы
+    feedback: Ы este o literă rusă; nu există în alfabetul sârb.
+    misconception: sarb-rus
+  - id: c
+    text: Ј
+  answer:
+    correct:
+    - c
+  on_correct: Ј (j) este o literă sârbă; la fel Љ, Њ, Ђ, Ћ, Џ.
+  review_card: true
+serves:
+- IX.CS.2.1

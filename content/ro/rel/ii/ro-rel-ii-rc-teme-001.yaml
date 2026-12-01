@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z11rcii-d1-6
+id: ro-rel-ii-rc-teme-001
+title: 'Domeniile programei: Dumnezeu în întâmpinarea omului'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul romano-catolic de limba română, clasa a II-a, tema „Turnul Babel” face parte din domeniul...
+  options:
+  - id: a
+    text: Răspunsul omului dat lui Dumnezeu
+    feedback: Aceasta este altă temă a programei.
+    misconception: domenii-confuzie
+  - id: b
+    text: Dumnezeu în întâmpinarea omului
+  - id: c
+    text: Misterele creștine de la prefigurare la celebrare
+    feedback: Acesta este alt domeniu al programei; în el se află, de exemplu, „Copilăria lui Moise”.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - b
+  on_correct: Tema face parte din domeniul „Dumnezeu în întâmpinarea omului”.
+  serves:
+  - II.CS.1.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Turnul Babel
+  - id: i2
+    text: Iacob și fiii săi
+  - id: i3
+    text: Dumnezeu creează o lume minunată
+  - id: i4
+    text: Iosif și frații săi
+  categories:
+  - id: c1
+    text: Dumnezeu în întâmpinarea omului
+  - id: c2
+    text: Răspunsul omului dat lui Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Turnul Babel” și „Dumnezeu creează o lume minunată” țin de „Dumnezeu în întâmpinarea omului”, iar „Iacob și fiii săi” și „Iosif și frații săi” de „Răspunsul omului dat lui Dumnezeu”.
+  serves:
+  - II.CS.1.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Dumnezeu în întâmpinarea omului** cuprinde teme precum: Dumnezeu creează o lume minunată; Îngerii îl laudă pe Dumnezeu; Omul în grădina Paradisului.'
+  serves:
+  - II.CS.1.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Răspunsul omului dat lui Dumnezeu”?
+  options:
+  - id: a
+    text: Turnul Babel
+    feedback: Aceasta aparține altui domeniu.
+  - id: b
+    text: Iacob și fiii săi
+  - id: c
+    text: Copilăria lui Moise
+    feedback: Aceasta aparține domeniului „Misterele creștine de la prefigurare la celebrare”.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Iacob și fiii săi” este în domeniul „Răspunsul omului dat lui Dumnezeu”.
+  serves:
+  - II.CS.1.1
+serves:
+- II.CS.1.1

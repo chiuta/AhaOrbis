@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-viii-siruri-suma-001
+title: 'Șiruri de valori: suma și maximul'
+lang: ro
+programme: ro-inf-gimnaziu-viii
+grade: VIII
+concepts:
+- inf.viii-d3-3
+serves:
+- VIII.CS.3.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: suma-maxim
+  description: Elevul alege o valoare inițială greșită pentru sumă (1 sau primul element), amestecând inițializarea sumei cu cea a produsului sau a maximului.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - VIII.CS.3.3
+  difficulty: 1
+  prompt: Care este suma elementelor șirului 3, 8, 2, 7?
+  answer:
+    value: 20
+  verify:
+    sympy: 3+8+2+7
+  hints:
+  - Adună toate elementele.
+  on_correct: 3+8+2+7 = 20.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.3.3
+  difficulty: 1
+  prompt: Care este valoarea maximă din șirul 3, 8, 2, 7?
+  answer:
+    value: 8
+  verify:
+    sympy: '8'
+  hints:
+  - Compară elementele pe rând.
+  on_correct: 'Cel mai mare element al șirului este 8.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.3.3
+  prompt: Pentru **sumă** se pornește cu 0 și se adaugă fiecare element. Pentru **maxim** se pornește cu primul element și se înlocuiește când apare unul mai mare.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.3.3
+  difficulty: 2
+  prompt: 'Pentru suma unui șir, valoarea inițială a sumei este:'
+  options:
+  - id: a
+    text: '1'
+    feedback: 1 s-ar adăuga în plus.
+    misconception: suma-maxim
+  - id: b
+    text: '0'
+  - id: c
+    text: primul element
+    feedback: Dacă apoi se adună toate elementele, primul ar fi adunat de două ori.
+    misconception: suma-maxim
+  answer:
+    correct:
+    - b
+  on_correct: Element neutru.
+  review_card: true

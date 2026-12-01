@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-bilingv-it-literatura-162-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-idee-lit-it-162-001
+title: Ideea principală și detaliile unui text
+concepts:
+- lmo.bilingv-it-literatura-162-d1-1
+misconceptions:
+- id: detaliu-idee
+  description: Elevul confundă un detaliu interesant cu ideea principală a textului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Un fragment literar spune: „Nel mezzo del cammin di nostra vita / mi ritrovai per una selva oscura, / ché la diritta via era smarrita.” (Dante, Divina Commedia, Infernul, I, 1-3). Care e ideea principală?'
+  options:
+  - id: a
+    text: Pădurea în care ajunge este întunecoasă.
+    feedback: Este un detaliu al peisajului, nu ideea principală.
+    misconception: detaliu-idee
+  - id: b
+    text: La mijlocul vieții, poetul se simte rătăcit.
+  - id: c
+    text: Povestirea este făcută la persoana întâi.
+    feedback: Este o trăsătură a formei, nu ideea principală.
+    misconception: detaliu-idee
+  answer:
+    correct:
+    - b
+  on_correct: 'Ideea principală este ce i se întâmplă vorbitorului: la mijlocul vieții, își pierde drumul.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Sortează informațiile din fragmentul lui Dante.
+  items:
+  - id: i1
+    text: La mijlocul vieții, poetul se simte rătăcit
+  - id: i2
+    text: Locul în care ajunge este o pădure întunecoasă
+  - id: i3
+    text: Povestirea este făcută la persoana întâi
+  categories:
+  - id: c1
+    text: idee principală
+  - id: c2
+    text: detaliu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+  on_correct: Ideea principală răspunde la „ce i se întâmplă vorbitorului?”, iar detaliile o completează.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: Când citești un text literar într-o limbă străină, caută mai întâi **ideea principală** (ce se întâmplă sau ce simte vorbitorul), apoi **detaliile** (loc, atmosferă, imagini). Notează cuvintele-cheie, nu fraze întregi.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Ce faci mai întâi când citești un fragment literar în limba străină?
+  options:
+  - id: a
+    text: Traduc cuvânt cu cuvânt tot fragmentul
+    feedback: Ai pierde ideea de ansamblu.
+    misconception: detaliu-idee
+  - id: b
+    text: Memorez versurile înainte să le înțeleg
+    feedback: Fără înțelegerea sensului, memorarea nu te ajută să surprinzi ideea.
+  - id: c
+    text: Caut ce se întâmplă și cine vorbește
+  answer:
+    correct:
+    - c
+  on_correct: Strategia eficientă pornește de la ideea principală.
+  review_card: true
+serves:
+- IX.CS.1.1

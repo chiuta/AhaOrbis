@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-rom-x-argument-001
+title: Teză, argument, exemplu
+lang: ro
+programme: ro-rom-tc-x
+grade: X
+concepts:
+- rom.x-retorica
+serves:
+- X.CS.3.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: argument-opinie
+  description: Elevul consideră că o opinie repetată este un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.2
+  difficulty: 1
+  prompt: Care enunț este un argument pentru teza „Lectura este utilă”?
+  options:
+  - id: a
+    text: Lectura este utilă, pentru că așa este și gata, fără alte motive.
+    feedback: Repetă teza fără motiv.
+    misconception: argument-opinie
+  - id: b
+    text: Toți colegii mei citesc în fiecare zi, deci și tu.
+    feedback: Nu arată de ce lectura este utilă.
+  - id: c
+    text: Lectura îți îmbogățește vocabularul, deci te ajută să te exprimi mai precis.
+  answer:
+    correct:
+    - c
+  on_correct: Argumentul oferă un motiv legat de teză.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.3.2
+  difficulty: 2
+  prompt: Sortează enunțurile.
+  items:
+  - id: i1
+    text: Elevii ar trebui să aibă mai multe ore de sport.
+  - id: i2
+    text: Mișcarea regulată îmbunătățește concentrarea.
+  - id: i3
+    text: Orașul ar trebui să aibă mai multe piste pentru biciclete.
+  - id: i4
+    text: Bicicleta reduce poluarea aerului.
+  categories:
+  - id: c1
+    text: teză
+  - id: c2
+    text: argument
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Teza este ideea susținută; argumentul îi aduce un motiv.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.2
+  prompt: Un text argumentativ are **teză**, **argumente** și **exemple** care le susțin, iar concluzia reia teza. Un contraargument arată un punct de vedere opus.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.2
+  difficulty: 2
+  prompt: Ce rol are un exemplu într-un text argumentativ?
+  options:
+  - id: a
+    text: înlocuiește teza
+    feedback: Teza rămâne ideea centrală.
+  - id: b
+    text: ilustrează sau susține un argument
+  - id: c
+    text: încheie textul fără legătură cu restul
+    feedback: Exemplul trebuie legat de argument.
+  answer:
+    correct:
+    - b
+  on_correct: Exemplul concretizează argumentul.
+  review_card: true

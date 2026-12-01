@@ -1,0 +1,203 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (CG/CS verbatim from MO nr. 4 bis/8.I.2026).
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-uni-ix
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul unitarian, clasele IX–XII, trunchi comun (TC) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Unitarian, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 19
+  status: official
+  verification_note: "CG and the class IX CS read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 19); learning-activity examples omitted. Content domains and concept-to-CS links are the project's own layer and were not re-checked against the annex contents table."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile creștine
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Analiza principiilor fundamentale ale credinței unitariene comparându-le cu viziunile creștinismului timpuriu și din timpul Reformei
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Explicarea modului în care identitatea religioasă se manifestă în viața cotidiană
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Analiza rolului familiei și al comunității parohiale în dezvoltarea credinței
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Analiza elementelor specifice ale cultului unitarian și justificarea rolului Scripturii ca izvor de inspirație morală.
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Descrierea modului în care Biblia este folosită în cult și în viața personală.
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Analiza simbolismului sacramentelor unitariene.
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Aplicarea valorilor religioase în situații etice de bază, bazate pe etica biblică.
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Analiza modului în care credința influențează deciziile de carieră și de viață.
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Evaluarea rolului eticii unitariene în fața problemelor sociale contemporane.
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Aplicarea principiilor toleranței în relațiile interpersonale și în cadrul comunității.
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Sintetizarea principiilor de dialog interreligios și ecumenic.
+- id: IX.CS.4.3
+  cg: CG.4
+  text: Evaluarea rolului Bisericii în promovarea justiției sociale și a păcii.
+domenii:
+- id: D1
+  area: Om și societate
+  title: Identitatea religioasă
+  items:
+  - Crezul unitarian, valoarea Bibliei, principii ale libertății conștiinței
+  - Rugăciunea individuală și comunitară, meditația, lectura biblică
+  - Biserica ca comunitate de sprijin; rolul părinților în educația religioasă
+- id: D2
+  area: Om și societate
+  title: Formele de exprimare religioasă
+  items:
+  - Structura Vechiului și Noului Testament; genurile literare biblice; cântările bisericești
+  - Rolul Bibliei în cult; interpretarea Scripturii
+  - Simbolismul Botezului, confirmării, sfințirii căsătoriei
+- id: D3
+  area: Om și societate
+  title: Deciziile responsabile din viață
+  items:
+  - Principii etice unitariene; Decalogul și Predica de pe Munte
+  - Vocația și chemarea spirituală; probleme de etică socială
+  - Atitudinea Bisericii față de problemele sociale
+- id: D4
+  area: Om și societate
+  title: Colaborarea cu ceilalți
+  items:
+  - Relațiile cu persoanele de alte credințe; Edictul de la Turda din 1568
+  - Relațiile cu alte confesiuni creștine și cu alte religii; dialogul interreligios
+  - Contribuția Bisericii la o societate mai dreaptă și mai armonioasă
+concepte:
+- id: rel.uni-d1-1
+  domain: D1
+  title: Crezul unitarian, valoarea Bibliei, principii ale libertății conștiinței
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: rel.uni-d1-2
+  domain: D1
+  title: Rugăciunea individuală și comunitară, meditația, lectura biblică
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.uni-d1-1
+- id: rel.uni-d1-3
+  domain: D1
+  title: Biserica ca comunitate de sprijin; rolul părinților în educația religioasă
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.uni-d1-2
+- id: rel.uni-d2-1
+  domain: D2
+  title: Structura Vechiului și Noului Testament; genurile literare biblice; cântările bisericești
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: rel.uni-d2-2
+  domain: D2
+  title: Rolul Bibliei în cult; interpretarea Scripturii
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.uni-d2-1
+- id: rel.uni-d2-3
+  domain: D2
+  title: Simbolismul Botezului, confirmării, sfințirii căsătoriei
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.uni-d2-2
+- id: rel.uni-d3-1
+  domain: D3
+  title: Principii etice unitariene; Decalogul și Predica de pe Munte
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D3.1
+- id: rel.uni-d3-2
+  domain: D3
+  title: Vocația și chemarea spirituală; probleme de etică socială
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.uni-d3-1
+- id: rel.uni-d3-3
+  domain: D3
+  title: Atitudinea Bisericii față de problemele sociale
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.uni-d3-2
+- id: rel.uni-d4-1
+  domain: D4
+  title: Relațiile cu persoanele de alte credințe; Edictul de la Turda din 1568
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D4.1
+- id: rel.uni-d4-2
+  domain: D4
+  title: Relațiile cu alte confesiuni creștine și cu alte religii; dialogul interreligios
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.uni-d4-1
+- id: rel.uni-d4-3
+  domain: D4
+  title: Contribuția Bisericii la o societate mai dreaptă și mai armonioasă
+  serves:
+  - IX.CS.4.3
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.uni-d4-2

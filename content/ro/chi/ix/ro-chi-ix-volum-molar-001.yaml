@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-ix-volum-molar-001
+title: Volumul molar al gazelor
+lang: ro
+programme: ro-chi-tc-ix
+grade: IX
+concepts:
+- chi.gaze
+serves:
+- IX.CS.3.6
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: volum-molar-valoare
+  description: Elevul nu reține valoarea volumului molar (22,4 L/mol) și o înlocuiește cu alte valori.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.6
+  difficulty: 1
+  prompt: În condiții normale, un mol din orice gaz ideal ocupă același volum. Care este valoarea lui?
+  options:
+  - id: a
+    text: 22,4 L
+  - id: b
+    text: 1 L
+    feedback: Volumul molar nu este 1 L.
+    misconception: volum-molar-valoare
+  - id: c
+    text: 44,8 L
+    feedback: Aceasta este valoarea pentru 2 moli.
+    misconception: volum-molar-valoare
+  answer:
+    correct:
+    - a
+  on_correct: V_m = 22,4 L/mol în condiții normale.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.6
+  difficulty: 1
+  prompt: Ce volum, în litri, ocupă **2 mol** de gaz în condiții normale? Folosește **22,4 L/mol**.
+  answer:
+    value: 44.8
+  verify:
+    sympy: 2*22.4
+  hints:
+  - Înmulțește numărul de moli cu volumul molar.
+  on_correct: V = 2 · 22,4 = 44,8 L.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.6
+  prompt: $V = n\cdot V_m$, cu $V_m = 22{,}4$ L/mol în **condiții normale** (0 °C, 1 atm). Legea se aplică gazelor, nu lichidelor sau solidelor.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.6
+  difficulty: 2
+  prompt: Câți moli de gaz se află în **11,2 L** în condiții normale?
+  answer:
+    value: 0.5
+  verify:
+    sympy: 11.2/22.4
+  hints:
+  - Împarte volumul la volumul molar.
+  on_correct: n = 11,2/22,4 = 0,5 mol.
+  review_card: true

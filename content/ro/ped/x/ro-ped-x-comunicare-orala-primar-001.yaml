@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-romana-008-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-comunicare-orala-primar-001
+title: Comunicarea orală în învățământul primar
+concepts:
+- ped.v1a008x-d1-1
+misconceptions:
+- id: confuzie-comunicare
+  description: Elevul nu asociază activitățile și regulile comunicării orale cu scopul lor (ascultare, dialog, turele de vorbire).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce activitate exersează receptarea mesajului oral la clasele mici?
+  options:
+  - id: a
+    text: Copierea unui text de pe tablă
+    feedback: Aceasta exersează scrierea, nu ascultarea.
+    misconception: confuzie-comunicare
+  - id: b
+    text: Ascultarea unei povești și răspunsul la întrebări
+  - id: c
+    text: Rezolvarea unei probleme de aritmetică
+    feedback: Aceasta ține de matematică.
+    misconception: confuzie-comunicare
+  answer:
+    correct:
+    - b
+  on_correct: Ascultarea unui text și întrebările exersează receptarea orală.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Potrivește activitatea orală cu scopul ei.
+  left:
+  - id: l1
+    text: Dialogul
+  - id: l2
+    text: Povestirea orală
+  - id: l3
+    text: Descrierea orală
+  right:
+  - id: r1
+    text: schimb de replici cu respectarea turelor de vorbire
+  - id: r2
+    text: relatarea unei întâmplări, în ordine
+  - id: r3
+    text: prezentarea trăsăturilor unui obiect sau personaj
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Fiecare activitate orală are scop și reguli proprii.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  prompt: 'La clasele mici se exersează **dialogul**, **povestirea** și **descrierea orală**, alături de **ascultarea activă**. Regulile dialogului sunt: ascultă vorbitorul, așteaptă rândul, răspunde politicos.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 2
+  prompt: Doi elevi vorbesc în același timp. Ce regulă a dialogului le amintești?
+  options:
+  - id: a
+    text: Așteptăm rândul și ascultăm vorbitorul
+  - id: b
+    text: Vorbim cât mai tare, să se audă
+    feedback: Volumul nu rezolvă suprapunerea.
+    misconception: confuzie-comunicare
+  - id: c
+    text: Nu mai vorbim niciodată în clasă
+    feedback: Nu sprijină comunicarea.
+    misconception: confuzie-comunicare
+  answer:
+    correct:
+    - a
+  on_correct: Respectarea turelor de vorbire este regulă de bază.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

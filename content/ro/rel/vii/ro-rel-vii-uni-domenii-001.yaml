@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-vii-uni-domenii-001
+title: 'Domeniile programei: Modalitățile de cunoaștere a lui Dumnezeu'
+lang: ro
+programme: ro-rel-uni-gimnaziu-vii
+grade: VII
+concepts:
+- rel.vii-d1-7
+- rel.vii-d2-3
+serves:
+- VII.CS.1.2
+- VII.CS.2.2
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - VII.CS.1.2
+  difficulty: 1
+  prompt: Care dintre aceste teme din programa unitariană de clasa a VII-a face parte din domeniul „Modalitățile de cunoaștere a lui Dumnezeu”?
+  options:
+  - id: a
+    text: Kriza János
+  - id: b
+    text: Obiceiuri și reguli moral-religioase în diferite epoci
+    feedback: Tema „Obiceiuri și reguli moral-religioase în diferite epoci” aparține domeniului „Importanța Bibliei în cunoașterea lui Dumnezeu”.
+    misconception: domenii-confuzie
+  - id: c
+    text: Formele abaterilor de la norme
+    feedback: Tema „Formele abaterilor de la norme” aparține domeniului „Importanța Bibliei în cunoașterea lui Dumnezeu”.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Kriza János” este în domeniul „Modalitățile de cunoaștere a lui Dumnezeu”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: &id002
+  - VII.CS.2.2
+  difficulty: 2
+  prompt: Împarte temele între domeniile programei de Religie unitariană.
+  items:
+  - id: i1
+    text: Kriza János
+  - id: i2
+    text: Formele abaterilor de la norme
+  - id: i3
+    text: Berde Mózes
+  - id: i4
+    text: Obiceiuri și reguli moral-religioase în diferite epoci
+  categories:
+  - id: c1
+    text: Modalitățile de cunoaștere a lui Dumnezeu
+  - id: c2
+    text: Importanța Bibliei în cunoașterea lui Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Două teme țin de „Modalitățile de cunoaștere a lui Dumnezeu”, iar celelalte două de „Importanța Bibliei în cunoașterea lui Dumnezeu”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'În domeniul **Modalitățile de cunoaștere a lui Dumnezeu** (clasa a VII-a, cultul unitarian) se studiază tema „Kriza János”, alături de: Învățătura ierarhilor unitarieni despre Dumnezeu; Dávid Ferenc; Heltai Gáspár.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id002
+  difficulty: 1
+  prompt: Care este domeniul din care face parte tema „Formele abaterilor de la norme”?
+  options:
+  - id: a
+    text: Modalitățile de cunoaștere a lui Dumnezeu
+    feedback: 'Nu: tema nu face parte din domeniul „Modalitățile de cunoaștere a lui Dumnezeu”. Caut-o în „Importanța Bibliei în cunoașterea lui Dumnezeu”.'
+    misconception: domenii-confuzie
+  - id: b
+    text: Atitudinea omului creat față de Dumnezeu și față de semeni
+    feedback: 'Nu: tema nu face parte din domeniul „Atitudinea omului creat față de Dumnezeu și față de semeni”. Caut-o în „Importanța Bibliei în cunoașterea lui Dumnezeu”.'
+    misconception: domenii-confuzie
+  - id: c
+    text: Importanța Bibliei în cunoașterea lui Dumnezeu
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Formele abaterilor de la norme” este în domeniul „Importanța Bibliei în cunoașterea lui Dumnezeu”.
+  review_card: true

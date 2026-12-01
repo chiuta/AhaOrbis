@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-uni-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-edictul-turda-001
+title: Edictul de la Turda (1568) și toleranța religioasă
+concepts:
+- rel.uni-d4-1
+misconceptions:
+- id: toleranta-indiferenta
+  description: Elevul confundă toleranța religioasă cu indiferența față de credință.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.4.1
+  difficulty: 1
+  prompt: 'Edictul de la Turda din 1568 este asociat cu:'
+  options:
+  - id: a
+    text: desființarea iobăgiei în Transilvania
+    feedback: Desființarea iobăgiei a venit mult mai târziu.
+  - id: b
+    text: libertatea religioasă și toleranța între confesiuni
+  - id: c
+    text: unirea celor trei Țări Române sub un domn
+    feedback: Edictul privește Transilvania și credința, nu o unire politică.
+  answer:
+    correct:
+    - b
+  on_correct: Dieta de la Turda a proclamat libertatea de a-și alege credința și predicatorul.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.4.1
+  difficulty: 1
+  prompt: Edictul a fost adoptat în 1568. Câți ani au trecut până în 2018?
+  answer:
+    value: 450
+  verify:
+    sympy: 2018-1568
+  hints:
+  - Scade 1568 din 2018.
+  on_correct: $2018 - 1568 = 450$ de ani.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.4.1
+  prompt: În 1568, Dieta Transilvaniei întrunită la Turda a hotărât că fiecare comunitate își poate alege predicatorul și credința dintre confesiunile din Transilvania (catolică, luterană, calvină și unitariană). **Toleranța** înseamnă respectarea dreptului celuilalt de a crede altfel, nu indiferență față de credință.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.1
+  difficulty: 2
+  prompt: Care afirmație descrie corect toleranța religioasă?
+  options:
+  - id: a
+    text: Faptul că nu îți pasă de nicio credință
+    feedback: Toleranța nu înseamnă indiferență.
+    misconception: toleranta-indiferenta
+  - id: b
+    text: Obligația tuturor de a avea aceeași credință
+    feedback: Aceasta ar fi contrariul toleranței.
+  - id: c
+    text: Respect pentru dreptul altora de a-și alege credința
+  answer:
+    correct:
+    - c
+  on_correct: Toleranța presupune respect, nu indiferență.
+  review_card: true
+serves:
+- IX.CS.4.1

@@ -1,0 +1,272 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-pedagogie-digitala-047-xii
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Pedagogie digitală și educație media, clasa a XII-a (CS, profil pedagogic)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 047: Programa școlară pentru disciplina Pedagogie digitală și educație media, clasa a XII-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_047_Pedagogie_digital%C4%83_%C8%99i_educa%C8%9Bie_media_clXII_CS_Pedagogic_Toate_%20speciliz%C4%83rile.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 047 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them.
+competente_generale:
+- id: CG.1
+  text: Gestionarea responsabilă a interacțiunii cu media, pentru exprimarea propriilor idei și pentru utilizarea etică a tehnologiilor digitale.
+- id: CG.2
+  text: Analizarea critic-reflexivă a interacțiunii cu media și cu tehnologiile digitale, pentru înțelegerea influenței și a efectelor acestora asupra propriei persoane și asupra societății
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Utilizarea responsabilă a instrumentelor de analiză a mesajelor media, pentru dezvoltarea unui consum media echilibrat
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Aplicarea unor strategii de bază în utilizarea și producerea conținuturilor media, inclusiv digitale, pentru comunicarea responsabilă și creativă în contexte diverse
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Exercitarea responsabilă a libertății de exprimare în contexte media, prin raportarea critică la rolul media în societate
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Identificarea influenței tehnologiilor digitale asupra propriei persoane, pentru dezvoltarea unei utilizări conștiente și responsabile.
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Aplicarea tehnicilor de analiză critică și de deconstrucție a mesajelor media, inclusiv a celor create de inteligența artificială
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Utilizarea strategiilor diverse de verificare a informațiilor pentru stabilirea credibilității și a veridicității mesajelor media
+domenii:
+- id: D1
+  area: om-societate
+  title: Universul media
+  items:
+  - Media și mass-media
+  - Tipuri de media offline și online. Suport, canal și conținut media; platforme online
+  - Consumul activ și pasiv de media
+  - Obiective ale media (informare, educare, influențare, persuasiune, socializare, comunicare, divertisment, dezinformare)
+  - Modele de funcționare și obiective economice ale platformelor digitale
+- id: D2
+  area: om-societate
+  title: Drepturi și limite în transmiterea informațiilor
+  items:
+  - Libertatea de exprimare. Drepturi și limite. Articolul 30 din Constituția României
+  - Jurnalismul
+- id: D3
+  area: om-societate
+  title: Construcția mesajelor media
+  items:
+  - Fapte și opinii
+  - 'Tehnici de persuasiune: apelul la emoții, apelul la celebrități, la oameni frumoși, la oameni simpli, la experți, la influenceri, repetiția, oferta de nerefuzat.'
+  - 'Tipare de gândire (biasuri cognitive): biasul de confirmare, biasul de autoritate, atracția pentru povești, fluența euristică, efectul de turmă.'
+  - Stereotipurile din spațiul public
+  - 'Deconstrucția de mesaj. Cadrul deconstrucției: autor, format, conținut, public, scop'
+- id: D4
+  area: om-societate
+  title: Interacțiunea cu informația online
+  items:
+  - Inteligența artificială. Algoritmii
+  - Limitările și riscurile inteligenței artificiale
+  - Amprenta digitală
+  - Personalizarea experienței online și a conținutului online. Algoritmii de recomandare și funcționarea rețelelor sociale
+  - Riscurile din mediul online generate de amprenta digitală și de personalizarea experienței online.
+- id: D5
+  area: om-societate
+  title: Identificare informațiilor de încredere
+  items:
+  - Informații false și înșelătoare.
+  - Dezinformarea. Informații false și înșelătoare, informații contrafăcute („fake news”). Informarea eronată
+  - 'Verificarea informațiilor: elemente de context, tehnici de verificare a informației, căutare verticală, căutare laterală, indicatori ai credibilității'
+concepte:
+- id: ped.v3a047xii-d1-1
+  domain: D1
+  title: Media și mass-media
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.3
+  covers:
+  - D1.1
+- id: ped.v3a047xii-d1-2
+  domain: D1
+  title: Tipuri de media offline și online. Suport, canal și conținut media; platforme online
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a047xii-d1-1
+- id: ped.v3a047xii-d1-3
+  domain: D1
+  title: Consumul activ și pasiv de media
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a047xii-d1-2
+- id: ped.v3a047xii-d1-4
+  domain: D1
+  title: Obiective ale media (informare, educare, influențare, persuasiune, socializare, comunicare, divertisment, dezinformare)
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v3a047xii-d1-3
+- id: ped.v3a047xii-d1-5
+  domain: D1
+  title: Modele de funcționare și obiective economice ale platformelor digitale
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - ped.v3a047xii-d1-4
+- id: ped.v3a047xii-d2-1
+  domain: D2
+  title: Libertatea de exprimare. Drepturi și limite. Articolul 30 din Constituția României
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.3
+  - XII.CS.2.2
+  covers:
+  - D2.1
+- id: ped.v3a047xii-d2-2
+  domain: D2
+  title: Jurnalismul
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.1
+  - XII.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a047xii-d2-1
+- id: ped.v3a047xii-d3-1
+  domain: D3
+  title: Fapte și opinii
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.3
+  covers:
+  - D3.1
+- id: ped.v3a047xii-d3-2
+  domain: D3
+  title: 'Tehnici de persuasiune: apelul la emoții, apelul la celebrități, la oameni frumoși, la oameni simpli, la experți, la influenceri, repetiția, oferta de nerefuzat.'
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a047xii-d3-1
+- id: ped.v3a047xii-d3-3
+  domain: D3
+  title: 'Tipare de gândire (biasuri cognitive): biasul de confirmare, biasul de autoritate, atracția pentru povești, fluența euristică, efectul de turmă. Identificare și gestionar'
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v3a047xii-d3-2
+- id: ped.v3a047xii-d3-4
+  domain: D3
+  title: Stereotipurile din spațiul public
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v3a047xii-d3-3
+- id: ped.v3a047xii-d3-5
+  domain: D3
+  title: 'Deconstrucția de mesaj. Cadrul deconstrucției: autor, format, conținut, public, scop'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ped.v3a047xii-d3-4
+- id: ped.v3a047xii-d4-1
+  domain: D4
+  title: Inteligența artificială. Algoritmii
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.3
+  covers:
+  - D4.1
+- id: ped.v3a047xii-d4-2
+  domain: D4
+  title: Limitările și riscurile inteligenței artificiale
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v3a047xii-d4-1
+- id: ped.v3a047xii-d4-3
+  domain: D4
+  title: Amprenta digitală
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v3a047xii-d4-2
+- id: ped.v3a047xii-d4-4
+  domain: D4
+  title: Personalizarea experienței online și a conținutului online. Algoritmii de recomandare și funcționarea rețelelor sociale
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v3a047xii-d4-3
+- id: ped.v3a047xii-d4-5
+  domain: D4
+  title: Riscurile din mediul online generate de amprenta digitală și de personalizarea experienței online. Gestionarea amprentei digitale și a obiceiurilor de consum media online
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.5
+  prerequisites:
+  - ped.v3a047xii-d4-4
+- id: ped.v3a047xii-d5-1
+  domain: D5
+  title: Informații false și înșelătoare.
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  covers:
+  - D5.1
+- id: ped.v3a047xii-d5-2
+  domain: D5
+  title: Dezinformarea. Informații false și înșelătoare, informații contrafăcute („fake news”). Informarea eronată
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v3a047xii-d5-1
+- id: ped.v3a047xii-d5-3
+  domain: D5
+  title: 'Verificarea informațiilor: elemente de context, tehnici de verificare a informației, căutare verticală, căutare laterală, indicatori ai credibilității, gestionarea respon'
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.3
+  covers:
+  - D5.3
+  prerequisites:
+  - ped.v3a047xii-d5-2

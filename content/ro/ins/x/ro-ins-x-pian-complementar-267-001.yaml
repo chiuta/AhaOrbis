@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-pian-complementar-267-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-pian-complementar-267-001
+title: 'Structura programei: Pian complementar, clasa a X-a'
+concepts:
+- ins.pian-complementar-267-x-d1-1
+- ins.pian-complementar-267-x-d2-1
+- ins.pian-complementar-267-x-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Câte competențe specifice din clasa a X-a se leagă de competența generală CG.1, la Pian complementar?
+  options:
+  - id: a
+    text: '3'
+  - id: b
+    text: '2'
+    feedback: Recitiți lista competențelor specifice; totalul corect este 3.
+    misconception: numar-confundat
+  - id: c
+    text: '4'
+    feedback: Sunt 3, nu 4.
+    misconception: numar-confundat
+  answer:
+    correct:
+    - a
+  on_correct: CG.1 grupează 3 competențe specifice.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: La Pian complementar, clasa a X-a, ce competență specifică se subordonează competenței generale CG.1?
+  options:
+  - id: a
+    text: Redarea pertinentă a componentelor stilistice din repertoriul abordat, la nivel micro și macrostructural
+    feedback: 'Cod X.CS.2.1: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  - id: b
+    text: Coordonarea atenției distributive
+  - id: c
+    text: Clasificarea stilistică a produsului artistic purtător de sensuri expresive
+    feedback: 'Cod X.CS.2.2: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - b
+  on_correct: Potrivit programei, CG.1 include X.CS.1.2.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'În clasa a X-a, **Pian complementar** este descrisă prin 6 competențe specifice (CG.1: 3, CG.2: 3). Ca să afli de ce competență generală ține una dintre ele, privește numărul grupului din cod: în X.CS.1.2 este 1, deci CG.1. Programa prevede 1 oră pe săptămână. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 3
+  prompt: În programa disciplinei Pian complementar pentru clasa a X-a, competența specifică X.CS.1.3 («Urmărirea corectitudinii indicațiilor de frazare, dinamică și agogică identificate în repertoriu») se subordonează unei singure competențe generale. Care este aceasta?
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+    feedback: 'Nu: CG.2 grupează alte competențe specifice decât X.CS.1.3.'
+    misconception: cg-confundata
+  - id: b
+    text: De ambele competențe generale deodată, fără deosebire
+    feedback: Programa asociază X.CS.1.3 unei singure competențe generale, CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  answer:
+    correct:
+    - c
+  on_correct: Exact, în clasa a X-a programa o subordonează pe X.CS.1.3 lui CG.1.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

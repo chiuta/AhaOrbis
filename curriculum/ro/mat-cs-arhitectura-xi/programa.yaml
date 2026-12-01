@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (Monitorul Oficial 410 bis/2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-cs-arhitectura-xi
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: cs
+  title: Matematică aplicată în arhitectură, clasa a XI-a, curriculum de specialitate (CS), filiera vocațională, profil artistic, arhitectură, arte ambientale și design
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică aplicată în arhitectură, clasele a IX-a – a XII-a, curriculum de specialitate (CS), filiera vocațională, profilul artistic, specializarea arhitectură, arte ambientale și design – Anexa nr. 39 la OMEC nr. 3.716/2026, Monitorul Oficial al României, Partea I, nr. 410 bis/14.V.2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026 (data semnării neconfirmată)
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 39
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Machine-extracted in full from the text of an Edupedu copy of Monitorul Oficial Partea I nr. 410 bis/14.V.2026 (annex 39, 40 pages of the copy, read as plain text, not summarised): CG and CS wording, hours per week and domain titles are verbatim from that text (line breaks joined, hyphenation removed); the copy was not compared with the paper edition or the Monitorul Oficial front page. Content items are the domain headings only; the bulleted content lists were not modelled. Concept-to-CS links are the project's own design layer. The annex covers classes IX-XII; this file holds class XI only. Hours: 1 CS per class from the annex's own table."
+competente_generale:
+- id: CG.1
+  text: Reprezentarea riguroasă a formelor, proporțiilor și relațiilor spațiale din arhitectură, pentru exprimarea corectă și comparabilă a informațiilor geometrice și vizuale
+- id: CG.2
+  text: Interpretarea relațiilor matematice implicate în procesele arhitecturale, pentru fundamentarea deciziilor de proiectare și optimizare în contexte cu constrângeri
+- id: CG.3
+  text: Modelarea matematică a situațiilor arhitecturale prin relații funcționale, geometrice și algebrice simple, pentru formularea explicațiilor și a previziunilor coerente asupra structurii formelor
+- id: CG.4
+  text: Argumentarea matematică și vizuală a soluțiilor arhitecturale propuse, pentru susținerea unor decizii estetice și funcționale responsabile în cadrul proiectării
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Reprezentarea grafică a transformărilor geometrice de bază (translație, rotație, simetrie)
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Reprezentarea compunerii a două sau mai multe transformări geometrice
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Reprezentarea grafică a formelor auto-similare (fractali simpli)
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Interpretarea proprietăților păstrate de transformările geometrice (distanțe, unghiuri, arii)
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Interpretarea efectelor transformărilor afine și similare asupra proporțiilor și simetriei
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Interpretarea fractalilor ca modele de creștere și repetiție în arhitectură
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Modelarea transformărilor geometrice prin ecuații și relații funcționale simple
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Modelarea compunerii transformărilor geometrice folosind reprezentări matriceale simple
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Modelarea formelor auto-similare prin reguli iterative simple
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Argumentarea alegerii unui tip de transformare în configurații geometrice
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Argumentarea efectelor structurale ale transformărilor geometrice
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Argumentarea valorii funcționale a formelor auto-similare
+domenii:
+- id: D1
+  area: Matematică
+  title: Transformări geometrice și structuri auto-similare
+  items:
+  - Transformări geometrice și structuri auto-similare
+concepte:
+- id: mat.arh-xi-d1-1
+  domain: D1
+  title: Transformări geometrice și structuri auto-similare
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  - XI.CS.1.3
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  - XI.CS.3.1
+  - XI.CS.3.2
+  - XI.CS.3.3
+  - XI.CS.4.1
+  - XI.CS.4.2
+  - XI.CS.4.3
+  covers:
+  - D1.1

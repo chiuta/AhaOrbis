@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-vi-repetitiva-iteratii-001
+title: 'Structura repetitivă: numărarea iterațiilor'
+lang: ro
+programme: ro-inf-gimnaziu-vi
+grade: VI
+concepts:
+- inf.d3-3
+serves:
+- VI.CS.2.2
+- VI.CS.2.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: iteratii-off
+  description: Elevul greșește cu o unitate numărul iterațiilor.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - VI.CS.2.2
+  difficulty: 2
+  prompt: 'i ← 1; cât timp i < 5: i ← i + 1. Câte iterații se execută?'
+  answer:
+    value: 4
+  verify:
+    sympy: '4'
+  hints:
+  - Urmărește valorile lui i.
+  on_correct: i ia valorile 1, 2, 3, 4 în condiție, deci 4 iterații.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.2.2
+  difficulty: 1
+  prompt: 'Pentru bucla i ← 1; cât timp i < 5: i ← i + 1, cât este i după terminarea buclei?'
+  answer:
+    value: 5
+  verify:
+    sympy: '5'
+  hints:
+  - Bucla se oprește când condiția devine falsă.
+  on_correct: i = 5.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.2.3
+  prompt: '**Structura repetitivă condiționată anterior** testează condiția înainte de fiecare execuție. Dacă la început condiția este falsă, corpul nu se execută deloc.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.2.3
+  difficulty: 2
+  prompt: 'Dacă la început i = 10 și condiția este i < 5, corpul buclei se execută:'
+  options:
+  - id: a
+    text: de 0 ori
+  - id: b
+    text: o dată
+    feedback: Condiția este testată înainte.
+    misconception: iteratii-off
+  - id: c
+    text: de 5 ori
+    feedback: Condiția i < 5 este falsă de la început (10 nu e mai mic decât 5), deci corpul nu se execută.
+  answer:
+    correct:
+    - a
+  on_correct: Condiția se testează înainte de corp; fiind falsă de la început (10 nu este mai mic decât 5), corpul nu se execută deloc.
+  review_card: true

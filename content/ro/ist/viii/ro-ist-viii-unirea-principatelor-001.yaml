@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-gimnaziu-viii
+grade: VIII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-viii-unirea-principatelor-001
+title: 'Unirea din 1859: același domn, două Principate'
+concepts:
+- ist.d8-1
+misconceptions:
+- id: razboi
+  description: Elevul crede că Unirea din 1859 a fost realizată prin război sau cucerire, nu prin dubla alegere a aceluiași domn.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.2
+  difficulty: 1
+  prompt: Cum s-a realizat Unirea Principatelor Române în 1859?
+  options:
+  - id: a
+    text: Printr-o cucerire militară a Țării Românești de către Moldova
+    feedback: 'Nu a fost un război: ambele Principate l-au ales pe același domn.'
+    misconception: razboi
+  - id: b
+    text: Printr-un ordin al sultanului
+    feedback: Puterile garante și Poarta au acceptat ulterior dubla alegere, dar nu ele au decis unirea.
+  - id: c
+    text: Prin alegerea aceluiași domn, Alexandru Ioan Cuza, în Moldova și în Țara Românească
+  answer:
+    correct:
+    - c
+  on_correct: Dubla alegere a lui Cuza a creat unirea de fapt a celor două Principate.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.2.2
+  difficulty: 1
+  prompt: Alexandru Ioan Cuza a fost ales domn al Moldovei la **5 ianuarie 1859** și al Țării Românești la **24 ianuarie 1859**. Câte zile au trecut între cele două alegeri?
+  answer:
+    value: 19
+  verify:
+    sympy: 24-5
+  hints:
+  - Scade data primei alegeri din data celei de-a doua.
+  on_correct: $24-5=19$ zile.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.1.2
+  prompt: '**Dubla alegere:** în 1859 adunările elective din Iași și din București au ales același domn, Alexandru Ioan Cuza. Astfel a apărut o unire de fapt, apoi recunoscută de Puterile europene.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.2.2
+  difficulty: 1
+  prompt: Carol I a devenit domn în **1866** și a fost proclamat rege în **1881**. Câți ani a fost domn înainte să devină rege?
+  answer:
+    value: 15
+  verify:
+    sympy: 1881-1866
+  hints:
+  - Scade anul de început din anul proclamării.
+  on_correct: $1881-1866=15$ ani.
+  review_card: true
+serves:
+- VIII.CS.1.2
+- VIII.CS.2.2

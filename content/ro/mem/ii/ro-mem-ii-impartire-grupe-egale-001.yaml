@@ -1,0 +1,126 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-ii
+grade: II
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-ii-impartire-grupe-egale-001
+title: Împărțirea în grupe egale
+concepts:
+- mem.ii-impartire-100
+- mem.ii-probleme
+misconceptions:
+- id: impartire-ca-scadere
+  description: Elevul scade împărțitorul din deîmpărțit în loc să formeze grupe egale.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - II.CS.1.5
+  difficulty: 1
+  prompt: 12 bomboane se împart egal la 3 copii. Câte bomboane primește fiecare copil?
+  options:
+  - id: a
+    text: '9'
+    feedback: 9 = 12 − 3. Dar împărțirea formează grupe egale, nu scade numărul copiilor.
+    misconception: impartire-ca-scadere
+  - id: b
+    text: '15'
+    feedback: 15 este 12 + 3. Aici împărțim.
+  - id: c
+    text: '4'
+  answer:
+    correct:
+    - c
+  on_correct: '12 : 3 = 4.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - II.CS.1.5
+  difficulty: 2
+  prompt: 20 de mere se pun în 5 coșuri egale. Câte mere sunt într-un coș?
+  answer:
+    value: 4
+  verify:
+    sympy: 20/5
+  hints:
+  - Împarte merele pe rând, câte unul în fiecare coș.
+  - Care număr înmulțit cu 5 dă 20?
+  on_correct: '20 : 5 = 4.'
+  on_wrong:
+  - match: 15
+    feedback: 15 este 20 − 5. Trebuie să împarți în 5 grupe egale.
+    misconception: impartire-ca-scadere
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - II.CS.1.5
+  difficulty: 2
+  prompt: Câte grupe de câte 6 elevi se pot forma cu 42 de elevi?
+  answer:
+    value: 7
+  verify:
+    sympy: 42/6
+  hints:
+  - Care număr înmulțit cu 6 dă 42?
+  - Numără din 6 în 6 până la 42.
+  on_correct: '42 : 6 = 7 grupe.'
+  on_wrong:
+  - match: 36
+    feedback: 36 este 42 − 6. Întrebi câte grupe încap, deci împarți.
+    misconception: impartire-ca-scadere
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - II.CS.1.5
+  - II.CS.1.6
+  prompt: 'Împărțirea formează grupe egale. Verificăm cu înmulțirea: dacă 12 : 3 = 4, atunci 4 × 3 = 12. Numerele sunt deîmpărțit, împărțitor și cât.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - II.CS.1.5
+  difficulty: 2
+  prompt: 'Ce număr lipsește: 8 × ? = 56'
+  answer:
+    value: 7
+  verify:
+    sympy: 56/8
+  hints:
+  - Împarte 56 la 8.
+  - Ce număr înmulțit cu 8 dă 56?
+  on_correct: '56 : 8 = 7.'
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - II.CS.1.5
+  - II.CS.5.2
+  difficulty: 3
+  prompt: 72 de creioane se pun câte 9 în fiecare cutie. Apoi 3 cutii se dau la școală. Câte cutii rămân?
+  answer:
+    value: 5
+  verify:
+    sympy: 72/9-3
+  hints:
+  - Mai întâi află câte cutii se formează.
+  - Apoi scade cutiile date la școală.
+  on_correct: '72 : 9 = 8 cutii, apoi 8 − 3 = 5.'
+serves:
+- II.CS.1.5
+- II.CS.1.6
+- II.CS.5.2

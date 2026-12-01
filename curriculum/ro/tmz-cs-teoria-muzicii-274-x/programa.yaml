@@ -1,0 +1,212 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-teoria-muzicii-274-x
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Teoria muzicii (nivel avansat), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Teoria muzicii (nivel avansat), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 274 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 274
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 274) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), as in the source; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex states 2 hours per week for secția instrumentală (pian și vioară), nivel mediu (annex 274, introduction). Assumption: the value applies to every class IX–XII. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+  hours_per_week:
+    X: 2
+competente_generale:
+- id: CG.1
+  text: Identificarea elementelor de limbaj muzical în creațiile abordate
+- id: CG.2
+  text: Operarea cu elemente de limbaj muzical
+- id: CG.3
+  text: Valorificarea creativă a elementelor de limbaj muzical
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Identificarea relațiilor între elementele de limbaj muzical
+- id: X.CS.1.2
+  cg: CG.1
+  text: Argumentarea observațiilor asupra limbajului muzical
+- id: X.CS.2.1
+  cg: CG.2
+  text: Aplicarea conștientă a principiilor tonale și ritmice
+- id: X.CS.2.2
+  cg: CG.2
+  text: Transferul cunoștințelor teoretice în interpretare
+- id: X.CS.3.1
+  cg: CG.3
+  text: Improvizarea pe structuri date
+- id: X.CS.3.2
+  cg: CG.3
+  text: Transpunerea și transformarea structurilor sonore
+domenii:
+- id: D1
+  area: Arte
+  title: Sunetul muzical
+  items:
+  - 'rezonanța naturală: armonicele superioare'
+  - compararea timbrurilor vocale și instrumentale
+- id: D2
+  area: Arte
+  title: Organizarea materialului sonor
+  items:
+  - 'sisteme de intonație: netemperat și temperat'
+- id: D3
+  area: Arte
+  title: Elemente de notație muzicală
+  items:
+  - ornamente
+- id: D4
+  area: Arte
+  title: Intervale
+  items:
+  - intervale caracteristice (mărite și micșorate)
+  - rezolvarea intervalelor caracteristice.
+- id: D5
+  area: Arte
+  title: Sistemul tonal-funcțional
+  items:
+  - acordul de 4 sunete în stare directă
+  - funcțiile armonice în tonalitate. Funcția de dominantă reprezentată prin acordurile treptelor V și VII
+  - 'cadențe tonale: semicadența'
+  - tetrasonul pe treptele V și VII (major natural, minorul armonic și melodic).
+- id: D6
+  area: Arte
+  title: Sistemul modal
+  items:
+  - scări modale - pentatonia, pentacordia și hexacordia
+- id: D7
+  area: Arte
+  title: Problematica metro-ritmică
+  items:
+  - diviziunea normală și excepțională a valorilor ternare (ortografia germană și franceză)
+  - măsurile eterogene cu 8 timpi
+  - sincopa contratimpată și contratimpul sincopat.
+concepte:
+- id: tmz.teoria-muzicii-274-x-d1-1
+  domain: D1
+  title: 'rezonanța naturală: armonicele superioare'
+  serves:
+  - X.CS.1.1
+  - X.CS.2.2
+  - X.CS.3.1
+  - X.CS.3.2
+  covers:
+  - D1.1
+- id: tmz.teoria-muzicii-274-x-d1-2
+  domain: D1
+  title: compararea timbrurilor vocale și instrumentale
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - tmz.teoria-muzicii-274-x-d1-1
+- id: tmz.teoria-muzicii-274-x-d2-1
+  domain: D2
+  title: 'sisteme de intonație: netemperat și temperat'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: tmz.teoria-muzicii-274-x-d3-1
+  domain: D3
+  title: ornamente
+  serves:
+  - X.CS.1.1
+  covers:
+  - D3.1
+- id: tmz.teoria-muzicii-274-x-d4-1
+  domain: D4
+  title: intervale caracteristice (mărite și micșorate)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.1
+- id: tmz.teoria-muzicii-274-x-d4-2
+  domain: D4
+  title: rezolvarea intervalelor caracteristice.
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.2
+  prerequisites:
+  - tmz.teoria-muzicii-274-x-d4-1
+- id: tmz.teoria-muzicii-274-x-d5-1
+  domain: D5
+  title: acordul de 4 sunete în stare directă
+  serves:
+  - X.CS.1.1
+  covers:
+  - D5.1
+- id: tmz.teoria-muzicii-274-x-d5-2
+  domain: D5
+  title: funcțiile armonice în tonalitate. Funcția de dominantă reprezentată prin acordurile treptelor V și VII
+  serves:
+  - X.CS.1.1
+  covers:
+  - D5.2
+  prerequisites:
+  - tmz.teoria-muzicii-274-x-d5-1
+- id: tmz.teoria-muzicii-274-x-d5-3
+  domain: D5
+  title: 'cadențe tonale: semicadența'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D5.3
+  prerequisites:
+  - tmz.teoria-muzicii-274-x-d5-2
+- id: tmz.teoria-muzicii-274-x-d5-4
+  domain: D5
+  title: tetrasonul pe treptele V și VII (major natural, minorul armonic și melodic).
+  serves:
+  - X.CS.1.1
+  covers:
+  - D5.4
+  prerequisites:
+  - tmz.teoria-muzicii-274-x-d5-3
+- id: tmz.teoria-muzicii-274-x-d6-1
+  domain: D6
+  title: scări modale - pentatonia, pentacordia și hexacordia
+  serves:
+  - X.CS.1.1
+  covers:
+  - D6.1
+- id: tmz.teoria-muzicii-274-x-d7-1
+  domain: D7
+  title: diviziunea normală și excepțională a valorilor ternare (ortografia germană și franceză)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D7.1
+- id: tmz.teoria-muzicii-274-x-d7-2
+  domain: D7
+  title: măsurile eterogene cu 8 timpi
+  serves:
+  - X.CS.1.1
+  covers:
+  - D7.2
+  prerequisites:
+  - tmz.teoria-muzicii-274-x-d7-1
+- id: tmz.teoria-muzicii-274-x-d7-3
+  domain: D7
+  title: sincopa contratimpată și contratimpul sincopat.
+  serves:
+  - X.CS.1.1
+  covers:
+  - D7.3
+  prerequisites:
+  - tmz.teoria-muzicii-274-x-d7-2

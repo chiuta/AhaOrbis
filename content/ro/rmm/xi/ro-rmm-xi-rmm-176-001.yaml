@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-cs-filologie-176-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-xi-rmm-176-001
+title: Ideea principală și detaliile unui text
+concepts:
+- rmm.tc-cs-filologie-176-d1-1
+misconceptions:
+- id: detaliu-idee
+  description: Elevul confundă un detaliu interesant cu ideea principală a textului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Un comunicat spune: „Din septembrie, accesul autoturismelor în centrul istoric va fi limitat, pentru a reduce poluarea și a proteja clădirile vechi. Măsura se va aplica treptat, iar locuitorii zonei vor primi permise speciale.” Care este informația esențială?'
+  options:
+  - id: a
+    text: Accesul mașinilor în centru va fi limitat.
+  - id: b
+    text: Locuitorii zonei vor primi permise.
+    feedback: Este un detaliu al aplicării măsurii, nu vestea principală.
+    misconception: detaliu-idee
+  - id: c
+    text: Clădirile vechi trebuie protejate.
+    feedback: Este motivul măsurii, nu informația principală.
+    misconception: detaliu-idee
+  answer:
+    correct:
+    - a
+  on_correct: 'Ideea principală este decizia luată: limitarea accesului auto în centru.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Sortează informațiile din comunicat.
+  items:
+  - id: i1
+    text: Accesul autoturismelor în centru va fi limitat
+  - id: i2
+    text: Măsura se aplică treptat
+  - id: i3
+    text: Scopul este reducerea poluării
+  categories:
+  - id: c1
+    text: idee principală
+  - id: c2
+    text: detaliu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+  on_correct: Ideea principală răspunde la „care este decizia?”, iar detaliile (modul și scopul) o completează.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: Când asculți sau citești, caută mai întâi **ideea principală** (ce vrea să transmită textul), apoi **detaliile** (când, unde, de ce). Notează cuvintele-cheie, nu fraze întregi.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce faci mai întâi când asculți un mesaj oral mai lung?
+  options:
+  - id: a
+    text: Încerc să înțeleg fiecare cuvânt
+    feedback: Ai pierde ideea de ansamblu.
+    misconception: detaliu-idee
+  - id: b
+    text: Aștept să se termine și apoi mă gândesc
+    feedback: Fără notițe uiți detaliile.
+    misconception: detaliu-idee
+  - id: c
+    text: Caut ideea principală și cuvintele-cheie
+  answer:
+    correct:
+    - c
+  on_correct: Strategia eficientă pornește de la ideea principală.
+  review_card: true
+serves:
+- XI.CS.1.1

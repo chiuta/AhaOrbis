@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-7m0weJjQl+SbuwXWiNe/4OtJgotW7vdeS7/6Zh6RnQ4='; script-src 'sha256-32n6DZvVgb7dJXtpEtMUFFWXE0WHT+89VAMpz9lhR/Q='; img-src data:; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heurion · Descoperă ca să înțelegi</title>
+<meta name="description" content="O aplicație de învățare open-source, offline și fără comerț cu datele, cu cursuri construite pe programele școlare naționale din România, pentru toate disciplinele.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="ro" href="ro.html">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121a22" media="(prefers-color-scheme: dark)">
+<style>
+:root{color-scheme:light dark;--paper:#f6f1e7;--paper2:#ece4d2;--ink:#1d2433;--mute:#4a5365;--teal:#0b5560;--amber:#e0a100;--line:#cfc4aa;--card:#fffaf0;--ok:#1d6b3a;--bad:#9a3412;--focus:#0b5560}
+@media (prefers-color-scheme:dark){:root{--paper:#121a22;--paper2:#1a242f;--ink:#f1ead9;--mute:#b4bccb;--teal:#7fd1d9;--amber:#f2bd2f;--line:#33414f;--card:#18222c;--ok:#7fd49a;--bad:#f2a07a;--focus:#f2bd2f}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.65 Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif}
+a{color:var(--teal)}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem;z-index:9}.skip:focus{left:0}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font:700 1.3rem/1 system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.brand svg{width:1.6rem;height:1.6rem}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;list-style:none;margin:0;padding:0;font:.95rem system-ui,sans-serif}
+nav a{color:var(--ink);text-decoration:none;display:inline-block;padding:.55rem 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--amber)}
+.lang{font:600 .9rem system-ui,sans-serif;border:1.5px solid var(--ink);border-radius:2rem;padding:.6rem .9rem;color:var(--ink);text-decoration:none;display:inline-block}
+.hero{padding:4.5rem 0 3.5rem;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+@media(max-width:52rem){.hero .wrap{grid-template-columns:1fr}.orb{max-width:16rem;margin:0 auto}}
+.badge{display:inline-block;font:600 .8rem system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--paper2);border:1px solid var(--line);padding:.3rem .7rem;border-radius:2rem;color:var(--mute)}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.04;margin:.9rem 0 1rem;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--teal);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--amber) 25%,transparent) 62%)}
+.lead{font-size:1.25rem;max-width:34rem;color:var(--ink)}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.6rem 0 .8rem}
+.btn{font:600 1rem system-ui,sans-serif;padding:.75rem 1.3rem;border-radius:.6rem;text-decoration:none;border:2px solid var(--ink);display:inline-block}
+.btn.p{background:var(--ink);color:var(--paper)}.btn.s{color:var(--ink)}
+.btn:hover{transform:translateY(-1px)}
+.small{font:.92rem system-ui,sans-serif;color:var(--mute)}
+.orb{width:100%;height:auto}.ring{fill:none;stroke:var(--teal);stroke-width:1.4;opacity:.55}
+.sp{transform-origin:200px 200px;animation:spin 5s ease-out 1 both}.sp2{animation-direction:reverse}.sp3{animation-duration:4s}
+@keyframes spin{to{transform:rotate(360deg)}}
+section{padding:3.2rem 0;border-top:1px solid var(--line)}.hero{border-top:0}.mt2{margin-top:2rem}.mb6{margin-bottom:.6rem}.mt1{margin-top:1rem}.mt12{margin-top:1.2rem}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin:0 0 .6rem;letter-spacing:-.01em}
+.sub{color:var(--mute);max-width:44rem;margin:0 0 1.6rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.2rem 1.25rem}
+.card h3{margin:.1rem 0 .4rem;font:700 1.08rem system-ui,sans-serif}.card p{margin:0;color:var(--mute);font-size:1rem}
+.lesson{background:var(--card);border:1.5px solid var(--ink);border-radius:1rem;padding:1.4rem;max-width:40rem}
+.lesson p.q{font-size:1.15rem;margin-top:0}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}
+label{display:block;font:600 .9rem system-ui,sans-serif;margin-bottom:.25rem}
+input[type=text]{font:1.15rem system-ui,sans-serif;padding:.6rem .8rem;border:2px solid var(--ink);border-radius:.5rem;width:9rem;background:var(--paper);color:var(--ink)}
+button{font:600 1rem system-ui,sans-serif;padding:.65rem 1.1rem;border-radius:.5rem;border:2px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+.fb{min-height:3.2rem;margin:.9rem 0 0;font:1rem/1.5 system-ui,sans-serif}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb b{font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.6rem 0 1.4rem;padding:0;list-style:none}
+.chip{font:.92rem system-ui,sans-serif;border:1px solid var(--line);background:var(--card);border-radius:2rem;padding:.3rem .8rem}
+.chip.seeded{border-color:var(--teal);border-width:2px}.chip small{color:var(--mute)}.chip.seeded small{color:var(--teal);font-weight:700}
+h3.area{font:700 .85rem system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:1.4rem 0 .2rem}
+ol.arc{counter-reset:p;list-style:none;margin:0;padding:0;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr))}
+ol.arc li{counter-increment:p;background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1rem}
+ol.arc li::before{content:counter(p);display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--amber);color:#1d2433;font:700 .95rem system-ui,sans-serif;margin-bottom:.5rem}
+ol.arc b{font-family:system-ui,sans-serif}ol.arc span{display:block;color:var(--mute);font-size:.98rem}
+code.t{font:.9rem ui-monospace,Menlo,Consolas,monospace;background:var(--paper2);border:1px solid var(--line);border-radius:.35rem;padding:.12rem .45rem}
+.two{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+ul.tick{padding-left:1.2rem;margin:.4rem 0}ul.tick li{margin:.35rem 0}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--mute);font:.95rem/1.6 system-ui,sans-serif}
+footer a{color:var(--mute)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Sari la conținut</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top" id="top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="var(--teal)" stroke-width="2.4"/><circle cx="31" cy="12" r="4" fill="var(--amber)"/></svg>Heurion</a>
+<nav aria-label="Principal"><ul><li><a href="#idea">Ideea</a></li><li><a href="#try">Încearcă un pas</a></li><li><a href="#disc">Discipline</a></li><li><a href="#how">Cum funcționează</a></li><li><a href="#status">Stadiu</a></li><li><a href="#lang">Limbi</a></li><li><a href="#join">Alătură-te</a></li></ul></nav>
+<a class="lang" href="index.html" hreflang="en" lang="en">English</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div><span class="badge">Specificație v0.3 · nume de lucru</span>
+<h1>Descoperă ca să <em>înțelegi</em>.</h1>
+<p class="lead">Heurion este o aplicație de învățare gratuită și open-source, care funcționează offline, fără conturi și fără urmărire. Cursurile urmează programele școlare naționale din România, pentru <strong>toate</strong> disciplinele.</p>
+<div class="cta"><a class="btn p" href="../spec/README.md">Citește specificația</a><a class="btn s" href="../CONTRIBUTING.md">Ajută la recenzia unei lecții</a></div>
+<p class="small">Aplicația nu există încă: astăzi există o specificație, date de curriculum, un format de lecții și un validator funcțional.</p></div>
+<svg class="orb" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+<circle class="ring" cx="200" cy="200" r="170"/><circle class="ring" cx="200" cy="200" r="120"/><circle class="ring" cx="200" cy="200" r="70"/>
+<g class="sp sp3"><circle cx="370" cy="200" r="9" fill="var(--teal)"/></g>
+<g class="sp sp2"><circle cx="80" cy="200" r="7" fill="var(--teal)" opacity=".8"/></g>
+<g class="sp"><circle cx="270" cy="200" r="10" fill="var(--amber)"/><g stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round"><path d="M270 178v-9M270 222v9M248 200h-9M292 200h9"/></g></g>
+<circle cx="200" cy="200" r="22" fill="var(--ink)"/><text x="200" y="208" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="22" fill="var(--paper)">H</text></svg>
+</div></section>
+
+<section id="idea"><div class="wrap"><h2>Cursurile contează mai mult decât aplicația</h2><div class="grid"><div class="card"><h3>Problema întâi</h3><p>Elevul încearcă înainte să i se spună. Explicația vine după efort, deci are de ce să se agațe.</p></div><div class="card"><h3>Fidel programei</h3><p>Fiecare pas indică competențele specifice pe care le servește. O poartă de acoperire arată ce e acoperit și ce nu, în loc să afirme.</p></div><div class="card"><h3>Fără comerț cu datele</h3><p>Fără conturi, telemetrie, reclame sau variantă plătită. Progresul rămâne pe dispozitiv; mutarea lui e un export pe care îl alegi tu.</p></div><div class="card"><h3>Verificat de oameni</h3><p>Un profesor aprobă fiecare lecție publicată. AI poate ajuta la redactare, dar nu publică. Cheile numerice sunt deduse independent și recalculate.</p></div></div></div></section>
+
+<section id="try"><div class="wrap"><h2>Încearcă un pas</h2><p class="sub">Așa arată formatul de lecție în acțiune (un pas-schiță, nu aplicația). Încearcă înainte să citești indiciile.</p>
+<div class="lesson" id="lesson"><p class="q">Într-o sală de spectacole, primul rând are 12 locuri, iar fiecare rând următor are cu 2 locuri mai mult decât cel dinaintea lui. Câte locuri are <strong>rândul 5</strong>?</p>
+<form class="row" id="f" autocomplete="off"><div><label for="a">Răspunsul tău</label><input id="a" type="text" inputmode="numeric" aria-describedby="fb"></div>
+<button type="submit">Verifică</button><button type="button" class="ghost" id="h">Arată un indiciu</button></form>
+<p class="fb" id="fb" role="status" aria-live="polite"></p></div></div></section>
+
+<section id="disc"><div class="wrap"><h2>Toate disciplinele, pe rând</h2><p class="sub">Tot curriculumul național e în registru. O disciplină înaintează doar când un profesor calificat e gata să o recenzeze. Astăzi registrul are 908 programe și 1011 lecții-schiță; niciuna nu e recenzată, pilotată sau publicată.</p><h3 class="area">Limbă și comunicare</h3><ul class="chips"><li class="chip seeded">Limba și literatura română <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Limba și literatura română pentru elevii aparținând minorităților naționale <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Limba și literatura maternă (limba minorității naționale) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Limba modernă (engleză, franceză, germană, italiană, spaniolă, rusă etc.) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Limbi clasice (latină, greacă veche) <small>· lecție-sămânță (draft)</small></li></ul><h3 class="area">Matematică și științe ale naturii</h3><ul class="chips"><li class="chip seeded">Matematică <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Matematică și explorarea mediului <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Informatică și TIC / Informatică <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Fizică <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Chimie <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Biologie <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Științe ale naturii <small>· lecție-sămânță (draft)</small></li></ul><h3 class="area">Om și societate</h3><ul class="chips"><li class="chip seeded">Istorie <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Geografie <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Educație socială (civică, interculturală, cetățenie democratică) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Filosofie <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Psihologie <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Logică, argumentare și comunicare <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Economie și educație economico-financiară <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Sociologie <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Religie (pe culte) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Istoria și tradițiile minorităților naționale <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Educație media digitală (disciplină opțională, oferta națională) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Discipline de specialitate, profil pedagogic (filiera vocațională) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">ȘTIAM (curriculum de specialitate, liceu) <small>· lecție-sămânță (draft)</small></li></ul><h3 class="area">Arte</h3><ul class="chips"><li class="chip seeded">Arte vizuale / Educație plastică <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Educație muzicală / Muzică și mișcare <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Instrument și canto (liceu vocațional, profil muzical) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Teoria, istoria și creația muzicală (liceu vocațional) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Dans și coregrafie (liceu vocațional, profil coregrafic) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Arta actorului și artele spectacolului (liceu vocațional, profil teatral) <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Conservare-restaurare bunuri culturale (liceu vocațional) <small>· lecție-sămânță (draft)</small></li></ul><h3 class="area">Educație fizică, sport și sănătate</h3><ul class="chips"><li class="chip seeded">Educație fizică și sport <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Educație pentru sănătate <small>· lecție-sămânță (draft)</small></li></ul><h3 class="area">Tehnologii</h3><ul class="chips"><li class="chip seeded">Educație tehnologică / Tehnologii <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Educație antreprenorială <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Discipline de specialitate (filiera tehnologică, vocațională, calificări profesionale) <small>· lecție-sămânță (draft)</small></li></ul><h3 class="area">Consiliere și orientare</h3><ul class="chips"><li class="chip seeded">Dezvoltare personală / Consiliere și dezvoltare personală / Dezvoltare personală și consiliere în carieră <small>· lecție-sămânță (draft)</small></li><li class="chip seeded">Pregătiți pentru viață. Educație pentru viață și comunitate (disciplină opțională, curriculum la decizia școlii) <small>· lecție-sămânță (draft)</small></li></ul></div></section>
+
+<section id="how"><div class="wrap"><h2>Cum funcționează o lecție</h2><p class="sub">Fiecare lecție urmează același arc scurt, la orice disciplină.</p><ol class="arc"><li><b>Cârlig</b><span>O problemă concretă de încercat, încă fără nimic explicat.</span></li><li><b>Descoperire</b><span>Explorare ghidată a unui tipar, cu indicii și feedback pe greșeala probabilă.</span></li><li><b>Formalizare</b><span>Ideea primește un nume și o regulă scurtă.</span></li><li><b>Transfer</b><span>Un context nou, cu dificultate crescândă.</span></li><li><b>Recapitulare</b><span>Revenire eșalonată la pașii-cheie, niciodată o serie care pedepsește.</span></li></ol>
+<h3 class="area mt2">Cincisprezece feluri de pași</h3><p class="sub mb6">De la numere și formule la hărți, sortări, texte lacunare, cod și reflecție deschisă, care nu e notată automat.</p><p><code class="t">explain</code> <code class="t">numeric</code> <code class="t">expression</code> <code class="t">choice</code> <code class="t">reorder</code> <code class="t">match</code> <code class="t">categorize</code> <code class="t">fill</code> <code class="t">text</code> <code class="t">select-text</code> <code class="t">hotspot</code> <code class="t">manipulate</code> <code class="t">plot</code> <code class="t">code</code> <code class="t">reflect</code></p></div></section>
+
+<section id="status"><div class="wrap"><h2>Unde suntem</h2><p class="sub">O listă sinceră.</p>
+<div class="two"><div class="card"><h3>Făcut</h3><ul class="tick"><li>Specificația: 12 secțiuni, 13 decizii consemnate</li><li>Licențe decise: MPL-2.0 pentru cod, CC BY-SA 4.0 pentru conținut, semnătură DCO, fără CLA</li><li>Modelul de curriculum cu porți de lansare R1–R6</li><li>908 programe (651 oficiale, 256 în consultare), pentru primar, gimnaziu și liceu</li><li>Registru de 39 de discipline și 1011 lecții-sămânță redactate cu AI (nerecenzate)</li><li>Format de lecții cu 15 tipuri de pași</li><li>Validator cu 35 de teste negative, fiecare trebuind să pice din motivul declarat</li><li>Pachete de lecții semnate și reproductibile (Ed25519, semnături k din n)</li><li>Două recenzii adversariale și corecturile lor</li></ul></div><div class="card"><h3>Încă deschis</h3><ul class="tick"><li>Verificarea numelui: căutare oficială de mărci (TMview), identificatori și domenii, verificări cu vorbitori nativi</li><li>Notele juridice (texte oficiale, DCO și GDPR) confirmate de un jurist</li><li>Formularea textuală a programelor-sămânță comparată cu originalul</li><li>Recenzenți și chei de semnare: oameni reali, încă nerecrutați</li><li>Aplicația propriu-zisă: motor, player, aplicații pe platforme</li></ul></div></div>
+<p class="small mt1">Faptele despre program au fost verificate la 30.11.2026 față de Monitorul Oficial, Partea I, nr. 4 bis din 8.I.2026; ordinul de aprobare OMEC 6.930/2025, după comunicatele Ministerului.</p></div></section>
+
+<section id="lang"><div class="wrap"><h2>Multe limbi, cinci alfabete</h2><p class="sub">Întâi româna. Apoi limbile minorităților naționale din România și altele: 27 de limbi țintă, fiecare oferită doar după ce un profesor vorbitor nativ a recenzat-o.</p><ul class="chips"><li class="chip">română</li><li class="chip">engleză</li><li class="chip">franceză</li><li class="chip">italiană</li><li class="chip">spaniolă</li><li class="chip">portugheză</li><li class="chip">germană</li><li class="chip">maghiară</li><li class="chip">albaneză</li><li class="chip">armeană</li><li class="chip">bulgară</li><li class="chip">croată</li><li class="chip">cehă</li><li class="chip">greacă</li><li class="chip">ebraică / idiș</li><li class="chip">macedoneană</li><li class="chip">poloneză</li><li class="chip">romani</li><li class="chip">rusă lipovenească</li><li class="chip">rutenă</li><li class="chip">sârbă</li><li class="chip">slovacă</li><li class="chip">tătară</li><li class="chip">turcă</li><li class="chip">ucraineană</li><li class="chip">esperanto</li><li class="chip">latină</li></ul><p class="small">latin · chirilic · grecesc · armean · ebraic</p></div></section>
+
+<section id="join"><div class="wrap"><h2>Alătură-te</h2><p class="sub">Profesori, traducători, recenzenți de accesibilitate, designeri și dezvoltatori sunt bineveniți. Contribuțiile se acceptă sub licența fișierului modificat, semnate cu DCO.</p><div class="grid"><div class="card"><h3>Profesori</h3><p>Recenzează sau scrie lecții la disciplina ta.</p></div><div class="card"><h3>Traducători</h3><p>Profesori vorbitori nativi pentru fiecare limbă.</p></div><div class="card"><h3>Dezvoltatori</h3><p>Motor, player, widget-uri: codul se acceptă sub MPL-2.0, cu semnătură DCO.</p></div></div>
+<p class="small mt12">Cod: MPL-2.0. Lecții, date de curriculum, specificație și aceste pagini: CC BY-SA 4.0. Numele și sigla urmează politica de marcă fără comerț cu datele.</p></div></section>
+</main>
+<footer><div class="wrap"><p>Heurion este un nume de lucru și nu este încă verificat ca marcă. Fără legătură cu vreo companie care folosește un cuvânt asemănător.</p>
+<p>Fișierele depozitului: <a href="../README.md">README</a> · <a href="../README.ro.md">README.ro</a> · <a href="../spec/README.md">spec</a> · <a href="../curriculum/disciplines.yaml">disciplines.yaml</a> · <a href="../spec/audit/">audit</a></p></div></footer>
+<script>
+(function(){
+var C={"ok": "Corect. Ai adăugat de patru ori câte 2 locuri la cele 12 din primul rând.", "wrong": {"22": "22 ar fi rândul 6. Între rândul 1 și rândul 5 sunt doar 4 salturi de câte 2 locuri.", "10": "10 = 5 · 2 ignoră cele 12 locuri de la început.", "_": "Încă nu. Uită-te cum se schimbă numărul de la un rând la următorul."}, "hints": ["Cu câte locuri crește fiecare rând?", "Scrie primele rânduri unul sub altul: 12, 14, …"], "empty": "Scrie întâi un număr.", "nohints": "Nu mai sunt indicii. Încearcă să scrii primele cinci rânduri.", "hint": "Arată un indiciu", "again": "Încearcă alt răspuns", "check": "Verifică"},hi=0,f=document.getElementById('f'),a=document.getElementById('a'),fb=document.getElementById('fb');
+function say(m,c,tick){fb.className='fb '+(c||'');fb.textContent='';if(tick){var b=document.createElement('b');b.textContent='✓ ';fb.appendChild(b)}fb.appendChild(document.createTextNode(m))}
+f.addEventListener('submit',function(ev){ev.preventDefault();
+ var v=a.value.replace(/\s+/g,'').replace(',','.');
+ if(!v){say(C.empty);a.focus();return}
+ if(parseFloat(v)===20&&/^[0-9.]+$/.test(v)){say(C.ok,'ok',true)}
+ else{say(Object.prototype.hasOwnProperty.call(C.wrong,v)?C.wrong[v]:C.wrong._,'bad')}});
+document.getElementById('h').addEventListener('click',function(){
+ if(hi<C.hints.length){say(C.hints[hi++])}else{say(C.nohints)}});
+})();
+</script>
+</body></html>

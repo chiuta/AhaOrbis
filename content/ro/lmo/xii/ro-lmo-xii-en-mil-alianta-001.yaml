@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted. NEEDS NATIVE-SPEAKER REVIEW: the target-language text was written by an AI and not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-en-mil-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-xii-en-mil-alianta-001
+title: International organisations and alliances (engleză, profil militar)
+concepts:
+- lmo.en-mil-d2-4
+misconceptions:
+- id: confuzie
+  description: Elevul confundă termenul cu unul asemănător din vocabularul militar.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: Ce înseamnă *NATO*?
+  options:
+  - id: a
+    text: National Army Training Office
+    feedback: '*NATO* nu este un birou de instruire; este o alianță politico-militară.'
+    misconception: confuzie
+  - id: b
+    text: North Atlantic Treaty Organization
+  - id: c
+    text: New Atlantic Trade Organization
+    feedback: '*NATO* nu este o organizație comercială; T vine de la *Treaty* (tratat).'
+    misconception: confuzie
+  answer:
+    correct:
+    - b
+  on_correct: '*NATO* = *North Atlantic Treaty Organization* (Organizația Tratatului Atlanticului de Nord).'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: Ce înseamnă *UN*?
+  options:
+  - id: a
+    text: Union of Nations Army
+    feedback: '*UN* nu denumește o armată, ci organizația internațională *United Nations*.'
+    misconception: confuzie
+  - id: b
+    text: Unified Navy
+    feedback: '*UN* nu denumește o marină, ci organizația *United Nations*.'
+    misconception: confuzie
+  - id: c
+    text: United Nations
+  answer:
+    correct:
+    - c
+  on_correct: '*UN* = *United Nations* (Organizația Națiunilor Unite).'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.2
+  prompt: O **alianță militară** (de exemplu *NATO*) este o înțelegere între state pentru apărare comună. Statele aliate și organizațiile internaționale, precum *UN*, își stabilesc limbi comune de lucru, ca să se poată înțelege în misiuni și în comandamente comune.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: Ce înseamnă *peacekeeping mission*?
+  options:
+  - id: a
+    text: Misiune de atac asupra unui stat
+    feedback: O misiune de menținere a păcii (*peacekeeping*) urmărește stabilizarea unei zone, nu atacul.
+    misconception: confuzie
+  - id: b
+    text: Misiune de recrutare de militari
+    feedback: Recrutarea înseamnă angajarea de militari; *peacekeeping* se referă la menținerea păcii.
+    misconception: confuzie
+  - id: c
+    text: Misiune de menținere a păcii
+  answer:
+    correct:
+    - c
+  on_correct: '*Peacekeeping mission* = misiune de menținere a păcii.'
+serves:
+- XII.CS.2.2

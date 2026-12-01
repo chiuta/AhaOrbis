@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ppv-other-vii
+grade: VII
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- ppv.z17vii-d2-4
+id: ro-ppv-vii-rezilienta-001
+title: Reziliență și obiective realiste
+misconceptions:
+- id: rezilienta
+  description: Elevul crede că eșecul înseamnă renunțarea la obiective.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Ce se exersează, după programa clasei a VII-a, alături de asumarea și evaluarea riscurilor?
+  options:
+  - id: a
+    text: Gestionarea eșecurilor și a frustrărilor, reziliența și obiective realiste
+  - id: b
+    text: Evitarea oricărui risc și a oricărei situații noi din viața de zi cu zi
+    feedback: Programa vorbește despre asumarea și evaluarea riscurilor.
+  - id: c
+    text: Renunțarea la obiective și abandonarea activităților atunci când apar eșecuri
+    feedback: Programa cere stabilirea unor obiective realiste.
+    misconception: rezilienta
+  answer:
+    correct:
+    - a
+  on_correct: Programa cere modalități de gestionare a eșecurilor și frustrărilor, reziliență și obiective realiste.
+  serves:
+  - VII.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Clasa a V-a sau clasa a VII-a? Așază temele din programă.
+  items:
+  - id: i1
+    text: presiunea grupului de prieteni
+  - id: i2
+    text: atitudini de risc în relațiile de prietenie
+  - id: i3
+    text: reziliența
+  - id: i4
+    text: munca în echipă
+  categories:
+  - id: c1
+    text: Clasa a V-a
+  - id: c2
+    text: Clasa a VII-a
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Presiunea grupului și atitudinile de risc în prietenie sunt la clasa a V-a; reziliența și munca în echipă la clasa a VII-a.
+  serves:
+  - VII.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La clasa a VII-a, conținuturile cuprind **asumarea și evaluarea riscurilor**, **gestionarea eșecurilor și a frustrărilor**, **reziliența** și **stabilirea unor obiective realiste**, alături de **munca în echipă** și **relații reziliente**.
+  serves:
+  - VII.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Ce fel de obiective cere programa clasei a VII-a?
+  options:
+  - id: a
+    text: Obiective imposibile
+    feedback: Programa vorbește despre obiective realiste.
+  - id: b
+    text: Obiective realiste
+  - id: c
+    text: Obiective fixate fără a ține cont de posibilitățile proprii
+    feedback: Realist înseamnă potrivit posibilităților tale; programa cere obiective realiste.
+  answer:
+    correct:
+    - b
+  on_correct: Programa cere stabilirea unor obiective realiste.
+  serves:
+  - VII.CS.3.2
+serves:
+- VII.CS.3.2

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-interventii-timpurii-ces-043-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-risc-diagnostic-043-001
+title: Risc și diagnostic în intervenția timpurie
+concepts:
+- ped.v2a043xii-d3-3
+misconceptions:
+- id: risc-diagnostic
+  description: Elevul crede că educatorul poate pune diagnostice.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.3.1
+  difficulty: 1
+  prompt: Educatorul observă că un copil nu răspunde la nume. Ce este corect să facă?
+  options:
+  - id: a
+    text: Să pună singur un diagnostic medical copilului
+    feedback: Educatorul nu pune diagnostice; acestea aparțin specialiștilor.
+    misconception: risc-diagnostic
+  - id: b
+    text: Să ignore situația, sperând că trece de la sine
+    feedback: Semnalele timpurii merită documentate și discutate.
+  - id: c
+    text: Să noteze ce observă și să discute cu familia și cu specialiștii
+  answer:
+    correct:
+    - c
+  on_correct: Educatorul observă și documentează, iar diagnosticul îl stabilesc specialiștii.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Potrivește noțiunea cu descrierea.
+  left:
+  - id: l1
+    text: Semnal de risc
+  - id: l2
+    text: Diagnostic
+  - id: l3
+    text: Observație documentată
+  right:
+  - id: r1
+    text: indiciu observat care merită atenție
+  - id: r2
+    text: concluzie stabilită de specialiști
+  - id: r3
+    text: notarea faptelor, în timp
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Fiecare noțiune are alt rol și altă responsabilitate.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.1
+  prompt: '**Semnalele de risc** observate la copil (în comunicare, motricitate, interacțiune) se **documentează** cu instrumente simple și se discută cu familia și cu specialiștii. **Diagnosticul** nu aparține educatorului; el observă, notează și orientează.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Care este limita rolului educatorului?
+  options:
+  - id: a
+    text: Observă și orientează, fără a stabili diagnostice
+  - id: b
+    text: Stabilește diagnosticul și tratamentul
+    feedback: Acestea țin de specialiști.
+    misconception: risc-diagnostic
+  - id: c
+    text: Nu are niciun rol în observare
+    feedback: Educatorul este un observator important al dezvoltării.
+  answer:
+    correct:
+    - a
+  on_correct: Educatorul observă și orientează; specialiștii diagnostichează.
+  review_card: true
+serves:
+- XII.CS.3.1

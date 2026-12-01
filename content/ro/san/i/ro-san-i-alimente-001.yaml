@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-san-primar-i
+grade: I
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-san-i-alimente-001
+title: Alimente care ne ajută să creștem sănătoși
+misconceptions:
+- id: aliment-sanatos
+  description: Elevul consideră sănătoase alimentele dulci sau procesate.
+- id: aliment-expirat
+  description: Elevul crede că un aliment cu termenul de valabilitate depășit poate fi consumat sau dat altcuiva.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - I.CS.2.1
+  difficulty: 1
+  prompt: Care dintre aceste gustări este mai sănătoasă la pauză?
+  options:
+  - id: a
+    text: un pachet mare de bomboane
+    feedback: Dulciurile multe nu ajută creșterea sănătoasă.
+    misconception: aliment-sanatos
+  - id: b
+    text: o sticlă de suc cu mult zahăr
+    feedback: Sucurile cu mult zahăr nu sunt o alegere bună.
+    misconception: aliment-sanatos
+  - id: c
+    text: un măr
+  answer:
+    correct:
+    - c
+  on_correct: Fructele fac parte dintr-o alimentație sănătoasă.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - I.CS.2.1
+  difficulty: 1
+  prompt: Ce faci dacă un aliment are termenul de valabilitate trecut?
+  options:
+  - id: a
+    text: Îl mănânc repede, ca să nu se strice
+    feedback: Alimentele expirate pot îmbolnăvi.
+    misconception: aliment-expirat
+  - id: b
+    text: Nu îl mănânc și îi spun unui adult
+  - id: c
+    text: Îl dau unui coleg care îl vrea
+    feedback: Nu dăm altora alimente expirate.
+    misconception: aliment-expirat
+  answer:
+    correct:
+    - b
+  on_correct: Alimentele expirate nu se consumă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - I.CS.2.1
+  prompt: 'Mâncăm **variat**: fructe, legume, pâine, lactate. Dulciurile se mănâncă puține. Verificăm **termenul de valabilitate** înainte să mâncăm.'
+- id: s4
+  type: categorize
+  phase: transfer
+  serves:
+  - I.CS.2.1
+  difficulty: 2
+  prompt: Sortează alimentele.
+  items:
+  - id: i1
+    text: mere
+  - id: i2
+    text: morcovi
+  - id: i3
+    text: bomboane
+  - id: i4
+    text: chipsuri
+  categories:
+  - id: c1
+    text: Alegere sănătoasă
+  - id: c2
+    text: De mâncat rar
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Alegem mai des fructe și legume.
+  review_card: true
+concepts:
+- san.i-d6-1
+serves:
+- I.CS.2.1

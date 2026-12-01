@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-harpa-255-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-harpa-255-001
+title: 'Structura programei: Harpă, clasa a XI-a'
+concepts:
+- ins.harpa-255-xi-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.1: «Redarea corectă a unui text muzical, evidențiind elementele de formă, dinamică, stil, caracter»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  - id: b
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+    feedback: Aceasta este formularea lui CG.2, dar XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, XI.CS.1.1 se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.2: «Identificarea principalelor componente de ordin structural specifice stilului romantic»?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+    feedback: Aceasta este formularea lui CG.2, dar XI.CS.1.2 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, XI.CS.1.2 se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.3
+  prompt: Programa disciplinei **Harpă (instrument principal, instrument secundar și instrument la alegere)**, clasa a XI-a, organizează conținutul pe domenii de conținut, iar fiecare competență specifică se leagă de o competență generală. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 3
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.3: «Analizarea elementelor de limbaj muzical și corelarea lor cu o interpretare creativă»?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+    feedback: Aceasta este formularea lui CG.2, dar XI.CS.1.3 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, XI.CS.1.3 se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

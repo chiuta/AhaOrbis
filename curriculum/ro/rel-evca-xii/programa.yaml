@@ -1,0 +1,284 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-evca-xii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul evanghelic C.A., clasele IX–XII, trunchi comun (TC) – clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Evanghelic C.A., clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 9
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 7 CS of class XII were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 9); weekly hours (TC 1 h) from the presentation note. The 21 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer. Re-audited on 2026-12-01: the stray page-header words \"Conținuturi clasa a XII-a\" removed from item D6.3."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Argumentarea importanței coerenței trăsăturilor propriei identități religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Evaluarea relevanței și impactului conceptelor-cheie als credinței evanghelice în contextul deciziilor personale
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Evaluarea impactului modurilor de exprimare ale credinței și spiritualității asupra identității și coeziunii comunităților creștine
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Evaluarea impactului conexiunilor istorice și teologice dintre religiile monoteiste asupra dialogului interreligios
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Evaluarea impactului deciziilor etice asupra dezvoltării personale și asupra comunității în contextul valorilor sociale și culturale
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Evaluarea eficienței unui proiect social sau moral în baza valorilor creștine în comunitatea locală
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Argumentarea importanței colaborării ecumenice și interreligioase în promovarea păcii și în unitatea comunității locale
+domenii:
+- id: D1
+  area: Religie
+  title: '1. Om – Antropologie: Omul între libertate și păcat'
+  items:
+  - Reprezentări ale omului în viața de zi cu zi
+  - Reprezentări despre om în filosofia clasică și contemporană
+  - Imaginea biblică a omului
+- id: D2
+  area: Religie
+  title: 2. Lume și – Eshatologie și dreptate responsabilitate
+  items:
+  - 'Eshatologia ca motivație etică: tensiunea dintre „deja“ și „nu încă“'
+  - 'Dreptatea și critica profetică: Biblia ca reper al responsabilității sociale'
+  - 'Credință și fapte: raportul dintre har, iubirea aproapelui și angajamentul social'
+- id: D3
+  area: Religie
+  title: 3. Biblia – Autoritatea Sfintei Scripturi și interpretarea ei
+  items:
+  - 'Adevăr și mărturie: Biblia ca canon și semnificația ei (2 Tim 3,16)'
+  - 'Metode de interpretare (aprofundare): necesitatea metodei istorico-critice'
+  - 'Demitologizare și traducere: relevanța actuală a mesajului biblic (ex. Bultmann)'
+- id: D4
+  area: Religie
+  title: '4. Dumnezeu – Teologie: teodiceea și imaginile lui Dumnezeu în epoca modernă'
+  items:
+  - 'Întrebarea despre Dumnezeu și îndoiala: „moartea lui Dumnezeu” (Nietzsche) în dialog cu vorbirea biblică despre Dumnezeu'
+  - 'Teodiceea: problema suferinței: Psalmii de lamentație'
+  - 'Imagini ale lui Dumnezeu în criză: reprezentări în Vechiul și Noul Testament (YHWH, Abba) și limitele lor'
+- id: D5
+  area: Religie
+  title: '5. Isus Christos – Cristologie: identitatea și relevanța lui Isus'
+  items:
+  - 'Istorie și credință: Isus istoric și Cristosul credinței'
+  - 'Cristologia dogmatică: doctrina celor două naturi (Conciliul de la Calcedon)'
+  - Învierea ca eveniment central
+- id: D6
+  area: Religie
+  title: "6. Biserica și bisericile – Eclesiologie, slujire și ecumenism"
+  items:
+  - 'Esența Bisericii: modele teologice (Trupul lui Christos, Poporul lui Dumnezeu, sacramentul)'
+  - 'Biserica și statul: raportul celor două împărății (Luther) și responsabilitatea politică a Bisericii'
+  - 'Ecumenism: diferențe dogmatice ca provocare'
+- id: D7
+  area: Religie
+  title: "7. Religii și confesiuni – Hinduismul și dialogul interreligios"
+  items:
+  - 'Diversitatea hinduismului: concepte fundamentale (dharma, karma, samsara, moksha) și rolul politeismului și al trimurti (Brahma, Vishnu, Shiva)'
+  - 'Cristologie în dialog: unicitatea lui Isus Hristos în lumina inclusivității hinduse (ex. Krishna)'
+  - "Modelele pluralismului religios: exclusivism, inclusivism și pluralism (după John Hick)"
+concepte:
+- id: rel.xii-d1-1
+  domain: D1
+  title: Reprezentări ale omului în viața de zi cu zi
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.xii-d1-2
+  domain: D1
+  title: Reprezentări despre om în filosofia clasică și contemporană
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.xii-d1-1
+- id: rel.xii-d1-3
+  domain: D1
+  title: Imaginea biblică a omului
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.xii-d1-2
+- id: rel.xii-d2-1
+  domain: D2
+  title: 'Eshatologia ca motivație etică: tensiunea dintre „deja“ și „nu încă“'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.1
+- id: rel.xii-d2-2
+  domain: D2
+  title: 'Dreptatea și critica profetică: Biblia ca reper al responsabilității sociale'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xii-d2-1
+- id: rel.xii-d2-3
+  domain: D2
+  title: 'Credință și fapte: raportul dintre har, iubirea aproapelui și angajamentul social'
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.xii-d2-2
+- id: rel.xii-d3-1
+  domain: D3
+  title: 'Adevăr și mărturie: Biblia ca canon și semnificația ei (2 Tim 3,16)'
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D3.1
+- id: rel.xii-d3-2
+  domain: D3
+  title: 'Metode de interpretare (aprofundare): necesitatea metodei istorico-critice'
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xii-d3-1
+- id: rel.xii-d3-3
+  domain: D3
+  title: 'Demitologizare și traducere: relevanța actuală a mesajului biblic (ex. Bultmann)'
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.xii-d3-2
+- id: rel.xii-d4-1
+  domain: D4
+  title: 'Întrebarea despre Dumnezeu și îndoiala: „moartea lui Dumnezeu” (Nietzsche) în dialog cu vorbirea biblică despre Dumnezeu'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D4.1
+- id: rel.xii-d4-2
+  domain: D4
+  title: 'Teodiceea: problema suferinței: Psalmii de lamentație'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xii-d4-1
+- id: rel.xii-d4-3
+  domain: D4
+  title: 'Imagini ale lui Dumnezeu în criză: reprezentări în Vechiul și Noul Testament (YHWH, Abba) și limitele lor'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.xii-d4-2
+- id: rel.xii-d5-1
+  domain: D5
+  title: 'Istorie și credință: Isus istoric și Cristosul credinței'
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D5.1
+- id: rel.xii-d5-2
+  domain: D5
+  title: 'Cristologia dogmatică: doctrina celor două naturi (Conciliul de la Calcedon)'
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.xii-d5-1
+- id: rel.xii-d5-3
+  domain: D5
+  title: Învierea ca eveniment central
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.xii-d5-2
+- id: rel.xii-d6-1
+  domain: D6
+  title: 'Esența Bisericii: modele teologice (Trupul lui Christos, Poporul lui Dumnezeu, sacramentul)'
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D6.1
+- id: rel.xii-d6-2
+  domain: D6
+  title: 'Biserica și statul: raportul celor două împărății (Luther) și responsabilitatea politică a Bisericii'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D6.2
+  prerequisites:
+  - rel.xii-d6-1
+- id: rel.xii-d6-3
+  domain: D6
+  title: 'Ecumenism: diferențe dogmatice ca provocare'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D6.3
+  prerequisites:
+  - rel.xii-d6-2
+- id: rel.xii-d7-1
+  domain: D7
+  title: 'Diversitatea hinduismului: concepte fundamentale (dharma, karma, samsara, moksha) și rolul politeismului și al trimurti (Brahma, Vishnu, Shiva)'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D7.1
+- id: rel.xii-d7-2
+  domain: D7
+  title: 'Cristologie în dialog: unicitatea lui Isus Hristos în lumina inclusivității hinduse (ex. Krishna)'
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D7.2
+  prerequisites:
+  - rel.xii-d7-1
+- id: rel.xii-d7-3
+  domain: D7
+  title: "Modelele pluralismului religios: exclusivism, inclusivism și pluralism (după John Hick)"
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D7.3
+  prerequisites:
+  - rel.xii-d7-2

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-bio-vi-tub-digestiv-001
+title: Ordinea organelor tubului digestiv
+lang: ro
+programme: ro-bio-gimnaziu-vi
+grade: VI
+concepts:
+- bio.vi-d1-2
+serves:
+- VI.CS.3.1
+- VI.CS.1.1
+- VI.CS.4.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: absorbtie-stomac
+  description: Elevul crede că absorbția nutrienților are loc în principal în stomac.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - VI.CS.3.1
+  difficulty: 2
+  prompt: Ordonează segmentele tubului digestiv.
+  items:
+  - id: e1
+    text: Cavitatea bucală
+  - id: e2
+    text: Faringele
+  - id: e3
+    text: Esofagul
+  - id: e4
+    text: Stomacul
+  - id: e5
+    text: Intestinul subțire
+  - id: e6
+    text: Intestinul gros
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+    - e6
+  on_correct: Alimentele parcurg segmentele în această ordine.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.1.1
+  difficulty: 2
+  prompt: Unde are loc cea mai mare parte a absorbției nutrienților?
+  options:
+  - id: a
+    text: în stomac
+    feedback: Stomacul are rol în digestie, nu în absorbția majoră.
+    misconception: absorbtie-stomac
+  - id: b
+    text: în intestinul subțire
+  - id: c
+    text: în esofag
+    feedback: Esofagul doar conduce alimentele.
+  answer:
+    correct:
+    - b
+  on_correct: Vilozitățile măresc suprafața de absorbție.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.3.1
+  prompt: Digestia începe în **cavitatea bucală**; la nivelul **stomacului** continuă digestia; în **intestinul subțire** se absorb nutrienții; în **intestinul gros** se absoarbe apa.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.4.1
+  difficulty: 2
+  prompt: Care organ absoarbe apa din resturile nedigerate?
+  options:
+  - id: a
+    text: stomacul
+    feedback: Nu aici are loc absorbția apei.
+  - id: b
+    text: esofagul
+    feedback: Esofagul are rol de transport.
+  - id: c
+    text: intestinul gros
+  answer:
+    correct:
+    - c
+  on_correct: Resturile se compactează.
+  review_card: true

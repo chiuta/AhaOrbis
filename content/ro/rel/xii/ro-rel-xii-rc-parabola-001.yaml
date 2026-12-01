@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-rc-parabola-001
+title: 'Sfântul Pavel: de la persecutor la apostol'
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: pavel-unul-din-doisprezece
+  description: Elevul crede că Pavel a fost unul dintre cei doisprezece apostoli aleși de Isus în timpul vieții.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce s-a întâmplat cu Saul pe drumul spre Damasc (Faptele Apostolilor 9)?
+  options:
+  - id: a
+    text: a fost ales de Isus în Galileea ca unul dintre cei doisprezece apostoli
+    feedback: Saul nu a fost printre cei doisprezece; îl întâlnește pe Hristos înviat pe drumul spre Damasc.
+    misconception: pavel-unul-din-doisprezece
+  - id: b
+    text: a întâlnit pe Hristos înviat și a încetat persecuția
+  - id: c
+    text: a scris Cartea Apocalipsului pentru comunitățile din Asia Mică
+    feedback: Apocalipsul este atribuit apostolului Ioan.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: întâlnirea cu Hristos înviat îl schimbă pe Saul.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Care dintre acestea NU este o scrisoare a lui Pavel, ci una dintre scrisorile catolice?
+  options:
+  - id: a
+    text: scrisoarea către Galateni, adresată comunităților din Galația
+    feedback: Este scrisoare pauliană.
+  - id: b
+    text: scrisoarea către Romani, trimisă comunității din Roma
+    feedback: Este scrisoare pauliană.
+  - id: c
+    text: scrisoarea lui Iacov
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Iacov este una dintre scrisorile catolice.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: '**Pavel** din Tars, numit în tradiție „apostolul neamurilor”, a fost mai întâi persecutor al creștinilor. După întâlnirea cu Hristos înviat a făcut **călătorii misionare** și a întemeiat comunități. Tradiția îi atribuie un grup de **scrisori** (treisprezece în canonul obișnuit, la care tradiția catolică adaugă Epistola către Evrei), cu teme precum credința în Hristos și Biserica ca trup (1 Corinteni 12). În **1 Corinteni 13:13**, el scrie că rămân credința, nădejdea și dragostea, „iar cea mai mare dintre ele este dragostea”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Care dintre cele trei este numită „cea mai mare” în 1 Corinteni 13:13?
+  options:
+  - id: a
+    text: credința, temelia relației cu Dumnezeu
+    feedback: Credința este menționată, dar nu este numită cea mai mare.
+  - id: b
+    text: nădejdea, așteptarea împlinirii promisiunilor
+    feedback: Nădejdea este numită, însă versetul ridică altceva.
+  - id: c
+    text: dragostea, iubirea față de Dumnezeu și de aproapele
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Pavel o numește pe dragoste cea mai mare.'
+  review_card: true
+serves:
+- XII.CS.1.1

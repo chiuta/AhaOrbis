@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-viii-regat-cronologie-001
+title: Reperele României moderne
+lang: ro
+programme: ro-ist-gimnaziu-viii
+grade: VIII
+concepts:
+- ist.d8-2
+serves:
+- VIII.CS.1.2
+- VIII.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: regat-cronologie
+  description: Elevul amestecă reperele și conducătorii perioadei 1859–1881 (de exemplu, îl consideră pe Cuza primul rege).
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - VIII.CS.1.2
+  difficulty: 2
+  prompt: Ordonează evenimentele.
+  items:
+  - id: e1
+    text: Constituția din 1866
+  - id: e2
+    text: Proclamarea independenței (1877)
+  - id: e3
+    text: Proclamarea Regatului (1881)
+  - id: e4
+    text: Marea Unire (1918)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Cronologia statului român modern.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.2.2
+  difficulty: 1
+  prompt: Care a fost primul rege al României?
+  options:
+  - id: a
+    text: Alexandru Ioan Cuza
+    feedback: A fost domnitor.
+    misconception: regat-cronologie
+  - id: b
+    text: Carol I
+  - id: c
+    text: Ferdinand
+    feedback: A fost al doilea rege.
+  answer:
+    correct:
+    - b
+  on_correct: Carol I a devenit domnitor în 1866 și rege în 1881.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.1.2
+  prompt: În **1866** a fost adoptată prima Constituție modernă; în **1877** România și-a proclamat independența; în **1881** a devenit regat; în **1918** s-a realizat Marea Unire.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.2.2
+  difficulty: 2
+  prompt: 'Marea Unire a fost proclamată la Alba Iulia, la:'
+  options:
+  - id: a
+    text: 9 mai 1877
+    feedback: În mai 1877 a fost proclamată independența de stat, nu Marea Unire.
+  - id: b
+    text: 1 decembrie 1918
+  - id: c
+    text: 24 ianuarie 1859
+    feedback: Aceasta este Unirea Principatelor.
+  answer:
+    correct:
+    - b
+  on_correct: Marea Unire a fost proclamată la 1 decembrie 1918, data Zilei Naționale a României.
+  review_card: true

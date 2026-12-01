@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-filologie-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-argument-142-001
+title: 'Scrierea ca proces: planificare, revizuire, registru (ucraineană)'
+concepts:
+- lmt.uk142-d2-1
+- lmt.uk142-d2-5
+misconceptions:
+- id: scriere-dintr-o-data
+  description: Elevul crede că un text bun se scrie dintr-o singură trecere și că revizuirea înseamnă doar corectarea greșelilor de ortografie.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Ce etapă a scrierii vine prima, înainte de redactarea propriu-zisă?
+  options:
+  - id: a
+    text: planificarea (scop, public, idei, structură)
+  - id: b
+    text: editarea ortografiei și a punctuației
+    feedback: Editarea se face la sfârșit, după ce conținutul este gata.
+    misconception: scriere-dintr-o-data
+  - id: c
+    text: trimiterea textului destinatarului
+    feedback: Este ultimul pas, nu primul.
+    misconception: scriere-dintr-o-data
+  answer:
+    correct:
+    - a
+  on_correct: Scrierea ca proces conștient începe cu planificarea.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Ordonează etapele scrierii unui mesaj formal.
+  items:
+  - id: e1
+    text: 'Planificare: stabilesc scopul, destinatarul și ideile.'
+  - id: e2
+    text: Redactarea unei prime variante.
+  - id: e3
+    text: Revizuirea conținutului, a structurii și a registrului.
+  - id: e4
+    text: 'Editarea: ortografie, punctuație, formatare.'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Revizuirea (sens, structură, registru) precede editarea (forma).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'Scrierea este un **proces**: planificare, redactare, revizuire și editare. Tot în planificare alegi **registrul** potrivit scopului și publicului. În ucraineană, adresarea formală folosește „Ви” și formule ca „Шановний пане директоре” (Stimate domnule director), iar cea informală folosește „ти” și „Привіт”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Scrii directorului liceului o cerere de învoire. Care început este adecvat?
+  options:
+  - id: a
+    text: „Привіт! Відпусти мене завтра.” (Salut! Dă-mi drumul mâine.)
+    feedback: Registru prea familiar pentru o cerere oficială.
+    misconception: scriere-dintr-o-data
+  - id: b
+    text: „Шановний пане директоре, прошу дозволити…” (Stimate domnule director, vă rog să permiteți…)
+  - id: c
+    text: „Дай дозвіл, і все.” (Dă permisiunea și gata.)
+    feedback: Ton imperativ, nepotrivit față de o autoritate.
+    misconception: scriere-dintr-o-data
+  answer:
+    correct:
+    - b
+  on_correct: Registrul formal se alege în funcție de destinatar și de scop.
+  review_card: true
+serves:
+- XI.CS.2.1

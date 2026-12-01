@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-literatura-copii-hu-120-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-gen-specie-120-001
+title: Gen literar sau specie literară?
+concepts:
+- ped.a120-d1-2
+- ped.a120-d1-1
+misconceptions:
+- id: gen-specie-confuzie
+  description: Genul și specia literară înseamnă același lucru.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care dintre următoarele este un gen literar?
+  options:
+  - id: a
+    text: Fabula
+    feedback: Fabula este o specie, nu un gen.
+    misconception: gen-specie-confuzie
+  - id: b
+    text: Epicul
+  - id: c
+    text: Snoava
+    feedback: Snoava este o specie epică.
+    misconception: gen-specie-confuzie
+  answer:
+    correct:
+    - b
+  on_correct: Epicul, liricul și dramaticul sunt genuri literare.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează după categorie.
+  items:
+  - id: i1
+    text: epicul
+  - id: i2
+    text: liricul
+  - id: i3
+    text: basmul
+  - id: i4
+    text: fabula
+  categories:
+  - id: c1
+    text: gen literar
+  - id: c2
+    text: specie literară
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Genurile sunt categorii largi; speciile sunt forme particulare în interiorul lor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Genul literar** este o categorie largă (epic, liric, dramatic). **Specia literară** este o formă particulară în interiorul unui gen (basmul, fabula, snoava sunt specii epice). Pentru textele destinate copiilor, specia ajută la înțelegerea specificului estetic și tematic.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Basmul este...
+  options:
+  - id: a
+    text: o specie literară din sfera epicului.
+  - id: b
+    text: un gen literar, ca epicul.
+    feedback: Epicul este genul; basmul este o specie a lui.
+    misconception: gen-specie-confuzie
+  - id: c
+    text: un gen dramatic.
+    feedback: Basmul nu aparține genului dramatic.
+    misconception: gen-specie-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Basmul este o specie epică.
+  review_card: true
+serves:
+- X.CS.1.1

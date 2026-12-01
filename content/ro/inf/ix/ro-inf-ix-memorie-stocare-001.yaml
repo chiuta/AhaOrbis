@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-ix-memorie-stocare-001
+title: 'Memorie și stocare: ce se pierde la oprire'
+lang: ro
+programme: ro-inf-tc-ix
+grade: IX
+concepts:
+- inf.ix-d3-1
+serves:
+- IX.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ram-stocare
+  description: Elevul confundă memoria RAM cu memoria de stocare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Calculatorul se oprește brusc. Ce conținut se pierde dacă nu ai salvat fișierul?
+  options:
+  - id: a
+    text: cel deja salvat pe SSD
+    feedback: Datele salvate pe SSD se păstrează.
+    misconception: ram-stocare
+  - id: b
+    text: cel aflat doar în memoria RAM
+  - id: c
+    text: cel din BIOS-ul plăcii de bază
+    feedback: BIOS-ul (firmware-ul) este păstrat în memorie nevolatilă, deci rămâne după oprire.
+  answer:
+    correct:
+    - b
+  on_correct: RAM este memorie volatilă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Clasifică componentele.
+  items:
+  - id: i1
+    text: RAM
+  - id: i2
+    text: SSD
+  - id: i3
+    text: HDD
+  - id: i4
+    text: memorie cache a procesorului
+  categories:
+  - id: c1
+    text: memorie volatilă
+  - id: c2
+    text: stocare persistentă
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c1
+  on_correct: Memoria RAM și cache pierd conținutul la oprire.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: '**RAM** păstrează datele și programele în execuție și este volatilă. **SSD** și **HDD** păstrează datele permanent. Capacitatea se măsoară în octeți și multipli (kB, MB, GB, TB).'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Câți MB are **2 GB**, dacă folosești convenția **1 GB = 1024 MB**?
+  answer:
+    value: 2048
+  verify:
+    sympy: 2*1024
+  hints:
+  - Înmulțește numărul de GB cu 1024.
+  on_correct: 2 · 1024 = 2048 MB.
+  review_card: true

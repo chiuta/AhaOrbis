@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-etnografie-si-folclor-280-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-xi-etnografie-si-folclor-280-001
+title: 'Structura programei: Etnografie și folclor, clasa a XI-a'
+concepts:
+- tmz.etnografie-si-folclor-280-xi-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Pregătești anul final de studiu la Etnografie și folclor (clasa a XI-a) și verifici cum se leagă XI.CS.1.1 («Utilizează adecvat limbajul specific disciplinelor: culturologie, etnografie, folcloristică») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: 'CG.1: Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică'
+  - id: b
+    text: 'CG.2: Corelează analitic și practic cunoștințele despre cultura tradițională cu performarea repertoriului folcloric'
+    feedback: 'CG.2 este o altă competență generală a programei de Etnografie și folclor; XI.CS.1.1 rămâne legată de CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: Orice competență specifică din programa de Etnografie și folclor are o competență generală; pentru XI.CS.1.1 aceasta este CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'La Etnografie și folclor, în clasa a XI-a, XI.CS.1.1 este legată de CG.1, adică «Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'În programa de Etnografie și folclor pentru clasa a XI-a, competența specifică XI.CS.1.2 are textul «Integrează racordurile creațiilor poetico-muzicale la contextele genuine specifice». Cu care competență generală (CG) a programei se leagă?'
+  options:
+  - id: a
+    text: 'CG.1: Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică'
+  - id: b
+    text: 'CG.2: Corelează analitic și practic cunoștințele despre cultura tradițională cu performarea repertoriului folcloric'
+    feedback: 'Acesta este textul lui CG.2; în programa de Etnografie și folclor, XI.CS.1.2 nu se leagă de CG.2, ci de CG.1.'
+    misconception: cg-confundata
+  - id: c
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: Fiecare competență specifică din programa de Etnografie și folclor se leagă de o competență generală; XI.CS.1.2 este sub CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programa de Etnografie și folclor pentru clasa a XI-a, XI.CS.1.2 se leagă de CG.1, «Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: '**Etnografie și folclor**, clasa a XI-a, este organizată în 2 competențe generale, 4 competențe specifice și 3 domenii de conținut (D1–D3). O competență specifică precum XI.CS.2.1 («Stăpânește diverse instrumente de identificare a specificului zonal în vederea etalării lui în context spectacular/festivalier») nu stă singură, ci se leagă de CG.2. Folosește această structură când alegi tema și competențele de exersat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: 'La planificarea unei teme de Etnografie și folclor pentru clasa a XI-a, trebuie precizată competența generală vizată de XI.CS.2.1: «Stăpânește diverse instrumente de identificare a specificului zonal în vederea etalării lui în context spectacular/festivalier». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: Nu se leagă de nicio competență generală din programă
+    feedback: Programa de Etnografie și folclor (clasa a XI-a) nu lasă competențe specifice nelegate; XI.CS.2.1 aparține lui CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: 'CG.1: Dobândirea cunoștințelor asupra componentele culturii tradiționale românești și conceptele disciplinelor etnografie și folcloristică'
+    feedback: 'Textul indică CG.1, dar în programa clasei a XI-a competența XI.CS.2.1 aparține lui CG.2.'
+    misconception: cg-confundata
+  - id: c
+    text: 'CG.2: Corelează analitic și practic cunoștințele despre cultura tradițională cu performarea repertoriului folcloric'
+  answer:
+    correct:
+    - c
+  on_correct: 'Pentru Etnografie și folclor, clasa a XI-a, XI.CS.2.1 contribuie la CG.2: «Corelează analitic și practic cunoștințele despre cultura tradițională cu performarea repertoriului folcloric».'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

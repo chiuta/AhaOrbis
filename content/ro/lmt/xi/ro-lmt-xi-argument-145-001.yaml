@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-ped-prescolar-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-argument-145-001
+title: 'Adaptarea limbajului la receptor: copii și părinți (ucraineană)'
+concepts:
+- lmt.uk145-d2-1
+- lmt.uk145-d2-5
+misconceptions:
+- id: acelasi-registru
+  description: Elevul crede că un singur mod de a spune un lucru este potrivit pentru orice receptor, fie copil de grădiniță, fie părinte.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Cum formulezi cel mai potrivit o invitație pentru copiii de 4 ani din grupă?
+  options:
+  - id: a
+    text: „Просимо учасників забезпечити присутність.” (Participanții sunt rugați să asigure prezența.)
+    feedback: Limbaj administrativ, greu de înțeles pentru un copil mic.
+    misconception: acelasi-registru
+  - id: b
+    text: „Малята, давайте разом заспіваємо!” (Copii, hai să cântăm împreună!)
+  - id: c
+    text: „Відповідно до розкладу розпочинається вокальна діяльність.” (Conform programului începe activitatea vocală.)
+    feedback: Termeni abstracți, nepotriviți vârstei.
+    misconception: acelasi-registru
+  answer:
+    correct:
+    - b
+  on_correct: Copiilor mici li se vorbește cu propoziții scurte, cuvinte concrete și ton cald.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Alege receptorul căruia i se potrivește fiecare formulare.
+  items:
+  - id: i1
+    text: Малята, ходімо мити ручки! (Copii, hai să ne spălăm mânuțele!)
+  - id: i2
+    text: Дорогі батьки, просимо принести змінне взуття. (Dragi părinți, vă rugăm să aduceți încălțăminte de schimb.)
+  - id: i3
+    text: Бачите, яка гарна квіточка? (Vedeți ce floare frumoasă?)
+  - id: i4
+    text: Збори відбудуться у четвер о 17:00. (Ședința va avea loc joi la 17:00.)
+  categories:
+  - id: c1
+    text: copii din grupă
+  - id: c2
+    text: părinți
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Registrul și vocabularul se aleg după receptor și scop.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'Un educator analizează critic **efectul limbajului asupra receptorului**: același mesaj se formulează diferit pentru copii (propoziții scurte, diminutive, ton afectiv) și pentru părinți (registru politicos, informații clare: ce, când, unde). Un mesaj scris către părinți se planifică, se revizuiește și se editează înainte de a fi trimis.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: 'Revizuiești un bilet către părinți: „Завтра свято. Принесіть.” (Mâine e serbare. Aduceți.) Ce îi lipsește cel mai mult?'
+  options:
+  - id: a
+    text: ora, locul și ce trebuie adus, într-o formulare politicoasă
+  - id: b
+    text: mai multe semne de exclamare, pentru a părea vesel
+    feedback: Semnele de exclamare nu adaugă informația necesară.
+    misconception: acelasi-registru
+  - id: c
+    text: cuvinte în diminutiv, ca pentru copii
+    feedback: Diminutivele nu se potrivesc unui mesaj către adulți.
+    misconception: acelasi-registru
+  answer:
+    correct:
+    - a
+  on_correct: Mesajul către părinți trebuie să fie complet și politicos.
+  review_card: true
+serves:
+- XI.CS.2.1

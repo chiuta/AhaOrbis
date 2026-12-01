@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-vii-evca-domenii-001
+title: Domeniile programei de Religie, clasa a VII-a
+lang: ro
+programme: ro-rel-evca-gimnaziu-vii
+grade: VII
+concepts:
+- rel.vii-d1-1
+serves:
+- VII.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Deschizi programa de Religie pentru clasa a VII-a (cultul evanghelic C.A.). Ce titlu poartă al doilea domeniu de conținut?
+  options:
+  - id: a
+    text: Viața creștinului împreună cu semenii
+    feedback: Titlul acesta deschide al treilea domeniu, nu al doilea.
+    misconception: ordine
+  - id: b
+    text: Viața comunității și sărbătorile religioase
+    feedback: Titlul acesta deschide al patrulea domeniu, nu al doilea.
+    misconception: ordine
+  - id: c
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  answer:
+    correct:
+    - c
+  on_correct: Iubirea lui Dumnezeu și răspunsul omului este titlul domeniului aflat pe locul 2 în programa clasa a VII-a.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Fiecare temă din clasa a VII-a (cultul evanghelic C.A.) se află într-un domeniu. Potrivește temele cu domeniile lor.
+  items:
+  - id: i1
+    text: Căutarea, aflarea și mărturisirea adevărului
+  - id: i3
+    text: Fenomenul religios în Antichitate
+  - id: i2
+    text: Manifestarea bucuriei în viața omului
+  - id: i4
+    text: Religii monoteiste
+  categories:
+  - id: c1
+    text: Viața creștinului împreună cu semenii
+  - id: c2
+    text: Viața comunității și sărbătorile religioase
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: „Viața creștinului împreună cu semenii” cuprinde temele „Căutarea, aflarea și mărturisirea adevărului” și „Manifestarea bucuriei în viața omului”; „Viața comunității și sărbătorile religioase” cuprinde temele „Fenomenul religios în Antichitate” și „Religii monoteiste”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'În clasa a VII-a, la Religie (cultul evanghelic C.A.), conținutul are patru domenii: primul **Dumnezeu se face cunoscut omului** (de exemplu „Profetul Ieremia”); al doilea **Iubirea lui Dumnezeu și răspunsul omului** (de exemplu „Trăirea credinței în primele comunități creștine”); al treilea **Viața creștinului împreună cu semenii** (de exemplu „Căutarea, aflarea și mărturisirea adevărului”); al patrulea **Viața comunității și sărbătorile religioase** (de exemplu „Fenomenul religios în Antichitate”). Un domeniu cuprinde mai multe teme, iar o temă aparține unui singur domeniu.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: Tema „Profetul Ieremia” din programa de Religie (cultul evanghelic C.A.) pentru clasa a VII-a aparține domeniului...
+  options:
+  - id: a
+    text: Viața creștinului împreună cu semenii
+    feedback: 'Nu: „Viața creștinului împreună cu semenii” este al treilea domeniu și cuprinde alte teme, de exemplu „Căutarea, aflarea și mărturisirea adevărului”; tema „Profetul Ieremia” se află în primul domeniu.'
+    misconception: domeniu
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: 'Nu: „Iubirea lui Dumnezeu și răspunsul omului” este al doilea domeniu și cuprinde alte teme, de exemplu „Trăirea credinței în primele comunități creștine”; tema „Profetul Ieremia” se află în primul domeniu.'
+    misconception: domeniu
+  - id: c
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Profetul Ieremia” este în domeniul „Dumnezeu se face cunoscut omului”, primul domeniu al programei pentru clasa a VII-a.
+  review_card: true

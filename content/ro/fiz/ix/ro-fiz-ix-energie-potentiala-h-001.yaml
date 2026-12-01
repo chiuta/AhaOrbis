@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-ix-energie-potentiala-h-001
+title: Energia potențială gravitațională
+lang: ro
+programme: ro-fiz-tc-ix
+grade: IX
+concepts:
+- fiz.energie-potentiala
+serves:
+- IX.CS.4.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ep-nivel
+  description: Elevul crede că energia potențială scade atunci când corpul este ridicat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.4.3
+  difficulty: 1
+  prompt: O minge este ridicată de la sol pe un raft. Ce se întâmplă cu energia ei potențială gravitațională față de sol?
+  options:
+  - id: a
+    text: scade
+    feedback: Cu cât este mai sus, cu atât energia potențială este mai mare.
+    misconception: ep-nivel
+  - id: b
+    text: crește
+  - id: c
+    text: rămâne constantă
+    feedback: Se modifică odată cu înălțimea.
+  answer:
+    correct:
+    - b
+  on_correct: Ep depinde de înălțime.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.4.3
+  difficulty: 1
+  prompt: Un corp de **2 kg** se află la **3 m** față de sol. Care este energia potențială gravitațională, în J? Folosește **g = 10 m/s²**.
+  answer:
+    value: 60
+  verify:
+    sympy: 2*10*3
+  hints:
+  - Folosește $E_p = m g h$.
+  on_correct: $E_p = 2\cdot 10\cdot 3 = 60$ J.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.4.3
+  prompt: $E_p = m g h$, unde $h$ este înălțimea față de un **nivel de referință** ales. Valoarea energiei depinde de nivelul de referință, dar variația ei nu.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.3
+  difficulty: 2
+  prompt: Dublezi înălțimea la care se află un corp. Ce se întâmplă cu energia potențială?
+  options:
+  - id: a
+    text: se dublează
+  - id: b
+    text: rămâne aceeași
+    feedback: Ep este direct proporțională cu h.
+  - id: c
+    text: se înjumătățește
+    feedback: Energia potențială crește odată cu înălțimea, nu scade.
+  answer:
+    correct:
+    - a
+  on_correct: Ep este direct proporțională cu h.
+  review_card: true

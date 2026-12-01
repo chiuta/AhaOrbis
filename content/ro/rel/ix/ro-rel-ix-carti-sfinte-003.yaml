@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-orv-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-carti-sfinte-003
+title: Cărți sfinte ale religiilor lumii
+concepts:
+- rel.orv-d2-1
+misconceptions:
+- id: carte-sfanta
+  description: Elevul confundă textele sacre ale diferitelor religii sau își atribuie unei religii cărți care aparțin alteia (de exemplu, Tora sau Coranul pentru creștini).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Credincioșii ortodocși de rit vechi (lipovenii) sunt creștini. Din ce două mari părți este alcătuită Biblia lor?
+  options:
+  - id: a
+    text: Tora și Coranul, cele două cărți sfinte ale monoteismului
+    feedback: Coranul este cartea sfântă a islamului, nu a creștinilor.
+    misconception: carte-sfanta
+  - id: b
+    text: Vechiul Testament și Noul Testament
+  - id: c
+    text: Tora și Vedele, cărțile iudaismului și ale hinduismului
+    feedback: Tora este textul central al iudaismului, iar Vedele aparțin tradiției hinduse; nu sunt părți ale Bibliei creștine.
+    misconception: carte-sfanta
+  answer:
+    correct:
+    - b
+  on_correct: Biblia creștină cuprinde Vechiul Testament (în care intră și Tora, numită Pentateuh) și Noul Testament, cu Evangheliile.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Potrivește tradiția religioasă cu textele ei sacre sau de referință.
+  left:
+  - id: l1
+    text: Iudaism
+  - id: l2
+    text: Creștinism
+  - id: l3
+    text: Islam
+  - id: l4
+    text: Religia Egiptului antic
+  right:
+  - id: r3
+    text: Coranul
+  - id: r4
+    text: Cartea morților (texte funerare)
+  - id: r1
+    text: Tora
+  - id: r2
+    text: Biblia, cu Evangheliile
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Religiile antice, ca a Egiptului, și cele actuale au texte pe care comunitatea le păstrează și le transmite.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: '**Biblia** este cartea sfântă a creștinilor; **Tora** este textul central al iudaismului, iar **Coranul** al islamului. Egiptenii antici au lăsat texte funerare, numite azi *Cartea morților*. Ortodocșii de rit vechi folosesc texte liturgice slavone (Evangheliar, Psaltire, Ceaslov) în forma dinaintea reformelor patriarhului Nikon din secolul al XVII-lea.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care afirmație despre textele sacre este corectă?
+  options:
+  - id: a
+    text: Coranul este cartea sfântă a tuturor creștinilor din lume.
+    feedback: Coranul este cartea sfântă a islamului.
+    misconception: carte-sfanta
+  - id: b
+    text: Evangheliile fac parte din Noul Testament al Bibliei.
+  - id: c
+    text: Tora este cartea sfântă a hinduismului din India.
+    feedback: Tora aparține iudaismului; Vedele aparțin hinduismului.
+    misconception: carte-sfanta
+  answer:
+    correct:
+    - b
+  on_correct: Evangheliile povestesc viața și învățătura lui Iisus și fac parte din Noul Testament.
+  review_card: true
+serves:
+- IX.CS.2.1

@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-cs-stsoc-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-xii-schimbare-cod-001
+title: Schimbarea de cod și adecvarea anglicismelor
+concepts:
+- rom.ssxii-d2-1
+misconceptions:
+- id: cod-greseala
+  description: Elevul consideră că amestecul de limbi este întotdeauna o greșeală de exprimare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - XII.CS.3.1
+  difficulty: 1
+  prompt: „Mergem la birou, apoi avem un call cu echipa.” Ce fenomen apare?
+  options:
+  - id: a
+    text: Eroare gramaticală obligatorie în orice text.
+    feedback: Amestecul de limbi nu este neapărat greșeală.
+    misconception: cod-greseala
+  - id: b
+    text: 'Împrumut / schimbare de cod: un cuvânt englezesc în limba română.'
+  - id: c
+    text: Arhaism, adică un cuvânt vechi, ieșit din uz.
+    feedback: Nu este vorba despre un cuvânt vechi.
+  answer:
+    correct:
+    - b
+  on_correct: Introducerea unor elemente din altă limbă în aceeași conversație ține de contactul lingvistic (schimbare de cod, împrumut).
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Unde este adecvat un anglicism?
+  items:
+  - id: i1
+    text: Conversație informală între colegi dintr-o firmă IT
+  - id: i2
+    text: Cerere oficială către o primărie
+  - id: i3
+    text: Raport științific cu terminologie internațională consacrată
+  - id: i4
+    text: Discurs festiv pentru bunici
+  categories:
+  - id: c1
+    text: adecvat
+  - id: c2
+    text: mai puțin adecvat
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Adecvarea depinde de registru, public și intenția comunicativă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: '**Multilingvismul** înseamnă folosirea mai multor limbi în comunitate. **Schimbarea de cod** alternează limbile în comunicare, iar **contactul lingvistic** duce la împrumuturi. Evaluăm un anglicism după **adecvarea** la context, nu după simpla origine.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: Care afirmație este nuanțată?
+  options:
+  - id: a
+    text: Orice anglicism este un defect al limbii și trebuie evitat.
+    feedback: Nu toate împrumuturile sunt nepotrivite.
+    misconception: cod-greseala
+  - id: b
+    text: Anglicismele trebuie folosite oriunde și în orice situație.
+    feedback: Registrul poate cere alte alegeri.
+  - id: c
+    text: Anglicismul trebuie judecat după context, public și existența unui echivalent clar.
+  answer:
+    correct:
+    - c
+  on_correct: Adecvarea nu se reduce la origine.
+  review_card: true
+serves:
+- XII.CS.3.1

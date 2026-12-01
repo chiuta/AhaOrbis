@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-contrabas-253-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-contrabas-253-001
+title: 'Structura programei: Contrabas, clasa a IX-a'
+concepts:
+- ins.contrabas-253-ix-d1-1
+- ins.contrabas-253-ix-d2-1
+- ins.contrabas-253-ix-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.1.1: «Aplicarea combinațiilor ritmice, melodice și dinamice, corelate cu folosirea mai multor poziții pe contrabas»?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+    feedback: Această competență generală este alta; verifică legătura din programă.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  - id: c
+    text: 'Niciuna: în programă, competențele specifice nu se leagă de competențele generale'
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, IX.CS.1.1 se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.1.2: «Identificarea mesajului muzical în lucrările studiate și utilizarea acestuia ca bază pentru interpretarea expresivă»?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+    feedback: Această competență generală este alta; verifică legătura din programă.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  - id: c
+    text: 'Niciuna: în programă, competențele specifice nu se leagă de competențele generale'
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, IX.CS.1.2 se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: Programa disciplinei **Contrabas (instrument principal, instrument secundar și instrument la alegere)**, clasa a IX-a, organizează conținutul pe domenii de conținut, iar fiecare competență specifică se leagă de o competență generală. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.1.3: «Rezolvarea problemelor tehnice specifice lucrărilor abordate și perfecționarea emisiei sonore»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  - id: b
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+    feedback: Această competență generală este alta; verifică legătura din programă.
+    misconception: cg-confundata
+  - id: c
+    text: 'Niciuna: în programă, competențele specifice nu se leagă de competențele generale'
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, IX.CS.1.3 se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale».'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

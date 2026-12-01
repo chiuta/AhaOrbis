@@ -1,0 +1,86 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-efs-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-efs-ix-puls-001
+title: 'Pulsul după efort: cât de repede bate inima?'
+concepts:
+- efs.d1-2
+misconceptions:
+- id: puls-15s
+  description: Elevul confundă pulsul cu alte mărimi (temperatură, greutate) sau uită să convertească pulsul numărat pe un interval scurt în bătăi pe minut.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Pulsul se poate număra la încheietura mâinii. Ce arată el?
+  options:
+  - id: a
+    text: Temperatura corpului în acel moment
+    feedback: Temperatura se măsoară cu termometrul.
+    misconception: puls-15s
+  - id: b
+    text: Greutatea corpului în acel moment
+    feedback: Greutatea nu se vede din puls.
+    misconception: puls-15s
+  - id: c
+    text: Numărul de bătăi ale inimii într-un interval
+  answer:
+    correct:
+    - c
+  on_correct: Pulsul reflectă frecvența bătăilor inimii.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: După efort, un elev numără **15 bătăi în 10 secunde**. Câte bătăi pe minut are?
+  answer:
+    value: 90
+  verify:
+    sympy: 15*6
+  hints:
+  - Un minut are 60 de secunde, adică 6 intervale de 10 secunde.
+  on_correct: $15\cdot 6 = 90$ bătăi pe minut.
+  on_wrong:
+  - match: 15
+    feedback: Ai luat direct numărul din 10 secunde. Un minut are 6 intervale de 10 secunde, deci înmulțești cu 6.
+    misconception: puls-15s
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: '**Pulsul** se poate număra pe un interval scurt (10 secunde) și se înmulțește cu 6 pentru a obține bătăile pe minut. Compararea pulsului înainte și după efort arată cât de intens a fost efortul.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Într-un interval de 10 secunde numeri **12 bătăi**. Câte bătăi pe minut are?
+  answer:
+    value: 72
+  verify:
+    sympy: 12*6
+  hints:
+  - Înmulțește cu 6.
+  on_correct: $12\cdot 6 = 72$ bătăi pe minut.
+  review_card: true
+serves:
+- IX.CS.1.2

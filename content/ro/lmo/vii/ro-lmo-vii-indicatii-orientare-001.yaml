@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-lmo-vii-indicatii-orientare-001
+title: Cum ajung acolo? Indicații de orientare (exemple în engleză)
+lang: ro
+programme: ro-lmo-lm2-gimnaziu-vii
+grade: VII
+concepts:
+- lmo.vii-d3-6
+serves:
+- VII.CS.1.2
+- VII.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: stanga-dreapta
+  description: Elevul confundă left cu right.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.2
+  difficulty: 1
+  prompt: 'Auzi: *Go straight, then turn left at the bank.* Ce faci la bancă?'
+  options:
+  - id: a
+    text: Cotești la dreapta
+    feedback: „Right” ar fi dreapta; aici auzi „left”.
+    misconception: stanga-dreapta
+  - id: b
+    text: Mergi înainte
+    feedback: Ai mers deja înainte („go straight”); la bancă urmează *turn left*.
+  - id: c
+    text: Cotești la stânga
+  answer:
+    correct:
+    - c
+  on_correct: turn left = cotește la stânga.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - VII.CS.1.2
+  difficulty: 2
+  prompt: 'Pune indicațiile în ordinea în care le auzi: *Go straight. Turn left at the bank. The school is on the right.*'
+  items:
+  - id: e1
+    text: Go straight.
+  - id: e2
+    text: Turn left at the bank.
+  - id: e3
+    text: The school is on the right.
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Indicațiile se urmează pe rând, în ordine.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.2
+  prompt: 'Indicațiile de orientare folosesc verbe la imperativ: **go, turn, cross**. Reperele sunt: *left, right, straight, at the …*'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.2.2
+  difficulty: 1
+  prompt: Cum ceri indicații către gară?
+  options:
+  - id: a
+    text: The station is very big and old.
+    feedback: Descrie gara, dar nu cere indicații.
+  - id: b
+    text: Turn left at the corner.
+    feedback: Aceasta *dă* o indicație; nu o cere.
+  - id: c
+    text: Excuse me, where is the station?
+  answer:
+    correct:
+    - c
+  on_correct: Cerem informații cu *Where is …?*
+  review_card: true

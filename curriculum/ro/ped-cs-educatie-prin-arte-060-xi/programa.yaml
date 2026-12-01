@@ -1,0 +1,173 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-educatie-prin-arte-060-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Educație prin arte, clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 060: Programa școlară pentru disciplina Educație prin arte, clasa a XI-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_060_Educa%C8%9Bie_%20prin_%20arte_%20CL-XI%20-XII%20_CS_Pedagogic_Pededagogie_general%C4%83%20.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 060 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them. Weekly hours read on 2026-11-30 from the 'Precizări privind curriculumul de specialitate (CS)' table of the cadre plan for filiera vocațională, profil pedagogic, OMEC 4350/20.06.2025 (annex 21, row Educație prin arte, class XI: 1)."
+  hours_per_week:
+    XI: 1
+competente_generale:
+- id: CG.1
+  text: Utilizarea elementelor de limbaj artistic (vizual, muzical și teatral) în vederea realizării de produse expresive și funcționale, valorificând principii estetice și pedagogice
+- id: CG.2
+  text: Elaborarea activităților artistice transformând ideile în demersuri didactice originale evaluând produsele rezultate prin strategii specifice pentru a dezvolta respectul și aprecierea pentru arte
+- id: CG.3
+  text: Evaluarea activități educaționale derulate, pentru diferite categorii de educabili
+- id: CG.4
+  text: Comunicarea eficientă cu beneficiarii, părinții și alți factori interesați, pentru construirea unui mediu de învățare sigur și incluziv
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Identificarea elementelor de bază ale limbajului artistic
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Valorizarea manifestărilor din domeniul artelor în contexte educaționale
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Aplicarea unor tehnici artistice în activități educaționale simple
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Exprimarea unor idei prin mijloace artistice
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Identificarea modalităților de evaluare a activităților artistice pentru diferite categorii de beneficiari
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Interpretarea rezultatelor evaluării activităților artistice, identificând posibile distorsiuni și erori de apreciere, în scopul reglării demersului educațional.
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Elaborarea mesajelor cu feedback constructiv pentru a susține motivația și implicarea diferitelor categorii de beneficiari
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Colaborarea cu familia și partenerii educaționali în implementarea activităților și proiectelor comunitare prin arte
+domenii:
+- id: D1
+  area: om-societate
+  title: Identificarea elementelor limbajului artistic
+  items:
+  - Rolul artei în dezvoltarea copilului
+  - 'Elemente de limbaj artistic: culoare, formă, ritm, compoziție; melodie, ritm, tempo, intensitate'
+  - 'Tipuri de arte: vizuale, muzicale, dramatice; funcțiile artei'
+- id: D2
+  area: om-societate
+  title: Reproducerea formelor artistice și a ideilor artistice
+  items:
+  - Tehnici plastice și expresive; activități plastice simple (colaj, desen, modelaj)
+  - Analiza și interpretarea imaginilor și mesajelor artistice
+  - Jocuri de rol și expresie corporală; audiții muzicale; interpretare vocală și instrumentală
+- id: D3
+  area: om-societate
+  title: Recunoașterea valențelor creative
+  items:
+  - Creativitate și educație; activități adaptate nivelurilor de vârstă
+  - Rolul artei în educația timpurie și ciclul primar; activități interdisciplinare
+  - Exemple de bune practici; miniproiecte didactice
+concepte:
+- id: ped.v3a060xi-d1-1
+  domain: D1
+  title: Rolul artei în dezvoltarea copilului
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  - XI.CS.4.1
+  covers:
+  - D1.1
+- id: ped.v3a060xi-d1-2
+  domain: D1
+  title: 'Elemente de limbaj artistic: culoare, formă, ritm, compoziție; melodie, ritm, tempo, intensitate'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a060xi-d1-1
+- id: ped.v3a060xi-d1-3
+  domain: D1
+  title: 'Tipuri de arte: vizuale, muzicale, dramatice; funcțiile artei'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a060xi-d1-2
+- id: ped.v3a060xi-d2-1
+  domain: D2
+  title: Tehnici plastice și expresive; activități plastice simple (colaj, desen, modelaj)
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  - XI.CS.4.1
+  covers:
+  - D2.1
+- id: ped.v3a060xi-d2-2
+  domain: D2
+  title: Analiza și interpretarea imaginilor și mesajelor artistice
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a060xi-d2-1
+- id: ped.v3a060xi-d2-3
+  domain: D2
+  title: Jocuri de rol și expresie corporală; audiții muzicale; interpretare vocală și instrumentală
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v3a060xi-d2-2
+- id: ped.v3a060xi-d3-1
+  domain: D3
+  title: Creativitate și educație; activități adaptate nivelurilor de vârstă
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  - XI.CS.4.1
+  covers:
+  - D3.1
+- id: ped.v3a060xi-d3-2
+  domain: D3
+  title: Rolul artei în educația timpurie și ciclul primar; activități interdisciplinare
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a060xi-d3-1
+- id: ped.v3a060xi-d3-3
+  domain: D3
+  title: Exemple de bune practici; miniproiecte didactice
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v3a060xi-d3-2

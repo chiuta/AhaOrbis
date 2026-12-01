@@ -1,0 +1,373 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-educatie-aer-liber-034-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Educație în aer liber, clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 034: Programa școlară pentru disciplina Educație în aer liber, clasa a XI-a (CS, filiera vocațională, profilul pedagogic, pedagogia educației nonformale) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_034_Educa%C8%9Bie_%C3%AEn_aer_liber_cl%20XI_CS_Pedagogic_%20Pedagogia_educa%C8%9Biei_nonfomale%20.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 034 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu (profil pedagogic, pedagogia educației nonformale); it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos left as in the annex; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (sub-points are folded into the item). 'x.CS.n.m' codes, the domain-to-competence links and the concept-to-CS links are the project's own layer. The lesson is AI-drafted and unreviewed; a teacher-training practitioner must review it. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served.
+competente_generale:
+- id: CG.1
+  text: Analizează concepte, teorii și modele pedagogice relevante pentru educația în aer liber
+- id: CG.2
+  text: Proiectează activități educaționale în aer liber, adaptate nevoilor diferitelor categorii de educabili
+- id: CG.3
+  text: Evaluează activități educaționale desfășurate în aer liber, pentru diferite categorii de educabili
+- id: CG.4
+  text: Utilizează critic și responsabil resursele naturale și educaționale în organizarea activităților outdoor
+- id: CG.5
+  text: Comunică eficient în contexte educaționale, promovând un climat incluziv și sigur
+- id: CG.6
+  text: Analizează critic rolul și responsabilitatea profesională în organizarea activităților educaționale în aer liber
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Analizarea rolului și impactului activităților desfășurate în aer liber asupra dezvoltării cognitive, socio-emoționale și comportamentale a copilului, prin raportare la contexte educaționale variate
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Interpretarea critică a principalelor teorii pedagogice și psihologice relevante pentru educația în aer liber, prin corelarea acestora cu situații concrete de învățare
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Proiectarea de activități educaționale în aer liber adaptate particularităților de vârstă, intereselor și nevoilor diverse ale beneficiarilor, respectând principii pedagogice
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Organizarea unor demersuri educaționale în aer liber, integrând elemente de planificare, management al resurselor și siguranța participanților
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Aplicarea unor metode și instrumente de evaluare specifice activităților în aer liber, în vederea monitorizării progresului și a performanței elevilor/copiilor
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Analizarea critică a impactului activităților educaționale în aer liber asupra dezvoltării beneficiarilor, utilizând demersuri reflexive și instrumente specifice
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Selectarea argumentată a resurselor educaționale adecvate desfășurării activităților în aer liber.
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Valorificarea creativă și responsabilă a mediului natural ca resursă educațională, în acord cu principiile sustenabilității.
+- id: XI.CS.5.1
+  cg: CG.5
+  text: Aplicarea strategiilor de comunicare eficientă și asertivă în contexte educaționale în aer liber
+- id: XI.CS.5.2
+  cg: CG.5
+  text: Promovarea unui climat educațional incluziv, prin adaptarea activităților și facilitarea cooperării între participanți
+- id: XI.CS.6.1
+  cg: CG.6
+  text: Analizarea principiilor etice specifice organizării activităților educaționale în aer liber
+- id: XI.CS.6.2
+  cg: CG.6
+  text: Proiectarea unui parcurs de dezvoltare personală și profesională în domeniul educației nonformale.
+domenii:
+- id: D1
+  area: om-societate
+  title: Fundamente ale educației în aer liber
+  items:
+  - 'Conceptul de educație outdoor: definiții, caracteristici'
+  - Rolul mediului natural în educație
+  - Tipuri de activități în aer liber
+  - Teorii pedagogice și psihologice relevante
+  - Învățarea experiențială
+- id: D2
+  area: om-societate
+  title: Proiectarea activităților educaționale în aer liber
+  items:
+  - Tipuri de jocuri outdoor (mișcare, explorare, cooperare)
+  - Structura unei activități educaționale
+  - Organizarea și regulile activităților
+  - Siguranța și securitatea participanților
+- id: D3
+  area: om-societate
+  title: Evaluarea activităților outdoor
+  items:
+  - Rolul evaluării
+  - Metode și instrumente (observație, rubrici, autoevaluare)
+  - Feedback constructiv
+  - Reflecția pedagogică
+  - Analiza impactului
+- id: D4
+  area: om-societate
+  title: Resurse și educația în natură
+  items:
+  - Tipuri de resurse educaționale
+  - Materiale pentru activități outdoor
+  - Valorificarea mediului natural
+  - Responsabilitate ecologică și sustenabilitate
+- id: D5
+  area: om-societate
+  title: Comunicare și incluziune în activități outdoor
+  items:
+  - Comunicarea educațională
+  - Ascultarea activă
+  - Gestionarea conflictelor
+  - Incluziunea și adaptarea activităților
+  - Cooperarea și empatia
+- id: D6
+  area: om-societate
+  title: Etică și dezvoltare profesională
+  items:
+  - Etica în educația outdoor
+  - Responsabilitatea educatorului
+  - Siguranța participanților
+  - Dezvoltarea profesională
+  - Oportunități în domeniul educației nonformale
+concepte:
+- id: ped.v2a034xi-d1-1
+  domain: D1
+  title: 'Conceptul de educație outdoor: definiții, caracteristici'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.1
+- id: ped.v2a034xi-d1-2
+  domain: D1
+  title: Rolul mediului natural în educație
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v2a034xi-d1-1
+- id: ped.v2a034xi-d1-3
+  domain: D1
+  title: Tipuri de activități în aer liber
+  serves:
+  - XI.CS.6.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v2a034xi-d1-2
+- id: ped.v2a034xi-d1-4
+  domain: D1
+  title: Teorii pedagogice și psihologice relevante
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v2a034xi-d1-3
+- id: ped.v2a034xi-d1-5
+  domain: D1
+  title: Învățarea experiențială
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.5
+  prerequisites:
+  - ped.v2a034xi-d1-4
+- id: ped.v2a034xi-d2-1
+  domain: D2
+  title: Tipuri de jocuri outdoor (mișcare, explorare, cooperare)
+  serves:
+  - XI.CS.5.2
+  covers:
+  - D2.1
+- id: ped.v2a034xi-d2-2
+  domain: D2
+  title: Structura unei activități educaționale
+  serves:
+  - XI.CS.6.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v2a034xi-d2-1
+- id: ped.v2a034xi-d2-3
+  domain: D2
+  title: Organizarea și regulile activităților
+  serves:
+  - XI.CS.6.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v2a034xi-d2-2
+- id: ped.v2a034xi-d2-4
+  domain: D2
+  title: Siguranța și securitatea participanților
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v2a034xi-d2-3
+- id: ped.v2a034xi-d3-1
+  domain: D3
+  title: Rolul evaluării
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.1
+- id: ped.v2a034xi-d3-2
+  domain: D3
+  title: Metode și instrumente (observație, rubrici, autoevaluare)
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v2a034xi-d3-1
+- id: ped.v2a034xi-d3-3
+  domain: D3
+  title: Feedback constructiv
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v2a034xi-d3-2
+- id: ped.v2a034xi-d3-4
+  domain: D3
+  title: Reflecția pedagogică
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v2a034xi-d3-3
+- id: ped.v2a034xi-d3-5
+  domain: D3
+  title: Analiza impactului
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ped.v2a034xi-d3-4
+- id: ped.v2a034xi-d4-1
+  domain: D4
+  title: Tipuri de resurse educaționale
+  serves:
+  - XI.CS.4.1
+  - XI.CS.4.2
+  covers:
+  - D4.1
+- id: ped.v2a034xi-d4-2
+  domain: D4
+  title: Materiale pentru activități outdoor
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v2a034xi-d4-1
+- id: ped.v2a034xi-d4-3
+  domain: D4
+  title: Valorificarea mediului natural
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v2a034xi-d4-2
+- id: ped.v2a034xi-d4-4
+  domain: D4
+  title: Responsabilitate ecologică și sustenabilitate
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v2a034xi-d4-3
+- id: ped.v2a034xi-d5-1
+  domain: D5
+  title: Comunicarea educațională
+  serves:
+  - XI.CS.5.1
+  covers:
+  - D5.1
+- id: ped.v2a034xi-d5-2
+  domain: D5
+  title: Ascultarea activă
+  serves:
+  - XI.CS.5.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v2a034xi-d5-1
+- id: ped.v2a034xi-d5-3
+  domain: D5
+  title: Gestionarea conflictelor
+  serves:
+  - XI.CS.5.2
+  covers:
+  - D5.3
+  prerequisites:
+  - ped.v2a034xi-d5-2
+- id: ped.v2a034xi-d5-4
+  domain: D5
+  title: Incluziunea și adaptarea activităților
+  serves:
+  - XI.CS.2.1
+  - XI.CS.5.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ped.v2a034xi-d5-3
+- id: ped.v2a034xi-d5-5
+  domain: D5
+  title: Cooperarea și empatia
+  serves:
+  - XI.CS.5.2
+  covers:
+  - D5.5
+  prerequisites:
+  - ped.v2a034xi-d5-4
+- id: ped.v2a034xi-d6-1
+  domain: D6
+  title: Etica în educația outdoor
+  serves:
+  - XI.CS.6.2
+  covers:
+  - D6.1
+- id: ped.v2a034xi-d6-2
+  domain: D6
+  title: Responsabilitatea educatorului
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ped.v2a034xi-d6-1
+- id: ped.v2a034xi-d6-3
+  domain: D6
+  title: Siguranța participanților
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D6.3
+  prerequisites:
+  - ped.v2a034xi-d6-2
+- id: ped.v2a034xi-d6-4
+  domain: D6
+  title: Dezvoltarea profesională
+  serves:
+  - XI.CS.6.2
+  covers:
+  - D6.4
+  prerequisites:
+  - ped.v2a034xi-d6-3
+- id: ped.v2a034xi-d6-5
+  domain: D6
+  title: Oportunități în domeniul educației nonformale
+  serves:
+  - XI.CS.6.2
+  covers:
+  - D6.5
+  prerequisites:
+  - ped.v2a034xi-d6-4

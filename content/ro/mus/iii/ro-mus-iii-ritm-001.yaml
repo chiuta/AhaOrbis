@@ -1,0 +1,86 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-iii-ritm-001
+title: 'Ritm: sunete lungi și scurte'
+misconceptions:
+- id: portativ-linii
+  description: Elevul numără greșit liniile portativului.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - III.CS.1.3
+  difficulty: 1
+  prompt: Câte **linii** are portativul?
+  answer:
+    value: 5
+  verify:
+    sympy: '5'
+  hints:
+  - Portativul este format din linii paralele; numără-le.
+  on_correct: Portativul are 5 linii.
+  on_wrong:
+  - match: 4
+    feedback: 'Ai omis o linie: portativul are 5.'
+    misconception: portativ-linii
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - III.CS.1.2
+  difficulty: 1
+  prompt: 'Un sunet **lung** durează:'
+  options:
+  - id: a
+    text: mai mult decât un sunet scurt
+  - id: b
+    text: la fel de mult ca un sunet scurt
+    feedback: Un sunet lung durează mai mult decât unul scurt.
+  - id: c
+    text: mai puțin decât un sunet scurt
+    feedback: Sunetele lungi durează mai mult.
+  answer:
+    correct:
+    - a
+  on_correct: Sunetele lungi durează mai mult decât cele scurte.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.1.2
+  prompt: '**Ritmul** este succesiunea de sunete **lungi** și **scurte**. Sunetele diferă prin **înălțime** (grave sau înalte) și prin **durată** (lungi sau scurte). Notele se scriu pe **portativ**, care are 5 linii.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.1.2
+  difficulty: 1
+  prompt: Un cântec are 4 măsuri, fiecare cu câte 4 timpi. Câți timpi are în total?
+  answer:
+    value: 16
+  verify:
+    sympy: 4*4
+  hints:
+  - Înmulțește numărul de măsuri cu numărul de timpi dintr-o măsură.
+  on_correct: $4 \cdot 4 = 16$ timpi.
+  review_card: true
+concepts:
+- mus.iii-ritm
+- mus.iii-melodie
+serves:
+- III.CS.1.2
+- III.CS.1.3

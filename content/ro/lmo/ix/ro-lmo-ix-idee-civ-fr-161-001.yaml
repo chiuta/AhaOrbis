@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-bilingv-fr-civilizatie-161-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-idee-civ-fr-161-001
+title: Evenimentele dintr-un text istoric francez
+concepts:
+- lmo.bilingv-fr-civilizatie-161-d1-1
+misconceptions:
+- id: eveniment-decor
+  description: Elevul confundă enunțurile care relatează evenimente cu cele care descriu cadrul în care s-au petrecut.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Citești: „Le 14 juillet 1789, la foule parisienne a pris la Bastille. Il faisait chaud et les rues étaient pleines de monde. Quelques jours plus tard, le roi a reconnu le nouveau pouvoir.” Care enunț relatează un eveniment?'
+  options:
+  - id: a
+    text: La foule parisienne a pris la Bastille
+  - id: b
+    text: Il faisait chaud
+    feedback: Descrie cadrul (vremea), nu o acțiune care face povestea să înainteze.
+    misconception: eveniment-decor
+  - id: c
+    text: Les rues étaient pleines de monde
+    feedback: Descrie atmosfera, nu un eveniment.
+    misconception: eveniment-decor
+  answer:
+    correct:
+    - a
+  on_correct: 'Evenimentul este acțiunea la *passé composé*: *a pris la Bastille*.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Sortează enunțurile textului despre 14 iulie 1789.
+  items:
+  - id: i1
+    text: La foule a pris la Bastille
+  - id: i2
+    text: Il faisait chaud
+  - id: i3
+    text: Le roi a reconnu le nouveau pouvoir
+  - id: i4
+    text: Les rues étaient pleines de monde
+  categories:
+  - id: c1
+    text: eveniment
+  - id: c2
+    text: cadru (descriere)
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Evenimentele sunt acțiuni la *passé composé*; cadrul este descris la *imparfait* (*faisait*, *étaient*).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Când un text sau un document audio-video **relatează evenimente**, urmărești: *qui* (cine), *quoi* (ce s-a întâmplat), *quand* (când). În franceză, acțiunile succesive sunt de obicei la *passé composé*, iar cadrul și circumstanțele la *imparfait*. Indicatorii de timp (*le 14 juillet 1789*, *ensuite*, *quelques jours plus tard*) te ajută să ordonezi evenimentele.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Care expresie din text arată că un eveniment urmează altuia în timp?
+  options:
+  - id: a
+    text: quelques jours plus tard
+  - id: b
+    text: à cause de
+    feedback: Exprimă cauza, nu succesiunea în timp.
+    misconception: eveniment-decor
+  - id: c
+    text: pourtant
+    feedback: Exprimă opoziția, nu ordinea cronologică.
+    misconception: eveniment-decor
+  answer:
+    correct:
+    - a
+  on_correct: „Quelques jours plus tard” (*câteva zile mai târziu*) plasează evenimentul după cel anterior.
+  review_card: true
+serves:
+- IX.CS.1.1

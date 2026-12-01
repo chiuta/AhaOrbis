@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-x-calcul-tabelar-formule-001
+title: Formule în calcul tabelar
+lang: ro
+programme: ro-inf-tc-x
+grade: X
+concepts:
+- inf.x-d2-2
+serves:
+- X.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: referinta-valoare
+  description: Elevul scrie valori în loc de referințe la celule.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Celulele A1, A2, A3 conțin 4, 5 și 6. Ce valoare afișează formula `=SUM(A1:A3)`?
+  answer:
+    value: 15
+  verify:
+    sympy: 4+5+6
+  hints:
+  - Funcția adună toate celulele din zonă.
+  on_correct: Suma este 15.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Celulele B1:B3 conțin 2, 4 și 9. Ce valoare afișează `=AVERAGE(B1:B3)`?
+  answer:
+    value: 5
+  verify:
+    sympy: (2+4+9)/3
+  hints:
+  - Media este suma împărțită la numărul valorilor.
+  on_correct: 15/3 = 5.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.2
+  prompt: Formulele încep cu **=** și folosesc **referințe de celule** (A1, B2) sau zone (A1:A3). Când se modifică o valoare, rezultatul se actualizează automat.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: De ce este mai bine să scrii `=A1+B1` decât `=4+5`?
+  options:
+  - id: a
+    text: rezultatul se actualizează când se schimbă A1 sau B1
+  - id: b
+    text: formula este mai scurtă și mai ușor de scris
+    feedback: Avantajul este actualizarea automată.
+  - id: c
+    text: nu există nicio diferență între cele două
+    feedback: Referințele fac foaia dinamică.
+    misconception: referinta-valoare
+  answer:
+    correct:
+    - a
+  on_correct: Referințele fac foaia de calcul flexibilă.
+  review_card: true

@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ref-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z2refiv-d4-3
+id: ro-rel-iv-ref-intrarea-ierusalim-001
+title: Intrarea lui Isus în Ierusalim
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie (cultul reformat, clasa a IV-a), tema „Intrarea lui Isus în Ierusalim” face parte din domeniul...
+  options:
+  - id: a
+    text: Mereu cu Dumnezeu
+    feedback: Domeniul „Mereu cu Dumnezeu” cuprinde alte teme, de exemplu „David și Goliat”.
+    misconception: domeniu-confuz
+  - id: b
+    text: Să sărbătorim împreună!
+  - id: c
+    text: În grija lui Dumnezeu
+    feedback: Domeniul „În grija lui Dumnezeu” cuprinde alte teme, de exemplu „Pilda grăuntelui de muștar”.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Intrarea lui Isus în Ierusalim” apare în domeniul „Să sărbătorim împreună!”.
+  serves:
+  - IV.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele domeniului „Să sărbătorim împreună!” al clasei a IV-a.
+  items:
+  - id: i1
+    text: Adventul lui Maria
+  - id: i2
+    text: Fuga în Egipt
+  - id: i3
+    text: Intrarea lui Isus în Ierusalim
+  - id: i4
+    text: Isus regele iudeilor – Isus sau Baraba?
+  categories:
+  - id: c1
+    text: Crăciun
+  - id: c2
+    text: Săptămâna Patimilor
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Adventul lui Maria și Fuga în Egipt țin de Crăciun; Intrarea în Ierusalim și „Isus sau Baraba?” țin de Săptămâna Patimilor.
+  serves:
+  - IV.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Domeniul **Să sărbătorim împreună!** (clasa a IV-a) cuprinde temele: Adventul lui Maria; Fuga în Egipt; Intrarea lui Isus în Ierusalim; Isus regele iudeilor – Isus sau Baraba?; Înălțarea lui Isus și împărăția viitoare.'
+  serves:
+  - IV.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Tema „Sub domnia Lui Dumnezeu” aparține, în clasa a IV-a, domeniului...
+  options:
+  - id: a
+    text: Să sărbătorim împreună!
+    feedback: Domeniul „Să sărbătorim împreună!” cuprinde alte teme, de exemplu „Fuga în Egipt”.
+    misconception: domeniu-confuz
+  - id: b
+    text: Sunt copilul lui Dumnezeu
+  - id: c
+    text: Mereu cu Dumnezeu
+    feedback: Domeniul „Mereu cu Dumnezeu” cuprinde alte teme, de exemplu „Chemarea lui Samuel”.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Sub domnia Lui Dumnezeu” apare în domeniul „Sunt copilul lui Dumnezeu”.
+  serves:
+  - IV.CS.3.1
+serves:
+- IV.CS.3.1

@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-viii-reactivitate-metale-001
+title: Seria reactivității metalelor
+lang: ro
+programme: ro-chi-gimnaziu-viii
+grade: VIII
+concepts:
+- chi.viii-d1-4
+serves:
+- VIII.CS.2.1
+- VIII.CS.2.4
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: metal-inlocuire
+  description: Elevul crede că un metal mai reactiv nu poate înlocui un metal mai puțin reactiv dintr-o sare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.2.1
+  difficulty: 1
+  prompt: Zincul este introdus într-o soluție de sulfat de cupru. Ce se observă?
+  options:
+  - id: a
+    text: nu se întâmplă nimic
+    feedback: Zincul este mai reactiv decât cuprul.
+    misconception: metal-inlocuire
+  - id: b
+    text: zincul se acoperă cu cupru
+  - id: c
+    text: cuprul dizolvă zincul fără depunere
+    feedback: Cuprul se depune pe zinc.
+  answer:
+    correct:
+    - b
+  on_correct: Zn + CuSO₄ → ZnSO₄ + Cu.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.2.4
+  difficulty: 2
+  prompt: Cuprul este introdus într-o soluție de sulfat de zinc. Ce se întâmplă?
+  options:
+  - id: a
+    text: se depune zinc pe cupru
+    feedback: Cuprul este mai puțin reactiv decât zincul.
+  - id: b
+    text: soluția devine acidă
+    feedback: Nu are loc reacție.
+  - id: c
+    text: nu are loc reacție
+  answer:
+    correct:
+    - c
+  on_correct: Un metal mai puțin reactiv nu îl înlocuiește pe unul mai reactiv.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.2.1
+  prompt: Metalele sunt ordonate după reactivitate. Un metal mai reactiv **înlocuiește** dintr-o sare un metal mai puțin reactiv.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.2.4
+  difficulty: 2
+  prompt: 'Zn + CuSO₄ → ZnSO₄ + Cu este o reacție de:'
+  options:
+  - id: a
+    text: înlocuire (substituție)
+  - id: b
+    text: combinare
+    feedback: Din două substanțe nu se formează una.
+  - id: c
+    text: descompunere
+    feedback: Nu se descompune o singură substanță.
+  answer:
+    correct:
+    - a
+  on_correct: Din substanță simplă + compusă se formează altă simplă + altă compusă.
+  review_card: true

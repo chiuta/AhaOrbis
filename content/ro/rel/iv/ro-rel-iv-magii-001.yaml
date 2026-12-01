@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-other-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z1rel4-d4-2
+id: ro-rel-iv-magii-001
+title: Magii, în căutarea Pruncului Iisus
+misconceptions:
+- id: ordine-evenimente
+  description: Elevul amestecă evenimentele legate de Nașterea Domnului cu cele din Săptămâna Patimilor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Potrivit relatării din Evanghelia după Matei, ce au făcut magii după închinarea la Pruncul Iisus?
+  options:
+  - id: a
+    text: S-au întors în țara lor pe altă cale
+  - id: b
+    text: Au rămas în Betleem, la Iosif și Maria
+    feedback: Potrivit Evangheliei după Matei, magii s-au întors în țara lor.
+  - id: c
+    text: Au plecat spre Golgota, la Ierusalim
+    feedback: Golgota ține de Săptămâna Patimilor, nu de Nașterea Domnului.
+    misconception: ordine-evenimente
+  answer:
+    correct:
+    - a
+  on_correct: Magii s-au întors în țara lor pe altă cale.
+  serves:
+  - IV.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Nașterea Domnului sau Săptămâna Patimilor și Învierea? Așază temele din domeniul „Mari sărbători creștine”.
+  items:
+  - id: i1
+    text: Prorocii, vestitori ai nașterii lui Hristos
+  - id: i2
+    text: Magii, în căutarea Pruncului Iisus
+  - id: i3
+    text: Cu Hristos, în Săptămâna Patimilor
+  - id: i4
+    text: Femeile mironosițe pe drumul Golgotei
+  categories:
+  - id: c1
+    text: Nașterea Domnului
+  - id: c2
+    text: Săptămâna Patimilor și Învierea
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două teme țin de Nașterea Domnului, ultimele două de Săptămâna Patimilor și Înviere.
+  serves:
+  - IV.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Domeniul **Mari sărbători creștine** din clasa a IV-a cuprinde teme despre **Nașterea Domnului** (prorocii, magii, Întâmpinarea Pruncului Iisus de către dreptul Simeon) și despre **Săptămâna Patimilor și Înviere** (Săptămâna Patimilor, femeile mironosițe).'
+  serves:
+  - IV.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Despre ce sărbătoare este tema cu dreptul Simeon?
+  options:
+  - id: a
+    text: Nașterea Domnului
+  - id: b
+    text: Săptămâna Patimilor și Învierea
+    feedback: Întâmpinarea Pruncului Iisus de către dreptul Simeon ține de Nașterea Domnului.
+  - id: c
+    text: Pogorârea Duhului Sfânt (Rusaliile)
+    feedback: Rusaliile nu fac parte din domeniul „Mari sărbători creștine” al clasei a IV-a; dreptul Simeon apare în tema despre Nașterea Domnului.
+  answer:
+    correct:
+    - a
+  on_correct: Tema cu dreptul Simeon ține de Nașterea Domnului.
+  serves:
+  - IV.CS.3.2
+serves:
+- IV.CS.3.2

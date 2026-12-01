@@ -1,0 +1,161 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (optional discipline Pregătiți pentru viață, clasa a II-a, OMEN 5863/2017 annex 2, third-party copy). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ppv-other-ii
+  country: RO
+  lang: ro
+  discipline: ppv
+  variant: other
+  title: Pregătiți pentru viață. Educație pentru viață și comunitate (opțional), clasa a II-a
+  grades:
+  - II
+  hours_per_week:
+    II: 1
+  source:
+    publisher: Ministerul Educației Naționale (copie publicată pe lifelearning.ro, site al promotorilor opționalului)
+    document: Programa școlară pentru disciplina opțională Pregătiți pentru viață. Educație pentru viață și comunitate, clasa pregătitoare – clasa a IV-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017
+    url: https://lifelearning.ro/wp-content/uploads/2020/02/PREGATITI_Programa_0-VIII_cu_aprecieri_FINALE.pdf
+    order: Ordinul ministrului educației naționale nr. 5863/28.12.2017, anexa nr. 2
+    edition_label: omen-5863-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy published on a third-party site (lifelearning.ro; the PDF also carries three endorsement paragraphs by university professors before the programme). The title page of the annex says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017', hence status official; the copy was NOT compared with the Monitorul Oficial or the ministry file, and not checked against portal document 197292. Read for class II only: the three general competences, the specific competences of this class (own wording, spelling normalised to comma-below diacritics; the exact count is as printed) and the bullets of the content table (main sentences; sub-points after 'Forme de manifestare' and parentheses abridged; titles cut at about 170 characters; the domain labels are vertically centred in the table, so bullets were assigned to domains by position). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the endorsement texts. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; the programme deals with family life and sexuality education, so review by a teacher or counsellor is needed."
+competente_generale:
+- id: CG.1
+  text: Manifestarea unor atitudini pozitive față de sine și față de mediul înconjurător
+- id: CG.2
+  text: Identificarea unor norme de relaționare dezirabile în contexte de viață familiare
+- id: CG.3
+  text: Aplicarea unor comportamente adecvate, din perspectiva sănătății și a vieții de familie
+competente_specifice:
+- id: II.CS.1.1
+  cg: CG.1
+  text: Explorarea modalităților de exprimare a unor drepturi și îndatoriri ale copilului, în diferite contexte de viață cotidiană
+- id: II.CS.1.2
+  cg: CG.1
+  text: Identificarea unor aspecte care ilustrează relația dintre mediul fizic și mediul social
+- id: II.CS.2.1
+  cg: CG.2
+  text: 'Recunoașterea unor reguli ce țin de spiritul de echipă, în grupurile de apartenență: familie, clasă, școală, grup de prieteni'
+- id: II.CS.2.2
+  cg: CG.2
+  text: Explorarea unor modalități de abordare și depășire a unor situații dificile manifestate în situații de viață cotidiană
+- id: II.CS.3.1
+  cg: CG.3
+  text: Prezentarea unor roluri și reguli de conviețuire într-o familie
+- id: II.CS.3.2
+  cg: CG.3
+  text: Analizarea unor obiceiuri din viața cotidiană, pozitive și negative din perspectiva sănătății
+domenii:
+- id: D1
+  area: consiliere
+  title: Ființa umană și mediul înconjurător
+  items:
+  - Natura – un întreg format din părți interdependente. Ipostaze ale mediului natural și ale mediului social
+  - Ce am moștenit și ce am învățat de la părinți. Cum ne putem folosi potențialul pentru a ne dezvolta
+- id: D2
+  area: consiliere
+  title: Autocunoaștere și stil de viață sănătos
+  items:
+  - Autocunoaștere și încredere în sine
+  - Atitudini pozitive în fața succesului și în fața eșecului. Altruism, generozitate, obiectivitate
+  - 'Sănătatea ca drept și îndatorire: obiceiuri sănătoase în viața personală'
+- id: D3
+  area: consiliere
+  title: Dezvoltare emoțională, morală și socială; familie și comunitate
+  items:
+  - Importanța regulilor în viață
+  - Familia – cea mai importantă echipă. Rolurile în familie
+  - Școala, clasa de elevi – ca o echipă. Avantaje și responsabilități ce derivă din apartenența la o școală, la o clasă de elevi
+  - 'Comunitatea – ca o echipă. Interacțiunea cu diverși factori din comunitate: primăria, biserica, poliția, biblioteca etc'
+  - Rolul sportului. Oameni, jocuri și sporturi. Regulile jocului. Roluri în echipă. Spiritul de echipă.
+concepte:
+- id: ppv.z17ii-d1-1
+  domain: D1
+  title: Natura – un întreg format din părți interdependente. Ipostaze ale mediului natural și ale mediului social
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.1
+- id: ppv.z17ii-d1-2
+  domain: D1
+  title: Ce am moștenit și ce am învățat de la părinți. Cum ne putem folosi potențialul pentru a ne dezvolta
+  serves:
+  - II.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ppv.z17ii-d1-1
+- id: ppv.z17ii-d2-1
+  domain: D2
+  title: Autocunoaștere și încredere în sine
+  serves:
+  - II.CS.1.1
+  - II.CS.3.2
+  covers:
+  - D2.1
+- id: ppv.z17ii-d2-2
+  domain: D2
+  title: Atitudini pozitive în fața succesului și în fața eșecului. Altruism, generozitate, obiectivitate
+  serves:
+  - II.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ppv.z17ii-d2-1
+- id: ppv.z17ii-d2-3
+  domain: D2
+  title: 'Sănătatea ca drept și îndatorire: obiceiuri sănătoase în viața personală'
+  serves:
+  - II.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ppv.z17ii-d2-2
+- id: ppv.z17ii-d3-1
+  domain: D3
+  title: Importanța regulilor în viață
+  serves:
+  - II.CS.2.1
+  covers:
+  - D3.1
+- id: ppv.z17ii-d3-2
+  domain: D3
+  title: Familia – cea mai importantă echipă. Rolurile în familie
+  serves:
+  - II.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ppv.z17ii-d3-1
+- id: ppv.z17ii-d3-3
+  domain: D3
+  title: Școala, clasa de elevi – ca o echipă. Avantaje și responsabilități ce derivă din apartenența la o școală, la o clasă de elevi
+  serves:
+  - II.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ppv.z17ii-d3-2
+- id: ppv.z17ii-d3-4
+  domain: D3
+  title: 'Comunitatea – ca o echipă. Interacțiunea cu diverși factori din comunitate: primăria, biserica, poliția, biblioteca etc'
+  serves:
+  - II.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ppv.z17ii-d3-3
+- id: ppv.z17ii-d3-5
+  domain: D3
+  title: Rolul sportului. Oameni, jocuri și sporturi. Regulile jocului. Roluri în echipă. Spiritul de echipă. Importanța și caracteristicile antrenamentului pentru atingerea obiec
+  serves:
+  - II.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - ppv.z17ii-d3-4

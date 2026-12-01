@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-uni-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-uni-parabola-001
+title: Biserica Unitariană în educație și cultură
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: biserica-doar-cult
+  description: Elevul crede că rolul Bisericii se reduce la slujbe, fără contribuție la educație, literatură și cultură.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce a proclamat Dieta de la Torda din 1568, în timpul principelui Ioan Sigismund?
+  options:
+  - id: a
+    text: că toți locuitorii Transilvaniei trebuie să treacă la aceeași credință, ca să existe unitate în principat
+    feedback: 'Dimpotrivă: edictul a recunoscut libertatea predicării și a nu forța pe nimeni la o singură credință.'
+  - id: b
+    text: libertatea predicării după înțelegerea fiecărei comunități
+  - id: c
+    text: desființarea școlilor confesionale și interzicerea tipăririi de cărți religioase
+    feedback: Edictul nu privea desființarea școlilor; Biserica Unitariană și-a întemeiat chiar un colegiu în Cluj.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: edictul de la Torda (1568) este asociat cu libertatea de conștiință și de predicare, context în care Biserica Unitariană s-a putut organiza.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cine a fost Francisc David (Dávid Ferenc)?
+  options:
+  - id: a
+    text: tipograf din Brașov care a tipărit primele cărți în limba română, în secolul XVI, pentru credincioși
+    feedback: Acesta este Diaconul Coresi, legat de tipăriturile din Brașov.
+  - id: b
+    text: reformator elvețian care a condus orașul Geneva în secolul XVI
+    feedback: Descrierea se potrivește lui Ioan Calvin, nu lui Francisc David.
+  - id: c
+    text: predicator al principelui Ioan Sigismund, la începuturile Bisericii Unitariene
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Francisc David a fost predicator la curtea principelui și figura de început a Bisericii Unitariene transilvănene.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: Biserica Unitariană din Transilvania nu a fost doar o comunitate de cult. Ea a întemeiat **școli** (Colegiul Unitarian din Cluj, 1568), a susținut **tipărirea de cărți** și **literatura**, iar episcopul **Kriza János** a adunat folclor în culegerea *Vadrózsák* (1863). Educația, arta și literatura sunt astfel forme prin care credința lasă urme în cultura unei societăți.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Care dintre exemple arată contribuția Bisericii Unitariene la cultura transilvăneană?
+  options:
+  - id: a
+    text: Biserica se ocupă doar de slujbe, iar viața culturală îi este cu totul străină
+    feedback: 'Istoria arată contrariul: școli, tipărituri și culegeri de folclor.'
+    misconception: biserica-doar-cult
+  - id: b
+    text: Kriza János a publicat culegerea *Vadrózsák*
+  - id: c
+    text: Colegiul Unitarian din Cluj a fost înființat abia în secolul XX, după război
+    feedback: Colegiul datează din 1568, deci din secolul XVI.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Kriza János este exemplul unui lider unitarian care a îmbogățit cultura prin folclor și literatură.'
+  review_card: true
+serves:
+- XI.CS.1.1

@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-degram-pip-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-de-verb-persoana-001
+title: 'Verbul spielen: persoana contează'
+concepts:
+- lmt.degram-pip-d4-3
+misconceptions:
+- id: forma-alta-persoana
+  description: Elevul alege forma verbului potrivită altei persoane, nu cea cerută de subiect.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.4.3
+  difficulty: 1
+  prompt: 'Completează: *Wir ___ Fußball.*'
+  options:
+  - id: a
+    text: spielt
+    feedback: '*spielt* este pentru er/sie/es sau ihr, nu pentru wir.'
+    misconception: forma-alta-persoana
+  - id: b
+    text: spielst
+    feedback: '*spielst* este pentru du.'
+    misconception: forma-alta-persoana
+  - id: c
+    text: spielen
+  answer:
+    correct:
+    - c
+  on_correct: 'Cu *wir* verbul are aceeași formă ca infinitivul: *spielen*.'
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - IX.CS.4.3
+  difficulty: 2
+  prompt: Ordonează cuvintele într-o propoziție corectă.
+  items:
+  - id: e1
+    text: Du
+  - id: e2
+    text: spielst
+  - id: e3
+    text: Gitarre.
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Subiectul vine înaintea verbului conjugat.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.4.3
+  prompt: 'Verbul se conjugă după persoană: **ich spiele, du spielst, er/sie/es spielt, wir spielen, ihr spielt, sie/Sie spielen**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.3
+  difficulty: 2
+  prompt: 'Completează: *Ihr ___ gern.*'
+  options:
+  - id: a
+    text: spielst
+    feedback: '*spielst* este pentru du.'
+    misconception: forma-alta-persoana
+  - id: b
+    text: spiele
+    feedback: '*spiele* este pentru ich.'
+    misconception: forma-alta-persoana
+  - id: c
+    text: spielt
+  answer:
+    correct:
+    - c
+  on_correct: 'Cu *ihr*: *spielt*.'
+  review_card: true
+serves:
+- IX.CS.4.3

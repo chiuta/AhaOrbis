@@ -1,0 +1,181 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (optional discipline Pregătiți pentru viață, clasa I, OMEN 5863/2017 annex 2, third-party copy). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ppv-other-i
+  country: RO
+  lang: ro
+  discipline: ppv
+  variant: other
+  title: Pregătiți pentru viață. Educație pentru viață și comunitate (opțional), clasa I
+  grades:
+  - I
+  hours_per_week:
+    I: 1
+  source:
+    publisher: Ministerul Educației Naționale (copie publicată pe lifelearning.ro, site al promotorilor opționalului)
+    document: Programa școlară pentru disciplina opțională Pregătiți pentru viață. Educație pentru viață și comunitate, clasa pregătitoare – clasa a IV-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017
+    url: https://lifelearning.ro/wp-content/uploads/2020/02/PREGATITI_Programa_0-VIII_cu_aprecieri_FINALE.pdf
+    order: Ordinul ministrului educației naționale nr. 5863/28.12.2017, anexa nr. 2
+    edition_label: omen-5863-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy published on a third-party site (lifelearning.ro; the PDF also carries three endorsement paragraphs by university professors before the programme). The title page of the annex says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017', hence status official; the copy was NOT compared with the Monitorul Oficial or the ministry file, and not checked against portal document 197292. Read for class I only: the three general competences, the specific competences of this class (own wording, spelling normalised to comma-below diacritics; the exact count is as printed) and the bullets of the content table (main sentences; sub-points after 'Forme de manifestare' and parentheses abridged; titles cut at about 170 characters; the domain labels are vertically centred in the table, so bullets were assigned to domains by position). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the endorsement texts. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; the programme deals with family life and sexuality education, so review by a teacher or counsellor is needed."
+competente_generale:
+- id: CG.1
+  text: Manifestarea unor atitudini pozitive față de sine și față de mediul înconjurător
+- id: CG.2
+  text: Identificarea unor norme de relaționare dezirabile în contexte de viață familiare
+- id: CG.3
+  text: Aplicarea unor comportamente adecvate, din perspectiva sănătății și a vieții de familie
+competente_specifice:
+- id: I.CS.1.1
+  cg: CG.1
+  text: 'Prezentarea propriei persoane, prin raportare la comunitățile din care face parte: familie, clasă, grup de prieteni'
+- id: I.CS.1.2
+  cg: CG.1
+  text: Prezentarea modalităților de manifestare a respectului pentru mediul fizic înconjurător
+- id: I.CS.2.1
+  cg: CG.2
+  text: 'Stabilirea unor reguli de relaționare adecvată cu ceilalți, în mediul social apropiat: clasă, școală, localitate natală'
+- id: I.CS.2.2
+  cg: CG.2
+  text: Identificarea unor sentimente de bază manifestate în viața personală și a celor din jur
+- id: I.CS.3.1
+  cg: CG.3
+  text: Identificarea elementelor definitorii ale unei familii, pornind de la exemple concrete
+- id: I.CS.3.2
+  cg: CG.3
+  text: Prezentarea unor reguli de îngrijire și păstrare a propriei sănătăți
+domenii:
+- id: D1
+  area: consiliere
+  title: Ființa umană și mediul înconjurător
+  items:
+  - Eu și natura. Grija față de mediul înconjurător – importanță; modalități de manifestare
+  - Diferențele de timp și anotimp, zi și noapte. Cum percep eu trecerea timpului
+  - Caracteristici ale oamenilor. Caracteristici ale animalelor și ale plantelor. Diferențele dintre oameni, animale și plante
+- id: D2
+  area: consiliere
+  title: Autocunoaștere și stil de viață sănătos
+  items:
+  - 'Sănătatea ca drept și ca îndatorire: reguli de îngrijire și păstrare a sănătății. Ce mănânc, cum mă îmbrac, cum îmi petrec timpul liber'
+  - Sentimente și dorințe. Frustrare și autocontrol
+  - Compasiune. Empatie. Grija față de ceilalți. Asumarea greșelilor
+- id: D3
+  area: consiliere
+  title: Dezvoltare emoțională, morală și socială; familie și comunitate
+  items:
+  - 'Eu și familia mea: membrii familiei; interacțiune sănătoasă în familie. Ce pot învăța de la părinți, bunici, unchi, mătuși'
+  - Școala, o nouă comunitate asemănătoare familiei
+  - Prietenia, comuniune cu altă persoană, bazată pe afinități și acțiuni comune
+  - Politețea ca expresie a amabilității și a respectului față de ceilalți
+  - Regulile de bază ale conviețuirii sociale. Colaborarea, folosirea de lucruri în comun
+  - Responsabilități specifice vârstei. Spirit de echipă
+concepte:
+- id: ppv.z17i-d1-1
+  domain: D1
+  title: Eu și natura. Grija față de mediul înconjurător – importanță; modalități de manifestare
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.1
+- id: ppv.z17i-d1-2
+  domain: D1
+  title: Diferențele de timp și anotimp, zi și noapte. Cum percep eu trecerea timpului
+  serves:
+  - I.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ppv.z17i-d1-1
+- id: ppv.z17i-d1-3
+  domain: D1
+  title: Caracteristici ale oamenilor. Caracteristici ale animalelor și ale plantelor. Diferențele dintre oameni, animale și plante
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ppv.z17i-d1-2
+- id: ppv.z17i-d2-1
+  domain: D2
+  title: 'Sănătatea ca drept și ca îndatorire: reguli de îngrijire și păstrare a sănătății. Ce mănânc, cum mă îmbrac, cum îmi petrec timpul liber'
+  serves:
+  - I.CS.1.1
+  - I.CS.3.2
+  covers:
+  - D2.1
+- id: ppv.z17i-d2-2
+  domain: D2
+  title: Sentimente și dorințe. Frustrare și autocontrol
+  serves:
+  - I.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ppv.z17i-d2-1
+- id: ppv.z17i-d2-3
+  domain: D2
+  title: Compasiune. Empatie. Grija față de ceilalți. Asumarea greșelilor
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ppv.z17i-d2-2
+- id: ppv.z17i-d3-1
+  domain: D3
+  title: 'Eu și familia mea: membrii familiei; interacțiune sănătoasă în familie. Ce pot învăța de la părinți, bunici, unchi, mătuși'
+  serves:
+  - I.CS.2.1
+  covers:
+  - D3.1
+- id: ppv.z17i-d3-2
+  domain: D3
+  title: Școala, o nouă comunitate asemănătoare familiei
+  serves:
+  - I.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ppv.z17i-d3-1
+- id: ppv.z17i-d3-3
+  domain: D3
+  title: Prietenia, comuniune cu altă persoană, bazată pe afinități și acțiuni comune
+  serves:
+  - I.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ppv.z17i-d3-2
+- id: ppv.z17i-d3-4
+  domain: D3
+  title: Politețea ca expresie a amabilității și a respectului față de ceilalți
+  serves:
+  - I.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ppv.z17i-d3-3
+- id: ppv.z17i-d3-5
+  domain: D3
+  title: Regulile de bază ale conviețuirii sociale. Colaborarea, folosirea de lucruri în comun
+  serves:
+  - I.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - ppv.z17i-d3-4
+- id: ppv.z17i-d3-6
+  domain: D3
+  title: Responsabilități specifice vârstei. Spirit de echipă
+  serves:
+  - I.CS.2.2
+  covers:
+  - D3.6
+  prerequisites:
+  - ppv.z17i-d3-5

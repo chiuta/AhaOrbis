@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-matinfo-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-xi-pendul-elastic-001
+title: Pulsația și perioada pendulului elastic
+concepts:
+- fiz.csmatinfoxi-d1-3
+misconceptions:
+- id: pulsatie-masa
+  description: Elevul crede că pulsația proprie crește odată cu masa (nu ține cont că ω = √(k/m) scade când m crește).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.2
+  difficulty: 1
+  prompt: Pentru pendulul elastic, cum depinde pulsația proprie de masă?
+  options:
+  - id: a
+    text: crește când masa crește
+    feedback: '$\omega=\sqrt{k/m}$: la masă mai mare oscilația este mai lentă, deci pulsația scade.'
+    misconception: pulsatie-masa
+  - id: b
+    text: nu depinde de masă
+    feedback: Pulsația depinde de raportul $k/m$.
+  - id: c
+    text: scade când masa crește
+  answer:
+    correct:
+    - c
+  on_correct: $\omega=\sqrt{k/m}$ scade odată cu creșterea masei.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.3
+  difficulty: 1
+  prompt: Un corp cu masa **1 kg** este atașat unui resort cu constanta elastică **400 N/m**. Care este pulsația oscilațiilor, în rad/s?
+  answer:
+    value: 20
+  verify:
+    sympy: sqrt(400/1)
+  hints:
+  - Folosește $\omega=\sqrt{k/m}$.
+  on_correct: $\omega=\sqrt{400/1}=20$ rad/s.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.4.1
+  prompt: Pentru oscilatorul armonic $\omega=\sqrt{k/m}$, iar perioada este $T=2\pi/\omega$. Perioada nu depinde de amplitudine, în limita legii lui Hooke.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.4
+  difficulty: 2
+  prompt: Dacă masa devine **4 kg** (aceeași constantă $k=400$ N/m), care este noua pulsație, în rad/s?
+  answer:
+    value: 10
+  verify:
+    sympy: sqrt(400/4)
+  hints:
+  - Masa crește de 4 ori, deci pulsația se reduce de 2 ori.
+  on_correct: $\omega=\sqrt{400/4}=10$ rad/s, adică jumătate din valoarea inițială.
+  review_card: true
+serves:
+- XI.CS.2.2
+- XI.CS.3.3
+- XI.CS.3.4
+- XI.CS.4.1

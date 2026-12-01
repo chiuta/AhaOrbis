@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-tc-matinfo-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-xi-dacia-romana-001
+title: De la Dacia lui Decebal la Dacia romană
+concepts:
+- ist.xi-d2-1
+- ist.xi-d2-2
+- ist.xi-d1-3
+misconceptions:
+- id: dacia-ani
+  description: Elevul confundă data cuceririi Daciei (106) cu cea a primului război dacic (101–102).
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Ordonează cronologic evenimentele.
+  items:
+  - id: e1
+    text: Domnia lui Burebista (secolul I î.Hr.)
+  - id: e2
+    text: Războaiele dintre Traian și Decebal (101–102 și 105–106)
+  - id: e3
+    text: Retragerea aureliană (271–275)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Burebista a unit triburile dace, Traian a cucerit Dacia, iar Aurelian a retras administrația romană la sud de Dunăre.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: În ce an a fost transformată o parte a Daciei în provincie romană, după victoria lui Traian?
+  options:
+  - id: a
+    text: 101 d.Hr.
+    feedback: 101–102 sunt anii primului război dacic, încheiat fără transformarea Daciei în provincie.
+    misconception: dacia-ani
+  - id: b
+    text: 271 d.Hr.
+    feedback: 271–275 marchează retragerea aureliană, nu cucerirea.
+  - id: c
+    text: 106 d.Hr.
+  answer:
+    correct:
+    - c
+  on_correct: După al doilea război, în 106, o parte a Daciei a devenit provincie romană.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  prompt: Regatul dac a atins apogeul sub **Burebista** și, ulterior, sub **Decebal**. După războaiele purtate de **Traian**, Dacia a devenit provincie romană (106), iar romanizarea a continuat și după **retragerea aureliană**. Izvoarele sunt atât scrise, cât și arheologice, de exemplu Columna lui Traian.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Ce fel de sursă istorică este Columna lui Traian?
+  options:
+  - id: a
+    text: O sursă iconografică (reliefuri în piatră)
+  - id: b
+    text: Un document oficial scris de administrația romană
+    feedback: Columna lui Traian redă scene în relief, nu un text administrativ.
+  - id: c
+    text: O cronică scrisă în Evul Mediu
+    feedback: Columna a fost ridicată în Roma antică, la începutul secolului al II-lea.
+  answer:
+    correct:
+    - a
+  on_correct: Reliefurile Columnei lui Traian sunt o sursă iconografică despre războaiele dacice.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-174-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-xi-rmm-174-001
+title: Ideea principală și detaliile unui text
+concepts:
+- rmm.tc-174-d1-1
+misconceptions:
+- id: detaliu-idee
+  description: Elevul confundă un detaliu interesant cu ideea principală a textului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Citește fragmentul: „Tot mai mulți tineri își petrec o mare parte din zi pe rețelele de socializare. Specialiștii observă că obiceiul le fragmentează atenția: după fiecare notificare, mintea are nevoie de câteva minute ca să revină la sarcină. În plus, compararea permanentă cu imaginile idealizate ale altora poate reduce stima de sine.” Care este ideea principală?'
+  options:
+  - id: a
+    text: Tinerii petrec o mare parte din zi pe rețelele de socializare.
+    feedback: Este punctul de plecare al textului, nu ideea pe care o susține.
+    misconception: detaliu-idee
+  - id: b
+    text: După o notificare, mintea are nevoie de câteva minute ca să revină.
+    feedback: Este un detaliu care ilustrează un efect, nu ideea centrală.
+    misconception: detaliu-idee
+  - id: c
+    text: Folosirea intensă a rețelelor afectează atenția și stima de sine.
+  answer:
+    correct:
+    - c
+  on_correct: 'Ideea principală este concluzia pe care o susțin detaliile: efectele negative asupra atenției și a stimei de sine.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Sortează informațiile din fragmentul despre rețelele de socializare.
+  items:
+  - id: i1
+    text: Folosirea intensă a rețelelor afectează atenția și stima de sine
+  - id: i2
+    text: După fiecare notificare, mintea are nevoie de câteva minute ca să revină la sarcină
+  - id: i3
+    text: Compararea cu imaginile idealizate ale altora poate reduce stima de sine
+  categories:
+  - id: c1
+    text: idee principală
+  - id: c2
+    text: detaliu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+  on_correct: Ideea principală este concluzia generală; detaliile o susțin cu exemple și explicații.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: Când asculți sau citești un text extins, caută mai întâi **ideea principală** (ce susține autorul), apoi **detaliile** (argumente, exemple, cauze). Notează cuvintele-cheie, nu fraze întregi.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce faci mai întâi când asculți un discurs mai lung, pe un subiect abstract?
+  options:
+  - id: a
+    text: Caut ideea centrală și argumentele care o susțin
+  - id: b
+    text: Notez fiecare cuvânt rostit, fără să aleg
+    feedback: Ai pierde ideea de ansamblu printre detalii.
+    misconception: detaliu-idee
+  - id: c
+    text: Aștept finalul și mă bazez doar pe memorie
+    feedback: Bazându-te doar pe memorie, vei uita argumentele și exemplele care susțin ideea centrală.
+  answer:
+    correct:
+    - a
+  on_correct: Mai întâi urmărești ideea centrală și argumentele care o susțin.
+  review_card: true
+serves:
+- XI.CS.1.1

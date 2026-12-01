@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactici-alternative-et-017-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-alternative-educationale-001
+title: Alternative educaționale în educația timpurie
+concepts:
+- ped.v1a017xii-d1-1
+- ped.v1a017xii-d1-2
+- ped.v1a017xii-d1-3
+misconceptions:
+- id: confuzie-alternative
+  description: Elevul atribuie unei alternative educaționale trăsături care nu îi aparțin sau propune idei care nu țin de organizarea activității.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce caracterizează alternativa Montessori?
+  options:
+  - id: a
+    text: Doar lecții frontale, ținute numai de profesor
+    feedback: Montessori pune accent pe activitatea individuală.
+    misconception: confuzie-alternative
+  - id: b
+    text: Evaluare doar prin teste scrise, la fiecare lecție
+    feedback: Nu este specifică alternativei.
+    misconception: confuzie-alternative
+  - id: c
+    text: Mediu pregătit și materiale cu care copilul lucrează singur
+  answer:
+    correct:
+    - c
+  on_correct: Mediul pregătit și materialele sunt specifice Montessori.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Potrivește alternativa educațională cu o trăsătură.
+  left:
+  - id: l1
+    text: Montessori
+  - id: l2
+    text: Waldorf
+  - id: l3
+    text: Step by Step
+  right:
+  - id: r1
+    text: materiale didactice proiectate pentru lucru individual
+  - id: r2
+    text: accent pe ritm, joc liber și activități artistice
+  - id: r3
+    text: centre de activitate și parteneriat cu familia
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: 'Alternativele diferă ca accent, nu ca scop: dezvoltarea copilului.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  prompt: '**Alternativele educaționale** (Montessori, Waldorf, Step by Step) propun moduri diferite de organizare a mediului și a activității. Un educator le poate compara critic și poate prelua idei utile în clasa obișnuită.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Ce ai putea prelua dintr-o alternativă educațională într-o grădiniță tradițională?
+  options:
+  - id: a
+    text: Taxele de școlarizare ale unei școli private
+    feedback: Taxele nu sunt o idee didactică și nu țin de organizarea activității.
+    misconception: confuzie-alternative
+  - id: b
+    text: Centre de activitate organizate în sala de grupă
+  - id: c
+    text: Eliminarea oricărei reguli din grupă
+    feedback: Nu este o practică validă.
+    misconception: confuzie-alternative
+  answer:
+    correct:
+    - b
+  on_correct: Poți adapta idei utile, nu copia mecanic.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.2.1

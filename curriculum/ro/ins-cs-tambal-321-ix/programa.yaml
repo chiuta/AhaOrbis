@@ -1,0 +1,272 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-tambal-321-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Țambal (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Țambal (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 321 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 321
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 321) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), as in the source; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give 3 h Instrument principal and 2 h Instrument secundar (classes IX–XII; annex introduction). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operează cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorifică potențialul creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Descifrează la prima vedere o partitură muzicală
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea elementelor de limbaj din textul muzical, corelate cu tehnica instrumentală corespunzătoare.
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Corelarea execuției tehnice cu indicațiile din partitură.
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Identifică elemente artistice, prin diverse procedee de atac și frazare
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Își formează capacitatea interpretativă muzicală coerentă în diferite stiluri și perioade muzicale.
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Învață să își gestioneze emoțiile scenice prin pregătire mentală și emoțională.
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - 'tehnici de emisie sonoră - intonația funcțională: game, intervale și cromatizare'
+  - ritm, metru, tempo
+  - exerciții în atac și de relaxare pentru tremolo
+  - antrenarea loviturilor duble, triple etc.
+  - exerciții de însușire a formulelor de acompaniament
+  - studierea gamelor cu toate semnele de alterație în terțe în diferite formule metro-ritmice (pe două sunete și în desfășurare)
+  - însușirea gamelor frînte (terțe, cvarte, cvinte, sexte)
+  - arpegiile lor (simplu și frînt)
+  - gama cromatică în terțe și frîntă (terțe mari și mici)
+  - gama micșorată în terțe și frînt
+  - septacordurile de sensibilă (dvii)
+  - septacordurile de dominantă (simplu și frînt)
+- id: D2
+  area: Arte
+  title: Elemente de notație și cultură muzicală
+  items:
+  - 'elemente de structură a melodiei: motiv, fraza, temă, perioadă, secțiune'
+  - 'forme muzicale: lied, sonata, tema cu variațiuni, rondo, menuet, etc'
+  - 'tehnici de emisie: vibrato, non-vibrato, nuanțe'
+  - tehnici de articulație:articulație simplă, dublă, triplă, staccato, legato, etc
+  - 'elemente de dinamică muzicală: p, mf, f, cresc. decresc. etc'
+- id: D3
+  area: Arte
+  title: Aspecte interpretative
+  items:
+  - elemente stilistice specifice folclorului românesc, trill, legato, ornamente, apogiaturi, mordente, grupete, glissando, etc
+  - 'genuri muzicale reprezentative zonelor etnofolclorice: doină, horă lentă, horă mișcată, sârbă, brâu, brează, învârtită, de doi, jiană hațegană, geampara, corăghească, rustem, etc'
+  - 'modurile populare utilizate în repertoriul folcloric: ionic, doric, frigic, lidic, mixolidic, locric, eolic.'
+  - 'elemente ritmice reprezentative: metru, formule ritmice, accente'
+concepte:
+- id: ins.tambal-321-ix-d1-1
+  domain: D1
+  title: 'tehnici de emisie sonoră - intonația funcțională: game, intervale și cromatizare'
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.3
+  covers:
+  - D1.1
+- id: ins.tambal-321-ix-d1-2
+  domain: D1
+  title: ritm, metru, tempo
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.tambal-321-ix-d1-1
+- id: ins.tambal-321-ix-d1-3
+  domain: D1
+  title: exerciții în atac și de relaxare pentru tremolo
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.tambal-321-ix-d1-2
+- id: ins.tambal-321-ix-d1-4
+  domain: D1
+  title: antrenarea loviturilor duble, triple etc.
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.tambal-321-ix-d1-3
+- id: ins.tambal-321-ix-d1-5
+  domain: D1
+  title: exerciții de însușire a formulelor de acompaniament
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - ins.tambal-321-ix-d1-4
+- id: ins.tambal-321-ix-d1-6
+  domain: D1
+  title: studierea gamelor cu toate semnele de alterație în terțe în diferite formule metro-ritmice (pe două sunete și în desfășurare)
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D1.6
+  prerequisites:
+  - ins.tambal-321-ix-d1-5
+- id: ins.tambal-321-ix-d1-7
+  domain: D1
+  title: însușirea gamelor frînte (terțe, cvarte, cvinte, sexte)
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - ins.tambal-321-ix-d1-6
+- id: ins.tambal-321-ix-d1-8
+  domain: D1
+  title: arpegiile lor (simplu și frînt)
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - ins.tambal-321-ix-d1-7
+- id: ins.tambal-321-ix-d1-9
+  domain: D1
+  title: gama cromatică în terțe și frîntă (terțe mari și mici)
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - ins.tambal-321-ix-d1-8
+- id: ins.tambal-321-ix-d1-10
+  domain: D1
+  title: gama micșorată în terțe și frînt
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - ins.tambal-321-ix-d1-9
+- id: ins.tambal-321-ix-d1-11
+  domain: D1
+  title: septacordurile de sensibilă (dvii)
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.11
+  prerequisites:
+  - ins.tambal-321-ix-d1-10
+- id: ins.tambal-321-ix-d1-12
+  domain: D1
+  title: septacordurile de dominantă (simplu și frînt)
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.12
+  prerequisites:
+  - ins.tambal-321-ix-d1-11
+- id: ins.tambal-321-ix-d2-1
+  domain: D2
+  title: 'elemente de structură a melodiei: motiv, fraza, temă, perioadă, secțiune'
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.2
+  covers:
+  - D2.1
+- id: ins.tambal-321-ix-d2-2
+  domain: D2
+  title: 'forme muzicale: lied, sonata, tema cu variațiuni, rondo, menuet, etc'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.tambal-321-ix-d2-1
+- id: ins.tambal-321-ix-d2-3
+  domain: D2
+  title: 'tehnici de emisie: vibrato, non-vibrato, nuanțe'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.tambal-321-ix-d2-2
+- id: ins.tambal-321-ix-d2-4
+  domain: D2
+  title: tehnici de articulație:articulație simplă, dublă, triplă, staccato, legato, etc
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.4
+  prerequisites:
+  - ins.tambal-321-ix-d2-3
+- id: ins.tambal-321-ix-d2-5
+  domain: D2
+  title: 'elemente de dinamică muzicală: p, mf, f, cresc. decresc. etc'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.5
+  prerequisites:
+  - ins.tambal-321-ix-d2-4
+- id: ins.tambal-321-ix-d3-1
+  domain: D3
+  title: elemente stilistice specifice folclorului românesc, trill, legato, ornamente, apogiaturi, mordente, grupete, glissando, etc
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D3.1
+- id: ins.tambal-321-ix-d3-2
+  domain: D3
+  title: 'genuri muzicale reprezentative zonelor etnofolclorice: doină, horă lentă, horă mișcată, sârbă, brâu, brează, învârtită, de doi, jiană hațegană, geampara, corăghească, rustem, etc'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.tambal-321-ix-d3-1
+- id: ins.tambal-321-ix-d3-3
+  domain: D3
+  title: 'modurile populare utilizate în repertoriul folcloric: ionic, doric, frigic, lidic, mixolidic, locric, eolic.'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.tambal-321-ix-d3-2
+- id: ins.tambal-321-ix-d3-4
+  domain: D3
+  title: 'elemente ritmice reprezentative: metru, formule ritmice, accente'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.tambal-321-ix-d3-3

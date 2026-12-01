@@ -1,0 +1,121 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-bio-gimnaziu-viii
+grade: VIII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-bio-viii-cromozomi-gameti-001
+title: Cromozomi, gameți și fecundație
+concepts:
+- bio.viii-d1-2
+- bio.viii-d1-3
+misconceptions:
+- id: cromozomi-gamet
+  description: Elevul crede că gameții au același număr de cromozomi ca celulele somatice.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - VIII.CS.1.2
+  difficulty: 1
+  prompt: Ordonează de la cel mai mic la cel mai mare.
+  items:
+  - id: e1
+    text: Gena (segment de ADN)
+  - id: e2
+    text: Cromozomul
+  - id: e3
+    text: Nucleul celulei
+  - id: e4
+    text: Celula
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Genele sunt porțiuni de ADN din cromozomi; cromozomii se află în nucleu, iar nucleul în celulă.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.3.1
+  difficulty: 2
+  prompt: Câți cromozomi are o celulă somatică umană?
+  options:
+  - id: a
+    text: 46 (23 de perechi)
+  - id: b
+    text: '23'
+    feedback: 23 este numărul de cromozomi dintr-un gamet, nu dintr-o celulă somatică.
+    misconception: cromozomi-gamet
+  - id: c
+    text: '92'
+    feedback: 92 ar fi dublul numărului real; celula somatică umană are 46 de cromozomi.
+  answer:
+    correct:
+    - a
+  on_correct: Celulele somatice umane au 46 de cromozomi, în 23 de perechi.
+- id: s3
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.3.1
+  difficulty: 2
+  prompt: Câți cromozomi are un gamet uman (ovul sau spermatozoid)?
+  options:
+  - id: a
+    text: '46'
+    feedback: Gameții au jumătate din numărul de cromozomi al celulelor somatice.
+    misconception: cromozomi-gamet
+  - id: b
+    text: '23'
+  - id: c
+    text: '2'
+    feedback: Doi este numărul de gameți care participă la fecundație, nu numărul de cromozomi dintr-un gamet.
+  answer:
+    correct:
+    - b
+  on_correct: Gameții au 23 de cromozomi, adică jumătate dintre cei ai unei celule somatice.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.2.1
+  prompt: Prin **fecundație**, un ovul (23 de cromozomi) se unește cu un spermatozoid (23 de cromozomi) și formează **zigotul**, cu 46 de cromozomi. Astfel, jumătate dintre cromozomi vin de la fiecare părinte.
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.3.2
+  difficulty: 2
+  prompt: Ce se formează prin unirea unui ovul cu un spermatozoid?
+  options:
+  - id: a
+    text: Zigotul, cu 46 de cromozomi
+  - id: b
+    text: Un gamet, cu 23 de cromozomi
+    feedback: Gameții sunt celulele sexuale care se unesc; rezultatul unirii este zigotul.
+  - id: c
+    text: O celulă cu 69 de cromozomi
+    feedback: 'Numărul de cromozomi se păstrează la 46: 23 de la mamă și 23 de la tată.'
+  answer:
+    correct:
+    - a
+  on_correct: Zigotul este prima celulă a noului organism și are 46 de cromozomi.
+  review_card: true
+serves:
+- VIII.CS.1.2
+- VIII.CS.2.1
+- VIII.CS.3.1
+- VIII.CS.3.2

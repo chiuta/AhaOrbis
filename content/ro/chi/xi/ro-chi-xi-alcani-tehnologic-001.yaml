@@ -1,0 +1,80 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-tehnologic-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-xi-alcani-tehnologic-001
+title: 'Alcani: formula generală $\mathrm{C_nH_{2n+2}}$'
+concepts:
+- chi.xi-d1-1
+misconceptions:
+- id: alcan-2n
+  description: Elevul folosește formula $\mathrm{C_nH_{2n}}$ (alchene, cicloalcani) pentru alcani.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Butelia de aragaz conține, printre altele, butan, un alcan aciclic cu $4$ atomi de carbon. Care este formula lui?
+  options:
+  - id: a
+    text: $\mathrm{C_4H_8}$
+    feedback: Aceasta este formula $\mathrm{C_nH_{2n}}$ a butenelor sau a ciclobutanului, nu a unui alcan.
+    misconception: alcan-2n
+  - id: b
+    text: $\mathrm{C_4H_{12}}$
+    feedback: Patru atomi de carbon nu pot lega $12$ atomi de hidrogen în compuși saturați aciclici.
+  - id: c
+    text: $\mathrm{C_4H_{10}}$
+  answer:
+    correct:
+    - c
+  on_correct: 'Pentru $n=4$: $2n+2=10$, deci $\mathrm{C_4H_{10}}$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Hexadecanul, component al motorinei, este un alcan cu $16$ atomi de carbon. Câți atomi de hidrogen are?
+  answer:
+    value: 34
+  verify:
+    sympy: 2*16+2
+  hints:
+  - Aplică $2n+2$ cu $n=16$.
+  on_correct: $2\cdot16+2=34$, deci $\mathrm{C_{16}H_{34}}$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: Hidrocarburile saturate aciclice au formula $\mathrm{C_nH_{2n+2}}$. Termenii mici (metan, etan, propan, butan) sunt gaze, iar cei cu lanț lung (de exemplu din motorină) sunt lichizi sau solizi. Combustibilii fosili conțin amestecuri de alcani, de aceea compoziția se descrie prin $n$.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Un alcan folosit drept combustibil are masa molară $114\ \text{g/mol}$ ($\mathrm{C}=12$, $\mathrm{H}=1$). Câți atomi de carbon are?
+  answer:
+    value: 8
+  verify:
+    sympy: (114-2)/14
+  hints:
+  - Masa molară a alcanului este $14n+2$.
+  on_correct: $14n+2=114$, deci $n=8$ (octan, $\mathrm{C_8H_{18}}$).
+serves:
+- XI.CS.1.1

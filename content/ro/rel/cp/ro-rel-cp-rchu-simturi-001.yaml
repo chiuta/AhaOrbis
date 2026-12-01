@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-hu-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z6rchucp-d2-1
+id: ro-rel-cp-rchu-simturi-001
+title: Cele cinci simțuri
+misconceptions:
+- id: simturi-lipsa
+  description: Elevul nu știe câte simțuri enumeră programa.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Tema „Cele cinci simțuri” apare în domeniul...
+  options:
+  - id: a
+    text: Sărbătoare în familia lui Dumnezeu
+    feedback: Acolo apar temele despre viața nouă și Paști, nu cele despre simțuri.
+  - id: b
+    text: Suntem fii ai lui Dumnezeu
+  - id: c
+    text: Providența lui Dumnezeu
+    feedback: Acesta este alt domeniu al programei, nu cel în care apar simțurile.
+    misconception: simturi-lipsa
+  answer:
+    correct:
+    - b
+  on_correct: Simțurile sunt în domeniul „Suntem fii ai lui Dumnezeu”.
+  serves:
+  - CS.1.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Care sunt teme despre simțuri și care nu?
+  items:
+  - id: i1
+    text: Vederea
+  - id: i2
+    text: Pipăitul
+  - id: i3
+    text: Facerea – darul lui Dumnezeu
+  - id: i4
+    text: Auzul
+  categories:
+  - id: c1
+    text: tema simțurilor
+  - id: c2
+    text: altă temă
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c1
+  on_correct: Vederea, pipăitul și auzul sunt teme despre simțuri; Facerea este o temă din alt domeniu.
+  serves:
+  - CS.1.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'La clasa pregătitoare, domeniul **Suntem fii ai lui Dumnezeu** parcurge cele cinci simțuri: vederea, pipăitul, mirosul, auzul și gustul, apoi tema Isus și oamenii și o recapitulare a simțurilor.'
+  serves:
+  - CS.1.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Câte simțuri enumeră programa clasei pregătitoare?
+  options:
+  - id: a
+    text: Trei
+    feedback: Programa enumeră cinci.
+    misconception: simturi-lipsa
+  - id: b
+    text: Cinci
+  - id: c
+    text: Șapte
+    feedback: 'Programa enumeră cinci simțuri: vederea, pipăitul, mirosul, auzul și gustul.'
+    misconception: simturi-lipsa
+  answer:
+    correct:
+    - b
+  on_correct: 'Programa enumeră cinci simțuri: vederea, pipăitul, mirosul, auzul, gustul.'
+  serves:
+  - CS.1.1
+serves:
+- CS.1.1

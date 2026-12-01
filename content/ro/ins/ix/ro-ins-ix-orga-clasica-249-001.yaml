@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-orga-clasica-249-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-orga-clasica-249-001
+title: 'Orga: construcția, registrele și interdependența mâinilor'
+concepts:
+- ins.orga-clasica-249-ix-d1-1
+- ins.orga-clasica-249-ix-d1-2
+- ins.orga-clasica-249-ix-d1-3
+misconceptions:
+- id: registru-octava
+  description: Elevul crede că registrul de 4' sună mai jos sau la fel ca cel de 8', nu o octavă mai sus.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Organistul apasă clapa Do central și scoate registrul de 4'. Cum sună sunetul față de înălțimea notată?
+  options:
+  - id: a
+    text: cu o octavă mai sus
+  - id: b
+    text: cu o octavă mai jos
+    feedback: Octava mai jos este realizată de registrele de 16'.
+    misconception: registru-octava
+  - id: c
+    text: exact la fel
+    feedback: Înălțimea normală corespunde registrului de 8'.
+    misconception: registru-octava
+  answer:
+    correct:
+    - a
+  on_correct: Registrul de 4' sună cu o octavă mai sus decât cel de 8'.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Sortează părțile orgii după modul în care se cântă sau se controlează.
+  items:
+  - id: i1
+    text: manualul I
+  - id: i2
+    text: pedalierul
+  - id: i3
+    text: butonul unui registru
+  - id: i4
+    text: manualul II
+  categories:
+  - id: c1
+    text: se cântă cu mâinile
+  - id: c2
+    text: se cântă cu picioarele
+  - id: c3
+    text: alege timbrul
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c1
+  on_correct: Manualele sunt claviaturi pentru mâini, pedalierul este claviatura pentru picioare, iar registrele aleg timbrul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  - IX.CS.1.3
+  prompt: La orgă, **registrul de 8'** dă înălțimea normală, cel de **4'** sună cu o octavă mai sus, iar cel de **16'** cu o octavă mai jos. Orga are mai multe claviaturi (**manuale**) pentru mâini și **pedalier** pentru picioare. De aceea trei voci pot fi distribuite pe trei claviaturi diferite, iar mâinile trebuie să rămână independente.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: La un trio pentru orgă (două voci melodice și un bas), cum se repartizează de obicei vocile?
+  options:
+  - id: a
+    text: câte un manual pentru fiecare mână și basul la pedalier
+  - id: b
+    text: toate trei voci la un singur manual, cu mâna dreaptă
+    feedback: Trei voci independente nu pot fi cântate de o singură mână.
+    misconception: registru-octava
+  - id: c
+    text: basul la mâna stângă, iar pedalierul rămâne nefolosit
+    feedback: În trio-ul pentru orgă, basul se încredințează de obicei pedalierului.
+    misconception: registru-octava
+  answer:
+    correct:
+    - a
+  on_correct: Interdependența mâinilor și a picioarelor permite ca fiecare voce să aibă claviatura ei.
+  review_card: true
+serves:
+- IX.CS.1.2
+- IX.CS.1.1
+- IX.CS.1.3

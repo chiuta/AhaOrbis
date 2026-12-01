@@ -1,0 +1,386 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-psihologia-dezvoltarii-029-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Psihologie – Psihologia dezvoltării (pedagogie generală, mediere, educație nonformală), clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 2
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 029: Programa școlară pentru disciplina Psihologie - Psihologia dezvoltării, clasa a XI-a (CS, filiera vocațională, profilul pedagogic, mediere școlară, pedagogie generală și pedagogia educației nonformale) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_029_Psihologia_dezvolt%C4%83rii_XI_CS_Pedagogie_general%C4%83_Mediere_%C8%99colar%C4%83_Pedagogia_educa%C8%9Biei_nonformale.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 029 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu (profil pedagogic, mediere școlară, pedagogie generală și pedagogia educației nonformale); it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos left as in the annex; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (sub-points are folded into the item, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). 'x.CS.n.m' codes, the domain-to-competence links and the concept-to-CS links are the project's own layer. The lesson is AI-drafted and unreviewed; a teacher-training practitioner must review it. On 2026-11-30 the text of some CS that had absorbed the learning-activity examples (bulleted lines) and the start of the next CS during extraction was cut back to the competence sentence itself.
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice psihologiei dezvoltării pentru explicarea și interpretarea unor fapte, evenimente și procese în relația dintre școală, familie și comunitate
+- id: CG.2
+  text: Analizarea critică și constructivă a teoriilor dezvoltării umane în vederea explicării comportamentelor și fenomenelor educaționale
+- id: CG.3
+  text: Aplicarea cunoștințelor despre dezvoltarea umană prin metode, tehnici și instrumente în diverse contexte educaționale
+- id: CG.4
+  text: Autoreglarea comportamentului în contexte educaționale în raport cu particularitățile de dezvoltare ale copiilor și adolescenților și cu principiile etice ale activității educaționale
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Utilizarea conceptelor fundamentale ale psihologiei dezvoltării (dezvoltare cognitivă, emoțională, socială, motrică și a limbajului) în facilitarea comunicării și colaborării dintre școală, familie și comunitate.
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Aplicarea integrativă a teoriilor dezvoltării și ale atașamentului în analiza situațiilor educaționale și în formularea unor răspunsuri pedagogice adecvate
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Proiectarea unor răspunsuri educaționale prin scenarii integrate, utilizând repere observabile pentru sprijinirea adaptării elevului în contexte reale sau simulate
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Compararea teoriilor dezvoltării copilului prin analiza situațiilor concrete/reale și aplicarea în contexte educaționale
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Formularea de concluzii reflexive și constructive, care integrează concepte din diverse teorii pentru explicarea comportamentelor și adaptării copiilor
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Evaluarea critică a limitelor și riscurilor aplicării teoriilor dezvoltării în practică, cu exemplificarea implicațiilor pentru activitățile educaționale
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Corelarea teoriilor dezvoltării umane cu practica educațională, prin identificarea aplicațiilor pedagogice concrete ale fiecărui model.
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Utilizarea unor instrumente precum grile de observație, liste de verificare, scale descriptive pentru descrierea și sprijinirea dezvoltării copiilor și adolescenților în activități educaționale
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Adaptarea strategiilor pedagogice în activitățile educaționale și de mediere conform nivelului de dezvoltare psihică și particularităților copiilor și adolescenților
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Adaptarea comportamentului și intervențiilor educaționale la vârsta și nivelul de dezvoltare a copiilor și adolescenților
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Susținerea dezvoltării autonomiei și responsabilității copiilor și adolescenților prin autoreglarea comportamentului propriu și strategii educative adecvate nivelului lor de dezvoltare
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Respectarea principiilor etice și deontologice în interacțiunea cu copiii și familiile lor, în activități educative și de evaluare
+domenii:
+- id: D1
+  area: om-societate
+  title: Fundamentele psihologiei dezvoltării
+  items:
+  - Obiectul și rolul psihologiei dezvoltării
+  - Relația dintre ereditate, mediu și educație în dezvoltarea psihică
+  - 'Factori ai dezvoltării: biologici, psihologici, sociali, culturali'
+  - Principii ale dezvoltării (continuitate, stadialitate, individualitate)
+- id: D2
+  area: om-societate
+  title: Teorii și modele explicative ale dezvoltării umane
+  items:
+  - Facilitarea învățării și adaptării (Vygotsky & Piaget)
+  - Managementul emoțiilor și securizarea relației (Bowlby & Ainsworth)
+  - Dezvoltarea morală, rezolvarea conflictelor și etica activității educaționale (Kohlberg & Gilligan)
+  - Crize și sarcini ale dezvoltării (Erikson & Havighurst)
+  - Aplicații practice și analiză critică a modelelor dezvoltării
+  - Strategii educaționale și de sprijin specifice etapelor de dezvoltare
+- id: D3
+  area: om-societate
+  title: Etape de vârstă - repere pentru intervenție și facilitare a adaptării educaționale
+  items:
+  - Condiționări timpurii și prevenția riscurilor (perioada prenatală și perinatală)
+  - Sprijinirea accesului și adaptării în educația timpurie (0-6 ani)
+  - Integrarea și succesul școlar în învățământul primar (6-11 ani)
+  - Gestiunea crizelor de identitate și a riscurilor în preadolescență și adolescență (11-14 ani; 14-18 ani)
+  - Contextul familial și relațiile intergeneraționale în dezvoltarea umană
+- id: D4
+  area: om-societate
+  title: Strategii de intervenție și proiectare
+  items:
+  - Proiectarea învățării centrată pe stadiile de dezvoltare
+  - Metode de stimulare și suport în dezvoltarea holistică
+  - Monitorizarea progresului și intervenția timpurie
+  - Autonomie și rezolvarea conflictelor specifice vârstei
+  - Proiectarea și managementul spațiului educațional incluziv
+- id: D5
+  area: om-societate
+  title: Adaptarea pedagogică la diversitatea profilurilor de dezvoltare.
+  items:
+  - Diferențe individuale, cerințe educaționale speciale, ritmuri și particularități diferite de dezvoltare
+  - Strategii de sprijinire a accesului la educație
+  - Tehnici pedagogice de evaluare, feedback și reflecție
+  - Diferențierea și individualizarea intervenției educaționale
+- id: D6
+  area: om-societate
+  title: Identitate profesională, etică și colaborare în activitatea educativă
+  items:
+  - Autocunoaștere și reziliență în contexte educaționale
+  - 'Deontologia profesională: confidențialitate, echitate și responsabilitate'
+  - Conduita în situații dificile de comunicare și relaționare
+  - Riscuri etice în adaptarea intervenției educaționale
+  - Parteneriatul școală-familie-comunitate
+  - Comportamentul prosocial în activitatea educativă
+concepte:
+- id: ped.v2a029xi-d1-1
+  domain: D1
+  title: Obiectul și rolul psihologiei dezvoltării
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: ped.v2a029xi-d1-2
+  domain: D1
+  title: Relația dintre ereditate, mediu și educație în dezvoltarea psihică
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v2a029xi-d1-1
+- id: ped.v2a029xi-d1-3
+  domain: D1
+  title: 'Factori ai dezvoltării: biologici, psihologici, sociali, culturali'
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v2a029xi-d1-2
+- id: ped.v2a029xi-d1-4
+  domain: D1
+  title: Principii ale dezvoltării (continuitate, stadialitate, individualitate)
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v2a029xi-d1-3
+- id: ped.v2a029xi-d2-1
+  domain: D2
+  title: Facilitarea învățării și adaptării (Vygotsky & Piaget)
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.1
+- id: ped.v2a029xi-d2-2
+  domain: D2
+  title: Managementul emoțiilor și securizarea relației (Bowlby & Ainsworth)
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v2a029xi-d2-1
+- id: ped.v2a029xi-d2-3
+  domain: D2
+  title: Dezvoltarea morală, rezolvarea conflictelor și etica activității educaționale (Kohlberg & Gilligan)
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v2a029xi-d2-2
+- id: ped.v2a029xi-d2-4
+  domain: D2
+  title: Crize și sarcini ale dezvoltării (Erikson & Havighurst)
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v2a029xi-d2-3
+- id: ped.v2a029xi-d2-5
+  domain: D2
+  title: Aplicații practice și analiză critică a modelelor dezvoltării
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - ped.v2a029xi-d2-4
+- id: ped.v2a029xi-d2-6
+  domain: D2
+  title: Strategii educaționale și de sprijin specifice etapelor de dezvoltare
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D2.6
+  prerequisites:
+  - ped.v2a029xi-d2-5
+- id: ped.v2a029xi-d3-1
+  domain: D3
+  title: Condiționări timpurii și prevenția riscurilor (perioada prenatală și perinatală)
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.1
+- id: ped.v2a029xi-d3-2
+  domain: D3
+  title: Sprijinirea accesului și adaptării în educația timpurie (0-6 ani)
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v2a029xi-d3-1
+- id: ped.v2a029xi-d3-3
+  domain: D3
+  title: Integrarea și succesul școlar în învățământul primar (6-11 ani)
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v2a029xi-d3-2
+- id: ped.v2a029xi-d3-4
+  domain: D3
+  title: Gestiunea crizelor de identitate și a riscurilor în preadolescență și adolescență (11-14 ani; 14-18 ani)
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v2a029xi-d3-3
+- id: ped.v2a029xi-d3-5
+  domain: D3
+  title: Contextul familial și relațiile intergeneraționale în dezvoltarea umană
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ped.v2a029xi-d3-4
+- id: ped.v2a029xi-d4-1
+  domain: D4
+  title: Proiectarea învățării centrată pe stadiile de dezvoltare
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D4.1
+- id: ped.v2a029xi-d4-2
+  domain: D4
+  title: Metode de stimulare și suport în dezvoltarea holistică
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v2a029xi-d4-1
+- id: ped.v2a029xi-d4-3
+  domain: D4
+  title: Monitorizarea progresului și intervenția timpurie
+  serves:
+  - XI.CS.4.3
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v2a029xi-d4-2
+- id: ped.v2a029xi-d4-4
+  domain: D4
+  title: Autonomie și rezolvarea conflictelor specifice vârstei
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v2a029xi-d4-3
+- id: ped.v2a029xi-d4-5
+  domain: D4
+  title: Proiectarea și managementul spațiului educațional incluziv
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D4.5
+  prerequisites:
+  - ped.v2a029xi-d4-4
+- id: ped.v2a029xi-d5-1
+  domain: D5
+  title: Diferențe individuale, cerințe educaționale speciale, ritmuri și particularități diferite de dezvoltare
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D5.1
+- id: ped.v2a029xi-d5-2
+  domain: D5
+  title: Strategii de sprijinire a accesului la educație
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v2a029xi-d5-1
+- id: ped.v2a029xi-d5-3
+  domain: D5
+  title: Tehnici pedagogice de evaluare, feedback și reflecție
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D5.3
+  prerequisites:
+  - ped.v2a029xi-d5-2
+- id: ped.v2a029xi-d5-4
+  domain: D5
+  title: Diferențierea și individualizarea intervenției educaționale
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D5.4
+  prerequisites:
+  - ped.v2a029xi-d5-3
+- id: ped.v2a029xi-d6-1
+  domain: D6
+  title: Autocunoaștere și reziliență în contexte educaționale
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D6.1
+- id: ped.v2a029xi-d6-2
+  domain: D6
+  title: 'Deontologia profesională: confidențialitate, echitate și responsabilitate'
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ped.v2a029xi-d6-1
+- id: ped.v2a029xi-d6-3
+  domain: D6
+  title: Conduita în situații dificile de comunicare și relaționare
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D6.3
+  prerequisites:
+  - ped.v2a029xi-d6-2
+- id: ped.v2a029xi-d6-4
+  domain: D6
+  title: Riscuri etice în adaptarea intervenției educaționale
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D6.4
+  prerequisites:
+  - ped.v2a029xi-d6-3
+- id: ped.v2a029xi-d6-5
+  domain: D6
+  title: Parteneriatul școală-familie-comunitate
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D6.5
+  prerequisites:
+  - ped.v2a029xi-d6-4
+- id: ped.v2a029xi-d6-6
+  domain: D6
+  title: Comportamentul prosocial în activitatea educativă
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D6.6
+  prerequisites:
+  - ped.v2a029xi-d6-5

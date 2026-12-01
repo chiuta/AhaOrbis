@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-sn-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-ix-hooke-sn-001
+title: Legea lui Hooke și forța elastică
+concepts:
+- fiz.forta-elastica
+misconceptions:
+- id: hooke-invers
+  description: Elevul crede că forța elastică scade când alungirea crește.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: La un experiment de laborator se atârnă pe rând corpuri tot mai grele de un resort și se măsoară alungirea $\Delta\ell$. Cum arată graficul forței elastice $F$ în funcție de $\Delta\ell$, în domeniul elastic?
+  options:
+  - id: a
+    text: 'O hiperbolă: forța scade pe măsură ce alungirea crește'
+    feedback: Forța elastică crește odată cu alungirea; raportul $F/\Delta\ell=k$ este constant.
+    misconception: hooke-invers
+  - id: b
+    text: O parabolă cu vârful în origine
+    feedback: Legea lui Hooke este liniară, $F=k\,\Delta\ell$, nu pătratică.
+  - id: c
+    text: O dreaptă care trece prin origine
+  answer:
+    correct:
+    - c
+  on_correct: $F=k\,\Delta\ell$ are ca grafic o dreaptă prin origine, cu panta $k$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Un resort se alungește cu $4\ \text{cm}$ când i se atârnă un corp cu masa de $0{,}2\ \text{kg}$. Cât este constanta elastică $k$, în $\text{N/m}$? (Se ia $g=10\ \text{N/kg}$.)
+  answer:
+    value: 50
+  verify:
+    sympy: 0.2*10/0.04
+  hints:
+  - Forța elastică echilibrează greutatea corpului, $F=mg$; transformă alungirea în metri.
+  on_correct: $F=mg=0{,}2\cdot10=2\ \text{N}$, iar $k=F/\Delta\ell=2/0{,}04=50\ \text{N/m}$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: '**Legea lui Hooke**: pentru deformări elastice mici, $F=k\,\Delta\ell$. În echilibru, corpul atârnat de resort are greutatea egală cu forța elastică, deci $k=mg/\Delta\ell$ (determinare experimentală a lui $k$). Peste **limita de elasticitate** resortul rămâne deformat și legea nu se mai aplică. $\Delta\ell$ este variația lungimii, nu lungimea totală.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Același resort ($k=50\ \text{N/m}$) susține un corp de $0{,}3\ \text{kg}$ ($g=10\ \text{N/kg}$). Cu câți metri se alungește?
+  answer:
+    value: 0.06
+  verify:
+    sympy: 0.3*10/50
+  hints:
+  - Calculează greutatea corpului, apoi împarte la $k$.
+  on_correct: $F=0{,}3\cdot10=3\ \text{N}$, deci $\Delta\ell=3/50=0{,}06\ \text{m}$.
+serves:
+- IX.CS.2.2
+- IX.CS.3.3

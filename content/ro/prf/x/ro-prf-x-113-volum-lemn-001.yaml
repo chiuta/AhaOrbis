@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-silvicultura-113-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-113-volum-lemn-001
+title: Volumul lemnului și unitățile de măsură
+concepts:
+- prf.113x-d2-1
+misconceptions:
+- id: m3-dm3
+  description: Elevul confundă unitățile de volum cu cele de arie sau lungime, ori greșește factorul de conversie (100 în loc de 1000 între m³ și dm³).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: În ce unitate de măsură se exprimă, de regulă, volumul lemnului exploatat?
+  options:
+  - id: a
+    text: Metrul pătrat (m²)
+    feedback: Metrul pătrat este unitate de arie, nu de volum.
+    misconception: m3-dm3
+  - id: b
+    text: Metrul cub (m³)
+  - id: c
+    text: Kilogramul (kg)
+    feedback: Kilogramul este unitate de masă, nu de volum.
+  answer:
+    correct:
+    - b
+  on_correct: Volumul lemnului se exprimă în metri cubi.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Un volum de lemn este **2,5 m³**. Câți **dm³** reprezintă?
+  answer:
+    value: 2500
+  verify:
+    sympy: Rational(5,2)*1000
+  hints:
+  - $1\ m^3 = 1000\ dm^3$.
+  on_correct: $2{,}5\cdot 1000 = 2500$ dm³.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: '**1 m³ = 1000 dm³**. Volumul lemnului se determină prin **cubare**, pe baza lungimii și a diametrului. Exploatarea lemnului se învață numai sub supraveghere, cu echipament de protecție.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Cum se numește operația de determinare a volumului lemnului?
+  options:
+  - id: a
+    text: Fasonare
+    feedback: Fasonarea este tăierea la dimensiuni.
+  - id: b
+    text: Defrișare
+    feedback: Defrișarea este scoaterea vegetației forestiere.
+  - id: c
+    text: Cubare
+  answer:
+    correct:
+    - c
+  on_correct: Volumul lemnului se determină prin cubare.
+  review_card: true
+serves:
+- X.CS.2.1

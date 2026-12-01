@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Modern-language lesson: needs review by a native speaker or authorised teacher of the language.
+schema: heurion/lesson@0.2
+id: ro-lmo-viii-mesaj-invitatie-001
+title: Mesaj cu invitație (exemple în engleză)
+lang: ro
+programme: ro-lmo-gimnaziu-viii
+grade: VIII
+concepts:
+- lmo.l1-viii-d3-5
+serves:
+- VIII.CS.4.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: formula-invitatie
+  description: Elevul folosește formule incomplete sau incorecte pentru invitație.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.4.1
+  difficulty: 1
+  prompt: Care este o invitație corectă într-un mesaj?
+  options:
+  - id: a
+    text: You come my birthday party Friday evening.
+    feedback: 'Propoziția nu este completă: lipsesc „to” și „on”.'
+    misconception: formula-invitatie
+  - id: b
+    text: Would you like to come to my birthday party on Friday?
+  - id: c
+    text: I am invited you to my birthday party.
+    feedback: „I am invited” înseamnă „sunt invitat”; ca să inviți spui „I would like to invite you”.
+    misconception: formula-invitatie
+  answer:
+    correct:
+    - b
+  on_correct: Formula politicoasă este *Would you like to …?*
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - VIII.CS.4.1
+  difficulty: 2
+  prompt: Pune părțile mesajului în ordine.
+  items:
+  - id: e1
+    text: Dear Anna,
+  - id: e2
+    text: I am writing to invite you to my birthday party.
+  - id: e3
+    text: It is on Friday at 6 p.m.
+  - id: e4
+    text: Please let me know if you can come.
+  - id: e5
+    text: Best wishes, Maria
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Un mesaj are salut, motiv, detalii, cerere de răspuns și încheiere.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.4.1
+  prompt: 'Formule utile: **Dear …** (adresare), **I am writing to …** (motivul), **Would you like to …?** (invitație), **Thank you for …** (mulțumire), **Please let me know …** (cerere), **Best wishes** (încheiere).'
+- id: s4
+  type: categorize
+  phase: transfer
+  serves:
+  - VIII.CS.4.1
+  difficulty: 2
+  prompt: Sortează răspunsurile la o invitație.
+  items:
+  - id: i1
+    text: Thank you, I would love to come!
+  - id: i2
+    text: I am sorry, I can't come.
+  - id: i3
+    text: Yes, see you there!
+  - id: i4
+    text: Thank you, but I am busy on Friday.
+  categories:
+  - id: c1
+    text: Acceptă
+  - id: c2
+    text: Refuză
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Răspunsul acceptă sau refuză politicos.
+  review_card: true

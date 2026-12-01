@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-canto-popular-272-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-canto-popular-272-001
+title: 'Respirația, aparatul fonator și ritmul giusto-silabic în cântul popular'
+concepts:
+- ins.canto-popular-272-ix-d1-1
+- ins.canto-popular-272-ix-d2-1
+- ins.canto-popular-272-ix-d2-2
+misconceptions:
+- id: respiratie-claviculara
+  description: Elevul crede că respirația corectă în cântul popular înseamnă umerii ridicați și pieptul umflat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Pregătești o doină din repertoriul Olteniei. Ce respirație exersezi ca bază?
+  options:
+  - id: a
+    text: costo-diafragmală
+  - id: b
+    text: claviculară
+    feedback: Umerii ridicați încordează gâtul și dau puțin aer.
+    misconception: respiratie-claviculara
+  - id: c
+    text: superficială, doar în vârful plămânilor
+    feedback: Nu susține frazele lungi ale doinei.
+    misconception: respiratie-claviculara
+  answer:
+    correct:
+    - a
+  on_correct: Respirația profesională costo-diafragmală susține fraze lungi.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: Sortează piesele din repertoriu după categoria lor.
+  items:
+  - id: i1
+    text: Sara când răsare luna
+  - id: i2
+    text: Ponoare, Ponoare
+  - id: i3
+    text: Colo sus pe lângă lună
+  - id: i4
+    text: Pământule păcătos
+  categories:
+  - id: c1
+    text: cântec propriu-zis
+  - id: c2
+    text: doină
+  - id: c3
+    text: repertoriu ocazional (colindă)
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c2
+  on_correct: „Sara când răsare luna” este cântec propriu-zis, „Ponoare, Ponoare” și „Pământule păcătos” sunt doine, iar „Colo sus pe lângă lună” este colindă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  - IX.CS.1.3
+  prompt: Aparatul fonator cuprinde plămânii, laringele cu corzile vocale și cavitățile de rezonanță. În cântul popular, textul se sincronizează cu linia melodică, iar **ritmul giusto-silabic** înseamnă că fiecare silabă primește o valoare ritmică proprie, cu **dicție și articulare** clare. Analiza **motivelor** și a **frazelor** ajută la împărțirea melodiei în unități de respirație.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: Versul „Trece mândra pe colnic” se cântă silabic. Câte silabe, deci câte valori ritmice, are?
+  answer:
+    value: 7
+  verify:
+    sympy: '7'
+  hints:
+  - 'Desparte în silabe: Tre-ce măn-dra pe col-nic.'
+  on_correct: 'Tre-ce (2), mân-dra (2), pe (1), col-nic (2): 7 silabe.'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.3
+- IX.CS.1.2

@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-militar-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-militar-001
+title: Derivata și panta tangentei
+concepts:
+- mat.xi-d6-1
+misconceptions:
+- id: derivata-putere
+  description: Elevul derivează $x^n$ ca $x^{n-1}$, uitând factorul $n$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.4.6
+  difficulty: 1
+  prompt: Care este derivata funcției $f(x)=x^3$?
+  options:
+  - id: a
+    text: $x^2$
+    feedback: "Ai uitat factorul 3: $(x^n)'=n\\,x^{n-1}$."
+    misconception: derivata-putere
+  - id: b
+    text: $3x^2$
+  - id: c
+    text: $x^3/3$
+    feedback: "Derivata nu împarte la exponent: exponentul trece ca factor, $(x^n)'=n\\,x^{n-1}$."
+  answer:
+    correct:
+    - b
+  on_correct: $(x^3)'=3x^2$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.4.6
+  difficulty: 2
+  prompt: Poziția unui vehicul de test pe un traseu rectiliniu este $s(t)=t^2+4t$ (metri, $t$ în secunde). Panta tangentei la graficul lui $s$ în $t=1$ este viteza instantanee. Cât este, în m/s?
+  answer:
+    value: 6
+  verify:
+    sympy: 2*1+4
+  hints:
+  - Viteza instantanee este $s'(1)$.
+  - $s'(t)=2t+4$.
+  on_correct: $s'(1)=2+4=6$ m/s.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.4.6
+  prompt: "În limbaj matematic standardizat, $f$ este **derivabilă** în $x_0$ dacă există și este finită limita $f'(x_0)=\\lim_{x\\to x_0}\\frac{f(x)-f(x_0)}{x-x_0}$; această valoare este panta tangentei la grafic în punctul de abscisă $x_0$. Pentru puteri, $(x^n)'=n\\,x^{n-1}$, iar derivata este liniară."
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.4.6
+  difficulty: 3
+  prompt: Înălțimea unui proiectil (în metri) este modelată, în funcție de distanța orizontală $x$ (în metri), de $f(x)=-x^2+12x$. Cât este panta tangentei la grafic în punctul de abscisă $x=2$?
+  answer:
+    value: 8
+  verify:
+    sympy: -2*2+12
+  hints:
+  - $f'(x)=-2x+12$.
+  on_correct: $f'(2)=-4+12=8$.
+  review_card: true
+serves:
+- XI.CS.4.6

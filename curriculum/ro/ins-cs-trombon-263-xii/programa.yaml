@@ -1,0 +1,217 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-trombon-263-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Trombon (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Trombon (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 263 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 263
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 263) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    XII: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Analizarea elementelor de limbaj din textul muzical, corelate cu tehnica instrumentală
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Interpretarea la prima vedere și integrarea elementelor tehnice și stilistice ale partiturii
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Redarea textului muzical corelată cu elemente de tehnică instrumentală, asigurând fluiditatea discursului muzical
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Valorificarea formei și a arhitecturii muzicale în interpretarea expresivă a lucrării
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Aplicarea tehnicii instrumentale avansate în funcție de cerințele stilistice și expresive ale lucrării
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Formarea unei viziuni interpretative personale prin audierea, compararea și argumentarea diferențelor dintre versiuni
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de notație/cultura muzicală
+  items:
+  - aplicarea controlată a rubato-ului și accelerărilor moderate în pasaje cantabile; creșterea ușoară a vitezei în exerciții tehnice
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - aplicarea expresiei în piese de genuri diferite
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - Aspecte culturale muzicale și interdisciplinare
+- id: D4
+  area: Arte
+  title: Studii
+  items:
+  - org Kopprasch – Studii rco Bordogni (Giulio Marco Bordogni) – Studii, vol. 1 useppe Rossari – Studii adislav Blazhevich – Studii lix Vobaron – 40 Studii pentru Trombon
+- id: D5
+  area: Arte
+  title: Concerte
+  items:
+  - Ferdinand David – Concertino în Mi♭ Major
+  - George Frideric Handel – Concertul în la minor
+  - George Frideric Handel – Concertul în fa minor
+  - Ivan Nesterov – Concert
+  - Ernst Reiche – Concert nr. 2
+  - Sergei Alshanski – Concert nr. 1
+- id: D6
+  area: Arte
+  title: Alte lucrări
+  items:
+  - Camille Saint-Saëns – Cavatina
+  - Alfred Bachelet – Solo de concours
+  - Vladislav Blazhevich – Schița nr. 5
+concepte:
+- id: ins.trombon-263-xii-d1-1
+  domain: D1
+  title: cantabile; creșterea ușoară a vitezei în exerciții tehnice. mai variate. dinamica. articulațiilor în contexte variate
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  - XII.CS.1.3
+  covers:
+  - D1.1
+- id: ins.trombon-263-xii-d2-1
+  domain: D2
+  title: aplicarea expresiei în piese de genuri diferite
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D2.1
+- id: ins.trombon-263-xii-d3-1
+  domain: D3
+  title: Aspecte culturale muzicale și interdisciplinare
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D3.1
+- id: ins.trombon-263-xii-d4-1
+  domain: D4
+  title: org Kopprasch – Studii rco Bordogni (Giulio Marco Bordogni) – Studii, vol. 1 useppe Rossari – Studii adislav Blazhevich – Studii lix Vobaron – 40 Studii pentru Trombon
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  - XII.CS.1.3
+  - XII.CS.2.1
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D4.1
+- id: ins.trombon-263-xii-d5-1
+  domain: D5
+  title: Ferdinand David – Concertino în Mi♭ Major
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  covers:
+  - D5.1
+- id: ins.trombon-263-xii-d5-2
+  domain: D5
+  title: George Frideric Handel – Concertul în la minor
+  serves:
+  - XII.CS.1.2
+  - XII.CS.1.3
+  covers:
+  - D5.2
+  prerequisites:
+  - ins.trombon-263-xii-d5-1
+- id: ins.trombon-263-xii-d5-3
+  domain: D5
+  title: George Frideric Handel – Concertul în fa minor
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.1
+  covers:
+  - D5.3
+  prerequisites:
+  - ins.trombon-263-xii-d5-2
+- id: ins.trombon-263-xii-d5-4
+  domain: D5
+  title: Ivan Nesterov – Concert
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ins.trombon-263-xii-d5-3
+- id: ins.trombon-263-xii-d5-5
+  domain: D5
+  title: Ernst Reiche – Concert nr. 2
+  serves:
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D5.5
+  prerequisites:
+  - ins.trombon-263-xii-d5-4
+- id: ins.trombon-263-xii-d5-6
+  domain: D5
+  title: Sergei Alshanski – Concert nr. 1
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.3
+  covers:
+  - D5.6
+  prerequisites:
+  - ins.trombon-263-xii-d5-5
+- id: ins.trombon-263-xii-d6-1
+  domain: D6
+  title: Camille Saint-Saëns – Cavatina
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D6.1
+- id: ins.trombon-263-xii-d6-2
+  domain: D6
+  title: Alfred Bachelet – Solo de concours
+  serves:
+  - XII.CS.1.2
+  - XII.CS.1.3
+  covers:
+  - D6.2
+  prerequisites:
+  - ins.trombon-263-xii-d6-1
+- id: ins.trombon-263-xii-d6-3
+  domain: D6
+  title: Vladislav Blazhevich – Schița nr. 5
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.1
+  covers:
+  - D6.3
+  prerequisites:
+  - ins.trombon-263-xii-d6-2

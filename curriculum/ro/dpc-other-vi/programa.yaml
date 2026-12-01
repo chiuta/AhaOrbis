@@ -1,0 +1,232 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft-consultation programme (optional discipline 'Educație pentru viață: Alege! Acționează! Inspiră!', annex with blank order number, Dec 2025). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dpc-other-vi
+  country: RO
+  lang: ro
+  discipline: dpc
+  variant: other
+  title: 'Educație pentru viață: Alege! Acționează! Inspiră! (opțional), clasa a VI-a'
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (anexă la un ordin cu număr necompletat; copie publicată pe edupedu.ro, decembrie 2025)
+    document: 'Programa școlară pentru disciplina opțională Educație pentru viață: Alege! Acționează! Inspiră!, clasele a V-a – a VII-a (Anexa nr. 1 la ordinul ministrului educației și cercetării nr. ......../......, propusă pentru oferta națională)'
+    url: https://cdn.edupedu.ro/wp-content/uploads/2025/12/Programa_scolara_pentru_disciplina_optionala_Educatie_pentru_viata_Alege_Actioneaza_Inspira.pdf
+    order: ''
+    edition_label: optional-proposal-2025-12
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the copy published on edupedu.ro (December 2025). The title page says 'Anexa nr. 1 la ordinul ministrului educației și cercetării nr. ........./.........' (number blank) and 'propusă pentru oferta națională', hence status draft-consultation: a published proposal, not a confirmed approved text. Class VI only: the four general competences, the eight specific competences of this class (two per general competence; wording as printed, trailing colon removed) and the bulleted content items of the class VI table, assigned to the four domains by the cell layout (the domain labels are vertically centred, so the split follows the printed groups). Content items are cut before parentheses. Subject area: Consiliere și orientare, 1 hour per week (stated). Not extracted: examples of learning activities, methodological suggestions and evaluation modalities. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft. On 2026-12-01 the concept-to-CS links that shared no vocabulary with the competence they pointed to (while another CS of the programme did) were re-pointed to the CS with the highest shared vocabulary; links without lexical evidence were left as they were."
+competente_generale:
+- id: CG.1
+  text: Adoptarea unui set solid de valori personale și de leadership, aplicabile în viața cotidiană
+- id: CG.2
+  text: Formarea capacității de a transforma intențiile în acțiuni prin asumarea responsabilității personale
+- id: CG.3
+  text: Aplicarea abilităților de influență pozitivă și de leadership colaborativ, în contexte școlare și extrașcolare
+- id: CG.4
+  text: Exersarea capacității de a depăși dificultăți, de a lua inițiativă și de a gândi critic în fața provocărilor vieții
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Înțelegerea relațiilor dintre propriile valori, emoții și deciziile personale
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Analizarea modului în care valorile personale influențează relațiile și rezultatele în situații concrete
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Stabilirea unor obiective clare și realizabile, pornind de la intenții personale
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Monitorizarea progresului și ajustarea pașilor de acțiune în funcție de rezultate
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Analizarea modului în care respectul, empatia și responsabilitatea influențează calitatea relațiilor
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Aplicarea strategiilor de comunicare pozitivă și cooperare în sarcini și proiecte comune
+- id: VI.CS.4.1
+  cg: CG.4
+  text: Aplicarea unor modalități creative și flexibile de a depăși obstacolele, ajustând planul în funcție de rezultate
+- id: VI.CS.4.2
+  cg: CG.4
+  text: Aplicarea în diferite contexte a gândirii critice prin evaluarea alternativelor și selectarea soluției potrivite în funcție de valori și context
+domenii:
+- id: D1
+  area: consiliere
+  title: Autocunoaștere și valori personale
+  items:
+  - Conștientizarea propriei identități și a rolului valorilor în luarea deciziilor
+  - Identificarea și evaluarea priorităților personale
+  - Legătura dintre gânduri, emoții și comportamente
+  - Analiza influenței prietenilor, experiențelor și dezvoltării personale asupra acțiunilor
+- id: D2
+  area: consiliere
+  title: Dezvoltare emoțională și socială – de la intenție la acțiune și responsabilitate personală
+  items:
+  - Diferența dintre intenții și acțiuni concrete
+  - Stabilirea de obiective și pași pentru atingerea lor
+  - Asumarea responsabilității pentru deciziile luate și consecințele acestora
+  - Gestionarea emoțiilor în situații de provocare sau schimbare
+- id: D3
+  area: consiliere
+  title: Leadership – influență pozitivă și colaborare
+  items:
+  - Rolul comunicării eficiente în influențarea pozitivă a celorlalți
+  - Puterea exemplului personal și impactul obiceiurilor asupra grupului
+  - Colaborarea și distribuirea responsabilităților în echipă
+  - Crearea unui mediu de sprijin reciproc și respect în grupuri
+- id: D4
+  area: consiliere
+  title: Rezistență și adaptare în fața provocărilor
+  items:
+  - Strategii de reziliență în situații de eșec sau dificultate
+  - Analiza lecțiilor învățate din experiențe pozitive și negative
+  - Dezvoltarea inițiativei și a creativității pentru rezolvarea problemelor
+  - Importanța perseverenței și a mentalității orientate spre soluții
+concepte:
+- id: dpc.z15epvvi-d1-1
+  domain: D1
+  title: Conștientizarea propriei identități și a rolului valorilor în luarea deciziilor
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.1
+- id: dpc.z15epvvi-d1-2
+  domain: D1
+  title: Identificarea și evaluarea priorităților personale
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - dpc.z15epvvi-d1-1
+- id: dpc.z15epvvi-d1-3
+  domain: D1
+  title: Legătura dintre gânduri, emoții și comportamente
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - dpc.z15epvvi-d1-2
+- id: dpc.z15epvvi-d1-4
+  domain: D1
+  title: Analiza influenței prietenilor, experiențelor și dezvoltării personale asupra acțiunilor
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - dpc.z15epvvi-d1-3
+- id: dpc.z15epvvi-d2-1
+  domain: D2
+  title: Diferența dintre intenții și acțiuni concrete
+  serves:
+  - VI.CS.2.1
+  - VI.CS.2.2
+  covers:
+  - D2.1
+- id: dpc.z15epvvi-d2-2
+  domain: D2
+  title: Stabilirea de obiective și pași pentru atingerea lor
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - dpc.z15epvvi-d2-1
+- id: dpc.z15epvvi-d2-3
+  domain: D2
+  title: Asumarea responsabilității pentru deciziile luate și consecințele acestora
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - dpc.z15epvvi-d2-2
+- id: dpc.z15epvvi-d2-4
+  domain: D2
+  title: Gestionarea emoțiilor în situații de provocare sau schimbare
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D2.4
+  prerequisites:
+  - dpc.z15epvvi-d2-3
+- id: dpc.z15epvvi-d3-1
+  domain: D3
+  title: Rolul comunicării eficiente în influențarea pozitivă a celorlalți
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D3.1
+- id: dpc.z15epvvi-d3-2
+  domain: D3
+  title: Puterea exemplului personal și impactul obiceiurilor asupra grupului
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - dpc.z15epvvi-d3-1
+- id: dpc.z15epvvi-d3-3
+  domain: D3
+  title: Colaborarea și distribuirea responsabilităților în echipă
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - dpc.z15epvvi-d3-2
+- id: dpc.z15epvvi-d3-4
+  domain: D3
+  title: Crearea unui mediu de sprijin reciproc și respect în grupuri
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - dpc.z15epvvi-d3-3
+- id: dpc.z15epvvi-d4-1
+  domain: D4
+  title: Strategii de reziliență în situații de eșec sau dificultate
+  serves:
+  - VI.CS.1.2
+  - VI.CS.3.2
+  covers:
+  - D4.1
+- id: dpc.z15epvvi-d4-2
+  domain: D4
+  title: Analiza lecțiilor învățate din experiențe pozitive și negative
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - dpc.z15epvvi-d4-1
+- id: dpc.z15epvvi-d4-3
+  domain: D4
+  title: Dezvoltarea inițiativei și a creativității pentru rezolvarea problemelor
+  serves:
+  - VI.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - dpc.z15epvvi-d4-2
+- id: dpc.z15epvvi-d4-4
+  domain: D4
+  title: Importanța perseverenței și a mentalității orientate spre soluții
+  serves:
+  - VI.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - dpc.z15epvvi-d4-3

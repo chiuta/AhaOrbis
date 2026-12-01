@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-arv-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-arv-x-readymade-001
+title: 'Ready-made: obiectul banal devine idee'
+concepts:
+- arv.x-d2-2
+misconceptions:
+- id: readymade-copie
+  description: Elevul crede că ready-made înseamnă copie realistă sau obiect valoros prin material.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce este un obiect „ready-made” în arta secolului XX?
+  options:
+  - id: a
+    text: o copie foarte realistă a unui obiect, pictată în ulei
+    feedback: Ready-made-ul nu este realizat de artist; este ales și recontextualizat.
+    misconception: readymade-copie
+  - id: b
+    text: un obiect de uz cotidian prezentat ca operă de artă
+  - id: c
+    text: o sculptură modelată în lut
+    feedback: Aceasta este o lucrare modelată de artist, nu un obiect ales.
+  answer:
+    correct:
+    - b
+  on_correct: Marcel Duchamp a mutat accentul de la meșteșug la concept prin „Fântâna” (1917).
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce se schimbă când un obiect banal este scos din context și i se dă un titlu nou?
+  options:
+  - id: a
+    text: se schimbă modul în care îl privim și sensul pe care îl primește
+  - id: b
+    text: obiectul devine automat mai valoros prin materialul din care este făcut
+    feedback: Valoarea nu vine din material, ci din ideea și contextul oferite.
+    misconception: readymade-copie
+  - id: c
+    text: se pierde orice sens al obiectului
+    feedback: Contextul nou îi dă obiectului un sens nou, nu îi șterge sensul.
+  answer:
+    correct:
+    - a
+  on_correct: Titlul și contextul mută atenția de la obiect la idee.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Ready-made**: obiect existent, ales de artist și prezentat într-un context nou, cu un titlu care îi schimbă sensul. Accentul cade pe concept, nu pe execuția tehnică.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Un elev aduce o cheie veche, o așază pe un soclu și o numește „Memorie”. Ce procedeu a folosit?
+  options:
+  - id: a
+    text: ready-made (recontextualizarea unui obiect)
+  - id: b
+    text: pictură în ulei, realizată după model
+    feedback: Nu a pictat nimic; a ales și a recontextualizat un obiect.
+    misconception: readymade-copie
+  - id: c
+    text: modelaj în lut, realizat de elev
+    feedback: Nu a modelat nimic; a ales un obiect existent și l-a recontextualizat.
+  answer:
+    correct:
+    - a
+  on_correct: 'Este un ready-made: obiect ales, recontextualizat, cu titlu nou.'
+serves:
+- X.CS.1.1

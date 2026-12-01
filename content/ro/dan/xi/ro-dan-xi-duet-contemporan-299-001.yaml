@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-duet-contemporan-299-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-duet-contemporan-299-001
+title: 'Structura programei: Duet contemporan, clasa a XI-a'
+concepts:
+- dan.duet-contemporan-299-xi-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.1: «Identificarea și aplicarea principiilor tehnice de relaționare corporală în duet»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj corporal specifice duetului contemporan, în abordarea modalităților de exprimare tehnică și artistică
+  - id: b
+    text: Utilizarea conținutului semantic și simbolic al relației corporale în duetul contemporan
+    feedback: Aceasta este formularea lui CG.2, dar XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Integrarea variabilelor spațiale și temporale în mișcarea de duet
+    feedback: Textul acesta aparține lui CG.3; pentru XI.CS.1.1 programa indică CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: Exact, în clasa a XI-a programa o subordonează pe XI.CS.1.1 lui CG.1.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a XI-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'XI.CS.1.2: Gestionarea efortului fizic și expresiv în interacțiunea cu partenerul'
+  - id: i2
+    text: 'XI.CS.1.1: Identificarea și aplicarea principiilor tehnice de relaționare corporală în duet'
+  - id: i3
+    text: 'XI.CS.2.1: Înțelegerea noțiunilor de interacțiune, echilibru și comunicare corporală'
+  - id: i4
+    text: 'XI.CS.3.1: Coordonarea mișcărilor în relație cu spațiul comun'
+  categories:
+  - id: c1
+    text: 'CG.1: Operarea cu elemente de limbaj corporal specifice duetului contemporan, în abordarea modalităților de exprimare tehnică și artistică'
+  - id: c2
+    text: 'CG.2: Utilizarea conținutului semantic și simbolic al relației corporale în duetul contemporan'
+  - id: c3
+    text: 'CG.3: Integrarea variabilelor spațiale și temporale în mișcarea de duet'
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c3
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: XI.CS.1.2 la CG.1; XI.CS.1.1 la CG.1; XI.CS.2.1 la CG.2; XI.CS.3.1 la CG.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'La **Duet contemporan**, clasa a XI-a, programa are 9 competențe specifice, împărțite pe competențe generale astfel: CG.1: 3, CG.2: 3, CG.3: 3. Disciplina se desfășoară 1 oră pe săptămână. Codul XI.CS.1.2 arată că aparține grupului 1, adică lui CG.1. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 3
+  prompt: 'Care dintre competențele specifice ale clasei a XI-a se leagă de competența generală CG.1: «Operarea cu elemente de limbaj corporal specifice duetului contemporan, în abordarea modalităților de exprimare tehnică și artistică»?'
+  options:
+  - id: a
+    text: Înțelegerea noțiunilor de interacțiune, echilibru și comunicare corporală
+    feedback: Aceasta este XI.CS.2.1, legată de CG.2.
+    misconception: cs-alt-cg
+  - id: b
+    text: Explorarea semnificațiilor expresive generate de contactul și distanța dintre parteneri
+    feedback: Aceasta este XI.CS.2.2, legată de CG.2.
+    misconception: cs-alt-cg
+  - id: c
+    text: Exprimarea expresivității colective și interpersonale în duet
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: răspunsul este XI.CS.1.3, din grupul lui CG.1.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

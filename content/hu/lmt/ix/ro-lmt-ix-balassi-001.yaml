@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: hu
+programme: ro-lmt-hu-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-balassi-001
+title: Balassi Bálint és a Balassi-strófa
+concepts:
+- lmt.hu-d1-2
+misconceptions:
+- id: korszak-keveres
+  description: A tanuló összekeveri a reneszánsz és a barokk költőit.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: Melyik korszakhoz kapcsolódik Balassi Bálint költészete?
+  options:
+  - id: a
+    text: reneszánsz
+  - id: b
+    text: barokk
+    feedback: Zrínyi Miklós a barokk jellegzetes alakja; Balassi a 16. század költője.
+    misconception: korszak-keveres
+  - id: c
+    text: felvilágosodás
+    feedback: A felvilágosodás a 18. századra jellemző.
+    misconception: korszak-keveres
+  answer:
+    correct:
+    - a
+  on_correct: Balassi a magyar reneszánsz költője.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: A Balassi-strófa három tercből áll, mindegyik sorai 6, 6 és 7 szótagosak. Hány szótagos egy teljes strófa?
+  answer:
+    value: 57
+  verify:
+    sympy: 3*(6+6+7)
+  hints:
+  - Számold ki egy terc szótagszámát, majd szorozd hárommal.
+  on_correct: $3\cdot(6+6+7) = 57$ szótag.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: A **Balassi-strófa** kilenc soros, három hatodfeles-hatodfeles-hetes tercből áll (6+6+7 szótag); a rímképlete aab ccb ddb. Balassi Bálint a 16. század költője, a magyar reneszánsz kiemelkedő alakja.
+- id: s4
+  type: match
+  phase: transfer
+  serves:
+  - IX.CS.2.4
+  difficulty: 2
+  prompt: Párosítsd a szerzőt a művével.
+  left:
+  - id: l1
+    text: Janus Pannonius
+  - id: l2
+    text: Balassi Bálint
+  - id: l3
+    text: Zrínyi Miklós
+  - id: l4
+    text: Mikes Kelemen
+  right:
+  - id: r1
+    text: Pannónia dicsérete
+  - id: r2
+    text: Júlia-versek
+  - id: r3
+    text: Szigeti veszedelem
+  - id: r4
+    text: Törökországi levelek
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Ezek a magyar irodalom korai alkotásai.
+  review_card: true
+serves:
+- IX.CS.1.3
+- IX.CS.2.4

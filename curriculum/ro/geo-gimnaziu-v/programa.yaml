@@ -1,0 +1,203 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (approved annex), read in full as text from a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-geo-gimnaziu-v
+  country: RO
+  lang: ro
+  discipline: geo
+  variant: gimnaziu
+  title: Geografie, clasa a V-a, gimnaziu
+  grades:
+  - V
+  hours_per_week:
+    V: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: 'Programa școlară pentru Geografie, clasele a V-a – a VIII-a (anexă la OMEN 3393/28.02.2017; antetul copiei de pe lego.rdsor.ro: „Anexa nr. 2 la ordinul … nr. 3393 / 28.02.2017”)'
+    url: http://www.lego.rdsor.ro/Programe_Gimnaziu/45-Geografie.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of the 2017 gimnaziu programme for Geografie hosted on lego.rdsor.ro (a third-party copy; the PDF header reads 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393 / 28.02.2017', the document itself carries no Monitorul Oficial reference). Read: the 4 general competences, all 11 specific competences of class V (wording as in the text, extraction spacing and cedilla letters normalised), hours per week (V: 1, from the presentation note) and the content table (4 domains, 12 content headings; bullet points kept inside the heading in brackets, items condensed by the project and cut at about 170 characters). Not extracted: the learning-activity examples, the list of practical work and the methodological suggestions. Not compared with the Monitorul Oficial; not checked whether a later order replaced this programme. 'x.CS.n.m' codes and concept-to-CS links are the project's own layer. The lesson(s) are AI drafts and need a teacher's review. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Prezentarea realității geografice, utilizând mijloace și limbaje specifice
+- id: CG.2
+  text: Raportarea realității geografice spațiale și temporale la reprezentări cartografice
+- id: CG.3
+  text: Studierea spațiului geografic, realizând conexiuni cu informații dobândite la alte discipline școlare
+- id: CG.4
+  text: Elaborarea unui demers investigativ din perspectiva educației permanente și pentru viața cotidiană Geografie – clasele a V-a – a VIII-a 4
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Utilizarea termenilor geografici în contexte diferite
+- id: V.CS.1.2
+  cg: CG.1
+  text: Descrierea unor elemente, fenomene sau procese geografice observate direct sau indirect
+- id: V.CS.2.1
+  cg: CG.2
+  text: Utilizarea tehnicilor de orientare pe hartă/teren
+- id: V.CS.2.2
+  cg: CG.2
+  text: Relaționarea scării de proporție cu realitatea geografică
+- id: V.CS.2.3
+  cg: CG.2
+  text: Citirea reprezentărilor grafice și cartografice simple
+- id: V.CS.3.1
+  cg: CG.3
+  text: Descrierea unor elemente, fenomene și procese geografice folosind noțiuni din matematică, științe și tehnologii
+- id: V.CS.3.2
+  cg: CG.3
+  text: Precizarea legăturilor dintre realitatea geografică și fenomene din domeniul științe și tehnologii
+- id: V.CS.3.3
+  cg: CG.3
+  text: Descrierea diversității naturale a realității geografice realizând corelații cu informațiile dobândite la alte discipline școlare
+- id: V.CS.4.1
+  cg: CG.4
+  text: Utilizarea metodelor simple de investigare
+- id: V.CS.4.2
+  cg: CG.4
+  text: Ordonarea elementelor geografice după anumite criterii
+- id: V.CS.4.3
+  cg: CG.4
+  text: Aplicarea cunoștințelor și a abilităților dobândite în contexte noi/situații reale de viață
+domenii:
+- id: D1
+  area: Om și societate
+  title: Terra – o planetă a Universului
+  items:
+  - Universul și Sistemul Solar – aspecte generale
+  - Terra - o planetă a Sistemului Solar (formă și dimensiuni)
+  - 'Aplicație practică: Călătorie virtuală în Univers'
+- id: D2
+  area: Om și societate
+  title: Terra – o planetă în mișcare
+  items:
+  - Globul geografic și harta. Coordonate geografice
+  - Mișcările Pământului și consecințele lor
+  - Orientarea în spațiul terestru (elemente naturale și instrumente clasice și moderne)
+  - 'Aplicații practice: Măsurarea timpului (zi, săptămână, lună, anotimp, an, calendar), Orizontul local – orientare, măsurare și reprezentare'
+- id: D3
+  area: Om și societate
+  title: Terra – o planetă în transformare
+  items:
+  - 'Geosferele Terrei Litosfera (Caracteristici generale și importanță; Structura internă a Terrei; Relieful: continente și bazine oceanice; forme majore de relief)'
+  - Atmosfera (Caracteristici generale și importanță; Elemente și fenomene meteorologice; Vremea și clima; Zonele climatice ale Terrei. Influența climei asupra geosferelor)
+  - Hidrosfera (Caracteristici generale și importanță; Oceanul Planetar – componente și localizare. Dinamica apelor oceanice; Apele continentale; Ghețarii)
+  - 'Biosfera și solurile (Caracteristici generale și importanță; Plantele și animalele – repartiția lor geografică; Solul - resursă a vieții)'
+- id: D4
+  area: Om și societate
+  title: Zonele naturale ale Terrei
+  items:
+  - Diversitatea peisajelor terestre naturale
+concepte:
+- id: geo.v-d1-1
+  domain: D1
+  title: Universul și Sistemul Solar – aspecte generale
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.1
+- id: geo.v-d1-2
+  domain: D1
+  title: Terra - o planetă a Sistemului Solar (formă și dimensiuni)
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - geo.v-d1-1
+- id: geo.v-d1-3
+  domain: D1
+  title: 'Aplicație practică: Călătorie virtuală în Univers'
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - geo.v-d1-2
+- id: geo.v-d2-1
+  domain: D2
+  title: Globul geografic și harta. Coordonate geografice
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D2.1
+- id: geo.v-d2-2
+  domain: D2
+  title: Mișcările Pământului și consecințele lor
+  serves:
+  - V.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - geo.v-d2-1
+- id: geo.v-d2-3
+  domain: D2
+  title: Orientarea în spațiul terestru (elemente naturale și instrumente clasice și moderne)
+  serves:
+  - V.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - geo.v-d2-2
+- id: geo.v-d2-4
+  domain: D2
+  title: 'Aplicații practice: Măsurarea timpului (zi, săptămână, lună, anotimp, an, calendar), Orizontul local – orientare, măsurare și reprezentare'
+  serves:
+  - V.CS.2.3
+  covers:
+  - D2.4
+  prerequisites:
+  - geo.v-d2-3
+- id: geo.v-d3-1
+  domain: D3
+  title: 'Geosferele Terrei Litosfera (Caracteristici generale și importanță; Structura internă a Terrei; Relieful: continente și bazine oceanice; forme majore de relief)'
+  serves:
+  - V.CS.3.1
+  covers:
+  - D3.1
+- id: geo.v-d3-2
+  domain: D3
+  title: Atmosfera (Caracteristici generale și importanță; Elemente și fenomene meteorologice; Vremea și clima; Zonele climatice ale Terrei. Influența climei asupra geosferelor)
+  serves:
+  - V.CS.3.1
+  - V.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - geo.v-d3-1
+- id: geo.v-d3-3
+  domain: D3
+  title: Hidrosfera (Caracteristici generale și importanță; Oceanul Planetar – componente și localizare. Dinamica apelor oceanice; Apele continentale; Ghețarii)
+  serves:
+  - V.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - geo.v-d3-2
+- id: geo.v-d3-4
+  domain: D3
+  title: 'Biosfera și solurile (Caracteristici generale și importanță; Plantele și animalele – repartiția lor geografică; Solul - resursă a vieții)'
+  serves:
+  - V.CS.3.3
+  covers:
+  - D3.4
+  prerequisites:
+  - geo.v-d3-3
+- id: geo.v-d4-1
+  domain: D4
+  title: Diversitatea peisajelor terestre naturale
+  serves:
+  - V.CS.4.1
+  - V.CS.4.2
+  - V.CS.4.3
+  covers:
+  - D4.1

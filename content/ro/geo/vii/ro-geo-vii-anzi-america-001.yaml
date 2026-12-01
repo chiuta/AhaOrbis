@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-vii-anzi-america-001
+title: Anzii Cordilieri
+lang: ro
+programme: ro-geo-gimnaziu-vii
+grade: VII
+concepts:
+- geo.vii-d3-1
+serves:
+- VII.CS.2.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: anzi-america
+  description: Elevul crede că Anzii sunt în America de Nord.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.2.1
+  difficulty: 1
+  prompt: 'Anzii sunt situați în:'
+  options:
+  - id: a
+    text: America de Nord
+    feedback: Acolo sunt Munții Stâncoși.
+    misconception: anzi-america
+  - id: b
+    text: America de Sud
+  - id: c
+    text: Africa
+    feedback: Anzii sunt în America de Sud, nu în Africa.
+  answer:
+    correct:
+    - b
+  on_correct: Anzii se află în America de Sud, pe coasta de vest a continentului.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.2.1
+  difficulty: 1
+  prompt: 'Anzii sunt:'
+  options:
+  - id: a
+    text: un deșert aflat în America de Sud
+    feedback: Nu este deșert.
+  - id: b
+    text: cel mai lung lanț muntos continental
+  - id: c
+    text: o câmpie întinsă din America de Sud
+    feedback: Nu este câmpie.
+  answer:
+    correct:
+    - b
+  on_correct: Anzii sunt cel mai lung lanț muntos continental, cu circa 7000 km.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.2.1
+  prompt: '**Anzii** se întind de-a lungul coastei vestice a Americii de Sud, pe circa 7000 km. Cel mai înalt vârf este **Aconcagua**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.2.1
+  difficulty: 2
+  prompt: 'Aconcagua se află în:'
+  options:
+  - id: a
+    text: Alpi
+    feedback: Alpii sunt în Europa.
+  - id: b
+    text: Himalaya
+    feedback: Himalaya este în Asia.
+  - id: c
+    text: Anzi
+  answer:
+    correct:
+    - c
+  on_correct: Aconcagua, cel mai înalt vârf al Anzilor, se află în America de Sud.
+  review_card: true

@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rv-gimnaziu-viii
+grade: VIII
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z13rvviii-d1-2
+id: ro-rel-viii-rv-teme-001
+title: Descoperirea Sfintei Treimi în istoria biblică
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care dintre următoarele teme din programa pentru cultul ortodox de rit vechi, clasa a VIII-a, aparține domeniului „Dumnezeu se face cunoscut omului”?
+  options:
+  - id: a
+    text: Rolul muzicii în viața omului
+    feedback: Tema „Rolul muzicii în viața omului” aparține domeniului „Viața comunității și sărbătorile creștine”.
+    misconception: amestec-domenii
+  - id: b
+    text: Provocări ale lumii contemporane și atitudinea creștinilor
+    feedback: Tema „Provocări ale lumii contemporane și atitudinea creștinilor” aparține domeniului „Viața creștinului împreună cu semenii”.
+    misconception: amestec-domenii
+  - id: c
+    text: Descoperirea Sfintei Treimi în istoria biblică
+  answer:
+    correct:
+    - c
+  on_correct: „Descoperirea Sfintei Treimi în istoria biblică” este tema din domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.3
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Sortează temele programei pentru cultul ortodox de rit vechi după domeniul căruia îi aparțin.
+  items:
+  - id: i1
+    text: Descoperirea Sfintei Treimi în istoria biblică
+  - id: i3
+    text: Cuvântul lui Dumnezeu, lumină pentru oameni
+  - id: i2
+    text: Iubirea, temeiul vieții
+  - id: i4
+    text: Domnul Iisus Hristos, Lumina lumii
+  categories:
+  - id: c1
+    text: Dumnezeu se face cunoscut omului
+  - id: c2
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Două teme țin de „Dumnezeu se face cunoscut omului”, iar celelalte două de „Iubirea lui Dumnezeu și răspunsul omului”.
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.3
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Programa de cultul ortodox de rit vechi pentru clasa a VIII-a grupează temele în 4 domenii. Domeniul **Dumnezeu se face cunoscut omului** începe cu „Iubirea, temeiul vieții” și include și „Descoperirea Sfintei Treimi în istoria biblică”.'
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.3
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care temă din lista de mai jos nu aparține domeniului „Dumnezeu se face cunoscut omului” din programa pentru cultul ortodox de rit vechi?
+  options:
+  - id: a
+    text: Iubirea, temeiul vieții
+    feedback: Această temă face parte din domeniul „Dumnezeu se face cunoscut omului”, iar întrebarea cere tema care nu face parte din el.
+  - id: b
+    text: Cuvântul lui Dumnezeu, lumină pentru oameni
+  - id: c
+    text: Mărturisirea Sfintei Treimi în „Simbolul de credință”
+    feedback: Această temă face parte din domeniul „Dumnezeu se face cunoscut omului”, iar întrebarea cere tema care nu face parte din el.
+  answer:
+    correct:
+    - b
+  on_correct: „Cuvântul lui Dumnezeu, lumină pentru oameni” este în domeniul „Iubirea lui Dumnezeu și răspunsul omului”.
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.3
+serves:
+- VIII.CS.1.2
+- VIII.CS.3.3

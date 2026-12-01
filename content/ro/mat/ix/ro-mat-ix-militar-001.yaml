@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-militar-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-ix-militar-001
+title: 'Funcția de gradul al II-lea: vârful parabolei (traiectoria unui proiectil)'
+concepts:
+- mat.ix-d3-7
+misconceptions:
+- id: vf-semn
+  description: Elevul calculează abscisa vârfului ca $b/(2a)$, uitând semnul minus.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.5
+  difficulty: 1
+  prompt: Înălțimea (în metri) a unui proiectil de exercițiu, la momentul $t$ (în secunde), este $h(t)=-5t^2+20t$. La ce moment atinge proiectilul înălțimea maximă?
+  options:
+  - id: a
+    text: $t=2$ s
+  - id: b
+    text: $t=-2$ s
+    feedback: 'Ai calculat $b/(2a)$; formula corectă are semnul minus: $t_v=-\dfrac{b}{2a}$, iar timpul nu poate fi negativ.'
+    misconception: vf-semn
+  - id: c
+    text: $t=4$ s
+    feedback: Ai împărțit $-b$ la $a$, nu la $2a$; abscisa vârfului este $-\dfrac{b}{2a}$.
+  answer:
+    correct:
+    - a
+  on_correct: $t_v=-\dfrac{20}{2\cdot(-5)}=2$ s; coeficientul lui $t^2$ este negativ, deci vârful este punct de maxim.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.2.5
+  difficulty: 2
+  prompt: Cât este înălțimea maximă, în metri, atinsă de proiectilul cu $h(t)=-5t^2+20t$?
+  answer:
+    value: 20
+  verify:
+    sympy: -5*2**2+20*2
+  hints:
+  - Înălțimea maximă se atinge în vârful parabolei, la $t_v=2$.
+  - Calculează $h(2)$.
+  on_correct: $h(2)=-5\cdot4+20\cdot2=-20+40=20$ m.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.5
+  prompt: Graficul funcției $f(x)=ax^2+bx+c$, cu $a\ne0$, este o parabolă cu vârful în $x_v=-\dfrac{b}{2a}$. Dacă $a<0$ (ramurile merg în jos), vârful este punct de **maxim**, ca la traiectoria unui proiectil; dacă $a>0$, este punct de **minim**. Valoarea extremă este $f(x_v)$.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.2.5
+  difficulty: 2
+  prompt: Un arc de beton are profilul $y=-x^2+8x$ (în metri, $x$ fiind distanța orizontală de la un capăt). Care este înălțimea maximă a arcului, în metri?
+  answer:
+    value: 16
+  verify:
+    sympy: -4**2+8*4
+  hints:
+  - Abscisa vârfului este $x_v=-\dfrac{8}{2\cdot(-1)}$.
+  on_correct: $x_v=4$, iar $y(4)=-16+32=16$ m.
+  review_card: true
+serves:
+- IX.CS.2.5

@@ -1,0 +1,256 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie cultul ortodox ucrainean CP–II, OMEN 3418/2013 annex 2, ministry-published copy on rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ouk-primar-ii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul ortodox ucrainean, clasa a II-a
+  grades:
+  - II
+  hours_per_week:
+    II: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul ortodox ucrainean, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013 (copie publicată de Centrul Național de Politici și Evaluare în Educație, rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%203418_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file published by the ministry's curriculum centre (rocnee.eu, page 'Programe școlare – Învățământ primar'), which collects the annexes of 3418/19.03.2013 for all cults. The title page of the programme says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a II-a: the three general competences, the seven specific competences of this class (own column of the table, spelling normalised to comma-below diacritics) and the topic titles of the content table, transcribed by hand (main bulleted topic titles per domain; sub-points not itemised). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the lists of prayers, biblical texts, hymns and carols, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: II.CS.1.1
+  cg: CG.1
+  text: Explicarea unor aspecte specifice propriei credințe religioase
+- id: II.CS.1.2
+  cg: CG.1
+  text: Evidențierea caracteristicilor comportamentale ale unor modele de credință
+- id: II.CS.1.3
+  cg: CG.1
+  text: Aplicarea în mod autonom a unor reguli de comportament moral-creștin în diferite contexte de viață reale sau imaginare
+- id: II.CS.2.1
+  cg: CG.2
+  text: Asumarea în mod explicit a unor responsabilități în cadrul grupurilor din care face parte
+- id: II.CS.2.2
+  cg: CG.2
+  text: Descrierea unor elemente de diversitate în cadrul diferitelor grupuri
+- id: II.CS.3.1
+  cg: CG.3
+  text: Explicarea importanței unor evenimente religioase din viața comunității și a societății
+- id: II.CS.3.2
+  cg: CG.3
+  text: Explicarea rolului diferitelor sărbători și evenimente cu conținuturi și semnificații religioase, cu incidență asupra vieții familiei și comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Iubirea, sentimentul cel mai înalt al omului
+  - Îl am pe Dumnezeu în minte și în suflet, în fiecare zi
+  - Rugăciunile de mulțumire și de laudă aduse lui Dumnezeu
+  - Darul, dovadă a iubirii noastre față de Dumnezeu
+  - Ajutorul oferit celorlalți, semn al iubirii față de Dumnezeu
+- id: D2
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Dumnezeu ne iubește pe toți
+  - Dumnezeu ne ajută să Îl cunoaștem și să Îl iubim
+  - Iisus Hristos S-a făcut om, din iubire
+  - Minunile arată iubirea lui Dumnezeu față de om
+  - Maica Domnului, îngerii și sfinții săvârșesc minuni
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Oferirea de sfaturi și învățături
+  - Recunoștința față de cei care ne fac bine
+  - Iertarea celor care ne fac rău
+  - Ajutorul dat celor bolnavi
+  - Ajutorul dat celor singuri
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Tradiții religioase de Crăciun
+  - Tradiții populare de Crăciun și de Anul Nou
+  - Tradiții religioase de Florii, Paști și Rusalii
+  - Tradiții populare de Paști
+concepte:
+- id: rel.z10oukii-d1-1
+  domain: D1
+  title: Iubirea, sentimentul cel mai înalt al omului
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10oukii-d1-2
+  domain: D1
+  title: Îl am pe Dumnezeu în minte și în suflet, în fiecare zi
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10oukii-d1-1
+- id: rel.z10oukii-d1-3
+  domain: D1
+  title: Rugăciunile de mulțumire și de laudă aduse lui Dumnezeu
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10oukii-d1-2
+- id: rel.z10oukii-d1-4
+  domain: D1
+  title: Darul, dovadă a iubirii noastre față de Dumnezeu
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10oukii-d1-3
+- id: rel.z10oukii-d1-5
+  domain: D1
+  title: Ajutorul oferit celorlalți, semn al iubirii față de Dumnezeu
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10oukii-d1-4
+- id: rel.z10oukii-d2-1
+  domain: D2
+  title: Dumnezeu ne iubește pe toți
+  serves:
+  - II.CS.2.1
+  covers:
+  - D2.1
+- id: rel.z10oukii-d2-2
+  domain: D2
+  title: Dumnezeu ne ajută să Îl cunoaștem și să Îl iubim
+  serves:
+  - II.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10oukii-d2-1
+- id: rel.z10oukii-d2-3
+  domain: D2
+  title: Iisus Hristos S-a făcut om, din iubire
+  serves:
+  - II.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10oukii-d2-2
+- id: rel.z10oukii-d2-4
+  domain: D2
+  title: Minunile arată iubirea lui Dumnezeu față de om
+  serves:
+  - II.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10oukii-d2-3
+- id: rel.z10oukii-d2-5
+  domain: D2
+  title: Maica Domnului, îngerii și sfinții săvârșesc minuni
+  serves:
+  - II.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10oukii-d2-4
+- id: rel.z10oukii-d3-1
+  domain: D3
+  title: Oferirea de sfaturi și învățături
+  serves:
+  - II.CS.1.3
+  covers:
+  - D3.1
+- id: rel.z10oukii-d3-2
+  domain: D3
+  title: Recunoștința față de cei care ne fac bine
+  serves:
+  - II.CS.1.3
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10oukii-d3-1
+- id: rel.z10oukii-d3-3
+  domain: D3
+  title: Iertarea celor care ne fac rău
+  serves:
+  - II.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10oukii-d3-2
+- id: rel.z10oukii-d3-4
+  domain: D3
+  title: Ajutorul dat celor bolnavi
+  serves:
+  - II.CS.1.3
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10oukii-d3-3
+- id: rel.z10oukii-d3-5
+  domain: D3
+  title: Ajutorul dat celor singuri
+  serves:
+  - II.CS.1.3
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10oukii-d3-4
+- id: rel.z10oukii-d4-1
+  domain: D4
+  title: Tradiții religioase de Crăciun
+  serves:
+  - II.CS.1.2
+  - II.CS.3.2
+  covers:
+  - D4.1
+- id: rel.z10oukii-d4-2
+  domain: D4
+  title: Tradiții populare de Crăciun și de Anul Nou
+  serves:
+  - II.CS.2.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10oukii-d4-1
+- id: rel.z10oukii-d4-3
+  domain: D4
+  title: Tradiții religioase de Florii, Paști și Rusalii
+  serves:
+  - II.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10oukii-d4-2
+- id: rel.z10oukii-d4-4
+  domain: D4
+  title: Tradiții populare de Paști
+  serves:
+  - II.CS.1.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10oukii-d4-3

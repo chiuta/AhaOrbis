@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-orga-clasica-249-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-orga-clasica-249-001
+title: 'Orga: articulația și tușeul specific stilului'
+concepts:
+- ins.orga-clasica-249-xi-d1-1
+misconceptions:
+- id: atac-dinamica
+  description: Elevul crede că la orgă intensitatea sunetului se schimbă prin forța cu care apasă clapa.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: La orgă, apeși o clapă mai tare. Ce se întâmplă cu intensitatea sunetului?
+  options:
+  - id: a
+    text: nu se schimbă; articulația vine din durata notelor
+  - id: b
+    text: crește treptat, exact ca la pian sau la clavecin
+    feedback: Spre deosebire de pian, forța atacului nu modifică intensitatea la orgă.
+    misconception: atac-dinamica
+  - id: c
+    text: scade, pentru că ventilul se închide mai încet
+    feedback: Ventilul se deschide în același fel, indiferent de forță.
+    misconception: atac-dinamica
+  answer:
+    correct:
+    - a
+  on_correct: Fiind lipsită de dinamică prin atingere, orga obține expresia prin articulație și prin registrație.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Sortează fragmentele după tușeul potrivit.
+  items:
+  - id: i1
+    text: subiect de fugă baroc cu mers viu
+  - id: i2
+    text: cantilenă romantică, cu frază lungă
+  - id: i3
+    text: coral lent, cu melodie legată
+  - id: i4
+    text: dans scurt, cu note separate
+  categories:
+  - id: c1
+    text: legato
+  - id: c2
+    text: non-legato (articulat)
+  answer:
+    assign:
+      i1: c2
+      i2: c1
+      i3: c1
+      i4: c2
+  on_correct: Subiectele vii și dansurile se articulează; cantilena și coralul lent cer legato.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  prompt: Fiecare stil cere un **tușeu** potrivit. Pentru că la orgă dinamica nu depinde de forța atacului, **articulația** (legato, non-legato, staccato) se obține din durata notei și din pauza minusculă dintre sunete. O frază se încheie scurtând ultima notă, nu printr-un diminuendo. **Coordonarea mâinilor cu picioarele** păstrează fluiditatea discursului.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Cum încheie organistul o frază, fără a putea face diminuendo prin atingere?
+  options:
+  - id: a
+    text: scurtând ultima notă a frazei
+  - id: b
+    text: apăsând clapa mai ușor în ultimul timp
+    feedback: Atingerea mai ușoară nu schimbă intensitatea la orgă.
+    misconception: atac-dinamica
+  - id: c
+    text: prelungind ultima notă peste pauză
+    feedback: Prelungirea estompează sfârșitul frazei, nu îl marchează.
+    misconception: atac-dinamica
+  answer:
+    correct:
+    - a
+  on_correct: Respirația frazei se marchează prin scurtarea ultimei note.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

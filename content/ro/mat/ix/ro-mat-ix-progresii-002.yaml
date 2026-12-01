@@ -1,0 +1,80 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-mat-ix-progresii-002
+title: Gauss și suma lui 1, 2, 3, …
+lang: ro
+programme: ro-mat-tc-ix
+grade: IX
+concepts:
+- progresii.aritmetice-suma
+serves:
+- IX.CS.2.2
+- IX.CS.3.2
+estimated_minutes: 10
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: uita-impartirea
+  description: Elevul calculează $n(a_1+a_n)$ fără să împartă la 2.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: 'Adună: $1 + 2 + 3 + \dots + 10$. Caută o scurtătură: perechea primul cu ultimul dă 11.'
+  answer:
+    value: 55
+  verify:
+    sympy: 10*11/2
+  hints:
+  - Câte perechi de câte 11 se formează din 10 numere?
+  on_correct: '5 perechi de câte 11: $5 \cdot 11 = 55$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Acum $1 + 2 + \dots + 100$.
+  answer:
+    value: 5050
+  verify:
+    sympy: 100*101/2
+  hints:
+  - Perechile 1+100, 2+99, … au aceeași sumă. Câte perechi sunt?
+  on_correct: '50 de perechi de câte 101: $50 \cdot 101 = 5050$.'
+  on_wrong:
+  - match: 10100
+    feedback: 'Ai uitat să împarți la 2: fiecare pereche a fost numărată de două ori.'
+    misconception: uita-impartirea
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.2
+  prompt: '**Suma primilor n termeni** ai unei progresii aritmetice: $$S_n = \dfrac{n\,(a_1 + a_n)}{2}.$$ Perechile $a_1 + a_n$, $a_2 + a_{n-1}$, … au toate aceeași sumă.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.2
+  difficulty: 3
+  prompt: Progresia are $a_1 = 3$ și rația $r = 4$. Calculează $S_{10}$.
+  answer:
+    value: 210
+  verify:
+    sympy: 10*(2*3+9*4)/2
+  hints:
+  - Află întâi $a_{10} = a_1 + 9r$.
+  - Apoi folosește $S_n = n(a_1+a_n)/2$.
+  on_correct: $a_{10} = 39$, $S_{10} = 10\cdot 42/2 = 210$.
+  review_card: true

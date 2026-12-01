@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-psihologia-creativitatii-032-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-etapele-creativitatii-032-001
+title: Etapele procesului creativ
+concepts:
+- ped.v2a032xii-d3-1
+misconceptions:
+- id: etape-creative
+  description: Elevul confundă etapele procesului creativ (modelul lui Wallas) sau crede că ideea creativă apare doar printr-o inspirație bruscă, fără pregătire.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.3.1
+  difficulty: 1
+  prompt: 'În modelul lui Wallas, perioada în care mintea lucrează la problemă fără efort conștient se numește:'
+  options:
+  - id: a
+    text: Verificare
+    feedback: Verificarea este etapa în care ideea este testată și rafinată.
+    misconception: etape-creative
+  - id: b
+    text: Incubație
+  - id: c
+    text: Pregătire
+    feedback: Pregătirea este etapa de documentare și de formulare a problemei.
+    misconception: etape-creative
+  answer:
+    correct:
+    - b
+  on_correct: Incubația este etapa în care ideea se maturizează fără efort conștient.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Ordonează etapele procesului creativ.
+  items:
+  - id: e1
+    text: Pregătirea
+  - id: e2
+    text: Incubația
+  - id: e3
+    text: Iluminarea
+  - id: e4
+    text: Verificarea
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Etapele pot fi parcurse și în buclă, dar ordinea clasică este aceasta.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.1
+  prompt: 'Procesul creativ este descris adesea în patru etape: **pregătirea** (documentare și formularea problemei), **incubația**, **iluminarea** (apariția ideii) și **verificarea** (testarea și rafinarea). Inspirația se sprijină, de regulă, pe etapele anterioare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Un elev are o idee nouă pentru un poster și o testează cu colegii, apoi o corectează. Ce etapă a procesului creativ parcurge?
+  options:
+  - id: a
+    text: Pregătirea
+    feedback: Pregătirea vine înaintea ideii, nu după ea.
+    misconception: etape-creative
+  - id: b
+    text: Verificarea
+  - id: c
+    text: Incubația
+    feedback: Incubația este perioada de maturizare fără efort conștient.
+    misconception: etape-creative
+  answer:
+    correct:
+    - b
+  on_correct: Testarea și corectarea ideii țin de verificare.
+  review_card: true
+serves:
+- XII.CS.3.1

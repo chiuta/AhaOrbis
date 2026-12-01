@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-litera-scriere-creativa-005-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-procesul-scrierii-001
+title: Etapele procesului de scriere
+concepts:
+- ped.v1a005xii-d3-2
+- ped.v1a005xii-d4-1
+misconceptions:
+- id: confuzie-procesul
+  description: Elevul confundă noțiunile de bază ale lecției.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: Înainte de a scrie un text, ce ar trebui să faci mai întâi?
+  options:
+  - id: a
+    text: Să te gândești la scop, la cititor și la idei
+  - id: b
+    text: Să corectezi ortografia unui text care nu există încă
+    feedback: Corectura vine după redactare.
+    misconception: confuzie-procesul
+  - id: c
+    text: Să publici textul
+    feedback: Publicarea este ultima etapă.
+    misconception: confuzie-procesul
+  answer:
+    correct:
+    - a
+  on_correct: Planificarea precede redactarea.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Ordonează etapele procesului de scriere.
+  items:
+  - id: e1
+    text: planificarea
+  - id: e2
+    text: redactarea
+  - id: e3
+    text: revizuirea
+  - id: e4
+    text: corectarea și publicarea
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: 'Un text bun se obține prin etape: planificare, redactare, revizuire, corectare.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.3
+  prompt: 'Procesul de scriere are etape: **planificare** (scop, public, idei), **redactare**, **revizuire** (claritate, structură) și **corectare/publicare**. Revizuirea se ocupă de sens; corectura, de ortografie și punctuație.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.3
+  difficulty: 2
+  prompt: Ai terminat prima versiune a unui text. Ce faci în etapa de revizuire?
+  options:
+  - id: a
+    text: Doar numeri cuvintele și paginile textului
+    feedback: Numărul de cuvinte nu arată calitatea textului.
+    misconception: confuzie-procesul
+  - id: b
+    text: Ștergi titlul și primul paragraf
+    feedback: Titlul nu este ținta revizuirii.
+    misconception: confuzie-procesul
+  - id: c
+    text: Verifici dacă ideile sunt clare și bine ordonate
+  answer:
+    correct:
+    - c
+  on_correct: Revizuirea urmărește claritatea și structura.
+  review_card: true
+serves:
+- XII.CS.2.1
+- XII.CS.2.3

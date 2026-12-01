@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-viii-paralela-45-001
+title: Poziția geografică a României
+lang: ro
+programme: ro-geo-gimnaziu-viii
+grade: VIII
+concepts:
+- geo.viii-d1-1
+serves:
+- VIII.CS.1.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: paralela-45
+  description: Elevul confundă paralelele cu meridianele.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: 'Paralelele sunt cercuri care:'
+  options:
+  - id: a
+    text: trec prin ambii poli
+    feedback: Acestea sunt meridianele.
+    misconception: paralela-45
+  - id: b
+    text: sunt perpendiculare pe Ecuator
+    feedback: Sunt paralele cu el.
+  - id: c
+    text: sunt paralele cu Ecuatorul
+  answer:
+    correct:
+    - c
+  on_correct: Paralelele sunt cercuri paralele cu Ecuatorul și arată latitudinea.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: 'Paralela de 45° N se află aproximativ la:'
+  options:
+  - id: a
+    text: Ecuator, adică paralela cu latitudine zero
+    feedback: Ecuatorul este 0°.
+  - id: b
+    text: jumătatea distanței dintre Ecuator și Polul Nord
+  - id: c
+    text: Polul Nord, la 90° latitudine
+    feedback: Polul Nord este 90° N.
+  answer:
+    correct:
+    - b
+  on_correct: 45 este jumătate din 90.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.1.1
+  prompt: România se află în emisfera nordică, în Europa Centrală și de Sud-Est. Paralela de **45° N** trece prin țară.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.1.1
+  difficulty: 2
+  prompt: 'Coordonata care arată distanța față de Ecuator este:'
+  options:
+  - id: a
+    text: longitudinea
+    feedback: Aceasta arată poziția față de meridianul Greenwich.
+  - id: b
+    text: altitudinea
+    feedback: Aceasta este înălțimea.
+  - id: c
+    text: latitudinea
+  answer:
+    correct:
+    - c
+  on_correct: Latitudinea arată distanța unui punct față de Ecuator, măsurată în grade.
+  review_card: true

@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-ix-sn-001
+title: 'Funcția de gradul al II-lea: vârful parabolei'
+concepts:
+- mat.ix-d6-2
+misconceptions:
+- id: vf-semn
+  description: Elevul calculează abscisa vârfului ca $b/(2a)$, uitând semnul minus, sau o confundă cu $b$ ori $-b$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.6
+  difficulty: 1
+  prompt: Care este abscisa vârfului parabolei $y=x^2+6x+5$?
+  options:
+  - id: a
+    text: $3$
+    feedback: Formula este $x_v=-\dfrac{b}{2a}$, cu semnul minus.
+    misconception: vf-semn
+  - id: b
+    text: $-6$
+    feedback: Acesta este $-b$; mai trebuie împărțit la $2a$.
+    misconception: vf-semn
+  - id: c
+    text: $-3$
+  answer:
+    correct:
+    - c
+  on_correct: $x_v=-\dfrac{6}{2\cdot1}=-3$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.6.6
+  difficulty: 2
+  prompt: La un experiment de fizică, înălțimea (în metri) a unui corp aruncat vertical este modelată prin $h(t)=-5t^2+20t$, cu $t$ în secunde. Care este înălțimea maximă atinsă?
+  answer:
+    value: 20
+  verify:
+    sympy: -5*2**2+20*2
+  hints:
+  - 'Parabola are $a<0$, deci maximul este în vârf: $t_v=-b/(2a)$.'
+  - Calculează apoi $h(t_v)$.
+  on_correct: $t_v=-\dfrac{20}{2\cdot(-5)}=2$ s, iar $h(2)=-20+40=20$ m.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.6
+  prompt: Pentru $f(x)=ax^2+bx+c$ cu $a\ne0$, vârful parabolei are abscisa $x_v=-\dfrac{b}{2a}$. Dacă $a>0$, vârful este punct de minim, iar dacă $a<0$, de maxim. În științele naturii, vârful indică valoarea optimă a unui model pătratic (înălțime maximă, randament maxim).
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.6.6
+  difficulty: 2
+  prompt: Într-un model simplificat de laborator, producția unei reacții este $y(x)=-2x^2+16x+10$, unde $x$ este temperatura în zeci de grade Celsius. Care este valoarea maximă a producției?
+  answer:
+    value: 42
+  verify:
+    sympy: -2*4**2+16*4+10
+  hints:
+  - Cum $a=-2<0$, maximul se atinge în vârf.
+  on_correct: $x_v=-\dfrac{16}{2\cdot(-2)}=4$, iar $y(4)=-32+64+10=42$.
+  review_card: true
+serves:
+- IX.CS.2.6
+- IX.CS.6.6

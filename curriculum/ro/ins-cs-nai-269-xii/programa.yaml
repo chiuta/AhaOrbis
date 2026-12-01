@@ -1,0 +1,340 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-nai-269-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Nai (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Nai (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 269 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 269
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG, all 6 CS of class XII (Instrument principal) and the content table of class XII were re-checked line by line against the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 269, pp. 6401-6403); CS texts verbatim. Domains: the 3 'Conținuturi' domains (Elemente de tehnică instrumentală 4 items, Elemente de notație și cultură muzicală 4, Aspecte interpretative 4) and, as the table also lists them, the 3 'Repertoriu (sugestii)' domains, with one item per line of the source (game/studii 4, classical repertoire 19, folk works 31); the leading dash is dropped, the first letter capitalised and the trailing semicolon removed. Counts: 6 domains, 66 items, 15 concepts (one per content item for D1-D3; one concept per repertoire domain covering all its items). Concept-to-CS links and prerequisites are the project's own layer. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII); the annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption. Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    XII: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Interpretarea la prima vedere a unei partituri muzicale.
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Redarea textului muzical corelată cu elemente de tehnică instrumentală, asigurând fluiditatea discursului muzical.
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Însușirea tehnicilor interpretative indicate în partitură.
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Aprofundarea expresivității artistice, prin diverse procedee de emisie, atac și frazare
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Perfecționarea capacității interpretative muzicale coerente în diferite stiluri și perioade muzicale
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Prezentarea expresivă a repertoriului în fața publicului, în vederea stabilirii atitudinii artistice
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - Exerciții de îmbinare a tehnicii și expresivității instrumentale
+  - Stabilitatea emisiei sonore pe toate planurile dinamice
+  - Egalizarea intonației sunetelor naturale cu cele cromatice
+  - Lejeritatea tranziției rapide între registrele instrumentului
+- id: D2
+  area: Arte
+  title: Elemente de notație și cultură muzicală
+  items:
+  - Utilizarea simultană a mai multor elemente de limbaj muzical
+  - Stabilitatea tehnică și emoțională pe parcursul etapelor pregătirii lucrării
+  - Crearea de exerciții proprii pentru rezolvarea provocărilor repertoriului
+  - Interpretarea autentică a repertoriului propus
+- id: D3
+  area: Arte
+  title: Aspecte interpretative
+  items:
+  - Redarea sensibilă și creativă a repertoriului
+  - Gestionarea eșecului și a succesului artistic
+  - Autoevaluare bazată pe criteriile de evaluare din standardul de performanță
+  - Modalități de manageriere a viitoarei cariere artistice
+- id: D4
+  area: Arte
+  title: Game, studii
+  items:
+  - Game majore și minore cu șapte alterații
+  - Gh. Zamfir, Traite du nai, (nr. 172-181)
+  - J. Domide, Akademische Hoschulstudien, Band 2 (nr.16-30)
+  - D. Cernătescu - 24 de studii adaptate pentru nai (nr.19-24)
+- id: D5
+  area: Arte
+  title: Lucrări din repertoriul clasic universal
+  items:
+  - Ch.W. Gluck - Concertul pentru flaut în Sol major
+  - C. Stamitz - Concertul pentru flaut în Sol major
+  - G. Pugnani - Carnavalul de la Veneția
+  - W.A. Mozart - Concertul pentru flaut în RE major
+  - W. Popp - La traviata
+  - F. Liszt - Rapsodia ungară nr. 2
+  - J.B. Arban - Fantezie și variațiuni - Carnavalul de la Veneția
+  - J. Massenet - Meditation from Thais
+  - F. Kreisler - Liebesfreud
+  - A. Piazzolla - Libertango
+  - C.P. Basacopol - Suita pentru flaut și pian
+  - C-tin Arvinte - Mică suită de vechi melodii din Muntenia
+  - C-tin Arvinte - Rapsodia Moldavă
+  - V. Monti - Czardasz
+  - T. Brediceanu - Suită românească
+  - V. Jianu - Preludiu și rigaudon
+  - Gh. Zamfir - Suita din Banat
+  - Gh. Zamfir - Printemps du moyen age
+  - Gh. Zamfir - Hommage a Mozart
+- id: D6
+  area: Arte
+  title: Lucrări folclorice
+  items:
+  - Doina de la Vișina
+  - Doina de jale
+  - Doina din Argeș
+  - Doina din Carpați
+  - Doina Oltului
+  - Doina speranței
+  - Jalea brazilor
+  - Floricică-ntre grădini
+  - Hora de la Goștinari
+  - Hora lui Fănică Luca
+  - Hora șapte scări
+  - Hora de la Slatina
+  - Hora mărțișorului
+  - Hora lui Calistrache
+  - Hora dinspre ziuă
+  - Hora licuricilor
+  - Sârba fetelor
+  - Sârba de la Cobia
+  - Sârba de la Izvoarele
+  - Sârba de la Oltina
+  - Sârba Oltenească
+  - Ciocârlia
+  - Brâul din Găești
+  - Breaza lui Romeo
+  - Dans din Zarand
+  - Hațegana de pe Mureș
+  - Joc din Banat
+  - Joc din Arad
+  - Învârtita de la Sibiu
+  - Învârtita de strigat
+  - Jiana lui Bordeianu
+concepte:
+- id: ins.nai-269-xii-d1-1
+  domain: D1
+  title: Exerciții de îmbinare a tehnicii și expresivității instrumentale
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.1
+  covers:
+  - D1.1
+- id: ins.nai-269-xii-d1-2
+  domain: D1
+  title: Stabilitatea emisiei sonore pe toate planurile dinamice
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.nai-269-xii-d1-1
+- id: ins.nai-269-xii-d1-3
+  domain: D1
+  title: Egalizarea intonației sunetelor naturale cu cele cromatice
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.nai-269-xii-d1-1
+- id: ins.nai-269-xii-d1-4
+  domain: D1
+  title: Lejeritatea tranziției rapide între registrele instrumentului
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.nai-269-xii-d1-2
+- id: ins.nai-269-xii-d2-1
+  domain: D2
+  title: Utilizarea simultană a mai multor elemente de limbaj muzical
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.3
+  covers:
+  - D2.1
+  prerequisites:
+  - ins.nai-269-xii-d1-1
+- id: ins.nai-269-xii-d2-2
+  domain: D2
+  title: Stabilitatea tehnică și emoțională pe parcursul etapelor pregătirii lucrării
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.nai-269-xii-d2-1
+- id: ins.nai-269-xii-d2-3
+  domain: D2
+  title: Crearea de exerciții proprii pentru rezolvarea provocărilor repertoriului
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.nai-269-xii-d1-3
+  - ins.nai-269-xii-d2-1
+- id: ins.nai-269-xii-d2-4
+  domain: D2
+  title: Interpretarea autentică a repertoriului propus
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ins.nai-269-xii-d2-1
+- id: ins.nai-269-xii-d3-1
+  domain: D3
+  title: Redarea sensibilă și creativă a repertoriului
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  covers:
+  - D3.1
+  prerequisites:
+  - ins.nai-269-xii-d2-4
+- id: ins.nai-269-xii-d3-2
+  domain: D3
+  title: Gestionarea eșecului și a succesului artistic
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.nai-269-xii-d3-1
+- id: ins.nai-269-xii-d3-3
+  domain: D3
+  title: Autoevaluare bazată pe criteriile de evaluare din standardul de performanță
+  serves:
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.nai-269-xii-d3-1
+- id: ins.nai-269-xii-d3-4
+  domain: D3
+  title: Modalități de manageriere a viitoarei cariere artistice
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.nai-269-xii-d3-2
+- id: ins.nai-269-xii-d4-1
+  domain: D4
+  title: Game, studii
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  prerequisites:
+  - ins.nai-269-xii-d1-3
+- id: ins.nai-269-xii-d5-1
+  domain: D5
+  title: Lucrări din repertoriul clasic universal
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4
+  - D5.5
+  - D5.6
+  - D5.7
+  - D5.8
+  - D5.9
+  - D5.10
+  - D5.11
+  - D5.12
+  - D5.13
+  - D5.14
+  - D5.15
+  - D5.16
+  - D5.17
+  - D5.18
+  - D5.19
+  prerequisites:
+  - ins.nai-269-xii-d4-1
+- id: ins.nai-269-xii-d6-1
+  domain: D6
+  title: Lucrări folclorice
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D6.1
+  - D6.2
+  - D6.3
+  - D6.4
+  - D6.5
+  - D6.6
+  - D6.7
+  - D6.8
+  - D6.9
+  - D6.10
+  - D6.11
+  - D6.12
+  - D6.13
+  - D6.14
+  - D6.15
+  - D6.16
+  - D6.17
+  - D6.18
+  - D6.19
+  - D6.20
+  - D6.21
+  - D6.22
+  - D6.23
+  - D6.24
+  - D6.25
+  - D6.26
+  - D6.27
+  - D6.28
+  - D6.29
+  - D6.30
+  - D6.31
+  prerequisites:
+  - ins.nai-269-xii-d4-1

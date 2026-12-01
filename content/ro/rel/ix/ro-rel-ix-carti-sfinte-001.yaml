@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-evca-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-carti-sfinte-001
+title: Cărți sfinte ale religiilor lumii
+concepts:
+- rel.evca-d7-1
+misconceptions:
+- id: carte-sfanta
+  description: Elevul confundă cărțile sfinte ale diferitelor religii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Între religiile monoteiste există legături istorice. Ce parte a Bibliei creștine este în mare parte comună cu textele sfinte ale iudaismului?
+  options:
+  - id: a
+    text: Vechiul Testament
+  - id: b
+    text: Noul Testament
+    feedback: Noul Testament este specific creștinismului; scrierile sale vorbesc despre Isus Hristos și prima comunitate creștină.
+    misconception: carte-sfanta
+  - id: c
+    text: Coranul
+    feedback: Coranul este cartea sfântă a islamului, nu o parte a Bibliei.
+    misconception: carte-sfanta
+  answer:
+    correct:
+    - a
+  on_correct: Vechiul Testament corespunde în mare parte Bibliei ebraice, pe care iudaismul o păstrează ca text sacru.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Potrivește fiecare religie monoteistă cu textul sacru în care își găsește fundamentul.
+  left:
+  - id: l1
+    text: Iudaism
+  - id: l2
+    text: Creștinism
+  - id: l3
+    text: Islam
+  right:
+  - id: r1
+    text: Tora (Pentateuhul)
+  - id: r2
+    text: Biblia, cu Vechiul și Noul Testament
+  - id: r3
+    text: Coranul
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Cele trei religii monoteiste își au rădăcinile în tradiția lui Avraam, dar fiecare are propriile scripturi.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: 'Iudaismul, creștinismul și islamul sunt **religii monoteiste** cu legături istorice și teologice: toate trei îl socotesc pe **Avraam** un înaintaș al credinței. **Tora** cuprinde primele cinci cărți ale Bibliei ebraice și este reluată în **Vechiul Testament**; creștinii adaugă **Noul Testament**. **Coranul** este cartea sfântă a islamului și îi pomenește pe Avraam, Moise și Isus ca profeți.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Care parte a Bibliei creștine nu are corespondent în Biblia ebraică?
+  options:
+  - id: a
+    text: Pentateuhul
+    feedback: Pentateuhul, adică primele cinci cărți, este comun iudaismului și creștinismului.
+    misconception: carte-sfanta
+  - id: b
+    text: Noul Testament
+  - id: c
+    text: Cartea Psalmilor
+    feedback: Psalmii fac parte din Vechiul Testament și din Biblia ebraică.
+    misconception: carte-sfanta
+  answer:
+    correct:
+    - b
+  on_correct: Noul Testament apare doar în Biblia creștină; Vechiul Testament este comun cu iudaismul.
+  review_card: true
+serves:
+- IX.CS.2.2

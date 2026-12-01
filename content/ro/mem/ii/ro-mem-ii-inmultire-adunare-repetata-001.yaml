@@ -1,0 +1,125 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-ii
+grade: II
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-ii-inmultire-adunare-repetata-001
+title: Înmulțirea ca adunare repetată
+concepts:
+- mem.ii-inmultire-100
+misconceptions:
+- id: adunare-factori
+  description: Elevul adună factorii în loc să adune de mai multe ori același număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - II.CS.1.5
+  difficulty: 1
+  prompt: În 3 cutii sunt câte 4 ouă. Care adunare arată câte ouă sunt în total?
+  options:
+  - id: a
+    text: 4 + 3
+    feedback: 4 + 3 adună doar cele două numere. Avem 3 grupe de câte 4.
+    misconception: adunare-factori
+  - id: b
+    text: 4 + 4 + 4
+  - id: c
+    text: 3 + 3
+    feedback: Nu avem doar 2 grupe de câte 3.
+  answer:
+    correct:
+    - b
+  on_correct: 3 grupe de câte 4 se scrie 4 + 4 + 4 sau 3 × 4.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - II.CS.1.5
+  difficulty: 2
+  prompt: Sunt 6 pachete cu câte 5 creioane. Câte creioane sunt în total?
+  answer:
+    value: 30
+  verify:
+    sympy: 6*5
+  hints:
+  - Adună 5 de mai multe ori.
+  - Poți număra din 5 în 5.
+  on_correct: 6 × 5 = 30.
+  on_wrong:
+  - match: 11
+    feedback: 11 este 6 + 5. Trebuie să aduni 5 de 6 ori.
+    misconception: adunare-factori
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - II.CS.1.5
+  difficulty: 2
+  prompt: 7 × 4 = ?
+  answer:
+    value: 28
+  verify:
+    sympy: 7*4
+  hints:
+  - Poți aduna 4 de 7 ori.
+  - Sau poți număra din 4 în 4.
+  on_correct: 7 × 4 = 28.
+  on_wrong:
+  - match: 11
+    feedback: 11 este 7 + 4. Înmulțirea înseamnă adunare repetată.
+    misconception: adunare-factori
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - II.CS.1.5
+  - II.CS.1.6
+  prompt: Înmulțirea este o adunare repetată de același număr. În 3 × 4 = 12, numerele 3 și 4 sunt factori, iar 12 este produsul.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - II.CS.1.5
+  difficulty: 2
+  prompt: Un autobuz are 9 rânduri cu câte 4 scaune. Câte scaune sunt în autobuz?
+  answer:
+    value: 36
+  verify:
+    sympy: 9*4
+  hints:
+  - Câte scaune are un rând?
+  - Înmulțește numărul de rânduri cu numărul de scaune dintr-un rând.
+  on_correct: 9 × 4 = 36.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - II.CS.1.5
+  - II.CS.5.2
+  difficulty: 3
+  prompt: O cutie are 8 ciocolate. Ana cumpără 3 cutii și mănâncă 5 ciocolate. Câte ciocolate rămân?
+  answer:
+    value: 19
+  verify:
+    sympy: 3*8-5
+  hints:
+  - Mai întâi află câte ciocolate sunt în 3 cutii.
+  - Apoi scade ce a mâncat Ana.
+  on_correct: 3 × 8 = 24, apoi 24 − 5 = 19.
+serves:
+- II.CS.1.5
+- II.CS.1.6
+- II.CS.5.2

@@ -1,0 +1,291 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-comert-114-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Comerț, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 114: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Comerț (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_114_Curriculum_clasa_a_X_a_Comert.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 114 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (24 content headings in 3 module domains: 9 + 10 + 5; sub-points are joined in the item; the minimum-resource lists, SPP outcome codes and methodological suggestions are left out; the source spelling, e.g. 'Elemetele', is kept). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision. Repaired on 2026-12-01: the item 'Instrumente de lucru: Fișe de lucru individuale…' of Modulul III, which belongs to the list of material resources and not to the content table, was removed. The 'a)'/'b)' enumerators of the source remain inside items and make the validator's parenthesis check warn; these items are not cut."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 1: Etică și comunicare profesională'
+- id: CG.2
+  text: 'URÎ 3: Utilizarea metodelor, procedeelor și principiilor contabilității'
+- id: CG.3
+  text: 'URÎ 6: Protecția consumatorului, angajatului și a mediului'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Comunicare și etică profesională (78 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Bazele contabilității (78 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Eco-Consumator și Protecția mediului (104 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Comunicare și etică profesională'
+  items:
+  - 'Procesul comunicării: a) Elemetele procesului de comunicare și poziționarea acestora într-o schemă de comunicare; b) Obiectivele și funcțiile comunicării; c) Nivelurile comunicării; d) Structura procesului de comunicare în domeniul comerț'
+  - 'Forme de comunicare: a) Comunicarea verbală; b) Comunicarea nonverbală; c) Comunicarea scrisă; d) Alte forme de comunicare; e) Aplicarea formelor de comunicare în diferite contexte'
+  - 'Mijloace și canale de comunicare: a) Definirea și clasificarea mijloacelor de comunicare; b) Canale de comunicare tradiționale și moderne; c) Criterii de selectare a mijloacelor și canalelor de comunicare în context profesional; d) Comunicare responsabilă în interacțiunile verbale din spațiul fizic și virtual'
+  - 'Comunicarea scrisă: a) Caracteristicile mesajului scris; b) Tipuri de texte utilizate în context profesional; c) Reguli de redactare a mesajului scris; d) Formele comunicării scrise funcționale – proces verbal, minută, memoriu, referat, raport, dare de seamă, invitație, scrisoare; e) Corespondența comercială – cerere de ofertă, ofertă, comandă'
+  - 'Comunicarea nonverbală: a) Definiție, importanța și funcțiile comunicării nonverbale; b) Formele și canalele comunicării nonverbale; c) Limbajul tăcerii; d) Limbajul timpului; e) Limbajul corpului; f) Gestica; g) Tonalitatea vocii; h) Aspectul fizic/ prezența personală; i) Limbajul spațiului; j) Limbajul culorilor'
+  - 'Comunicarea eficientă: a) Actori ce influențează comunicarea; b) Tehnici de ascultare; c) Barierele comunicării și îndepărtarea lor; d) Conflicte și soluționarea lor; e) Dezvoltarea de abilități pentru o comunicare eficientă; f) Comunicare în contexte specific; g) Strategii de comunicare eficientă'
+  - 'Agenda electronică: a) Definiție, importanța și funcțiile unei agende electronice; b) Principalele tipuri de agende electronice; c) Avantajele și dezavantajele utilizării agendei electronice; d) Validitatea informațiilor oferite de agenda electronică; e) Organizarea unei agende electronice'
+  - 'Administrarea corespondenței: a) Tipuri de corespondență; b) Etapele administrării corespondenței; c) Suporturi fizice și instrumente de birotică utilizate în administrarea corespondenței; d) Instrumente și suporturi digitale folosite în administrarea corespondenței; e) Principii de administrare eficientă a corespondenței'
+  - 'Etica profesională: a) Climatul optim la locul de muncă; b) Normele etice și profesionale – necesitatea respectării lor; c) Codul de conduită și maniere la locul de muncă și în societate; d) Principiile eticii profesionale; e) Disciplina în muncă și secretul de serviciu'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Bazele contabilității'
+  items:
+  - 'Procedeele comune disciplinelor economice: a) Evaluarea (definiție, importanță, componente; metode de evaluare: evaluarea la data intrării în entitate, evaluarea la inventar și prezentarea elementelor în bilanț, evaluarea la data ieșirii din entitate, reevaluarea în contabilitate); b) Calculația (definiție, importanță; exemple de calculații); c) Inventarierea (definiție, importanță, scop, obiect; clasificarea inventarierii; principiile inventarierii; organizarea și desfășurarea inventarierii; documentele utilizate în inventarierea gestiunilor)'
+  - Principiile contabile generale
+  - 'Procedeele specifice metodei contabilității: a) Bilanțul contabil (situația poziției financiare): definiție, importanță, funcții, structură (active, datorii și capitaluri proprii); tipuri de modificări bilanțiere; situația performanței financiare (cheltuieli, venituri, rezultate); b) Contul – instrument de înregistrare, calcul și control: definiție, importanță, structură, formă; planul de conturi general'
+  - Regulile de funcționare a conturilor
+  - Dubla înregistrare și corespondența conturilor
+  - Analiza contabilă
+  - Formula și articolul contabil
+  - 'Balanța de verificare: definiție, importanță, funcții; clasificarea balanțelor de verificare; întocmirea balanțelor de verificare; tipuri de erori relevate și nerelevate de balanța de verificare'
+  - 'Prețurile mărfurilor: definiție, caracteristici, clasificare: a) Prețurile en gros; b) Prețurile en detail; c) Reducerile de preț'
+  - 'Documentele specifice operațiilor economice cu mărfuri pe fluxuri operaționale: a) Documente de intrare/recepție mărfuri (factură (e-Factură); notă de recepție constatare de diferențe (NIR-CD)); b) Documente de livrare/vânzare (factura (e-Factură); aviz de însoțire a mărfii; borderou de vânzare; bon fiscal; chitanță; registrul de casă); c) Documente de evidență, mișcare internă și control al gestiunii (raport de gestiune zilnic; fișa de magazie; bon de predare–primire / transfer / restituire)'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Eco-Consumator și Protecția mediului'
+  items:
+  - 'Consumatorul în economia de piață: locul și rolul consumatorului în economia de piață; conceptul de consumator: definirea conceptului de consumator, tipuri de consumatori, comportamentul consumatorului; drepturile consumatorului în România; drepturile consumatorilor la nivel internațional și european; drepturile consumatorilor în mediul digital'
+  - 'Etichetarea și ambalarea ecologică: sisteme de marcare ecologică a produselor; reglementări și norme privind etichetarea ecologică, diferențiate pe tipuri și categorii de produse; ambalarea mărfurilor în raport cu protecția consumatorilor și a mediului; ambalaje biodegradabile: rol, tipuri; impactul ambalajelor asupra mediului înconjurător și promovarea soluțiilor sustenabile'
+  - 'Nemulțumirile consumatorilor de produse și servicii: principii și reguli privind formularea reclamațiilor de către consumatorii de produse și servicii; norme și reglementări privind informarea și educarea consumatorilor în domeniul protecției acestora, cu privire la modalitatea de înlocuire, remediere sau restituire a contravalorii pentru produsele cu defecte; modalități de soluționare a reclamațiilor consumatorilor de produse și servicii; sancțiuni pe tipuri de abateri aplicabile în cazul încălcării drepturilor consumatorilor de către agentul economic'
+  - 'Protecția salariatului: drepturile salariatului în conformitate cu legislația muncii și cu normele de prevenire și stingere a incendiilor (PSI): definire, identificare și aplicare; obligația respectării legislației muncii și a normelor PSI în desfășurarea activităților specifice salariatului; corelarea legislației muncii cu respectarea drepturilor fundamentale ale omului în exercitarea profesiei'
+  - 'Protecția mediului: obligațiile agenților economici în ceea ce privește respectarea legislației și a reglementărilor din domeniul protecției mediului; norme și măsuri de prevenire, protecție și conservare a mediului, aplicabile la locul de muncă; riscurile generate de încălcarea legislației în vigoare în domeniul protecției mediului; sancțiunile aplicabile agenților economici în cazul nerespectării normelor privind protecția mediului'
+concepte:
+- id: prf.114x-d1-1
+  domain: D1
+  title: Procesul comunicării
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.114x-d1-2
+  domain: D1
+  title: Formele de comunicare
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.114x-d1-1
+- id: prf.114x-d1-3
+  domain: D1
+  title: Mijloace și canale de comunicare
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.114x-d1-2
+- id: prf.114x-d1-4
+  domain: D1
+  title: Comunicarea scrisă
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.114x-d1-3
+- id: prf.114x-d1-5
+  domain: D1
+  title: Comunicarea nonverbală
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.114x-d1-4
+- id: prf.114x-d1-6
+  domain: D1
+  title: Comunicarea eficientă
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.114x-d1-5
+- id: prf.114x-d1-7
+  domain: D1
+  title: Agenda electronică
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.114x-d1-6
+- id: prf.114x-d1-8
+  domain: D1
+  title: Administrarea corespondenței
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.114x-d1-7
+- id: prf.114x-d1-9
+  domain: D1
+  title: Etica profesională
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.114x-d1-8
+- id: prf.114x-d2-2
+  domain: D2
+  title: 'Procedeele comune disciplinelor economice: evaluarea, calculația, inventarierea'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.114x-d2-3
+  domain: D2
+  title: Principiile contabile generale
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.114x-d2-2
+- id: prf.114x-d2-4
+  domain: D2
+  title: Bilanțul contabil și contul
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.114x-d2-3
+- id: prf.114x-d2-5
+  domain: D2
+  title: Regulile de funcționare a conturilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.114x-d2-4
+- id: prf.114x-d2-6
+  domain: D2
+  title: Dubla înregistrare și corespondența conturilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.114x-d2-5
+- id: prf.114x-d2-7
+  domain: D2
+  title: Analiza contabilă
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.114x-d2-6
+- id: prf.114x-d2-8
+  domain: D2
+  title: Formula și articolul contabil
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.114x-d2-7
+- id: prf.114x-d2-9
+  domain: D2
+  title: Balanța de verificare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.8
+  prerequisites:
+  - prf.114x-d2-8
+- id: prf.114x-d2-1
+  domain: D2
+  title: 'Prețurile mărfurilor: en gros, en detail, reduceri de preț'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.9
+  prerequisites:
+  - prf.114x-d2-9
+- id: prf.114x-d2-10
+  domain: D2
+  title: Documentele specifice operațiilor economice cu mărfuri
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.10
+  prerequisites:
+  - prf.114x-d2-1
+- id: prf.114x-d3-1
+  domain: D3
+  title: Consumatorul în economia de piață
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.114x-d3-2
+  domain: D3
+  title: Etichetarea și ambalarea ecologică
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.114x-d3-1
+- id: prf.114x-d3-3
+  domain: D3
+  title: Reclamațiile consumatorilor și sancțiunile pentru abateri
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.114x-d3-2
+- id: prf.114x-d3-4
+  domain: D3
+  title: Protecția salariatului
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.114x-d3-3
+- id: prf.114x-d3-5
+  domain: D3
+  title: Protecția mediului la locul de muncă
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.114x-d3-4

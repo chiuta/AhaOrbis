@@ -1,0 +1,161 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-orga-clasica-249-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Orgă clasică (instrument principal, instrument secundar), filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Orgă clasică (instrument principal, instrument secundar), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 249 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 249
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 249) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), as in the source; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+  hours_per_week:
+    XII: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Aprofundarea elementelor de limbaj din textul muzical, corelate cu tehnica instrumentală corespunzătoare
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Redarea lucrării respectând stilul și elementele de tehnică instrumentală asigurând fluiditatea discursului muzical
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Aprofundarea deprinderilor de utilizare a elementelor de limbaj muzical
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Interpretarea creativă a lucrării coordonând mijloacele de expresie muzicală cunoscute
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Diversificarea și îmbogățirea paletei mijloacelor de exprimare în planul nuanțării și expresivității muzicale
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Optimizarea propriei interpretări
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - transpoziție în diferite tonalități, cu diferite formule ritmice
+  - analizarea formelor muzicale ale lucrărilor muzicale studiate
+  - analizarea planurilor dinamice și agogice ale lucrărilor muzicale studiate
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - particularități tehnice ale diferitelor moduri de atac la stilurile studiate
+  - formularea judecăților de valoare despre lucrări audiate/ variante de interpretări
+  - diferențierea prin audiție a diverselor interpretări, în scopul formării propriei versiuni
+- id: D3
+  area: Arte
+  title: Elemente de interpretare instrumentală
+  items:
+  - aspectelor timbrale întâlnite în lucrările abordate
+  - cultivarea unui stil personal și autentic în interpretare.
+  - interpretarea creativă a lucrării, coordonând mijloacele de expresie muzicală
+  - elemente expresive în interpretare
+concepte:
+- id: ins.orga-clasica-249-xii-d1-1
+  domain: D1
+  title: transpoziție în diferite tonalități, cu diferite formule ritmice
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.3
+  covers:
+  - D1.1
+- id: ins.orga-clasica-249-xii-d1-2
+  domain: D1
+  title: analizarea formelor muzicale ale lucrărilor muzicale studiate
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.orga-clasica-249-xii-d1-1
+- id: ins.orga-clasica-249-xii-d1-3
+  domain: D1
+  title: analizarea planurilor dinamice și agogice ale lucrărilor muzicale studiate
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.orga-clasica-249-xii-d1-2
+- id: ins.orga-clasica-249-xii-d2-1
+  domain: D2
+  title: particularități tehnice ale diferitelor moduri de atac la stilurile studiate
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.1
+- id: ins.orga-clasica-249-xii-d2-2
+  domain: D2
+  title: formularea judecăților de valoare despre lucrări audiate/ variante de interpretări
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.orga-clasica-249-xii-d2-1
+- id: ins.orga-clasica-249-xii-d2-3
+  domain: D2
+  title: diferențierea prin audiție a diverselor interpretări, în scopul formării propriei versiuni
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.orga-clasica-249-xii-d2-2
+- id: ins.orga-clasica-249-xii-d3-1
+  domain: D3
+  title: aspectelor timbrale întâlnite în lucrările abordate
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.1
+- id: ins.orga-clasica-249-xii-d3-2
+  domain: D3
+  title: cultivarea unui stil personal și autentic în interpretare.
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.orga-clasica-249-xii-d3-1
+- id: ins.orga-clasica-249-xii-d3-3
+  domain: D3
+  title: interpretarea creativă a lucrării, coordonând mijloacele de expresie muzicală
+  serves:
+  - XII.CS.2.1
+  - XII.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.orga-clasica-249-xii-d3-2
+- id: ins.orga-clasica-249-xii-d3-4
+  domain: D3
+  title: elemente expresive în interpretare
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.orga-clasica-249-xii-d3-3

@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-educatiei-civice-051-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-evaluare-alternativa-051-001
+title: Metode alternative de evaluare
+concepts:
+- ped.v3a051xi-d4-2
+misconceptions:
+- id: conf-evaluare-alternativa
+  description: Elevul confundă autoevaluarea și metodele complementare cu notarea de către profesor sau părinți, ori cu probele tradiționale.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce înseamnă autoevaluarea?
+  options:
+  - id: a
+    text: Profesorul notează lucrarea fără criterii clare
+    feedback: 'Autoevaluarea este făcută de elev, nu de profesor, și se bazează pe criterii clare.'
+    misconception: conf-evaluare-alternativa
+  - id: b
+    text: Părinții decid nota la sfârșitul semestrului
+    feedback: 'Nota nu este decisă de părinți; autoevaluarea înseamnă că elevul își apreciază singur activitatea.'
+    misconception: conf-evaluare-alternativa
+  - id: c
+    text: Elevul își apreciază propria activitate pe baza unor criterii
+  answer:
+    correct:
+    - c
+  on_correct: 'În autoevaluare, elevul își apreciază propria activitate pe baza unor criterii.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Portofoliu
+  - id: l2
+    text: Observare sistematică
+  - id: l3
+    text: Feedback
+  - id: l4
+    text: Interevaluare
+  right:
+  - id: r1
+    text: colecție de lucrări care arată progresul elevului
+  - id: r2
+    text: urmărirea planificată a comportamentului, notată în fișe
+  - id: r3
+    text: informare despre progres, pentru îmbunătățire
+  - id: r4
+    text: elevii își apreciază reciproc lucrările, pe baza unor criterii
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: 'Pe lângă probele scrise și orale, se folosesc metode complementare: **portofoliul**, **observarea sistematică** și **autoevaluarea**. Ele urmăresc progresul atitudinal și comportamental, nu doar cunoștințele.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care dintre următoarele este o metodă alternativă (complementară) de evaluare?
+  options:
+  - id: a
+    text: Portofoliul de lucrări
+  - id: b
+    text: Dictarea unui text
+    feedback: 'Dictarea este o probă scrisă tradițională, nu o metodă alternativă.'
+    misconception: conf-evaluare-alternativa
+  - id: c
+    text: Lucrarea scrisă semestrială
+    feedback: 'Lucrarea scrisă este o probă tradițională, nu o metodă alternativă.'
+    misconception: conf-evaluare-alternativa
+  answer:
+    correct:
+    - a
+  on_correct: 'Portofoliul adună lucrările elevului și arată progresul în timp.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-religii-antice-001
+title: 'Religia Egiptului antic: zei, faraon și viața de apoi'
+concepts:
+- rel.rc-d4-3
+misconceptions:
+- id: egipt-un-singur-zeu
+  description: Elevul crede că egiptenii antici venerau un singur zeu sau că faraonul era un om obișnuit, fără rol religios.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Care era rolul faraonului în religia Egiptului antic?
+  options:
+  - id: a
+    text: conducător considerat intermediar între zei și oameni, legat de zeul Horus
+  - id: b
+    text: un preot obișnuit, fără legătură cu zeii
+    feedback: Faraonul avea un statut sacru, nu era un simplu preot.
+    misconception: egipt-un-singur-zeu
+  - id: c
+    text: un om care respingea religia oficială
+    feedback: Faraonul susținea religia oficială, nu o respingea.
+    misconception: egipt-un-singur-zeu
+  answer:
+    correct:
+    - a
+  on_correct: Faraonul era văzut ca o punte între lumea zeilor și a oamenilor.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Sortează elementele după legătura lor cu religia egipteană.
+  items:
+  - id: i1
+    text: mumificarea
+  - id: i2
+    text: piramida-mormânt
+  - id: i3
+    text: Osiris, zeul lumii de dincolo
+  - id: i4
+    text: Isis, zeița magiei și a familiei
+  categories:
+  - id: c1
+    text: practică funerară
+  - id: c2
+    text: zeitate
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Religia egipteană lega zeii de ritualurile pentru viața de apoi.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: '**Religia Egiptului antic** era politeistă: zei ca Ra (soarele), Osiris (lumea de dincolo) și Isis. Egiptenii credeau într-o **viață de apoi**, de aceea își mumificau morții, construiau morminte și puneau lângă ei obiecte și texte funerare, precum **Cartea Morților**. Faraonul avea rol religios și politic.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: De ce își mumificau egiptenii morții?
+  options:
+  - id: a
+    text: pentru că nu aveau altă cale de a-i îngropa
+    feedback: Mumificarea avea sens religios, nu era o necesitate practică.
+    misconception: egipt-un-singur-zeu
+  - id: b
+    text: credeau că trupul păstrat este necesar în viața de apoi
+  - id: c
+    text: ca să-i dea faraonului o putere politică
+    feedback: Practica era legată de credința în viața de apoi.
+    misconception: egipt-un-singur-zeu
+  answer:
+    correct:
+    - b
+  on_correct: Mumificarea exprima credința în viața de apoi.
+  review_card: true
+serves:
+- IX.CS.2.2

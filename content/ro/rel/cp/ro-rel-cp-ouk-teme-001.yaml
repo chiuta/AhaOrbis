@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ouk-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10oukcp-d1-2
+id: ro-rel-cp-ouk-teme-001
+title: Sunt copilul lui Dumnezeu și al părinților mei
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Tema „Sunt copilul lui Dumnezeu și al părinților mei” face parte, în programa de la clasa pregătitoare, din domeniul...
+  options:
+  - id: a
+    text: Dumnezeu se face cunoscut omului
+    feedback: 'Aceasta este altă temă a programei: aici sunt, de exemplu, „Dumnezeu ne-a dăruit o lume frumoasă”.'
+    misconception: amestec-domenii
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  answer:
+    correct:
+    - b
+  on_correct: Tema este în domeniul „Iubirea lui Dumnezeu și răspunsul omului”.
+  serves:
+  - CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Sunt copilul lui Dumnezeu și al părinților mei
+  - id: i2
+    text: Omul este cea mai importantă ființă de pe pământ
+  - id: i3
+    text: Dumnezeu ne-a dăruit o lume frumoasă
+  - id: i4
+    text: Iisus Hristos iubește copiii
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două teme țin de „Iubirea lui Dumnezeu și răspunsul omului”, ultimele două de „Dumnezeu se face cunoscut omului”.
+  serves:
+  - CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Iubirea lui Dumnezeu și răspunsul omului** (clasa pregătitoare), programa enumeră, printre altele: Omul este cea mai importantă ființă de pe pământ; Sunt copilul lui Dumnezeu și al părinților mei; Ce înseamnă să fiu creștin; Cum vorbesc cu cei din jur; Ce simt față de ceilalți.'
+  serves:
+  - CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme NU face parte din domeniul „Iubirea lui Dumnezeu și răspunsul omului”?
+  options:
+  - id: a
+    text: Dumnezeu ne-a dăruit o lume frumoasă
+  - id: b
+    text: Omul este cea mai importantă ființă de pe pământ
+    feedback: Este o temă a acestui domeniu.
+  - id: c
+    text: Sunt copilul lui Dumnezeu și al părinților mei
+    feedback: Este o temă a acestui domeniu.
+  answer:
+    correct:
+    - a
+  on_correct: „Dumnezeu ne-a dăruit o lume frumoasă” este în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - CS.1.2
+serves:
+- CS.1.2

@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-geo-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-geo-vii-densitatea-populatiei-001
+title: 'Densitatea populației: cât de aglomerat este un stat?'
+concepts:
+- geo.vii-d1-2
+- geo.vii-d1-1
+misconceptions:
+- id: densitate-invers
+  description: Elevul împarte suprafața la populație în loc de populație la suprafață.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.2.2
+  difficulty: 1
+  prompt: 'Densitatea populației se calculează ca:'
+  options:
+  - id: a
+    text: numărul de locuitori împărțit la suprafață (loc./km²)
+  - id: b
+    text: suprafața împărțită la numărul de locuitori
+    feedback: Aceasta ar da km² pe locuitor, nu locuitori pe km².
+    misconception: densitate-invers
+  - id: c
+    text: numărul de locuitori înmulțit cu suprafața
+    feedback: Densitatea este un raport, nu un produs.
+  answer:
+    correct:
+    - a
+  on_correct: Densitatea = populația / suprafața.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.2.2
+  difficulty: 1
+  prompt: Un stat are **60 000 000** de locuitori și o suprafață de **300 000 km²**. Care este densitatea, în loc./km²?
+  answer:
+    value: 200
+  verify:
+    sympy: 60000000/300000
+  hints:
+  - Împarte populația la suprafață.
+  on_correct: $60\,000\,000 / 300\,000 = 200$ loc./km².
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.2.2
+  prompt: '**Densitatea populației** arată câți locuitori revin, în medie, pe un km². Statele cu aceeași populație pot avea densități foarte diferite dacă suprafețele lor diferă.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.4.2
+  difficulty: 2
+  prompt: Un stat are **45 000 000** de locuitori și **150 000 km²**. Care este densitatea, în loc./km²?
+  answer:
+    value: 300
+  verify:
+    sympy: 45000000/150000
+  hints:
+  - Împarte populația la suprafață.
+  on_correct: $45\,000\,000 / 150\,000 = 300$ loc./km².
+  review_card: true
+serves:
+- VII.CS.2.2
+- VII.CS.4.2

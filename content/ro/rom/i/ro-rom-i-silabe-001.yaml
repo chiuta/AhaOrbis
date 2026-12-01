@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-primar-i
+grade: I
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-i-silabe-001
+title: 'Bate din palme: silabele'
+concepts:
+- rom.sunete-silabe
+misconceptions:
+- id: silabe-litere
+  description: Elevul numără literele în loc de silabe.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - I.CS.1.3
+  difficulty: 1
+  prompt: Bate din palme la fiecare silabă din cuvântul **masă** (ma-să). Câte silabe are?
+  answer:
+    value: 2
+  verify:
+    sympy: '2'
+  hints:
+  - 'Rostește rar: ma... să.'
+  on_correct: ma-să are 2 silabe.
+  on_wrong:
+  - match: 4
+    feedback: Ai numărat literele. Numărăm silabele, adică loviturile de palme.
+    misconception: silabe-litere
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - I.CS.1.3
+  difficulty: 1
+  prompt: Pune silabele în ordine, ca să formezi cuvântul **bucurie**.
+  items:
+  - id: e1
+    text: bu
+  - id: e2
+    text: cu
+  - id: e3
+    text: ri
+  - id: e4
+    text: e
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: 'bu-cu-ri-e: cuvântul se aude în patru părți.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - I.CS.1.3
+  prompt: 'O **silabă** este o parte a cuvântului pe care o rostim dintr-o singură suflare. Fiecare silabă are cel puțin o vocală: **ma-să**, **fe-reas-tră**.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - I.CS.1.3
+  difficulty: 1
+  prompt: Câte silabe are cuvântul **fereastră** (fe-reas-tră)?
+  answer:
+    value: 3
+  verify:
+    sympy: '3'
+  hints:
+  - Bate din palme la fiecare parte.
+  on_correct: fe-reas-tră are 3 silabe.
+  review_card: true
+serves:
+- I.CS.1.3

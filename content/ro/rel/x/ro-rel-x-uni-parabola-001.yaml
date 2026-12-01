@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-uni-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-uni-parabola-001
+title: Niceea și întrebarea despre Isus
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: unitarian-fara-isus
+  description: Elevul crede că teologia unitariană îl respinge pe Isus, nu doar formularea trinitară a doctrinei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Unde s-a ținut primul conciliu ecumenic, în anul 325?
+  options:
+  - id: a
+    text: Calcedon
+    feedback: Calcedonul a găzduit conciliul din 451, despre cele două firi ale lui Hristos.
+  - id: b
+    text: Niceea
+  - id: c
+    text: Roma
+    feedback: Primele concilii ecumenice s-au ținut în Răsărit, în orașe din Asia Mică și de lângă Constantinopol.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: la Niceea (325) s-a răspuns învățăturii lui Arie și s-a formulat prima parte a Crezului.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care era miezul controversei dintre Arie și episcopul Alexandru?
+  options:
+  - id: a
+    text: Dacă Fiul este veșnic și de o ființă cu Tatăl, sau creat
+  - id: b
+    text: Cum trebuie tradusă Biblia din greacă în limba latină și cine are dreptul s-o copieze
+    feedback: Controversa arianică nu privea traducerea Bibliei, ci natura Fiului.
+  - id: c
+    text: Când și cum trebuie stabilită data sărbătorii Paștelui în toate Bisericile
+    feedback: Data Paștelui a fost tratată și la Niceea, dar controversa lui Arie privea natura Fiului față de Tatăl.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Arie susținea că Fiul a fost creat, iar Niceea a afirmat că este „de o ființă” cu Tatăl.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Conciliile ecumenice au precizat învățătura despre Isus: **Niceea (325)** a afirmat că Fiul este de aceeași ființă cu Tatăl, **Constantinopol (381)** a completat învățătura despre Duhul Sfânt, iar **Calcedon (451)** a vorbit despre cele două firi, divină și umană, ale lui Hristos. **Teologia unitariană**, în tradiția Bisericii Unitariene din Transilvania (secolul al XVI-lea, în jurul lui Francisc David), afirmă un singur Dumnezeu și îl cinstește pe Isus ca învățător și model moral, fără a primi doctrina trinitară în formularea conciliilor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Care formulare descrie corect poziția unitariană față de Isus?
+  options:
+  - id: a
+    text: Îl cinstesc pe Isus, dar nu primesc doctrina Treimii în formula conciliilor
+  - id: b
+    text: Resping orice legătură cu Isus, cu Noul Testament și cu învățătura creștină
+    feedback: Unitarienii îl cinstesc pe Isus și citesc Noul Testament; diferența privește formularea doctrinei despre Treime.
+    misconception: unitarian-fara-isus
+  - id: c
+    text: Primesc fără nicio deosebire toate hotărârile și formulările conciliilor ecumenice
+    feedback: Tocmai formulările trinitare ale conciliilor nu sunt primite în tradiția unitariană.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: diferența este în doctrina trinitară, nu în respectul pentru persoana lui Isus.'
+  review_card: true
+serves:
+- X.CS.1.1

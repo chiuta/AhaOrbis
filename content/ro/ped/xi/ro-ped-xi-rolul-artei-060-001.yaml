@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-educatie-prin-arte-060-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-rolul-artei-060-001
+title: Rolul artei în educația copilului
+concepts:
+- ped.v3a060xi-d1-1
+misconceptions:
+- id: conf-rolul-artei
+  description: Elevul atribuie artei un rol greșit în educație sau confundă elementele limbajelor artistice (vizual, muzical, teatral).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care este un rol al artei în educația copilului?
+  options:
+  - id: a
+    text: Dezvoltarea creativității și a exprimării emoțiilor
+  - id: b
+    text: Înlocuirea tuturor celorlalte discipline școlare
+    feedback: 'Arta completează celelalte discipline, nu le înlocuiește.'
+    misconception: conf-rolul-artei
+  - id: c
+    text: Pedepsirea severă a greșelilor copilului
+    feedback: 'Arta susține exprimarea liberă, nu pedepsirea greșelilor.'
+    misconception: conf-rolul-artei
+  answer:
+    correct:
+    - a
+  on_correct: 'Arta dezvoltă creativitatea și ajută copilul să își exprime emoțiile.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Linie
+  - id: l2
+    text: Ritm
+  - id: l3
+    text: Dramatizare
+  - id: l4
+    text: Colaj
+  right:
+  - id: r1
+    text: element al limbajului vizual
+  - id: r2
+    text: element al limbajului muzical
+  - id: r3
+    text: interpretarea de roluri într-o poveste
+  - id: r4
+    text: tehnică plastică de lipire a unor elemente
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  prompt: Arta contribuie la **creativitate**, sensibilitate estetică și exprimarea emoțiilor. Un viitor cadru didactic recunoaște elementele limbajelor artistice (vizual, muzical, teatral) și le folosește în activități adaptate vârstei.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care sunt elemente de bază ale limbajului muzical?
+  options:
+  - id: a
+    text: Linia, culoarea și perspectiva
+    feedback: 'Linia, culoarea și perspectiva sunt elemente ale limbajului vizual.'
+    misconception: conf-rolul-artei
+  - id: b
+    text: Gestul, mimica și mișcarea scenică
+    feedback: 'Gestul, mimica și mișcarea scenică sunt elemente ale limbajului teatral.'
+    misconception: conf-rolul-artei
+  - id: c
+    text: Melodia, ritmul, tempo-ul, intensitatea
+  answer:
+    correct:
+    - c
+  on_correct: 'Melodia, ritmul, tempo-ul și intensitatea sunt elemente ale limbajului muzical.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.2.2

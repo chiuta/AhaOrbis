@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-contrapunct-279-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-x-contrapunct-279-001
+title: 'Duratele mari în contrapunctul vocal: brevis, nota întreagă și doimea'
+concepts:
+- tmz.contrapunct-279-x-d1-1
+- tmz.contrapunct-279-x-d1-2
+- tmz.contrapunct-279-x-d1-3
+misconceptions:
+- id: durate-confundate
+  description: Elevul confundă valorile duratelor mari din contrapunctul vocal (de exemplu brevis cu nota întreagă).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: În contrapunctul vocal, care este raportul dintre un brevis și o notă întreagă?
+  options:
+  - id: a
+    text: brevis = 2 note întregi
+  - id: b
+    text: brevis = 1/2 notă întreagă
+    feedback: Brevisul este mai lung decât nota întreagă, nu mai scurt.
+    misconception: durate-confundate
+  - id: c
+    text: brevis = 4 note întregi
+    feedback: Brevisul are doar de două ori durata notei întregi.
+    misconception: durate-confundate
+  answer:
+    correct:
+    - a
+  on_correct: Brevisul durează cât două note întregi.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Sortează duratele după mărime.
+  items:
+  - id: i1
+    text: brevis
+  - id: i2
+    text: doime
+  - id: i3
+    text: optime
+  - id: i4
+    text: pătrime
+  categories:
+  - id: c1
+    text: durate mari
+  - id: c2
+    text: durate mici
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Brevisul și doimea sunt durate mari folosite în construcția melodică; optimea și pătrimea sunt durate mici.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  prompt: 'În contrapunctul vocal se folosesc **durate mari**: **brevis** (două note întregi), **nota întreagă** și **doimea** (jumătate din nota întreagă). În contrapunctul cu **cantus firmus**, o melodie dată, în valori lungi, este însoțită de o a doua voce; în prima specie, linia adăugată mișcă notă contra notă, cu aceeași durată ca cantus firmus.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 2
+  prompt: Câte doimi încap într-un brevis?
+  answer:
+    value: 4
+  verify:
+    sympy: '4'
+  hints:
+  - Un brevis are două note întregi, iar fiecare notă întreagă are două doimi.
+  on_correct: $2\cdot2=4$ doimi.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

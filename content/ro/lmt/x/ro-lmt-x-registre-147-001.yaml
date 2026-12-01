@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-ped-primar-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registre-147-001
+title: 'Registrul învățătorului: instrucțiuni și feedback pentru elevi mici (ucraineană)'
+concepts:
+- lmt.uk147-d2-1
+- lmt.uk147-d2-5
+misconceptions:
+- id: un-singur-registru
+  description: Elevul folosește același stil în instrucțiunile către elevii mici și în limbajul academic.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Scrii pe tablă o instrucțiune pentru elevii din clasa a II-a. Care este potrivită?
+  options:
+  - id: a
+    text: Прочитай речення. Підкресли слова-назви предметів.
+  - id: b
+    text: Здійсніть прочитання речення та підкреслення іменників згідно з правилом.
+    feedback: Limbajul birocratic nu este accesibil unui elev de clasa a II-a.
+    misconception: un-singur-registru
+  - id: c
+    text: Ну, там щось прочитайте й підкресліть, що знаєте.
+    feedback: Este vagă; elevul nu știe ce are de făcut.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: Instrucțiunile pentru elevii mici sunt scurte, cu o singură acțiune pe propoziție.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Sortează instrucțiunile pentru clasa a II-a.
+  items:
+  - id: i1
+    text: Прочитай слово.
+  - id: i2
+    text: Прочитай речення, знайди підмет, підкресли присудок, склади схему й запиши висновок.
+  - id: i3
+    text: Запиши слово в зошит.
+  - id: i4
+    text: Виконайте аналіз, зробіть синтез і обґрунтуйте висновок.
+  categories:
+  - id: c1
+    text: potrivită pentru elevii mici
+  - id: c2
+    text: prea încărcată sau prea academică
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Instrucțiunile scurte, cu o acțiune, sunt potrivite; cele cu multe sarcini sau cu termeni academici încarcă elevii mici.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: 'Pentru învățătorul de la clasele primare, **stilul se adaptează publicului-țintă**: elevi mici (instrucțiuni scurte, cuvinte uzuale, un singur pas), părinți (formal, politicos) și colegi (precis). În ucraineană, imperativul politicos către elevi (*Прочитай*, *Запиши*) se completează cu un ton încurajator, nu cu limbaj administrativ.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Un elev a găsit corect substantivele. Ce feedback scrii în caiet?
+  options:
+  - id: a
+    text: Ти правильно знайшов іменники. Спробуй ще раз у другому реченні.
+  - id: b
+    text: Погано.
+    feedback: Nu spune ce a greșit sau ce a reușit și descurajează elevul.
+    misconception: un-singur-registru
+  - id: c
+    text: Дослідження виявило, що працю виконано неякісно.
+    feedback: Tonul academic nu se potrivește unui elev mic.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: Feedbackul pentru un elev mic este concret, încurajator și într-un limbaj simplu.
+  review_card: true
+serves:
+- X.CS.2.1

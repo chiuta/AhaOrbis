@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-de-caracter-306-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-dans-de-caracter-306-001
+title: 'Structura programei: Dans de caracter, clasa a XI-a'
+concepts:
+- dan.dans-de-caracter-306-xi-d1-1
+- dan.dans-de-caracter-306-xi-d2-2
+- dan.dans-de-caracter-306-xi-d2-3
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Pregătești o fișă de lucru la Dans de caracter și vrei s-o legi de competența specifică «Identifică particularitățile stilistice ale fiecărui dans de caracter». Pe care competență generală din programa clasei a XI-a se sprijină ea (XI.CS.1.1)?
+  options:
+  - id: a
+    text: Explorează expresivitatea și caracterul specific al diferitelor dansuri de caracter în combinații la bară și la centrul sălii
+    feedback: Aceasta este CG.2; XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Dobândește noțiuni despre originile, stilurile și ritmurile dansurilor de caracter
+  - id: c
+    text: Interpretează partituri coregrafice în care respectă stilul, ritmul și tradiția dansului de caracter
+    feedback: Aceasta este CG.3; XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: Da, programa așază XI.CS.1.1 la CG.1 — «Dobândește noțiuni despre originile, stilurile și ritmurile dansurilor de caracter».
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: 'Care dintre aceste competențe specifice din programa clasei a XI-a se leagă de CG.2: «Explorează expresivitatea și caracterul specific al diferitelor dansuri de caracter în combinații la bară și la centrul sălii»?'
+  options:
+  - id: a
+    text: Identifică particularitățile stilistice ale fiecărui dans de caracter
+    feedback: XI.CS.1.1 se leagă de CG.1, nu de CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: Integrează în execuție elemente expresive (gest, privire, postură)
+  - id: c
+    text: Contribuie creativ la realizarea unei compoziții colective
+    feedback: XI.CS.3.3 se leagă de CG.3, nu de CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: XI.CS.2.2 («Integrează în execuție elemente expresive (gest, privire, postură)») se leagă de CG.2 în programa de Dans de caracter.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.2
+  prompt: 'Ca să te orientezi în programa de **Dans de caracter**, clasa a XI-a (anexa nr. 306), ține minte două lucruri. Disciplina are 1 oră pe săptămână în această clasă. Primul: cele 9 competențe specifice sunt împărțite între 3 competențe generale, iar cifra din mijlocul codului arată grupul (de pildă XI.CS.3.2 aparține de CG.3). Al doilea: conținutul are 3 domenii, între care «Expresivitate și stil», «Fraze coregrafice și repertoriu de caracter», «Colaborare în grup», în care îți încadrezi fiecare temă înainte să alegi competența pe care o exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 3
+  prompt: Câte competențe specifice din programa clasei a XI-a la Dans de caracter se leagă de CG.3?
+  options:
+  - id: a
+    text: '3'
+  - id: b
+    text: '4'
+    feedback: 'Numără din nou în programă: sub CG.3 sunt 3 competențe specifice, nu 4.'
+  - id: c
+    text: '2'
+    feedback: 'Numără din nou în programă: sub CG.3 sunt 3 competențe specifice, nu 2.'
+  answer:
+    correct:
+    - a
+  on_correct: Sub CG.3 programa grupează 3 competențe specifice (din totalul de 9).
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.2.2
+- XI.CS.3.1
+- XI.CS.3.2

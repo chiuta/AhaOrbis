@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-cs-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-xii-improvizatie-001
+title: Improvizația dirijată pe o temă emoțională
+concepts:
+- mus.cs-xii-d1-2
+misconceptions:
+- id: improvizatie-haos
+  description: Elevul crede că improvizația înseamnă a cânta fără nicio regulă sau temă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: Ce este o *improvizație dirijată*?
+  options:
+  - id: a
+    text: o creație spontană, pornind de la o temă dată
+  - id: b
+    text: interpretarea unei partituri fără nicio modificare
+    feedback: Aceasta este execuția unei partituri fixe.
+  - id: c
+    text: sunete aleatorii fără temă
+    feedback: Improvizația dirijată are o temă (de ex. așteptare, tensiune).
+    misconception: improvizatie-haos
+  answer:
+    correct:
+    - a
+  on_correct: Improvizația dirijată este spontană, dar condusă de o temă.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Ordonează etapele unei improvizații dirijate.
+  items:
+  - id: e1
+    text: alegi tema emoțională
+  - id: e2
+    text: explorezi sunete sau ritmuri
+  - id: e3
+    text: sincronizezi sunetul cu gestul
+  - id: e4
+    text: reflectezi asupra efectului
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Tema vine prima, iar reflecția asupra efectului la sfârșit.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  prompt: Improvizația dirijată pornește de la o **temă emoțională** (așteptare, tensiune, libertate); vocea, instrumentul și mișcarea se sincronizează în spațiul scenic.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: Care este punctul de plecare al unei improvizații dirijate?
+  options:
+  - id: a
+    text: sunete alese la întâmplare, fără nicio temă
+    feedback: Improvizația dirijată pornește de la o temă, nu de la hazard.
+    misconception: improvizatie-haos
+  - id: b
+    text: o temă emoțională
+  - id: c
+    text: o partitură completă
+    feedback: Partitura fixă exclude improvizația.
+  answer:
+    correct:
+    - b
+  on_correct: Tema emoțională orientează improvizația.
+  review_card: true
+serves:
+- XII.CS.1.2

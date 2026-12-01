@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-contrapunct-279-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-xii-contrapunct-279-001
+title: 'Basul general și raporturile consonante cu melodia'
+concepts:
+- tmz.contrapunct-279-xii-d1-1
+- tmz.contrapunct-279-xii-d1-2
+- tmz.contrapunct-279-xii-d1-3
+misconceptions:
+- id: consonanta-gresita
+  description: Elevul încadrează greșit intervalele în consonante perfecte, imperfecte și disonante.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: Ce este basul general (basso continuo) în muzica barocă?
+  options:
+  - id: a
+    text: o linie de bas cifrată, cu armonia realizată de acompaniatori
+  - id: b
+    text: o melodie solistică acută, cântată fără acompaniament
+    feedback: Basul general este o linie gravă, nu o melodie acută.
+    misconception: consonanta-gresita
+  - id: c
+    text: un bas fără armonie, cântat doar la unison permanent
+    feedback: Cifrajul indică acordurile ce se realizează deasupra basului.
+    misconception: consonanta-gresita
+  answer:
+    correct:
+    - a
+  on_correct: Basul general este suportul armonic al epocii baroce; cifrele indică acordurile.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.3
+  difficulty: 2
+  prompt: Sortează intervalele dintre melodie și bas.
+  items:
+  - id: i1
+    text: octavă
+  - id: i2
+    text: cvintă perfectă
+  - id: i3
+    text: terță
+  - id: i4
+    text: sextă
+  - id: i5
+    text: secundă
+  - id: i6
+    text: septimă
+  categories:
+  - id: c1
+    text: consonanță perfectă
+  - id: c2
+    text: consonanță imperfectă
+  - id: c3
+    text: disonanță
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+      i5: c3
+      i6: c3
+  on_correct: Octava și cvinta perfectă sunt consonanțe perfecte, terțele și sextele sunt imperfecte, iar secundele și septimele sunt disonanțe.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.3
+  prompt: '**Basul general** este linia gravă care susține armonia: deasupra lui, claviaturistul realizează acorduri după **cifraj** (numere sub sau deasupra notei). Între melodie și bas se preferă **consonanțele**: perfecte (unison, cvintă, octavă) și imperfecte (terțe, sexte). Disonanțele se tratează, adică se pregătesc și se rezolvă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 2
+  prompt: Ce indică cifrul 6 deasupra unei note de bas?
+  options:
+  - id: a
+    text: un acord în prima răsturnare (acord de sextă)
+  - id: b
+    text: un acord în poziție fundamentală, cu septimă
+    feedback: Poziția fundamentală nu are nevoie de cifru 6.
+    misconception: consonanta-gresita
+  - id: c
+    text: o pauză de șase timpi
+    feedback: Cifrul nu indică o durată, ci intervalul deasupra basului.
+    misconception: consonanta-gresita
+  answer:
+    correct:
+    - a
+  on_correct: Cifrul 6 cere o sextă deasupra basului, deci acordul este în prima răsturnare.
+  review_card: true
+serves:
+- XII.CS.1.2
+- XII.CS.1.3
+- XII.CS.1.1

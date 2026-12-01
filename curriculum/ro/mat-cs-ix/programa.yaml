@@ -1,0 +1,474 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-cs-ix
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: cs
+  title: Matematică, clasele IX–XII, profilul real, specializarea științe ale naturii (TC+CS) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 3
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică, clasele a IX-a – a XII-a, trunchi comun și curriculum de specialitate (TC+CS), profilul real, specializarea științe ale naturii – anexa nr. 28
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 28
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: All 6 CG, all 42 CS of class IX, the weekly hours (TC+CS 3 h, from the presentation note) and the content table of class IX were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 28). Domains are the numbered themes of the content table; items are its 'x' bullets, cut where the text layer garbled formulas (mathematical symbols) and with footnote markers removed; the notes under the themes are not modelled. A theme without bullets is modelled as one item carrying its title. Concept-to-CS links are the project's own layer (assigned in rotation so that every CS is served). Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled).
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Identificarea caracteristicilor tipurilor de numere utilizate în algebră și a formei de scriere a unui număr real în diverse contexte
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea propozițiilor elementare din care este alcătuit un enunț matematic
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Identificarea elementelor caracteristice ale unui polinom
+- id: IX.CS.1.4
+  cg: CG.1
+  text: Identificarea elementelor specifice progresiilor în contexte variate
+- id: IX.CS.1.5
+  cg: CG.1
+  text: Identificarea datelor și a relațiilor care apar în configurații geometrice date
+- id: IX.CS.1.6
+  cg: CG.1
+  text: Identificarea unor proprietăți ale funcțiilor, pe baza reprezentării grafice a acestora
+- id: IX.CS.1.7
+  cg: CG.1
+  text: Identificarea punctelor asociate unor măsuri în radiani pe cercul trigonometric și pe graficele funcțiilor trigonometrice
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Prelucrarea unor date numerice din contexte matematice și/sau cotidiene
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Aplicarea relațiilor logice pentru prelucrarea datelor matematice folosind propoziții și cuantificatori – Stabilirea valorii de adevăr a unei propoziții obținute prin înlocuirea variabilei/variabilelor unui predicat cu un element/ mai multe elemente din domeniul de definiție – Asocierea operatorilor logici adecvați (și/sau/non/implică/echivalent) unui enunț matematic – Negarea unui enunț format din două propoziții legate printr-un operator logic
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Aplicarea unor reguli de calcul cu polinoame
+- id: IX.CS.2.4
+  cg: CG.2
+  text: Efectuarea de calcule pentru determinarea elementelor progresiilor aritmetice sau geometrice, utilizând formule specifice
+- id: IX.CS.2.5
+  cg: CG.2
+  text: Utilizarea datelor matematice de tip cantitativ, calitativ și structural dintr-o configurație geometrică
+- id: IX.CS.2.6
+  cg: CG.2
+  text: Descrierea unor proprietăți ale unei funcții, utilizând reprezentarea grafică a acesteia
+- id: IX.CS.2.7
+  cg: CG.2
+  text: Stabilirea unor caracteristici calitative/cantitative folosind funcții trigonometrice
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Utilizarea algoritmilor specifici și a proprietăților operațiilor cu numere reale extrase din diverse contexte
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Utilizarea logicii matematice în formularea de propoziții și verificarea raționamentelor
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Utilizarea de algoritmi pentru efectuarea calculelor cu polinoame
+- id: IX.CS.3.4
+  cg: CG.3
+  text: Utilizarea formulelor matematice pentru determinarea unor termeni și a sumelor unor termeni consecutivi ai unei progresii aritmetice sau geometrice
+- id: IX.CS.3.5
+  cg: CG.3
+  text: Aplicarea formulelor și a algoritmilor de bază ai geometriei analitice pentru a rezolva probleme teoretice și practice
+- id: IX.CS.3.6
+  cg: CG.3
+  text: Utilizarea aplicațiilor digitale pentru reprezentarea grafică a unor funcții în vederea extragerii unor informații referitoare la valori relevante ale acestora
+- id: IX.CS.3.7
+  cg: CG.3
+  text: Aplicarea formulelor trigonometrice de bază în rezolvarea problemelor
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Folosirea limbajului și a simbolurilor matematice pentru formularea relațiilor și a pașilor de rezolvare în contextul numerelor reale
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Exprimarea raționamentelor matematice în limbaj specific logicii matematice (propoziții/predicate, operații, cuantificatori)
+- id: IX.CS.4.3
+  cg: CG.4
+  text: Utilizarea limbajului specific polinoamelor în redactarea demersului de rezolvare a problemelor în care intervin acestea
+- id: IX.CS.4.4
+  cg: CG.4
+  text: Transpunerea în limbaj specific a unor situații cotidiene care conduc la progresii aritmetice sau geometrice
+- id: IX.CS.4.5
+  cg: CG.4
+  text: Utilizarea limbajului specific în redactarea demersului de rezolvare a problemelor de geometrie analitică
+- id: IX.CS.4.6
+  cg: CG.4
+  text: Transpunerea în limbaj matematic a informațiilor obținute din compararea unor grafice de funcții
+- id: IX.CS.4.7
+  cg: CG.4
+  text: Exprimarea în limbajul trigonometriei a datelor și relațiilor din configurații geometrice, în contexte variate
+- id: IX.CS.5.1
+  cg: CG.5
+  text: Interpretarea proprietăților numerelor reale în situații date
+- id: IX.CS.5.2
+  cg: CG.5
+  text: Analizarea relațiilor logice dintre componentele unui enunț matematic asociat unei situații date
+- id: IX.CS.5.3
+  cg: CG.5
+  text: Analizarea metodelor de rezolvare a unor probleme în studiul polinoamelor
+- id: IX.CS.5.4
+  cg: CG.5
+  text: Analizarea unei situații cotidiene descrise printr-o progresie aritmetică sau geometrică
+- id: IX.CS.5.5
+  cg: CG.5
+  text: Analizarea pozițiilor relative a dreptelor și/sau cercurilor, interpretând semnificația acestora în contexte practice
+- id: IX.CS.5.6
+  cg: CG.5
+  text: Analizarea proprietăților unei funcții prin corelarea informațiilor desprinse din diferite reprezentări/descrieri ale acesteia
+- id: IX.CS.5.7
+  cg: CG.5
+  text: Analizarea modului optim de determinare a ariilor unor figuri geometrice folosind formule trigonometrice
+- id: IX.CS.6.1
+  cg: CG.6
+  text: Modelarea unor situații concrete utilizând proprietăți ale numerelor reale
+- id: IX.CS.6.2
+  cg: CG.6
+  text: Modelarea unei situații date utilizând elemente de logică matematică
+- id: IX.CS.6.3
+  cg: CG.6
+  text: Modelarea matematică a unor probleme practice utilizând polinoame, în context intra și interdisciplinar (fizică, chimie, biologie)
+- id: IX.CS.6.4
+  cg: CG.6
+  text: "Modelarea matematică a unor situații cotidiene utilizând progresii – Determinarea impactului schimbării unui element/caracteristică a unui fenomen descris printr-o progresie (de exemplu, schimbarea sumei economisite lunar, schimbarea dobânzii compuse a unui depozit bancar)"
+- id: IX.CS.6.5
+  cg: CG.6
+  text: Modelarea matematică a unor experimente din domeniul științelor naturii (biologie, fizică, chimie), utilizând elemente de geometrie analitică
+- id: IX.CS.6.6
+  cg: CG.6
+  text: Modelarea prin intermediul funcțiilor a unor fenomene/contexte din viața cotidiană
+- id: IX.CS.6.7
+  cg: CG.6
+  text: Modelarea matematică a unor situații practice care implică concepte trigonometrice
+domenii:
+- id: D1
+  area: Matematică
+  title: Mulțimea numerelor reale
+  items:
+  - 'Structura algebrică: operații algebrice cu numere reale, proprietăți; formule de calcul prescurtat: (a ± b)³ = a³ ± 3a²b + 3ab² ± b³, a³ + b³ = (a + b)(a² − ab + b²), a³ − b³ = (a − b)(a² + ab + b²); raționalizarea numitorilor de forma a ± √b, b > 0; modulul unui număr real'
+  - 'Structura de ordine: compararea și ordonarea numerelor reale; aproximări prin lipsă sau prin adaos; partea întreagă și partea fracționară a unui număr real'
+- id: D2
+  area: Matematică
+  title: Elemente de logică matematică
+  items:
+  - 'Propoziții și predicate; operații: negația, conjuncția, disjuncția, implicația, echivalența; cuantificatori; reguli de negare'
+  - 'Metode de raționament: metoda reducerii la absurd; metoda inducției matematice'
+- id: D3
+  area: Matematică
+  title: Polinoame cu coeficienți reali
+  items:
+  - 'Forma algebrică a unui polinom, operații cu polinoame: adunarea, înmulțirea, înmulțirea cu un scalar'
+  - "Teorema împărțirii cu rest; algoritmul de împărțire a polinoamelor; împărțirea cu X − a, schema lui Horner; divizibilitatea polinoamelor: definiție"
+  - Rădăcini reale ale polinoamelor; teorema lui Bézout
+- id: D4
+  area: Matematică
+  title: Progresii aritmetice și progresii geometrice
+  items:
+  - Dobânda simplă. Progresii aritmetice; determinarea termenului general al unei progresii aritmetice; suma primilor n termeni ai unei progresii aritmetice
+  - Dobânda compusă. Progresii geometrice; determinarea termenului general al unei progresii geometrice; suma primilor n termeni ai unei progresii geometrice
+- id: D5
+  area: Matematică
+  title: Geometrie analitică
+  items:
+  - Reper cartezian în plan; coordonatele carteziene ale unui punct din plan, distanța dintre două puncte în plan, coordonatele mijlocului unui segment
+  - Panta unei drepte (ca raport)
+  - Ecuația dreptei care trece printr-un punct dat și are panta dată, ecuația dreptei care trece prin două puncte; intersecțiile dreptei cu axele de coordonate
+  - Pozițiile relative ale unei drepte față de axele de coordonate; pozițiile relative a două drepte
+  - Ecuația cercului
+- id: D6
+  area: Matematică
+  title: Funcții - observarea unor proprietăți ale funcțiilor utilizând lecturi grafice
+  items:
+  - Funcția afină
+  - Funcția de gradul al doilea
+  - Funcții obținute prin operații de înmulțire și/sau de împărțire, compunere cu funcții afine și funcții de gradul al doilea
+  - Funcția putere cu exponent întreg
+  - Funcția radical de ordin 2 și ordin 3
+  - Funcția exponențială (numărul irațional e)
+  - Funcția logaritmică (logaritmi, logaritm natural, logaritm zecimal)
+- id: D7
+  area: Matematică
+  title: "Elemente de trigonometrie și aplicații ale trigonometriei în geometrie"
+  items:
+  - 'Cercul trigonometric: studiul funcțiilor sinus și cosinus pe intervalul [0, 2π], studiul funcției tangentă pe intervalul [0, 2π] − {π/2, 3π/2}; deducerea valorilor funcțiilor trigonometrice pentru valori particulare 0, π/6, π/4, π/3, π/2, π, 3π/2, 2π'
+  - 'Formule trigonometrice de bază: sin²x + cos²x = 1, sin(π − x) = sin x, sin(π + x) = −sin x, sin(2π − x) = −sin x, cos(π − x) = −cos x, cos(π + x) = −cos x, cos(2π − x) = cos x, sin(π/2 − x) = cos x, cos(π/2 − x) = sin x, tg(π + x) = tg x, tg(π − x) = −tg x'
+  - Teorema cosinusului
+  - Teorema sinusurilor
+  - Rezolvarea triunghiurilor oarecare
+  - Aria triunghiului; ariile unor suprafețe poligonale
+concepte:
+- id: mat.ix-d1-1
+  domain: D1
+  title: 'Structura algebrică: operații algebrice cu numere reale, proprietăți; formule de calcul prescurtat: (a ± b)³ = a³ ± 3a²b + 3ab² ± b³, a³ + b³ = (a + b)(a² − ab + b²), a³ − b³ = (a − b)(a² + ab + b²); raționalizarea numitorilor de forma a ± √b, b > 0; modulul unui număr real'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: mat.ix-d1-2
+  domain: D1
+  title: 'Structura de ordine: compararea și ordonarea numerelor reale; aproximări prin lipsă sau prin adaos; partea întreagă și partea fracționară a unui număr real'
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.ix-d1-1
+- id: mat.ix-d2-1
+  domain: D2
+  title: 'Propoziții și predicate; operații: negația, conjuncția, disjuncția, implicația, echivalența; cuantificatori; reguli de negare'
+  serves:
+  - IX.CS.1.3
+  - IX.CS.6.7
+  - IX.CS.4.2
+  covers:
+  - D2.1
+- id: mat.ix-d2-2
+  domain: D2
+  title: 'Metode de raționament: metoda reducerii la absurd; metoda inducției matematice'
+  serves:
+  - IX.CS.1.4
+  - IX.CS.6.6
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.ix-d2-1
+- id: mat.ix-d3-1
+  domain: D3
+  title: 'Forma algebrică a unui polinom, operații cu polinoame: adunarea, înmulțirea, înmulțirea cu un scalar'
+  serves:
+  - IX.CS.1.5
+  - IX.CS.6.5
+  covers:
+  - D3.1
+- id: mat.ix-d3-2
+  domain: D3
+  title: "Teorema împărțirii cu rest; algoritmul de împărțire a polinoamelor; împărțirea cu X − a, schema lui Horner; divizibilitatea polinoamelor: definiție"
+  serves:
+  - IX.CS.1.6
+  - IX.CS.6.4
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.ix-d3-1
+- id: mat.ix-d3-3
+  domain: D3
+  title: Rădăcini reale ale polinoamelor; teorema lui Bézout
+  serves:
+  - IX.CS.1.7
+  - IX.CS.6.3
+  covers:
+  - D3.3
+  prerequisites:
+  - mat.ix-d3-2
+- id: mat.ix-d4-1
+  domain: D4
+  title: Dobânda simplă. Progresii aritmetice; determinarea termenului general al unei progresii aritmetice; suma primilor n termeni ai unei progresii aritmetice
+  serves:
+  - IX.CS.2.1
+  - IX.CS.6.2
+  covers:
+  - D4.1
+- id: mat.ix-d4-2
+  domain: D4
+  title: Dobânda compusă. Progresii geometrice; determinarea termenului general al unei progresii geometrice; suma primilor n termeni ai unei progresii geometrice
+  serves:
+  - IX.CS.2.2
+  - IX.CS.6.1
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.ix-d4-1
+- id: mat.ix-d5-1
+  domain: D5
+  title: Reper cartezian în plan; coordonatele carteziene ale unui punct din plan, distanța dintre două puncte în plan, coordonatele mijlocului unui segment
+  serves:
+  - IX.CS.2.3
+  - IX.CS.5.7
+  covers:
+  - D5.1
+- id: mat.ix-d5-2
+  domain: D5
+  title: Panta unei drepte (ca raport)
+  serves:
+  - IX.CS.2.4
+  - IX.CS.5.6
+  covers:
+  - D5.2
+  prerequisites:
+  - mat.ix-d5-1
+- id: mat.ix-d5-3
+  domain: D5
+  title: Ecuația dreptei care trece printr-un punct dat și are panta dată, ecuația dreptei care trece prin două puncte; intersecțiile dreptei cu axele de coordonate
+  serves:
+  - IX.CS.2.5
+  - IX.CS.5.5
+  covers:
+  - D5.3
+  prerequisites:
+  - mat.ix-d5-2
+- id: mat.ix-d5-4
+  domain: D5
+  title: Pozițiile relative ale unei drepte față de axele de coordonate; pozițiile relative a două drepte
+  serves:
+  - IX.CS.2.6
+  - IX.CS.5.4
+  covers:
+  - D5.4
+  prerequisites:
+  - mat.ix-d5-3
+- id: mat.ix-d5-5
+  domain: D5
+  title: Ecuația cercului
+  serves:
+  - IX.CS.2.7
+  - IX.CS.5.3
+  covers:
+  - D5.5
+  prerequisites:
+  - mat.ix-d5-4
+- id: mat.ix-d6-1
+  domain: D6
+  title: Funcția afină
+  serves:
+  - IX.CS.3.1
+  - IX.CS.5.2
+  covers:
+  - D6.1
+- id: mat.ix-d6-2
+  domain: D6
+  title: Funcția de gradul al doilea
+  serves:
+  - IX.CS.3.2
+  - IX.CS.5.1
+  covers:
+  - D6.2
+  prerequisites:
+  - mat.ix-d6-1
+- id: mat.ix-d6-3
+  domain: D6
+  title: Funcții obținute prin operații de înmulțire și/sau de împărțire, compunere cu funcții afine și funcții de gradul al doilea
+  serves:
+  - IX.CS.3.3
+  - IX.CS.4.7
+  covers:
+  - D6.3
+  prerequisites:
+  - mat.ix-d6-2
+- id: mat.ix-d6-4
+  domain: D6
+  title: Funcția putere cu exponent întreg
+  serves:
+  - IX.CS.3.4
+  - IX.CS.4.6
+  covers:
+  - D6.4
+  prerequisites:
+  - mat.ix-d6-3
+- id: mat.ix-d6-5
+  domain: D6
+  title: Funcția radical de ordin 2 și ordin 3
+  serves:
+  - IX.CS.3.5
+  - IX.CS.4.5
+  covers:
+  - D6.5
+  prerequisites:
+  - mat.ix-d6-4
+- id: mat.ix-d6-6
+  domain: D6
+  title: Funcția exponențială (numărul irațional e)
+  serves:
+  - IX.CS.3.6
+  - IX.CS.4.4
+  covers:
+  - D6.6
+  prerequisites:
+  - mat.ix-d6-5
+- id: mat.ix-d6-7
+  domain: D6
+  title: Funcția logaritmică (logaritmi, logaritm natural, logaritm zecimal)
+  serves:
+  - IX.CS.3.7
+  - IX.CS.4.3
+  covers:
+  - D6.7
+  prerequisites:
+  - mat.ix-d6-6
+- id: mat.ix-d7-1
+  domain: D7
+  title: 'Cercul trigonometric: studiul funcțiilor sinus și cosinus pe intervalul [0, 2π], studiul funcției tangentă pe intervalul [0, 2π] − {π/2, 3π/2}; deducerea valorilor funcțiilor trigonometrice pentru valori particulare 0, π/6, π/4, π/3, π/2, π, 3π/2, 2π'
+  serves:
+  - IX.CS.1.7
+  covers:
+  - D7.1
+- id: mat.ix-d7-2
+  domain: D7
+  title: 'Formule trigonometrice de bază: sin²x + cos²x = 1, sin(π − x) = sin x, sin(π + x) = −sin x, sin(2π − x) = −sin x, cos(π − x) = −cos x, cos(π + x) = −cos x, cos(2π − x) = cos x, sin(π/2 − x) = cos x, cos(π/2 − x) = sin x, tg(π + x) = tg x, tg(π − x) = −tg x'
+  serves:
+  - IX.CS.5.7
+  covers:
+  - D7.2
+  prerequisites:
+  - mat.ix-d7-1
+- id: mat.ix-d7-3
+  domain: D7
+  title: Teorema cosinusului
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.3
+  prerequisites:
+  - mat.ix-d7-2
+- id: mat.ix-d7-4
+  domain: D7
+  title: Teorema sinusurilor
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.4
+  prerequisites:
+  - mat.ix-d7-3
+- id: mat.ix-d7-5
+  domain: D7
+  title: Rezolvarea triunghiurilor oarecare
+  serves:
+  - IX.CS.3.7
+  covers:
+  - D7.5
+  prerequisites:
+  - mat.ix-d7-4
+- id: mat.ix-d7-6
+  domain: D7
+  title: Aria triunghiului; ariile unor suprafețe poligonale
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.6
+  prerequisites:
+  - mat.ix-d7-5

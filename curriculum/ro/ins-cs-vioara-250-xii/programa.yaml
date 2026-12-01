@@ -1,0 +1,272 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-vioara-250-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Vioară (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Vioară (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 250 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 250
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 250) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Second-pass re-verification (2026-12-01): the content table was compared against the Monitorul Oficial text; domain items are now the individual first-level bullets of the table (previously several bullets of a domain were merged into one item), and the concept-to-CS links were re-assigned by topic. The repertory-suggestion groups (D4-D16) are kept as domains by the project's convention for instrument annexes; they are suggestions, not content. Counts after the 2026-12-01 re-verification: 16 domains, 20 content items, 16 concepts, 7 specific competences."
+  hours_per_week:
+    XII: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Interpretarea coerentă și expresivă a lucrărilor din diferite epoci muzicale, cu înțelegerea contextului stilistic
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Utilizarea termenilor și semnelor de expresie din partitură pentru realizarea unei interpretări coerente, expresive și stilistic corecte
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Adaptarea mijloacelor tehnice și expresive la cerințele estetice ale diferitelor genuri și forme muzicale abordate (sonată, concert, miniatură, lucrare de virtuozitate etc.)
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Adaptarea tehnicii interpretative la cerințele stilistice ale diferitelor lucrări (baroc, clasic, romantic, contemporan)
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Exprimarea unei identități artistice proprii prin interpretări personale și expresive ale repertoriului ales
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Executarea cu acuratețe tehnică și expresivitate a unui repertoriu variat, adaptat nivelului de final de ciclu liceal
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Dezvoltarea unei autonomii în studiu și planificarea propriei evoluții artistice pe termen lung
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - game și arpegii în toate tonalitățile și pozițiile, cu diferite tipuri de arcuș (legato, spiccato, détaché)
+  - controlul arcușului, poziții multiple, vibrato, staccato, legato
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - frazarea muzicală, dinamica, expresia stilistică specifică perioadelor istorice (baroc, clasic, romantic, modern)
+- id: D3
+  area: Arte
+  title: Elemente de interpretare muzicală
+  items:
+  - sinteză între tehnică, sensibilitate și creativitate
+  - sunet și culoare sonoră, frazare și agogică, articulație și tehnică expresivă, prezență scenică și comunicare cu publicul
+  - sensibilitate artistică, creativitate și originalitate (stil propriu, viziune artistică, gândire inovatoare)
+  - originalitate și identitate artistică (găsirea propriei culori sonore, frazare personală, curajul unei interpretări asumate, capacitatea de a emoționa publicul)
+- id: D4
+  area: Arte
+  title: 'Repertoriu (sugestii), exerciții tehnice: Anton Adrian Sarvaș'
+  items:
+  - 'Anton Adrian Sarvaș: Studiul dublelor coarde - op. 3; Cinci studii în terțe - op. 4'
+- id: D5
+  area: Arte
+  title: 'Repertoriu (sugestii), exerciții tehnice: Carl Flesch'
+  items:
+  - 'Carl Flesch: „Studii de bază pentru vioară” („Urstudien für violine”); Game și arpegii'
+- id: D6
+  area: Arte
+  title: 'Repertoriu (sugestii), exerciții tehnice: Emil Gilels'
+  items:
+  - 'Emil Gilels: Exerciții zilnice pentru vioară - 24 Game și arpegii'
+- id: D7
+  area: Arte
+  title: 'Repertoriu (sugestii), exerciții tehnice: Schradieck, Galamian, Capet, Iftinchi, Ševčik'
+  items:
+  - "Henry Schradieck: „Școala tehnicii viorii”, caietele I, II, III; Ivan Galamian: Game și arpegii; Lucien Capet: La technique supérieure de l'archet; Modest Iftinchi: Schimburile de poziții în duble coarde; Otakar Ševčik: Caietele III și IV (Tehnica viorii) - op. 1; Caietele IV, V, VI (Tehnica arcușului) - op. 2; Caietele I-II (Trilul) - op. 7; Schimburi de poziție - op. 8; „Duble coarde” - op. 9"
+- id: D8
+  area: Arte
+  title: Repertoriu (sugestii), studii tehnico-melodice
+  items:
+  - 'Robert Klenck: Studiul gamelor; Henryk Wieniawski: Capricii, op. 10; Studii-Capricii (Études-Caprices), op. 18; Jakob Dont: Studii și capricii, op. 35; Jacques Féréol Mazas: Caietul III („Studii artistice”), op. 36; Pierre Gaviniès: 24 Studii (Matinées); Rodolphe Kreutzer: 42 Studii sau Capricii'
+- id: D9
+  area: Arte
+  title: 'Repertoriu (sugestii), sonate și sonatine: Grieg, Enescu, Tartini, Brahms, Bach'
+  items:
+  - 'Edvard Grieg: Sonatele nr. 1 și nr. 2; George Enescu: Sonata a II-a în fa minor, op. 6; Sonata în la minor („Torso”); Giuseppe Tartini: Sonata în sol minor „Trilul diavolului”; Johannes Brahms: Sonata nr. 2 în La major, op. 100; Johann Sebastian Bach: Allemanda și Double din Partita I în si minor, BWV 1002; Andante și Allegro din Sonata a II-a în la minor, BWV 1003; Largo și Allegro assai din Sonata a III-a în Do major, BWV 1005; Loure și Gavotte en rondeau din Partita a III-a, BWV 1006; Partita a II-a în re minor (fără Ciaccona), BWV 1004; Preludiu și Loure din Partita a III-a în Mi major, BWV 1006; Sarabanda și Double din Partita I în si minor, BWV 1002; Siciliana și Presto din Sonata I în sol minor, BWV 1001'
+- id: D10
+  area: Arte
+  title: Repertoriu (sugestii), sonate pentru vioară și pian
+  items:
+  - 'Liviu Comes: Sonata; Ludwig van Beethoven: Sonatele nr. 1, 2, 5, 6, 8.; Nicola Porpora: Sonata în Sol major; Pasquali-Ysaye: Sonata în la minor; Serghei Prokofiev: Sonata solo în Re major, op. 115 (ed. R. Ricci); Sigismund Toduță: Sonatele nr. 1 și nr. 2; Wolfgang Amadeus Mozart: Sonate'
+- id: D11
+  area: Arte
+  title: Repertoriu (sugestii), concerte
+  items:
+  - 'Antonin Dvořak: Concert în la minor, op. 53; Aleksadr Glazunov: Concert în la minor, op. 82; Aram Haciaturian: Concert în re minor; Camille Saint-Saëns: Concert nr. 3 în si minor, op. 61; Dumitru Capoianu: Concert; Édouard Lalo: Simfonia spaniolă, op. 21; Felix Mendelssohn Bartholdy: Concert în mi minor, op. 64; Henri Vieuxtemps: Concert nr. 5 în la minor, op. 37; Heinrich Wilhelm Ernst: Concert în fa# minor. op. 23; Henryk Wieniawski: Concert nr. 1 în fa# minor, op. 14; Concert nr. 2 în re minor, op. 22; Paul Constantinescu: Concert pentru vioară și orchestră; Wolfgang Amadeus Mozart: Concert nr. 3, KV. 216; Concert nr. 4, KV. 218; Concert nr. 5 în La major, KV 219; Antonio Bazzini: „Dansul spiridușilor” („La ronde des lutins”), op. 25'
+- id: D12
+  area: Arte
+  title: Repertoriu (sugestii), piese din literatura muzicală românească
+  items:
+  - 'George Enescu: „Lăutarul” din suita „Impresii din copilărie”, op. 28; Paul Rogojină: Poem (În memoria lui G. Enescu); Vasile Timaru: „Omagiu lui Enescu”'
+- id: D13
+  area: Arte
+  title: Repertoriu (sugestii), piese din literatura muzicală universală (I)
+  items:
+  - 'Corelli-Kreisler: La Folia; Ernest Chausson: Poem op. 25; Franz Schubert: Rondo în La major, D 438; Franz Waxman: Fantezia „Carmen”; George Gershwin: Fragmente din opera „Porgy and Bess”; Henryk Wieniawski: Fantezia briantă („Fantaisie brillante”) (pe teme din opera „Faust” de Ch. Gounod), op. 20; Variațiuni pe o temă originală, op. 15; Igor Stravinski: Divertisment; Scherzo (din baletul „Pasărea de foc”)'
+- id: D14
+  area: Arte
+  title: Repertoriu (sugestii), piese din literatura muzicală universală (II)
+  items:
+  - 'Johannes Brahms: Scherzo; Louis Feldman: Poem concertant pentru vioară și orchestră; Maurice Ravel: Rapsodia de concert „Tzigane”; Nicolo Paganini: Variațiuni pe o temă de Weigl; Pablo de Sarasate: Capriciu basc, op. 24; Fantezia Carmen (pe teme din opera „Carmen” de G. Bizet), op. 25'
+- id: D15
+  area: Arte
+  title: 'Repertoriu (sugestii), piese: Piotr Ilici Ceaikovski'
+  items:
+  - 'Piotr Ilici Ceaikovski: Meditație, op. 42; Serenada melancolică, op. 26; Vals-Scherzo, op. 34'
+- id: D16
+  area: Arte
+  title: 'Repertoriu (sugestii), piese: Prokofiev, Saint-Saëns - Ysaye'
+  items:
+  - 'Serghei Prokofiev: 3 Piese din baletul „Romeo și Julieta”; Saint-Saëns - Ysaye: „Studiu în formă de vals”'
+concepte:
+- id: ins.vioara-250-xii-d1-1
+  domain: D1
+  title: 'Tehnică instrumentală: game, arpegii și controlul arcușului'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.3
+  covers:
+  - D1.1
+  - D1.2
+- id: ins.vioara-250-xii-d2-1
+  domain: D2
+  title: 'Limbaj muzical: frazare, dinamică și expresie stilistică pe perioade istorice'
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.1
+  covers:
+  - D2.1
+  prerequisites:
+  - ins.vioara-250-xii-d1-1
+- id: ins.vioara-250-xii-d3-1
+  domain: D3
+  title: 'Interpretare muzicală: sinteză tehnică-sensibilitate-creativitate, originalitate și identitate artistică'
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.2
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  prerequisites:
+  - ins.vioara-250-xii-d2-1
+- id: ins.vioara-250-xii-d4-1
+  domain: D4
+  title: 'Repertoriu: exerciții tehnice de Anton Adrian Sarvaș'
+  serves:
+  - XII.CS.2.3
+  - XII.CS.2.4
+  covers:
+  - D4.1
+- id: ins.vioara-250-xii-d5-1
+  domain: D5
+  title: 'Repertoriu: studiile de bază ale lui Carl Flesch'
+  serves:
+  - XII.CS.2.3
+  - XII.CS.2.4
+  covers:
+  - D5.1
+- id: ins.vioara-250-xii-d6-1
+  domain: D6
+  title: 'Repertoriu: exerciții zilnice de Emil Gilels'
+  serves:
+  - XII.CS.2.3
+  - XII.CS.2.4
+  covers:
+  - D6.1
+- id: ins.vioara-250-xii-d7-1
+  domain: D7
+  title: 'Repertoriu: exerciții tehnice (Schradieck, Galamian, Capet, Iftinchi, Ševčik)'
+  serves:
+  - XII.CS.2.3
+  - XII.CS.2.4
+  covers:
+  - D7.1
+- id: ins.vioara-250-xii-d8-1
+  domain: D8
+  title: 'Repertoriu: studii tehnico-melodice'
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.3
+  covers:
+  - D8.1
+- id: ins.vioara-250-xii-d9-1
+  domain: D9
+  title: 'Repertoriu: sonate și sonatine (Grieg, Enescu, Tartini, Brahms, Bach)'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  covers:
+  - D9.1
+- id: ins.vioara-250-xii-d10-1
+  domain: D10
+  title: 'Repertoriu: sonate pentru vioară și pian'
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D10.1
+- id: ins.vioara-250-xii-d11-1
+  domain: D11
+  title: 'Repertoriu: concerte pentru vioară'
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.3
+  covers:
+  - D11.1
+- id: ins.vioara-250-xii-d12-1
+  domain: D12
+  title: 'Repertoriu: piese din literatura muzicală românească'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D12.1
+- id: ins.vioara-250-xii-d13-1
+  domain: D13
+  title: 'Repertoriu: piese din literatura muzicală universală (Corelli-Kreisler – Stravinski)'
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  covers:
+  - D13.1
+- id: ins.vioara-250-xii-d14-1
+  domain: D14
+  title: 'Repertoriu: piese din literatura muzicală universală (Brahms – Sarasate)'
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  covers:
+  - D14.1
+- id: ins.vioara-250-xii-d15-1
+  domain: D15
+  title: 'Repertoriu: piese de Piotr Ilici Ceaikovski'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D15.1
+- id: ins.vioara-250-xii-d16-1
+  domain: D16
+  title: 'Repertoriu: piese de Prokofiev și Saint-Saëns - Ysaye'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D16.1

@@ -1,0 +1,309 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-armonie-278-x
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Armonie, filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Armonie, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 278 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 278
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 278) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Armonie in IX and X appears only in section III with 1 hour; for XI and XII the plan gives 1 (section I.1) or 2 (section III), so left out. Concept-to-CS links are the project's own layer (assigned by lexical overlap between each concept and each CS with its learning-activity examples, so that every CS is served; not an official link). Reviewer needed: a specialty teacher of this discipline. Re-audited 2026-12-01: domain, item and concept layer re-extracted from the page layout of the annex and compared with the rendered page; items are the bullets of the content table (repertoire suggestions as one domain per category, one item per work); concept-to-CS links are lexical, not official."
+  hours_per_week:
+    X: 1
+competente_generale:
+- id: CG.1
+  text: Operarea cu noțiuni și concepte specifice armoniei
+- id: CG.2
+  text: Utilizarea creativă a scriiturii armonice
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Dezvoltarea capacității de analiză și gândire armonică.
+- id: X.CS.1.2
+  cg: CG.1
+  text: Utilizarea acordurilor secundare
+- id: X.CS.1.3
+  cg: CG.1
+  text: Aplicarea acordurilor secundare cu septimă
+- id: X.CS.1.4
+  cg: CG.1
+  text: Identificarea notelor melodice
+- id: X.CS.1.5
+  cg: CG.1
+  text: Analiza funcțională a fragmentelor muzicale simple, cu acorduri secundare în răsturnări
+- id: X.CS.2.1
+  cg: CG.2
+  text: Realizarea basului cifrat cu acorduri secundare și cu septimă
+- id: X.CS.2.2
+  cg: CG.2
+  text: Realizarea sopranului dat cu acorduri secundare și cu septimă
+domenii:
+- id: D1
+  area: Arte
+  title: Funcțiuni în tonalitate
+  items:
+  - interpretarea funcțională a acordurilor
+  - identificarea auditivă a funcțiunii acordurilor dintr-un text redat la pian
+  - recunoaștere a acordurilor secundare (II, VI, III, VII) ca acorduri substitute ale acordurilor principale
+  - recunoașterea grupelor de acorduri pe funcții
+- id: D2
+  area: Arte
+  title: Elemente de notație armonică
+  items:
+  - construire de acorduri în stare directă și răsturnări, conform cifrajelor (utilizând trepte principale, în tonalități cu 1-2 alterații)
+  - recunoaștere auditivă a trisonurilor în stare directă și răsturnări, în toate distribuțiile
+  - construire a acordurilor secundare în stare directă și răsturnări
+  - identificarea acordurilor secundare cu septimă
+  - acorduri secundare cu septimă
+- id: D3
+  area: Arte
+  title: Înlănțuiri de acorduri
+  items:
+  - intonare vocală, în grup la 4 voci, a temelor realizate în clasă
+  - recunoaștere auditivă a trisonurilor în stare directă și răsturnări, în toate distribuțiile
+  - înlănțuire a acordurilor secundare
+  - relaționarea acordurilor secundare cu cele principale
+  - pregătirea și rezolvarea septimelor
+  - cifrarea fragmentelor armonice, respectând scriitura muzicală dată
+- id: D4
+  area: Arte
+  title: Expresivitatea vocilor
+  items:
+  - utilizarea acordurilor secundare în cadențe
+  - armonizare de bas (cifrat) utilizând treptele principale și secundare, în stare directă și răsturnări
+  - armonizare cu septime în stare directă
+  - armonizare de sopran dat‚ utilizând treptele principale și secundare, în stare directă și răsturnări
+  - armonizare cu septime în răsturnări
+- id: D5
+  area: Arte
+  title: Note melodice
+  items:
+  - identificarea notelor melodice diatonice
+  - utilizarea notelor melodice diatonice
+  - analizarea notelor melodicee diatonice
+- id: D6
+  area: Arte
+  title: Analize
+  items:
+  - analizarea unor armonizări model cu acorduri principale și secundare în stare directă și răturnări
+  - analizarea unor corale de Bach cu acorduri principale și secundare în stare directă și răsturnări și cu acorduri cu septimă
+  - analizarea unor partituri din perioada Clasicismului în concordanță cu tematica studiată în acest an
+  - analizarea notelor melodice diatonice din corale de Bach
+concepte:
+- id: tmz.armonie-278-x-d1-1
+  domain: D1
+  title: interpretarea funcțională a acordurilor
+  serves:
+  - X.CS.1.1
+  - X.CS.1.5
+  covers:
+  - D1.1
+- id: tmz.armonie-278-x-d1-2
+  domain: D1
+  title: identificarea auditivă a funcțiunii acordurilor dintr-un text redat la pian
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+- id: tmz.armonie-278-x-d1-3
+  domain: D1
+  title: recunoaștere a acordurilor secundare (II, VI, III, VII) ca acorduri substitute ale acordurilor principale
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.3
+- id: tmz.armonie-278-x-d1-4
+  domain: D1
+  title: recunoașterea grupelor de acorduri pe funcții
+  serves:
+  - X.CS.1.2
+  - X.CS.1.5
+  covers:
+  - D1.4
+- id: tmz.armonie-278-x-d2-1
+  domain: D2
+  title: construire de acorduri în stare directă și răsturnări, conform cifrajelor (utilizând trepte principale, în tonalități cu 1-2 alterații)
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: tmz.armonie-278-x-d2-2
+  domain: D2
+  title: recunoaștere auditivă a trisonurilor în stare directă și răsturnări, în toate distribuțiile
+  serves:
+  - X.CS.1.1
+  covers:
+  - D2.2
+- id: tmz.armonie-278-x-d2-3
+  domain: D2
+  title: construire a acordurilor secundare în stare directă și răsturnări
+  serves:
+  - X.CS.1.2
+  - X.CS.1.5
+  covers:
+  - D2.3
+- id: tmz.armonie-278-x-d2-4
+  domain: D2
+  title: identificarea acordurilor secundare cu septimă
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D2.4
+- id: tmz.armonie-278-x-d2-5
+  domain: D2
+  title: acorduri secundare cu septimă
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D2.5
+- id: tmz.armonie-278-x-d3-1
+  domain: D3
+  title: intonare vocală, în grup la 4 voci, a temelor realizate în clasă
+  serves:
+  - X.CS.1.1
+  covers:
+  - D3.1
+- id: tmz.armonie-278-x-d3-2
+  domain: D3
+  title: recunoaștere auditivă a trisonurilor în stare directă și răsturnări, în toate distribuțiile
+  serves:
+  - X.CS.1.1
+  covers:
+  - D3.2
+- id: tmz.armonie-278-x-d3-3
+  domain: D3
+  title: înlănțuire a acordurilor secundare
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.3
+- id: tmz.armonie-278-x-d3-4
+  domain: D3
+  title: relaționarea acordurilor secundare cu cele principale
+  serves:
+  - X.CS.1.3
+  covers:
+  - D3.4
+- id: tmz.armonie-278-x-d3-5
+  domain: D3
+  title: pregătirea și rezolvarea septimelor
+  serves:
+  - X.CS.1.3
+  covers:
+  - D3.5
+- id: tmz.armonie-278-x-d3-6
+  domain: D3
+  title: cifrarea fragmentelor armonice, respectând scriitura muzicală dată
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D3.6
+- id: tmz.armonie-278-x-d4-1
+  domain: D4
+  title: utilizarea acordurilor secundare în cadențe
+  serves:
+  - X.CS.1.2
+  - X.CS.2.2
+  covers:
+  - D4.1
+- id: tmz.armonie-278-x-d4-2
+  domain: D4
+  title: armonizare de bas (cifrat) utilizând treptele principale și secundare, în stare directă și răsturnări
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  covers:
+  - D4.2
+- id: tmz.armonie-278-x-d4-3
+  domain: D4
+  title: armonizare cu septime în stare directă
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D4.3
+- id: tmz.armonie-278-x-d4-4
+  domain: D4
+  title: armonizare de sopran dat‚ utilizând treptele principale și secundare, în stare directă și răsturnări
+  serves:
+  - X.CS.2.2
+  covers:
+  - D4.4
+- id: tmz.armonie-278-x-d4-5
+  domain: D4
+  title: armonizare cu septime în răsturnări
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D4.5
+- id: tmz.armonie-278-x-d5-1
+  domain: D5
+  title: identificarea notelor melodice diatonice
+  serves:
+  - X.CS.1.4
+  covers:
+  - D5.1
+- id: tmz.armonie-278-x-d5-2
+  domain: D5
+  title: utilizarea notelor melodice diatonice
+  serves:
+  - X.CS.1.4
+  covers:
+  - D5.2
+- id: tmz.armonie-278-x-d5-3
+  domain: D5
+  title: analizarea notelor melodicee diatonice
+  serves:
+  - X.CS.1.4
+  - X.CS.1.5
+  covers:
+  - D5.3
+- id: tmz.armonie-278-x-d6-1
+  domain: D6
+  title: analizarea unor armonizări model cu acorduri principale și secundare în stare directă și răturnări
+  serves:
+  - X.CS.1.5
+  covers:
+  - D6.1
+- id: tmz.armonie-278-x-d6-2
+  domain: D6
+  title: analizarea unor corale de Bach cu acorduri principale și secundare în stare directă și răsturnări și cu acorduri cu septimă
+  serves:
+  - X.CS.1.5
+  covers:
+  - D6.2
+- id: tmz.armonie-278-x-d6-3
+  domain: D6
+  title: analizarea unor partituri din perioada Clasicismului în concordanță cu tematica studiată în acest an
+  serves:
+  - X.CS.1.5
+  covers:
+  - D6.3
+- id: tmz.armonie-278-x-d6-4
+  domain: D6
+  title: analizarea notelor melodice diatonice din corale de Bach
+  serves:
+  - X.CS.1.4
+  - X.CS.1.5
+  covers:
+  - D6.4

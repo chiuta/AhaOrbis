@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-other-vii
+grade: VII
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- dpc.z15epvvii-d3-2
+id: ro-dpc-vii-eu-inspir-001
+title: 'Eu Inspir!: leadership colaborativ'
+misconceptions:
+- id: tema-clasei
+  description: Elevul amestecă temele claselor (Eu Aleg!, Eu Acționez!, Eu Inspir!).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Cum se numește tema clasei a VII-a la opționalul Educație pentru viață?
+  options:
+  - id: a
+    text: Eu Aleg!
+    feedback: „Eu Aleg!” este tema clasei a V-a.
+    misconception: tema-clasei
+  - id: b
+    text: Eu Acționez!
+    feedback: „Eu Acționez!” este tema clasei a VI-a.
+    misconception: tema-clasei
+  - id: c
+    text: Eu Inspir!
+  answer:
+    correct:
+    - c
+  on_correct: Clasa a VII-a este „Eu Inspir!”, cu influență pozitivă și leadership colaborativ.
+  serves:
+  - VII.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Leadership sau rezistență și adaptare? Așază elementele de conținut din clasa a VII-a.
+  items:
+  - id: i1
+    text: servirea și sprijinirea echipei ca element central al conducerii
+  - id: i2
+    text: 'munca în echipă: roluri, responsabilități și comunicare eficientă'
+  - id: i3
+    text: curajul de a lua decizii dificile și de a-ți susține convingerile
+  - id: i4
+    text: perseverența în atingerea obiectivelor în ciuda obstacolelor
+  categories:
+  - id: c1
+    text: Leadership – influență pozitivă și colaborare
+  - id: c2
+    text: Rezistență și adaptare în fața provocărilor
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două aparțin domeniului Leadership, ultimele două domeniului Rezistență și adaptare.
+  serves:
+  - VII.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La clasa a VII-a (**Eu Inspir!**) conținuturile despre **leadership** cuprind influența ca esență a conducerii, **servirea și sprijinirea echipei**, munca în echipă (roluri, responsabilități, comunicare) și pasiunea pentru proiectele de grup.
+  serves:
+  - VII.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Ce activitate din programa clasei a VII-a exersează coordonarea unui proiect școlar?
+  options:
+  - id: a
+    text: Un „plan B” pentru un obiectiv personal, făcut acasă
+    feedback: Planul B ține de reziliență și inițiativă, la competența 4.1.
+  - id: b
+    text: Un proiect de grup pe termen scurt, ca o campanie pentru lectură
+  - id: c
+    text: Un jurnal personal de emoții, scris singur în fiecare seară
+    feedback: Nu implică coordonarea unui proiect școlar împreună cu alți elevi.
+  answer:
+    correct:
+    - b
+  on_correct: Proiectul de grup pe termen scurt este activitate pentru competența 3.2.
+  serves:
+  - VII.CS.3.2
+serves:
+- VII.CS.3.2

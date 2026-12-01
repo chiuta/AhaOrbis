@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-x-ostinato-001
+title: Ostinato și loop în acompaniament
+concepts:
+- mus.x-d1-3
+- mus.x-d3-3
+misconceptions:
+- id: ostinato-tempo
+  description: Elevul confundă ostinato (repetare) cu o schimbare de tempo.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Ce este un ostinato muzical?
+  options:
+  - id: a
+    text: o formulă ritmică sau melodică repetată constant
+  - id: b
+    text: o creștere treptată a tempoului pe parcursul piesei
+    feedback: Creșterea treptată a tempoului se numește accelerando.
+    misconception: ostinato-tempo
+  - id: c
+    text: o scară muzicală cu șapte trepte, de la do la si
+    feedback: 'Scara este altceva: o succesiune de sunete ordonate după înălțime.'
+  answer:
+    correct:
+    - a
+  on_correct: 'Ostinato înseamnă „încăpățânat”: formula revine neschimbată pe sub melodie.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Pe ce se bazează, de regulă, un loop creat într-o aplicație digitală de muzică?
+  options:
+  - id: a
+    text: pe schimbarea tonalității la fiecare măsură
+    feedback: Un loop repetă același fragment; schimbarea continuă ar anula bucla.
+  - id: b
+    text: pe eliminarea ritmului
+    feedback: Loop-ul păstrează ritmul fragmentului.
+  - id: c
+    text: pe repetarea unui fragment scurt, în buclă
+  answer:
+    correct:
+    - c
+  on_correct: Un loop este un fragment repetat în buclă, ca un ostinato digital.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: Un **ostinato** (în percuția corporală, la instrument sau într-o aplicație digitală) susține o melodie sau o improvizație. Un **loop** repetă în buclă un fragment scurt și poate fi suprapus cu alte straturi sonore.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Elevii bat un tipar ritmic de patru timpi, repetat sub un cântec. Ce procedeu folosesc?
+  options:
+  - id: a
+    text: ostinato ritmic
+  - id: b
+    text: accelerando
+    feedback: Accelerando înseamnă accelerarea tempoului, nu repetarea unui tipar.
+    misconception: ostinato-tempo
+  - id: c
+    text: diminuendo
+    feedback: Diminuendo înseamnă scăderea treptată a intensității, nu repetarea unui tipar.
+  answer:
+    correct:
+    - a
+  on_correct: Tiparul repetat sub melodie este un ostinato ritmic.
+serves:
+- X.CS.1.2

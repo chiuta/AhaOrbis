@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-duet-clasic-294-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xii-duet-clasic-294-001
+title: 'Ridicări, piruete cu o mână și poziții aeriene în duetul clasic'
+concepts:
+- dan.duet-clasic-294-xii-d1-1
+- dan.duet-clasic-294-xii-d2-1
+- dan.duet-clasic-294-xii-d3-1
+misconceptions:
+- id: forta-partener
+  description: Elevul crede că piruetele cu o singură mână se mențin prin forța partenerului, nu prin axul propriu al dansatoarei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: La o piruetă cu o singură mână, ce asigură în primul rând stabilitatea dansatoarei?
+  options:
+  - id: a
+    text: postura corectă și susținerea propriului ax
+  - id: b
+    text: rotirea ei cu forța brațului partenerului
+    feedback: Partenerul ghidează; dacă își pierde axul, dansatoarea nu poate fi „ținută” doar prin forță.
+    misconception: forta-partener
+  - id: c
+    text: relaxarea completă a trunchiului
+    feedback: Un trunchi relaxat pierde axul și face piruetele instabile.
+  answer:
+    correct:
+    - a
+  on_correct: Cu un singur punct de sprijin, controlul axului propriu devine hotărâtor.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.3
+  difficulty: 2
+  prompt: Sortează ridicările după nivelul la care ajunge dansatoarea.
+  items:
+  - id: i1
+    text: ridicare la nivelul umerilor
+  - id: i2
+    text: ridicare la nivelul pieptului
+  - id: i3
+    text: ridicare cu brațele partenerului întinse deasupra capului
+  - id: i4
+    text: aruncare cu săritură deasupra capului
+  categories:
+  - id: c1
+    text: ridicare ușoară (piept, umeri)
+  - id: c2
+    text: ridicare sau săritură deasupra capului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Programa separă ridicările ușoare și stabile (piept, umeri) de cele de la nivelul capului, mai pretențioase tehnic.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  - XII.CS.3.1
+  prompt: 'În clasa a XII-a, tehnica aeriană combină ridicări cu sprijin pe **una sau două mâini**, menținând siguranța și poziția corectă a trunchiului. Ridicările complexe pornesc din poziții clasice: din **arabesque I** în poziția **pește**, din **attitude** în poziția **rândunică**, din pași de legătură (*pas chassé*, *pas glissade*) în poziție înaltă. Ele se integrează în fragmente din repertoriul clasic, cum ar fi „Lacul lebedelor” sau „Spărgătorul de nuci”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Din ce poziție a dansatoarei se realizează, conform programei, ridicarea în poziția „rândunică”?
+  options:
+  - id: a
+    text: din attitude
+  - id: b
+    text: din arabesque I
+    feedback: Din arabesque I se ajunge în poziția „pește”.
+    misconception: forta-partener
+  - id: c
+    text: din poziția a V-a în pointe
+    feedback: Programa leagă „rândunica” de attitude, nu de poziția a V-a.
+    misconception: forta-partener
+  answer:
+    correct:
+    - a
+  on_correct: Attitude → poziția rândunică; arabesque I → poziția pește.
+  review_card: true
+serves:
+- XII.CS.1.2
+- XII.CS.2.1
+- XII.CS.2.3
+- XII.CS.3.1

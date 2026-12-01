@@ -1,0 +1,116 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-adv-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-parabola-001
+title: 'Fiul risipitor: alegerea de a te întoarce acasă'
+concepts:
+- rel.adv-d2-2
+misconceptions:
+- id: fiu-risipitor-pedeapsa
+  description: Elevul crede că în parabola din Luca 15 tatăl își pedepsește sau își respinge fiul care se întoarce, în loc să îl primească.
+- id: finalul-inchis
+  description: Elevul crede că textul spune că fiul mai mare intră la ospăț și se împacă, deși parabola rămâne deschisă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.2
+  difficulty: 1
+  prompt: În parabola din Luca 15:11-32, ce îi cere fiul mai mic tatălui său?
+  options:
+  - id: a
+    text: Să-l angajeze ca slugă în gospodărie
+    feedback: Aceasta este ce plănuiește el mai târziu, după ce rămâne fără nimic (15:19).
+  - id: b
+    text: Partea de avere care i se cuvine
+  - id: c
+    text: Iertarea pentru o greșeală făcută
+    feedback: Iertarea o primește la întoarcere; la plecare cere doar averea.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: cere partea de avere și pleacă într-o țară îndepărtată (15:12-13).'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.3.2
+  difficulty: 1
+  prompt: Când fiul se întoarce, ce face tatăl (15:20)?
+  options:
+  - id: a
+    text: Îi pune condiții și îl pedepsește înainte de a-l primi
+    feedback: În text tatăl nu pune condiții; reacția lui este opusă.
+    misconception: fiu-risipitor-pedeapsa
+  - id: b
+    text: Îl așteaptă în casă și îl primește abia a doua zi
+    feedback: Textul spune că îl vede „încă departe”.
+  - id: c
+    text: Aleargă spre el, îl îmbrățișează și îl sărută
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: tatăl, mișcat de milă, aleargă în întâmpinarea fiului.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.2
+  prompt: 'Parabola fiului risipitor (**Luca 15:11-32**) este o povestire despre **alegeri personale** și consecințele lor. Fiul mai mic alege să plece și își irosește averea. În clipa de cotitură „și-a venit în fire” (15:17) și hotărăște: „Mă voi scula și mă voi duce la tatăl meu” (15:18). Tatăl îl primește cu bucurie. Creștinii, inclusiv adventiștii, citesc parabola ca pe o imagine a iubirii lui Dumnezeu care îl primește pe cel ce se întoarce, iar programa cere elevului să își argumenteze alegerile prin raportare la astfel de învățături morale.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.2
+  difficulty: 2
+  prompt: Care este momentul de cotitură al fiului mai mic?
+  options:
+  - id: a
+    text: Tatăl pleacă să îl caute în țara îndepărtată
+    feedback: Textul nu spune acest lucru; tatăl îl vede când fiul e deja pe drum spre casă.
+  - id: b
+    text: Își vine în fire și hotărăște să se întoarcă
+  - id: c
+    text: Găsește de lucru la un locuitor al țării
+    feedback: Acolo ajunge să pască porci, dar nu aceasta este schimbarea; ea vine din gândul de a se întoarce.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: alegerea de a se întoarce vine din decizia lui personală.'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.2
+  difficulty: 2
+  prompt: Cum se încheie parabola în privința fiului mai mare (15:28-32)?
+  options:
+  - id: a
+    text: Intră la ospăț și se împacă cu fratele său
+    feedback: Textul nu spune că intră; finalul rămâne deschis.
+    misconception: finalul-inchis
+  - id: b
+    text: 'Finalul rămâne deschis: nu aflăm ce alege'
+  - id: c
+    text: Pleacă definitiv din casa tatălui
+    feedback: Nici această concluzie nu apare în text.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: finalul deschis lasă ascultătorul să se întrebe ce ar alege el.'
+  review_card: true
+serves:
+- IX.CS.3.2

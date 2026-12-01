@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-bio-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-bio-x-fotosinteza-001
+title: Unde ajunge energia luminii?
+concepts:
+- bio.x-tc-d1-2
+misconceptions:
+- id: lumina-ramane-lumina
+  description: Elevul crede că energia luminoasă se depozitează în frunză tot ca lumină.
+- id: amidon-iod
+  description: Elevul crede că iodul colorează clorofila.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: O frunză verde ținută la lumină produce glucide, iar amidonul se depune în celule. În ce formă este stocată energia în amidon?
+  options:
+  - id: a
+    text: Energie luminoasă, nemodificată
+    feedback: Lumina este captată de clorofilă și transformată; în amidon energia este chimică.
+    misconception: lumina-ramane-lumina
+  - id: b
+    text: Energie chimică
+  - id: c
+    text: Doar energie termică
+    feedback: Căldura nu este forma în care se stochează energia în substanțele organice.
+  answer:
+    correct:
+    - b
+  on_correct: În fotosinteză energia luminoasă devine energie chimică din substanțe organice.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Intră în fotosinteză sau rezultă din fotosinteză?
+  items:
+  - id: i1
+    text: apă
+  - id: i2
+    text: dioxid de carbon
+  - id: i3
+    text: lumină
+  - id: i4
+    text: glucoză
+  - id: i5
+    text: oxigen
+  categories:
+  - id: c1
+    text: Intră
+  - id: c2
+    text: Rezultă
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c1
+      i4: c2
+      i5: c2
+  on_correct: Intră apa, dioxidul de carbon și lumina (sursa de energie); rezultă glucide și oxigen.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: 'În **fotosinteză** plantele folosesc energia luminii, apa și dioxidul de carbon pentru a produce substanțe organice (glucide) și oxigen. Frunza are o structură adaptată: suprafață mare și țesuturi cu cloroplaste.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: După decolorarea unei frunze și tratarea cu soluție de iod, apare o culoare albastru-închis. Ce arată aceasta?
+  options:
+  - id: a
+    text: Prezența amidonului
+  - id: b
+    text: Prezența clorofilei
+    feedback: Clorofila a fost îndepărtată prin decolorare; iodul evidențiază amidonul.
+    misconception: amidon-iod
+  - id: c
+    text: Absența oricărei substanțe organice
+    feedback: Culoarea albastru-închis indică tocmai amidon.
+  answer:
+    correct:
+    - a
+  on_correct: 'Iodul colorează amidonul în albastru-închis: dovadă că frunza a produs și stocat amidon.'
+  review_card: true
+serves:
+- X.CS.1.2

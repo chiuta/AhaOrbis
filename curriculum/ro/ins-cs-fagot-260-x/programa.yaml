@@ -1,0 +1,447 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-fagot-260-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Fagot (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Fagot (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 260 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 260
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 260) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared against the page layout. Concept-to-CS links are the project's own layer (thematic). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited on 2026-12-01 against the page layout of the Monitorul Oficial text: content domains carry all their bullets, the repertoire table (REPERTORIU, SUGESTII) is modelled as one domain per category with one item per entry as printed (page headers, footers and column bleed removed), and concept-to-CS links are thematic (project layer)."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Aplică tehnici interpretative variate (articulare, frazare, dinamica) în funcție de genul și stilul muzical abordat
+- id: X.CS.1.2
+  cg: CG.1
+  text: Analizează structura formală și limbajul muzical al pieselor studiate, identificând relațiile dintre teme, tonalități și fraze
+- id: X.CS.1.3
+  cg: CG.1
+  text: Manifestă control sonor și expresivitate prin utilizarea conștientă a elementelor de limbaj muzical
+- id: X.CS.2.1
+  cg: CG.2
+  text: Aplică elemente de expresivitate personală în interpretarea lucrărilor din diferite genuri muzicale
+- id: X.CS.2.2
+  cg: CG.2
+  text: Folosește limbajul de specialitate pentru a argumenta alegerile interpretative
+- id: X.CS.2.3
+  cg: CG.2
+  text: Explorează soluții creative pentru redarea caracterului stilistic al pieselor abordate
+domenii:
+- id: D1
+  area: Arte
+  title: Tehnică instrumentală
+  items:
+  - controlul debitului de aer și dezvoltarea rezistenței ambușurii
+  - exersarea diferitelor tipuri de articulații (detache, staccato, legato)
+  - omogenizarea timbrului între registre
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - schimbările de masură și tempo
+  - fraze complexe și variații dinamice complexe
+  - aplicarea expresiei în piese de genuri diferite
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - tehnici de concentrare și de gestionarea emoțiilor
+  - colaborarea cu corepetitorul și/sau alte instrumente
+  - 'construirea unei interpretări personale: intenție artistică, coerență, mesaj'
+  - stiluri interpretative specifice
+  - dezvoltarea prezenței scenice și a capacității de comunicare prin muzică
+  - reflecție critică asupra propriei evoluții interpretative
+- id: D4
+  area: Arte
+  title: 'Repertoriu (sugestii): Studii'
+  items:
+  - Christian Julius Weissenborn, c. II op.8, Studiile 40-50
+  - Ludwig Milde , Op. 24, Studiile 7-12
+  - A. Ozzi, 24 Capricii 11-20
+  - 'Exerciții și game: J. Davis, George Hariton, Fernand Oubradous, O.K.Dahl, Simion Kovar, L. Krakamp'
+- id: D5
+  area: Arte
+  title: 'Repertoriu (sugestii): Sonate'
+  items:
+  - Benedetto Marcello, 6 sonate
+  - Antonio Lucio Vivaldi, 6 sonate
+  - Wolfgang Amadeus Mozart, Sonata Si bemol
+  - Joseph Bodin de Boismortier, Sonata în Sol
+  - Wolfgang Amadeus Mozart, Sonată în Si bemol major
+  - Joseph Bodin de Boismortier, Sonata Mi minor nr.1,2
+  - Žilvinas Smalys, Sonatina
+- id: D6
+  area: Arte
+  title: 'Repertoriu (sugestii): Concerte'
+  items:
+  - Antonio Lucio Vivaldi, Concerte
+  - Christoph Graupner, Concert în c minor
+  - Johann Christian Bach, Concert in Do major
+  - Franz Ignaz Danzi, Concert în Fa major P.I
+  - J. C. Fogel, Concert in Do major
+  - Josepg Bodin Boismortier, Concert în Re major
+  - George Frideric Handel, Concert în do minor
+  - V. Suhanek, Concertino
+- id: D7
+  area: Arte
+  title: 'Repertoriu (sugestii): Alte piese'
+  items:
+  - 'Richard Waldemar Oschanitzky : Burlescă'
+  - Eugène Joseph Bozza, Burlesque
+  - Constantin Nottara, Humoresca
+  - Ludwig Milde, Andante și Rondo
+  - C. Grovelz, Siciliana și Allegro giocoso
+  - E.Bourdeau, Premier solo
+  - James Ord Hume, The Carnival Fantasia
+concepte:
+- id: ins.fagot-260-x-d1-1
+  domain: D1
+  title: controlul debitului de aer și dezvoltarea rezistenței ambușurii
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.1
+- id: ins.fagot-260-x-d1-2
+  domain: D1
+  title: exersarea diferitelor tipuri de articulații (detache, staccato, legato)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.fagot-260-x-d1-1
+- id: ins.fagot-260-x-d1-3
+  domain: D1
+  title: omogenizarea timbrului între registre
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.fagot-260-x-d1-2
+- id: ins.fagot-260-x-d2-1
+  domain: D2
+  title: schimbările de masură și tempo
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: ins.fagot-260-x-d2-2
+  domain: D2
+  title: fraze complexe și variații dinamice complexe
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.fagot-260-x-d2-1
+- id: ins.fagot-260-x-d2-3
+  domain: D2
+  title: aplicarea expresiei în piese de genuri diferite
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.fagot-260-x-d2-2
+- id: ins.fagot-260-x-d3-1
+  domain: D3
+  title: tehnici de concentrare și de gestionarea emoțiilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.1
+- id: ins.fagot-260-x-d3-2
+  domain: D3
+  title: colaborarea cu corepetitorul și/sau alte instrumente
+  serves:
+  - X.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.fagot-260-x-d3-1
+- id: ins.fagot-260-x-d3-3
+  domain: D3
+  title: 'construirea unei interpretări personale: intenție artistică, coerență, mesaj'
+  serves:
+  - X.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.fagot-260-x-d3-2
+- id: ins.fagot-260-x-d3-4
+  domain: D3
+  title: stiluri interpretative specifice
+  serves:
+  - X.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.fagot-260-x-d3-3
+- id: ins.fagot-260-x-d3-5
+  domain: D3
+  title: dezvoltarea prezenței scenice și a capacității de comunicare prin muzică
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - ins.fagot-260-x-d3-4
+- id: ins.fagot-260-x-d3-6
+  domain: D3
+  title: reflecție critică asupra propriei evoluții interpretative
+  serves:
+  - X.CS.2.2
+  covers:
+  - D3.6
+  prerequisites:
+  - ins.fagot-260-x-d3-5
+- id: ins.fagot-260-x-d4-1
+  domain: D4
+  title: Christian Julius Weissenborn, c. II op.8, Studiile 40-50
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.1
+- id: ins.fagot-260-x-d4-2
+  domain: D4
+  title: Ludwig Milde , Op. 24, Studiile 7-12
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ins.fagot-260-x-d4-1
+- id: ins.fagot-260-x-d4-3
+  domain: D4
+  title: A. Ozzi, 24 Capricii 11-20
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ins.fagot-260-x-d4-2
+- id: ins.fagot-260-x-d4-4
+  domain: D4
+  title: 'Exerciții și game: J. Davis, George Hariton, Fernand Oubradous, O.K.Dahl, Simion Kovar, L. Krakamp'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.4
+  prerequisites:
+  - ins.fagot-260-x-d4-3
+- id: ins.fagot-260-x-d5-1
+  domain: D5
+  title: Benedetto Marcello, 6 sonate
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.1
+- id: ins.fagot-260-x-d5-2
+  domain: D5
+  title: Antonio Lucio Vivaldi, 6 sonate
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ins.fagot-260-x-d5-1
+- id: ins.fagot-260-x-d5-3
+  domain: D5
+  title: Wolfgang Amadeus Mozart, Sonata Si bemol
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.3
+  prerequisites:
+  - ins.fagot-260-x-d5-2
+- id: ins.fagot-260-x-d5-4
+  domain: D5
+  title: Joseph Bodin de Boismortier, Sonata în Sol
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ins.fagot-260-x-d5-3
+- id: ins.fagot-260-x-d5-5
+  domain: D5
+  title: Wolfgang Amadeus Mozart, Sonată în Si bemol major
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.5
+  prerequisites:
+  - ins.fagot-260-x-d5-4
+- id: ins.fagot-260-x-d5-6
+  domain: D5
+  title: Joseph Bodin de Boismortier, Sonata Mi minor nr.1,2
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.6
+  prerequisites:
+  - ins.fagot-260-x-d5-5
+- id: ins.fagot-260-x-d5-7
+  domain: D5
+  title: Žilvinas Smalys, Sonatina
+  serves:
+  - X.CS.1.2
+  covers:
+  - D5.7
+  prerequisites:
+  - ins.fagot-260-x-d5-6
+- id: ins.fagot-260-x-d6-1
+  domain: D6
+  title: Antonio Lucio Vivaldi, Concerte
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.1
+- id: ins.fagot-260-x-d6-2
+  domain: D6
+  title: Christoph Graupner, Concert în c minor
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.2
+  prerequisites:
+  - ins.fagot-260-x-d6-1
+- id: ins.fagot-260-x-d6-3
+  domain: D6
+  title: Johann Christian Bach, Concert in Do major
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.3
+  prerequisites:
+  - ins.fagot-260-x-d6-2
+- id: ins.fagot-260-x-d6-4
+  domain: D6
+  title: Franz Ignaz Danzi, Concert în Fa major P.I
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.4
+  prerequisites:
+  - ins.fagot-260-x-d6-3
+- id: ins.fagot-260-x-d6-5
+  domain: D6
+  title: J. C. Fogel, Concert in Do major
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.5
+  prerequisites:
+  - ins.fagot-260-x-d6-4
+- id: ins.fagot-260-x-d6-6
+  domain: D6
+  title: Josepg Bodin Boismortier, Concert în Re major
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.6
+  prerequisites:
+  - ins.fagot-260-x-d6-5
+- id: ins.fagot-260-x-d6-7
+  domain: D6
+  title: George Frideric Handel, Concert în do minor
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.7
+  prerequisites:
+  - ins.fagot-260-x-d6-6
+- id: ins.fagot-260-x-d6-8
+  domain: D6
+  title: V. Suhanek, Concertino
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.8
+  prerequisites:
+  - ins.fagot-260-x-d6-7
+- id: ins.fagot-260-x-d7-1
+  domain: D7
+  title: 'Richard Waldemar Oschanitzky : Burlescă'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D7.1
+- id: ins.fagot-260-x-d7-2
+  domain: D7
+  title: Eugène Joseph Bozza, Burlesque
+  serves:
+  - X.CS.2.1
+  covers:
+  - D7.2
+  prerequisites:
+  - ins.fagot-260-x-d7-1
+- id: ins.fagot-260-x-d7-3
+  domain: D7
+  title: Constantin Nottara, Humoresca
+  serves:
+  - X.CS.2.1
+  covers:
+  - D7.3
+  prerequisites:
+  - ins.fagot-260-x-d7-2
+- id: ins.fagot-260-x-d7-4
+  domain: D7
+  title: Ludwig Milde, Andante și Rondo
+  serves:
+  - X.CS.2.1
+  covers:
+  - D7.4
+  prerequisites:
+  - ins.fagot-260-x-d7-3
+- id: ins.fagot-260-x-d7-5
+  domain: D7
+  title: C. Grovelz, Siciliana și Allegro giocoso
+  serves:
+  - X.CS.2.1
+  covers:
+  - D7.5
+  prerequisites:
+  - ins.fagot-260-x-d7-4
+- id: ins.fagot-260-x-d7-6
+  domain: D7
+  title: E.Bourdeau, Premier solo
+  serves:
+  - X.CS.2.1
+  covers:
+  - D7.6
+  prerequisites:
+  - ins.fagot-260-x-d7-5
+- id: ins.fagot-260-x-d7-7
+  domain: D7
+  title: James Ord Hume, The Carnival Fantasia
+  serves:
+  - X.CS.2.1
+  covers:
+  - D7.7
+  prerequisites:
+  - ins.fagot-260-x-d7-6

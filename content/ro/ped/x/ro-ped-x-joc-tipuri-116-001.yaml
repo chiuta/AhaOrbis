@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-comunicare-ed-timpurie-hu-116-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-joc-tipuri-116-001
+title: Tipuri de joc în educația timpurie
+concepts:
+- ped.a116-d2-1
+misconceptions:
+- id: joc-doar-distractie
+  description: Jocul este doar distracție, fără rol în învățare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Un copil de 4 ani se joacă „de-a doctorul”, cu un halat și un stetoscop de jucărie. Ce tip de joc este?
+  options:
+  - id: a
+    text: Joc de construcție
+    feedback: Jocul de construcție presupune să construiești ceva din piese sau cuburi.
+  - id: b
+    text: Joc cu reguli
+    feedback: Jocul cu reguli are reguli fixe, stabilite dinainte; aici copilul preia un rol.
+  - id: c
+    text: Joc de rol
+  answer:
+    correct:
+    - c
+  on_correct: Jocul în care copilul preia un rol (doctor, mamă, vânzător) este jocul de rol.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează jocurile după tip.
+  items:
+  - id: i1
+    text: „de-a familia” cu păpuși
+  - id: i2
+    text: „de-a grădinița” cu copiii-jucării
+  - id: i3
+    text: un pod din cuburi
+  - id: i4
+    text: o casă din piese de construcție
+  categories:
+  - id: c1
+    text: joc de rol
+  - id: c2
+    text: joc de construcție
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Rolul înseamnă să interpretezi o persoană; construcția înseamnă să ridici ceva din piese.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'În educația timpurie **jocul** este activitatea fundamentală prin care învață copilul mic. În literatura de specialitate se disting mai multe tipuri de jocuri, printre care: **de exercițiu**, **de construcție**, **de rol** și **cu reguli**. Educatorul alege jocul după ce vrea să dezvolte la copil.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care afirmație descrie corect rolul jocului în educația timpurie?
+  options:
+  - id: a
+    text: Jocul se face doar după ce s-au terminat activitățile de învățare.
+    feedback: Programa prezintă jocul ca formă de învățare, nu ca recompensă după ea.
+    misconception: joc-doar-distractie
+  - id: b
+    text: Jocul este o formă fundamentală prin care învață copilul mic.
+  - id: c
+    text: Jocul distrage atenția și trebuie evitat în grupă.
+    feedback: Jocul este central în educația timpurie.
+    misconception: joc-doar-distractie
+  answer:
+    correct:
+    - b
+  on_correct: Jocul susține învățarea experiențială și integrată a copilului mic.
+  review_card: true
+serves:
+- X.CS.1.1

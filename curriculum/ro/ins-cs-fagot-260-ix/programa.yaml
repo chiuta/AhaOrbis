@@ -1,0 +1,184 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-fagot-260-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Fagot (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Fagot (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 260 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 260
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 260) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched and where the text layer garbled glyphs. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-verified 2026-12-01 against the layout text of the annex pages (content table D1-D3: every bullet an item, domain titles as printed; repertoire tables as further domains, one item per table block; bleed from other columns and from other roles removed)."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Aplică elementele fundamentale de tehnică instrumentală (emisie, articulație, respirație, poziție) în interpretarea lucrărilor simple pentru fagot
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Utilizează indicațiile de expresie, agogica și dinamică înscrise în partitura
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Interpretează lucrări scurte cu acuratețe intonațională și ritmică, în conformitate cu caracterul piesei
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Manifestă creativitate în interpretarea lucrărilor prin varierea intențiilor expresive (tempo, dinamica, articulație)
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Utilizează terminologia muzicală de specialitate pentru a exprima corect intențiile interpretative
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Dezvoltă interpretări personale, păstrând fidelitatea față de textul muzical și caracterul piesei
+domenii:
+- id: D1
+  area: Arte
+  title: Tehnică instrumentală
+  items:
+  - controlul respiratiei si formarea unui sunet curat
+  - controlul atacul și al trecerilor între registre în succesiune rapidă
+  - menținerea poziției corecte și a stabilității instrumentului
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - citirea corecta a partiturii și aplicarea indicatiilor de tempo
+  - exersarea intonației în game și studii simple
+  - respectarea semnelor de expresie și frazare de baza
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - repertoriul de baza pentru fagot din perioada barocului
+  - rolul fagotului în formațiile orchestrale și de suflători
+  - conexiuni între sunet, respirație și expresivitate artistică
+- id: D4
+  area: Arte
+  title: Studii
+  items:
+  - 'Christian Julius Weissenborn: c.II, Op. 8 - Studiile 15-40; Ludwig Milde : c. I, Op.24 - Studiile 1-6; Étienne Ozi : 42 Capricii 1-10; Georg Kopprasch: Studii, vol. I; Exerciții și game: J. Davis, George Hariton, Fernand Oubradous, O.K.Dahl, Simon Kovar'
+- id: D5
+  area: Arte
+  title: Sonate
+  items:
+  - 'Benedetto Marcello: 6 sonate; Antonio Lucio Vivaldi: Sonate; Johann Ernst Galliard: Sonate; Tomaso Giovanni Albinoni, Sonata nr.3; Luigi Merci, Sonata în Mib major; Georg Philipp Telemann, Sonata în Fa major'
+- id: D6
+  area: Arte
+  title: Concerte
+  items:
+  - 'Antonio Lucio Vivaldi: Concerte: La minor RV497, RV498, Fa major RV489, Re minor, Do major RV476; Johann Gottlieb Graun: Concert Do major; Johann Baptist Georg Neruda: Concert in Do major; Capel Bond, Concert nr.6 în Sib major; Johann Michael Haydn: Concertino'
+- id: D7
+  area: Arte
+  title: Alte lucrări
+  items:
+  - 'Piotr Ilici Ceaikovski: Humoresc; Wolfgang Amadeus Mozart: Rondo: Fa major; Oleg Miroschnikow: Scherzo,; Ludwig Milde:Tarantela,; Anatolii Kolomiets: Scherzo; Zoltan Aladar, Burlesca'
+concepte:
+- id: ins.fagot-260-ix-d1-1
+  domain: D1
+  title: Tehnică instrumentală
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+- id: ins.fagot-260-ix-d2-1
+  domain: D2
+  title: citirea corecta a partiturii și aplicarea indicatiilor de tempo
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.2
+  covers:
+  - D2.1
+  prerequisites:
+  - ins.fagot-260-ix-d1-1
+- id: ins.fagot-260-ix-d2-2
+  domain: D2
+  title: exersarea intonației în game și studii simple
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.fagot-260-ix-d2-1
+- id: ins.fagot-260-ix-d2-3
+  domain: D2
+  title: respectarea semnelor de expresie și frazare de baza
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.fagot-260-ix-d2-2
+- id: ins.fagot-260-ix-d3-1
+  domain: D3
+  title: Aspecte culturale muzicale și interdisciplinare
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  prerequisites:
+  - ins.fagot-260-ix-d2-3
+- id: ins.fagot-260-ix-d4-1
+  domain: D4
+  title: Studii
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.3
+  covers:
+  - D4.1
+  prerequisites:
+  - ins.fagot-260-ix-d3-1
+- id: ins.fagot-260-ix-d5-1
+  domain: D5
+  title: Sonate
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.3
+  covers:
+  - D5.1
+  prerequisites:
+  - ins.fagot-260-ix-d4-1
+- id: ins.fagot-260-ix-d6-1
+  domain: D6
+  title: Concerte
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D6.1
+  prerequisites:
+  - ins.fagot-260-ix-d5-1
+- id: ins.fagot-260-ix-d7-1
+  domain: D7
+  title: Alte lucrări
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D7.1
+  prerequisites:
+  - ins.fagot-260-ix-d6-1

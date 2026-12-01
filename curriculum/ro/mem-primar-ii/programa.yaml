@@ -1,0 +1,340 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mem-primar-ii
+  country: RO
+  lang: ro
+  discipline: mem
+  variant: primar
+  title: Matematică și explorarea mediului, clasa a II-a
+  grades:
+  - II
+  hours_per_week:
+    II: 5
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică și explorarea mediului, clasa pregătitoare, clasa I și clasa a II-a (anexa nr. 2)
+    url: https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the edums.ro copy of annex 2 to OMEN 3418/19.03.2013; diacritics normalised to comma-below. Hours per week as stated in the presentation note (II: 5). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Utilizarea numerelor în calcule elementare
+- id: CG.2
+  text: Evidențierea caracteristicilor geometrice ale unor obiecte localizate în spațiul înconjurător
+- id: CG.3
+  text: Identificarea unor fenomene/relații/ regularități/structuri din mediul apropiat
+- id: CG.4
+  text: Generarea unor explicații simple prin folosirea unor elemente de logică
+- id: CG.5
+  text: Rezolvarea de probleme pornind de la sortarea și reprezentarea unor date
+- id: CG.6
+  text: Utilizarea unor etaloane convenționale pentru măsurări și estimări
+competente_specifice:
+- id: II.CS.1.1
+  cg: CG.1
+  text: Scrierea, citirea și formarea numerelor până la 1000
+- id: II.CS.1.2
+  cg: CG.1
+  text: Compararea numerelor în concentrul 0-1000
+- id: II.CS.1.3
+  cg: CG.1
+  text: Ordonarea numerelor în concentrul 0-1000, folosind poziționarea pe axa numerelor, estimări, aproximări
+- id: II.CS.1.4
+  cg: CG.1
+  text: Efectuarea de adunări și scăderi, mental și în scris, în concentrul 0-1000, recurgând la numărare și/sau grupare ori de câte ori este necesar
+- id: II.CS.1.5
+  cg: CG.1
+  text: Efectuarea de înmulțiri și împărțiri în concentrul 0-1000 prin adunări/scăderi repetate
+- id: II.CS.1.6
+  cg: CG.1
+  text: Utilizarea unor denumiri și simboluri matematice (sumă, total, termenii unei sume, diferență, rest, descăzut, scăzător, produs, factorii unui produs, cât, deîmpărțit, împărțitor, <, >, =, +, -, ·, :) în rezolvarea și/sau compunerea de probleme
+- id: II.CS.2.1
+  cg: CG.2
+  text: Localizarea unor obiecte prin stabilirea unor coordonate în raport cu un sistem de referință dat, folosind sintagmele învățate
+- id: II.CS.2.2
+  cg: CG.2
+  text: Evidențierea unor caracteristici simple specifice formelor geometrice plane și corpurilor geometrice identificate în diferite contexte
+- id: II.CS.3.1
+  cg: CG.3
+  text: Rezolvarea de probleme în cadrul unor investigații, prin observarea și generalizarea unor modele sau regularități din mediul apropiat
+- id: II.CS.3.2
+  cg: CG.3
+  text: Manifestarea grijii pentru comportarea corectă în relație cu mediul natural și social
+- id: II.CS.4.1
+  cg: CG.4
+  text: Descrierea unui plan de lucru folosind câțiva termeni științifici, reprezentări prin desene și operatorii logici „ și”, „sau”, „nu”
+- id: II.CS.4.2
+  cg: CG.4
+  text: Formularea unor consecințe rezultate în urma observării unor relații, fenomene, procese simple
+- id: II.CS.5.1
+  cg: CG.5
+  text: Sortarea, clasificarea și înregistrarea prin desene și tabele a unor date din mediul cunoscut
+- id: II.CS.5.2
+  cg: CG.5
+  text: Rezolvarea de probleme de tipul a±b=x; a±b±c=x în concentrul 0-1000; a·b=x; a:b=x, în concentrul 0-100, cu sprijin în obiecte, imagini sau reprezentări schematice
+- id: II.CS.6.1
+  cg: CG.6
+  text: Utilizarea unor măsuri neconvenționale pentru determinarea și compararea maselor, lungimilor și capacităților
+- id: II.CS.6.2
+  cg: CG.6
+  text: Utilizarea unor unități de măsură pentru determinarea, compararea și ordonarea duratelor unor evenimente variate
+- id: II.CS.6.3
+  cg: CG.6
+  text: Realizarea unor schimburi echivalente valoric prin reprezentări convenționale standard și nonstandard și prin utilizarea banilor în probleme-joc simple de tip venituri-cheltuieli, cu numere din concentrul 0-1000
+- id: II.CS.6.4
+  cg: CG.6
+  text: Identificarea și utilizarea unităților de măsură uzuale pentru lungime, capacitate, masă (metrul, centimetrul, litrul, mililitrul, kilogramul, gramul) și a unor instrumente adecvate
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Numere
+  items:
+  - 'Numerele naturale 0–1000: formare, citire, scriere, comparare, ordonare, pare și impare'
+  - Adunarea și scăderea în 0–1000 fără trecere peste ordin
+  - Înmulțirea în 0–100 ca adunare repetată
+  - Împărțirea în 0–100, cu rest zero
+  - Fracțiile ½ și ¼
+  - Probleme cu una, două sau mai multe operații
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Figuri și corpuri geometrice
+  items:
+  - 'Orientarea în plan: coordonate'
+  - 'Figuri plane: pătrat, dreptunghi, triunghi, cerc, semicerc; axe de simetrie'
+  - 'Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con'
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Măsurări
+  items:
+  - 'Lungimea: metrul, centimetrul, milimetrul'
+  - 'Capacitatea și masa: litrul, kilogramul'
+  - 'Timpul: ora, sfertul de oră, ceasul, calendarul'
+  - 'Banii: lei, euro, cenți; schimburi echivalente'
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Date
+  items:
+  - Organizarea și reprezentarea datelor în tabele și diagrame cu bare
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Științele vieții
+  items:
+  - 'Corpul omenesc: sănătate, igienă, boli produse de viruși'
+  - 'Ființe vii: caracteristici comune și habitate'
+- id: D6
+  area: Matematică și științe ale naturii
+  title: Științele Pământului
+  items:
+  - 'Pământul: uscat, apă, atmosferă; forme de relief'
+  - Planetele sistemului solar; ziua și noaptea
+  - Transformările apei
+- id: D7
+  area: Matematică și științe ale naturii
+  title: Științe fizice
+  items:
+  - Magneți și forțele lor
+  - Conductori și izolatori electrici
+  - Intensitatea sunetului
+concepte:
+- id: mem.ii-numere-1000
+  domain: D1
+  title: 'Numerele naturale 0–1000: formare, citire, scriere, comparare, ordonare, pare și impare'
+  serves:
+  - II.CS.1.1
+  - II.CS.1.2
+  - II.CS.1.3
+  covers:
+  - D1.1
+- id: mem.ii-adunare-scadere-1000
+  domain: D1
+  title: Adunarea și scăderea în 0–1000 fără trecere peste ordin
+  serves:
+  - II.CS.1.4
+  - II.CS.1.6
+  covers:
+  - D1.2
+  prerequisites:
+  - mem.ii-numere-1000
+- id: mem.ii-inmultire-100
+  domain: D1
+  title: Înmulțirea în 0–100 ca adunare repetată
+  serves:
+  - II.CS.1.5
+  - II.CS.1.6
+  covers:
+  - D1.3
+  prerequisites:
+  - mem.ii-adunare-scadere-1000
+- id: mem.ii-impartire-100
+  domain: D1
+  title: Împărțirea în 0–100, cu rest zero
+  serves:
+  - II.CS.1.5
+  - II.CS.1.6
+  covers:
+  - D1.4
+  prerequisites:
+  - mem.ii-inmultire-100
+- id: mem.ii-fractii
+  domain: D1
+  title: Fracțiile ½ și ¼
+  serves:
+  - II.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - mem.ii-impartire-100
+- id: mem.ii-probleme
+  domain: D1
+  title: Probleme cu una, două sau mai multe operații
+  serves:
+  - II.CS.5.2
+  - II.CS.3.1
+  covers:
+  - D1.6
+  prerequisites:
+  - mem.ii-fractii
+- id: mem.ii-coordonate
+  domain: D2
+  title: 'Orientarea în plan: coordonate'
+  serves:
+  - II.CS.2.1
+  covers:
+  - D2.1
+- id: mem.ii-figuri-plane
+  domain: D2
+  title: 'Figuri plane: pătrat, dreptunghi, triunghi, cerc, semicerc; axe de simetrie'
+  serves:
+  - II.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mem.ii-coordonate
+- id: mem.ii-corpuri
+  domain: D2
+  title: 'Corpuri geometrice: cub, paralelipiped, cilindru, sferă, con'
+  serves:
+  - II.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mem.ii-figuri-plane
+- id: mem.ii-lungime
+  domain: D3
+  title: 'Lungimea: metrul, centimetrul, milimetrul'
+  serves:
+  - II.CS.6.1
+  - II.CS.6.4
+  covers:
+  - D3.1
+- id: mem.ii-capacitate-masa
+  domain: D3
+  title: 'Capacitatea și masa: litrul, kilogramul'
+  serves:
+  - II.CS.6.1
+  - II.CS.6.4
+  covers:
+  - D3.2
+  prerequisites:
+  - mem.ii-lungime
+- id: mem.ii-timp
+  domain: D3
+  title: 'Timpul: ora, sfertul de oră, ceasul, calendarul'
+  serves:
+  - II.CS.6.2
+  covers:
+  - D3.3
+  prerequisites:
+  - mem.ii-capacitate-masa
+- id: mem.ii-bani
+  domain: D3
+  title: 'Banii: lei, euro, cenți; schimburi echivalente'
+  serves:
+  - II.CS.6.3
+  covers:
+  - D3.4
+  prerequisites:
+  - mem.ii-timp
+- id: mem.ii-date
+  domain: D4
+  title: Organizarea și reprezentarea datelor în tabele și diagrame cu bare
+  serves:
+  - II.CS.5.1
+  covers:
+  - D4.1
+- id: mem.ii-corp
+  domain: D5
+  title: 'Corpul omenesc: sănătate, igienă, boli produse de viruși'
+  serves:
+  - II.CS.3.2
+  - II.CS.4.1
+  covers:
+  - D5.1
+- id: mem.ii-fiinte-vii
+  domain: D5
+  title: 'Ființe vii: caracteristici comune și habitate'
+  serves:
+  - II.CS.3.1
+  - II.CS.4.1
+  covers:
+  - D5.2
+  prerequisites:
+  - mem.ii-corp
+- id: mem.ii-pamant
+  domain: D6
+  title: 'Pământul: uscat, apă, atmosferă; forme de relief'
+  serves:
+  - II.CS.3.1
+  covers:
+  - D6.1
+- id: mem.ii-sistem-solar
+  domain: D6
+  title: Planetele sistemului solar; ziua și noaptea
+  serves:
+  - II.CS.4.2
+  covers:
+  - D6.2
+  prerequisites:
+  - mem.ii-pamant
+- id: mem.ii-apa
+  domain: D6
+  title: Transformările apei
+  serves:
+  - II.CS.4.2
+  covers:
+  - D6.3
+  prerequisites:
+  - mem.ii-sistem-solar
+- id: mem.ii-magneti
+  domain: D7
+  title: Magneți și forțele lor
+  serves:
+  - II.CS.4.2
+  covers:
+  - D7.1
+- id: mem.ii-conductori
+  domain: D7
+  title: Conductori și izolatori electrici
+  serves:
+  - II.CS.4.1
+  covers:
+  - D7.2
+  prerequisites:
+  - mem.ii-magneti
+- id: mem.ii-sunet
+  domain: D7
+  title: Intensitatea sunetului
+  serves:
+  - II.CS.4.1
+  covers:
+  - D7.3
+  prerequisites:
+  - mem.ii-conductori

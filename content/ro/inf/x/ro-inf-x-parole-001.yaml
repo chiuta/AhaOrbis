@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-x-parole-001
+title: Parole puternice și autentificare
+lang: ro
+programme: ro-inf-tc-x
+grade: X
+concepts:
+- inf.x-d1-1
+serves:
+- X.CS.1.1
+- X.CS.5.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: parola-scurta
+  description: Elevul crede că o parolă scurtă, bazată pe date personale ușor de reținut (data nașterii, numele animalului), este suficientă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care parolă este mai greu de ghicit?
+  options:
+  - id: a
+    text: o frază lungă cu litere, cifre și simboluri
+  - id: b
+    text: data nașterii
+    feedback: Datele personale se ghicesc ușor.
+    misconception: parola-scurta
+  - id: c
+    text: numele animalului de companie
+    feedback: Poate fi aflat din rețelele sociale.
+    misconception: parola-scurta
+  answer:
+    correct:
+    - a
+  on_correct: Lungimea și imprevizibilitatea contează.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează practicile.
+  items:
+  - id: i1
+    text: folosesc o parolă diferită pentru fiecare cont
+  - id: i2
+    text: activez autentificarea în doi pași
+  - id: i3
+    text: trimit parola unui coleg „ca să mă ajute”
+  - id: i4
+    text: reutilizez aceeași parolă peste tot
+  categories:
+  - id: c1
+    text: sigur
+  - id: c2
+    text: riscant
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Parole unice și verificare în doi pași reduc riscul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: O **parolă puternică** este lungă și unică pentru fiecare cont. **Autentificarea în doi pași** adaugă un al doilea factor. Un manager de parole poate reține parolele în siguranță.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.5.1
+  difficulty: 2
+  prompt: Primești un mesaj care cere parola „urgent”, pe numele băncii. Ce faci?
+  options:
+  - id: a
+    text: trimiți parola imediat, pentru că mesajul e urgent
+    feedback: Este un posibil atac de tip phishing.
+  - id: b
+    text: apeși pe linkul din mesaj și te autentifici
+    feedback: Linkul poate duce la un site fals.
+  - id: c
+    text: nu răspunzi și verifici prin canalul oficial al băncii
+  answer:
+    correct:
+    - c
+  on_correct: Nu oferi parole la cerere.
+  review_card: true

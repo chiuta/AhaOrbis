@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-viii-stoechiometrie-apa-001
+title: 'Calcul stoechiometric: apa din hidrogen'
+lang: ro
+programme: ro-chi-gimnaziu-viii
+grade: VIII
+concepts:
+- chi.viii-d2-1
+serves:
+- VIII.CS.3.1
+- VIII.CS.3.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: raport-coeficienti-gresit
+  description: 'Elevul citește raportul molar din alți coeficienți (de ex. H₂ : O₂ = 2 : 1) în loc de coeficienții substanțelor cerute.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.3.1
+  difficulty: 1
+  prompt: 'În 2H₂ + O₂ → 2H₂O, raportul molar H₂ : H₂O este:'
+  options:
+  - id: a
+    text: '1 : 1'
+  - id: b
+    text: '2 : 1'
+    feedback: '2 : 1 este raportul H₂ : O₂. Pentru H₂ : H₂O coeficienții sunt 2 și 2, deci 1 : 1.'
+    misconception: raport-coeficienti-gresit
+  - id: c
+    text: '1 : 2'
+    feedback: 'Coeficienții lui H₂ și H₂O sunt egali (2 și 2), deci raportul nu este 1 : 2.'
+  answer:
+    correct:
+    - a
+  on_correct: Din 2 mol H₂ se formează 2 mol H₂O.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.3.2
+  difficulty: 1
+  prompt: Câți moli de apă se formează din **4 mol** de H₂?
+  answer:
+    value: 4
+  verify:
+    sympy: '4'
+  hints:
+  - 'Raportul H₂ : H₂O este 1 : 1.'
+  on_correct: 4 mol.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.3.1
+  prompt: Coeficienții unei ecuații chimice indică raportul **molar**. Masa se obține cu $m = n\cdot M$.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.3.2
+  difficulty: 2
+  prompt: Ce masă de apă, în g, rezultă din **4 mol** de H₂ (**M(H₂O) = 18 g/mol**)?
+  answer:
+    value: 72
+  verify:
+    sympy: 4*18
+  hints:
+  - Folosește $m = n M$.
+  on_correct: 4 · 18 = 72 g.
+  review_card: true

@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-psihopedagogia-jocului-033-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-jocul-teorii-033-001
+title: Teorii despre rolul jocului
+concepts:
+- ped.v2a033xi-d1-1
+misconceptions:
+- id: teorii-joc
+  description: Elevul atribuie teoriile despre joc altor autori.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care autor leagă jocul de dezvoltarea socio-emoțională, prin teoria socio-culturală?
+  options:
+  - id: a
+    text: Jean Piaget
+    feedback: Piaget leagă jocul de dezvoltarea cognitivă.
+    misconception: teorii-joc
+  - id: b
+    text: David Kolb
+    feedback: Kolb este asociat cu învățarea experiențială.
+    misconception: teorii-joc
+  - id: c
+    text: Lev Vygotsky
+  answer:
+    correct:
+    - c
+  on_correct: Vygotsky evidențiază rolul interacțiunii sociale și al jocului.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Potrivește autorul cu perspectiva sa asupra jocului și a învățării.
+  left:
+  - id: l1
+    text: Jean Piaget
+  - id: l2
+    text: Lev Vygotsky
+  - id: l3
+    text: David Kolb
+  right:
+  - id: r1
+    text: dezvoltarea cognitivă
+  - id: r2
+    text: dezvoltarea socio-emoțională
+  - id: r3
+    text: învățarea experiențială
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Jocul poate fi privit din mai multe perspective teoretice.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Jocul a fost explicat din mai multe perspective: **Piaget** îl leagă de dezvoltarea **cognitivă**, **Vygotsky** de dezvoltarea **socio-emoțională** și de interacțiunea socială, iar **Kolb**, autorul modelului **învățării experiențiale**, arată cum se învață prin experiență directă și reflecție, ceea ce justifică folosirea jocului ca experiență de învățare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Un educator folosește jocul pentru ca preșcolarii să învețe prin experiență directă și reflecție. Ce teorie susține această alegere?
+  options:
+  - id: a
+    text: Condiționarea clasică (Pavlov)
+    feedback: Aceasta explică asocieri de stimuli, nu învățarea prin experiență și reflecție.
+    misconception: teorii-joc
+  - id: b
+    text: Stadiile psihosexuale
+    feedback: Nu aparțin acestui conținut al programei.
+    misconception: teorii-joc
+  - id: c
+    text: Învățarea experiențială (Kolb)
+  answer:
+    correct:
+    - c
+  on_correct: Învățarea prin experiență directă este centrală în teoria lui Kolb.
+  review_card: true
+serves:
+- XI.CS.1.1

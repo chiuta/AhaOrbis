@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-x-ape-marine-001
+title: Delimitarea apelor marine
+lang: ro
+programme: ro-geo-tc-x
+grade: X
+concepts:
+- geo.x-d1-4
+serves:
+- X.CS.1.4
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ape-teritoriale
+  description: Elevul confundă marea teritorială cu zona economică exclusivă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.4
+  difficulty: 1
+  prompt: Care este lățimea maximă a mării teritoriale conform Convenției ONU privind dreptul mării?
+  options:
+  - id: a
+    text: 200 de mile marine
+    feedback: Aceasta este lățimea maximă a zonei economice exclusive.
+    misconception: ape-teritoriale
+  - id: b
+    text: 3 mile marine
+    feedback: Era o valoare tradițională, nu limita actuală.
+  - id: c
+    text: 12 mile marine
+  answer:
+    correct:
+    - c
+  on_correct: Marea teritorială se întinde până la 12 mile marine.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.4
+  difficulty: 2
+  prompt: Potrivește zona cu limita maximă, măsurată de la linia de bază.
+  left:
+  - id: l1
+    text: marea teritorială
+  - id: l2
+    text: zona contiguă
+  - id: l3
+    text: zona economică exclusivă
+  right:
+  - id: r1
+    text: 12 mile marine
+  - id: r2
+    text: 24 mile marine
+  - id: r3
+    text: 200 mile marine
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Zonele sunt definite de Convenția din 1982.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.4
+  prompt: Statele riverane exercită **suveranitate** în marea teritorială și au drepturi asupra resurselor în **zona economică exclusivă** (ZEE). Marea liberă este deschisă tuturor statelor.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.4
+  difficulty: 3
+  prompt: Un stat poate explora resursele din ZEE proprie?
+  options:
+  - id: a
+    text: nu, aparțin tuturor statelor în comun
+    feedback: Aceasta este situația mării libere.
+  - id: b
+    text: da, are drepturi exclusive asupra resurselor
+  - id: c
+    text: doar cu permisiunea ONU, în fiecare caz
+    feedback: Statul are drepturi exclusive asupra resurselor.
+  answer:
+    correct:
+    - b
+  on_correct: ZEE oferă drepturi economice.
+  review_card: true

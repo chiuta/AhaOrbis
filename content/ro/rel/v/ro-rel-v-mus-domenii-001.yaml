@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-v-mus-domenii-001
+title: Domeniile programei de Religie, clasa a V-a
+lang: ro
+programme: ro-rel-mus-gimnaziu-v
+grade: V
+concepts:
+- rel.v-d1-1
+serves:
+- V.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Domeniile programei de Religie (cultul musulman, clasa a V-a) apar într-o ordine fixă. Care domeniu ocupă locul 4?
+  options:
+  - id: a
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+    feedback: Pe acest titlu îl găsești pe locul 3, nu pe locul 4.
+    misconception: ordine
+  - id: b
+    text: Iubirea lui Allah și răspunsul omului
+    feedback: Pe acest titlu îl găsești pe locul 2, nu pe locul 4.
+    misconception: ordine
+  - id: c
+    text: Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate
+  answer:
+    correct:
+    - c
+  on_correct: Pe locul 4 se află domeniul „Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Alege pentru fiecare temă domeniul programei pentru clasa a V-a în care apare ea.
+  items:
+  - id: i1
+    text: Religia este morala frumoasă
+  - id: i3
+    text: Rugăciunea în viața omului
+  - id: i2
+    text: A iubi și să fii iubit este o necesitate
+  - id: i4
+    text: Rugăciuni din viața Preasfântului Mohammed
+  categories:
+  - id: c1
+    text: Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate
+  - id: c2
+    text: Iubirea lui Allah și răspunsul omului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: 'Corect: „Religia este morala frumoasă”, „A iubi și să fii iubit este o necesitate” aparțin domeniului „Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate”, iar „Rugăciunea în viața omului”, „Rugăciuni din viața Preasfântului Mohammed” domeniului „Iubirea lui Allah și răspunsul omului”.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'La clasa a V-a (cultul musulman), domeniile programei de Religie sunt: primul **Allah se face cunoscut omului** (de exemplu „Există o ordine în univers”); al doilea **Iubirea lui Allah și răspunsul omului** (de exemplu „Rugăciunea în viața omului”); al treilea **Viața Preasfântului Mohammed, pildă pentru toți oamenii** (de exemplu „Mediul în care s-a născut Preasfântul Mohammed”); al patrulea **Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate** (de exemplu „Religia este morala frumoasă”). Ordinea domeniilor din programă nu se schimbă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: În programa pentru clasa a V-a (cultul musulman), tema „Rugăciunile profeților, modele de urmat pentru toți credincioșii” este tratată în domeniul...
+  options:
+  - id: a
+    text: Allah se face cunoscut omului
+    feedback: 'Nu: „Allah se face cunoscut omului” este primul domeniu și cuprinde alte teme, de exemplu „Există o ordine în univers”; tema „Rugăciunile profeților, modele de urmat pentru toți credincioșii” se află în al doilea domeniu.'
+    misconception: domeniu
+  - id: b
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+    feedback: 'Nu: „Viața Preasfântului Mohammed, pildă pentru toți oamenii” este al treilea domeniu și cuprinde alte teme, de exemplu „Mediul în care s-a născut Preasfântul Mohammed”; tema „Rugăciunile profeților, modele de urmat pentru toți credincioșii” se află în al doilea domeniu.'
+    misconception: domeniu
+  - id: c
+    text: Iubirea lui Allah și răspunsul omului
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Rugăciunile profeților, modele de urmat pentru toți credincioșii” este în domeniul „Iubirea lui Allah și răspunsul omului”, al doilea domeniu al programei pentru clasa a V-a.
+  review_card: true

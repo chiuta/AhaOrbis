@@ -1,0 +1,261 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie cultul ortodox de rit vechi III–IV, OMEN 5001/2014 annex 3, ministry-published copy on rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-rv-primar-iv
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul ortodox de rit vechi, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul ortodox de rit vechi, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată de Centrul Național de Politici și Evaluare în Educație, rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file published by the ministry's curriculum centre (rocnee.eu, page 'Programe școlare – Învățământ primar'), which collects the annexes of 5001 / 02.12.2014 for all cults. The title page of the programme says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5001 / 02.12.2014', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a IV-a: the three general competences, the seven specific competences of this class (own column of the table, spelling normalised to comma-below diacritics) and the topic titles of the content table, transcribed by hand (main bulleted topic titles per domain). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the lists of prayers, biblical texts, hymns and carols, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Compararea unor opinii cu semnificație religioasă, exprimate în raport cu diferite situații de viață
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Sintetizarea principalelor îndatoriri ale unui creștin, pe baza valorificării unor situații din viața cotidiană, a exemplelor unor persoane din Biblie și a unor sfinți
+- id: IV.CS.1.3
+  cg: CG.1
+  text: 'Analizarea modului în care sunt aplicate reguli de comportament moral-creștin, în diferite contexte de viață:'
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Descrierea comportamentelor relaționale din cadrul grupurilor de apartenență, prin raportare la valorile religioase
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Analizarea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Analizarea semnificației unor evenimente religioase din viața comunității apropiate și a societății largi
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu conținuturi și semnificații religioase, din viața creștinilor
+domenii:
+- id: D1
+  area: om-societate
+  title: Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi
+  items:
+  - Despre rugăciune
+  - Despre îngeri
+  - Despre postul la creștini
+  - Despre Lăcașul Sfânt și organizarea acestuia; parohia
+  - Despre slujba religioasă
+  - Calendarul bisericesc de rit vechi
+  - Sărbătorile Născătoarei de Dumnezeu
+  - Sărbătorile ciclului pascal
+- id: D2
+  area: om-societate
+  title: Sfânta Scriptură – cartea de căpătâi a unui creștin
+  items:
+  - Mântuitorul
+  - Învățătura ortodoxă despre mântuire
+  - Binele și răul în tradiția ortodoxă
+  - Cele zece porunci ale Domnului
+  - Omul și sufletul său
+  - Sfintele Taine și Simboluri ale ortodoxiei
+  - Artă creștină. Icoanele
+  - Sfinții în calendarul ortodox
+  - Sfinții mucenici și episcopi
+  - „Nebuni” întru Hristos, neprihăniți și luminatori
+  - Familia creștină și valorile acesteia
+  - Omul în universul uman
+concepte:
+- id: rel.z10rviv-d1-1
+  domain: D1
+  title: Despre rugăciune
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10rviv-d1-2
+  domain: D1
+  title: Despre îngeri
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10rviv-d1-1
+- id: rel.z10rviv-d1-3
+  domain: D1
+  title: Despre postul la creștini
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10rviv-d1-2
+- id: rel.z10rviv-d1-4
+  domain: D1
+  title: Despre Lăcașul Sfânt și organizarea acestuia; parohia
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10rviv-d1-3
+- id: rel.z10rviv-d1-5
+  domain: D1
+  title: Despre slujba religioasă
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10rviv-d1-4
+- id: rel.z10rviv-d1-6
+  domain: D1
+  title: Calendarul bisericesc de rit vechi
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z10rviv-d1-5
+- id: rel.z10rviv-d1-7
+  domain: D1
+  title: Sărbătorile Născătoarei de Dumnezeu
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.z10rviv-d1-6
+- id: rel.z10rviv-d1-8
+  domain: D1
+  title: Sărbătorile ciclului pascal
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.z10rviv-d1-7
+- id: rel.z10rviv-d2-1
+  domain: D2
+  title: Mântuitorul
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D2.1
+- id: rel.z10rviv-d2-2
+  domain: D2
+  title: Învățătura ortodoxă despre mântuire
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10rviv-d2-1
+- id: rel.z10rviv-d2-3
+  domain: D2
+  title: Binele și răul în tradiția ortodoxă
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10rviv-d2-2
+- id: rel.z10rviv-d2-4
+  domain: D2
+  title: Cele zece porunci ale Domnului
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10rviv-d2-3
+- id: rel.z10rviv-d2-5
+  domain: D2
+  title: Omul și sufletul său
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10rviv-d2-4
+- id: rel.z10rviv-d2-6
+  domain: D2
+  title: Sfintele Taine și Simboluri ale ortodoxiei
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z10rviv-d2-5
+- id: rel.z10rviv-d2-7
+  domain: D2
+  title: Artă creștină. Icoanele
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.z10rviv-d2-6
+- id: rel.z10rviv-d2-8
+  domain: D2
+  title: Sfinții în calendarul ortodox
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.8
+  prerequisites:
+  - rel.z10rviv-d2-7
+- id: rel.z10rviv-d2-9
+  domain: D2
+  title: Sfinții mucenici și episcopi
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D2.9
+  prerequisites:
+  - rel.z10rviv-d2-8
+- id: rel.z10rviv-d2-10
+  domain: D2
+  title: „Nebuni” întru Hristos, neprihăniți și luminatori
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D2.10
+  prerequisites:
+  - rel.z10rviv-d2-9
+- id: rel.z10rviv-d2-11
+  domain: D2
+  title: Familia creștină și valorile acesteia
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.11
+  prerequisites:
+  - rel.z10rviv-d2-10
+- id: rel.z10rviv-d2-12
+  domain: D2
+  title: Omul în universul uman
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.12
+  prerequisites:
+  - rel.z10rviv-d2-11

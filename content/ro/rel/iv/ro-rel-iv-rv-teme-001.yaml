@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rv-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10rviv-d1-2
+id: ro-rel-iv-rv-teme-001
+title: Despre îngeri
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  serves:
+  - IV.CS.1.2
+  prompt: 'Programa de clasa a IV-a include o temă despre ființele spirituale: «Despre îngeri». Sub ce titlu de domeniu este ea trecută?'
+  options:
+  - id: a
+    text: Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi
+  - id: b
+    text: Sfânta Scriptură – cartea de căpătâi a unui creștin
+    feedback: Acolo se află teme precum «Cele zece porunci ale Domnului» sau «Artă creștină. Icoanele», nu cea despre îngeri.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: «Despre îngeri» stă în „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”, domeniu care în clasa a IV-a are opt teme.
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  serves:
+  - IV.CS.1.2
+  prompt: Așază temele clasei a IV-a în domeniul lor.
+  items:
+  - id: i1
+    text: Calendarul bisericesc de rit vechi
+  - id: i2
+    text: Cele zece porunci ale Domnului
+  - id: i3
+    text: Despre postul la creștini
+  - id: i4
+    text: Familia creștină și valorile acesteia
+  categories:
+  - id: c1
+    text: Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi
+  - id: c2
+    text: Sfânta Scriptură – cartea de căpătâi a unui creștin
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Calendarul bisericesc și postul țin de „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”; poruncile și familia creștină țin de „Sfânta Scriptură – cartea de căpătâi a unui creștin”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.1.2
+  prompt: 'În clasa a IV-a, domeniul **Sfânta Scriptură – cartea de căpătâi a unui creștin** este cel mai bogat: are douăsprezece teme (printre ele Mântuitorul, binele și răul, cele zece porunci, Sfintele Taine, sfinții, familia creștină), pe când **Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi** are opt (rugăciunea, îngerii, postul, Lăcașul Sfânt, slujba, calendarul și sărbătorile).'
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  serves:
+  - IV.CS.1.2
+  prompt: Care dintre aceste teme NU se află în domeniul „Sfânta Scriptură – cartea de căpătâi a unui creștin” al clasei a IV-a?
+  options:
+  - id: a
+    text: Despre slujba religioasă
+  - id: b
+    text: Omul și sufletul său
+    feedback: Este o temă din acest domeniu.
+    misconception: amestec-domenii
+  - id: c
+    text: Sfinții mucenici și episcopi
+    feedback: Este o temă din acest domeniu.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: «Despre slujba religioasă» este în „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”.
+serves:
+- IV.CS.1.2

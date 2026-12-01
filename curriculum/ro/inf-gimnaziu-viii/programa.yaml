@@ -1,0 +1,253 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-inf-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: inf
+  variant: gimnaziu
+  title: Informatică și TIC, clasa a VIII-a, gimnaziu
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Informatică și TIC, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://www.isj.tm.edu.ro/public/data_files/specializari/fisier-554.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VIII are verbatim (spelling normalised to comma-below diacritics); hours per week: 1 per week. Domain and item titles come from the content table of the copy (automatic extraction, light clean-up; sub-items omitted). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea responsabilă și eficientă a tehnologiei informației și comunicațiilor
+- id: CG.2
+  text: Rezolvarea unor probleme elementare prin metode intuitive de prelucrare a informației
+- id: CG.3
+  text: Elaborarea creativă de mini proiecte care vizează aspecte sociale, culturale și personale, respectând creditarea informației și drepturile de autor
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Utilizarea foilor de calcul tabelar în vederea rezolvării unor situații problemă simple
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Utilizarea unui editor dedicat pentru realizarea unor pagini web cu diverse teme
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Identificarea șirurilor de valori în diferite contexte de prelucrare în vederea construirii algoritmilor
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Rezolvarea unor probleme simple prin construirea unor algoritmi de prelucrare a șirurilor de valori
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Elaborarea de produse informatice utilizând aplicații de calcul tabelar
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Elaborarea/actualizarea de pagini web conform unor specificații date
+- id: VIII.CS.3.3
+  cg: CG.3
+  text: Implementarea algoritmilor într-un mediu de programare
+domenii:
+- id: D1
+  area: Tehnologii
+  title: Calcul tabelar
+  items:
+  - Elemente de interfață ale unei aplicații de calcul tabelar
+  - Structura unui registru de calcul (foaie de calcul, coloană, rând, celulă, adresă de celulă)
+  - Operații cu un registru de calcul (deschidere, închidere, salvare, creare)
+  - Operații cu foi de calcul (accesare, redenumire)
+  - Operații de editare (selectare, copiere, mutare, ștergere)
+  - Operații de formatare a rândurilor/coloanelor
+  - Operații de formatare a celulelor (aliniere conținut, borduri, culori de umplere, stiluri predefinite)
+  - 'Tipuri de date: numeric, text, dată calendaristică'
+  - Sortarea crescătoare/descrescătoare a datelor dintr-un tabel după unul sau mai multe criterii
+  - Formule de calcul care utilizează operatori aritmetici (+, -,*, /)
+- id: D2
+  area: Tehnologii
+  title: Pagini web
+  items:
+  - Elemente de interfață ale unui editor de pagini web
+  - Instrumente de bază ale editorului de pagini web
+  - 'Elemente de structură ale unei pagini web: antet, titlu, corp'
+  - 'Operații de editare a elementelor de conținut (paragraf, imagini, tabele, liste, legături): inserare, ștergere, mutare, copiere'
+  - Operații de formatare la nivel de text, paragraf, fundal
+  - Securitate cibernetică
+- id: D3
+  area: Tehnologii
+  title: Algoritmi
+  items:
+  - Șir de valori (noțiuni introductive)
+  - 'Operații cu șiruri de valori: citire, afișare, parcurgere'
+  - 'Algoritmi de bază pentru șiruri de valori: numărare, sumă /produs, minim/maxim, verificare a unei proprietăți.'
+concepte:
+- id: inf.viii-d1-1
+  domain: D1
+  title: Elemente de interfață ale unei aplicații de calcul tabelar
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.1
+- id: inf.viii-d1-2
+  domain: D1
+  title: Structura unui registru de calcul (foaie de calcul, coloană, rând, celulă, adresă de celulă)
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - inf.viii-d1-1
+- id: inf.viii-d1-3
+  domain: D1
+  title: Operații cu un registru de calcul (deschidere, închidere, salvare, creare)
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - inf.viii-d1-2
+- id: inf.viii-d1-4
+  domain: D1
+  title: Operații cu foi de calcul (accesare, redenumire)
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - inf.viii-d1-3
+- id: inf.viii-d1-5
+  domain: D1
+  title: Operații de editare (selectare, copiere, mutare, ștergere)
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.5
+  prerequisites:
+  - inf.viii-d1-4
+- id: inf.viii-d1-6
+  domain: D1
+  title: Operații de formatare a rândurilor/coloanelor
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - inf.viii-d1-5
+- id: inf.viii-d1-7
+  domain: D1
+  title: Operații de formatare a celulelor (aliniere conținut, borduri, culori de umplere, stiluri predefinite)
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D1.7
+  prerequisites:
+  - inf.viii-d1-6
+- id: inf.viii-d1-8
+  domain: D1
+  title: 'Tipuri de date: numeric, text, dată calendaristică'
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D1.8
+  prerequisites:
+  - inf.viii-d1-7
+- id: inf.viii-d1-9
+  domain: D1
+  title: Sortarea crescătoare/descrescătoare a datelor dintr-un tabel după unul sau mai multe criterii
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D1.9
+  prerequisites:
+  - inf.viii-d1-8
+- id: inf.viii-d1-10
+  domain: D1
+  title: Formule de calcul care utilizează operatori aritmetici (+, -,*, /)
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D1.10
+  prerequisites:
+  - inf.viii-d1-9
+- id: inf.viii-d2-1
+  domain: D2
+  title: Elemente de interfață ale unui editor de pagini web
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D2.1
+- id: inf.viii-d2-2
+  domain: D2
+  title: Instrumente de bază ale editorului de pagini web
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - inf.viii-d2-1
+- id: inf.viii-d2-3
+  domain: D2
+  title: 'Elemente de structură ale unei pagini web: antet, titlu, corp'
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - inf.viii-d2-2
+- id: inf.viii-d2-4
+  domain: D2
+  title: 'Operații de editare a elementelor de conținut (paragraf, imagini, tabele, liste, legături): inserare, ștergere, mutare, copiere'
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - inf.viii-d2-3
+- id: inf.viii-d2-5
+  domain: D2
+  title: Operații de formatare la nivel de text, paragraf, fundal
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - inf.viii-d2-4
+- id: inf.viii-d2-6
+  domain: D2
+  title: Securitate cibernetică
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D2.6
+  prerequisites:
+  - inf.viii-d2-5
+- id: inf.viii-d3-1
+  domain: D3
+  title: Șir de valori (noțiuni introductive)
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D3.1
+- id: inf.viii-d3-2
+  domain: D3
+  title: 'Operații cu șiruri de valori: citire, afișare, parcurgere'
+  serves:
+  - VIII.CS.3.3
+  covers:
+  - D3.2
+  prerequisites:
+  - inf.viii-d3-1
+- id: inf.viii-d3-3
+  domain: D3
+  title: 'Algoritmi de bază pentru șiruri de valori: numărare, sumă /produs, minim/maxim, verificare a unei proprietăți.'
+  serves:
+  - VIII.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - inf.viii-d3-2

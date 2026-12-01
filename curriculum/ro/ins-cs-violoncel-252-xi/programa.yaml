@@ -1,0 +1,276 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-violoncel-252-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Violoncel (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Violoncel (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 252 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 252
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 5 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 252) and extracted by script. Domains are the left column of the content table and items all of its bullets (continuation lines joined; second-level markers kept as part of the item), re-extracted by script on 2026-12-01 from the same text layer after the earlier extraction was found to hold only fragments of the bullets; every item was matched against the annex text after normalising whitespace, case and diacritics, and ambiguous table layouts were checked on rendered pages. Concept-to-CS links are the project's own layer (each concept serves the CS whose wording and learning-activity examples share the most vocabulary with it, and every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Aplicarea principiilor tehnico-expresive în interpretarea lucrărilor reprezentative din diferite epoci și stiluri
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Consolidarea tehnicilor avansate de mână stângă și mână dreaptă în contexte muzicale variate
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Exprimarea unei viziuni interpretative proprii, bazate pe argumente stilistice și estetice
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Dezvoltarea expresivității interpretative prin aprofundarea controlului tehnic și a intenției muzicale personale
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Valorificarea experienței interpretative în contexte scenice
+domenii:
+- id: D1
+  area: Arte
+  title: Dezvoltarea și consolidarea tehnicii instrumentale
+  items:
+  - 'Mâna stângă: agilitate și intonație'
+  - 'poziții superioare: consolidarea intonației în registrul acut'
+  - 'tehnica dublelor coarde: exerciții sistematice pentru terțe, sexte și octave (pregătirea pentru pasaje de virtuozitate)'
+  - 'vibrato-ul diferențiat: vibrato larg și lent pentru pasaje grave/solemne.'
+  - vibrato îngust și rapid pentru muzica de tensiune maximă
+  - 'mecanisme de schimbare de poziție: schimburi prin „portamento” versus schimburi imperceptibile. Mâna dreaptă: conducerea arcușului'
+  - 'tehnici de salt și percuție: spiccato în diferite puncte ale arcușului, ricoche'
+  - 'distribuția și viteza: controlul trăsăturii de arcuș în frazele lungi'
+  - 'articulația: martelé pentru atacuri precise și claritate în pasajele de forță.'
+- id: D2
+  area: Arte
+  title: Aplicarea limbajului muzical în interpretare
+  items:
+  - 'arhitectura formei: identificarea secțiunilor în forma de Sonată (expoziție, dezvoltare, repriză) pentru a stabili punctele de culminație'
+  - 'micro-structura: analiza frazei (antecedent/consecvent) și a modului în care armonia conduce dinamica (tensiune în disonanță, relaxare în rezolvare)'
+  - 'unitatea stilistică: menținerea unui tempo coerent în ciuda contrastelor dinamice'
+  - tehnici de articulație specifice perioadei baroce (non-legato ca bază, detaché articulat), vibrato-ul ca ornament
+  - echilibrul dintre formă și expresie în Clasicism, controlul preciziei în staccato și portato
+  - lirismul și utilizarea vibrato-ului variat pentru intensitate emoțională, frazarea lungă, susținută de un control riguros al presiunii arcușului specifice Romantismului
+  - 'extinderea paletei efectelor sonore: sul ponticello, sul tasto, col legno, notații moderne și ritmuri complexe (măsuri compuse, poliritmie) specifice muzicii moderne și contemporane.'
+- id: D3
+  area: Arte
+  title: Creativitate și identitate interpretativă
+  items:
+  - estetica sunetului personal
+  - căutarea unui timbru personal, prin experimentarea cu punctul de contact al arcușului față de căluș
+  - variația punctului de contact al arcușului (sul ponticello, sul tasto etc.)
+  - controlul presiunii și vitezei arcușului
+  - variații ale vibrato-ului (larg, îngust, rapid, lent)
+  - diferențe de articulație (legato, staccato, marcato)
+  - analiza comparativă prin audierea critică a marilor violonceliști, pentru a înțelege opțiunile interpretative (tempo, rubato, digitatie)
+  - diferențe de tempo, tipuri diferite de frazare, utilizarea rubato-ului
+  - improvizație stilistică, crearea unor mici cadențe sau variațiuni pe teme date, respectând regulile epocii respective
+  - diversitatea sonoră, care reprezintă capacitatea violoncelistului de a produce o gamă variată de timbre și culori ale sunetului.
+concepte:
+- id: ins.violoncel-252-xi-d1-1
+  domain: D1
+  title: 'Mâna stângă: agilitate și intonație'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.1
+- id: ins.violoncel-252-xi-d1-2
+  domain: D1
+  title: 'poziții superioare: consolidarea intonației în registrul acut'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+- id: ins.violoncel-252-xi-d1-3
+  domain: D1
+  title: 'tehnica dublelor coarde: exerciții sistematice pentru terțe, sexte și octave (pregătirea pentru pasaje de virtuozitate)'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.3
+- id: ins.violoncel-252-xi-d1-4
+  domain: D1
+  title: 'vibrato-ul diferențiat: vibrato larg și lent pentru pasaje grave/solemne.'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.4
+- id: ins.violoncel-252-xi-d1-5
+  domain: D1
+  title: vibrato îngust și rapid pentru muzica de tensiune maximă
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.5
+- id: ins.violoncel-252-xi-d1-6
+  domain: D1
+  title: 'mecanisme de schimbare de poziție: schimburi prin „portamento” versus schimburi imperceptibile. Mâna dreaptă: conducerea arcușului'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.6
+- id: ins.violoncel-252-xi-d1-7
+  domain: D1
+  title: 'tehnici de salt și percuție: spiccato în diferite puncte ale arcușului, ricoche'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  covers:
+  - D1.7
+- id: ins.violoncel-252-xi-d1-8
+  domain: D1
+  title: 'distribuția și viteza: controlul trăsăturii de arcuș în frazele lungi'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.8
+- id: ins.violoncel-252-xi-d1-9
+  domain: D1
+  title: 'articulația: martelé pentru atacuri precise și claritate în pasajele de forță.'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.9
+- id: ins.violoncel-252-xi-d2-1
+  domain: D2
+  title: 'arhitectura formei: identificarea secțiunilor în forma de Sonată (expoziție, dezvoltare, repriză) pentru a stabili punctele de culminație'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.1
+- id: ins.violoncel-252-xi-d2-2
+  domain: D2
+  title: 'micro-structura: analiza frazei (antecedent/consecvent) și a modului în care armonia conduce dinamica (tensiune în disonanță, relaxare în rezolvare)'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D2.2
+- id: ins.violoncel-252-xi-d2-3
+  domain: D2
+  title: 'unitatea stilistică: menținerea unui tempo coerent în ciuda contrastelor dinamice'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.3
+  covers:
+  - D2.3
+- id: ins.violoncel-252-xi-d2-4
+  domain: D2
+  title: tehnici de articulație specifice perioadei baroce (non-legato ca bază, detaché articulat), vibrato-ul ca ornament
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.4
+- id: ins.violoncel-252-xi-d2-5
+  domain: D2
+  title: echilibrul dintre formă și expresie în Clasicism, controlul preciziei în staccato și portato
+  serves:
+  - XI.CS.2.2
+  - XI.CS.2.3
+  covers:
+  - D2.5
+- id: ins.violoncel-252-xi-d2-6
+  domain: D2
+  title: lirismul și utilizarea vibrato-ului variat pentru intensitate emoțională, frazarea lungă, susținută de un control riguros al presiunii arcușului specifice Romantismului
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.6
+- id: ins.violoncel-252-xi-d2-7
+  domain: D2
+  title: 'extinderea paletei efectelor sonore: sul ponticello, sul tasto, col legno, notații moderne și ritmuri complexe (măsuri compuse, poliritmie) specifice muzicii moderne și contemporane.'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.7
+- id: ins.violoncel-252-xi-d3-1
+  domain: D3
+  title: estetica sunetului personal
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.1
+- id: ins.violoncel-252-xi-d3-2
+  domain: D3
+  title: căutarea unui timbru personal, prin experimentarea cu punctul de contact al arcușului față de căluș
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D3.2
+- id: ins.violoncel-252-xi-d3-3
+  domain: D3
+  title: variația punctului de contact al arcușului (sul ponticello, sul tasto etc.)
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.3
+- id: ins.violoncel-252-xi-d3-4
+  domain: D3
+  title: controlul presiunii și vitezei arcușului
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.4
+- id: ins.violoncel-252-xi-d3-5
+  domain: D3
+  title: variații ale vibrato-ului (larg, îngust, rapid, lent)
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.5
+- id: ins.violoncel-252-xi-d3-6
+  domain: D3
+  title: diferențe de articulație (legato, staccato, marcato)
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.6
+- id: ins.violoncel-252-xi-d3-7
+  domain: D3
+  title: analiza comparativă prin audierea critică a marilor violonceliști, pentru a înțelege opțiunile interpretative (tempo, rubato, digitatie)
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D3.7
+- id: ins.violoncel-252-xi-d3-8
+  domain: D3
+  title: diferențe de tempo, tipuri diferite de frazare, utilizarea rubato-ului
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D3.8
+- id: ins.violoncel-252-xi-d3-9
+  domain: D3
+  title: improvizație stilistică, crearea unor mici cadențe sau variațiuni pe teme date, respectând regulile epocii respective
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.9
+- id: ins.violoncel-252-xi-d3-10
+  domain: D3
+  title: diversitatea sonoră, care reprezintă capacitatea violoncelistului de a produce o gamă variată de timbre și culori ale sunetului.
+  serves:
+  - XI.CS.2.2
+  - XI.CS.2.3
+  covers:
+  - D3.10

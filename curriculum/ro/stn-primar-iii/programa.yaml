@@ -1,0 +1,186 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-stn-primar-iii
+  country: RO
+  lang: ro
+  discipline: stn
+  variant: primar
+  title: Științe ale naturii, clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Științe ale naturii, clasele a III-a și a IV-a
+    url: https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: omen-5003-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the mirror of annex 2 to OMEN 5003/02.12.2014 (school-inspectorate or ministry copy); diacritics normalised to comma-below. Hours per week as stated in the presentation note (III: 1). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Explorarea caracteristicilor unor corpuri, fenomene și procese
+- id: CG.2
+  text: Investigarea mediului înconjurător folosind instrumente și procedee specifice
+- id: CG.3
+  text: Rezolvarea de probleme din viața cotidiană valorificând achizițiile despre propriul corp și despre mediul înconjurător
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Identificarea unor caracteristici ale corpurilor vii și nevii
+- id: III.CS.1.2
+  cg: CG.1
+  text: Utilizarea unor criterii pentru compararea unor corpuri, fenomene și procese
+- id: III.CS.2.1
+  cg: CG.2
+  text: Identificarea etapelor unui demers investigativ vizând mediul înconjurător pe baza unui plan dat
+- id: III.CS.2.2
+  cg: CG.2
+  text: Aplicarea planului dat pentru efectuarea unei investigații a mediului înconjurător
+- id: III.CS.2.3
+  cg: CG.2
+  text: Reprezentarea grafică a rezultatelor unor observații realizate în cadrul diferitelor etape ale demersului investigativ utilizând tabele, diagrame, formule simple
+- id: III.CS.2.4
+  cg: CG.2
+  text: Formularea de concluzii pe baza rezultatelor demersului investigativ
+- id: III.CS.2.5
+  cg: CG.2
+  text: Prezentarea concluziilor demersului investigativ realizat pe baza unui plan dat
+- id: III.CS.3.1
+  cg: CG.3
+  text: Recunoașterea consecințelor unui stil de viață sănătos asupra propriului corp
+- id: III.CS.3.2
+  cg: CG.3
+  text: Recunoașterea consecințelor propriului comportament asupra mediului înconjurător
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Științele vieții
+  items:
+  - 'Caracteristicile ființelor vii: nevoi, creștere, reacții, reproducere'
+  - Grupele principale de animale
+  - 'Sănătatea: activitate și odihnă'
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Științele Pământului
+  items:
+  - 'Pământul ca habitat: apă, aer, sol, resurse'
+  - Mișcarea apei, circuitul apei și stările apei
+  - 'Fenomene naturale: ploaie, ninsoare, vânt, fulger, tunet'
+  - 'Influența omului: poluarea apei, a solului, a aerului'
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Științe fizice
+  items:
+  - Proprietățile corpurilor; stările materiei
+  - 'Interacțiuni: gravitațională, magnetică, electrică, frecare'
+  - Magneți și busolă
+  - Mișcare și repaus
+concepte:
+- id: stn.iii-fiinte-vii
+  domain: D1
+  title: 'Caracteristicile ființelor vii: nevoi, creștere, reacții, reproducere'
+  serves:
+  - III.CS.1.1
+  - III.CS.1.2
+  covers:
+  - D1.1
+- id: stn.iii-grupe-animale
+  domain: D1
+  title: Grupele principale de animale
+  serves:
+  - III.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - stn.iii-fiinte-vii
+- id: stn.iii-sanatate
+  domain: D1
+  title: 'Sănătatea: activitate și odihnă'
+  serves:
+  - III.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - stn.iii-grupe-animale
+- id: stn.iii-pamant-habitat
+  domain: D2
+  title: 'Pământul ca habitat: apă, aer, sol, resurse'
+  serves:
+  - III.CS.1.1
+  - III.CS.3.2
+  covers:
+  - D2.1
+- id: stn.iii-apa-circuit-stari
+  domain: D2
+  title: Mișcarea apei, circuitul apei și stările apei
+  serves:
+  - III.CS.2.1
+  - III.CS.2.2
+  - III.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - stn.iii-pamant-habitat
+- id: stn.iii-fenomene
+  domain: D2
+  title: 'Fenomene naturale: ploaie, ninsoare, vânt, fulger, tunet'
+  serves:
+  - III.CS.2.4
+  - III.CS.2.5
+  covers:
+  - D2.3
+  prerequisites:
+  - stn.iii-apa-circuit-stari
+- id: stn.iii-poluare
+  domain: D2
+  title: 'Influența omului: poluarea apei, a solului, a aerului'
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - stn.iii-fenomene
+- id: stn.iii-proprietati-stari
+  domain: D3
+  title: Proprietățile corpurilor; stările materiei
+  serves:
+  - III.CS.1.1
+  - III.CS.1.2
+  covers:
+  - D3.1
+- id: stn.iii-interactiuni
+  domain: D3
+  title: 'Interacțiuni: gravitațională, magnetică, electrică, frecare'
+  serves:
+  - III.CS.1.2
+  - III.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - stn.iii-proprietati-stari
+- id: stn.iii-magneti-busola
+  domain: D3
+  title: Magneți și busolă
+  serves:
+  - III.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - stn.iii-interactiuni
+- id: stn.iii-miscare
+  domain: D3
+  title: Mișcare și repaus
+  serves:
+  - III.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - stn.iii-magneti-busola

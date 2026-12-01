@@ -1,0 +1,255 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted, written in Romanian (no unreviewed minority-language text); a teacher must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-stia-cs-timpuriu-primar-167-xii
+  country: RO
+  lang: ro
+  discipline: stia
+  variant: cs
+  title: ȘTIAM (educație timpurie, învățământ primar), clasa a XII-a (CS)
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 167: Programa școlară ȘTIAM, CS, profil pedagogic (educație timpurie, învățământ primar) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_167_STIAM_ED.TIMPURIE_INV.PRIMAR.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the consultation PDF published on rocnee.eu on 21 May 2026 (Anexa nr. 167); it is a project with no order number, so the status stays draft-consultation and the text was not compared with any approved edition. Taken over: the general competences and all specific competences of the grade (verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired). The content domains are the project's grouping by general competence (each domain lists the specific competences of that competence); the 'Conținuturi' tables, activity examples, methodological suggestions and any text lists were not itemised. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this subject. Weekly hours (XII: 1) set on 2026-11-30: the programme text states 1 hour per week according to the cadre plans, and the pedagogic cadre plans of OMEC 6932/2025 (Anexa 1, 1.15–1.19) list ȘTIAM with 1 hour in CS in classes XI and XII."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Analizarea sistemică a proceselor de învățare în contexte ȘTIAM, prin identificarea relațiilor dintre sarcini, concepte științifice, procese de explorare și rezultate ale învățării
+- id: CG.2
+  text: Proiectarea de experiențe de învățare ȘTIAM prin abordări iterative și transdisciplinare, adaptate nivelului preșcolar și primar
+- id: CG.3
+  text: Aplicarea strategiilor didactice ȘTIAM în contexte educaționale diverse
+- id: CG.4
+  text: Evaluarea activităților ȘTIAM prin metode centrate pe proces, produs și comportamente de investigare și rezolvare de probleme
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Analizarea relațiilor dintre sarcina de învățare, strategia didactică și rezultatele obținute în contexte ȘTIAM
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Interpretarea strategiilor de învățare utilizate de elevi în contexte investigative și de rezolvare de probleme
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Utilizarea modelelor explicative ale învățării prin investigație și problematizare
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Analizarea factorilor care influențează eficiența învățării în contexte ȘTIAM
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Proiectarea scenariilor didactice ȘTIAM bazate pe problematizare și investigație, prin valorificarea erorii ca etapă în procesul de inovare și descoperire
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Elaborarea secvențelor de învățare integrate ȘTIAM în contexte interdisciplinare și comunicarea rezultatelor în forme specifice comunicării științifice
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Adaptarea proiectării didactice la niveluri diferite de dezvoltare și contexte educaționale
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Proiectarea mediilor de învățare interactive și colaborative pentru activități ȘTIAM
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Implementarea strategiilor didactice investigative și de problematizare în contexte educaționale reale/simulate
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Facilitarea învățării prin ghidare, sprijin și intervenții didactice adecvate
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Coordonarea colaborării și gestionarea rolurilor în activitățile de grup pentru realizarea activităților de explorare și experimentare în contexte educaționale reale
+- id: XII.CS.3.4
+  cg: CG.3
+  text: Analiza critică și reflecția asupra propriului demers didactic prin adaptarea strategiilor didactice la diversitatea situațiilor de învățare
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Evaluarea procesului de învățare în vederea luării deciziilor didactice prin analiza strategiilor de ajustare și autoreglare utilizate de copii/elevi în momentele de impas sau eșec al investigației
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Evaluarea calității comunicării științifice a produselor realizate în activități ȘTIAM pe baza unor criterii și standarde
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Utilizarea instrumentelor analogice și digitale de evaluare specifice în contexte colaborative ȘTIAM
+- id: XII.CS.4.4
+  cg: CG.4
+  text: Reflecția asupra eficienței feedbackului și a autoevaluării pentru optimizarea proceselor de învățare ȘTIAM
+domenii:
+- id: D1
+  area: Humans and society
+  title: Analizarea sistemică a proceselor de învățare în contexte ȘTIAM, prin identificarea relațiilor dintre sarcini,
+  items:
+  - Analizarea relațiilor dintre sarcina de învățare, strategia didactică și rezultatele obținute în contexte ȘTIAM
+  - Interpretarea strategiilor de învățare utilizate de elevi în contexte investigative și de rezolvare de probleme
+  - Utilizarea modelelor explicative ale învățării prin investigație și problematizare
+  - Analizarea factorilor care influențează eficiența învățării în contexte ȘTIAM
+- id: D2
+  area: Humans and society
+  title: Proiectarea de experiențe de învățare ȘTIAM prin abordări iterative și transdisciplinare, adaptate nivelului p
+  items:
+  - Proiectarea scenariilor didactice ȘTIAM bazate pe problematizare și investigație, prin valorificarea erorii ca etapă în procesul de inovare și descoperire
+  - Elaborarea secvențelor de învățare integrate ȘTIAM în contexte interdisciplinare și comunicarea rezultatelor în forme specifice comunicării științifice
+  - Adaptarea proiectării didactice la niveluri diferite de dezvoltare și contexte educaționale
+  - Proiectarea mediilor de învățare interactive și colaborative pentru activități ȘTIAM
+- id: D3
+  area: Humans and society
+  title: Aplicarea strategiilor didactice ȘTIAM în contexte educaționale diverse
+  items:
+  - Implementarea strategiilor didactice investigative și de problematizare în contexte educaționale reale/simulate
+  - Facilitarea învățării prin ghidare, sprijin și intervenții didactice adecvate
+  - Coordonarea colaborării și gestionarea rolurilor în activitățile de grup pentru realizarea activităților de explorare și experimentare în contexte educaționale reale
+  - Analiza critică și reflecția asupra propriului demers didactic prin adaptarea strategiilor didactice la diversitatea situațiilor de învățare
+- id: D4
+  area: Humans and society
+  title: Evaluarea activităților ȘTIAM prin metode centrate pe proces, produs și comportamente de investigare și rezolv
+  items:
+  - Evaluarea procesului de învățare în vederea luării deciziilor didactice prin analiza strategiilor de ajustare și autoreglare utilizate de copii/elevi în momentele de impas sau eșec al investigației
+  - Evaluarea calității comunicării științifice a produselor realizate în activități ȘTIAM pe baza unor criterii și standarde
+  - Utilizarea instrumentelor analogice și digitale de evaluare specifice în contexte colaborative ȘTIAM
+  - Reflecția asupra eficienței feedbackului și a autoevaluării pentru optimizarea proceselor de învățare ȘTIAM
+concepte:
+- id: stia.cs-timpuriu-primar-167-d1-1
+  domain: D1
+  title: Analizarea relațiilor dintre sarcina de învățare, strategia didactică și rezultatele obținute în contexte ȘTIAM
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: stia.cs-timpuriu-primar-167-d1-2
+  domain: D1
+  title: Interpretarea strategiilor de învățare utilizate de elevi în contexte investigative și de rezolvare de probleme
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d1-1
+- id: stia.cs-timpuriu-primar-167-d1-3
+  domain: D1
+  title: Utilizarea modelelor explicative ale învățării prin investigație și problematizare
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d1-2
+- id: stia.cs-timpuriu-primar-167-d1-4
+  domain: D1
+  title: Analizarea factorilor care influențează eficiența învățării în contexte ȘTIAM
+  serves:
+  - XII.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d1-3
+- id: stia.cs-timpuriu-primar-167-d2-1
+  domain: D2
+  title: Proiectarea scenariilor didactice ȘTIAM bazate pe problematizare și investigație, prin valorificarea erorii ca etapă în procesul de inovare și descoperire
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.1
+- id: stia.cs-timpuriu-primar-167-d2-2
+  domain: D2
+  title: Elaborarea secvențelor de învățare integrate ȘTIAM în contexte interdisciplinare și comunicarea rezultatelor în forme specifice comunicării științifice
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d2-1
+- id: stia.cs-timpuriu-primar-167-d2-3
+  domain: D2
+  title: Adaptarea proiectării didactice la niveluri diferite de dezvoltare și contexte educaționale
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d2-2
+- id: stia.cs-timpuriu-primar-167-d2-4
+  domain: D2
+  title: Proiectarea mediilor de învățare interactive și colaborative pentru activități ȘTIAM
+  serves:
+  - XII.CS.2.4
+  covers:
+  - D2.4
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d2-3
+- id: stia.cs-timpuriu-primar-167-d3-1
+  domain: D3
+  title: Implementarea strategiilor didactice investigative și de problematizare în contexte educaționale reale/simulate
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D3.1
+- id: stia.cs-timpuriu-primar-167-d3-2
+  domain: D3
+  title: Facilitarea învățării prin ghidare, sprijin și intervenții didactice adecvate
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d3-1
+- id: stia.cs-timpuriu-primar-167-d3-3
+  domain: D3
+  title: Coordonarea colaborării și gestionarea rolurilor în activitățile de grup pentru realizarea activităților de explorare și experimentare în contexte educaționale reale
+  serves:
+  - XII.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d3-2
+- id: stia.cs-timpuriu-primar-167-d3-4
+  domain: D3
+  title: Analiza critică și reflecția asupra propriului demers didactic prin adaptarea strategiilor didactice la diversitatea situațiilor de învățare
+  serves:
+  - XII.CS.3.4
+  covers:
+  - D3.4
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d3-3
+- id: stia.cs-timpuriu-primar-167-d4-1
+  domain: D4
+  title: Evaluarea procesului de învățare în vederea luării deciziilor didactice prin analiza strategiilor de ajustare și autoreglare utilizate de copii/elevi în momentele de impa
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D4.1
+- id: stia.cs-timpuriu-primar-167-d4-2
+  domain: D4
+  title: Evaluarea calității comunicării științifice a produselor realizate în activități ȘTIAM pe baza unor criterii și standarde
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d4-1
+- id: stia.cs-timpuriu-primar-167-d4-3
+  domain: D4
+  title: Utilizarea instrumentelor analogice și digitale de evaluare specifice în contexte colaborative ȘTIAM
+  serves:
+  - XII.CS.4.3
+  covers:
+  - D4.3
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d4-2
+- id: stia.cs-timpuriu-primar-167-d4-4
+  domain: D4
+  title: Reflecția asupra eficienței feedbackului și a autoevaluării pentru optimizarea proceselor de învățare ȘTIAM
+  serves:
+  - XII.CS.4.4
+  covers:
+  - D4.4
+  prerequisites:
+  - stia.cs-timpuriu-primar-167-d4-3

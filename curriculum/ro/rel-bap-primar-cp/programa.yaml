@@ -1,0 +1,305 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie baptist, clasa pregătitoare; OMEN 3418/2013, copy from rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-bap-primar-cp
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul baptist, clasa pregătitoare
+  grades:
+  - CP
+  hours_per_week:
+    CP: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul baptist, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013 (copie publicată pe rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%203418_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file 'OMEN 3418_RELIGII.pdf' published on rocnee.eu (Programe școlare – Învățământ primar), received from the user. The file holds the text of order 3418/19.03.2013 and, as annex 2, the programmes for all cults; the title page of the cult's programme says 'Aprobată prin ordin al ministrului Nr. 3418/19.03.2013', hence status official; the copy was NOT compared with the Monitorul Oficial. 1 hour per week (stated in the presentation note). Read for clasa pregătitoare: the three general competences, the seven specific competences of this class (own column of the three-column table), and the topic titles of the content table, transcribed by hand from the raw text (bold topic headings and main bullets; text in parentheses and sub-points cut; domain assignment of a row follows the table layout). Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în contexte de viață uzuale
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: CS.1.1
+  cg: CG.1
+  text: Recunoașterea unor elemente de bază ale credinței creștine
+- id: CS.1.2
+  cg: CG.1
+  text: Observarea caracteristicilor comportamentale ale unui creștin, pe baza valorificării unor situații din viața de zi cu zi
+- id: CS.1.3
+  cg: CG.1
+  text: Aplicarea unor reguli de comportament moral-creștin în contexte de viață familiare
+- id: CS.2.1
+  cg: CG.2
+  text: Asumarea unor responsabilități în cadrul grupurilor din care face parte, la propunerea adultului
+- id: CS.2.2
+  cg: CG.2
+  text: Identificarea unor elemente comune și de diferențiere între oameni
+- id: CS.3.1
+  cg: CG.3
+  text: Explicarea semnificației unor evenimente religioase cunoscute
+- id: CS.3.2
+  cg: CG.3
+  text: Identificarea unor sărbători și evenimente cu semnificații religioase, cu incidență asupra vieții familiei
+domenii:
+- id: D1
+  area: om-societate
+  title: Învățături despre Dumnezeu
+  items:
+  - Dumnezeu ne-a creat și ne iubește pe toți
+  - Dumnezeu ne-a dăruit o lume frumoasă
+  - Omul este cea mai importantă ființă de pe pământ
+  - Sunt copilul lui Dumnezeu și al părinților mei
+  - Familia mea și Biserica
+  - Primii mei prieteni
+  - Oamenii din lumea întreagă
+- id: D2
+  area: om-societate
+  title: Învățături despre om
+  items:
+  - Dumnezeu vrea să-L iubim pe El și să ne iubim unii pe alții
+  - Dumnezeu vrea să-L ascultăm
+  - Copiii lui Dumnezeu citesc Biblia
+  - Ce înseamnă a fi creștin
+  - Cum mă comport ca un creștin
+  - Cum vorbesc cu cei din jur
+  - Ce simt față de ceilalți
+- id: D3
+  area: om-societate
+  title: Trăirea omului cu Dumnezeu
+  items:
+  - Dumnezeu este întotdeauna cu noi
+  - Dumnezeu este prezent în orice loc
+  - Dumnezeu cunoaște toate lucrurile
+  - Dumnezeu ne vorbește
+  - Dumnezeu are grijă de noi
+  - Domnul Isus și copiii
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Nașterea Domnului Isus, darul lui Dumnezeu pentru oameni
+  - Nașterea Pruncului Isus, bucuria copiilor
+  - Învierea Domnului Isus, puterea lui Dumnezeu asupra morții
+  - Ziua Învierii, motiv de bucurie și speranță
+concepte:
+- id: rel.z10bapcp-d1-1
+  domain: D1
+  title: Dumnezeu ne-a creat și ne iubește pe toți
+  serves:
+  - CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10bapcp-d1-2
+  domain: D1
+  title: Dumnezeu ne-a dăruit o lume frumoasă
+  serves:
+  - CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10bapcp-d1-1
+- id: rel.z10bapcp-d1-3
+  domain: D1
+  title: Omul este cea mai importantă ființă de pe pământ
+  serves:
+  - CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10bapcp-d1-2
+- id: rel.z10bapcp-d1-4
+  domain: D1
+  title: Sunt copilul lui Dumnezeu și al părinților mei
+  serves:
+  - CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10bapcp-d1-3
+- id: rel.z10bapcp-d1-5
+  domain: D1
+  title: Familia mea și Biserica
+  serves:
+  - CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10bapcp-d1-4
+- id: rel.z10bapcp-d1-6
+  domain: D1
+  title: Primii mei prieteni
+  serves:
+  - CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z10bapcp-d1-5
+- id: rel.z10bapcp-d1-7
+  domain: D1
+  title: Oamenii din lumea întreagă
+  serves:
+  - CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.z10bapcp-d1-6
+- id: rel.z10bapcp-d2-1
+  domain: D2
+  title: Dumnezeu vrea să-L iubim pe El și să ne iubim unii pe alții
+  serves:
+  - CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10bapcp-d2-2
+  domain: D2
+  title: Dumnezeu vrea să-L ascultăm
+  serves:
+  - CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10bapcp-d2-1
+- id: rel.z10bapcp-d2-3
+  domain: D2
+  title: Copiii lui Dumnezeu citesc Biblia
+  serves:
+  - CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10bapcp-d2-2
+- id: rel.z10bapcp-d2-4
+  domain: D2
+  title: Ce înseamnă a fi creștin
+  serves:
+  - CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10bapcp-d2-3
+- id: rel.z10bapcp-d2-5
+  domain: D2
+  title: Cum mă comport ca un creștin
+  serves:
+  - CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10bapcp-d2-4
+- id: rel.z10bapcp-d2-6
+  domain: D2
+  title: Cum vorbesc cu cei din jur
+  serves:
+  - CS.3.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z10bapcp-d2-5
+- id: rel.z10bapcp-d2-7
+  domain: D2
+  title: Ce simt față de ceilalți
+  serves:
+  - CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.z10bapcp-d2-6
+- id: rel.z10bapcp-d3-1
+  domain: D3
+  title: Dumnezeu este întotdeauna cu noi
+  serves:
+  - CS.1.1
+  covers:
+  - D3.1
+- id: rel.z10bapcp-d3-2
+  domain: D3
+  title: Dumnezeu este prezent în orice loc
+  serves:
+  - CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10bapcp-d3-1
+- id: rel.z10bapcp-d3-3
+  domain: D3
+  title: Dumnezeu cunoaște toate lucrurile
+  serves:
+  - CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10bapcp-d3-2
+- id: rel.z10bapcp-d3-4
+  domain: D3
+  title: Dumnezeu ne vorbește
+  serves:
+  - CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10bapcp-d3-3
+- id: rel.z10bapcp-d3-5
+  domain: D3
+  title: Dumnezeu are grijă de noi
+  serves:
+  - CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10bapcp-d3-4
+- id: rel.z10bapcp-d3-6
+  domain: D3
+  title: Domnul Isus și copiii
+  serves:
+  - CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z10bapcp-d3-5
+- id: rel.z10bapcp-d4-1
+  domain: D4
+  title: Nașterea Domnului Isus, darul lui Dumnezeu pentru oameni
+  serves:
+  - CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10bapcp-d4-2
+  domain: D4
+  title: Nașterea Pruncului Isus, bucuria copiilor
+  serves:
+  - CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10bapcp-d4-1
+- id: rel.z10bapcp-d4-3
+  domain: D4
+  title: Învierea Domnului Isus, puterea lui Dumnezeu asupra morții
+  serves:
+  - CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10bapcp-d4-2
+- id: rel.z10bapcp-d4-4
+  domain: D4
+  title: Ziua Învierii, motiv de bucurie și speranță
+  serves:
+  - CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10bapcp-d4-3

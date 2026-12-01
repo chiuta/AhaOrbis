@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-resurse-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xii-integrala-acumulare-001
+title: Volumul acumulat de un robinet
+concepts:
+- mat.res-xii-d1-1
+misconceptions:
+- id: debit-volum
+  description: Elevul confundă debitul (rata) cu volumul acumulat într-un interval de timp.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Un robinet are debitul $Q(t)$ (în m³/h). Volumul acumulat între două momente se obține prin:'
+  options:
+  - id: a
+    text: integrarea debitului pe interval
+  - id: b
+    text: citirea debitului la sfârșit
+    feedback: Debitul poate varia; trebuie sumat pe tot intervalul.
+    misconception: debit-volum
+  - id: c
+    text: derivarea debitului
+    feedback: Derivata arată cum se schimbă debitul, nu volumul acumulat.
+  answer:
+    correct:
+    - a
+  on_correct: Volumul este aria de sub graficul debitului.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.6.1
+  difficulty: 2
+  prompt: Debitul unui robinet este $Q(t)=2t$ (m³/h). Ce volum se acumulează în primele **4 ore**, în m³?
+  answer:
+    value: 16
+  verify:
+    sympy: 4**2-0**2
+  hints:
+  - O primitivă a lui $2t$ este $t^2$.
+  on_correct: $\int_0^4 2t\,dt = 4^2-0^2 = 16$ m³.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Integrala definită $\int_a^b Q(t)\,dt$ măsoară acumularea unei mărimi cu rată variabilă pe intervalul $[a,b]$. Geometric, este aria de sub grafic.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.6.1
+  difficulty: 2
+  prompt: Debitul este $Q(t)=3t^2$ (m³/h). Ce volum se acumulează în primele **2 ore**, în m³?
+  answer:
+    value: 8
+  verify:
+    sympy: 2**3-0**3
+  hints:
+  - O primitivă a lui $3t^2$ este $t^3$.
+  on_correct: $\int_0^2 3t^2\,dt = 2^3-0^3 = 8$ m³.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.6.1

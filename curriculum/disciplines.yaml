@@ -1,0 +1,437 @@
+# Discipline registry: every discipline of the Romanian pre-university curriculum that Heurion
+# intends to cover, with its curricular area, levels and the step types that suit it.
+# Names and grade ranges are from public descriptions of the framework plans and MUST be reconciled
+# by the curriculum steward with the approved plans (OMEC 4350/2025 for liceu, the gimnaziu and
+# primar plans) before programme files are written (`verify: true`). A discipline entry is not a
+# promise of content: only `status: seeded` has a programme file today.
+schema: heurion/disciplines@0.2
+basis: "Public descriptions of framework plans; reconcile with OMEC 4350/2025 (liceu) and current gimnaziu/primar plans."
+
+areas:
+  - { id: limba-comunicare,  ro: "Limbă și comunicare",              en: "Language and communication" }
+  - { id: mat-stiinte,       ro: "Matematică și științe ale naturii", en: "Mathematics and natural sciences" }
+  - { id: om-societate,      ro: "Om și societate",                  en: "Humans and society" }
+  - { id: arte,              ro: "Arte",                             en: "Arts" }
+  - { id: ed-fizica-sanatate, ro: "Educație fizică, sport și sănătate", en: "Physical education, sport and health" }
+  - { id: tehnologii,        ro: "Tehnologii",                       en: "Technologies" }
+  - { id: consiliere,        ro: "Consiliere și orientare",          en: "Counselling and guidance" }
+
+disciplines:
+  # ---------------- Limbă și comunicare ----------------
+  - code: rom
+    ro: "Limba și literatura română"
+    en: "Romanian language and literature"
+    area: limba-comunicare
+    levels: [ { level: primar, grades: "CP–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, fill, text, select-text, categorize, reorder, match, reflect]
+    widgets: [text.annotate, text.compare]
+    authoring: "Literary texts are copyrighted: use public-domain works, short fair-quotation excerpts cited per spec 10, or original texts. Open-ended writing is self-assessed with a rubric (reflect), never auto-graded. Orthography and diacritics (ș, ț, ă, â, î) must be exact, and the answer normaliser must treat diacritics as significant by default."
+    review_panel: standard
+    verify: true
+  - code: rmm
+    ro: "Limba și literatura română pentru elevii aparținând minorităților naționale"
+    en: "Romanian language and literature for national-minority pupils"
+    area: limba-comunicare
+    levels: [ { level: primar, grades: "I–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, fill, text, match, select-text, reflect]
+    authoring: "Separate programe, with Romanian taught as the second language: bilingual UI and glosses per target minority language. Co-review by a teacher who teaches in that minority language."
+    review_panel: standard
+    verify: true
+  - code: lmt
+    ro: "Limba și literatura maternă (limba minorității naționale)"
+    en: "Mother-tongue language and literature (national-minority languages)"
+    area: limba-comunicare
+    levels: [ { level: primar, grades: "CP–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, fill, text, select-text, match, categorize, reflect]
+    authoring: "One programme per language, each with its own script rules (Latin, Cyrillic, Greek, Armenian, Hebrew), keyboards and text normalisation. Authors and reviewers must be native teachers of that language; never machine-translated from Romanian."
+    review_panel: standard
+    variants: ["one programme per national-minority language"]
+    verify: true
+  - code: lmo
+    ro: "Limba modernă (engleză, franceză, germană, italiană, spaniolă, rusă etc.)"
+    en: "Modern foreign languages (L1/L2)"
+    area: limba-comunicare
+    levels: [ { level: primar, grades: "I–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, fill, text, match, reorder, select-text, categorize, reflect]
+    widgets: [audio.player, speech.record]
+    authoring: "Audio is central: every audio item needs a transcript and a licence (generated speech must be labelled). Speaking is self-assessed (reflect); no speech data leaves the device. CEFR levels per programme."
+    review_panel: standard
+    variants: [engleza, franceza, germana, italiana, spaniola, rusa, alte-limbi]
+    verify: true
+  - code: lcl
+    ro: "Limbi clasice (latină, greacă veche)"
+    en: "Classical languages (Latin, Ancient Greek)"
+    area: limba-comunicare
+    levels: [ { level: gimnaziu, grades: "V–VIII (opțional)" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, fill, text, match, choice, reorder, select-text]
+    authoring: "Polytonic Greek and macrons need explicit font and input support; accept alternative accepted spellings."
+    review_panel: standard
+    verify: true
+  # ---------------- Matematică și științe ale naturii ----------------
+  - code: mat
+    ro: "Matematică"
+    en: "Mathematics"
+    area: mat-stiinte
+    levels: [ { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, numeric, expression, choice, reorder, manipulate, plot, match, fill]
+    widgets: [graph.function, geometry.cartesian-plane, geometry.construction, trig.unit-circle, number.line, stats.chart]
+    authoring: "Every answer key is derived independently (verify.sympy). Distractors are real errors. Variants: TC, TC+CS (real, mate-info, științe ale naturii, umanist) are separate programmes."
+    review_panel: standard
+    variants: [tc, "tc+cs"]
+  - code: mem
+    ro: "Matematică și explorarea mediului"
+    en: "Mathematics and environment exploration (integrated)"
+    area: mat-stiinte
+    levels: [ { level: primar, grades: "CP–II" } ]
+    status: seeded
+    step_profile: [explain, numeric, choice, reorder, match, categorize, hotspot, manipulate]
+    widgets: [number.line, shapes.sort, counting.objects]
+    authoring: "Pupils may not read yet: audio prompts with transcripts, large touch targets, no text-only answers, minimal on-screen reading."
+    review_panel: standard
+    verify: true
+  - code: inf
+    ro: "Informatică și TIC / Informatică"
+    en: "Computer science and ICT"
+    area: mat-stiinte
+    levels: [ { level: primar, grades: "III–IV (competențe digitale)" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, reorder, fill, code, text, categorize, manipulate]
+    widgets: [code.runner, algo.visualizer, blocks.editor]
+    authoring: "Code runs only in the sandbox (spec 05 §5.7); tests are deterministic and bounded in time/memory. Languages follow the programă (e.g. pseudocod, C/C++, Python); do not assume a language the programă does not name."
+    review_panel: standard
+    verify: true
+  - code: fiz
+    ro: "Fizică"
+    en: "Physics"
+    area: mat-stiinte
+    levels: [ { level: gimnaziu, grades: "VI–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, numeric, expression, choice, manipulate, plot, match, reorder, categorize]
+    widgets: [sim.kinematics, sim.circuits, sim.waves, graph.function]
+    authoring: "Units and significant figures are checked; simulations are our own code, not embedded third-party applets unless the licence allows bundling. SI notation, decimal comma."
+    review_panel: standard
+    verify: true
+  - code: chi
+    ro: "Chimie"
+    en: "Chemistry"
+    area: mat-stiinte
+    levels: [ { level: gimnaziu, grades: "VII–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, numeric, expression, choice, fill, match, categorize, manipulate, hotspot]
+    widgets: [chem.periodic-table, chem.molecule, chem.balance, chem.titration]
+    authoring: "Formulas and equations need subscripts/charges in accessible markup; balancing uses a dedicated checker, not free text. No instructions for hazardous experiments beyond the programă's safe school scope."
+    review_panel: standard
+    verify: true
+  - code: bio
+    ro: "Biologie"
+    en: "Biology"
+    area: mat-stiinte
+    levels: [ { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, hotspot, match, categorize, fill, reorder, text]
+    widgets: [diagram.labelled, cell.viewer, genetics.cross, ecosystem.sim]
+    authoring: "Diagrams need full text alternatives; reproduction/health topics follow the programă's age-appropriate scope. Photographs only under open licences."
+    review_panel: extended
+    verify: true
+  - code: stn
+    ro: "Științe ale naturii"
+    en: "Natural sciences (integrated, primary)"
+    area: mat-stiinte
+    levels: [ { level: primar, grades: "III–IV" } ]
+    status: seeded
+    step_profile: [explain, choice, categorize, match, hotspot, reorder]
+    authoring: "Early readers: audio and pictures first; keep reading load minimal."
+    review_panel: standard
+    verify: true
+  # ---------------- Om și societate ----------------
+  - code: ist
+    ro: "Istorie"
+    en: "History"
+    area: om-societate
+    levels: [ { level: primar, grades: "IV" }, { level: gimnaziu, grades: "VI–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, reorder, match, categorize, hotspot, select-text, choice, text, reflect]
+    widgets: [timeline.view, map.historical, source.compare]
+    authoring: "Contested and painful topics (Holocaust, communism, minority history) follow the programă and need balanced primary-source selection; claims cite sources. Historical maps/images only if public domain or open-licensed. Dates and names are checked against the programă."
+    review_panel: extended
+    verify: true
+  - code: geo
+    ro: "Geografie"
+    en: "Geography"
+    area: om-societate
+    levels: [ { level: primar, grades: "IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, hotspot, match, categorize, choice, numeric, plot, fill, manipulate]
+    widgets: [map.interactive, climate.chart, population.pyramid]
+    authoring: "Maps must use open data (e.g. open cartographic datasets with compatible licence) and show borders as in Romanian official usage and international law; cite data vintage. Each hotspot has a text list alternative."
+    review_panel: extended
+    verify: true
+  - code: soc
+    ro: "Educație socială (civică, interculturală, cetățenie democratică)"
+    en: "Social education (civics, intercultural, democratic citizenship)"
+    area: om-societate
+    levels: [ { level: primar, grades: "III–IV" }, { level: gimnaziu, grades: "VII–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, categorize, match, reflect, select-text, reorder]
+    authoring: "Strictly neutral on party politics and contested political questions: present positions, never recommend a vote. Scenarios use invented people and places."
+    review_panel: extended
+    verify: true
+  - code: fil
+    ro: "Filosofie"
+    en: "Philosophy"
+    area: om-societate
+    levels: [ { level: liceu, grades: "XI–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, select-text, match, categorize, reflect, reorder]
+    authoring: "Present competing positions fairly; arguments are analysed, not endorsed."
+    review_panel: extended
+    verify: true
+  - code: psi
+    ro: "Psihologie"
+    en: "Psychology"
+    area: om-societate
+    levels: [ { level: liceu, grades: "IX–X (umanist)" } ]
+    status: seeded
+    step_profile: [explain, choice, categorize, match, reflect, select-text]
+    authoring: "No diagnostic tests presented as clinical instruments; no storing of answers about the pupil's mental state (spec 09 §9.5)."
+    review_panel: extended
+    verify: true
+  - code: log
+    ro: "Logică, argumentare și comunicare"
+    en: "Logic, argumentation and communication"
+    area: om-societate
+    levels: [ { level: liceu, grades: "IX–X (umanist)" } ]
+    status: seeded
+    step_profile: [explain, choice, categorize, reorder, select-text, fill, match]
+    authoring: "Formal-logic items share concept nodes with Matematică D1 (logică matematică); cross-link instead of duplicating."
+    review_panel: standard
+    verify: true
+  - code: eco
+    ro: "Economie și educație economico-financiară"
+    en: "Economics and financial education"
+    area: om-societate
+    levels: [ { level: gimnaziu, grades: "VII–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, numeric, expression, choice, plot, match, categorize, manipulate]
+    widgets: [finance.interest, graph.function, market.supply-demand]
+    authoring: "Examples use invented firms and neutral money amounts; no investment advice. Share concept nodes with progresii (dobândă) in Matematică."
+    review_panel: extended
+    verify: true
+  - code: soz
+    ro: "Sociologie"
+    en: "Sociology"
+    area: om-societate
+    levels: [ { level: liceu, grades: "XI–XII (umanist)" } ]
+    status: seeded
+    step_profile: [explain, choice, categorize, match, reflect, plot]
+    authoring: "Statistics shown must come from open sources with year and method cited."
+    review_panel: extended
+    verify: true
+  - code: rel
+    ro: "Religie (pe culte)"
+    en: "Religion (denominational)"
+    area: om-societate
+    levels: [ { level: primar, grades: "I–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reflect, select-text]
+    authoring: "One programme per recognised denomination; content is authored and reviewed by a person authorised by that denomination. Heurion does not write doctrine. Optional in the UI. Never mixed with other disciplines' content."
+    review_panel: extended
+    variants: ["one programme per cult"]
+    verify: true
+  - code: imn
+    ro: "Istoria și tradițiile minorităților naționale"
+    en: "History and traditions of national minorities"
+    area: om-societate
+    levels: [ { level: gimnaziu, grades: "VI–VII" }, { level: liceu, grades: "XI–XII" } ]
+    status: seeded
+    step_profile: [explain, reorder, match, categorize, select-text, reflect, hotspot]
+    authoring: "Authored and reviewed with the community concerned; one programme per minority."
+    review_panel: extended
+    variants: ["one programme per national minority"]
+    verify: true
+  # ---------------- Arte ----------------
+  - code: arv
+    ro: "Arte vizuale / Educație plastică"
+    en: "Visual arts"
+    area: arte
+    levels: [ { level: primar, grades: "CP–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–X" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, hotspot, manipulate, reflect]
+    widgets: [color.mixer, canvas.draw, composition.grid]
+    authoring: "Artworks shown must be in the public domain with verified rights (see spec 10 §10.2) or our own; descriptions are always provided. Creative work is self-assessed, never scored."
+    review_panel: standard
+    verify: true
+  - code: mus
+    ro: "Educație muzicală / Muzică și mișcare"
+    en: "Music"
+    area: arte
+    levels: [ { level: primar, grades: "CP–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–X" } ]
+    status: seeded
+    step_profile: [explain, choice, match, reorder, categorize, manipulate, reflect]
+    widgets: [music.staff, music.keyboard, rhythm.pads, audio.player]
+    authoring: "Recordings: only public-domain performances, open-licensed or our own; notation as accessible markup, not images only. Songs in copyright are not reproduced."
+    review_panel: standard
+    verify: true
+  # ---------------- Educație fizică, sport și sănătate ----------------
+  - code: efs
+    ro: "Educație fizică și sport"
+    en: "Physical education and sport"
+    area: ed-fizica-sanatate
+    levels: [ { level: primar, grades: "CP–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reorder, reflect]
+    authoring: "Theory only: rules, tactics, health knowledge, self-assessment. The app does not prescribe training loads for minors and does not track the body."
+    review_panel: standard
+    verify: true
+  - code: san
+    ro: "Educație pentru sănătate"
+    en: "Health education"
+    area: ed-fizica-sanatate
+    levels: [ { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, categorize, match, reflect, select-text]
+    authoring: "Age-appropriate, evidence-based; reviewed by a health professional as well as a teacher. No diagnostic or dosing guidance; points to a doctor."
+    review_panel: extended
+    verify: true
+  # ---------------- Tehnologii ----------------
+  - code: tec
+    ro: "Educație tehnologică / Tehnologii"
+    en: "Technology education"
+    area: tehnologii
+    levels: [ { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–X" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reorder, hotspot, manipulate, numeric]
+    authoring: "Safety-critical content (tools, electricity, chemicals) is limited to what the programă prescribes for school settings and always points to teacher supervision."
+    review_panel: standard
+    verify: true
+  - code: ant
+    ro: "Educație antreprenorială"
+    en: "Entrepreneurship education"
+    area: tehnologii
+    levels: [ { level: gimnaziu, grades: "VII–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, numeric, choice, categorize, reflect, manipulate]
+    authoring: "Invented businesses; no financial promotion of real firms or products."
+    review_panel: standard
+    verify: true
+  # ---------------- Consiliere și orientare ----------------
+  - code: dpc
+    ro: "Dezvoltare personală / Consiliere și dezvoltare personală / Dezvoltare personală și consiliere în carieră"
+    en: "Personal development and career counselling"
+    area: consiliere
+    levels: [ { level: primar, grades: "CP–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, categorize, reflect, match]
+    authoring: "Reflection exercises are private and stay on the device; the app never scores a child's feelings or stores sensitive disclosures in exports by default."
+    review_panel: extended
+    verify: true
+  - code: emd
+    ro: "Educație media digitală (disciplină opțională, oferta națională)"
+    en: "Digital media education (optional discipline, national offer)"
+    area: om-societate
+    levels: [ { level: gimnaziu, grades: "VI" } ]
+    status: seeded
+    step_profile: [explain, choice, categorize, match, reflect, select-text]
+    authoring: "Programme taken from the optional-discipline text published in December 2025 (annex with a blank order number). Examples use invented posts and invented accounts; no real person, brand or news item is shown as a case of misinformation."
+    review_panel: standard
+    verify: false
+  - code: ppv
+    ro: "Pregătiți pentru viață. Educație pentru viață și comunitate (disciplină opțională, curriculum la decizia școlii)"
+    en: "Prepared for life: education for life and community (optional discipline)"
+    area: consiliere
+    levels: [ { level: primar, grades: "CP–IV" }, { level: gimnaziu, grades: "V–VIII" } ]
+    status: seeded
+    step_profile: [explain, choice, categorize, match, reflect]
+    authoring: "Programme approved by OMEN 5863/28.12.2017. Content touches family life and sexuality education: lessons stay on the programme's own wording, reflection exercises are private and stay on the device, and nothing a child writes is stored in exports by default."
+    review_panel: extended
+    verify: false
+  # ---------------- Explicitly out of the first scope ----------------
+  - code: prf
+    ro: "Discipline de specialitate (filiera tehnologică, vocațională, calificări profesionale)"
+    en: "Specialist and vocational disciplines"
+    area: tehnologii
+    levels: [ { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, numeric, match, categorize, reorder, hotspot, manipulate]
+    authoring: "Hundreds of programe (one per qualification/profile). Added one at a time on demand, each by a practitioner reviewer from that trade."
+    review_panel: standard
+    verify: true
+  # ---------------- Vocational arts (filiera vocațională, profil artistic; OMEC 3716/2026) ----------------
+  - code: ins
+    ro: "Instrument și canto (liceu vocațional, profil muzical)"
+    en: "Instrument and voice (vocational music high school)"
+    area: arte
+    levels: [ { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reorder, reflect]
+    widgets: [music.staff, music.keyboard, rhythm.pads, audio.player]
+    authoring: "Programmes taken from OMEC 3716/2026 annexes 248-273, 289, 320, 321. Lessons are AI-drafted structure questions. A music-school teacher of the instrument must review before release; no recordings or notation of copyrighted works are reproduced."
+    review_panel: standard
+    verify: false
+  - code: tmz
+    ro: "Teoria, istoria și creația muzicală (liceu vocațional)"
+    en: "Music theory, history and composition (vocational high school)"
+    area: arte
+    levels: [ { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reorder, reflect]
+    widgets: [music.staff, music.keyboard, rhythm.pads, audio.player]
+    authoring: "Programmes taken from OMEC 3716/2026 annexes 274-284, 290. A music-theory teacher must review before release."
+    review_panel: standard
+    verify: false
+  - code: dan
+    ro: "Dans și coregrafie (liceu vocațional, profil coregrafic)"
+    en: "Dance and choreography (vocational high school)"
+    area: arte
+    levels: [ { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reorder, reflect]
+    authoring: "Programmes taken from OMEC 3716/2026 annexes 291-308. Practical studio discipline: lessons only check the programme structure; a dance teacher must review before release."
+    review_panel: standard
+    verify: false
+  - code: tea
+    ro: "Arta actorului și artele spectacolului (liceu vocațional, profil teatral)"
+    en: "Acting and performing arts (vocational high school)"
+    area: arte
+    levels: [ { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reorder, reflect]
+    authoring: "Programmes taken from OMEC 3716/2026 annexes 309-319. Practical studio discipline: lessons only check the programme structure; a theatre teacher must review before release."
+    review_panel: standard
+    verify: false
+  - code: ped
+    ro: "Discipline de specialitate, profil pedagogic (filiera vocațională)"
+    en: "Specialist disciplines, pedagogic profile (vocational track)"
+    area: om-societate
+    levels: [ { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reorder, reflect]
+    authoring: "Programme taken from the CNCE consultation of 21 May 2026 (CS of the pedagogic profile: early education, primary pedagogy, general pedagogy and school mediation, non-formal education). A teacher-training practitioner must review before release; practice-pedagogy items are not self-assessable."
+    review_panel: standard
+    verify: false
+  - code: stia
+    ro: "ȘTIAM (curriculum de specialitate, liceu)"
+    en: "ȘTIAM (specialist curriculum, upper secondary)"
+    area: om-societate
+    levels: [ { level: liceu, grades: "XI–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reorder, reflect]
+    authoring: "Programmes taken from the CNCE consultation of 21 May 2026, annexes 165–168 (humanities: social sciences and philology; pedagogic profile: early education/primary and mediation/non-formal education). Consultation projects, not approved texts; a practitioner of the profile must review before release."
+    review_panel: standard
+    verify: false
+  - code: crr
+    ro: "Conservare-restaurare bunuri culturale (liceu vocațional)"
+    en: "Conservation and restoration of cultural goods (vocational high school)"
+    area: arte
+    levels: [ { level: liceu, grades: "IX–XII" } ]
+    status: seeded
+    step_profile: [explain, choice, match, categorize, reorder, reflect]
+    authoring: "Programme taken from OMEC 3716/2026 annex 246. A restorer or heritage teacher must review before release."
+    review_panel: standard
+    verify: false

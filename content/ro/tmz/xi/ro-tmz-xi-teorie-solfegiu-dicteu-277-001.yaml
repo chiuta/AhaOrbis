@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-teorie-solfegiu-dicteu-277-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-xi-teorie-solfegiu-dicteu-277-001
+title: 'Structura programei: Teorie – Solfegiu – Dicteu, clasa a XI-a'
+concepts:
+- tmz.teorie-solfegiu-dicteu-277-xi-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.1: «Sistematizarea unor elemente de limbaj muzical»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj muzical
+    feedback: Textul acesta aparține lui CG.2; pentru XI.CS.1.1 programa indică CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Identificarea elementelor de limbaj muzical în creațiile abordate
+  - id: c
+    text: Valorificarea creativă a elementelor de limbaj muzical
+    feedback: CG.3 este altă competență generală; XI.CS.1.1 nu se subordonează ei.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: CG.1 este competența generală a lui XI.CS.1.1; vezi cifra de după «CS».
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Câte competențe specifice are programa disciplinei Teorie – Solfegiu – Dicteu pentru clasa a XI-a?
+  options:
+  - id: a
+    text: '6'
+    feedback: Sunt 7, nu 6.
+    misconception: numar-confundat
+  - id: b
+    text: '8'
+    feedback: 'Numărați din nou competențele specifice din programă: sunt 7, nu 8.'
+    misconception: numar-confundat
+  - id: c
+    text: '7'
+  answer:
+    correct:
+    - c
+  on_correct: Lista oficială cuprinde 7 competențe specifice.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Programa pentru clasa a XI-a la **Teorie – Solfegiu – Dicteu** nu enumeră competențele la întâmplare: cele 7 competențe specifice sunt ordonate pe competențe generale (CG.1: 2, CG.2: 3, CG.3: 2). Cifra de după «CS» din cod îți spune grupul; de pildă XI.CS.1.2 face parte din CG.1. Timp alocat: 3 ore pe săptămână. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: 'Care dintre competențele specifice ale clasei a XI-a se leagă de competența generală CG.2: «Operarea cu elemente de limbaj muzical»?'
+  options:
+  - id: a
+    text: Recunoașterea auditivă a elementelor de limbaj
+  - id: b
+    text: Descifrarea exemplelor muzicale, asocierea semnului cu sunetul
+    feedback: 'Cod XI.CS.1.2: altă competență generală (CG.1).'
+    misconception: cs-alt-cg
+  - id: c
+    text: Recunoașterea în creații muzicale a elementelor de limbaj muzical
+    feedback: 'Cod XI.CS.3.1: altă competență generală (CG.3).'
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - a
+  on_correct: Potrivit programei, CG.2 include XI.CS.2.1.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

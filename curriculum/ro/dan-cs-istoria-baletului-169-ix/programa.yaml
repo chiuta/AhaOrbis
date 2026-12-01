@@ -1,0 +1,143 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted, written in Romanian (no unreviewed minority-language text); a teacher must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-istoria-baletului-169-ix
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Istoria baletului, clasa a IX-a (CS)
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 169: Programa școlară Istoria baletului, CS, IX–XII (profil coregrafic) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_169_Coregrafie_Istoria_baletului_CS_IX_XII_FINAL.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the consultation PDF published on rocnee.eu on 21 May 2026 (Anexa nr. 169); it is a project with no order number, so the status stays draft-consultation and the text was not compared with any approved edition. Taken over: the general competences and all specific competences of the grade (verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired). The content domains are the project's grouping by general competence (each domain lists the specific competences of that competence); the 'Conținuturi' tables, activity examples, methodological suggestions and any text lists were not itemised. Hours: 1 h/week. The lesson is structural only (order of stages), it teaches no dance technique and no history; a dance-history teacher must review everything. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this subject."
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific
+- id: CG.2
+  text: Investigarea istorico-stilistică și structurală a fenomenului coregrafic
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Identificarea premiselor estetice și a evenimentelor istorice majore care au influențat evoluția dansului la nivel cultural și ideologic
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Receptarea informațiilor care fac referire la funcțiile sociale, ritualice, religioase sau/și culturale a dansului în Preistorie
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Explorarea particularităților definitorii ale tipurilor de dans în Antichitate
+- id: IX.CS.1.4
+  cg: CG.1
+  text: Identificarea influențelor filosofice și estetice asupra exprimării coregrafice în Evul Mediu de dans
+- id: IX.CS.1.5
+  cg: CG.1
+  text: Familiarizarea cu primele dovezi scrise de teoretizare a pașilor, conceptelor, gesturilor, pozițiilor în tipurile de dans din Renaștere
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Analiza manifestărilor spectaculare din secolele al XVII-lea și al XVIII-a, din perspectiva stilurilor și formelor coregrafice specifice
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Analiza relației dintre muzică, dans și poezie în manifestările spectaculare ale secolelor XVII – XVIII
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Identificarea influențelor interculturale și interdisciplinare în dezvoltarea artei coregrafice
+domenii:
+- id: D1
+  area: Arts
+  title: Operarea cu elemente de limbaj specific
+  items:
+  - Identificarea premiselor estetice și a evenimentelor istorice majore care au influențat evoluția dansului la nivel cultural și ideologic
+  - Receptarea informațiilor care fac referire la funcțiile sociale, ritualice, religioase sau/și culturale a dansului în Preistorie
+  - Explorarea particularităților definitorii ale tipurilor de dans în Antichitate
+  - Identificarea influențelor filosofice și estetice asupra exprimării coregrafice în Evul Mediu de dans
+  - Familiarizarea cu primele dovezi scrise de teoretizare a pașilor, conceptelor, gesturilor, pozițiilor în tipurile de dans din Renaștere
+- id: D2
+  area: Arts
+  title: Investigarea istorico-stilistică și structurală a fenomenului coregrafic
+  items:
+  - Analiza manifestărilor spectaculare din secolele al XVII-lea și al XVIII-a, din perspectiva stilurilor și formelor coregrafice specifice
+  - Analiza relației dintre muzică, dans și poezie în manifestările spectaculare ale secolelor XVII – XVIII
+  - Identificarea influențelor interculturale și interdisciplinare în dezvoltarea artei coregrafice
+concepte:
+- id: dan.cs-istoria-baletului-169-d1-1
+  domain: D1
+  title: Identificarea premiselor estetice și a evenimentelor istorice majore care au influențat evoluția dansului la nivel cultural și ideologic
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: dan.cs-istoria-baletului-169-d1-2
+  domain: D1
+  title: Receptarea informațiilor care fac referire la funcțiile sociale, ritualice, religioase sau/și culturale a dansului în Preistorie
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d1-1
+- id: dan.cs-istoria-baletului-169-d1-3
+  domain: D1
+  title: Explorarea particularităților definitorii ale tipurilor de dans în Antichitate
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d1-2
+- id: dan.cs-istoria-baletului-169-d1-4
+  domain: D1
+  title: Identificarea influențelor filosofice și estetice asupra exprimării coregrafice în Evul Mediu de dans
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d1-3
+- id: dan.cs-istoria-baletului-169-d1-5
+  domain: D1
+  title: Familiarizarea cu primele dovezi scrise de teoretizare a pașilor, conceptelor, gesturilor, pozițiilor în tipurile de dans din Renaștere
+  serves:
+  - IX.CS.1.5
+  covers:
+  - D1.5
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d1-4
+- id: dan.cs-istoria-baletului-169-d2-1
+  domain: D2
+  title: Analiza manifestărilor spectaculare din secolele al XVII-lea și al XVIII-a, din perspectiva stilurilor și formelor coregrafice specifice
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: dan.cs-istoria-baletului-169-d2-2
+  domain: D2
+  title: Analiza relației dintre muzică, dans și poezie în manifestările spectaculare ale secolelor XVII – XVIII
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d2-1
+- id: dan.cs-istoria-baletului-169-d2-3
+  domain: D2
+  title: Identificarea influențelor interculturale și interdisciplinare în dezvoltarea artei coregrafice
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - dan.cs-istoria-baletului-169-d2-2

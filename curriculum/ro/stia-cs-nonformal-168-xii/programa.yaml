@@ -1,0 +1,346 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted, written in Romanian (no unreviewed minority-language text); a teacher must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-stia-cs-nonformal-168-xii
+  country: RO
+  lang: ro
+  discipline: stia
+  variant: cs
+  title: ȘTIAM (mediere, pedagogie, educație nonformală), clasa a XII-a (CS)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 168: Programa școlară ȘTIAM, CS, profil pedagogic (mediere școlară, pedagogie, educație nonformală) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_168_STIAM_CS_PEDAGOGIC_med_ped_nonf-f_finala.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the consultation PDF published on rocnee.eu on 21 May 2026 (Anexa nr. 168); it is a project with no order number, so the status stays draft-consultation and the text was not compared with any approved edition. Taken over: the general competences and all specific competences of the grade (verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired). The content domains are the project's grouping by general competence (each domain lists the specific competences of that competence); the 'Conținuturi' tables, activity examples, methodological suggestions and any text lists were not itemised. Hours: 1 h/week (stated in the presentation note). The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this subject. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+competente_generale:
+- id: CG.1
+  text: Analizarea activităților educaționale interdisciplinare, adaptate nevoilor de învățare ale diferitelor categorii de educabili, pentru a asigura fundamentul didactic și logic al învățării.
+- id: CG.2
+  text: Utilizarea critică și responsabilă a resurselor educaționale și a tehnologiilor, pentru digitalizare, alfabetizare tehnologică și facilitarea învățării prin experiență directă.
+- id: CG.3
+  text: Evaluarea activităților educaționale derulate pentru validarea învățării interdisciplinare, orientate spre dezvoltarea gândirii logice, creative și investigative.
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Asigurarea interdisciplinarității în STIAM care contribuie la dezvoltarea gândirii critice, creative și colaborative
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Investigarea modului în care inovațiile științifice și tehnologice influențează educația și societatea.
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Utilizarea materialelor simple și a resurselor digitale pentru conceperea și realizarea unor materiale didactice interactive, destinate înțelegerii unor concepte științifice.
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Selectarea resurselor digitale și tehnologice în mod etic și sigur – pentru promovarea alfabetizării digitale și gândirea critică în rândul educabililor
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Monitorizarea progresului pe parcursul activităților ȘTIAM – pentru validarea învățării interdisciplinare
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Analizarea critică și autoreflexivă a impactului metodelor interdisciplinare utilizate – pentru ajustarea intervențiilor pedagogice viitoare
+domenii:
+- id: D1
+  area: Humans and society
+  title: Mediul, resursele și sustenabilitatea
+  items:
+  - Amprenta ecologică a stilului de viață
+  - Resurse naturale și impactul consumului
+  - Calculul amprentei ecologice
+  - Interpretarea datelor privind consumul
+  - Soluții pentru reducerea impactului asupra mediului
+  - Mesaje ecologice
+  - 'Relația om–mediu: dezechilibre și adaptări'
+  - Ecosisteme antropizate (urban, rural)
+- id: D2
+  area: Humans and society
+  title: Explorarea științifică a naturii
+  items:
+  - Natura ca laborator de cercetare
+  - 'Investigație științifică: apă, aer, sol'
+  - Apa - sursa vieții
+  - Experimente privind aerul
+  - Calitatea aerului din școală și din sala de clasă
+  - Starea de sănătate și starea de boală
+  - Omul și tehnologia
+  - Dezinformarea în știință (fake news, pseudoștiință)
+- id: D3
+  area: Humans and society
+  title: Inovație și design sustenabil
+  items:
+  - Proiectarea și realizarea de soluții sustenabile
+  - Sustenabilitatea și problemele de mediu
+  - Soluții creative pentru conservarea biodiversității
+  - Ambalajul viitorului - ecologic și inteligent. Prototipuri în natură
+  - Biomimetica, tehnologii inspirate din natură
+  - Testarea și optimizarea soluțiilor inovatoare
+  - Orașe inteligente (smart city)
+  - De la resursă la deșeu - evaluarea impactului unui produs
+- id: D4
+  area: Humans and society
+  title: ECOarta
+  items:
+  - Natura ca sursă de inspirație artistică
+  - Design sustenabil - între știință, artă și tehnologie
+  - Mesajul ecologic în artă
+  - „Trash to Art”- practici artistice sustenabile
+concepte:
+- id: stia.cs-nonformal-168-d1-1
+  domain: D1
+  title: Amprenta ecologică a stilului de viață
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  covers:
+  - D1.1
+- id: stia.cs-nonformal-168-d1-2
+  domain: D1
+  title: Resurse naturale și impactul consumului
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - stia.cs-nonformal-168-d1-1
+- id: stia.cs-nonformal-168-d1-3
+  domain: D1
+  title: Calculul amprentei ecologice
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - stia.cs-nonformal-168-d1-2
+- id: stia.cs-nonformal-168-d1-4
+  domain: D1
+  title: Interpretarea datelor privind consumul
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - stia.cs-nonformal-168-d1-3
+- id: stia.cs-nonformal-168-d1-5
+  domain: D1
+  title: Soluții pentru reducerea impactului asupra mediului
+  serves:
+  - XII.CS.3.2
+  - XII.CS.2.2
+  - XII.CS.3.1
+  covers:
+  - D1.5
+  prerequisites:
+  - stia.cs-nonformal-168-d1-4
+- id: stia.cs-nonformal-168-d1-6
+  domain: D1
+  title: Mesaje ecologice
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - stia.cs-nonformal-168-d1-5
+- id: stia.cs-nonformal-168-d1-7
+  domain: D1
+  title: 'Relația om–mediu: dezechilibre și adaptări'
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - stia.cs-nonformal-168-d1-6
+- id: stia.cs-nonformal-168-d1-8
+  domain: D1
+  title: Ecosisteme antropizate (urban, rural)
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - stia.cs-nonformal-168-d1-7
+- id: stia.cs-nonformal-168-d2-1
+  domain: D2
+  title: Natura ca laborator de cercetare
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.1
+- id: stia.cs-nonformal-168-d2-2
+  domain: D2
+  title: 'Investigație științifică: apă, aer, sol'
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - stia.cs-nonformal-168-d2-1
+- id: stia.cs-nonformal-168-d2-3
+  domain: D2
+  title: Apa - sursa vieții
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.3
+  prerequisites:
+  - stia.cs-nonformal-168-d2-2
+- id: stia.cs-nonformal-168-d2-4
+  domain: D2
+  title: Experimente privind aerul
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.4
+  prerequisites:
+  - stia.cs-nonformal-168-d2-3
+- id: stia.cs-nonformal-168-d2-5
+  domain: D2
+  title: Calitatea aerului din școală și din sala de clasă
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.5
+  prerequisites:
+  - stia.cs-nonformal-168-d2-4
+- id: stia.cs-nonformal-168-d2-6
+  domain: D2
+  title: Starea de sănătate și starea de boală
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.6
+  prerequisites:
+  - stia.cs-nonformal-168-d2-5
+- id: stia.cs-nonformal-168-d2-7
+  domain: D2
+  title: Omul și tehnologia
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.7
+  prerequisites:
+  - stia.cs-nonformal-168-d2-6
+- id: stia.cs-nonformal-168-d2-8
+  domain: D2
+  title: Dezinformarea în știință (fake news, pseudoștiință)
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.8
+  prerequisites:
+  - stia.cs-nonformal-168-d2-7
+- id: stia.cs-nonformal-168-d3-1
+  domain: D3
+  title: Proiectarea și realizarea de soluții sustenabile
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.1
+- id: stia.cs-nonformal-168-d3-2
+  domain: D3
+  title: Sustenabilitatea și problemele de mediu
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - stia.cs-nonformal-168-d3-1
+- id: stia.cs-nonformal-168-d3-3
+  domain: D3
+  title: Soluții creative pentru conservarea biodiversității
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.3
+  prerequisites:
+  - stia.cs-nonformal-168-d3-2
+- id: stia.cs-nonformal-168-d3-4
+  domain: D3
+  title: Ambalajul viitorului - ecologic și inteligent. Prototipuri în natură
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.4
+  prerequisites:
+  - stia.cs-nonformal-168-d3-3
+- id: stia.cs-nonformal-168-d3-5
+  domain: D3
+  title: Biomimetica, tehnologii inspirate din natură
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.5
+  prerequisites:
+  - stia.cs-nonformal-168-d3-4
+- id: stia.cs-nonformal-168-d3-6
+  domain: D3
+  title: Testarea și optimizarea soluțiilor inovatoare
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - stia.cs-nonformal-168-d3-5
+- id: stia.cs-nonformal-168-d3-7
+  domain: D3
+  title: Orașe inteligente (smart city)
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.7
+  prerequisites:
+  - stia.cs-nonformal-168-d3-6
+- id: stia.cs-nonformal-168-d3-8
+  domain: D3
+  title: De la resursă la deșeu - evaluarea impactului unui produs
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D3.8
+  prerequisites:
+  - stia.cs-nonformal-168-d3-7
+- id: stia.cs-nonformal-168-d4-1
+  domain: D4
+  title: Natura ca sursă de inspirație artistică
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D4.1
+- id: stia.cs-nonformal-168-d4-2
+  domain: D4
+  title: Design sustenabil - între știință, artă și tehnologie
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D4.2
+  prerequisites:
+  - stia.cs-nonformal-168-d4-1
+- id: stia.cs-nonformal-168-d4-3
+  domain: D4
+  title: Mesajul ecologic în artă
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D4.3
+  prerequisites:
+  - stia.cs-nonformal-168-d4-2
+- id: stia.cs-nonformal-168-d4-4
+  domain: D4
+  title: „Trash to Art”- practici artistice sustenabile
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D4.4
+  prerequisites:
+  - stia.cs-nonformal-168-d4-3

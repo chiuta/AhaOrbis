@@ -1,0 +1,515 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted; a teacher / native speaker of the language must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-ucraineana-ped-prescolar-xii
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: tc+cs
+  title: Limba și literatura ucraineană maternă, pedagogia învățământului preșcolar (TC+CS), clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 3
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 146A: Programa școlară Limba și literatura ucraineană maternă, pedagogia învățământului preșcolar (TC+CS), clasa a XII-a (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_146A_Limba_si_literatura_ucraineana_XII_pedagogia_invatamantului_prescolar_TC_CS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Re-verified on 2026-12-01 against the copy of the project published on rocnee.eu on 21 May 2026 (Anexa nr. 146A, Romanian translation; the original-language version B was not read): consultation draft with no order number, so the status stays draft-consultation and it was not compared with any approved text. Taken over: the 4 general competences, the 16 specific competences of class XII (word for word; spelling normalised to comma-below diacritics) and the 'Conținuturi' table. 5 domains, 55 items: for each domain the items of the common-core (TC) column, one per row of the table (6 + 6 + 6 + 5 + 5 = 28), then the items of the specialisation (CS) column, each prefixed 'Curriculum de specialitate:' (6 + 6 + 6 + 4 + 5 = 27). The 'Observații' lines closing each column are notes, not content, and are no longer modelled as items. 33 concepts: one per TC item (ids lmt.uk146-dN-k cover DN.k) and one per domain for its specialisation items; each serves the CS it supports by content instead of the earlier rotation; prerequisites run along the table with links between domains. Not extracted: the activity examples, the deepening activities, the methodological suggestions and the references. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The class is stated by the file name and the class headers. The lesson is AI-drafted, written in Romanian, and needs review by a teacher of this programme. Hours per week added from the annex presentation note: TC 2 + CS 1 (class XII)."
+competente_generale:
+- id: CG.1
+  text: Receptarea mesajului oral și scris în diferite situații de comunicare
+- id: CG.2
+  text: Utilizarea corectă și conștientă a limbii materne în contexte funcționale și culturale
+- id: CG.3
+  text: Interacțiunea orală și scrisă în contexte cotidiene, școlare și culturale
+- id: CG.4
+  text: Aplicarea corectă și funcțională a regulilor limbii, folosind un vocabular adecvat și structuri variate
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Integrarea strategiilor de receptare și analiză pentru construirea unor interpretări personale coerente ale textelor, adaptate contextelor complexe de comunicare.
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Construirea unor mesaje complexe, bine argumentate, prin integrarea critică a informațiilor din surse diverse
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Construirea unor poziții critice și etice față de mesaje și practici discursive, cu asumarea impactului social al comunicării.
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Crearea unor produse media sau multimodale pentru comunicare eficientă și responsabilă în contexte sociale și civice.
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Utilizarea autonomă și responsabilă a limbajului pentru construirea unor enunțuri adecvate și eficiente în contexte complexe.
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Elaborarea de texte complexe, coerente și argumentate, adaptate scopului și publicului
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Valorificarea creativă și personală a limbajului în producții scrise și orale cu relevanță culturală și civică.
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Integrarea critică a resurselor lingvistice și informaționale în producerea unor texte autonome.
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Participarea responsabilă și asumată la interacțiuni orale și scrise în contexte sociale, culturale și civice.
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Utilizarea autonomă a strategiilor de ascultare activă și feedback în dialoguri complexe.
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Construirea și susținerea unor poziții argumentate în contexte culturale, sociale și civice.
+- id: XII.CS.3.4
+  cg: CG.3
+  text: Utilizarea flexibilă și responsabilă a registrelor de limbaj în contexte diverse de comunicare.
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Utilizarea autonomă și responsabilă a normelor limbii în contexte academice, sociale și civice.
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Integrarea conștientă a structurilor lingvistice pentru rafinarea expresivității și preciziei discursului.
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Valorificarea strategică a resurselor lingvistice în producerea unor mesaje cu impact personal și public.
+- id: XII.CS.4.4
+  cg: CG.4
+  text: Integrarea elementelor culturale și interculturale în construcții discursive proprii, cu relevanță socială și civică.
+domenii:
+- id: D1
+  area: limba-comunicare
+  title: Comunicare orală
+  items:
+  - 'Comunicarea orală ca practică socială și civică: rolul comunicării în spațiul public; relația dintre discurs, putere, responsabilitate și impact social.'
+  - 'Discursul public și instituțional: structura discursului argumentativ public (introducere – problematizare – argumentare – concluzie); adaptarea mesajului la contexte academice, civice și media.'
+  - 'Poziționare și asumare discursivă: formularea și susținerea unor poziții personale asumate în contexte sociale și civice.'
+  - 'Interacțiuni orale cu impact public: dezbateri civice, mese rotunde, consultări simulate, interviuri; gestionarea cooperării și a conflictului.'
+  - 'Registre și etică a comunicării: utilizarea responsabilă a registrelor formal, academic, media și digital; respectarea normelor etice.'
+  - 'Mesaje media orale: analiză critică și producere de discursuri audio-video (interviu, podcast, discurs public), din perspectiva impactului social și a responsabilității civice.'
+  - 'Curriculum de specialitate: Analiza rolului comunicării în cadrul activităților educative și comunitare.'
+  - 'Curriculum de specialitate: Elaborarea și prezentarea discursurilor argumentativ-publice pe teme educaționale (introducere-problematizare-argumentare-concluzie).'
+  - 'Curriculum de specialitate: Susținerea argumentelor proprii prin exemple, date și experiență pedagogică.'
+  - 'Curriculum de specialitate: Participarea la dezbateri civice, mese rotunde, consultări simulate și interviuri.'
+  - 'Curriculum de specialitate: Evaluarea adecvării limbajului și ajustarea mesajelor pentru claritate, respect și impact social.'
+  - 'Curriculum de specialitate: Integrarea coerentă a limbajului verbal și nonverbal în produse media.'
+- id: D2
+  area: limba-comunicare
+  title: Scriere și redactare
+  items:
+  - 'Scrierea ca act civic și responsabil: planificarea, redactarea și revizuirea textelor cu impact public.'
+  - 'Texte cu funcție publică și civică: eseu argumentativ, articol de opinie, discurs scris, propunere civică, manifest, petiție.'
+  - 'Argumentare complexă: formularea poziției, susținerea prin argumente și contraargumente, propunerea de soluții.'
+  - 'Integrarea responsabilă a surselor: selecție critică, citare corectă, respectarea normelor etice.'
+  - Adaptarea stilului și registrului la public, scop și context instituțional sau media.
+  - Revizuirea textului din perspectiva impactului social și etic.
+  - 'Curriculum de specialitate: Redactarea autonomă de texte pentru public divers (colegi, părinți, comunitate).'
+  - 'Curriculum de specialitate: Crearea de materiale scrise adaptate scopului și contextului social, educațional sau media.'
+  - 'Curriculum de specialitate: Elaborarea contraargumentelor și propunerea de soluții constructive pentru probleme identificate.'
+  - 'Curriculum de specialitate: Evaluarea credibilității și relevanței surselor pentru fundamentarea mesajelor.'
+  - 'Curriculum de specialitate: Construirea unor texte coerente, clare și accesibile publicului țintă.'
+  - 'Curriculum de specialitate: Reflectarea asupra propriei contribuții și asupra modului în care textul poate influența percepțiile publicului.'
+- id: D3
+  area: limba-comunicare
+  title: Lectură
+  items:
+  - 'Lectura critică a discursului public: identificarea intenției, poziționării și strategiilor persuasive.'
+  - 'Interpretarea mesajelor complexe: texte literare, nonliterare și media cu relevanță socială și civică.'
+  - 'Analiza relației mesaj – context – impact: efectele comunicării asupra comunității și receptorului.'
+  - Compararea perspectivelor din surse diferite (texte scrise, media, discursuri publice).
+  - Construirea unei interpretări personale asumate, susținute prin argumente și exemple.
+  - Evaluarea etică a mesajelor și practicilor discursive.
+  - 'Curriculum de specialitate: Identificarea intenției și a poziționării autorului în texte publice și media cu relevanță pedagogică sau civică.'
+  - 'Curriculum de specialitate: Interpretarea textelor literare, nonliterare și materialelor media relevante pentru educația timpurie.'
+  - 'Curriculum de specialitate: Evaluarea modului în care mesajele influențează comportamente și percepții în comunitate.'
+  - 'Curriculum de specialitate: Corelarea și compararea ideilor din texte scrise, media și discursuri publice.'
+  - 'Curriculum de specialitate: Susținerea punctului de vedere prin exemple, date și surse credibile.'
+  - 'Curriculum de specialitate: Identificarea mesajelor problematice și a practicilor discursive inadecvate.'
+- id: D4
+  area: limba-comunicare
+  title: Elemente de construcție a comunicării
+  items:
+  - Norme ale limbii aplicate autonom în contexte academice, sociale și civice.
+  - Structuri lingvistice complexe utilizate strategic pentru claritate, precizie și impact.
+  - Coerență și coeziune în discursuri argumentative și persuasive.
+  - Resurse lexicale și stilistice pentru exprimarea poziției și a valorilor personale.
+  - Rafinarea expresivității în funcție de intenția comunicativă și de public.
+  - 'Curriculum de specialitate: Aplicarea regulilor gramaticale, ortografice și stilistice în redactarea textelor și discursurilor complexe.'
+  - 'Curriculum de specialitate: Construirea propozițiilor și frazelor complexe pentru claritate, precizie și impact.'
+  - 'Curriculum de specialitate: Utilizarea corectă a marcatorilor discursivi, conectorilor și a structurii logice.'
+  - 'Curriculum de specialitate: Utilizarea termenilor pedagogici și a limbajului profesional în texte scrise și discursuri.'
+- id: D5
+  area: limba-comunicare
+  title: Elemente de interculturalitate
+  items:
+  - 'Identitate culturală și discurs: exprimarea conștientă a identității proprii în contexte publice.'
+  - 'Dialog intercultural: compararea perspectivelor culturale și civice din texte și discursuri.'
+  - Analiza critică a stereotipurilor și prejudecăților în mass-media și discursul public.
+  - Utilizarea limbajului ca instrument de mediere culturală și civică.
+  - Responsabilitate socială și etică a comunicării într-o societate diversă.
+  - 'Curriculum de specialitate: Exprimarea conștientă a identității culturale proprii în texte și discursuri scrise sau orale.'
+  - 'Curriculum de specialitate: Construirea de mesaje care facilitează înțelegerea și cooperarea între diferite comunități culturale.'
+  - 'Curriculum de specialitate: Identificarea mesajelor problematice și a stereotipurilor în mass-media și discursul public.'
+  - 'Curriculum de specialitate: Alegerea limbajului incluziv și respectuos în comunicare interculturală.'
+  - 'Curriculum de specialitate: Aplicarea principiilor etice în redactarea și prezentarea mesajelor interculturale.'
+concepte:
+- id: lmt.uk146-d1-1
+  domain: D1
+  title: Comunicarea orală ca practică socială și civică
+  serves:
+  - XII.CS.3.1
+  - XII.CS.1.3
+  covers:
+  - D1.1
+- id: lmt.uk146-d1-2
+  domain: D1
+  title: Discursul public și instituțional
+  serves:
+  - XII.CS.2.2
+  - XII.CS.3.3
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.uk146-d1-1
+- id: lmt.uk146-d1-3
+  domain: D1
+  title: Poziționare și asumare discursivă
+  serves:
+  - XII.CS.3.3
+  - XII.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - lmt.uk146-d1-2
+- id: lmt.uk146-d1-4
+  domain: D1
+  title: Interacțiuni orale cu impact public
+  serves:
+  - XII.CS.3.1
+  - XII.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - lmt.uk146-d1-3
+- id: lmt.uk146-d1-5
+  domain: D1
+  title: Registre și etică a comunicării
+  serves:
+  - XII.CS.3.4
+  - XII.CS.1.3
+  covers:
+  - D1.5
+  prerequisites:
+  - lmt.uk146-d1-4
+- id: lmt.uk146-d1-6
+  domain: D1
+  title: Mesaje media orale
+  serves:
+  - XII.CS.1.4
+  - XII.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - lmt.uk146-d1-5
+- id: lmt.uk146-d1-7
+  domain: D1
+  title: 'Curriculum de specialitate: comunicare orală în contextul educației timpurii'
+  serves:
+  - XII.CS.3.1
+  - XII.CS.3.2
+  - XII.CS.1.4
+  - XII.CS.3.4
+  covers:
+  - D1.7
+  - D1.8
+  - D1.9
+  - D1.10
+  - D1.11
+  - D1.12
+  prerequisites:
+  - lmt.uk146-d1-6
+- id: lmt.uk146-d2-1
+  domain: D2
+  title: Scrierea ca act civic și responsabil
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  covers:
+  - D2.1
+  prerequisites:
+  - lmt.uk146-d1-6
+- id: lmt.uk146-d2-2
+  domain: D2
+  title: Texte cu funcție publică și civică
+  serves:
+  - XII.CS.2.2
+  - XII.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.uk146-d2-1
+- id: lmt.uk146-d2-3
+  domain: D2
+  title: Argumentare complexă
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.2
+  - XII.CS.3.3
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.uk146-d2-2
+- id: lmt.uk146-d2-4
+  domain: D2
+  title: Integrarea responsabilă a surselor
+  serves:
+  - XII.CS.2.4
+  - XII.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - lmt.uk146-d2-3
+- id: lmt.uk146-d2-5
+  domain: D2
+  title: Adaptarea stilului și registrului la public, scop și context instituțional sau media
+  serves:
+  - XII.CS.2.2
+  - XII.CS.3.4
+  covers:
+  - D2.5
+  prerequisites:
+  - lmt.uk146-d2-4
+- id: lmt.uk146-d2-6
+  domain: D2
+  title: Revizuirea textului din perspectiva impactului social și etic
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.1
+  covers:
+  - D2.6
+  prerequisites:
+  - lmt.uk146-d2-5
+- id: lmt.uk146-d2-7
+  domain: D2
+  title: 'Curriculum de specialitate: redactare pentru public educațional'
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.3
+  - XII.CS.2.4
+  covers:
+  - D2.7
+  - D2.8
+  - D2.9
+  - D2.10
+  - D2.11
+  - D2.12
+  prerequisites:
+  - lmt.uk146-d2-6
+- id: lmt.uk146-d3-1
+  domain: D3
+  title: Lectura critică a discursului public
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.3
+  covers:
+  - D3.1
+  prerequisites:
+  - lmt.uk146-d2-6
+- id: lmt.uk146-d3-2
+  domain: D3
+  title: Interpretarea mesajelor complexe
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.uk146-d3-1
+- id: lmt.uk146-d3-3
+  domain: D3
+  title: Analiza relației mesaj – context – impact
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - lmt.uk146-d3-2
+- id: lmt.uk146-d3-4
+  domain: D3
+  title: Compararea perspectivelor din surse diferite (texte scrise, media, discursuri publice)
+  serves:
+  - XII.CS.1.2
+  - XII.CS.4.4
+  covers:
+  - D3.4
+  prerequisites:
+  - lmt.uk146-d3-3
+- id: lmt.uk146-d3-5
+  domain: D3
+  title: Construirea unei interpretări personale asumate, susținute prin argumente și exemple
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.3
+  covers:
+  - D3.5
+  prerequisites:
+  - lmt.uk146-d3-4
+- id: lmt.uk146-d3-6
+  domain: D3
+  title: Evaluarea etică a mesajelor și practicilor discursive
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D3.6
+  prerequisites:
+  - lmt.uk146-d3-5
+- id: lmt.uk146-d3-7
+  domain: D3
+  title: 'Curriculum de specialitate: lectură critică a mesajelor pedagogice și media'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  - XII.CS.1.3
+  covers:
+  - D3.7
+  - D3.8
+  - D3.9
+  - D3.10
+  - D3.11
+  - D3.12
+  prerequisites:
+  - lmt.uk146-d3-6
+- id: lmt.uk146-d4-1
+  domain: D4
+  title: Norme ale limbii aplicate autonom în contexte academice, sociale și civice
+  serves:
+  - XII.CS.4.1
+  - XII.CS.2.1
+  covers:
+  - D4.1
+  prerequisites:
+  - lmt.uk146-d3-6
+- id: lmt.uk146-d4-2
+  domain: D4
+  title: Structuri lingvistice complexe utilizate strategic pentru claritate, precizie și impact
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - lmt.uk146-d4-1
+- id: lmt.uk146-d4-3
+  domain: D4
+  title: Coerență și coeziune în discursuri argumentative și persuasive
+  serves:
+  - XII.CS.4.2
+  - XII.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - lmt.uk146-d4-2
+- id: lmt.uk146-d4-4
+  domain: D4
+  title: Resurse lexicale și stilistice pentru exprimarea poziției și a valorilor personale
+  serves:
+  - XII.CS.4.3
+  - XII.CS.2.3
+  covers:
+  - D4.4
+  prerequisites:
+  - lmt.uk146-d4-3
+- id: lmt.uk146-d4-5
+  domain: D4
+  title: Rafinarea expresivității în funcție de intenția comunicativă și de public
+  serves:
+  - XII.CS.4.2
+  - XII.CS.4.3
+  covers:
+  - D4.5
+  prerequisites:
+  - lmt.uk146-d4-4
+- id: lmt.uk146-d4-6
+  domain: D4
+  title: 'Curriculum de specialitate: elemente de construcție a comunicării în limbaj profesional'
+  serves:
+  - XII.CS.4.1
+  - XII.CS.4.2
+  - XII.CS.4.3
+  covers:
+  - D4.6
+  - D4.7
+  - D4.8
+  - D4.9
+  prerequisites:
+  - lmt.uk146-d4-5
+- id: lmt.uk146-d5-1
+  domain: D5
+  title: Identitate culturală și discurs
+  serves:
+  - XII.CS.4.4
+  - XII.CS.2.3
+  covers:
+  - D5.1
+  prerequisites:
+  - lmt.uk146-d4-5
+- id: lmt.uk146-d5-2
+  domain: D5
+  title: Dialog intercultural
+  serves:
+  - XII.CS.4.4
+  - XII.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - lmt.uk146-d5-1
+- id: lmt.uk146-d5-3
+  domain: D5
+  title: Analiza critică a stereotipurilor și prejudecăților în mass-media și discursul public
+  serves:
+  - XII.CS.1.3
+  - XII.CS.4.4
+  covers:
+  - D5.3
+  prerequisites:
+  - lmt.uk146-d5-2
+- id: lmt.uk146-d5-4
+  domain: D5
+  title: Utilizarea limbajului ca instrument de mediere culturală și civică
+  serves:
+  - XII.CS.4.4
+  - XII.CS.3.4
+  covers:
+  - D5.4
+  prerequisites:
+  - lmt.uk146-d5-3
+- id: lmt.uk146-d5-5
+  domain: D5
+  title: Responsabilitate socială și etică a comunicării într-o societate diversă
+  serves:
+  - XII.CS.1.3
+  - XII.CS.4.4
+  covers:
+  - D5.5
+  prerequisites:
+  - lmt.uk146-d5-4
+- id: lmt.uk146-d5-6
+  domain: D5
+  title: 'Curriculum de specialitate: identitate culturală și comunicare interculturală'
+  serves:
+  - XII.CS.4.4
+  - XII.CS.1.3
+  covers:
+  - D5.6
+  - D5.7
+  - D5.8
+  - D5.9
+  - D5.10
+  prerequisites:
+  - lmt.uk146-d5-5

@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-emd-other-vi
+grade: VI
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- emd.z15emd-d3-2
+id: ro-emd-vi-persuasiune-001
+title: Tehnici de persuasiune în mesajele media
+misconceptions:
+- id: tema-domeniu
+  description: Elevul amestecă tehnicile de persuasiune cu alte teme ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care dintre acestea este o tehnică de persuasiune?
+  options:
+  - id: a
+    text: Amprenta digitală
+    feedback: Amprenta digitală este o temă din domeniul interacțiunii cu informația online.
+    misconception: tema-domeniu
+  - id: b
+    text: Libertatea de exprimare
+    feedback: Libertatea de exprimare este o temă din domeniul transmiterii de informații, drepturi și limite.
+  - id: c
+    text: Repetiția
+  answer:
+    correct:
+    - c
+  on_correct: Repetiția este una dintre tehnicile de persuasiune din listă.
+  serves:
+  - VI.CS.1.2
+  - VI.CS.2.3
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Tehnică de persuasiune sau obiectiv al transmiterii de informație? Așază elementele din programă.
+  items:
+  - id: i1
+    text: apelul la celebrități
+  - id: i2
+    text: oferta de nerefuzat
+  - id: i3
+    text: informarea
+  - id: i4
+    text: divertismentul
+  categories:
+  - id: c1
+    text: Tehnică de persuasiune
+  - id: c2
+    text: Obiectiv al transmiterii de informație
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Apelul la celebrități și oferta de nerefuzat sunt tehnici de persuasiune; informarea și divertismentul sunt obiective ale transmiterii de informație.
+  serves:
+  - VI.CS.1.2
+  - VI.CS.2.3
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: Printre **tehnicile de persuasiune** se numără apelul la emoții, la celebrități, la experți, repetiția sau oferta de nerefuzat. Pentru a **deconstrui un mesaj media** se analizează autorul, formatul, conținutul, publicul și scopul.
+  serves:
+  - VI.CS.1.2
+  - VI.CS.2.3
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Ce se analizează la deconstrucția unui mesaj media?
+  options:
+  - id: a
+    text: Autorul, formatul, conținutul, publicul și scopul
+  - id: b
+    text: Doar numărul de aprecieri și de distribuiri
+    feedback: Numărul de aprecieri nu arată cine a făcut mesajul, în ce scop și pentru cine.
+  - id: c
+    text: Doar culorile și sunetul din mesaj
+    feedback: 'Aspectul contează, dar nu este de ajuns: se analizează autorul, formatul, conținutul, publicul și scopul.'
+  answer:
+    correct:
+    - a
+  on_correct: Mesajul se analizează după autor, format, conținut, public și scop.
+  serves:
+  - VI.CS.1.2
+  - VI.CS.2.3
+serves:
+- VI.CS.1.2
+- VI.CS.2.3

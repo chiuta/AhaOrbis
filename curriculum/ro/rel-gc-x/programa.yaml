@@ -1,0 +1,265 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-gc-x
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul greco-catolic, clasele IX–XII, trunchi comun (TC) – clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Greco-Catolic, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 10
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 12 CS of class X were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 10); weekly hours (TC 1 h) from the presentation note. The 18 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Analizarea parabolelor lui Isus ca mijloace de transmitere a mesajului evanghelic
+- id: X.CS.1.2
+  cg: CG.1
+  text: Identificarea valorilor morale și spirituale ale învățăturii creștine și aplicarea lor în viața cotidiană
+- id: X.CS.1.3
+  cg: CG.1
+  text: Descrierea rolului și semnificației sacramentelor inițierii creștine (Botez, Mir, Euharistie)
+- id: X.CS.2.1
+  cg: CG.2
+  text: Prezentarea figurilor de martiri ai Bisericii Române Unite ca modele de credință și fidelitate
+- id: X.CS.2.2
+  cg: CG.2
+  text: Argumentarea importanței mărturisirii credinței ca formă de libertate interioară și demnitate personală
+- id: X.CS.2.3
+  cg: CG.2
+  text: Cultivarea respectului și recunoștinței față de cei care au apărat credința și identitatea religioasă a comunității
+- id: X.CS.3.1
+  cg: CG.3
+  text: Identificarea diferitelor forme de rugăciune (personală, comunitară, liturgică)
+- id: X.CS.3.2
+  cg: CG.3
+  text: Explicarea sensului liturgic al anului bisericesc și al participării la viața sacramentală
+- id: X.CS.3.3
+  cg: CG.3
+  text: Analizarea valorilor morale și spirituale care susțin familia creștină
+- id: X.CS.4.1
+  cg: CG.4
+  text: Explicarea rolului sacramentelor slujirii (Preoția și Căsătoria)
+- id: X.CS.4.2
+  cg: CG.4
+  text: Descrierea importanței pelerinajelor ca experiențe de credință și comuniune
+- id: X.CS.4.3
+  cg: CG.4
+  text: Promovarea dialogului și colaborării între credincioși și oameni de știință pentru binele comun
+domenii:
+- id: D1
+  area: Religie
+  title: 1. Credință și Scriptură
+  items:
+  - Isus Cristos – împlinirea Scripturilor Legătura dintre profețiile Vechiului Testament și Evanghelii.
+  - Parabola ca metodă de învățătură a lui Isus Exemple de parabole și mesajele lor pentru viața de azi.
+  - Fericirile – programul de viață al creștinului Actualitatea mesajului din Predica de pe Munte.
+  - Sacramentele inițierii creștine (Botez, Mir, Euharistie)
+- id: D2
+  area: Religie
+  title: 2. Istorie, identitate și tradiție (cultul greco-catolic)
+  items:
+  - 'Figuri de lumină ale Bisericii Române Unite Episcopii martiri: Iuliu Hossu, Alexandru Rusu, Vasile Aftenie, Ioan Bălan, Tit Liviu Chinezu, Ioan Suciu, Valeriu Traian Frențiu.'
+  - 'Mărturisirea credinței în perioada comunistă Biserica în clandestinitate (1948–1989): curaj, credință și fidelitate.'
+- id: D3
+  area: Religie
+  title: 3. Morală și spiritualitate
+  items:
+  - Rugăciunea ca formă de viață spirituală Rugăciunea personală și comunitară, meditația, contemplația.
+  - Liturgia și anul bisericesc
+  - Familia și valorile morale Rolul educației creștine în formarea caracterului și a relațiilor sănătoase.
+  - Iubirea aproapelui – responsabilitate morală și socială Solidaritatea și implicarea în fapte bune.
+- id: D4
+  area: Religie
+  title: 4. Religie și cultură
+  items:
+  - 'Isus Cristos în artă: de la icoană la reprezentarea modernă De ce imaginea lui Cristos rămâne centrală în cultura europeană.'
+  - Muzica sacră și experiența spirituală De la psaltic și gregorian la gospel – cum exprimă muzica credința.
+  - Sărbătorile creștine și tradițiile populare Cum se împletesc credința și cultura în obiceiurile locale.
+  - Pelerinaje mari din România (Șumuleu Ciuc, Blaj, Nicula)
+- id: D5
+  area: Religie
+  title: 5. Biserica și societatea
+  items:
+  - Sacramentele slujirii (Preoția și Căsătoria)
+  - Familia creștină – „Biserica de acasă” și rolul ei în societate Importanța familiei pentru educația morală și spirituală.
+  - Demnitatea persoanei umane în viziunea creștină Valoarea vieții, drepturile fundamentale și respectul pentru celălalt.
+  - Dialogul dintre credință și știință în societatea contemporană Compatibilitatea dintre rațiune și credință; contribuția savanților creștini.
+concepte:
+- id: rel.x-d1-1
+  domain: D1
+  title: Isus Cristos – împlinirea Scripturilor Legătura dintre profețiile Vechiului Testament și Evanghelii.
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: rel.x-d1-2
+  domain: D1
+  title: Parabola ca metodă de învățătură a lui Isus Exemple de parabole și mesajele lor pentru viața de azi.
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.x-d1-1
+- id: rel.x-d1-3
+  domain: D1
+  title: Fericirile – programul de viață al creștinului Actualitatea mesajului din Predica de pe Munte.
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.x-d1-2
+- id: rel.x-d1-4
+  domain: D1
+  title: Sacramentele inițierii creștine (Botez, Mir, Euharistie)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.x-d1-3
+- id: rel.x-d2-1
+  domain: D2
+  title: 'Figuri de lumină ale Bisericii Române Unite Episcopii martiri: Iuliu Hossu, Alexandru Rusu, Vasile Aftenie, Ioan Bălan, Tit Liviu Chinezu, Ioan Suciu, Valeriu Traian Frențiu.'
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.1
+- id: rel.x-d2-2
+  domain: D2
+  title: 'Mărturisirea credinței în perioada comunistă Biserica în clandestinitate (1948–1989): curaj, credință și fidelitate.'
+  serves:
+  - X.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.x-d2-1
+- id: rel.x-d3-1
+  domain: D3
+  title: Rugăciunea ca formă de viață spirituală Rugăciunea personală și comunitară, meditația, contemplația.
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: rel.x-d3-2
+  domain: D3
+  title: Liturgia și anul bisericesc
+  serves:
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.x-d3-1
+- id: rel.x-d3-3
+  domain: D3
+  title: Familia și valorile morale Rolul educației creștine în formarea caracterului și a relațiilor sănătoase.
+  serves:
+  - X.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.x-d3-2
+- id: rel.x-d3-4
+  domain: D3
+  title: Iubirea aproapelui – responsabilitate morală și socială Solidaritatea și implicarea în fapte bune.
+  serves:
+  - X.CS.4.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.x-d3-3
+- id: rel.x-d4-1
+  domain: D4
+  title: 'Isus Cristos în artă: de la icoană la reprezentarea modernă De ce imaginea lui Cristos rămâne centrală în cultura europeană.'
+  serves:
+  - X.CS.4.2
+  covers:
+  - D4.1
+- id: rel.x-d4-2
+  domain: D4
+  title: Muzica sacră și experiența spirituală De la psaltic și gregorian la gospel – cum exprimă muzica credința.
+  serves:
+  - X.CS.4.3
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.x-d4-1
+- id: rel.x-d4-3
+  domain: D4
+  title: Sărbătorile creștine și tradițiile populare Cum se împletesc credința și cultura în obiceiurile locale.
+  serves:
+  - X.CS.1.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.x-d4-2
+- id: rel.x-d4-4
+  domain: D4
+  title: Pelerinaje mari din România (Șumuleu Ciuc, Blaj, Nicula)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.x-d4-3
+- id: rel.x-d5-1
+  domain: D5
+  title: Sacramentele slujirii (Preoția și Căsătoria)
+  serves:
+  - X.CS.1.3
+  covers:
+  - D5.1
+- id: rel.x-d5-2
+  domain: D5
+  title: Familia creștină – „Biserica de acasă” și rolul ei în societate Importanța familiei pentru educația morală și spirituală.
+  serves:
+  - X.CS.2.1
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.x-d5-1
+- id: rel.x-d5-3
+  domain: D5
+  title: Demnitatea persoanei umane în viziunea creștină Valoarea vieții, drepturile fundamentale și respectul pentru celălalt.
+  serves:
+  - X.CS.2.2
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.x-d5-2
+- id: rel.x-d5-4
+  domain: D5
+  title: Dialogul dintre credință și știință în societatea contemporană Compatibilitatea dintre rațiune și credință; contribuția savanților creștini.
+  serves:
+  - X.CS.2.3
+  covers:
+  - D5.4
+  prerequisites:
+  - rel.x-d5-3

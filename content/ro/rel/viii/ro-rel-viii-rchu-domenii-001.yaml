@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-viii-rchu-domenii-001
+title: 'Domeniile programei de Religie (romano-catolic de limba maghiară), clasa a VIII-a: unde se așază temele'
+lang: ro
+programme: ro-rel-rc-hu-gimnaziu-viii
+grade: VIII
+concepts:
+- rel.viii-d2-1
+- rel.viii-d2-2
+- rel.viii-d4-1
+- rel.viii-d1-1
+serves:
+- VIII.CS.1.1
+- VIII.CS.1.2
+- VIII.CS.3.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.2
+  difficulty: 1
+  prompt: 'Cultul romano-catolic de limba maghiară, clasa a VIII-a: în ce domeniu de conținut al programei se studiază tema „Cele opt fericiri”?'
+  options:
+  - id: a
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  - id: b
+    text: Dumnezeu revelat omului ca iubire milostivă
+    feedback: Domeniul „Dumnezeu revelat omului ca iubire milostivă” (primul din programă) cuprinde alte teme, de exemplu „Sfântul Ioan Botezătorul – „Pregătiți calea Domnului!””.
+    misconception: amestec-domenii
+  - id: c
+    text: Viața omului în Cristos
+    feedback: Domeniul „Viața omului în Cristos” (al treilea din programă) cuprinde alte teme, de exemplu „„...a făcut bărbat și femeie” – Sacramentul Căsătoriei”.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în programă, „Cele opt fericiri” se află sub „Răspunsul omului dat iubirii lui Dumnezeu”, alături de alte 3 teme.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VIII.CS.1.2
+  difficulty: 2
+  prompt: Împarte cele patru teme între domeniile „Răspunsul omului dat iubirii lui Dumnezeu” și „Viața omului în Cristos”, după programa de Religie (cultul romano-catolic de limba maghiară, clasa a VIII-a).
+  items:
+  - id: i1
+    text: Fericiți cei milostivi, pentru că ei vor afla milostivire – faptele milosteniei trupești și sufletești
+  - id: i2
+    text: În unitate cu Dumnezeu
+  - id: i3
+    text: Isus vindecă bolnavii – Maslul
+  - id: i4
+    text: „...a făcut bărbat și femeie” – Sacramentul Căsătoriei
+  categories:
+  - id: c1
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  - id: c2
+    text: Viața omului în Cristos
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Două teme („Fericiți cei milostivi, pentru că ei vor afla milostivire – faptele milosteniei trupești și sufletești”; „În unitate cu Dumnezeu”) țin de „Răspunsul omului dat iubirii lui Dumnezeu”, iar celelalte două („„...a făcut bărbat și femeie” – Sacramentul Căsătoriei”; „Isus vindecă bolnavii – Maslul”) de „Viața omului în Cristos”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.3.1
+  prompt: 'În programa clasei (cultul romano-catolic de limba maghiară, clasa a VIII-a) conținutul este împărțit în 4 domenii, cu 23 teme în total: „Dumnezeu revelat omului ca iubire milostivă” (6 teme); „Răspunsul omului dat iubirii lui Dumnezeu” (4 teme); „Viața omului în Cristos” (6 teme); „Omul creștin în mijlocul semenilor” (7 teme). Exemplu: „Perseverență și căutarea drumului: Sfânta Monica și Sfântul Augustin” deschide domeniul „Omul creștin în mijlocul semenilor”, iar „Viața în Duhul Sfânt” îl încheie.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.1.1
+  difficulty: 2
+  prompt: Care dintre aceste teme NU face parte din domeniul „Omul creștin în mijlocul semenilor” (programa clasei, cultul romano-catolic de limba maghiară)?
+  options:
+  - id: a
+    text: Sfântul Ioan Botezătorul – „Pregătiți calea Domnului!”
+  - id: b
+    text: 'Purtarea crucii în lumina credinței, speranței și a iubirii: Márton Áron'
+    feedback: Această temă face parte din domeniul „Omul creștin în mijlocul semenilor”, iar întrebarea cere tema care nu face parte din el.
+    misconception: amestec-domenii
+  - id: c
+    text: 'Perseverență și căutarea drumului: Sfânta Monica și Sfântul Augustin'
+    feedback: Această temă face parte din domeniul „Omul creștin în mijlocul semenilor”, iar întrebarea cere tema care nu face parte din el.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: „Sfântul Ioan Botezătorul – „Pregătiți calea Domnului!”” este în domeniul „Dumnezeu revelat omului ca iubire milostivă”, nu în „Omul creștin în mijlocul semenilor”.

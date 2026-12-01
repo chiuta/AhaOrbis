@@ -1,0 +1,132 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-iii-ordinea-operatiilor-001
+title: Ordinea efectuării operațiilor
+concepts:
+- mat.iii-ordinea-operatiilor
+- mat.iii-probleme
+misconceptions:
+- id: stanga-dreapta
+  description: Elevul calculează de la stânga la dreapta, fără să respecte prioritatea înmulțirii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.2.4
+  difficulty: 1
+  prompt: Cât este 5 + 3 × 2?
+  options:
+  - id: a
+    text: '16'
+    feedback: 5 + 3 = 8 și 8 × 2 = 16 înseamnă că ai adunat primul. Înmulțirea se face înaintea adunării.
+    misconception: stanga-dreapta
+  - id: b
+    text: '11'
+  - id: c
+    text: '10'
+    feedback: 10 este 5 + 3 + 2. Aici 3 se înmulțește cu 2.
+  answer:
+    correct:
+    - b
+  on_correct: 3 × 2 = 6, apoi 5 + 6 = 11.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - III.CS.2.4
+  - III.CS.2.5
+  difficulty: 2
+  prompt: 20 − 4 × 3 = ?
+  answer:
+    value: 8
+  verify:
+    sympy: 20-4*3
+  hints:
+  - Ce operație se face prima, scăderea sau înmulțirea?
+  - Calculează întâi produsul.
+  on_correct: 4 × 3 = 12, apoi 20 − 12 = 8.
+  on_wrong:
+  - match: 48
+    feedback: 48 = (20 − 4) × 3. Fără paranteze, înmulțirea se face prima.
+    misconception: stanga-dreapta
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - III.CS.2.4
+  - III.CS.2.5
+  difficulty: 2
+  prompt: (20 − 4) × 3 = ?
+  answer:
+    value: 48
+  verify:
+    sympy: (20-4)*3
+  hints:
+  - 'Ce se calculează întâi? Ce este în paranteză.'
+  - Apoi înmulțește rezultatul cu 3.
+  on_correct: 20 − 4 = 16, apoi 16 × 3 = 48.
+  on_wrong:
+  - match: 8
+    feedback: Ai ignorat parantezele. Ce este în paranteză se calculează primul.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.2.4
+  - III.CS.2.5
+  prompt: 'Ordinea este: mai întâi parantezele, apoi înmulțirile și împărțirile (de la stânga la dreapta), la final adunările și scăderile.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.2.4
+  - III.CS.2.5
+  difficulty: 2
+  prompt: '36 : 6 + 2 × 5 = ?'
+  answer:
+    value: 16
+  verify:
+    sympy: 36/6+2*5
+  hints:
+  - Calculează întâi împărțirea și înmulțirea.
+  - Apoi adună cele două rezultate.
+  on_correct: '36 : 6 = 6 și 2 × 5 = 10, apoi 6 + 10 = 16.'
+  on_wrong:
+  - match: 40
+    feedback: Ai mers de la stânga la dreapta cu toate operațiile. Înmulțirea și împărțirea se fac înaintea adunării.
+    misconception: stanga-dreapta
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.5.3
+  - III.CS.2.5
+  difficulty: 3
+  prompt: Ana are 3 pachete cu câte 6 creioane și 2 pachete cu câte 5 creioane. Câte creioane are în total?
+  answer:
+    value: 28
+  verify:
+    sympy: 3*6+2*5
+  hints:
+  - Află câte creioane sunt în fiecare fel de pachete.
+  - Adună cele două produse.
+  on_correct: 3 × 6 = 18 și 2 × 5 = 10, deci 28.
+serves:
+- III.CS.2.4
+- III.CS.2.5
+- III.CS.5.3

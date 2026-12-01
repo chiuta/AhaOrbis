@@ -1,0 +1,357 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie reformat, OMEN 3393/2017) read through a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ref-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul reformat, clasa a VII-a
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul reformat, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/07.03.2017); copie de pe un site terț
+    url: https://www.krek.ro/documents/cikkek/1337/03_b_5_8_RO.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from a copy hosted by the Reformed Church of Romania (krek.ro), whose first line reads Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017; not compared with the Monitorul Oficial page itself. Read for this class: the three general competences, all CS (verbatim, spelling normalised to comma-below diacritics) and the content table of the Reformed cult; group headings of the table are kept as items. The methodological suggestions were not extracted. 1 hour per week (stated in the presentation note). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served. Item D3.1 restored on 2026-12-01 to the full heading line of the source (the first line of the domain \"Dumnezeu formează comunitatea\" had been reduced to its parenthesis)."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Identificarea modalităților prin care se exprimă chemarea lui Dumnezeu în viața personajelor biblice
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Analizarea modalităților de răspuns la chemarea lui Dumnezeu, în diferite contexte
+- id: VII.CS.1.3
+  cg: CG.1
+  text: Argumentarea rolului propriu în societate și în comunitatea creștină de apartenență, prin raportarea la valori moral-religioase
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Exersarea unui comportament responsabil și activ în diferite contexte sociale, în acord cu valorile moral-religioase
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Proiectarea în grup a unor activități specifice copiilor și tinerilor, în cadrul comunității creștine
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Exemplificarea modalităților de participare în slujba aproapelui
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Argumentarea importanței comunicării și colaborării cu semenii
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu ni se adresează – povestiri biblice
+  items:
+  - 'Să auzi și să acționezi conform Cuvântul lui Dumnezeu:'
+  - Chemarea profetului Isaia
+  - Chemarea profetului Ieremia
+  - Isus ne învață despre viața fericită
+  - Porunca cea mare
+  - 'Isus ne învață despre El însuși: zicerile „eu sunt”'
+  - Pilda celor zece fecioare
+  - Pilda bogatului nebun
+  - Drumurile misionare ale lui Pavel
+  - Drumul lui Pavel la Roma
+- id: D2
+  area: om-societate
+  title: Dumnezeu ne arată calea de urmat în viața de zi cu zi
+  items:
+  - 'Cuvântul lui Dumnezeu este viu:'
+  - Cum îmi vorbește astăzi Dumnezeu
+  - Poeți, scriitori atinși de cuvântul lui Dumnezeu
+  - 'Atras de Dumnezeu: întâlnirea și colaborarea organizațiilor de tineret creștin'
+- id: D3
+  area: om-societate
+  title: Dumnezeu formează comunitatea
+  items:
+  - 'Dumnezeu a deschis poarta pentru tine. E timpul să intri pe poartă (mărturisirea credinței, confirmare):'
+  - Cea care a ales poporul lui Dumnezeu (Rut)
+  - Veșnic să vă rugați! – rolul rugăciunii
+  - Să-ți mărturisești credința – strămoșii care și-au mărturisit credința
+  - Diaconie în biserică
+  - Cine sunt eu? – Ce determină faptele mele?
+- id: D4
+  area: om-societate
+  title: A fi creștin reformat
+  items:
+  - 'Cei chemați Îl slujesc pe Dumnezeu în toate situațiile și prin toate acțiunile lor:'
+  - Sclavii de galeră, strămoșii duhovnici
+  - Luptele protestanților (libertate și egalitate în religie)
+  - 'Femei protestante în slujirea Lui Dumnezeu: Lorántffy Zsuzsanna, Árva Bethlen Kata'
+- id: D5
+  area: om-societate
+  title: Să sărbătorim împreună
+  items:
+  - 'Sărbătorile Anului Bisericesc și alte sărbători:'
+  - Cântecul Mariei
+  - Ungerea lui Isus în Betania
+  - Maria la mormânt – Învierea lui Isus Hristos
+  - Petru și Corneliu
+concepte:
+- id: rel.vii-d1-1
+  domain: D1
+  title: 'Să auzi și să acționezi conform Cuvântul lui Dumnezeu:'
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.vii-d1-2
+  domain: D1
+  title: Chemarea profetului Isaia
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.vii-d1-1
+- id: rel.vii-d1-3
+  domain: D1
+  title: Chemarea profetului Ieremia
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.vii-d1-2
+- id: rel.vii-d1-4
+  domain: D1
+  title: Isus ne învață despre viața fericită
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.vii-d1-3
+- id: rel.vii-d1-5
+  domain: D1
+  title: Porunca cea mare
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.vii-d1-4
+- id: rel.vii-d1-6
+  domain: D1
+  title: 'Isus ne învață despre El însuși: zicerile „eu sunt”'
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.vii-d1-5
+- id: rel.vii-d1-7
+  domain: D1
+  title: Pilda celor zece fecioare
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.vii-d1-6
+- id: rel.vii-d1-8
+  domain: D1
+  title: Pilda bogatului nebun
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.vii-d1-7
+- id: rel.vii-d1-9
+  domain: D1
+  title: Drumurile misionare ale lui Pavel
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - rel.vii-d1-8
+- id: rel.vii-d1-10
+  domain: D1
+  title: Drumul lui Pavel la Roma
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - rel.vii-d1-9
+- id: rel.vii-d2-1
+  domain: D2
+  title: 'Cuvântul lui Dumnezeu este viu:'
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D2.1
+- id: rel.vii-d2-2
+  domain: D2
+  title: Cum îmi vorbește astăzi Dumnezeu
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.vii-d2-1
+- id: rel.vii-d2-3
+  domain: D2
+  title: Poeți, scriitori atinși de cuvântul lui Dumnezeu
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.vii-d2-2
+- id: rel.vii-d2-4
+  domain: D2
+  title: 'Atras de Dumnezeu: întâlnirea și colaborarea organizațiilor de tineret creștin'
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.vii-d2-3
+- id: rel.vii-d3-1
+  domain: D3
+  title: 'Dumnezeu a deschis poarta pentru tine. E timpul să intri pe poartă (mărturisirea credinței, confirmare):'
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D3.1
+- id: rel.vii-d3-2
+  domain: D3
+  title: Cea care a ales poporul lui Dumnezeu (Rut)
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.vii-d3-1
+- id: rel.vii-d3-3
+  domain: D3
+  title: Veșnic să vă rugați! – rolul rugăciunii
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.vii-d3-2
+- id: rel.vii-d3-4
+  domain: D3
+  title: Să-ți mărturisești credința – strămoșii care și-au mărturisit credința
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.vii-d3-3
+- id: rel.vii-d3-5
+  domain: D3
+  title: Diaconie în biserică
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.vii-d3-4
+- id: rel.vii-d3-6
+  domain: D3
+  title: Cine sunt eu? – Ce determină faptele mele?
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.vii-d3-5
+- id: rel.vii-d4-1
+  domain: D4
+  title: 'Cei chemați Îl slujesc pe Dumnezeu în toate situațiile și prin toate acțiunile lor:'
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D4.1
+- id: rel.vii-d4-2
+  domain: D4
+  title: Sclavii de galeră, strămoșii duhovnici
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.vii-d4-1
+- id: rel.vii-d4-3
+  domain: D4
+  title: Luptele protestanților (libertate și egalitate în religie)
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.vii-d4-2
+- id: rel.vii-d4-4
+  domain: D4
+  title: 'Femei protestante în slujirea Lui Dumnezeu: Lorántffy Zsuzsanna, Árva Bethlen Kata'
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.vii-d4-3
+- id: rel.vii-d5-1
+  domain: D5
+  title: 'Sărbătorile Anului Bisericesc și alte sărbători:'
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D5.1
+- id: rel.vii-d5-2
+  domain: D5
+  title: Cântecul Mariei
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.vii-d5-1
+- id: rel.vii-d5-3
+  domain: D5
+  title: Ungerea lui Isus în Betania
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.vii-d5-2
+- id: rel.vii-d5-4
+  domain: D5
+  title: Maria la mormânt – Învierea lui Isus Hristos
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D5.4
+  prerequisites:
+  - rel.vii-d5-3
+- id: rel.vii-d5-5
+  domain: D5
+  title: Petru și Corneliu
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D5.5
+  prerequisites:
+  - rel.vii-d5-4

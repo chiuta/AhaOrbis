@@ -1,0 +1,163 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-contrapunct-279-ix
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Contrapunct, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Contrapunct, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 279 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 279
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 279) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched and where the text layer garbled glyphs. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Re-verified 2026-12-01 against the layout text of the annex pages (content table: every bullet an item, domain titles as printed; page footers and column bleed removed)."
+  hours_per_week:
+    IX: 1
+competente_generale:
+- id: CG.1
+  text: Formarea gândirii polifonice identificând elementele de limbaj contrapunctic
+- id: CG.2
+  text: Utilizarea creativă a scriiturii contrapunctice
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Înțelegerea principiilor fundamentale ale polifoniei
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea particularităților contrapunctului vocal al Renașterii
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Recunoașterea modalităților de organizare a materialului sonor modal
+- id: IX.CS.1.4
+  cg: CG.1
+  text: Perceperea intervalelor melodice
+- id: IX.CS.1.5
+  cg: CG.1
+  text: Compararea saltului simplu și al celui dublu
+- id: IX.CS.1.6
+  cg: CG.1
+  text: Perceperea diferitelor forme de contrapunct renascentist
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Construirea melodiilor renascentiste
+domenii:
+- id: D1
+  area: Arte
+  title: Generalități
+  items:
+  - Renașterea ca fenomen istoric
+  - Renașterea muzicală, epoca de aur a polifoniei vocale
+  - figuri reprezentative de muzicieni ai Renașterii
+  - stilul palestrinian
+  - principalele etape de însușire a contrapunctului vocal
+- id: D2
+  area: Arte
+  title: Moduri
+  items:
+  - modurile - cadru de desfășurare a melodiei în stilul palestrinian
+  - modurile medievale
+  - modurile în muzica Renașterii
+- id: D3
+  area: Arte
+  title: Intervale melodice
+  items:
+  - rolul intervalelor în construirea liniei melodice
+  - mersul treptat și salturile
+  - melodia cu mers treptat
+  - 'arcul melodic: începutul, culminația, încheierea'
+  - asigurarea cursivității melodice prin evitarea simetriei
+  - condiții de optimă vocalitate a melodiei
+- id: D4
+  area: Arte
+  title: Saltul simplu
+  items:
+  - intervalele utilizate și cele interzise în construcția melodiei vocale
+  - salturile
+  - pregătirea și rezolvarea saltului
+  - locul plasării saltului în cursul liniei melodice
+- id: D5
+  area: Arte
+  title: Saltul dublu
+  items:
+  - pregătirea și rezolvarea
+  - rolul principal al saltului ascendent în complexul saltului dublu
+  - locul saltului dublu în desfășurarea liniei melodice
+  - saltul dublu și cel simplu, în aceeași linie melodică
+concepte:
+- id: tmz.contrapunct-279-ix-d1-1
+  domain: D1
+  title: Generalități
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  - IX.CS.1.6
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+- id: tmz.contrapunct-279-ix-d2-1
+  domain: D2
+  title: Moduri
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  prerequisites:
+  - tmz.contrapunct-279-ix-d1-1
+- id: tmz.contrapunct-279-ix-d3-1
+  domain: D3
+  title: Intervale melodice
+  serves:
+  - IX.CS.1.4
+  - IX.CS.2.1
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  - D3.5
+  - D3.6
+  prerequisites:
+  - tmz.contrapunct-279-ix-d2-1
+- id: tmz.contrapunct-279-ix-d4-1
+  domain: D4
+  title: Saltul simplu
+  serves:
+  - IX.CS.1.5
+  - IX.CS.2.1
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  prerequisites:
+  - tmz.contrapunct-279-ix-d3-1
+- id: tmz.contrapunct-279-ix-d5-1
+  domain: D5
+  title: Saltul dublu
+  serves:
+  - IX.CS.1.5
+  - IX.CS.2.1
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4
+  prerequisites:
+  - tmz.contrapunct-279-ix-d4-1

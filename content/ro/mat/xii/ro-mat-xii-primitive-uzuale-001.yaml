@@ -1,0 +1,123 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xii-primitive-uzuale-001
+title: 'Primitive: tabelul primitivelor uzuale'
+concepts:
+- mat.xii-d3-2
+misconceptions:
+- id: derivare-in-loc-de-primitiva
+  description: Elevul derivează funcția în loc să caute o primitivă.
+- id: constanta-uitata
+  description: Elevul uită constanta de integrare când folosește o condiție F(x₀) = y₀.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.3.3
+  difficulty: 1
+  prompt: Care este o primitivă a funcției $f(x) = 2x$?
+  options:
+  - id: a
+    text: '2'
+    feedback: 2 este derivata lui 2x. O primitivă F satisface F′ = f.
+    misconception: derivare-in-loc-de-primitiva
+  - id: b
+    text: $x^2$
+  - id: c
+    text: $2x^2$
+    feedback: Derivata lui $2x^2$ este 4x, nu 2x.
+  answer:
+    correct:
+    - b
+  on_correct: $(x^2)′ = 2x$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.3.3
+  difficulty: 2
+  prompt: F este primitiva lui $f(x) = 3x^2 + 2$ cu F(0) = 1. Cât este F(2)?
+  answer:
+    value: 13
+  verify:
+    sympy: 2**3+2*2+1
+  hints:
+  - Primitivele sunt $x^3 + 2x + C$.
+  - Din F(0) = 1 află C.
+  on_correct: $F(x) = x^3 + 2x + 1$, deci F(2) = 8 + 4 + 1 = 13.
+  on_wrong:
+  - match: 12
+    feedback: 12 = F(2) fără constanta C = 1.
+    misconception: constanta-uitata
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.3.3
+  difficulty: 2
+  prompt: $F(x) = \sin x + C$ și F($\frac{\pi}{2}$) = 3. Cât este C?
+  answer:
+    value: 2
+  verify:
+    sympy: 3-sin(pi/2)
+  hints:
+  - Calculează $\sin \frac{\pi}{2}$.
+  - Rezolvă $1 + C = 3$.
+  on_correct: C = 2.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.3
+  prompt: 'O primitivă a lui f este F cu F′ = f. Mulțimea primitivelor este F + C. Tabel: $\int x^n = \frac{x^{n+1}}{n+1} + C$, $\int \frac{1}{x} = \ln|x| + C$, $\int e^x = e^x + C$, $\int \cos x = \sin x + C$.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.3.3
+  difficulty: 2
+  prompt: F este primitiva lui $f(x) = \frac{1}{x}$ pe $(0, ∞)$ cu F(1) = 2. Cât este F(e)?
+  answer:
+    value: 3
+  verify:
+    sympy: log(E)+2
+  hints:
+  - $F(x) = \ln x + C$.
+  - F(1) = 2 dă C.
+  on_correct: F(e) = 1 + 2 = 3.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.3.3
+  difficulty: 3
+  prompt: F este primitiva lui $f(x) = e^x + 2x$ cu F(0) = 5. Cât este F(1) − e?
+  answer:
+    value: 5
+  verify:
+    sympy: 1**2+(5-exp(0))
+  hints:
+  - $F(x) = e^x + x^2 + C$.
+  - Din valoarea dată în 0 află constanta C.
+  on_correct: C = 4, deci F(1) − e = 1 + 4 = 5.
+  on_wrong:
+  - match: 4
+    feedback: 4 este doar C. Mai adaugă $1^2$.
+    misconception: constanta-uitata
+serves:
+- XII.CS.3.3

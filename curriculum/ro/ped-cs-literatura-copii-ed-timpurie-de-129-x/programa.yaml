@@ -1,0 +1,369 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted; a teacher of this programme / a native speaker must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-literatura-copii-ed-timpurie-de-129-x
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Literatura pentru copii (germană maternă), educație timpurie, clasa a X-a (CS)
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 129: Programa școlară pentru disciplina Literatura pentru copii (germană maternă), clasa a X-a, curriculum de specialitate (CS), profil pedagogic, educație timpurie (versiunea în limba română) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_129A_Literatura%20pentru%20copii_Educa%C8%9Bie%20timpurie_german%C4%83%20matern%C4%83_CS_X_LRO.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as plain text (pdftotext -layout) from the copy of the project published on rocnee.eu on 21 May 2026 (Anexa nr. 129A, the Romanian version; B = German original). It is a consultation draft with no order number, so the status stays draft-consultation and it was not compared with any approved text. Taken over: 5 general competences and all 15 specific competences (wording verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired), and the content table as 5 domains of items (the project's condensation; restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). Not extracted: the examples of learning activities, the methodological suggestions, the bibliography. Hours per week: 1 (stated in the presentation note). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this specialisation. On 2026-12-01 the concept-to-CS links that shared no vocabulary with the competence they pointed to (while another CS of the programme did) were re-pointed to the CS with the highest shared vocabulary; links without lexical evidence were left as they were."
+competente_generale:
+- id: CG.1
+  text: Analiza textelor literare pentru copii din perspectiva caracteristicilor lingvistice, structurale și legate de vârstă
+- id: CG.2
+  text: Selecționarea și justificarea textelor literare pentru copii de 3-6 ani pe criterii profesionale (inclusiv grup țintă, temă, limbaj-imagine, diversitate, potențial de continuare pedagogică)
+- id: CG.3
+  text: Planificarea și proiectarea activităților educaționale bazate pe literatură în domeniul educației timpurii
+- id: CG.4
+  text: Utilizarea textelor literare în grădiniță pentru promovarea competențelor lingvistice, emoționale și sociale, precum și pentru experiența literară
+- id: CG.5
+  text: Observarea, documentarea și reflectarea activităților literare în grădiniță
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Recunoașterea și descrierea caracteristicilor structurale ale textelor literare pentru copii
+- id: X.CS.1.2
+  cg: CG.1
+  text: Analiza particularităților lingvistice ale textelor literare pentru copii
+- id: X.CS.1.3
+  cg: CG.1
+  text: Evaluarea profesională a cerințelor legate de vârstă ale unui text
+- id: X.CS.2.1
+  cg: CG.2
+  text: Aplicarea criteriilor de selecție adecvate vârstei și dezvoltării
+- id: X.CS.2.2
+  cg: CG.2
+  text: Luarea în considerare a aspectelor pedagogice (stimularea limbajului, gestionarea emoțiilor, soluționarea conflictelor, formare de valori, cultură de grup) la selecția textelor
+- id: X.CS.2.3
+  cg: CG.2
+  text: Justificarea profesională a deciziilor de selecție
+- id: X.CS.3.1
+  cg: CG.3
+  text: Planificarea și structurarea țintită a situațiilor de lectură și povestire
+- id: X.CS.3.2
+  cg: CG.3
+  text: Proiectarea metodologică a lucrului cu cărți ilustrate
+- id: X.CS.3.3
+  cg: CG.3
+  text: Dezvoltarea și coordonarea activităților creative ulterioare
+- id: X.CS.4.1
+  cg: CG.4
+  text: Recunoașterea și utilizarea potențialului de stimulare lingvistică al unui text
+- id: X.CS.4.2
+  cg: CG.4
+  text: Stimularea proceselor emoționale de învățare prin literatură
+- id: X.CS.4.3
+  cg: CG.4
+  text: Susținerea proceselor sociale de învățare prin literatură
+- id: X.CS.5.1
+  cg: CG.5
+  text: Observarea sistematică a reacțiilor copiilor în activitățile literare
+- id: X.CS.5.2
+  cg: CG.5
+  text: Evaluarea observațiilor și derivarea consecințelor pedagogice
+- id: X.CS.5.3
+  cg: CG.5
+  text: Reflectarea și dezvoltarea propriilor oferte literare
+domenii:
+- id: D1
+  area: om-societate
+  title: Faze de dezvoltare literară (3–6 ani)
+  items:
+  - 'Fază timpurie (3-5 ani): literatura ca joc, acces multisenzorial'
+  - 'Fază fantastică/basm (5-6 ani): fantezie narativă, figuri de eroi, receptare basme'
+  - Tipuri de texte și elemente de design adecvate fiecărei etape de dezvoltare.
+- id: D2
+  area: om-societate
+  title: Fundamente și analiză a textelor literare pentru copii
+  items:
+  - Genuri literare pentru copii (basm, carte ilustrată, poezie pentru copii)
+  - Structuri narative de bază (început-mijloc-sfârșit)
+  - Caracteristici lingvistice (repetiții, rime, structuri simple de propoziții)
+  - Acțiune, teme, probleme
+  - Relații text-imagine, configurația imaginii (carte cu imagini bogate în detalii etc.)
+  - Funcții ale literaturii pentru copii în grădiniță.
+- id: D3
+  area: om-societate
+  title: Selecția textelor literare pentru copii educației timpurii
+  items:
+  - Criterii de selecție în funcție de vârstă și nivelul de dezvoltare
+  - Cerințe lingvistice și emoționale
+  - Diversitate, roluri, transmiterea valorilor
+  - Justificare pedagogică a selecției textelor.
+- id: D4
+  area: om-societate
+  title: Implementarea didactico-metodică a ofertelor literare
+  items:
+  - Lecturarea cu voce tare și povestirea
+  - Examinarea dialogică a cărții ilustrate
+  - Metode de storytelling
+  - Formate narative și suporturi media (Kamishibai, carte cu imagini, text audio)
+  - Dezvoltarea întrebărilor-impuls
+  - Realizarea unor mini-planuri de desfășurare a activității literare
+  - Activități creative ulterioare
+  - Condiții practice (mărime grup, durată, decor).
+- id: D5
+  area: om-societate
+  title: Promovare, observație și reflecție
+  items:
+  - Stimularea limbajului (vocabular, modelare, rime)
+  - Dezvoltare emoțională și socială prin literatură
+  - Experiență literară și conversații literare (minunare, umor, suspans, fantezie)
+  - Criterii de observație ale activităților literare
+  - Forme de documentare
+  - Reflecție și dezvoltare ulterioară a propriilor oferte
+concepte:
+- id: ped.a129-d1-1
+  domain: D1
+  title: 'Fază timpurie (3-5 ani): literatura ca joc, acces multisenzorial'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: ped.a129-d1-2
+  domain: D1
+  title: 'Fază fantastică/basm (5-6 ani): fantezie narativă, figuri de eroi, receptare basme'
+  serves:
+  - X.CS.5.3
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.a129-d1-1
+- id: ped.a129-d1-3
+  domain: D1
+  title: Tipuri de texte și elemente de design adecvate fiecărei etape de dezvoltare.
+  serves:
+  - X.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.a129-d1-2
+- id: ped.a129-d2-1
+  domain: D2
+  title: Genuri literare pentru copii (basm, carte ilustrată, poezie pentru copii)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: ped.a129-d2-2
+  domain: D2
+  title: Structuri narative de bază (început-mijloc-sfârșit)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.a129-d2-1
+- id: ped.a129-d2-3
+  domain: D2
+  title: Caracteristici lingvistice (repetiții, rime, structuri simple de propoziții)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.a129-d2-2
+- id: ped.a129-d2-4
+  domain: D2
+  title: Acțiune, teme, probleme
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.a129-d2-3
+- id: ped.a129-d2-5
+  domain: D2
+  title: Relații text-imagine, configurația imaginii (carte cu imagini bogate în detalii etc.)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.5
+  prerequisites:
+  - ped.a129-d2-4
+- id: ped.a129-d2-6
+  domain: D2
+  title: Funcții ale literaturii pentru copii în grădiniță.
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.6
+  prerequisites:
+  - ped.a129-d2-5
+- id: ped.a129-d3-1
+  domain: D3
+  title: Criterii de selecție în funcție de vârstă și nivelul de dezvoltare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.1
+- id: ped.a129-d3-2
+  domain: D3
+  title: Cerințe lingvistice și emoționale
+  serves:
+  - X.CS.1.2
+  - X.CS.1.3
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.a129-d3-1
+- id: ped.a129-d3-3
+  domain: D3
+  title: Diversitate, roluri, transmiterea valorilor
+  serves:
+  - X.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.a129-d3-2
+- id: ped.a129-d3-4
+  domain: D3
+  title: Justificare pedagogică a selecției textelor.
+  serves:
+  - X.CS.2.2
+  - X.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.a129-d3-3
+- id: ped.a129-d4-1
+  domain: D4
+  title: Lecturarea cu voce tare și povestirea
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.1
+- id: ped.a129-d4-2
+  domain: D4
+  title: Examinarea dialogică a cărții ilustrate
+  serves:
+  - X.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.a129-d4-1
+- id: ped.a129-d4-3
+  domain: D4
+  title: Metode de storytelling
+  serves:
+  - X.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.a129-d4-2
+- id: ped.a129-d4-4
+  domain: D4
+  title: Formate narative și suporturi media (Kamishibai, carte cu imagini, text audio)
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.a129-d4-3
+- id: ped.a129-d4-5
+  domain: D4
+  title: Dezvoltarea întrebărilor-impuls
+  serves:
+  - X.CS.5.3
+  covers:
+  - D4.5
+  prerequisites:
+  - ped.a129-d4-4
+- id: ped.a129-d4-6
+  domain: D4
+  title: Realizarea unor mini-planuri de desfășurare a activității literare
+  serves:
+  - X.CS.5.1
+  covers:
+  - D4.6
+  prerequisites:
+  - ped.a129-d4-5
+- id: ped.a129-d4-7
+  domain: D4
+  title: Activități creative ulterioare
+  serves:
+  - X.CS.3.3
+  covers:
+  - D4.7
+  prerequisites:
+  - ped.a129-d4-6
+- id: ped.a129-d4-8
+  domain: D4
+  title: Condiții practice (mărime grup, durată, decor).
+  serves:
+  - X.CS.2.2
+  covers:
+  - D4.8
+  prerequisites:
+  - ped.a129-d4-7
+- id: ped.a129-d5-1
+  domain: D5
+  title: Stimularea limbajului (vocabular, modelare, rime)
+  serves:
+  - X.CS.2.2
+  covers:
+  - D5.1
+- id: ped.a129-d5-2
+  domain: D5
+  title: Dezvoltare emoțională și socială prin literatură
+  serves:
+  - X.CS.4.2
+  - X.CS.4.3
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.a129-d5-1
+- id: ped.a129-d5-3
+  domain: D5
+  title: Experiență literară și conversații literare (minunare, umor, suspans, fantezie)
+  serves:
+  - X.CS.5.3
+  covers:
+  - D5.3
+  prerequisites:
+  - ped.a129-d5-2
+- id: ped.a129-d5-4
+  domain: D5
+  title: Criterii de observație ale activităților literare
+  serves:
+  - X.CS.5.1
+  covers:
+  - D5.4
+  prerequisites:
+  - ped.a129-d5-3
+- id: ped.a129-d5-5
+  domain: D5
+  title: Forme de documentare
+  serves:
+  - X.CS.5.2
+  covers:
+  - D5.5
+  prerequisites:
+  - ped.a129-d5-4
+- id: ped.a129-d5-6
+  domain: D5
+  title: Reflecție și dezvoltare ulterioară a propriilor oferte
+  serves:
+  - X.CS.5.3
+  covers:
+  - D5.6
+  prerequisites:
+  - ped.a129-d5-5

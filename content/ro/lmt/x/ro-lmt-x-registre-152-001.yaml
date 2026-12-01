@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-rromani-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registre-152-001
+title: Conținutul discursului într-o discuție pe un text actual (rromani)
+concepts:
+- lmt.rromx-d1-5
+misconceptions:
+- id: iesire-din-tema
+  description: Elevul crede că orice intervenție este bună, chiar dacă nu are legătură cu tema discuției.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.5
+  difficulty: 1
+  prompt: 'După lectura unui text despre folosirea telefonului la școală, un elev spune: „Ieri am văzut un film foarte bun.” Ce criteriu al conținutului discursului nu este respectat?'
+  options:
+  - id: a
+    text: adecvarea la tema discuției
+  - id: b
+    text: rostirea corectă a cuvintelor
+    feedback: Nu pronunția este problema, ci faptul că intervenția nu vorbește despre temă.
+    misconception: iesire-din-tema
+  - id: c
+    text: lungimea intervenției
+    feedback: Nu lungimea contează, ci legătura cu tema.
+    misconception: iesire-din-tema
+  answer:
+    correct:
+    - a
+  on_correct: Intervenția nu se leagă de tema textului citit.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.5
+  difficulty: 2
+  prompt: Sortează intervențiile dintr-o discuție despre un text pe tema folosirii telefonului la școală.
+  items:
+  - id: i1
+    text: Telefonul poate ajuta la căutarea rapidă a informațiilor, dar distrage atenția la ore.
+  - id: i2
+    text: Mie îmi place mult fotbalul.
+  - id: i3
+    text: Regula ar trebui aplicată, pentru că sunt elevi care au abuzat de telefon.
+  - id: i4
+    text: Ce ai mâncat la prânz?
+  categories:
+  - id: c1
+    text: pertinentă
+  - id: c2
+    text: în afara temei
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Intervențiile pertinente se leagă de tema textului și aduc argumente; celelalte ies din temă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.5
+  prompt: 'Conținutul unui discurs, în rromani ca în orice limbă, se evaluează după: **adecvarea la temă**, **pertinența intervențiilor**, **claritatea ideilor** și **înlănțuirea logică** a acestora. După citirea unui text pe o temă actuală, o intervenție bună reia ideea textului, o susține cu un argument și o leagă de ce a spus colegul anterior.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.5
+  difficulty: 2
+  prompt: Ce conector leagă logic o intervenție de ideea anterioară, într-o discuție despre text?
+  options:
+  - id: a
+    text: Pe de altă parte, textul arată și un avantaj...
+  - id: b
+    text: Apropo, ieri a plouat mult în orașul nostru...
+    feedback: Schimbă subiectul și rupe înlănțuirea logică.
+    misconception: iesire-din-tema
+  - id: c
+    text: Oricum, nu contează ce spune acest text...
+    feedback: Nu aduce niciun argument și nu continuă ideea.
+    misconception: iesire-din-tema
+  answer:
+    correct:
+    - a
+  on_correct: Un conector care continuă sau nuanțează ideea precedentă asigură înlănțuirea logică.
+  review_card: true
+serves:
+- X.CS.1.5

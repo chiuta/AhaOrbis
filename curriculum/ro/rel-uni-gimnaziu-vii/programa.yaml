@@ -1,0 +1,295 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie unitarian, clasa a VII-a, OMEN 3393/2017). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-uni-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul unitarian, clasa a VII-a
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul unitarian, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/2017; copie publicată pe rocnee.eu, fișierul 3393_RELIGII MINORITĂȚI.pdf)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/gimnazial/21102024/3393_RELIGII%20MINORIT%C4%82%C8%9AI.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017, anexa nr. 2
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the ministry-published PDF compilation of the Religie programmes for the minority cults (3393_RELIGII MINORITĂȚI.pdf, hosted on rocnee.eu, the site of the național curriculum and assessment centre). The cult's section opens with 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a VII-a: the three general competences, all specific competences of this class (verbatim, spelling normalised to comma-below diacritics) and the topic titles of the content table in its four domains (the bullet lines; the bracketed sub-points and the confessional details were not transcribed, the titles were restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities and the methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor în viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Prezentarea unor fapte și evenimente din istoria bisericii
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Utilizarea termenilor specifici istoriei bisericii în diferite situații de comunicare orală și scrisă
+- id: VII.CS.1.3
+  cg: CG.1
+  text: Analizarea diacronică și comparativă a principiilor religioase protestante
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Descrierea unor obiceiuri și reguli moral-religioase caracteristice unor comunități și popoare din diferite epoci
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Evaluarea consecințelor abaterii de la normele moral-religioase, în plan personal și social
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Susținerea necesității și importanței ceremoniilor în viața personală și a comunității
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Argumentarea nevoii de rezolvare pașnică a situațiilor conflictuale în viața adolescenților și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Modalitățile de cunoaștere a lui Dumnezeu
+  items:
+  - Învățătura ierarhilor unitarieni despre Dumnezeu
+  - Dávid Ferenc
+  - Heltai Gáspár
+  - Enyedi György
+  - Szentábrahámi Lombárd Mihály
+  - Lázár István
+  - Kriza János
+  - Ferencz József
+  - Brassai Sámuel
+  - Berde Mózes
+  - Orbán Balázs
+  - Balázs Ferenc
+- id: D2
+  area: om-societate
+  title: Importanța Bibliei în cunoașterea lui Dumnezeu
+  items:
+  - Poruncile biblice privind comportamentul față de Dumnezeu și față de semeni
+  - Obiceiuri și reguli moral-religioase în diferite epoci
+  - Formele abaterilor de la norme
+- id: D3
+  area: om-societate
+  title: Atitudinea omului creat față de Dumnezeu și față de semeni
+  items:
+  - Interesele adolescenților și demnitatea umană
+  - Situațiile conflictuale din familie
+  - Situațiile conflictuale din școală
+  - Situațiile conflictuale din comunitate
+  - Rezolvarea pașnică a conflictelor
+- id: D4
+  area: om-societate
+  title: Viața comunității unitariene
+  items:
+  - Ceremoniile de inițiere
+  - Botezul
+  - Confirmarea
+concepte:
+- id: rel.vii-d1-1
+  domain: D1
+  title: Învățătura ierarhilor unitarieni despre Dumnezeu
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.vii-d1-2
+  domain: D1
+  title: Dávid Ferenc
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.vii-d1-1
+- id: rel.vii-d1-3
+  domain: D1
+  title: Heltai Gáspár
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.vii-d1-2
+- id: rel.vii-d1-4
+  domain: D1
+  title: Enyedi György
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.vii-d1-3
+- id: rel.vii-d1-5
+  domain: D1
+  title: Szentábrahámi Lombárd Mihály
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.vii-d1-4
+- id: rel.vii-d1-6
+  domain: D1
+  title: Lázár István
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.vii-d1-5
+- id: rel.vii-d1-7
+  domain: D1
+  title: Kriza János
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.vii-d1-6
+- id: rel.vii-d1-8
+  domain: D1
+  title: Ferencz József
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.vii-d1-7
+- id: rel.vii-d1-9
+  domain: D1
+  title: Brassai Sámuel
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D1.9
+  prerequisites:
+  - rel.vii-d1-8
+- id: rel.vii-d1-10
+  domain: D1
+  title: Berde Mózes
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D1.10
+  prerequisites:
+  - rel.vii-d1-9
+- id: rel.vii-d1-11
+  domain: D1
+  title: Orbán Balázs
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D1.11
+  prerequisites:
+  - rel.vii-d1-10
+- id: rel.vii-d1-12
+  domain: D1
+  title: Balázs Ferenc
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D1.12
+  prerequisites:
+  - rel.vii-d1-11
+- id: rel.vii-d2-1
+  domain: D2
+  title: Poruncile biblice privind comportamentul față de Dumnezeu și față de semeni
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.1
+- id: rel.vii-d2-2
+  domain: D2
+  title: Obiceiuri și reguli moral-religioase în diferite epoci
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.vii-d2-1
+- id: rel.vii-d2-3
+  domain: D2
+  title: Formele abaterilor de la norme
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.vii-d2-2
+- id: rel.vii-d3-1
+  domain: D3
+  title: Interesele adolescenților și demnitatea umană
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D3.1
+- id: rel.vii-d3-2
+  domain: D3
+  title: Situațiile conflictuale din familie
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.vii-d3-1
+- id: rel.vii-d3-3
+  domain: D3
+  title: Situațiile conflictuale din școală
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.vii-d3-2
+- id: rel.vii-d3-4
+  domain: D3
+  title: Situațiile conflictuale din comunitate
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.vii-d3-3
+- id: rel.vii-d3-5
+  domain: D3
+  title: Rezolvarea pașnică a conflictelor
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.vii-d3-4
+- id: rel.vii-d4-1
+  domain: D4
+  title: Ceremoniile de inițiere
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.1
+- id: rel.vii-d4-2
+  domain: D4
+  title: Botezul
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.vii-d4-1
+- id: rel.vii-d4-3
+  domain: D4
+  title: Confirmarea
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.vii-d4-2

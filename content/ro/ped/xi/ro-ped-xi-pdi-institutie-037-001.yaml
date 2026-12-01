@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-pedagogie-generala-037-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-pdi-institutie-037-001
+title: Planul de dezvoltare instituțională
+concepts:
+- ped.v2a037xi-d1-1
+misconceptions:
+- id: pdi
+  description: Elevul crede că PDI este documentul zilnic al unui cadru didactic.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce este planul de dezvoltare instituțională (PDI) al unei școli?
+  options:
+  - id: a
+    text: Orarul zilnic al unei clase de elevi
+    feedback: Orarul este un document operațional, nu strategic.
+    misconception: pdi
+  - id: b
+    text: Planul unei singure lecții din orar
+    feedback: Planul lecției este un document al cadrului didactic.
+    misconception: pdi
+  - id: c
+    text: Un document strategic al unității, pe mai mulți ani
+  answer:
+    correct:
+    - c
+  on_correct: PDI stabilește direcții și obiective ale unității pe termen mediu.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Potrivește documentul cu rolul lui.
+  left:
+  - id: l1
+    text: Plan de dezvoltare instituțională
+  - id: l2
+    text: Orarul școlii
+  - id: l3
+    text: Proiectul unei lecții
+  right:
+  - id: r1
+    text: direcții și obiective ale școlii pe mai mulți ani
+  - id: r2
+    text: programarea zilnică a orelor
+  - id: r3
+    text: organizarea unei singure activități de predare
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Documentele diferă prin nivel și orizont de timp.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: '**PDI** este un document de planificare strategică a unității de învățământ, pe mai mulți ani. El se deosebește de documentele operaționale, precum **orarul** sau **proiectul lecției**, care vizează perioade și activități mai scurte.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Practicantul analizează cum se leagă obiectivele PDI de activitățile școlii. Ce învață prin aceasta?
+  options:
+  - id: a
+    text: Cum se notează elevii la fiecare disciplină
+    feedback: PDI nu stabilește notarea elevilor.
+    misconception: pdi
+  - id: b
+    text: Cum se leagă strategia unității de activitățile concrete
+  - id: c
+    text: Cum se întocmește orarul zilnic al claselor
+    feedback: Orarul este un document operațional separat.
+    misconception: pdi
+  answer:
+    correct:
+    - b
+  on_correct: Analiza relaționează obiectivele strategice cu activitățile curente.
+  review_card: true
+serves:
+- XI.CS.1.1

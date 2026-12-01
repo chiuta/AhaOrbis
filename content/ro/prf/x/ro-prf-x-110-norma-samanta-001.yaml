@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-agricultura-110-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-110-norma-samanta-001
+title: Norma de sămânță și suprafața semănată
+concepts:
+- prf.110x-d1-4
+- prf.110x-d1-2
+misconceptions:
+- id: hectar-unitate
+  description: Elevul confundă unitățile mărimilor (suprafață, volum, masă) și nu asociază suprafața agricolă cu hectarul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: În ce unitate se exprimă, de regulă, suprafețele agricole?
+  options:
+  - id: a
+    text: Litru (l)
+    feedback: Litrul este o unitate de volum.
+    misconception: hectar-unitate
+  - id: b
+    text: Kilogram (kg)
+    feedback: Kilogramul este unitate de masă.
+  - id: c
+    text: Hectar (ha)
+  answer:
+    correct:
+    - c
+  on_correct: Suprafețele agricole se măsoară în hectare.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Norma de sămânță este **200 kg/ha**. Câți **kg** de sămânță sunt necesari pentru **3 ha**?
+  answer:
+    value: 600
+  verify:
+    sympy: 200*3
+  hints:
+  - Înmulțește norma cu suprafața.
+  on_correct: $200\cdot 3 = 600$ kg.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Cantitatea de sămânță = norma de sămânță × suprafața**. Rotația culturilor ajută la menținerea fertilității solului și la limitarea bolilor și dăunătorilor. Utilajele agricole se folosesc numai sub supraveghere.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: De ce se practică rotația culturilor?
+  options:
+  - id: a
+    text: Pentru a folosi mai mult îngrășământ chimic pe parcelă
+    feedback: Rotația urmărește tocmai o folosire mai echilibrată a resurselor solului.
+  - id: b
+    text: Pentru a semăna aceeași plantă în fiecare an
+    feedback: Aceasta este monocultura, opusul rotației.
+  - id: c
+    text: Pentru a păstra fertilitatea solului și a limita bolile și dăunătorii
+  answer:
+    correct:
+    - c
+  on_correct: Rotația echilibrează solul și reduce riscul bolilor.
+  review_card: true
+serves:
+- X.CS.1.1

@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-tehnologic-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-ix-oxidare-tehnologic-001
+title: Număr de oxidare și reacții redox în procese tehnologice
+concepts:
+- chi.ix-d1-3
+misconceptions:
+- id: redox-fara-schimbare
+  description: Elevul crede că o reacție este redox chiar dacă niciun element nu își schimbă numărul de oxidare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Care dintre reacții este de oxido-reducere (redox)?
+  options:
+  - id: a
+    text: $2\mathrm{Mg}+\mathrm{O_2}\to 2\mathrm{MgO}$
+  - id: b
+    text: $\mathrm{NaOH}+\mathrm{HCl}\to \mathrm{NaCl}+\mathrm{H_2O}$
+    feedback: 'Nicio specie nu își schimbă numărul de oxidare: este o reacție acid-bază.'
+    misconception: redox-fara-schimbare
+  - id: c
+    text: $\mathrm{CaCO_3}\to \mathrm{CaO}+\mathrm{CO_2}$
+    feedback: 'Numerele de oxidare rămân neschimbate: este o descompunere fără transfer de electroni.'
+    misconception: redox-fara-schimbare
+  answer:
+    correct:
+    - a
+  on_correct: La arderea magneziului, Mg trece de la $0$ la $+2$, iar O de la $0$ la $-2$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: 'Care este numărul de oxidare al fierului în rugina $\mathrm{Fe_2O_3}$ (O: $-2$)?'
+  answer:
+    value: 3
+  verify:
+    sympy: 6/2
+  hints:
+  - Scrie $2x+3\cdot(-2)=0$.
+  on_correct: $2x-6=0$, deci $x=+3$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: 'În procese tehnologice (arderea combustibililor, coroziunea metalelor, obținerea metalelor din minereuri) apar adesea reacții **redox**. Numărul de oxidare se află cu regulile: suma este $0$ într-o specie neutră; oxigenul are de regulă $-2$ (excepție: peroxizii, $-1$); hidrogenul are de regulă $+1$. O reacție este redox dacă măcar un element își schimbă numărul de oxidare.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: 'Care este numărul de oxidare al azotului în $\mathrm{HNO_3}$ (H: $+1$, O: $-2$)?'
+  answer:
+    value: 5
+  verify:
+    sympy: 6-1
+  hints:
+  - Scrie $(+1)+x+3\cdot(-2)=0$.
+  on_correct: $1+x-6=0$, deci $x=+5$.
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.3.1

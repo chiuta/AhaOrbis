@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-viii-bap-treime-001
+title: Sfânta Treime în conținuturile clasei a VIII-a
+lang: ro
+programme: ro-rel-bap-gimnaziu-viii
+grade: VIII
+concepts:
+- rel.viii-d1-1
+serves:
+- VIII.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: clase
+  description: Elevul amestecă temele claselor diferite.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: Despre ce temă este primul domeniu al clasei a VIII-a (cultul baptist)?
+  options:
+  - id: a
+    text: Țara Sfântă în vremea Domnului Isus
+    feedback: Aceasta este o temă a clasei a VI-a.
+    misconception: clase
+  - id: b
+    text: Sfânta Treime
+  - id: c
+    text: Calendarul sărbătorilor din anul bisericesc
+    feedback: Primul domeniu al clasei a VIII-a este despre Sfânta Treime, nu despre calendar.
+  answer:
+    correct:
+    - b
+  on_correct: Primul domeniu este despre Sfânta Treime.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - VIII.CS.1.1
+  difficulty: 2
+  prompt: Pune temele în ordinea din primul domeniu.
+  items:
+  - id: e1
+    text: Descoperirea Sfintei Treimi în istoria biblică
+  - id: e2
+    text: Sfânta Treime în Mărturisirea de credință
+  - id: e3
+    text: Sfânta Treime în viața Bisericii
+  - id: e4
+    text: Sfânta Treime în viața creștinului
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Ordinea este cea din conținuturile clasei a VIII-a.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.1.1
+  prompt: La clasa a VIII-a, primul domeniu urmărește **Sfânta Treime** în istoria biblică, în Mărturisirea de credință, în viața Bisericii și în viața creștinului.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: Unde apare Sfânta Treime, în afară de istoria biblică?
+  options:
+  - id: a
+    text: În Țara Sfântă
+    feedback: Aceasta este o temă a clasei a VI-a.
+    misconception: clase
+  - id: b
+    text: În istoria Imperiului Roman
+    feedback: Aceasta nu este o temă din primul domeniu al clasei a VIII-a.
+  - id: c
+    text: În Mărturisirea de credință
+  answer:
+    correct:
+    - c
+  on_correct: Programa o tratează în Mărturisirea de credință.
+  review_card: true

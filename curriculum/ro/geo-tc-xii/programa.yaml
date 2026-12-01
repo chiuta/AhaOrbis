@@ -1,0 +1,453 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read verbatim from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-geo-tc-xii
+  country: RO
+  lang: ro
+  discipline: geo
+  variant: tc
+  title: Geografie, clasele IX–XII, trunchi comun (TC) – clasa a XII-a (Europa, România, Uniunea Europeană)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Geografie, clasele a IX-a – a XII-a, trunchi comun (TC) – anexa nr. 36
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 36
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: CG, all 23 CS of class XII, weekly hours (TC 1 h) and the 6 content domains with all 33 items were read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 36, Geografie TC IX–XII, Europa – România – Uniunea Europeană), replacing the earlier consultation-draft reading. Domain-to-item assignment follows the table layout of the print (domain labels are vertically centred in their blocks); items printed in italic (the CS-fix segment) cannot be told apart in the text layer and are included. Line-end hyphenation was removed. The annex also serves CS-segment curricula; only the TC part is modelled. Concept-to-CS links are the project's own layer.
+competente_generale:
+- id: CG.1
+  text: Analizarea realității geografice utilizând terminologia specifică, concepte, mijloace, limbaje și abordări variate în scopul dezvoltării gândirii sistemice și comunicării științifice
+- id: CG.2
+  text: Utilizarea integrată a informațiilor, metodelor și instrumentelor geografice, pentru explicarea complexității mediului
+- id: CG.3
+  text: Explicarea unor fenomene ale realității cotidiene din perspectiva diversității și dinamicii spațiului geografic
+- id: CG.4
+  text: Realizarea de conexiuni spațio-temporale atât între fenomenele geografice, cât și cu alte domenii de cunoaștere, în scopul explicării problemelor lumii contemporane și susținerii dezvoltării durabile
+- id: CG.5
+  text: Elaborarea unor demersuri investigative privind relațiile dintre societate și mediul înconjurător, din perspectiva sustenabilității și a protecției acestuia
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Interpretarea realității geografice utilizând concepte specifice și elemente STEM, în scopul dezvoltării gândirii sistemice
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Rezolvarea unor situații-problemă printr-un demers investigativ, cu mijloace și abordări diferite, în scopul formării comportamentului pro-activ și responsabil
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Argumentarea unui demers explicativ cu referire la realitatea geografică, prin corelare cu alte științe, în scopul dezvoltării abilităților de evaluare și comunicare științifică
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Formularea de probleme referitoare la realitățile geografice, din perspective diferite, utilizând terminologia specifică, în scopul dezvoltării deprinderilor de implicare în viața comunității
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Identificarea informațiilor și elementelor geografice pe suporturi cartografice/grafice pentru a facilita analiza spațiului european
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Aplicarea unor metode și instrumente pentru valorificarea informațiilor, cu scopul de a analiza relațiile spațio-temporale europene
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Examinarea surselor și informațiilor din perspectiva relevanței și acurateței științifice, cu scopul de a identifica posibile soluții la problemele societății
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Alegerea unor metode și instrumente (inclusiv GIS/SIG și AI) pentru elaborarea unor investigații asupra spațiului european
+- id: XII.CS.2.5
+  cg: CG.2
+  text: Utilizarea de metode și instrumente pentru identificarea unor soluții la problemele și provocările contemporane specifice spațiului local, regional sau european
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Explicarea cauzelor naturale sau antropice care determină dinamica unui fenomen geografic, utilizând metode și instrumente specifice geografiei, în scopul înțelegerii diversității realității geografice
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Interpretarea informațiilor geografice în vederea explicării dinamicii fenomenelor geografice la scară europeană
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Compararea sistemelor spațio-temporale în funcție de structura și dinamica lor, în vederea evidențierii diversității spațiilor geografice europene
+- id: XII.CS.3.4
+  cg: CG.3
+  text: Argumentarea consecințelor fenomenelor naturale și socio-economice asupra mediului și societății
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Argumentarea relațiilor dintre fenomenele geografice și fenomene din alte domenii de cunoaștere, utilizând noțiuni din matematică, științe și tehnologii (TIC/GIS)
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Argumentarea impactului activităților umane asupra mediului, utilizând elemente specifice geografiei și altor științe, pentru înțelegerea problemelor lumii contemporane
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Compararea unor sisteme spațio-temporale, în scopul identificării de soluții la probleme fundamentale ale lumii contemporane
+- id: XII.CS.4.4
+  cg: CG.4
+  text: Argumentarea evoluției și distribuției spațio-temporale a unor fenomene geografice, în scopul implementării strategiilor europene de dezvoltare durabilă
+- id: XII.CS.4.5
+  cg: CG.4
+  text: Analizarea relațiilor dintre fenomenele și procesele geografice prin compararea unor sisteme și structuri teritoriale, utilizând date statistice, reprezentări grafice și cartografice, în scopul înțelegerii problemelor lumii contemporane
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Argumentarea relațiilor dintre factorii naturali și socio-economici, în scopul înțelegerii influenței lor asupra echilibrului dintre societate și mediul înconjurător în Europa
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Evaluarea modului în care organizarea spațiului geografic european reflectă interacțiunea dintre societate și mediu, pentru a dezvolta o perspectivă responsabilă asupra utilizării sustenabile a resurselor
+- id: XII.CS.5.3
+  cg: CG.5
+  text: Investigarea unor procese și fenomene geografice din spațiul european, pentru a evidenția implicațiile acestora asupra mediului, dezvoltării sustenabile și coeziunii sociale
+- id: XII.CS.5.4
+  cg: CG.5
+  text: Formularea unor concluzii fundamentate, utilizând informații provenite din surse statistice, cartografice, documentare și digitale pentru evidențierea relațiilor dintre spațiul geografic, societate și economie
+- id: XII.CS.5.5
+  cg: CG.5
+  text: Elaborarea unor demersuri aplicative privind analiza problemelor de mediu și a riscurilor naturale din Europa, din perspectiva sustenabilității
+domenii:
+- id: D1
+  area: Om și societate
+  title: I. Delimitări geografice – Europa, România și Uniunea Europeană
+  items:
+  - Continentul european, România și Uniunea Europeană
+  - Formarea și evoluția Uniunii Europene
+  - România în Uniunea Europeană
+  - Studiu de caz. Instituțiile europene și rolul lor
+- id: D2
+  area: Om și societate
+  title: II. Potențialul natural al Europei
+  items:
+  - Unități majore de relief ale Europei - caracteristici generale
+  - Relieful Europei și impactul asupra activităților economice
+  - Studiu de caz. Litoralul mediteranean și valorificarea turistică a acestuia
+  - Elemente biopedoclimatice diversitate și particularități regionale
+  - Studiu de caz. Diversitatea biopedogeografică a Carpaților
+  - Rețeaua hidrografică și importanța sa economică
+  - Studiu de caz. Patrimoniul natural UNESCO din România - Delta Dunării
+- id: D3
+  area: Om și societate
+  title: III. Diversitatea populației și așezări umane în Europa
+  items:
+  - Populația Europei - repartiție spațială, dinamică și structuri demografice
+  - Studiu de caz. Fenomenul de îmbătrânire demografică și efectele sale
+  - Migrații interne și internaționale - integrare socio-economică
+  - Studiu de caz. Diversitate culturală europeană
+  - Așezări rurale - diferențieri regionale
+  - Studiu de caz. Satul românesc între tradițional și modern
+  - Așezări urbane - caracteristici. Rețele urbane majore
+- id: D4
+  area: Om și societate
+  title: IV. Sisteme economice europene și dezvoltarea durabilă
+  items:
+  - Resurse naturale - gestionare sustenabilă
+  - Activități economice în contextul dezvoltării durabile în Europa
+  - 'Studiu de caz. Resursele energetice ale României în contextul tranziției verzi a UE: potențial eolian, solar și hidroenergetic'
+  - Studiu de caz. Coridoare Pan-Europene de transport
+  - Tipuri de turism și regiuni turistice
+  - Studiu de caz. Turismul european și impactul economic
+- id: D5
+  area: Om și societate
+  title: V. Regiuni și state ale Europei
+  items:
+  - Harta politică a Europei
+  - Regiunile geografice ale Europei - caracteristici și elemente de identitate
+  - Statele vecine României
+  - 'State ale Europei - diversitate geografică: Germania, Italia, Grecia, Islanda, Elveția'
+  - 'Alte state ale Europei - diversitate geografică: Franța, Spania, Regatul Unit al Marii Britanii și Irlandei de Nord, Austria'
+- id: D6
+  area: Om și societate
+  title: VI. Probleme fundamentale în Europa
+  items:
+  - Amenajarea spațiului european, între necesitate și tendințe
+  - Studiu de caz. Regatul Țărilor de Jos și creșterea nivelului Oceanului Planetar
+  - 'Poluarea mediului: surse, consecințe și soluții în context urban și industrial'
+  - Studiu de caz. Problema deșertificării și a secetei în România. Soluții de adaptare la schimbările climatice
+concepte:
+- id: geo.xii-d1-1
+  domain: D1
+  title: Continentul european, România și Uniunea Europeană
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: geo.xii-d1-2
+  domain: D1
+  title: Formarea și evoluția Uniunii Europene
+  serves:
+  - XII.CS.3.2
+  - XII.CS.4.4
+  covers:
+  - D1.2
+  prerequisites:
+  - geo.xii-d1-1
+- id: geo.xii-d1-3
+  domain: D1
+  title: România în Uniunea Europeană
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - geo.xii-d1-2
+- id: geo.xii-d1-4
+  domain: D1
+  title: Studiu de caz. Instituțiile europene și rolul lor
+  serves:
+  - XII.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - geo.xii-d1-3
+- id: geo.xii-d2-1
+  domain: D2
+  title: Unități majore de relief ale Europei - caracteristici generale
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.1
+- id: geo.xii-d2-2
+  domain: D2
+  title: Relieful Europei și impactul asupra activităților economice
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - geo.xii-d2-1
+- id: geo.xii-d2-3
+  domain: D2
+  title: Studiu de caz. Litoralul mediteranean și valorificarea turistică a acestuia
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - geo.xii-d2-2
+- id: geo.xii-d2-4
+  domain: D2
+  title: Elemente biopedoclimatice diversitate și particularități regionale
+  serves:
+  - XII.CS.2.4
+  covers:
+  - D2.4
+  prerequisites:
+  - geo.xii-d2-3
+- id: geo.xii-d2-5
+  domain: D2
+  title: Studiu de caz. Diversitatea biopedogeografică a Carpaților
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D2.5
+  prerequisites:
+  - geo.xii-d2-4
+- id: geo.xii-d2-6
+  domain: D2
+  title: Rețeaua hidrografică și importanța sa economică
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.6
+  prerequisites:
+  - geo.xii-d2-5
+- id: geo.xii-d2-7
+  domain: D2
+  title: Studiu de caz. Patrimoniul natural UNESCO din România - Delta Dunării
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.7
+  prerequisites:
+  - geo.xii-d2-6
+- id: geo.xii-d3-1
+  domain: D3
+  title: Populația Europei - repartiție spațială, dinamică și structuri demografice
+  serves:
+  - XII.CS.3.3
+  covers:
+  - D3.1
+- id: geo.xii-d3-2
+  domain: D3
+  title: Studiu de caz. Fenomenul de îmbătrânire demografică și efectele sale
+  serves:
+  - XII.CS.3.4
+  covers:
+  - D3.2
+  prerequisites:
+  - geo.xii-d3-1
+- id: geo.xii-d3-3
+  domain: D3
+  title: Migrații interne și internaționale - integrare socio-economică
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D3.3
+  prerequisites:
+  - geo.xii-d3-2
+- id: geo.xii-d3-4
+  domain: D3
+  title: Studiu de caz. Diversitate culturală europeană
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D3.4
+  prerequisites:
+  - geo.xii-d3-3
+- id: geo.xii-d3-5
+  domain: D3
+  title: Așezări rurale - diferențieri regionale
+  serves:
+  - XII.CS.4.3
+  covers:
+  - D3.5
+  prerequisites:
+  - geo.xii-d3-4
+- id: geo.xii-d3-6
+  domain: D3
+  title: Studiu de caz. Satul românesc între tradițional și modern
+  serves:
+  - XII.CS.4.4
+  covers:
+  - D3.6
+  prerequisites:
+  - geo.xii-d3-5
+- id: geo.xii-d3-7
+  domain: D3
+  title: Așezări urbane - caracteristici. Rețele urbane majore
+  serves:
+  - XII.CS.4.5
+  covers:
+  - D3.7
+  prerequisites:
+  - geo.xii-d3-6
+- id: geo.xii-d4-1
+  domain: D4
+  title: Resurse naturale - gestionare sustenabilă
+  serves:
+  - XII.CS.5.1
+  covers:
+  - D4.1
+- id: geo.xii-d4-2
+  domain: D4
+  title: Activități economice în contextul dezvoltării durabile în Europa
+  serves:
+  - XII.CS.5.2
+  covers:
+  - D4.2
+  prerequisites:
+  - geo.xii-d4-1
+- id: geo.xii-d4-3
+  domain: D4
+  title: 'Studiu de caz. Resursele energetice ale României în contextul tranziției verzi a UE: potențial eolian, solar și hidroenergetic'
+  serves:
+  - XII.CS.5.3
+  covers:
+  - D4.3
+  prerequisites:
+  - geo.xii-d4-2
+- id: geo.xii-d4-4
+  domain: D4
+  title: Studiu de caz. Coridoare Pan-Europene de transport
+  serves:
+  - XII.CS.5.4
+  covers:
+  - D4.4
+  prerequisites:
+  - geo.xii-d4-3
+- id: geo.xii-d4-5
+  domain: D4
+  title: Tipuri de turism și regiuni turistice
+  serves:
+  - XII.CS.5.5
+  covers:
+  - D4.5
+  prerequisites:
+  - geo.xii-d4-4
+- id: geo.xii-d4-6
+  domain: D4
+  title: Studiu de caz. Turismul european și impactul economic
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D4.6
+  prerequisites:
+  - geo.xii-d4-5
+- id: geo.xii-d5-1
+  domain: D5
+  title: Harta politică a Europei
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D5.1
+- id: geo.xii-d5-2
+  domain: D5
+  title: Regiunile geografice ale Europei - caracteristici și elemente de identitate
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D5.2
+  prerequisites:
+  - geo.xii-d5-1
+- id: geo.xii-d5-3
+  domain: D5
+  title: Statele vecine României
+  serves:
+  - XII.CS.1.4
+  covers:
+  - D5.3
+  prerequisites:
+  - geo.xii-d5-2
+- id: geo.xii-d5-4
+  domain: D5
+  title: 'State ale Europei - diversitate geografică: Germania, Italia, Grecia, Islanda, Elveția'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D5.4
+  prerequisites:
+  - geo.xii-d5-3
+- id: geo.xii-d5-5
+  domain: D5
+  title: 'Alte state ale Europei - diversitate geografică: Franța, Spania, Regatul Unit al Marii Britanii și Irlandei de Nord, Austria'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D5.5
+  prerequisites:
+  - geo.xii-d5-4
+- id: geo.xii-d6-1
+  domain: D6
+  title: Amenajarea spațiului european, între necesitate și tendințe
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D6.1
+- id: geo.xii-d6-2
+  domain: D6
+  title: Studiu de caz. Regatul Țărilor de Jos și creșterea nivelului Oceanului Planetar
+  serves:
+  - XII.CS.2.4
+  covers:
+  - D6.2
+  prerequisites:
+  - geo.xii-d6-1
+- id: geo.xii-d6-3
+  domain: D6
+  title: 'Poluarea mediului: surse, consecințe și soluții în context urban și industrial'
+  serves:
+  - XII.CS.2.5
+  covers:
+  - D6.3
+  prerequisites:
+  - geo.xii-d6-2
+- id: geo.xii-d6-4
+  domain: D6
+  title: Studiu de caz. Problema deșertificării și a secetei în România. Soluții de adaptare la schimbările climatice
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D6.4
+  prerequisites:
+  - geo.xii-d6-3

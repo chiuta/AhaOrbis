@@ -1,0 +1,234 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-acompaniament-266-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Acompaniament, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Acompaniament, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 266 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 266
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 5 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 266) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Acompaniament = 1 in every grade (section I.2). Concept-to-CS links are the project's own layer (assigned by lexical overlap between each concept and each CS with its learning-activity examples, so that every CS is served; not an official link). Reviewer needed: a specialty teacher of this discipline. Re-audited 2026-12-01: domain, item and concept layer re-extracted from the page layout of the annex and compared with the rendered page; items are the bullets of the content table (repertoire suggestions as one domain per category, one item per work); concept-to-CS links are lexical, not official."
+  hours_per_week:
+    IX: 1
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Însușirea regulilor de citire la prima vedere
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Formarea deprinderilor de citire la prima vedere
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Înțelegerea principiilor de reducere a pasajelor dificile pentru a păstra continuitatea și tempo-ul
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Stabilirea elementelor stilistice definitorii pentru baroc și clasicism
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Înțelegerea elementelor de forme și genuri muzicale în citirea partiturilor -nivel ușor
+domenii:
+- id: D1
+  area: Arte
+  title: Citirea la prima vedere
+  items:
+  - citirea la prima vedere a partiturilor simple, pentru pian din repertoriul baroc și începutul clasicismului
+  - audierea lucrărilor parcurse
+  - abordarea partiturilor simple pentru pian și voce/instrument din repertoriul baroc/începutul clasicismului
+- id: D2
+  area: Arte
+  title: Frazare, articulație, pedalizare
+  items:
+  - analizarea semnelor specifice din partitură
+  - legato fără pedală
+  - pedalizare
+  - coroborarea respirațiilor/articulațiilor cu linia melodică a vocii/instrumentului
+- id: D3
+  area: Arte
+  title: Elemente de bază ale formelor și genurilor muzicale specifice barocului și începutul
+  items:
+  - identificarea formelor simple (motiv, celulă, frază, forme bi și tripartite)
+  - exerciții de citire și a liniei melodice ( instrument/voce)
+- id: D4
+  area: Arte
+  title: Repertoriu pianistic
+  items:
+  - 'Johann Sebastian Bach: Corale'
+  - Friedrich Burgmüller - Studii op 100
+  - Dmitri Kabalevski - 24 de Lucrări pentru copii op 39
+  - 'Muzio Clementi: Sonatine op 36'
+  - Carl Czerny - Studii op 599, op 139
+  - 'Anton Diabelli: Sonatine op 168'
+  - Jan Ladislav Dussek - Sonatine op 20
+  - Joseph Haydn - Primele 10 sonate, primele sonate pentru pian
+  - 'Friedrich Kuhlau: Sonatine op 20'
+  - Jean Philippe Rameau – Tambourin
+- id: D5
+  area: Arte
+  title: Lucrări pentru pian și vioară
+  items:
+  - Ludwig van Beethoven - Menuet în Sol
+  - Ciprian Porumbescu – Balada
+  - Antonin Dvořàk – Humoresque
+  - Georg Friedrich Händel - Sonata a VI-a, op. 1, nr. 15
+  - Edward Mollenhauer - The Bou Paganini
+  - Petre Țipordei - Într-o glumă (culegeri de piese românești)
+- id: D6
+  area: Arte
+  title: Lucrări pentru pian și oboi
+  items:
+  - Ludwig van Beethoven - Menuet în Fa
+  - Willem de Fesch - Largo und Gavotte
+  - Pietro Locatelli – Cantabile
+- id: D7
+  area: Arte
+  title: Arii antice
+  items:
+  - Andrea Falconieri - O, bellissimi capelli
+  - Giuseppe Giordani - Caro mio ben
+  - Alessandro Scarlatti - O cessate di piagarmi
+  - Giacomo Carissimi- Vittoria. Vittoria
+  - Antonio Cesti - Intorno al idol mio
+  - Antonio Caldara - Sebben Crudele
+  - Giulio Caccini - Amarilli mia bella
+  - Francesco Durante - Vergin tutto amor
+concepte:
+- id: ins.acompaniament-266-ix-d1-1
+  domain: D1
+  title: citirea la prima vedere a partiturilor simple, pentru pian din repertoriul baroc și începutul clasicismului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  covers:
+  - D1.1
+- id: ins.acompaniament-266-ix-d1-2
+  domain: D1
+  title: audierea lucrărilor parcurse
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.2
+- id: ins.acompaniament-266-ix-d1-3
+  domain: D1
+  title: abordarea partiturilor simple pentru pian și voce/instrument din repertoriul baroc/începutul clasicismului
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D1.3
+- id: ins.acompaniament-266-ix-d2-1
+  domain: D2
+  title: analizarea semnelor specifice din partitură
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.1
+- id: ins.acompaniament-266-ix-d2-2
+  domain: D2
+  title: legato fără pedală
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.2
+- id: ins.acompaniament-266-ix-d2-3
+  domain: D2
+  title: pedalizare
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.3
+- id: ins.acompaniament-266-ix-d2-4
+  domain: D2
+  title: coroborarea respirațiilor/articulațiilor cu linia melodică a vocii/instrumentului
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D2.4
+- id: ins.acompaniament-266-ix-d3-1
+  domain: D3
+  title: identificarea formelor simple (motiv, celulă, frază, forme bi și tripartite)
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.1
+- id: ins.acompaniament-266-ix-d3-2
+  domain: D3
+  title: exerciții de citire și a liniei melodice ( instrument/voce)
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.2
+  covers:
+  - D3.2
+- id: ins.acompaniament-266-ix-d4-1
+  domain: D4
+  title: Repertoriu pianistic
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  - D4.5
+  - D4.6
+  - D4.7
+  - D4.8
+  - D4.9
+  - D4.10
+- id: ins.acompaniament-266-ix-d5-1
+  domain: D5
+  title: Lucrări pentru pian și vioară
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4
+  - D5.5
+  - D5.6
+- id: ins.acompaniament-266-ix-d6-1
+  domain: D6
+  title: Lucrări pentru pian și oboi
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D6.1
+  - D6.2
+  - D6.3
+- id: ins.acompaniament-266-ix-d7-1
+  domain: D7
+  title: Arii antice
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D7.1
+  - D7.2
+  - D7.3
+  - D7.4
+  - D7.5
+  - D7.6
+  - D7.7
+  - D7.8

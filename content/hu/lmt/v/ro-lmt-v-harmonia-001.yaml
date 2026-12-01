@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Not releasable until reviewers are registered (spec 08, ADR 0013).
+schema: heurion/lesson@0.2
+id: ro-lmt-v-harmonia-001
+title: Ház-ban vagy ház-ben? A magánhangzó-harmónia
+lang: hu
+programme: ro-lmt-minoritati-v
+grade: V
+concepts:
+- lmt.y3hu5-d4-1
+serves:
+- V.CS.4.1
+estimated_minutes: 7
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: rossz-rag
+  description: A tanuló a szó hangrendjétől függetlenül ugyanazt a ragot használja.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.4.1
+  difficulty: 1
+  prompt: 'Melyik helyes? A **ház** (house) szóhoz melyik rag illik: *házban* vagy *házben*?'
+  options:
+  - id: a
+    text: házban
+  - id: b
+    text: házben
+    feedback: A *ház* mély hangrendű szó, ezért *-ban* jön hozzá.
+    misconception: rossz-rag
+  answer:
+    correct:
+    - a
+  on_correct: 'Igen: *a ház* → *házban*.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - V.CS.4.1
+  difficulty: 2
+  prompt: Párosítsd a szavakat a helyes alakkal (-ban / -ben).
+  left:
+  - id: l1
+    text: ház
+  - id: l2
+    text: kert
+  - id: l3
+    text: asztal
+  - id: l4
+    text: szék
+  right:
+  - id: r1
+    text: házban
+  - id: r2
+    text: kertben
+  - id: r3
+    text: asztalban
+  - id: r4
+    text: székben
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: A mély hangrendű szavak -ban, a magas hangrendűek -ben raggal állnak.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.4.1
+  prompt: '**Magánhangzó-harmónia:** a toldalék magánhangzója igazodik a szótő magánhangzóihoz. Mély hangrendű szó: *ház → házban*; magas hangrendű szó: *kert → kertben*.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.4.1
+  difficulty: 2
+  prompt: Melyik helyes?
+  options:
+  - id: a
+    text: fában
+  - id: b
+    text: fáben
+    feedback: A *fa* mély hangrendű (a), ezért *-ban*.
+    misconception: rossz-rag
+  answer:
+    correct:
+    - a
+  on_correct: '*fa → fában*.'
+  review_card: true

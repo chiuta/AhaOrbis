@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-repertoriu-ansamblu-301-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xii-repertoriu-ansamblu-301-001
+title: 'Structura programei: Repertoriu ansamblu, clasa a XII-a'
+concepts:
+- dan.repertoriu-ansamblu-301-xii-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Programa disciplinei Repertoriu ansamblu din clasa a XII-a definește XII.CS.1.1: «Utilizarea principiilor tehnice și expresive contemporane în lucrări coregrafice». Cărei competențe generale îi aparține?'
+  options:
+  - id: a
+    text: Cultivarea abilităților de analiză critică și colaborare creativă în procesul interpretativ de ansamblu
+    feedback: Aceasta este formularea lui CG.3, dar XII.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Dezvoltarea modalităților de expresivizare artistică și comunicare nonverbală în context colectiv
+    feedback: Aceasta este formularea lui CG.2, dar XII.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Operarea cu elemente de limbaj coregrafic contemporan, în abordarea repertoriului de ansamblu
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: în programa de Repertoriu ansamblu, XII.CS.1.1 aparține CG.1, adică «Operarea cu elemente de limbaj coregrafic contemporan, în abordarea repertoriului de ansamblu».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Programa de Repertoriu ansamblu pentru clasa a XII-a grupează competențele specifice pe competențe generale. Care dintre ele se află sub CG.1 («Operarea cu elemente de limbaj coregrafic contemporan, în abordarea repertoriului de ansamblu»)?
+  options:
+  - id: a
+    text: Optimizarea utilizării spațiului scenic și a formelor de compoziție colectivă
+  - id: b
+    text: Consolidarea prezenței scenice prin controlul corporal și emoțional colectiv
+    feedback: Aceasta este XII.CS.2.3, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Redarea intenției coregrafice complexe prin unitate expresivă și maturitate artistică
+    feedback: Aceasta este XII.CS.2.1, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: XII.CS.1.2 se leagă de CG.1. Împreună cu XII.CS.1.2, aceeași competență generală mai cuprinde: XII.CS.1.1, XII.CS.1.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.3
+  prompt: 'Programa disciplinei **Repertoriu ansamblu**, clasa a XII-a, are trei competențe generale și nouă competențe specifice. Disciplina are 1 oră pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (3 competențe specifice: XII.CS.1.1–XII.CS.1.3); CG.2 (3 competențe specifice: XII.CS.2.1–XII.CS.2.3); CG.3 (3 competențe specifice: XII.CS.3.1–XII.CS.3.3). Conținutul este organizat în trei domenii: **Limbaj coregrafic contemporan și structuri interpretative de ansamblu**; **Expresivitate scenică și comunicare artistică integrată**; **Reflecție estetică și responsabilitate artistică în interpretarea de ansamblu**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 3
+  prompt: Pentru XII.CS.1.3 la Repertoriu ansamblu, clasa a XII-a, lucrezi cu «Structuri coregrafice comparate». Din ce domeniu al programei face parte acest element?
+  options:
+  - id: a
+    text: Limbaj coregrafic contemporan și structuri interpretative de ansamblu
+    feedback: Domeniul «Limbaj coregrafic contemporan și structuri interpretative de ansamblu» cuprinde alte elemente (de exemplu «Criterii de selectare a repertoriului în vederea interpretării»); «Structuri coregrafice comparate» este în «Reflecție estetică și responsabilitate artistică în interpretarea de ansamblu».
+  - id: b
+    text: Expresivitate scenică și comunicare artistică integrată
+    feedback: Domeniul «Expresivitate scenică și comunicare artistică integrată» cuprinde alte elemente (de exemplu «Modalități de diversificare a propriilor posibilități interpretative»); «Structuri coregrafice comparate» este în «Reflecție estetică și responsabilitate artistică în interpretarea de ansamblu».
+  - id: c
+    text: Reflecție estetică și responsabilitate artistică în interpretarea de ansamblu
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: «Structuri coregrafice comparate» face parte din domeniul «Reflecție estetică și responsabilitate artistică în interpretarea de ansamblu».'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.1.3

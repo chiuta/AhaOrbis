@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-saxofon-259-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Saxofon (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Saxofon (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 259 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 259
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 259) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Second-pass re-verification (2026-12-01): the content table was compared against the Monitorul Oficial text; domain items are now the individual first-level bullets of the table (previously several bullets of a domain were merged into one item), and the concept-to-CS links were re-assigned by topic. Counts after the 2026-12-01 re-verification: 3 domains, 11 content items, 3 concepts, 6 specific competences."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Redarea discursului muzical într-un mod coerent, cu atenție asupra acurateței intonaționale și ritmice
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Redarea elementelor de expresivitate muzicală (dinamică, agogică și alte elemente de limbaj muzical întâlnite în creațiile muzicale studiate)
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Pregătirea repertoriului în vederea prezentării pe scenă
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Perfecționarea omogenității timbrale pe întregul ambitus al saxofonului
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Perfecționarea agilității degetelor și a articulației limbii
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Dezvoltarea creativității elevului în interpretarea repertoriului
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - 'emisia sonoră: emiterea sunetului în mod clar și constant, fiind susținut de o ambușură și o respirație corectă, fără oscilații ale sunetului în timpul emiterii lui'
+  - respirația de tip costo - diafragmal, respirația circulară cu utilizarea mușchilor faciali în contextul frazelor lungi
+  - egalizarea agilității degetelor prin studiul gamelor și a intervalelor cu formule punctate sau cu opriri pe sunetul dificil
+  - tipuri de articulație simplă
+  - omogenitatea timbrală a sunetelor în toate registrele instrumentului
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - operarea cu elementele de limbaj muzical specifice repertoriului studiat
+  - înțelegerea structurii repertoriului studiat din punct de vedere al genurilor și formelor
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - explorarea dimensiunilor sonore ale saxofonului
+  - rolul saxofonului în istoria muzicii universale
+  - conexiuni între sunet, respirație și expresivitate artistică
+  - 'colaborarea cu pianul: echilibrul sonor și sincronizarea atacurilor'
+concepte:
+- id: ins.saxofon-259-ix-d1-1
+  domain: D1
+  title: Elemente de tehnică instrumentală
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+- id: ins.saxofon-259-ix-d2-1
+  domain: D2
+  title: Elemente de limbaj muzical
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.1
+  - D2.2
+- id: ins.saxofon-259-ix-d3-1
+  domain: D3
+  title: Aspecte culturale muzicale și interdisciplinare
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4

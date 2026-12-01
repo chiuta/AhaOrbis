@@ -1,0 +1,141 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-repertoriu-individual-317-xii
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Repertoriu individual, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Repertoriu individual, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 317 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 317
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 8 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 317) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), as in the source; they were not compared line by line against the page. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Cercetarea pentru selecția unor texte cu potențial scenic în vederea alcătuirii repertoriului individual
+- id: CG.2
+  text: Operarea cu instrumente specifice artei actorului în lucrul individual
+- id: CG.3
+  text: Utilizarea mijloacelor de expresie specifice artei actorului
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Organizarea autonomă a procesului de lectură și cercetare-documentare
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Selecția critică a textelor considerate adecvate pentru constituirea unui repertoriu individual și a unui moment scenic în urma unei analize aprofundate
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Structurarea repertoriului și a unui moment scenic individual (adaptare, colaj, text propriu)
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Execuția autonomă a procesului de asumare a mecanismelor de gândire
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Identificarea autonomă a conflictului și a mizei situațiilor din textele alese
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Aplicarea autonomă a procesualității în situația scenică
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Dezvoltarea mijloacelor de expresie vocală
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Dezvoltarea mijloacelor de expresie corporală
+domenii:
+- id: D1
+  area: Arte
+  title: Texte ce constituie repertoriul individual
+  items:
+  - o povestire comică; o povestire dramatică
+  - fabulă
+  - poezii (de diferite genuri)
+  - poezie de forță
+  - un monolog comic, unul dramatic (clasic, modern, contemporan – adecvat nivelului de înțelegere și dezvoltare psiho-cognitivă a elevilor).
+- id: D2
+  area: Arte
+  title: Momentul scenic original
+  items:
+  - moment scenic original (adaptare, colaj, text propriu, performance), structurat după un concept unitar și având relevanță personală și general umană.
+  - 'durată: 15-20 min'
+concepte:
+- id: tea.repertoriu-individual-317-xii-d1-1
+  domain: D1
+  title: o povestire comică; o povestire dramatică
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  - XII.CS.2.3
+  - XII.CS.3.2
+  covers:
+  - D1.1
+- id: tea.repertoriu-individual-317-xii-d1-2
+  domain: D1
+  title: fabulă
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - tea.repertoriu-individual-317-xii-d1-1
+- id: tea.repertoriu-individual-317-xii-d1-3
+  domain: D1
+  title: poezii (de diferite genuri)
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - tea.repertoriu-individual-317-xii-d1-2
+- id: tea.repertoriu-individual-317-xii-d1-4
+  domain: D1
+  title: poezie de forță
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - tea.repertoriu-individual-317-xii-d1-3
+- id: tea.repertoriu-individual-317-xii-d1-5
+  domain: D1
+  title: un monolog comic, unul dramatic (clasic, modern, contemporan – adecvat nivelului de înțelegere și dezvoltare psiho-cognitivă a elevilor).
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - tea.repertoriu-individual-317-xii-d1-4
+- id: tea.repertoriu-individual-317-xii-d2-1
+  domain: D2
+  title: moment scenic original (adaptare, colaj, text propriu, performance), structurat după un concept unitar și având relevanță personală și general umană.
+  serves:
+  - XII.CS.1.2
+  - XII.CS.1.3
+  - XII.CS.2.2
+  - XII.CS.3.1
+  covers:
+  - D2.1
+- id: tea.repertoriu-individual-317-xii-d2-2
+  domain: D2
+  title: 'durată: 15-20 min'
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - tea.repertoriu-individual-317-xii-d2-1

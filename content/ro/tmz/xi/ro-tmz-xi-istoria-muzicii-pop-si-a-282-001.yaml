@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-istoria-muzicii-pop-si-a-282-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-xi-istoria-muzicii-pop-si-a-282-001
+title: 'Structura programei: Istoria muzicii pop și a muzicii de jazz, clasa a XI-a'
+concepts:
+- tmz.istoria-muzicii-pop-si-a-282-xi-d1-1
+- tmz.istoria-muzicii-pop-si-a-282-xi-d2-1
+- tmz.istoria-muzicii-pop-si-a-282-xi-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: La Istoria muzicii pop și a muzicii de jazz, clasa a XI-a, o activitate urmărește competența specifică «Recunoaște trăsăturile stilistice ale genurilor jazz» (XI.CS.1.2). Sub care competență generală o încadrează programa?
+  options:
+  - id: a
+    text: Identifică genuri, stiluri, forme și tehnici muzicale specifice muzicii de jazz și a muzicii pop
+    feedback: Aceasta este CG.2; XI.CS.1.2 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Valorifică moștenirea culturală a artiștilor naționali (compozitori și interpreți) și recunoaște actele artistice autentice
+    feedback: Aceasta este CG.3; XI.CS.1.2 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Analizează funcțiile sociale și culturale ale muzicii de jazz și a muzicii pop/rock
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: XI.CS.1.2 intră sub CG.1, adică «Analizează funcțiile sociale și culturale ale muzicii de jazz și a muzicii pop/rock».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Pregătești o fișă de lucru la Istoria muzicii pop și a muzicii de jazz și vrei s-o legi de competența specifică «Recunoaște caracteristicile definitorii ale diferitelor genuri de jazz». Pe care competență generală din programa clasei a XI-a se sprijină ea (XI.CS.2.1)?
+  options:
+  - id: a
+    text: Analizează funcțiile sociale și culturale ale muzicii de jazz și a muzicii pop/rock
+    feedback: Aceasta este CG.1; XI.CS.2.1 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: Valorifică moștenirea culturală a artiștilor naționali (compozitori și interpreți) și recunoaște actele artistice autentice
+    feedback: Aceasta este CG.3; XI.CS.2.1 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Identifică genuri, stiluri, forme și tehnici muzicale specifice muzicii de jazz și a muzicii pop
+  answer:
+    correct:
+    - c
+  on_correct: Da, programa așază XI.CS.2.1 la CG.2 — «Identifică genuri, stiluri, forme și tehnici muzicale specifice muzicii de jazz și a muzicii pop».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Programa de **Istoria muzicii pop și a muzicii de jazz** pentru clasa a XI-a (anexa nr. 282) leagă fiecare dintre cele 9 competențe specifice de una din cele 3 competențe generale. Disciplina are 1 oră pe săptămână în această clasă. Un exemplu de citire a codului: XI.CS.1.1 se află sub CG.1, iar ultima cifră (1) este numărul lui în grup. Programa mai împarte conținuturile în 3 domenii («Evoluția istorică și contextul socio-cultural al genurilor de jazz./pop/rock», «Limbajul muzical și aspectele stilistice ale genurilor jazz/pop/rock»); o temă nouă se așază mai întâi într-un domeniu, apoi se alege competența pe care o dezvoltă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 3
+  prompt: Câte competențe specifice din programa clasei a XI-a la Istoria muzicii pop și a muzicii de jazz se leagă de CG.3?
+  options:
+  - id: a
+    text: '3'
+  - id: b
+    text: '2'
+    feedback: 'Numără din nou în programă: sub CG.3 sunt 3 competențe specifice, nu 2.'
+  - id: c
+    text: '4'
+    feedback: 'Numără din nou în programă: sub CG.3 sunt 3 competențe specifice, nu 4.'
+  answer:
+    correct:
+    - a
+  on_correct: Sub CG.3 programa grupează 3 competențe specifice (din totalul de 9).
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1
+- XI.CS.3.1

@@ -1,0 +1,397 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official optional programme (OMEC 4496/2004), read through a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-san-primar-i
+  country: RO
+  lang: ro
+  discipline: san
+  variant: primar
+  title: Educație pentru sănătate, clasa I (modulul I–II)
+  grades:
+  - I
+  source:
+    publisher: Ministerul Educației și Cercetării (CNC)
+    document: Programe școlare revizuite pentru disciplina opțională Educație pentru sănătate, clasele I – a XII-a (variantă modulară), București, 2004
+    url: https://old.isj-db.ro/static/files/curriculum/BIOLOGIE/sem._II_2016/Programa_educatie_pentru_sanatate.pdf
+    order: Ordinul ministrului educației și cercetării nr. 4496/11.08.2004
+    edition_label: omec-4496-2004
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme hosted by an inspectorate (old.isj-db.ro); its cover states 'Programe școlare revizuite pentru disciplina opțională Educație pentru sănătate, clasele I–a XII-a (variantă modulară)', approved by 'Ordin al Ministrului Nr. 4496 / 11.08.2004'. The copy was not compared with the Monitorul Oficial, and whether this 2004 programme is still the current național offer for this optional was not checked. It is built on objectives, not competences: the 'obiective cadru' are modelled as CG and the 9 'obiective de referință' of the I–II module as CS (wording from the module table, 'elevul va fi capabil' prefix added by the project, spelling normalised). The module is shared by two classes; this programme carries the first of them. The content domains and their listed topics are modelled as domains and items (source numbering of some lists is inconsistent and was replaced). Concept-to-CS links are the project's own layer. Health content needs review by a school-health practitioner. Weekly hours (I: 1) are an assumption, not a source value: the programme copy leaves the number of hours to the teacher ('Numărul de ore … va fi decis de profesor') because this is an optional (CDȘ) discipline; 1 hour per week is the usual allocation of a one-year optional and is used here so that every programme carries a figure. A school may allocate differently."
+  hours_per_week:
+    I: 1
+competente_generale:
+- id: CG.1
+  text: Utilizarea limbajului specific educației pentru sănătate
+- id: CG.2
+  text: Dezvoltarea unor comportamente de protejare a sănătății personale și a mediului
+competente_specifice:
+- id: I.CS.1.1
+  cg: CG.1
+  text: Elevul va fi capabil să identifice principalele părți ale organismului, utilizând termeni simpli de anatomie
+- id: I.CS.1.2
+  cg: CG.1
+  text: Elevul va fi capabil să identifice transformările corpului prin creștere, folosind termeni simpli de anatomie
+- id: I.CS.2.1
+  cg: CG.2
+  text: Elevul va fi capabil să recunoască comportamentele sănătoase și comportamentele de risc
+- id: I.CS.2.2
+  cg: CG.2
+  text: Elevul va fi capabil să recunoască cazuri de violență și sentimentele asociate cu acestea
+- id: I.CS.2.3
+  cg: CG.2
+  text: Elevul va fi capabil să aplice corect normele igienico-sanitare
+- id: I.CS.2.4
+  cg: CG.2
+  text: Elevul va fi capabil să identifice rolul activității fizice și al odihnei în menținerea sănătății
+- id: I.CS.2.5
+  cg: CG.2
+  text: Elevul va fi capabil să comenteze situații de abuz, violență, accidente
+- id: I.CS.2.6
+  cg: CG.2
+  text: Elevul va fi capabil să utilizeze corect noțiuni privind calitatea produselor alimentare și a proceselor din mediul înconjurător
+- id: I.CS.2.7
+  cg: CG.2
+  text: Elevul va fi capabil să-și formeze reprezentări corecte asupra sinelui și celorlalți
+domenii:
+- id: D1
+  area: ed-fizica-sanatate
+  title: Noțiuni elementare de anatomie și fiziologie
+  items:
+  - 'Corpul uman: părți componente, localizarea organelor interne'
+  - Organele de simț
+  - Starea de sănătate și boala
+  - Creșterea și dezvoltarea în perioada copilăriei
+  - Abilități personale cu rol protector pentru sănătate
+- id: D2
+  area: ed-fizica-sanatate
+  title: Igiena personală
+  items:
+  - Igiena cavității bucale
+  - Igiena mâinilor și a unghiilor
+  - Igiena părului
+  - Igiena corpului
+  - Igiena îmbrăcămintei
+  - Igiena încălțămintei
+  - Boli cauzate de lipsa de igienă
+  - Gripa și virozele respiratorii
+  - Importanța igienei pentru sănătate
+- id: D3
+  area: ed-fizica-sanatate
+  title: Activitate și odihnă
+  items:
+  - Regimul de activitate și odihnă în perioada copilăriei
+  - 'Timpul liber: activități școlare și extrașcolare'
+- id: D4
+  area: ed-fizica-sanatate
+  title: Sănătatea mediului
+  items:
+  - Mediul înconjurător, mediu sănătos
+  - Curățenia în clasa și școala mea
+- id: D5
+  area: ed-fizica-sanatate
+  title: Sănătate mintală
+  items:
+  - Autocunoașterea
+  - Eu și ceilalți, locul meu în colectiv
+  - Diferiți și, totuși, la fel; solidaritatea cu persoanele cu nevoi
+  - Identificarea și controlul emoțiilor
+- id: D6
+  area: ed-fizica-sanatate
+  title: Sănătatea alimentației
+  items:
+  - Tipuri de alimente
+  - Termenul de valabilitate al alimentelor; reguli de păstrare
+  - Diversitatea alimentelor, condiție a sănătății
+- id: D7
+  area: ed-fizica-sanatate
+  title: Sănătatea reproducerii și a familiei
+  items:
+  - Eu și familia mea; roluri în familie
+  - Diferențele între fată și băiat (relații sociale)
+- id: D8
+  area: ed-fizica-sanatate
+  title: Consumul și abuzul de substanțe toxice
+  items:
+  - Substanțe dăunătoare sănătății
+- id: D9
+  area: ed-fizica-sanatate
+  title: Accidente, violență, abuz fizic
+  items:
+  - Modalități de prevenire a accidentelor
+  - Forme de agresivitate frecvente în mediul școlar
+  - Drepturile mele și drepturile colegilor
+concepte:
+- id: san.i-d1-1
+  domain: D1
+  title: 'Corpul uman: părți componente, localizarea organelor interne'
+  serves:
+  - I.CS.1.1
+  - I.CS.1.2
+  covers:
+  - D1.1
+- id: san.i-d1-2
+  domain: D1
+  title: Organele de simț
+  serves:
+  - I.CS.1.1
+  - I.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - san.i-d1-1
+- id: san.i-d1-3
+  domain: D1
+  title: Starea de sănătate și boala
+  serves:
+  - I.CS.1.1
+  - I.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - san.i-d1-2
+- id: san.i-d1-4
+  domain: D1
+  title: Creșterea și dezvoltarea în perioada copilăriei
+  serves:
+  - I.CS.1.1
+  - I.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - san.i-d1-3
+- id: san.i-d1-5
+  domain: D1
+  title: Abilități personale cu rol protector pentru sănătate
+  serves:
+  - I.CS.1.1
+  - I.CS.1.2
+  covers:
+  - D1.5
+  prerequisites:
+  - san.i-d1-4
+- id: san.i-d2-1
+  domain: D2
+  title: Igiena cavității bucale
+  serves:
+  - I.CS.2.3
+  covers:
+  - D2.1
+- id: san.i-d2-2
+  domain: D2
+  title: Igiena mâinilor și a unghiilor
+  serves:
+  - I.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - san.i-d2-1
+- id: san.i-d2-3
+  domain: D2
+  title: Igiena părului
+  serves:
+  - I.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - san.i-d2-2
+- id: san.i-d2-4
+  domain: D2
+  title: Igiena corpului
+  serves:
+  - I.CS.2.3
+  covers:
+  - D2.4
+  prerequisites:
+  - san.i-d2-3
+- id: san.i-d2-5
+  domain: D2
+  title: Igiena îmbrăcămintei
+  serves:
+  - I.CS.2.3
+  covers:
+  - D2.5
+  prerequisites:
+  - san.i-d2-4
+- id: san.i-d2-6
+  domain: D2
+  title: Igiena încălțămintei
+  serves:
+  - I.CS.2.3
+  covers:
+  - D2.6
+  prerequisites:
+  - san.i-d2-5
+- id: san.i-d2-7
+  domain: D2
+  title: Boli cauzate de lipsa de igienă
+  serves:
+  - I.CS.2.3
+  covers:
+  - D2.7
+  prerequisites:
+  - san.i-d2-6
+- id: san.i-d2-8
+  domain: D2
+  title: Gripa și virozele respiratorii
+  serves:
+  - I.CS.2.3
+  covers:
+  - D2.8
+  prerequisites:
+  - san.i-d2-7
+- id: san.i-d2-9
+  domain: D2
+  title: Importanța igienei pentru sănătate
+  serves:
+  - I.CS.2.3
+  covers:
+  - D2.9
+  prerequisites:
+  - san.i-d2-8
+- id: san.i-d3-1
+  domain: D3
+  title: Regimul de activitate și odihnă în perioada copilăriei
+  serves:
+  - I.CS.2.4
+  covers:
+  - D3.1
+- id: san.i-d3-2
+  domain: D3
+  title: 'Timpul liber: activități școlare și extrașcolare'
+  serves:
+  - I.CS.2.4
+  covers:
+  - D3.2
+  prerequisites:
+  - san.i-d3-1
+- id: san.i-d4-1
+  domain: D4
+  title: Mediul înconjurător, mediu sănătos
+  serves:
+  - I.CS.2.6
+  covers:
+  - D4.1
+- id: san.i-d4-2
+  domain: D4
+  title: Curățenia în clasa și școala mea
+  serves:
+  - I.CS.2.6
+  covers:
+  - D4.2
+  prerequisites:
+  - san.i-d4-1
+- id: san.i-d5-1
+  domain: D5
+  title: Autocunoașterea
+  serves:
+  - I.CS.2.7
+  covers:
+  - D5.1
+- id: san.i-d5-2
+  domain: D5
+  title: Eu și ceilalți, locul meu în colectiv
+  serves:
+  - I.CS.2.7
+  covers:
+  - D5.2
+  prerequisites:
+  - san.i-d5-1
+- id: san.i-d5-3
+  domain: D5
+  title: Diferiți și, totuși, la fel; solidaritatea cu persoanele cu nevoi
+  serves:
+  - I.CS.2.7
+  covers:
+  - D5.3
+  prerequisites:
+  - san.i-d5-2
+- id: san.i-d5-4
+  domain: D5
+  title: Identificarea și controlul emoțiilor
+  serves:
+  - I.CS.2.7
+  covers:
+  - D5.4
+  prerequisites:
+  - san.i-d5-3
+- id: san.i-d6-1
+  domain: D6
+  title: Tipuri de alimente
+  serves:
+  - I.CS.2.1
+  covers:
+  - D6.1
+- id: san.i-d6-2
+  domain: D6
+  title: Termenul de valabilitate al alimentelor; reguli de păstrare
+  serves:
+  - I.CS.2.1
+  covers:
+  - D6.2
+  prerequisites:
+  - san.i-d6-1
+- id: san.i-d6-3
+  domain: D6
+  title: Diversitatea alimentelor, condiție a sănătății
+  serves:
+  - I.CS.2.1
+  covers:
+  - D6.3
+  prerequisites:
+  - san.i-d6-2
+- id: san.i-d7-1
+  domain: D7
+  title: Eu și familia mea; roluri în familie
+  serves:
+  - I.CS.2.7
+  covers:
+  - D7.1
+- id: san.i-d7-2
+  domain: D7
+  title: Diferențele între fată și băiat (relații sociale)
+  serves:
+  - I.CS.2.7
+  covers:
+  - D7.2
+  prerequisites:
+  - san.i-d7-1
+- id: san.i-d8-1
+  domain: D8
+  title: Substanțe dăunătoare sănătății
+  serves:
+  - I.CS.2.1
+  covers:
+  - D8.1
+- id: san.i-d9-1
+  domain: D9
+  title: Modalități de prevenire a accidentelor
+  serves:
+  - I.CS.2.2
+  - I.CS.2.5
+  covers:
+  - D9.1
+- id: san.i-d9-2
+  domain: D9
+  title: Forme de agresivitate frecvente în mediul școlar
+  serves:
+  - I.CS.2.2
+  - I.CS.2.5
+  covers:
+  - D9.2
+  prerequisites:
+  - san.i-d9-1
+- id: san.i-d9-3
+  domain: D9
+  title: Drepturile mele și drepturile colegilor
+  serves:
+  - I.CS.2.2
+  - I.CS.2.5
+  covers:
+  - D9.3
+  prerequisites:
+  - san.i-d9-2

@@ -1,0 +1,135 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (not an approved text), Anexa nr. 172, 21 May 2026. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rom-cs-stsoc-xii
+  country: RO
+  lang: ro
+  discipline: rom
+  variant: cs
+  title: Limba și literatura română, clasa a XII-a, TC + CS, științe sociale
+  grades:
+  - XII
+  hours_per_week:
+    XII: 4
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 172: Programa școlară pentru disciplina Limba și literatura română, clasele a X-a – a XII-a, TC + CS, filiera teoretică, profil umanist, specializarea științe sociale (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_172_Limba_%C8%99i_literatura_rom%C3%A2n%C4%83_X_XII_TC_CS_%C8%98tiin%C8%9Be%20Sociale.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as plain text (pdftotext -layout of the rocnee.eu consultation PDF, Anexa nr. 172, 21 May 2026; no order number in the document), not through a summarising reader. This is a consultation project, not an approved text: it was not compared with any approved edition and may change. Read for class XII: the three general competences, all CS (verbatim; extraction line breaks removed, cedilla letters normalised) and the content table (period or section titles, with forms and concepts condensed by the project and restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). Not extracted: the learning-activity examples and the methodological suggestions. Hours per week as stated in the presentation note: 2 ore TC + 2 ore CS. Hours: the TC hours plus the CS hours (3 TC + 1 CS = 4 in class X; 2 TC + 2 CS = 4 in XI and XII). Concept-to-CS links are the project's own layer. The lesson is an AI draft and has not been reviewed by a teacher."
+competente_generale:
+- id: CG.1
+  text: Interpretarea formelor literare în dinamica lor pentru dezvoltarea sensibilității și a exprimării culturale
+- id: CG.2
+  text: Integrarea fenomenelor literare românești în contexte socioculturale transnaționale pentru dezvoltarea reflexivității și a gândirii critice
+- id: CG.3
+  text: Valorificarea resurselor limbii și a variației formelor acesteia pentru receptarea, evaluarea și producerea mesajelor orale și scrise, prin raportare la intenția comunicativă, la contextul comunicării și la normă
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Evaluarea relațiilor dintre teme, forme și modalități de expresie din mai multe epoci literare pentru a evidenția continuități și transformări în literatură
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Folosirea adecvată a strategiilor de comprehensiune și de analiză pentru a prezenta diversitatea temelor și a formelor literare
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Interpretarea diverselor reprezentări literare ale experiențelor umane pentru a le integra în analize critice și reflecții personale
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Interpretarea fenomenelor literare românești în context transnațional, din perspectivă diacronică și sincronică, pentru evidențierea viziunii despre lume și om
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Argumentarea modului în care literatura și alte forme de artă reprezintă și modelează mentalitățile diferitelor epoci, pentru a înțelege relevanța acestora în contextul personal al cititorilor
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Evaluarea formelor de variație a limbii în contextul multilingvismului și al multiculturalismului pentru conștientizarea diversității lingvistice
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Utilizarea conștientă a regulilor de punctuație în redactarea de mesaje diverse
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Crearea de mesaje clare, coerente și adecvate situației de comunicare, cu respectarea specificului canalului de comunicare oral/scris/digital
+- id: XII.CS.3.4
+  cg: CG.3
+  text: Recunoașterea relației dintre limbă, identitate și putere socială, prin identificarea atitudinilor lingvistice, a stereotipurilor și a funcțiilor variației lingvistice în contexte de comunicare diverse
+- id: XII.CS.3.5
+  cg: CG.3
+  text: Utilizarea instrumentelor digitale în analiza textului
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Literatură
+  items:
+  - 'A doua jumătate a secolului al XX-lea (II): ultimul deceniu al comunismului românesc; practici literare contestatare; optzecismul; poemul postmodernist, proza scurtă'
+  - 'Perioada contemporană: postcomunismul românesc; literatura exilului; circulația literaturii române în traducere; literatura din Republica Moldova și din diaspora'
+  - 'Literatura ca formă de cunoaștere a lumii și a omului: condiția și natura umană; memoria culturală; epicul, liricul, dramaticul; instituții literare: grupări, generații'
+- id: D2
+  area: Limbă și comunicare
+  title: Limba română
+  items:
+  - 'Identitate lingvistică și culturală: multilingvism (schimbarea de cod, calc lingvistic, adaptarea neologismelor); ideologie și reprezentări despre limbă'
+  - 'Construcția enunțului: punctuația și structura sintactică; lexic și sens (analiza lexico-semantică, relații semantice și lexicale, creativitate lexicală)'
+  - 'Comunicare scrisă și digitală: sinteza; mediul online (interactivitate, multimodalitate); strategii de lectură a textului digital; postarea și podcastul'
+concepte:
+- id: rom.ssxii-d1-1
+  domain: D1
+  title: 'A doua jumătate a secolului al XX-lea (II): ultimul deceniu al comunismului românesc; practici literare contestatare; optzecismul; poemul postmodernist, proza scurtă'
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.1
+  - XII.CS.2.2
+  covers:
+  - D1.1
+- id: rom.ssxii-d1-2
+  domain: D1
+  title: 'Perioada contemporană: postcomunismul românesc; literatura exilului; circulația literaturii române în traducere; literatura din Republica Moldova și din diaspora'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rom.ssxii-d1-1
+- id: rom.ssxii-d1-3
+  domain: D1
+  title: 'Literatura ca formă de cunoaștere a lumii și a omului: condiția și natura umană; memoria culturală; epicul, liricul, dramaticul; instituții literare: grupări, generații'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - rom.ssxii-d1-2
+- id: rom.ssxii-d2-1
+  domain: D2
+  title: 'Identitate lingvistică și culturală: multilingvism (schimbarea de cod, calc lingvistic, adaptarea neologismelor); ideologie și reprezentări despre limbă'
+  serves:
+  - XII.CS.3.1
+  - XII.CS.3.4
+  covers:
+  - D2.1
+- id: rom.ssxii-d2-2
+  domain: D2
+  title: 'Construcția enunțului: punctuația și structura sintactică; lexic și sens (analiza lexico-semantică, relații semantice și lexicale, creativitate lexicală)'
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rom.ssxii-d2-1
+- id: rom.ssxii-d2-3
+  domain: D2
+  title: 'Comunicare scrisă și digitală: sinteza; mediul online (interactivitate, multimodalitate); strategii de lectură a textului digital; postarea și podcastul'
+  serves:
+  - XII.CS.3.3
+  - XII.CS.3.5
+  covers:
+  - D2.3
+  prerequisites:
+  - rom.ssxii-d2-2

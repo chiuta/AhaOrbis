@@ -1,0 +1,425 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-contrabas-253-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Contrabas (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Contrabas (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 253 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 253
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 5 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 253) and extracted by script. Domains are the left column of the content table and items its first-level bullets (6 + 2 + 6 items in the 3 content domains, then the repertoire-suggestions table as domains D4-D10 with one work per item: 2, 4, 4, 6, 3, 8, 3; re-checked on 2026-12-01 against the text of annex 253, class IX; merged lists split; the question marks in the two orchestral-study items are in the source). The source has no CS 2.2 in class IX (CS 1.1-1.3, 2.1, 2.3). Concept-to-CS links are the project's own layer (each concept serves the CS its content realises; every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Aplicarea combinațiilor ritmice, melodice și dinamice, corelate cu folosirea mai multor poziții pe contrabas
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea mesajului muzical în lucrările studiate și utilizarea acestuia ca bază pentru interpretarea expresivă
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Rezolvarea problemelor tehnice specifice lucrărilor abordate și perfecționarea emisiei sonore
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Reprezentarea elementelor de dinamică și agogică, precum și a termenilor de expresie prin diversificarea sonorității.
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Pregătirea repertoriului pentru prezentarea în public
+domenii:
+- id: D1
+  area: Arte
+  title: Dezvoltarea și consolidarea tehnici instrumentale
+  items:
+  - poziția corpului și ergonomia interpretării; adaptarea posturii la cerințele tehnice
+  - poziționarea echilibrată a mâinilor și a degetelor, adaptarea posturii la contrabas
+  - priza arcușului, presiunea și punctul de contact, rolul specific al fiecărui deget – controlul trăsăturii
+  - explorarea și fixarea pozițiilor pe tastieră și a schimbărilor de poziție
+  - fixarea poziției mâinii stângi în toate cele 7 poziții, coordonarea mâinilor și consolidarea intonației
+  - adaptarea tehnicii de arcuș la diferite cerințe stilistice și interpretative
+- id: D2
+  area: Arte
+  title: Aplicarea limbajului muzical în interpretare
+  items:
+  - 'caracteristicile tehnice și acustice ale contrabasului: sunet, registru, expresivitate, specific stilistic'
+  - caracteristici de limbaj muzical pe fragmente muzicale simple din epoci diferite, cu adaptarea mijloacelor tehnice la caracterul lucrării
+- id: D3
+  area: Arte
+  title: Creativitate și identitate interpretativă
+  items:
+  - tehnici de concentrare și de gestionarea emoțiilor
+  - colaborarea cu corepetitorul și/sau alte instrumente
+  - 'construirea unei interpretări personale: intenție artistică, coerență, mesaj'
+  - stiluri interpretative specifice (baroc, clasic, romantic, modern)
+  - dezvoltarea prezenței scenice și a capacității de comunicare prin muzică
+  - reflecție critică asupra propriei evoluții interpretative
+- id: D4
+  area: Arte
+  title: Game
+  items:
+  - Ștefan Thomasz - Gamele majore și minore melodice - (ed. String Virtuoso), https://stringvirtuoso.com/collections/stefan-thomasz
+  - 'Franz Simandl - Gamele minore cu studiile respective: la minor, mi minor, si minor, fa diez minor, do diez minor, sol minor (din caietul II)'
+- id: D5
+  area: Arte
+  title: Studii
+  items:
+  - Franz Simandl, caietul III – studiul în Si bemol major și Fa major, cu respectivele modele de arcuș
+  - 'Franz Simandl, caietul II: terța, cvarta, cvinta, cu exercițiile și studiile respective'
+  - Franz Simandl – 30 de studii, nr. 20–30
+  - Storch-Hrabe – 32 de studii, nr. 1–7
+- id: D6
+  area: Arte
+  title: Sonate și sonatine
+  items:
+  - Benedetto Marcello – Sonata Nr. 2
+  - Ludwig van Beethoven – Sonatină
+  - Bernhard Romberg – Sonata in mi minor , op. 38 nr. 1 (transc. și adapt. acordaj solo, Săndel Smărăndescu)
+  - Joseph Haydn – Sonata (adapt. Octavian Ralea)
+- id: D7
+  area: Arte
+  title: Concerte și concertino
+  items:
+  - Antonio Vivaldi – Concert în Sol major
+  - Jean-Baptiste Breval – Concertino în La major
+  - Antonio Vivaldi – Concert în Si bemol major
+  - Antonio Vivaldi – Concert în La minor, p. I
+  - Friedrich Seitz – Concert nr. 2 (transcripție de la vioară)
+  - Oskar Rieding - Concert în si minor , p. I (transcripție de la vioară)
+- id: D8
+  area: Arte
+  title: Studii de orchestră
+  items:
+  - Wolfgang Amadeus Mozart – Simfonia nr. 40 în sol minor, K. 550
+  - Ludwig van Beethoven – Simfonia nr. 1 în Do major (ce anume?)
+  - Franz Schubert – Simfonia nr. 8 în si minor, „Neterminata” (ce anume?)
+- id: D9
+  area: Arte
+  title: Piese din literatura universală
+  items:
+  - Johann Sebastian Bach – Menuet în Mi major
+  - Johann Sebastian Bach – Gavotă în Do major
+  - Johann Sebastian Bach – Preludiul I și II
+  - Ludwig van Beethoven – Contradans I și II
+  - Zoltán Gárdonyi – Suita Nr. 1 in stil vechi
+  - Johan Ernst Galliard – Cântec de leagăn
+  - Camille Saint-Saëns – ,,Elefantul”
+  - Joachim Raff – Tarantela
+- id: D10
+  area: Arte
+  title: Piese din literatura românească
+  items:
+  - Alexandru Pașcanu – Melodie (transcripție de la vioară)
+  - Doru Popovici – Colind
+  - Gabriel Mălăncioiu – Hercules Kalimba din ciclul de miniaturi Curly Myths (Universal Edition) https://www.universaledition.com/en/Curly-myths/P0259229
+concepte:
+- id: ins.contrabas-253-ix-d1-1
+  domain: D1
+  title: poziția corpului și ergonomia interpretării; adaptarea posturii la cerințele tehnice; poziționarea echilibrată a mâinilor și a degetelor, adaptarea posturii la contrabas; priza arcușului, presiunea și punctul de contact, rolul specific al fiecărui deget – controlul trăsăturii; explorarea și fixarea pozițiilor pe tastieră și a schimbărilor de poziție; fixarea poziției mâinii stângi în toate cele 7 poziții, coordonarea mâinilor și consolidarea intonației; adaptarea tehnicii de arcuș la diferite cerințe stilistice și interpretative
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+- id: ins.contrabas-253-ix-d2-1
+  domain: D2
+  title: 'caracteristicile tehnice și acustice ale contrabasului: sunet, registru, expresivitate, specific stilistic; caracteristici de limbaj muzical pe fragmente muzicale simple din epoci diferite, cu adaptarea mijloacelor tehnice la caracterul lucrării'
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D2.1
+  - D2.2
+- id: ins.contrabas-253-ix-d3-1
+  domain: D3
+  title: 'tehnici de concentrare și de gestionarea emoțiilor; colaborarea cu corepetitorul și/sau alte instrumente; construirea unei interpretări personale: intenție artistică, coerență, mesaj; stiluri interpretative specifice (baroc, clasic, romantic, modern); dezvoltarea prezenței scenice și a capacității de comunicare prin muzică; reflecție critică asupra propriei evoluții interpretative'
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  - D3.5
+  - D3.6
+- id: ins.contrabas-253-ix-d4-1
+  domain: D4
+  title: Ștefan Thomasz - Gamele majore și minore melodice - (ed. String Virtuoso), https://stringvirtuoso.com/collections/stefan-thomasz
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.1
+- id: ins.contrabas-253-ix-d4-2
+  domain: D4
+  title: 'Franz Simandl - Gamele minore cu studiile respective: la minor, mi minor, si minor, fa diez minor, do diez minor, sol minor (din caietul II)'
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D4.2
+  prerequisites:
+  - ins.contrabas-253-ix-d4-1
+- id: ins.contrabas-253-ix-d5-1
+  domain: D5
+  title: Franz Simandl, caietul III – studiul în Si bemol major și Fa major, cu respectivele modele de arcuș
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D5.1
+- id: ins.contrabas-253-ix-d5-2
+  domain: D5
+  title: 'Franz Simandl, caietul II: terța, cvarta, cvinta, cu exercițiile și studiile respective'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D5.2
+  prerequisites:
+  - ins.contrabas-253-ix-d5-1
+- id: ins.contrabas-253-ix-d5-3
+  domain: D5
+  title: Franz Simandl – 30 de studii, nr. 20–30
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D5.3
+  prerequisites:
+  - ins.contrabas-253-ix-d5-2
+- id: ins.contrabas-253-ix-d5-4
+  domain: D5
+  title: Storch-Hrabe – 32 de studii, nr. 1–7
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D5.4
+  prerequisites:
+  - ins.contrabas-253-ix-d5-3
+- id: ins.contrabas-253-ix-d6-1
+  domain: D6
+  title: Benedetto Marcello – Sonata Nr. 2
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D6.1
+- id: ins.contrabas-253-ix-d6-2
+  domain: D6
+  title: Ludwig van Beethoven – Sonatină
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ins.contrabas-253-ix-d6-1
+- id: ins.contrabas-253-ix-d6-3
+  domain: D6
+  title: Bernhard Romberg – Sonata in mi minor , op. 38 nr. 1 (transc. și adapt. acordaj solo, Săndel Smărăndescu)
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D6.3
+  prerequisites:
+  - ins.contrabas-253-ix-d6-2
+- id: ins.contrabas-253-ix-d6-4
+  domain: D6
+  title: Joseph Haydn – Sonata (adapt. Octavian Ralea)
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D6.4
+  prerequisites:
+  - ins.contrabas-253-ix-d6-3
+- id: ins.contrabas-253-ix-d7-1
+  domain: D7
+  title: Antonio Vivaldi – Concert în Sol major
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D7.1
+- id: ins.contrabas-253-ix-d7-2
+  domain: D7
+  title: Jean-Baptiste Breval – Concertino în La major
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D7.2
+  prerequisites:
+  - ins.contrabas-253-ix-d7-1
+- id: ins.contrabas-253-ix-d7-3
+  domain: D7
+  title: Antonio Vivaldi – Concert în Si bemol major
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.3
+  prerequisites:
+  - ins.contrabas-253-ix-d7-2
+- id: ins.contrabas-253-ix-d7-4
+  domain: D7
+  title: Antonio Vivaldi – Concert în La minor, p. I
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D7.4
+  prerequisites:
+  - ins.contrabas-253-ix-d7-3
+- id: ins.contrabas-253-ix-d7-5
+  domain: D7
+  title: Friedrich Seitz – Concert nr. 2 (transcripție de la vioară)
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D7.5
+  prerequisites:
+  - ins.contrabas-253-ix-d7-4
+- id: ins.contrabas-253-ix-d7-6
+  domain: D7
+  title: Oskar Rieding - Concert în si minor , p. I (transcripție de la vioară)
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D7.6
+  prerequisites:
+  - ins.contrabas-253-ix-d7-5
+- id: ins.contrabas-253-ix-d8-1
+  domain: D8
+  title: Wolfgang Amadeus Mozart – Simfonia nr. 40 în sol minor, K. 550
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D8.1
+- id: ins.contrabas-253-ix-d8-2
+  domain: D8
+  title: Ludwig van Beethoven – Simfonia nr. 1 în Do major (ce anume?)
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D8.2
+  prerequisites:
+  - ins.contrabas-253-ix-d8-1
+- id: ins.contrabas-253-ix-d8-3
+  domain: D8
+  title: Franz Schubert – Simfonia nr. 8 în si minor, „Neterminata” (ce anume?)
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D8.3
+  prerequisites:
+  - ins.contrabas-253-ix-d8-2
+- id: ins.contrabas-253-ix-d9-1
+  domain: D9
+  title: Johann Sebastian Bach – Menuet în Mi major
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D9.1
+- id: ins.contrabas-253-ix-d9-2
+  domain: D9
+  title: Johann Sebastian Bach – Gavotă în Do major
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D9.2
+  prerequisites:
+  - ins.contrabas-253-ix-d9-1
+- id: ins.contrabas-253-ix-d9-3
+  domain: D9
+  title: Johann Sebastian Bach – Preludiul I și II
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D9.3
+  prerequisites:
+  - ins.contrabas-253-ix-d9-2
+- id: ins.contrabas-253-ix-d9-4
+  domain: D9
+  title: Ludwig van Beethoven – Contradans I și II
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D9.4
+  prerequisites:
+  - ins.contrabas-253-ix-d9-3
+- id: ins.contrabas-253-ix-d9-5
+  domain: D9
+  title: Zoltán Gárdonyi – Suita Nr. 1 in stil vechi
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D9.5
+  prerequisites:
+  - ins.contrabas-253-ix-d9-4
+- id: ins.contrabas-253-ix-d9-6
+  domain: D9
+  title: Johan Ernst Galliard – Cântec de leagăn
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D9.6
+  prerequisites:
+  - ins.contrabas-253-ix-d9-5
+- id: ins.contrabas-253-ix-d9-7
+  domain: D9
+  title: Camille Saint-Saëns – ,,Elefantul”
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D9.7
+  prerequisites:
+  - ins.contrabas-253-ix-d9-6
+- id: ins.contrabas-253-ix-d9-8
+  domain: D9
+  title: Joachim Raff – Tarantela
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D9.8
+  prerequisites:
+  - ins.contrabas-253-ix-d9-7
+- id: ins.contrabas-253-ix-d10-1
+  domain: D10
+  title: Alexandru Pașcanu – Melodie (transcripție de la vioară)
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D10.1
+- id: ins.contrabas-253-ix-d10-2
+  domain: D10
+  title: Doru Popovici – Colind
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D10.2
+  prerequisites:
+  - ins.contrabas-253-ix-d10-1
+- id: ins.contrabas-253-ix-d10-3
+  domain: D10
+  title: Gabriel Mălăncioiu – Hercules Kalimba din ciclul de miniaturi Curly Myths (Universal Edition) https://www.universaledition.com/en/Curly-myths/P0259229
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D10.3
+  prerequisites:
+  - ins.contrabas-253-ix-d10-2

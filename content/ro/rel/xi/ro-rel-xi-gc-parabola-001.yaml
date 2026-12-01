@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-gc-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-gc-parabola-001
+title: 'Apostolii: de la Înviere la vestire'
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: apostoli-curaj-propriu
+  description: Elevul crede că apostolii au vestit Evanghelia din curaj propriu, fără legătură cu Învierea și Rusaliile.
+- id: pavel-unul-din-doisprezece
+  description: Elevul crede că Pavel a fost unul dintre cei Doisprezece aleși de Isus în timpul vieții Sale pământești.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce mesaj spune Pavel că a primit și l-a transmis, în 1 Corinteni 15:3-4?
+  options:
+  - id: a
+    text: Doar un cod de învățături morale, fără evenimente
+    feedback: 'Pavel pune în centru un eveniment: moartea și învierea lui Hristos.'
+  - id: b
+    text: Hristos a murit, a fost îngropat și a înviat
+  - id: c
+    text: Că Isus s-a înălțat la cer fără a muri înainte
+    feedback: Textul spune că Hristos a murit și a înviat.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: nucleul mărturiei apostolice este moartea și învierea lui Hristos.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce s-a întâmplat la Rusalii, în Fapte 2?
+  options:
+  - id: a
+    text: Duhul Sfânt a coborât peste apostoli, iar Petru a vorbit
+  - id: b
+    text: Isus s-a înălțat la cer de pe Muntele Măslinilor
+    feedback: Înălțarea este relatată în Fapte 1.
+  - id: c
+    text: Apostolii au început să predice din propriul curaj, fără vreo legătură cu Învierea
+    feedback: Curajul lor vine din întâlnirea cu Cel Înviat și din darul Duhului Sfânt, primit la Rusalii.
+    misconception: apostoli-curaj-propriu
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: după Rusalii, apostolii au început să vestească Evanghelia fără teamă.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Cuvântul **apostol** înseamnă „trimis”. Cei Doisprezece, completați cu Matia (Fapte 1:26), au văzut pe Cel Înviat; Pavel a fost chemat mai târziu, pe drumul Damascului. Petru și Ioan spun: „Nu putem să nu vorbim despre ceea ce am văzut și am auzit” (Fapte 4:20). În tradiția catolică, credința Bisericii se numește apostolică, pentru că se sprijină pe mărturia apostolilor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Cine a fost Pavel din Tars?
+  options:
+  - id: a
+    text: Unul dintre cei Doisprezece, aleși de Isus înainte de moartea Sa
+    feedback: Pavel nu era printre cei Doisprezece; Matia a fost ales în locul lui Iuda.
+    misconception: pavel-unul-din-doisprezece
+  - id: b
+    text: Apostol chemat după Înviere, pe drumul Damascului
+  - id: c
+    text: Un ucenic care L-a însoțit pe Isus în Galileea și la Ierusalim
+    feedback: Potrivit Noului Testament, Pavel nu a făcut parte dintre ucenicii care L-au însoțit pe Isus; a fost chemat după Înviere.
+    misconception: pavel-unul-din-doisprezece
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Pavel a fost chemat după Înviere și a vestit Evanghelia neamurilor.'
+  review_card: true
+serves:
+- XI.CS.1.1

@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-ix-fus-orar-longitudine-001
+title: Longitudinea și ora locală
+lang: ro
+programme: ro-geo-tc-ix
+grade: IX
+concepts:
+- geo.d1-3
+serves:
+- IX.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: longitudine-ora
+  description: Elevul confundă linia de 0° latitudine (Ecuatorul) cu meridianul zero (0° longitudine).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: 'Linia imaginară de 0° latitudine se numește:'
+  options:
+  - id: a
+    text: Ecuator
+  - id: b
+    text: meridianul zero
+    feedback: Meridianul zero este 0° longitudine.
+    misconception: longitudine-ora
+  - id: c
+    text: Tropicul Racului
+    feedback: Se află la aproximativ 23,5° N.
+  answer:
+    correct:
+    - a
+  on_correct: Ecuatorul împarte Globul în două emisfere.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Pământul face o rotație de 360° în 24 h. Câte grade de longitudine corespund unei ore?
+  answer:
+    value: 15
+  verify:
+    sympy: 360/24
+  hints:
+  - Împarte 360 la 24.
+  on_correct: 360/24 = 15° pe oră.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: '**Latitudinea** se măsoară de la Ecuator (0°) spre poli (90°). **Longitudinea** se măsoară de la meridianul Greenwich (0°) spre est și vest, până la 180°. Diferența de **15°** de longitudine corespunde unei ore de timp solar.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Două localități diferă cu **45°** în longitudine. Care este diferența de timp solar, în ore?
+  answer:
+    value: 3
+  verify:
+    sympy: 45/15
+  hints:
+  - Folosește 15° pe oră.
+  on_correct: 45/15 = 3 ore.
+  review_card: true

@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-sk-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-diacritice-slovaca-001
+title: Semnele diacritice ale limbii slovace
+concepts:
+- lmt.sk-d2-2
+misconceptions:
+- id: slovaca-ceha
+  description: Elevul confundă alfabetul slovac cu cel ceh sau amestecă denumirile semnelor diacritice slovace (mäkčeň, dĺžeň, vokáň).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care dintre aceste litere există în alfabetul slovac, dar nu și în cel ceh?
+  options:
+  - id: a
+    text: ů
+    feedback: ů este literă cehă; nu există în slovacă.
+    misconception: slovaca-ceha
+  - id: b
+    text: ř
+    feedback: ř este literă cehă; nu există în slovacă.
+    misconception: slovaca-ceha
+  - id: c
+    text: ô
+  answer:
+    correct:
+    - c
+  on_correct: ô există în slovacă (alături de ä, ĺ, ŕ).
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Cum se numește în slovacă semnul din literele š, č, ž, ľ (în ľ apare sub altă formă)?
+  options:
+  - id: a
+    text: dĺžeň
+    feedback: Dĺžeň este accentul ascuțit al vocalelor lungi (á, é, í).
+    misconception: slovaca-ceha
+  - id: b
+    text: vokáň
+    feedback: Vokáň este semnul din ô.
+    misconception: slovaca-ceha
+  - id: c
+    text: mäkčeň
+  answer:
+    correct:
+    - c
+  on_correct: Mäkčeň corespunde lui háček din cehă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: 'În slovacă: **mäkčeň** (š, č, ž, ď, ť, ň), **dĺžeň** (á, é, í, ó, ú, ý, ĺ, ŕ), **vokáň** (ô) și **dve bodky** (ä).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Ce semn marchează vocalele lungi á, é, í în slovacă?
+  options:
+  - id: a
+    text: dĺžeň
+  - id: b
+    text: mäkčeň
+    feedback: Mäkčeň este semnul din š, č, ž.
+    misconception: slovaca-ceha
+  - id: c
+    text: vokáň
+    feedback: Vokáň apare doar în ô.
+    misconception: slovaca-ceha
+  answer:
+    correct:
+    - a
+  on_correct: Dĺžeň marchează lungimea vocalei.
+  review_card: true
+serves:
+- IX.CS.2.1

@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ebraica-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-registru-he-001
+title: Structura unui argument
+concepts:
+- lmt.ebraica-d2-1
+misconceptions:
+- id: parere-argument
+  description: Elevul crede că o părere repetată sau reformulată, ori un enunț fără legătură cu teza, este un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: La o dezbatere, tema este „Elevii să poarte uniformă”. Care enunț este un argument, nu doar o părere?
+  options:
+  - id: a
+    text: Uniforma e bună, pentru că reduce diferențele dintre elevi.
+    misconception: parere-argument
+  - id: b
+    text: Sunt sigur că uniforma e bună și nu mă las convins.
+    feedback: Fermitatea nu este un motiv.
+    misconception: parere-argument
+  - id: c
+    text: Uniforma e bună, fiindcă așa spun toți colegii mei.
+    feedback: Opinia multora nu explică de ce e bună uniforma; lipsește un motiv.
+  answer:
+    correct:
+    - a
+  on_correct: Argumentul susține teza printr-un motiv (*pentru că…*).
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Pune în ordine părțile intervenției tale într-o dezbatere.
+  items:
+  - id: e1
+    text: Formularea tezei
+  - id: e2
+    text: Argumentul cu exemplu
+  - id: e3
+    text: Răspunsul la obiecția adversarului
+  - id: e4
+    text: Concluzia
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Intervenția pornește de la teză, o susține prin argument, răspunde obiecției și se încheie cu o concluzie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'Într-o dezbatere, **argumentul** leagă teza de un motiv și de un exemplu, iar **contraargumentul** este răspunsul la obiecția adversarului. În ebraică, motivul se introduce cu *כי* („pentru că”), exemplul cu *לדוגמה* („de exemplu”), obiecția sau contrastul cu *אבל* („dar”), iar concluzia cu *לכן* („deci”).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Adversarul spune că uniforma limitează libertatea de exprimare. Cum răspunzi într-o dezbatere?
+  options:
+  - id: a
+    text: Repet teza mai tare, fără alte motive
+    feedback: Repetarea nu răspunde obiecției.
+    misconception: parere-argument
+  - id: b
+    text: Recunosc obiecția și arăt de ce motivul meu rămâne valabil
+    misconception: parere-argument
+  - id: c
+    text: Schimb subiectul spre alt aspect al uniformei
+    feedback: Ocolirea obiecției slăbește argumentația.
+  answer:
+    correct:
+    - b
+  on_correct: Un contraargument reia obiecția și arată de ce teza rămâne întemeiată.
+  review_card: true
+serves:
+- XI.CS.2.1

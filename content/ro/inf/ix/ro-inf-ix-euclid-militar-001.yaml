@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-inf-cs-militar-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-inf-ix-euclid-militar-001
+title: Algoritmul lui Euclid pentru cel mai mare divizor comun
+concepts:
+- inf.ix-d2-2
+- inf.ix-d2-1
+misconceptions:
+- id: euclid-rest-zero
+  description: Elevul crede că rezultatul algoritmului lui Euclid este ultimul rest calculat, adică $0$, în loc de ultimul rest nenul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Algoritmul lui Euclid cu împărțiri repetate se oprește când restul devine $0$. Care valoare este atunci cel mai mare divizor comun?
+  options:
+  - id: a
+    text: Restul final, adică $0$
+    feedback: $0$ este condiția de oprire; cel mai mare divizor comun este valoarea de dinaintea lui.
+    misconception: euclid-rest-zero
+  - id: b
+    text: Câtul ultimei împărțiri
+    feedback: Câtul nu intră în rezultat; contează împărțitorul și restul.
+  - id: c
+    text: Ultimul rest nenul
+  answer:
+    correct:
+    - c
+  on_correct: La ultimul pas, împărțitorul divide exact deîmpărțitul; acesta este $\gcd$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Un panou dreptunghiular de $126\ \text{cm}\times84\ \text{cm}$ se acoperă exact cu plăci pătrate identice, cât mai mari. Care este latura plăcii, în cm? (Este $\gcd(126,84)$.)
+  answer:
+    value: 42
+  verify:
+    sympy: gcd(126,84)
+  hints:
+  - Împarte $126$ la $84$ și continuă cu împărțitorul și restul.
+  on_correct: $126=1\cdot84+42$, $84=2\cdot42+0$, deci latura este $42\ \text{cm}$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: '**Algoritmul lui Euclid**, în pseudocod: cât timp $b\ne0$ se execută $r\leftarrow a\bmod b$, $a\leftarrow b$, $b\leftarrow r$; la final $a$ conține $\gcd$. Variabilele $a$, $b$, $r$ sunt date simple, iar numărul de iterații este mic: restul scade strict la fiecare pas, deci algoritmul se termină.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Câte împărțiri se execută (inclusiv cea cu rest $0$) pentru a calcula $\gcd(252,105)$ cu algoritmul lui Euclid?
+  answer:
+    value: 3
+  verify:
+    sympy: '3'
+  hints:
+  - Scrie fiecare pas sub forma $a=c\cdot b+r$ și numără-i pe toți, până la restul $0$.
+  on_correct: '$252=2\cdot105+42$, $105=2\cdot42+21$, $42=2\cdot21+0$: $3$ împărțiri, iar $\gcd=21$.'
+serves:
+- IX.CS.1.2

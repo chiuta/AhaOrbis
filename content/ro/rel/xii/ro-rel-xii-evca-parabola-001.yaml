@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-evca-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-evca-parabola-001
+title: Imaginea omului în pilda fiului risipitor
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: om-doar-performanta
+  description: Elevul crede că valoarea omului depinde doar de reușitele și de performanțele lui.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce face fiul mai tânăr la începutul pildei din Luca 15:11-13?
+  options:
+  - id: a
+    text: cere partea de avere și pleacă
+  - id: b
+    text: rămâne acasă și lucrează lângă tatăl său, ca fiul mai mare
+    feedback: Rămâne acasă fiul mai mare, nu cel tânăr.
+  - id: c
+    text: își cere iertare tatălui chiar înainte de a pleca
+    feedback: Cererea de iertare vine mai târziu, după ce își pierde averea.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: fiul își folosește libertatea cerând și plecând, iar alegerea are urmări.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce se spune în Luca 15:17 despre momentul în care fiul flămând se gândește la casa tatălui?
+  options:
+  - id: a
+    text: că a hotărât să se răzbune pe tatăl
+    feedback: Pilda nu spune așa ceva.
+  - id: b
+    text: că „și-a venit în fire”
+  - id: c
+    text: că a decis să rămână departe, fiind mândru
+    feedback: Textul spune că a hotărât să se întoarcă.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: întoarcerea începe cu reflecția asupra propriei situații.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'În viața de zi cu zi, omul este adesea prezentat prin ce **produce**, ce **consumă** sau cum **arată** în fața altora. Pilda fiului risipitor oferă o altă imagine: omul este **liber**, poate **greși** și poate **să se întoarcă**, iar tatăl îl primește înapoi ca fiu. Într-o lectură evanghelică, este imaginea omului ca fiu iubit, nu ca instrument de performanță.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Care imagine a omului reiese din pilda fiului risipitor?
+  options:
+  - id: a
+    text: Omul valorează exact cât reușește să producă și să câștige
+    feedback: Tatăl nu îl primește pe fiu în funcție de ce a realizat, ci ca fiu.
+    misconception: om-doar-performanta
+  - id: b
+    text: Omul liber poate greși, dar este primit înapoi
+  - id: c
+    text: Omul nu poate alege nimic, totul este stabilit dinainte
+    feedback: Fiul alege atât plecarea, cât și întoarcerea.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: pilda arată omul între libertate, greșeală și primire.'
+  review_card: true
+serves:
+- XII.CS.1.1

@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-inf-cs-sn-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-inf-ix-euclid-sn-001
+title: Algoritmul lui Euclid într-o problemă de laborator
+concepts:
+- inf.ix-d2-2
+- inf.ix-d2-1
+misconceptions:
+- id: cmmdc-cmmmc
+  description: Elevul confundă cel mai mare divizor comun cu cel mai mic multiplu comun.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Ai $126$ ml de soluție A și $84$ ml de soluție B, pe care le împarți în porții egale, cât mai mari, fără rest. Ce valoare calculezi cu algoritmul lui Euclid?
+  options:
+  - id: a
+    text: cel mai mare divizor comun al lui $126$ și $84$
+  - id: b
+    text: cel mai mic multiplu comun al lui $126$ și $84$
+    feedback: Multiplul comun ar da o cantitate mai mare decât ambele volume, nu o porție care încape în amândouă.
+    misconception: cmmdc-cmmmc
+  - id: c
+    text: suma $126+84$
+    feedback: Suma nu spune nimic despre porții egale; Euclid lucrează cu resturi.
+  answer:
+    correct:
+    - a
+  on_correct: Porția maximă este cel mai mare divizor comun, pe care Euclid îl află prin împărțiri repetate.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Care este porția maximă, în ml, calculată cu algoritmul lui Euclid pentru $126$ și $84$?
+  answer:
+    value: 42
+  verify:
+    sympy: gcd(126,84)
+  hints:
+  - Împarte $126$ la $84$, apoi continuă cu împărțitorul și restul.
+  on_correct: $126=1\cdot84+42$, $84=2\cdot42+0$, deci porția este $42$ ml.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: 'Algoritmul lui Euclid se scrie în pseudocod astfel: *cât timp* $b\ne0$: $r\leftarrow a \bmod b$, $a\leftarrow b$, $b\leftarrow r$. La final, $a$ este cel mai mare divizor comun. În prelucrarea datelor numerice, același calcul simplifică rapoarte între măsurători: împarți ambii termeni la cel mai mare divizor comun.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Masele a două probe sunt $252$ g și $105$ g. Raportul lor se simplifică la o fracție ireductibilă; care este numărătorul?
+  answer:
+    value: 12
+  verify:
+    sympy: 252/gcd(252,105)
+  hints:
+  - Află mai întâi cel mai mare divizor comun al lui $252$ și $105$.
+  on_correct: $252=2\cdot105+42$, $105=2\cdot42+21$, $42=2\cdot21+0$, deci cel mai mare divizor comun este $21$, iar $252:21=12$ (fracția este $12/5$).
+  review_card: true
+serves:
+- IX.CS.1.2

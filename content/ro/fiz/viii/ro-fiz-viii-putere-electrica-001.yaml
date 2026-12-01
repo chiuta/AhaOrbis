@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-viii-putere-electrica-001
+title: Puterea electrică
+lang: ro
+programme: ro-fiz-gimnaziu-viii
+grade: VIII
+concepts:
+- fiz.d3-5
+serves:
+- VIII.CS.3.2
+- VIII.CS.4.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: formula-putere-gresita
+  description: Elevul amestecă relațiile dintre U, I și R (de ex. P = U/I, care este de fapt rezistența).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.3.2
+  difficulty: 1
+  prompt: 'Puterea electrică a unui consumator se calculează cu:'
+  options:
+  - id: a
+    text: P = U/I
+    feedback: Aceasta ar fi rezistența.
+    misconception: formula-putere-gresita
+  - id: b
+    text: P = U·I
+  - id: c
+    text: P = I/U
+    feedback: Nu este formula puterii.
+  answer:
+    correct:
+    - b
+  on_correct: Produsul dintre tensiune și intensitate.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.4.1
+  difficulty: 1
+  prompt: Un consumator funcționează la **230 V** și are intensitatea **2 A**. Care este puterea, în W?
+  answer:
+    value: 460
+  verify:
+    sympy: 230*2
+  hints:
+  - Înmulțește U cu I.
+  on_correct: P = 230·2 = 460 W.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.3.2
+  prompt: '**Puterea electrică** $P = U I$ se măsoară în **watt**. **Energia electrică** consumată în timpul $t$ este $W = P t$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.4.1
+  difficulty: 2
+  prompt: Un aparat de **1000 W** funcționează **2 h**. Câți kWh consumă?
+  answer:
+    value: 2
+  verify:
+    sympy: 1000*2/1000
+  hints:
+  - Transformă W în kW.
+  on_correct: 1 kW · 2 h = 2 kWh.
+  review_card: true

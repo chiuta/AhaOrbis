@@ -1,0 +1,416 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-inf-gimnaziu-v
+  country: RO
+  lang: ro
+  discipline: inf
+  variant: gimnaziu
+  title: Informatică și TIC, clasa a V-a, gimnaziu
+  grades:
+  - V
+  hours_per_week:
+    V: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Informatică și TIC, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://www.isj.tm.edu.ro/public/data_files/specializari/fisier-554.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or forum, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class V are verbatim (spelling normalised to comma-below diacritics); hours per week: 1 (as stated in the presentation note). Domain and item titles are the project's condensation of the content table, not re-checked item by item. Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea responsabilă și eficientă a tehnologiei informației și comunicațiilor
+- id: CG.2
+  text: Rezolvarea unor probleme elementare prin metode intuitive de prelucrare a informației
+- id: CG.3
+  text: Elaborarea creativă de mini proiecte care vizează aspecte sociale, culturale și personale, respectând creditarea informației și drepturile de autor
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Utilizarea eficientă și în condiții de siguranță a dispozitivelor de calcul
+- id: V.CS.1.2
+  cg: CG.1
+  text: Utilizarea eficientă a unor componente software
+- id: V.CS.1.3
+  cg: CG.1
+  text: Utilizarea eficientă și în siguranță a Internetului ca sursă de documentare
+- id: V.CS.2.1
+  cg: CG.2
+  text: Identificarea unor modalități algoritmice pentru rezolvarea unor situații din viața cotidiană, exprimate în limbaj natural
+- id: V.CS.2.2
+  cg: CG.2
+  text: Identificarea datelor cu care lucrează algoritmii în scopul utilizării acestora în prelucrări
+- id: V.CS.2.3
+  cg: CG.2
+  text: Descrierea în limbaj natural a unor algoritmi cu ajutorul secvențelor de operații și a deciziilor pentru rezolvarea unor probleme simple
+- id: V.CS.3.1
+  cg: CG.3
+  text: Aplicarea operațiilor specifice editoarelor grafice în vederea realizării unor materiale digitale
+- id: V.CS.3.2
+  cg: CG.3
+  text: Implementarea unui algoritm care conține structura secvențială și/sau alternativă într-un mediu grafic interactiv
+- id: V.CS.3.3
+  cg: CG.3
+  text: Manifestarea creativă prin utilizarea unor aplicații simple de construire a unor jocuri digitale
+domenii:
+- id: D1
+  area: Tehnologii
+  title: Ergonomie și norme de protecție
+  items:
+  - Norme de protecție în laboratorul de informatică
+  - Postura corectă la locul de muncă
+- id: D2
+  area: Tehnologii
+  title: Tipuri de sisteme de calcul și de comunicații
+  items:
+  - Repere în evoluția sistemelor de calcul
+  - Sisteme de calcul și de comunicații în viața cotidiană
+- id: D3
+  area: Tehnologii
+  title: Elemente de arhitectură a sistemelor de calcul
+  items:
+  - Structura generală a unui sistem de calcul
+  - Rolul componentelor hardware
+  - Dispozitive de intrare, de ieșire și de intrare-ieșire
+  - Dispozitive de stocare; unități de măsură pentru capacitate
+- id: D4
+  area: Tehnologii
+  title: Sisteme de operare
+  items:
+  - Rolul unui sistem de operare
+  - Elemente de interfață ale unui sistem de operare
+  - Organizarea datelor pe suporturi externe
+  - Operații cu fișiere și directoare
+- id: D5
+  area: Tehnologii
+  title: Internet
+  items:
+  - Servicii Internet
+  - 'World Wide Web: navigare, căutare, salvarea informațiilor'
+  - Drepturi de autor
+  - Siguranța pe Internet
+- id: D6
+  area: Tehnologii
+  title: Editoare grafice
+  items:
+  - Rolul editorului grafic și elementele de interfață; fișiere grafice
+  - Selectare, copiere, mutare, ștergere
+  - Redimensionare, decupare, rotire
+  - Instrumente de desenare, culori și stiluri de umplere
+  - Inserarea și formatarea textului
+- id: D7
+  area: Tehnologii
+  title: Algoritmi și date
+  items:
+  - Noțiunea de algoritm; proprietăți
+  - Clasificarea datelor după rol
+  - Constante și variabile
+  - 'Expresii: operatori aritmetici, relaționali, logici'
+- id: D8
+  area: Tehnologii
+  title: Structura secvențială
+  items:
+  - Noțiunea de structură secvențială
+  - Reprezentarea structurii secvențiale într-un mediu grafic interactiv
+- id: D9
+  area: Tehnologii
+  title: Structura alternativă
+  items:
+  - Noțiunea de structură alternativă
+  - Reprezentarea structurii alternative într-un mediu grafic interactiv
+- id: D10
+  area: Tehnologii
+  title: Medii grafice interactive pentru implementarea algoritmilor
+  items:
+  - Elementele de interfață ale mediului grafic interactiv
+  - Implementarea structurilor secvențiale
+  - Implementarea structurilor alternative
+  - Produse informatice create în mediul grafic interactiv
+concepte:
+- id: inf.d1-1
+  domain: D1
+  title: Norme de protecție în laboratorul de informatică
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.1
+- id: inf.d1-2
+  domain: D1
+  title: Postura corectă la locul de muncă
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - inf.d1-1
+- id: inf.d2-1
+  domain: D2
+  title: Repere în evoluția sistemelor de calcul
+  serves:
+  - V.CS.1.1
+  covers:
+  - D2.1
+- id: inf.d2-2
+  domain: D2
+  title: Sisteme de calcul și de comunicații în viața cotidiană
+  serves:
+  - V.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - inf.d2-1
+- id: inf.d3-1
+  domain: D3
+  title: Structura generală a unui sistem de calcul
+  serves:
+  - V.CS.1.1
+  covers:
+  - D3.1
+- id: inf.d3-2
+  domain: D3
+  title: Rolul componentelor hardware
+  serves:
+  - V.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - inf.d3-1
+- id: inf.d3-3
+  domain: D3
+  title: Dispozitive de intrare, de ieșire și de intrare-ieșire
+  serves:
+  - V.CS.1.1
+  covers:
+  - D3.3
+  prerequisites:
+  - inf.d3-2
+- id: inf.d3-4
+  domain: D3
+  title: Dispozitive de stocare; unități de măsură pentru capacitate
+  serves:
+  - V.CS.1.1
+  covers:
+  - D3.4
+  prerequisites:
+  - inf.d3-3
+- id: inf.d4-1
+  domain: D4
+  title: Rolul unui sistem de operare
+  serves:
+  - V.CS.1.2
+  covers:
+  - D4.1
+- id: inf.d4-2
+  domain: D4
+  title: Elemente de interfață ale unui sistem de operare
+  serves:
+  - V.CS.1.2
+  covers:
+  - D4.2
+  prerequisites:
+  - inf.d4-1
+- id: inf.d4-3
+  domain: D4
+  title: Organizarea datelor pe suporturi externe
+  serves:
+  - V.CS.1.2
+  covers:
+  - D4.3
+  prerequisites:
+  - inf.d4-2
+- id: inf.d4-4
+  domain: D4
+  title: Operații cu fișiere și directoare
+  serves:
+  - V.CS.1.2
+  covers:
+  - D4.4
+  prerequisites:
+  - inf.d4-3
+- id: inf.d5-1
+  domain: D5
+  title: Servicii Internet
+  serves:
+  - V.CS.1.3
+  covers:
+  - D5.1
+- id: inf.d5-2
+  domain: D5
+  title: 'World Wide Web: navigare, căutare, salvarea informațiilor'
+  serves:
+  - V.CS.1.3
+  covers:
+  - D5.2
+  prerequisites:
+  - inf.d5-1
+- id: inf.d5-3
+  domain: D5
+  title: Drepturi de autor
+  serves:
+  - V.CS.1.3
+  covers:
+  - D5.3
+  prerequisites:
+  - inf.d5-2
+- id: inf.d5-4
+  domain: D5
+  title: Siguranța pe Internet
+  serves:
+  - V.CS.1.3
+  covers:
+  - D5.4
+  prerequisites:
+  - inf.d5-3
+- id: inf.d6-1
+  domain: D6
+  title: Rolul editorului grafic și elementele de interfață; fișiere grafice
+  serves:
+  - V.CS.3.1
+  covers:
+  - D6.1
+- id: inf.d6-2
+  domain: D6
+  title: Selectare, copiere, mutare, ștergere
+  serves:
+  - V.CS.3.1
+  covers:
+  - D6.2
+  prerequisites:
+  - inf.d6-1
+- id: inf.d6-3
+  domain: D6
+  title: Redimensionare, decupare, rotire
+  serves:
+  - V.CS.3.1
+  covers:
+  - D6.3
+  prerequisites:
+  - inf.d6-2
+- id: inf.d6-4
+  domain: D6
+  title: Instrumente de desenare, culori și stiluri de umplere
+  serves:
+  - V.CS.3.1
+  covers:
+  - D6.4
+  prerequisites:
+  - inf.d6-3
+- id: inf.d6-5
+  domain: D6
+  title: Inserarea și formatarea textului
+  serves:
+  - V.CS.3.1
+  covers:
+  - D6.5
+  prerequisites:
+  - inf.d6-4
+- id: inf.d7-1
+  domain: D7
+  title: Noțiunea de algoritm; proprietăți
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D7.1
+- id: inf.d7-2
+  domain: D7
+  title: Clasificarea datelor după rol
+  serves:
+  - V.CS.2.2
+  covers:
+  - D7.2
+  prerequisites:
+  - inf.d7-1
+- id: inf.d7-3
+  domain: D7
+  title: Constante și variabile
+  serves:
+  - V.CS.2.2
+  covers:
+  - D7.3
+  prerequisites:
+  - inf.d7-2
+- id: inf.d7-4
+  domain: D7
+  title: 'Expresii: operatori aritmetici, relaționali, logici'
+  serves:
+  - V.CS.2.1
+  - V.CS.2.2
+  covers:
+  - D7.4
+  prerequisites:
+  - inf.d7-3
+- id: inf.d8-1
+  domain: D8
+  title: Noțiunea de structură secvențială
+  serves:
+  - V.CS.2.3
+  covers:
+  - D8.1
+- id: inf.d8-2
+  domain: D8
+  title: Reprezentarea structurii secvențiale într-un mediu grafic interactiv
+  serves:
+  - V.CS.3.2
+  covers:
+  - D8.2
+  prerequisites:
+  - inf.d8-1
+- id: inf.d9-1
+  domain: D9
+  title: Noțiunea de structură alternativă
+  serves:
+  - V.CS.2.3
+  covers:
+  - D9.1
+- id: inf.d9-2
+  domain: D9
+  title: Reprezentarea structurii alternative într-un mediu grafic interactiv
+  serves:
+  - V.CS.3.2
+  covers:
+  - D9.2
+  prerequisites:
+  - inf.d9-1
+- id: inf.d10-1
+  domain: D10
+  title: Elementele de interfață ale mediului grafic interactiv
+  serves:
+  - V.CS.3.2
+  - V.CS.3.3
+  covers:
+  - D10.1
+- id: inf.d10-2
+  domain: D10
+  title: Implementarea structurilor secvențiale
+  serves:
+  - V.CS.3.2
+  covers:
+  - D10.2
+  prerequisites:
+  - inf.d10-1
+- id: inf.d10-3
+  domain: D10
+  title: Implementarea structurilor alternative
+  serves:
+  - V.CS.3.2
+  covers:
+  - D10.3
+  prerequisites:
+  - inf.d10-2
+- id: inf.d10-4
+  domain: D10
+  title: Produse informatice create în mediul grafic interactiv
+  serves:
+  - V.CS.3.3
+  covers:
+  - D10.4
+  prerequisites:
+  - inf.d10-3

@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-trompeta-261-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-trompeta-261-001
+title: 'Structura programei: Trompetă, clasa a IX-a'
+concepts:
+- ins.trompeta-261-ix-d1-1
+- ins.trompeta-261-ix-d1-2
+- ins.trompeta-261-ix-d1-3
+misconceptions:
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Care dintre competențele specifice ale clasei a IX-a se leagă de competența generală CG.1: «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale»?'
+  options:
+  - id: a
+    text: Dezvoltarea expresivității și interpretării muzicale
+    feedback: IX.CS.2.1 aparține competenței generale CG.2, nu lui CG.1.
+    misconception: cs-alt-cg
+  - id: b
+    text: Abordarea repertoriului preclasic, clasic, romantic și modern pentru trompetă
+    feedback: IX.CS.2.2 aparține competenței generale CG.2, nu lui CG.1.
+    misconception: cs-alt-cg
+  - id: c
+    text: Dezvoltarea respirației, emisiei și a rezistenței buzelor
+  answer:
+    correct:
+    - c
+  on_correct: IX.CS.1.1 este una dintre competențele specifice legate de CG.1 în clasa a IX-a.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a IX-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'IX.CS.1.2: Formarea și consolidarea tehnicii instrumentale'
+  - id: i2
+    text: 'IX.CS.1.1: Dezvoltarea respirației, emisiei și a rezistenței buzelor'
+  - id: i3
+    text: 'IX.CS.2.1: Dezvoltarea expresivității și interpretării muzicale'
+  - id: i4
+    text: 'IX.CS.1.3: Dezvoltarea autonomiei în studiu și a disciplinei interpretative'
+  categories:
+  - id: c1
+    text: 'CG.1: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale'
+  - id: c2
+    text: 'CG.2: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate'
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c1
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: IX.CS.1.2 la CG.1; IX.CS.1.1 la CG.1; IX.CS.2.1 la CG.2; IX.CS.1.3 la CG.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'La **Trompetă (instrument principal, instrument secundar și instrument la alegere)**, clasa a IX-a, programa are 7 competențe specifice, împărțite pe competențe generale astfel: CG.1: 3, CG.2: 4. Disciplina se desfășoară 3 ore pe săptămână ca instrument principal. Codul IX.CS.1.2 arată că aparține grupului 1, adică lui CG.1. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: Câte ore pe săptămână are disciplina Trompetă (instrument principal, instrument secundar și instrument la alegere) ca instrument principal în clasa a IX-a, potrivit programei?
+  options:
+  - id: a
+    text: 1 oră
+    feedback: Programa clasei a IX-a prevede 3 ore pe săptămână, nu 1 oră.
+    misconception: ore-confundate
+  - id: b
+    text: 3 ore
+  - id: c
+    text: 2 ore
+    feedback: 'Nu 2 ore: în programă apare 3 ore.'
+    misconception: ore-confundate
+  answer:
+    correct:
+    - b
+  on_correct: Programa îi alocă 3 ore săptămânal ca instrument principal.
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

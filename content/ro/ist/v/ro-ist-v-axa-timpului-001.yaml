@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-v-axa-timpului-001
+title: 'Axa timpului: ordonarea evenimentelor'
+lang: ro
+programme: ro-ist-gimnaziu-v
+grade: V
+concepts:
+- ist.v-d1-2
+serves:
+- V.CS.1.1
+- V.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: axa-ordine
+  description: Elevul ordonează evenimentele î.Hr. după anii crescători, ca și cum ar fi d.Hr.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - V.CS.1.1
+  difficulty: 2
+  prompt: Ordonează cronologic evenimentele.
+  items:
+  - id: e1
+    text: Fondarea tradițională a Romei (753 î.Hr.)
+  - id: e2
+    text: Asasinarea lui Iulius Cezar (44 î.Hr.)
+  - id: e3
+    text: Căderea Imperiului Roman de Apus (476 d.Hr.)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: 'Anii î.Hr. se numără descrescător: 753 î.Hr. este înaintea lui 44 î.Hr.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Care dintre ani este mai vechi?
+  options:
+  - id: a
+    text: 44 î.Hr.
+    feedback: 'Acesta este mai recent: anul î.Hr. cu număr mai mic este mai aproape de începutul erei noastre.'
+    misconception: axa-ordine
+  - id: b
+    text: 753 î.Hr.
+  - id: c
+    text: 476 d.Hr.
+    feedback: Se află după începutul erei noastre.
+  answer:
+    correct:
+    - b
+  on_correct: Cu cât anul î.Hr. este mai mare, cu atât mai vechi.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.1
+  prompt: Anii dinaintea erei noastre se notează **î.Hr.** și scad spre anul 1. Axa timpului ordonează evenimentele cronologic.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.2
+  difficulty: 1
+  prompt: 'Un secol are:'
+  options:
+  - id: a
+    text: 10 ani
+    feedback: Aceasta este o decadă.
+  - id: b
+    text: 100 de ani
+  - id: c
+    text: 1000 de ani
+    feedback: Acesta este un mileniu.
+  answer:
+    correct:
+    - b
+  on_correct: Un secol are 100 de ani.
+  review_card: true

@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-neogreaca-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-registru-el-001
+title: Structura unui argument
+concepts:
+- lmt.neogreaca-d3-1
+misconceptions:
+- id: parere-argument
+  description: Elevul crede că o părere repetată sau reformulată, ori un enunț fără legătură cu teza, este un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Care dintre enunțurile grecești este un argument, nu doar o părere?
+  options:
+  - id: a
+    text: Η ανάγνωση είναι χρήσιμη, επειδή εμπλουτίζει το λεξιλόγιο.
+  - id: b
+    text: Η ανάγνωση είναι χρήσιμη.
+    feedback: Este o afirmație, fără motiv.
+    misconception: parere-argument
+  - id: c
+    text: Εγώ πιστεύω ότι η ανάγνωση είναι χρήσιμη, σοβαρά!
+    feedback: Insistența nu e un motiv.
+    misconception: parere-argument
+  answer:
+    correct:
+    - a
+  on_correct: Argumentul leagă o idee (teza) de un motiv (*pentru că…*).
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.3.1
+  difficulty: 2
+  prompt: Identifică rolul fiecărui enunț grecesc în argumentare.
+  items:
+  - id: i1
+    text: Η ανάγνωση είναι χρήσιμη. (Lectura este utilă.)
+  - id: i2
+    text: …επειδή εμπλουτίζει το λεξιλόγιο. (…pentru că îmbogățește vocabularul.)
+  - id: i3
+    text: Για παράδειγμα, μαθαίνω νέες λέξεις από ένα μυθιστόρημα. (De exemplu, învăț cuvinte noi dintr-un roman.)
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+  on_correct: Teza spune ce susții, motivul spune de ce, iar exemplul îl ilustrează.
+  categories:
+  - id: c1
+    text: teză
+  - id: c2
+    text: motiv
+  - id: c3
+    text: exemplu
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.1
+  prompt: '**Argumentul** are trei părți: *teza* (ce susții), *motivul* (de ce) și *exemplul*. În greacă le recunoști după conectori: *επειδή* („pentru că”) introduce motivul, *για παράδειγμα* („de exemplu”) introduce exemplul, iar *επομένως* („deci”) introduce concluzia.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 2
+  prompt: Într-un text grecesc, ce introduce de obicei cuvântul επομένως („deci”)?
+  options:
+  - id: a
+    text: un exemplu care ilustrează teza
+    feedback: Exemplul se introduce cu για παράδειγμα.
+    misconception: parere-argument
+  - id: b
+    text: concluzia care decurge din argumente
+  - id: c
+    text: o obiecție a adversarului
+    feedback: Obiecția se introduce prin conectori de contrast, nu prin „deci”.
+    misconception: parere-argument
+  answer:
+    correct:
+    - b
+  on_correct: Επομένως anunță concluzia.
+  review_card: true
+serves:
+- XI.CS.3.1

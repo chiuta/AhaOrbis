@@ -1,0 +1,349 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (OMEN 3418/2013, read through a mirror). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mem-primar-i
+  country: RO
+  lang: ro
+  discipline: mem
+  variant: primar
+  title: Matematică și explorarea mediului, clasa I
+  grades:
+  - I
+  hours_per_week:
+    I: 4
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică și explorarea mediului, clasa pregătitoare, clasa I și clasa a II-a (anexa nr. 2)
+    url: https://www.edums.ro/invprimar/25_Matematica_explorarea_mediului_CP_II_OMEN.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the edums.ro copy of annex 2 to OMEN 3418/19.03.2013; diacritics normalised to comma-below. Hours per week as stated in the presentation note (I: 4). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Utilizarea numerelor în calcule elementare
+- id: CG.2
+  text: Evidențierea caracteristicilor geometrice ale unor obiecte localizate în spațiul înconjurător
+- id: CG.3
+  text: Identificarea unor fenomene/relații/ regularități/structuri din mediul apropiat
+- id: CG.4
+  text: Generarea unor explicații simple prin folosirea unor elemente de logică
+- id: CG.5
+  text: Rezolvarea de probleme pornind de la sortarea și reprezentarea unor date
+- id: CG.6
+  text: Utilizarea unor etaloane convenționale pentru măsurări și estimări
+competente_specifice:
+- id: I.CS.1.1
+  cg: CG.1
+  text: Scrierea, citirea și formarea numerelor până la 100
+- id: I.CS.1.2
+  cg: CG.1
+  text: Compararea numerelor în concentrul 0-100
+- id: I.CS.1.3
+  cg: CG.1
+  text: Ordonarea numerelor în concentrul 0 -100, folosind poziționarea pe axa numerelor, estimări, aproximări
+- id: I.CS.1.4
+  cg: CG.1
+  text: Efectuarea de adunări și scăderi, mental și în scris, în concentrul 0-100, recurgând frecvent la numărare
+- id: I.CS.1.5
+  cg: CG.1
+  text: Efectuarea de adunări repetate/ scăderi repetate prin numărare și reprezentări obiectuale în concentrul 0-100
+- id: I.CS.1.6
+  cg: CG.1
+  text: Utilizarea unor denumiri și simboluri matematice (termen, sumă, total, diferență, <, >, =, +. -) în rezolvarea și/sau compunerea de probleme
+- id: I.CS.2.1
+  cg: CG.2
+  text: 'Orientarea și mișcarea în spațiu în raport cu repere/direcții date folosind sintagme de tipul: în, pe, deasupra, dedesubt, lângă, în față, în spate, stânga, dreapta, orizontal, vertical, oblic, interior, exterior,'
+- id: I.CS.2.2
+  cg: CG.2
+  text: Recunoașterea unor figuri și corpuri geometrice în mediul apropiat și în reprezentări plane accesibile (incluzând desene, reproduceri de artă, reprezentări schematice)
+- id: I.CS.3.1
+  cg: CG.3
+  text: Rezolvarea de probleme prin observarea unor regularități din mediul apropiat
+- id: I.CS.3.2
+  cg: CG.3
+  text: Manifestarea grijii pentru comportarea corectă în relație cu mediul natural
+- id: I.CS.4.1
+  cg: CG.4
+  text: Formularea rezultatelor unor observații, folosind câțiva termeni științifici, reprezentări prin desene și operatorii logici „și”, „sau”, „nu”
+- id: I.CS.4.2
+  cg: CG.4
+  text: Identificarea unor consecințe ale unor acțiuni, fenomene, procese simple
+- id: I.CS.5.1
+  cg: CG.5
+  text: Sortarea și clasificarea unor date din mediul apropiat pe baza a două criterii
+- id: I.CS.5.2
+  cg: CG.5
+  text: Rezolvarea de probleme simple în care intervin operații de adunare sau scădere în concentrul 0-100, cu sprijin în obiecte, imagini sau reprezentări schematice
+- id: I.CS.6.1
+  cg: CG.6
+  text: Utilizarea unor măsuri neconvenționale pentru determinarea și compararea capacităților și a lungimilor
+- id: I.CS.6.2
+  cg: CG.6
+  text: Utilizarea unor unități de măsură pentru determinarea și compararea duratelor unor activități cotidiene
+- id: I.CS.6.3
+  cg: CG.6
+  text: Realizarea unor schimburi echivalente valoric folosind reprezentări convenționale standard și nonstandard în probleme-joc simple de tip venituri-cheltuieli, cu numere din concentrul 0-100
+- id: I.CS.6.4
+  cg: CG.6
+  text: Identificarea unităților de măsură uzuale pentru lungime, capacitate (centimetrul, litrul) și a unor instrumente adecvate
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Numere
+  items:
+  - 'Numerele naturale 0–100: recunoaștere, formare, citire, scriere, comparare, ordonare, pare și impare'
+  - Adunarea și scăderea în concentrul 0–10
+  - Proprietățile adunării (fără terminologie formală)
+  - Adunarea și scăderea în concentrul 0–100, cu și fără trecere peste ordin
+  - Proba adunării și a scăderii
+  - Probleme care se rezolvă într-o operație
+  - Probleme care se rezolvă în două operații
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Figuri și corpuri geometrice
+  items:
+  - 'Orientare spațială: poziția unui obiect'
+  - 'Figuri plane: pătrat, dreptunghi, triunghi, cerc'
+  - 'Corpuri geometrice: cub, paralelipiped, cilindru, sferă'
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Măsurări
+  items:
+  - 'Lungimea: centimetrul și rigla'
+  - 'Capacitatea: unități nestandard, litrul'
+  - 'Timpul: ora fixă și jumătate de oră, ziua, săptămâna, luna, anul'
+  - 'Banii: leul și banii, schimburi echivalente'
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Date
+  items:
+  - Colectarea, citirea și înregistrarea datelor
+  - Organizarea și reprezentarea datelor
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Științele vieții
+  items:
+  - 'Corpul omenesc: schelet și organe principale'
+  - 'Plante și animale: rolul structurilor de bază, scheletul și organele animalelor'
+- id: D6
+  area: Matematică și științe ale naturii
+  title: Științele Pământului
+  items:
+  - Transformările apei
+  - Soarele, sursă de căldură și lumină
+- id: D7
+  area: Matematică și științe ale naturii
+  title: Științe fizice
+  items:
+  - 'Forțe și mișcare: căderea liberă a corpurilor'
+  - Forme și surse de energie
+  - Producerea și propagarea sunetului
+concepte:
+- id: mem.numere-100
+  domain: D1
+  title: 'Numerele naturale 0–100: recunoaștere, formare, citire, scriere, comparare, ordonare, pare și impare'
+  serves:
+  - I.CS.1.1
+  - I.CS.1.2
+  - I.CS.1.3
+  covers:
+  - D1.1
+- id: mem.adunare-scadere-10
+  domain: D1
+  title: Adunarea și scăderea în concentrul 0–10
+  serves:
+  - I.CS.1.4
+  covers:
+  - D1.2
+  prerequisites:
+  - mem.numere-100
+- id: mem.proprietati-adunare
+  domain: D1
+  title: Proprietățile adunării (fără terminologie formală)
+  serves:
+  - I.CS.1.4
+  - I.CS.1.6
+  covers:
+  - D1.3
+  prerequisites:
+  - mem.adunare-scadere-10
+- id: mem.adunare-scadere-100
+  domain: D1
+  title: Adunarea și scăderea în concentrul 0–100, cu și fără trecere peste ordin
+  serves:
+  - I.CS.1.4
+  - I.CS.1.5
+  covers:
+  - D1.4
+  prerequisites:
+  - mem.proprietati-adunare
+- id: mem.proba
+  domain: D1
+  title: Proba adunării și a scăderii
+  serves:
+  - I.CS.1.6
+  covers:
+  - D1.5
+  prerequisites:
+  - mem.adunare-scadere-100
+- id: mem.probleme-o-operatie
+  domain: D1
+  title: Probleme care se rezolvă într-o operație
+  serves:
+  - I.CS.5.2
+  - I.CS.1.6
+  covers:
+  - D1.6
+  prerequisites:
+  - mem.proba
+- id: mem.probleme-doua-operatii
+  domain: D1
+  title: Probleme care se rezolvă în două operații
+  serves:
+  - I.CS.5.2
+  covers:
+  - D1.7
+  prerequisites:
+  - mem.probleme-o-operatie
+- id: mem.orientare
+  domain: D2
+  title: 'Orientare spațială: poziția unui obiect'
+  serves:
+  - I.CS.2.1
+  covers:
+  - D2.1
+- id: mem.figuri-plane
+  domain: D2
+  title: 'Figuri plane: pătrat, dreptunghi, triunghi, cerc'
+  serves:
+  - I.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mem.orientare
+- id: mem.corpuri
+  domain: D2
+  title: 'Corpuri geometrice: cub, paralelipiped, cilindru, sferă'
+  serves:
+  - I.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mem.figuri-plane
+- id: mem.lungime
+  domain: D3
+  title: 'Lungimea: centimetrul și rigla'
+  serves:
+  - I.CS.6.4
+  covers:
+  - D3.1
+- id: mem.capacitate
+  domain: D3
+  title: 'Capacitatea: unități nestandard, litrul'
+  serves:
+  - I.CS.6.1
+  - I.CS.6.4
+  covers:
+  - D3.2
+  prerequisites:
+  - mem.lungime
+- id: mem.timp
+  domain: D3
+  title: 'Timpul: ora fixă și jumătate de oră, ziua, săptămâna, luna, anul'
+  serves:
+  - I.CS.6.2
+  covers:
+  - D3.3
+  prerequisites:
+  - mem.capacitate
+- id: mem.bani
+  domain: D3
+  title: 'Banii: leul și banii, schimburi echivalente'
+  serves:
+  - I.CS.6.3
+  covers:
+  - D3.4
+  prerequisites:
+  - mem.timp
+- id: mem.colectare-date
+  domain: D4
+  title: Colectarea, citirea și înregistrarea datelor
+  serves:
+  - I.CS.5.1
+  covers:
+  - D4.1
+- id: mem.reprezentare-date
+  domain: D4
+  title: Organizarea și reprezentarea datelor
+  serves:
+  - I.CS.5.1
+  covers:
+  - D4.2
+  prerequisites:
+  - mem.colectare-date
+- id: mem.corpul-omenesc
+  domain: D5
+  title: 'Corpul omenesc: schelet și organe principale'
+  serves:
+  - I.CS.4.1
+  covers:
+  - D5.1
+- id: mem.plante-animale
+  domain: D5
+  title: 'Plante și animale: rolul structurilor de bază, scheletul și organele animalelor'
+  serves:
+  - I.CS.3.1
+  - I.CS.4.1
+  - I.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - mem.corpul-omenesc
+- id: mem.apa
+  domain: D6
+  title: Transformările apei
+  serves:
+  - I.CS.4.2
+  covers:
+  - D6.1
+- id: mem.soarele
+  domain: D6
+  title: Soarele, sursă de căldură și lumină
+  serves:
+  - I.CS.3.1
+  covers:
+  - D6.2
+  prerequisites:
+  - mem.apa
+- id: mem.cadere-libera
+  domain: D7
+  title: 'Forțe și mișcare: căderea liberă a corpurilor'
+  serves:
+  - I.CS.4.2
+  covers:
+  - D7.1
+- id: mem.energie
+  domain: D7
+  title: Forme și surse de energie
+  serves:
+  - I.CS.3.1
+  - I.CS.4.1
+  covers:
+  - D7.2
+  prerequisites:
+  - mem.cadere-libera
+- id: mem.sunet
+  domain: D7
+  title: Producerea și propagarea sunetului
+  serves:
+  - I.CS.4.2
+  covers:
+  - D7.3
+  prerequisites:
+  - mem.energie

@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-pian-complementar-267-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-pian-complementar-267-001
+title: 'Structura programei: Pian complementar, clasa a XI-a'
+concepts:
+- ins.pian-complementar-267-xi-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.1: «Dobândirea abilităților de mișcare necesare interpretării simultane, fluente, cu ambele mâini»?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+    feedback: Aceasta este formularea lui CG.2, dar XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+  - id: c
+    text: 'De niciuna: competența specifică stă separat de competențele generale'
+    feedback: Fiecare competență specifică se leagă de o singură competență generală; aici, de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: CG.1 este competența generală a lui XI.CS.1.1; vezi cifra de după «CS».
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a XI-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'XI.CS.1.2: Coordonarea atenției distributive'
+  - id: i2
+    text: 'XI.CS.1.1: Dobândirea abilităților de mișcare necesare interpretării simultane, fluente, cu ambele mâini'
+  - id: i3
+    text: 'XI.CS.2.1: Identificarea tipologiei structurale a operelor artistice, în funcție de caracteristicile acestora'
+  - id: i4
+    text: 'XI.CS.1.3: Urmărirea corectitudinii tuturor parametrilor sonori și a încadrării în tiparul forma'
+  categories:
+  - id: c1
+    text: 'CG.1: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale'
+  - id: c2
+    text: 'CG.2: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate'
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c1
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: XI.CS.1.2 la CG.1; XI.CS.1.1 la CG.1; XI.CS.2.1 la CG.2; XI.CS.1.3 la CG.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'La **Pian complementar**, clasa a XI-a, programa are 6 competențe specifice, împărțite pe competențe generale astfel: CG.1: 3, CG.2: 3. Disciplina se desfășoară 1 oră pe săptămână. Codul XI.CS.1.2 arată că aparține grupului 1, adică lui CG.1. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 3
+  prompt: 'Care dintre competențele specifice ale clasei a XI-a se leagă de competența generală CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale»?'
+  options:
+  - id: a
+    text: Urmărirea corectitudinii tuturor parametrilor sonori și a încadrării în tiparul forma
+  - id: b
+    text: Încadrarea stilistică a produsului artistic, purtător de sensuri expresive
+    feedback: 'Cod XI.CS.2.2: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  - id: c
+    text: Relaționarea conținutului muzical cu disponibilitățile afective ale personalității elevului
+    feedback: 'Cod XI.CS.2.3: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - a
+  on_correct: Potrivit programei, CG.1 include XI.CS.1.3.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

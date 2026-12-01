@@ -1,0 +1,339 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-cde-xii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul creștin după Evanghelie, clasele IX–XII, trunchi comun (TC) – clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Creștin după Evanghelie, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 8
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 9 CS of class XII were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 8); weekly hours (TC 1 h) from the presentation note. The 26 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer. On 2026-12-01 the concept-to-CS links that shared no vocabulary with the competence they pointed to (while another CS of the programme did) were re-pointed to the CS with the highest shared vocabulary; links without lexical evidence were left as they were."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Evidențierea componentelor identității religioase, la nivel individual și al comunității, în diferite contexte din viață (11)
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Exprimarea identității religioase în diferite interacțiuni socio-culturale, valorificând elemente de patrimoniu local, național și universal.
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Argumentarea rolului modelelor de viețuire creștină pentru împlinirea personală și integrarea socială.
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Respectarea diversității religioase, fundamentată pe cunoașterea și asumarea învățăturilor de credință proprii (11)
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Formularea unor opinii religios morale cu privire la confesiunile creștine, prin raportare la credința proprie
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Evaluarea deciziilor personale în perspectiva dezvoltării atitudinilor și comportamentelor creștine (11)
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Justificarea unor alegeri în situații problematice din viața personală și a comunității, prin valorificarea învățăturilor de credință ca surse de reziliență
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Proiectarea unor modele creștine de manifestare a comportamentelor și atitudinilor religioase (11)
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Generarea de idei și proiecte personale care promovează respectarea valorilor religioase și incluziunea socială
+domenii:
+- id: D1
+  area: Religie
+  title: "I. Isus Hristos, modelul desăvârșit de trăire"
+  items:
+  - Cuvântul lui Dumnezeu – izvor al revelației și al călăuzirii spirituale.
+  - Persoana și lucrarea Domnului Isus Hristos – model suprem de slujire, ascultare și iubire jertfitoare.
+  - Mântuirea prin har, prin credință – semnificație, trăire și mărturisire personală.
+  - Rolul Duhului Sfânt în viața creștinului – călăuzire, sfințire și întărire în credință.
+  - Rugăciunea și închinarea – expresii ale comuniunii personale cu Dumnezeu.
+  - Hristos ca sursă de reziliență, speranță și transformare interioară.
+- id: D2
+  area: Religie
+  title: II. Identitatea, apartenența și rolul credinciosului în Biserică și în societate
+  items:
+  - Identitatea religioasă – apartenența la Trupul lui Hristos și conștientizarea valorilor comunității de credință.
+  - 'Participarea la viața Bisericii: botezul, Cina Domnului, rugăciunea colectivă și mărturia comunitară.'
+  - Familia creștină – context de formare spirituală și de transmitere a credinței.
+  - Etica relațiilor în familie, școală și societate – iubire, respect, iertare, responsabilitate.
+  - Implicarea credinciosului în viața comunității – slujire, voluntariat, solidaritate și misiune.
+  - Mărturisirea credinței în contexte socio-culturale diverse – curaj, discernământ, bucurie.
+- id: D3
+  area: Religie
+  title: III. Creștinismul în raport cu alte concepții despre lume și viață
+  items:
+  - Diversitatea religioasă în context global – înțelegerea și respectarea diferențelor.
+  - 'Elemente esențiale ale marilor religii: iudaism, islam, hinduism, budism.'
+  - Forme de exprimare religioasă – rugăciune, cult, simboluri, sărbători.
+  - Confesiunile creștine – valori comune și aspecte distinctive.
+  - Dialogul interconfesional și interreligios – respect reciproc, cunoaștere și cooperare.
+  - Analiza critică a pluralismului religios în raport cu identitatea creștină personală.
+  - Rolul credinței proprii în relațiile interculturale și interreligioase.
+- id: D4
+  area: Religie
+  title: "IV. Alegeri și responsabilități ale credinciosului în fața provocărilor contemporane"
+  items:
+  - Aplicarea valorilor religios-morale în decizii personale și sociale.
+  - Etica creștină față de viață – protejarea demnității umane, apărarea celor vulnerabili.
+  - 'Probleme actuale: violența, avortul, eutanasia, dependențele, relațiile digitale.'
+  - Utilizarea responsabilă a resurselor și a tehnologiei – dimensiunea morală a progresului.
+  - Comportamente și atitudini creștine în fața suferinței, încercării și incertitudinii.
+  - Speranța creștină și perspectiva escatologică – viața veșnică, judecata, promisiunea unui cer nou și pământ nou.
+  - Implicarea în proiecte de solidaritate și incluziune socială – credința manifestată prin fapte.
+concepte:
+- id: rel.xii-d1-1
+  domain: D1
+  title: Cuvântul lui Dumnezeu – izvor al revelației și al călăuzirii spirituale.
+  serves:
+  - XII.CS.1.3
+  - XII.CS.4.1
+  covers:
+  - D1.1
+- id: rel.xii-d1-2
+  domain: D1
+  title: Persoana și lucrarea Domnului Isus Hristos – model suprem de slujire, ascultare și iubire jertfitoare.
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.xii-d1-1
+- id: rel.xii-d1-3
+  domain: D1
+  title: Mântuirea prin har, prin credință – semnificație, trăire și mărturisire personală.
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.xii-d1-2
+- id: rel.xii-d1-4
+  domain: D1
+  title: Rolul Duhului Sfânt în viața creștinului – călăuzire, sfințire și întărire în credință.
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.xii-d1-3
+- id: rel.xii-d1-5
+  domain: D1
+  title: Rugăciunea și închinarea – expresii ale comuniunii personale cu Dumnezeu.
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.xii-d1-4
+- id: rel.xii-d1-6
+  domain: D1
+  title: Hristos ca sursă de reziliență, speranță și transformare interioară.
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.2
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.xii-d1-5
+- id: rel.xii-d2-1
+  domain: D2
+  title: Identitatea religioasă – apartenența la Trupul lui Hristos și conștientizarea valorilor comunității de credință.
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.1
+- id: rel.xii-d2-2
+  domain: D2
+  title: 'Participarea la viața Bisericii: botezul, Cina Domnului, rugăciunea colectivă și mărturia comunitară.'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xii-d2-1
+- id: rel.xii-d2-3
+  domain: D2
+  title: Familia creștină – context de formare spirituală și de transmitere a credinței.
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.xii-d2-2
+- id: rel.xii-d2-4
+  domain: D2
+  title: Etica relațiilor în familie, școală și societate – iubire, respect, iertare, responsabilitate.
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.xii-d2-3
+- id: rel.xii-d2-5
+  domain: D2
+  title: Implicarea credinciosului în viața comunității – slujire, voluntariat, solidaritate și misiune.
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.xii-d2-4
+- id: rel.xii-d2-6
+  domain: D2
+  title: Mărturisirea credinței în contexte socio-culturale diverse – curaj, discernământ, bucurie.
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.xii-d2-5
+- id: rel.xii-d3-1
+  domain: D3
+  title: Diversitatea religioasă în context global – înțelegerea și respectarea diferențelor.
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.1
+- id: rel.xii-d3-2
+  domain: D3
+  title: 'Elemente esențiale ale marilor religii: iudaism, islam, hinduism, budism.'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xii-d3-1
+- id: rel.xii-d3-3
+  domain: D3
+  title: Forme de exprimare religioasă – rugăciune, cult, simboluri, sărbători.
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.xii-d3-2
+- id: rel.xii-d3-4
+  domain: D3
+  title: Confesiunile creștine – valori comune și aspecte distinctive.
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.xii-d3-3
+- id: rel.xii-d3-5
+  domain: D3
+  title: Dialogul interconfesional și interreligios – respect reciproc, cunoaștere și cooperare.
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.xii-d3-4
+- id: rel.xii-d3-6
+  domain: D3
+  title: Analiza critică a pluralismului religios în raport cu identitatea creștină personală.
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.xii-d3-5
+- id: rel.xii-d3-7
+  domain: D3
+  title: Rolul credinței proprii în relațiile interculturale și interreligioase.
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.xii-d3-6
+- id: rel.xii-d4-1
+  domain: D4
+  title: Aplicarea valorilor religios-morale în decizii personale și sociale.
+  serves:
+  - XII.CS.3.2
+  - XII.CS.4.2
+  covers:
+  - D4.1
+- id: rel.xii-d4-2
+  domain: D4
+  title: Etica creștină față de viață – protejarea demnității umane, apărarea celor vulnerabili.
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xii-d4-1
+- id: rel.xii-d4-3
+  domain: D4
+  title: 'Probleme actuale: violența, avortul, eutanasia, dependențele, relațiile digitale.'
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.xii-d4-2
+- id: rel.xii-d4-4
+  domain: D4
+  title: Utilizarea responsabilă a resurselor și a tehnologiei – dimensiunea morală a progresului.
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.xii-d4-3
+- id: rel.xii-d4-5
+  domain: D4
+  title: Comportamente și atitudini creștine în fața suferinței, încercării și incertitudinii.
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.xii-d4-4
+- id: rel.xii-d4-6
+  domain: D4
+  title: Speranța creștină și perspectiva escatologică – viața veșnică, judecata, promisiunea unui cer nou și pământ nou.
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.xii-d4-5
+- id: rel.xii-d4-7
+  domain: D4
+  title: Implicarea în proiecte de solidaritate și incluziune socială – credința manifestată prin fapte.
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.xii-d4-6

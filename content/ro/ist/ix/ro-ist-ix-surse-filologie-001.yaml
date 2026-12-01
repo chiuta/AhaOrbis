@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-cs-filologie-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-ix-surse-filologie-001
+title: Surse istorice și relația cauză-efect
+concepts:
+- ist.ix-d1-2
+misconceptions:
+- id: sursa-veche-secundara
+  description: Elevul consideră sursă primară orice text despre o epocă veche, indiferent de data la care a fost scris.
+- id: succesiune-cauza
+  description: Elevul confundă succesiunea în timp cu relația cauză-efect.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: 'O inscripție cuneiformă din Mesopotamia, scrisă de contemporanii evenimentelor descrise, este o sursă istorică:'
+  options:
+  - id: a
+    text: secundară
+    feedback: O sursă secundară interpretează evenimentele după ce au avut loc, pe baza altor surse.
+  - id: b
+    text: primară
+  - id: c
+    text: falsă, pentru că este prea veche
+    feedback: Vechimea nu face o sursă falsă.
+  answer:
+    correct:
+    - b
+  on_correct: Sursele primare provin din epoca studiată; aceasta este o sursă primară scrisă.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Care dintre următoarele este o relație cauză-efect?
+  options:
+  - id: a
+    text: Egiptul Antic a existat cu mult înaintea Imperiului Roman.
+    feedback: Aceasta este o succesiune în timp, nu o relație cauză-efect.
+    misconception: succesiune-cauza
+  - id: b
+    text: Atena și Sparta erau două cetăți-stat grecești (poleis).
+    feedback: Aceasta este o constatare, nu o relație cauză-efect.
+  - id: c
+    text: Secetele repetate au dus la migrarea comunităților către văile fluviale.
+  answer:
+    correct:
+    - c
+  on_correct: O cauză explică de ce s-a produs efectul; o simplă succesiune în timp nu este suficientă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: '**Sursele istorice** pot fi primare (create în epoca studiată: inscripții, documente, obiecte) sau secundare (scrise ulterior, pe baza altor surse: manuale, studii). Istoricul compară mai multe surse și își pune întrebări despre autor, scop și context.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: 'Un manual de istorie care descrie democrația ateniană, scris în secolul XXI, este o sursă:'
+  options:
+  - id: a
+    text: primară
+    feedback: Manualul a fost scris mult după evenimente, pe baza altor surse.
+    misconception: sursa-veche-secundara
+  - id: b
+    text: secundară
+  - id: c
+    text: arheologică, pentru că vorbește despre trecut
+    feedback: Sursele arheologice sunt obiectele descoperite în săpături; manualul este o lucrare scrisă ulterior, deci o sursă secundară.
+  answer:
+    correct:
+    - b
+  on_correct: 'Manualul este o sursă secundară: a fost scris mult după evenimente, pe baza altor surse.'
+serves:
+- IX.CS.1.2
+- IX.CS.2.1

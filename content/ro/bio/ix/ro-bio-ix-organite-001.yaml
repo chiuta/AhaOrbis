@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-bio-ix-organite-001
+title: Organitele celulei și rolul lor
+lang: ro
+programme: ro-bio-tc-ix
+grade: IX
+concepts:
+- bio.celula
+serves:
+- IX.CS.2.1
+- IX.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: organit-rol
+  description: Elevul atribuie respirația celulară cloroplastelor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care organit celular produce cea mai mare parte din ATP prin respirația celulară?
+  options:
+  - id: a
+    text: mitocondria
+  - id: b
+    text: cloroplastul
+    feedback: Cloroplastul realizează fotosinteza, nu respirația.
+    misconception: organit-rol
+  - id: c
+    text: ribozomul
+    feedback: Ribozomii sintetizează proteine.
+  answer:
+    correct:
+    - a
+  on_correct: Mitocondriile sunt „centralele energetice”.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Potrivește organitul cu rolul.
+  left:
+  - id: l1
+    text: nucleu
+  - id: l2
+    text: ribozom
+  - id: l3
+    text: cloroplast
+  - id: l4
+    text: mitocondrie
+  right:
+  - id: r1
+    text: conține materialul genetic
+  - id: r2
+    text: sinteza proteinelor
+  - id: r3
+    text: fotosinteza
+  - id: r4
+    text: respirația celulară
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Structura organitelor este legată de funcție.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: Celula eucariotă conține organite cu roluri specializate. **Nucleul** păstrează ADN-ul, **mitocondriile** produc energie utilizabilă, **ribozomii** sintetizează proteine, iar **cloroplastele** (la plante) realizează fotosinteza.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: O celulă musculară cere multă energie. Ce organite crezi că sunt mai numeroase?
+  options:
+  - id: a
+    text: mitocondriile
+  - id: b
+    text: cloroplastele
+    feedback: Celulele animale nu au cloroplaste.
+  - id: c
+    text: pereții celulari
+    feedback: Celulele animale nu au perete celular.
+  answer:
+    correct:
+    - a
+  on_correct: Celulele cu consum mare de energie au multe mitocondrii.
+  review_card: true

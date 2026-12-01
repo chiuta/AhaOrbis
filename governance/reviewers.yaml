@@ -1,0 +1,16 @@
+# Registry of people who may approve lessons (spec 08 §8.1, ADR 0013). A lesson may only be `pilot` or
+# `released` when its reviewers are listed here as active for the programme's discipline, are not its
+# authors, and meet the panel size of that discipline (standard: 1, extended: 3).
+# EMPTY ON PURPOSE: reviewers are real, qualified people who agreed in writing; none has been
+# recruited yet, so no lesson can be released. Do not add anyone without their consent.
+#
+# Entry shape:
+#   - id: ion-popescu            # lowercase handle, used in lesson `reviewers[].id`
+#     name: "Ion Popescu"
+#     disciplines: [mat, inf]    # codes from curriculum/disciplines.yaml
+#     qualification: "profesor de matematică, gradul I"
+#     status: active
+#     since: "2026-12-01"
+#     conflicts: "none declared"
+schema: heurion/reviewers@0.1
+reviewers: []

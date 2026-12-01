@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ouk-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10oukiv-d1-2
+id: ro-rel-iv-ouk-teme-001
+title: Fiecare om își caută propria cale în viață
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Tema „Fiecare om își caută propria cale în viață” face parte, în programa de la clasa a IV-a, din domeniul...
+  options:
+  - id: a
+    text: Dumnezeu se face cunoscut omului
+    feedback: 'Acesta este alt domeniu al programei; în el se află, de exemplu, „Calea spre Dumnezeu, deschisă tuturor oamenilor prin Iisus Hristos”.'
+    misconception: amestec-domenii
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c
+    text: Viața creștinului împreună cu semenii
+    feedback: Acesta este alt domeniu al programei; tema „Fiecare om își caută propria cale în viață” nu se află aici.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - b
+  on_correct: Tema este în domeniul „Iubirea lui Dumnezeu și răspunsul omului”.
+  serves:
+  - IV.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Fiecare om își caută propria cale în viață
+  - id: i2
+    text: Lumea – casă pentru toți oamenii
+  - id: i3
+    text: Calea spre Dumnezeu, deschisă tuturor oamenilor prin Iisus Hristos
+  - id: i4
+    text: Învățătura Domnului, vestită de sfinții apostoli și evangheliști
+  categories:
+  - id: c1
+    text: Iubirea lui Dumnezeu și răspunsul omului
+  - id: c2
+    text: Dumnezeu se face cunoscut omului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două teme țin de „Iubirea lui Dumnezeu și răspunsul omului”, ultimele două de „Dumnezeu se face cunoscut omului”.
+  serves:
+  - IV.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Iubirea lui Dumnezeu și răspunsul omului** (clasa a IV-a), programa enumeră, printre altele: Lumea – casă pentru toți oamenii; Fiecare om își caută propria cale în viață; Biserica arată calea spre Dumnezeu; Nevoia de a primi îndrumare în viață; Ajutorul lui Dumnezeu în situații dificile.'
+  serves:
+  - IV.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme NU face parte din domeniul „Iubirea lui Dumnezeu și răspunsul omului”?
+  options:
+  - id: a
+    text: Mărturisirea și trăirea credinței de către sfinți
+  - id: b
+    text: Ajutorul lui Dumnezeu în situații dificile
+    feedback: Este o temă a acestui domeniu.
+  - id: c
+    text: Biserica arată calea spre Dumnezeu
+    feedback: Este o temă a acestui domeniu.
+  answer:
+    correct:
+    - a
+  on_correct: „Mărturisirea și trăirea credinței de către sfinți” este în domeniul „Dumnezeu se face cunoscut omului”.
+  serves:
+  - IV.CS.1.2
+serves:
+- IV.CS.1.2

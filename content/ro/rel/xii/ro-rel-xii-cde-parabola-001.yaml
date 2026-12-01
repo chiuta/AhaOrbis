@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-cde-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-cde-parabola-001
+title: Cuvântul lui Dumnezeu ca lumină și temelie
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: doar-citit
+  description: Elevul crede că a citi sau a cunoaște Cuvântul este de ajuns, fără a-l împlini în viață.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Cu ce este comparat Cuvântul lui Dumnezeu în Psalmul 119:105?
+  options:
+  - id: a
+    text: cu o candelă pentru pașii omului și o lumină pe cărarea lui
+  - id: b
+    text: cu un zid de apărare ridicat în jurul unei cetăți
+    feedback: Imaginea zidului apare în alte texte, nu în Psalmul 119:105.
+  - id: c
+    text: cu o comoară ascunsă într-un câmp, din pilda lui Isus
+    feedback: Comoara ascunsă este o pildă din Matei 13, nu imaginea din acest psalm.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Cuvântul este lumină pentru cel care merge pe drumul vieții.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce spune 2 Timotei 3:16 despre Scriptură?
+  options:
+  - id: a
+    text: că este potrivită doar pentru oamenii foarte învățați
+    feedback: Textul vorbește despre folosul ei pentru „omul lui Dumnezeu”, în general.
+  - id: b
+    text: că este doar o colecție de istorisiri vechi, fără nicio autoritate
+    feedback: Versetul o numește insuflată de Dumnezeu și folositoare.
+  - id: c
+    text: că este insuflată de Dumnezeu și folositoare pentru învățătură
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Scriptura este insuflată de Dumnezeu și folositoare.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Pentru credincioșii din Cultul Creștin după Evanghelie, Biblia este **izvor al revelației** și **călăuză**. Isus încheie Predica de pe Munte cu **pilda celor două case** (Matei 7:24-27): casa clădită pe stâncă îl reprezintă pe cel care **aude și împlinește** cuvintele Sale, iar cea clădită pe nisip pe cel care le aude, dar nu le împlinește.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce deosebește omul înțelept din pilda celor două case (Matei 7:24-27)?
+  options:
+  - id: a
+    text: A citit mult, dar fără să schimbe ceva în viață
+    feedback: Aceasta seamănă cu omul care a clădit pe nisip.
+    misconception: doar-citit
+  - id: b
+    text: Aude cuvintele lui Isus și le împlinește
+  - id: c
+    text: Evită orice furtună din viață
+    feedback: Furtuna vine peste ambele case; diferă temelia.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: stânca înseamnă ascultare, nu doar auzire.'
+  review_card: true
+serves:
+- XII.CS.1.1

@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-bio-v-factori-mediu-001
+title: Factori abiotici și biotici
+lang: ro
+programme: ro-bio-gimnaziu-v
+grade: V
+concepts:
+- bio.v-d1-2
+serves:
+- V.CS.1.1
+- V.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: abiotic-biotic
+  description: Elevul consideră un organism viu drept factor abiotic.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Care este un factor abiotic?
+  options:
+  - id: a
+    text: temperatura
+  - id: b
+    text: prădătorul
+    feedback: Este factor biotic.
+    misconception: abiotic-biotic
+  - id: c
+    text: ciuperca
+    feedback: Este factor biotic.
+  answer:
+    correct:
+    - a
+  on_correct: Abiotic = neviu.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - V.CS.1.1
+  difficulty: 2
+  prompt: Sortează factorii de mediu.
+  items:
+  - id: i1
+    text: lumina
+  - id: i2
+    text: apa
+  - id: i3
+    text: prădătorii
+  - id: i4
+    text: plantele
+  categories:
+  - id: c1
+    text: abiotici
+  - id: c2
+    text: biotici
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Factorii abiotici sunt cei nevii.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.3.1
+  prompt: '**Ecosistemul** include **biotopul** (factori abiotici: lumină, temperatură, apă, sol) și **biocenoza** (factori biotici: toate viețuitoarele).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.3.1
+  difficulty: 2
+  prompt: 'Seceta influențează în primul rând:'
+  options:
+  - id: a
+    text: factorii biotici
+    feedback: Seceta este o modificare a unui factor abiotic.
+  - id: b
+    text: numai animalele
+    feedback: Afectează și plantele.
+  - id: c
+    text: factorul abiotic apă
+  answer:
+    correct:
+    - c
+  on_correct: Lipsa apei afectează viețuitoarele.
+  review_card: true

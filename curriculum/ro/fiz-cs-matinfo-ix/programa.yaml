@@ -1,0 +1,464 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-fiz-cs-matinfo-ix
+  country: RO
+  lang: ro
+  discipline: fiz
+  variant: tc+cs
+  title: Fizică, clasa a IX-a, TC+CS, filiera teoretică, profilul real, specializarea matematică-informatică
+  grades:
+  - IX
+  hours_per_week:
+    IX: 3
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Fizică, clasa a IX-a, trunchi comun și curriculum de specialitate (TC+CS), profilul real, specializarea matematică-informatică – anexa nr. 30.1
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 30.1
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: All 5 CG, all 18 CS of class IX, the weekly hours (TC 1 h + CS 2 h, from Tabel 1 of the annex) and the content table (domains, contents, key concepts titles) were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 30.1); the CG headlines are the first sentence of each CG, without the level descriptors in the other columns. CS text is cut before the learning-activity examples. Item titles drop the annex numbering. Domain 7 is marked optional ('*') in the annex. Domains 1–8 and their items are identical across annexes 30.1, 30.2 and 30.3 as far as titles go. The five experimental works and the notes are not modelled. Concept-to-CS links (IX.CS.x.y codes aside) are the project's own layer. Source is the edupedu.ro copy of the Monitorul Oficial. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served.
+competente_generale:
+- id: CG.1
+  text: Investighează științific structuri, stări și fenomene fizice pentru a formula concluzii bazate pe dovezi, în contexte variate
+- id: CG.2
+  text: Explică științific fenomene fizice și aplicații ale acestora pentru a transfera cunoașterea în contexte reale
+- id: CG.3
+  text: Rezolvă probleme și situații-problemă pentru a fundamenta soluții eficiente, sigure și sustenabile
+- id: CG.4
+  text: Comunică eficient informații, raționamente și concluzii științifice, utilizând limbajul specific fizicii, pentru a susține decizii argumentate
+- id: CG.5
+  text: Evaluează impactul științei și tehnologiei asupra individului, societății și mediului pentru a adopta comportamente etice și responsabile
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Explorează proprietăți și fenomene fizice, în situații simple și controlabile, pentru a formula observații relevante și întrebări de investigat.
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Proiectează investigații experimentale simple pentru a testa ipoteze cu privire la proprietăți și fenomene fizice.
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Realizează experimente, utilizând instrumente și procedee corespunzătoare, pentru a colecta și organiza date experimentale.
+- id: IX.CS.1.4
+  cg: CG.1
+  text: Prelucrează dirijat date obținute din investigații experimentale simple pentru a formula concluzii pertinente.
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Evidențiază condiții de producere a fenomenelor observate pentru a identifica relații cauzale între mărimi fizice.
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Aplică legi și principii fizice pentru a descrie fenomenele fizice studiate.
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Utilizează reprezentări calitative/cantitative pentru a descrie fenomenele fizice studiate.
+- id: IX.CS.2.4
+  cg: CG.2
+  text: Identifică fenomene fizice studiate care sunt relevante pentru explicarea unor evenimente din contexte reale.
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Identifică informațiile relevante dintr-o problemă definită pentru a descrie situația de rezolvat.
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Utilizează scheme, tabele sau reprezentări grafice pentru a evidenția conexiunile dintre datele problemei.
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Aplică principii, legi și teoreme ale fizicii pentru a rezolva probleme definite în contexte cunoscute.
+- id: IX.CS.3.4
+  cg: CG.3
+  text: Analizează rezultatele obținute în urma rezolvării problemelor pentru a le valida.
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Utilizează limbajul specific fizicii și convențiile internaționale pentru a exprima corect informații și rezultate teoretice sau experimentale.
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Reprezintă date experimentale prin tabele și grafice pentru a susține comunicarea clară a concluziilor.
+- id: IX.CS.4.3
+  cg: CG.4
+  text: Redactează rapoarte de laborator simple pentru a structura observațiile, metodele și concluziile investigațiilor.
+- id: IX.CS.4.4
+  cg: CG.4
+  text: Prezintă oral sau în scris raționamente pentru a susține soluții la probleme definite.
+- id: IX.CS.5.1
+  cg: CG.5
+  text: Identifică aplicații ale științei și tehnologiei utilizate în viața cotidiană pentru a recunoaște efectele acestora asupra individului, societății și mediului.
+- id: IX.CS.5.2
+  cg: CG.5
+  text: Recunoaște influența științei și tehnologiei asupra vieții sociale pentru a conștientiza responsabilitatea individuală și colectivă.
+domenii:
+- id: D1
+  area: Științe
+  title: Noțiuni introductive și metode de lucru în fizică
+  items:
+  - Măsurări în fizică. Mărimi fizice și unități de măsură
+  - Tipuri de erori. Incertitudinea măsurării
+- id: D2
+  area: Științe
+  title: Elemente de cinematică
+  items:
+  - Descrierea mișcării corpurilor
+  - Viteza și accelerația
+  - Tipuri de mișcări
+  - Mișcarea rectilinie uniformă
+  - Mișcarea rectilinie uniform variată
+  - Mișcarea circulară uniformă
+- id: D3
+  area: Științe
+  title: Principiile mecanicii newtoniene și aplicarea acestora
+  items:
+  - Principiile dinamicii newtoniene
+  - Forțe de apăsare, forțe de frecare
+  - Forța deformatoare. Legea lui Hooke. Forța elastică. Tensiunea mecanică
+  - Dinamica mișcării circulare uniforme
+  - Legea atracției gravitaționale
+  - Câmpul gravitațional
+- id: D4
+  area: Științe
+  title: Teoreme de variație și legi de conservare în mecanică
+  items:
+  - Lucrul mecanic
+  - Lucrul mecanic efectuat de diferite forțe
+  - Puterea mecanică. Randamentul
+  - Energia cinetică. Teorema variației energiei cinetice
+  - Energia potențială gravitațională
+  - Energia potențială elastică
+  - Energia mecanică. Teorema variației energiei mecanice. Legea conservării energiei mecanice
+  - Teorema variației impulsului punctului material
+  - Teorema variației impulsului unui sistem de puncte materiale
+  - Legea conservării impulsului unui sistem de puncte materiale
+- id: D5
+  area: Științe
+  title: Echilibrul mecanic
+  items:
+  - Momentul forței
+  - Echilibrul de translație și echilibrul de rotație
+  - Centrul de greutate
+- id: D6
+  area: Științe
+  title: Temă integratoare
+  items:
+  - Elemente de siguranță rutieră (timp de reacție, distanță de frânare, rază de viraj)
+- id: D7
+  area: Științe
+  title: Elemente de mecanică cerească (opțional)
+  items:
+  - Legile lui Kepler
+  - Mișcarea planetelor și a sateliților
+- id: D8
+  area: Științe
+  title: Noțiuni de mecanica fluidelor
+  items:
+  - Noțiuni de statica fluidelor
+  - Fluidul ideal. Curgerea laminară
+  - Debit. Ecuația de continuitate
+  - Legea lui Bernoulli
+  - Aplicații practice
+concepte:
+- id: fiz.masurari
+  domain: D1
+  title: Măsurări în fizică. Mărimi fizice și unități de măsură
+  serves:
+  - IX.CS.4.3
+  - IX.CS.5.2
+  covers:
+  - D1.1
+- id: fiz.erori
+  domain: D1
+  title: Tipuri de erori. Incertitudinea măsurării
+  serves:
+  - IX.CS.4.4
+  covers:
+  - D1.2
+  prerequisites:
+  - fiz.masurari
+- id: fiz.descriere-miscare
+  domain: D2
+  title: Descrierea mișcării corpurilor
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.1
+- id: fiz.viteza-acceleratia
+  domain: D2
+  title: Viteza și accelerația
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - fiz.descriere-miscare
+- id: fiz.tipuri-miscari
+  domain: D2
+  title: Tipuri de mișcări
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - fiz.viteza-acceleratia
+- id: fiz.mru
+  domain: D2
+  title: Mișcarea rectilinie uniformă
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D2.4
+  prerequisites:
+  - fiz.tipuri-miscari
+- id: fiz.mruv
+  domain: D2
+  title: Mișcarea rectilinie uniform variată
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.5
+  prerequisites:
+  - fiz.mru
+- id: fiz.mcu
+  domain: D2
+  title: Mișcarea circulară uniformă
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.6
+  prerequisites:
+  - fiz.mruv
+- id: fiz.principii-dinamica
+  domain: D3
+  title: Principiile dinamicii newtoniene
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.1
+- id: fiz.frecare
+  domain: D3
+  title: Forțe de apăsare, forțe de frecare
+  serves:
+  - IX.CS.5.1
+  covers:
+  - D3.2
+  prerequisites:
+  - fiz.principii-dinamica
+- id: fiz.forta-elastica
+  domain: D3
+  title: Forța deformatoare. Legea lui Hooke. Forța elastică. Tensiunea mecanică
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - fiz.frecare
+- id: fiz.dinamica-circulara
+  domain: D3
+  title: Dinamica mișcării circulare uniforme
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - fiz.forta-elastica
+- id: fiz.atractie-gravitationala
+  domain: D3
+  title: Legea atracției gravitaționale
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - fiz.dinamica-circulara
+- id: fiz.camp-gravitational
+  domain: D3
+  title: Câmpul gravitațional
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.6
+  prerequisites:
+  - fiz.atractie-gravitationala
+- id: fiz.lucru-mecanic
+  domain: D4
+  title: Lucrul mecanic
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D4.1
+- id: fiz.lucru-forte
+  domain: D4
+  title: Lucrul mecanic efectuat de diferite forțe
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D4.2
+  prerequisites:
+  - fiz.lucru-mecanic
+- id: fiz.putere-randament
+  domain: D4
+  title: Puterea mecanică. Randamentul
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D4.3
+  prerequisites:
+  - fiz.lucru-forte
+- id: fiz.energie-cinetica
+  domain: D4
+  title: Energia cinetică. Teorema variației energiei cinetice
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D4.4
+  prerequisites:
+  - fiz.putere-randament
+- id: fiz.energie-pot-grav
+  domain: D4
+  title: Energia potențială gravitațională
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D4.5
+  prerequisites:
+  - fiz.energie-cinetica
+- id: fiz.energie-pot-elastica
+  domain: D4
+  title: Energia potențială elastică
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D4.6
+  prerequisites:
+  - fiz.energie-pot-grav
+- id: fiz.energie-mecanica
+  domain: D4
+  title: Energia mecanică. Teorema variației energiei mecanice. Legea conservării energiei mecanice
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D4.7
+  prerequisites:
+  - fiz.energie-pot-elastica
+- id: fiz.impuls-punct
+  domain: D4
+  title: Teorema variației impulsului punctului material
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D4.8
+  prerequisites:
+  - fiz.energie-mecanica
+- id: fiz.impuls-sistem
+  domain: D4
+  title: Teorema variației impulsului unui sistem de puncte materiale
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D4.9
+  prerequisites:
+  - fiz.impuls-punct
+- id: fiz.conservare-impuls
+  domain: D4
+  title: Legea conservării impulsului unui sistem de puncte materiale
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D4.10
+  prerequisites:
+  - fiz.impuls-sistem
+- id: fiz.moment-forta
+  domain: D5
+  title: Momentul forței
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D5.1
+- id: fiz.echilibru
+  domain: D5
+  title: Echilibrul de translație și echilibrul de rotație
+  serves:
+  - IX.CS.2.4
+  covers:
+  - D5.2
+  prerequisites:
+  - fiz.moment-forta
+- id: fiz.centru-greutate
+  domain: D5
+  title: Centrul de greutate
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D5.3
+  prerequisites:
+  - fiz.echilibru
+- id: fiz.siguranta-rutiera
+  domain: D6
+  title: Elemente de siguranță rutieră (timp de reacție, distanță de frânare, rază de viraj)
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  - IX.CS.3.4
+  covers:
+  - D6.1
+- id: fiz.kepler
+  domain: D7
+  title: Legile lui Kepler
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D7.1
+- id: fiz.sateliti
+  domain: D7
+  title: Mișcarea planetelor și a sateliților
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D7.2
+  prerequisites:
+  - fiz.kepler
+- id: fiz.statica-fluide
+  domain: D8
+  title: Noțiuni de statica fluidelor
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D8.1
+- id: fiz.fluid-ideal
+  domain: D8
+  title: Fluidul ideal. Curgerea laminară
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D8.2
+  prerequisites:
+  - fiz.statica-fluide
+- id: fiz.debit
+  domain: D8
+  title: Debit. Ecuația de continuitate
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D8.3
+  prerequisites:
+  - fiz.fluid-ideal
+- id: fiz.bernoulli
+  domain: D8
+  title: Legea lui Bernoulli
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D8.4
+  prerequisites:
+  - fiz.debit
+- id: fiz.aplicatii-fluide
+  domain: D8
+  title: Aplicații practice
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D8.5
+  prerequisites:
+  - fiz.bernoulli

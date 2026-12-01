@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-rromani-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-surse-152-001
+title: Indici spațio-temporali și perspectivă narativă (rromani)
+concepts:
+- lmt.rromxii-d1-1
+misconceptions:
+- id: narator-autor
+  description: Elevul identifică mereu naratorul cu autorul real al textului și ignoră perspectiva narativă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.5
+  difficulty: 1
+  prompt: Care expresie este un **indice temporal** într-un text narativ?
+  options:
+  - id: a
+    text: „pe la miezul nopții”
+  - id: b
+    text: „în satul de la poalele dealului”
+    feedback: Aceasta indică locul, deci este indice spațial.
+    misconception: narator-autor
+  - id: c
+    text: „cu inima grea”
+    feedback: Aceasta descrie o stare, nu timpul.
+    misconception: narator-autor
+  answer:
+    correct:
+    - a
+  on_correct: Indicii temporali spun când se petrece acțiunea.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.5
+  difficulty: 2
+  prompt: Sortează indicii dintr-o povestire.
+  items:
+  - id: i1
+    text: în tabăra de lângă râu
+  - id: i2
+    text: în zorii zilei următoare
+  - id: i3
+    text: la marginea pădurii
+  - id: i4
+    text: după trei ierni
+  categories:
+  - id: c1
+    text: indice spațial
+  - id: c2
+    text: indice temporal
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Indicii spațio-temporali ancorează acțiunea în loc și timp.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.5
+  prompt: 'Pe lângă fir narativ și personaje, un text narativ complex se analizează prin **indici spațio-temporali** și **perspectiva narativă**: naratorul poate fi martor, personaj sau cunoscător al tuturor faptelor, iar **naratorul nu coincide automat cu autorul**. La lectura independentă a unui text abstract, notezi cine vede și cine povestește.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.5
+  difficulty: 3
+  prompt: Într-o povestire, naratorul cunoaște gândurile tuturor personajelor. Ce perspectivă este?
+  options:
+  - id: a
+    text: narator-personaj, care vede doar ce i se întâmplă lui
+    feedback: Un narator-personaj nu poate cunoaște gândurile tuturor.
+    misconception: narator-autor
+  - id: b
+    text: autorul real, care vorbește despre viața lui
+    feedback: Naratorul este o instanță a textului, nu neapărat autorul.
+    misconception: narator-autor
+  - id: c
+    text: narator omniscient (cunoaște tot)
+  answer:
+    correct:
+    - c
+  on_correct: Naratorul omniscient are acces la gândurile personajelor.
+  review_card: true
+serves:
+- XII.CS.1.5

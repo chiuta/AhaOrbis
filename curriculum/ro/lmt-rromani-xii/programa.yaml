@@ -1,0 +1,192 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted; a teacher / native speaker of the language must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-rromani-xii
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: tc+cs
+  title: Limba și literatura rromani maternă, clasa a XII-a (TC+CS)
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 152: Programa școlară Limba și literatura rromani maternă, clasa a XII-a (TC+CS) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_152_Limba_rromani_materna_TC_CS_X-XII.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the copy of the project published on rocnee.eu on 21 May 2026 (Anexa nr. 152); it is a consultation draft with no order number, so the status stays draft-consultation and it was not compared with any approved text. Taken over: the general competences, all specific competences (17 CS; spelling normalised to comma-below diacritics, extraction spacing repaired) and the content domains as the project's condensation (domain names and item titles restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); some sub-items of the 'Conținuturi' table appear as separate items; the specialisation (CS) column and the deepening activities were not extracted). Not extracted: the activity examples, the methodological suggestions and the references. The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The annex covers classes X–XII in one file; the content of XI–XII is the project's condensation of the 'Teme' and 'Concepte' table. The lesson is AI-drafted, written in Romanian, and needs review by a teacher of this programme. Weekly hours (XII: 4) set on 2026-11-30 by interpretation: TC 2 + CS 2 of the filologie profile (plan 1.4 of OMEC 6932/2025 (Monitorul Oficial 5 bis/8.I.2026), Anexa 1, cadre plans 1.1–1.23 for liceu teaching in minority languages; TC 3/3/2/2, CS 2/2/2/2). Profiles without CS take the TC part only (2); the plan gives CS rows only to filologie, științe sociale and the pedagogic profiles. This matches the sums recorded for the Romanian programmes `rom-cs-filologie-*` and `rom-cs-stsoc-*`. Not checked against the Monitorul Oficial page images."
+  hours_per_week:
+    XII: 4
+competente_generale:
+- id: CG.1
+  text: Receptarea mesajului oral și scris în diferite situații de comunicare
+- id: CG.2
+  text: Producerea mesajului oral și scris în diferite situații de comunicare
+- id: CG.3
+  text: Interacțiunea orală și scrisă
+- id: CG.4
+  text: Medierea culturală în context plurilingv și pluricurricular
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Înțelegerea globală a mesajului oral sau scris, în texte literare și nonliterare abstracte
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Identificarea unor informații esențiale dintr-un discurs oral sau scris extins, pe teme abstracte și complexe
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Sesizarea deosebirii dintre ambiguitate și claritate într-un mesaj oral sau scris, în texte literare și nonliterare abstracte
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Analiza trăsăturilor specifice diferitelor tipare textuale/tipuri de discurs
+- id: XII.CS.1.5
+  cg: CG.1
+  text: Realizarea lecturii unor texte literare/nonliterare abstracte, ca activitate independentă
+- id: XII.CS.2.1
+  cg: CG.2
+  text: 'Susținerea unui monolog: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere pe subiecte complexe, pornind de la texte literare și nonliterare abstracte'
+- id: XII.CS.2.2
+  cg: CG.2
+  text: 'Susținerea unui discurs public, pornind de la texte nonliterare și literare abstracte: anunțul și expunerea adresate unui auditoriu'
+- id: XII.CS.2.3
+  cg: CG.2
+  text: 'Producerea unui text scris: scrierea creativă (relatarea unor experiențe) și redactarea de eseuri sau rapoarte din diverse sfere de interes sau pornind de la textele literare și nonliterare abstracte'
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Utilizarea strategiilor de producere orală și scrisă
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Participare la interacțiuni orale, pe subiecte din diverse sfere de interes sau pornind de la texte literare și nonliterare pe teme abstracte
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Participarea la interacțiuni scrise, în probleme complexe, abstracte, sau pornind de la texte literare și nonliterare pe teme abstracte
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Utilizarea eficientă a strategiilor de interacțiune orală și scrisă
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Facilitarea lecturii critice în vederea evaluării modului în care sunt valorificate într-o operă literară structura, limbajul și diversele procedee retorice
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Facilitarea interpretării personalizate a relațiilor dintre o operă studiată și contextul cultural în care a apărut aceasta, în scopul valorificării valențelor cultural-identitare ale literaturii române, prin referire la curente literare/contexte culturale
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Facilitarea comunicării în compararea unor puncte divergente de interpretare a textelor literare
+- id: XII.CS.4.4
+  cg: CG.4
+  text: Explicarea referințelor socioculturale și sociolingvistice la care face trimitere un text literar/nonliterar, în scopul negocierii într-o manieră diplomatică a diverselor abordări, orientând discuția spre o concluzie unică
+- id: XII.CS.4.5
+  cg: CG.4
+  text: Manifestarea sensibilității și a respectului față de alteritate, în scopul promovării diversității culturale prin valorificarea textelor literare și nonliterare din spații culturale diferite
+domenii:
+- id: D1
+  area: limba-comunicare
+  title: Experiențe fundamentale ale existenței
+  items:
+  - 'Discurs narativ: fir narativ, plan narativ, personaj, conflict, indici spațio-temporali, perspectiva narativă'
+  - 'Discurs dramatic: didascalii, limbaj dramatic, act, scenă, replică, conflict'
+- id: D2
+  area: limba-comunicare
+  title: Subiect și alteritate
+  items:
+  - 'Discurs liric: tipul de lirism, eu liric, elemente de versificație, limbaj artistic, semnificațiile discursului liric'
+  - Titlu, incipit, simbol central, temă și motiv literar, viziune despre lume
+- id: D3
+  area: limba-comunicare
+  title: Tradiție și modernitate
+  items:
+  - Specii literare
+  - Curente culturale/literare și orientări tematice
+  - Contexte istorice și socioculturale
+concepte:
+- id: lmt.rromxii-d1-1
+  domain: D1
+  title: 'Discurs narativ: fir narativ, plan narativ, personaj, conflict, indici spațio-temporali, perspectiva narativă'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  - XII.CS.1.3
+  - XII.CS.1.4
+  - XII.CS.1.5
+  - XII.CS.2.1
+  - XII.CS.2.2
+  - XII.CS.2.3
+  - XII.CS.2.4
+  covers:
+  - D1.1
+- id: lmt.rromxii-d1-2
+  domain: D1
+  title: 'Discurs dramatic: didascalii, limbaj dramatic, act, scenă, replică, conflict'
+  serves:
+  - XII.CS.1.2
+  - XII.CS.1.4
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.rromxii-d1-1
+- id: lmt.rromxii-d2-1
+  domain: D2
+  title: 'Discurs liric: tipul de lirism, eu liric, elemente de versificație, limbaj artistic, semnificațiile discursului liric'
+  serves:
+  - XII.CS.1.2
+  - XII.CS.1.4
+  - XII.CS.2.2
+  - XII.CS.2.4
+  - XII.CS.3.3
+  covers:
+  - D2.1
+- id: lmt.rromxii-d2-2
+  domain: D2
+  title: Titlu, incipit, simbol central, temă și motiv literar, viziune despre lume
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.3
+  - XII.CS.1.5
+  - XII.CS.2.1
+  - XII.CS.2.3
+  - XII.CS.3.1
+  - XII.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.rromxii-d2-1
+- id: lmt.rromxii-d3-1
+  domain: D3
+  title: Specii literare
+  serves:
+  - XII.CS.3.1
+  - XII.CS.3.2
+  - XII.CS.3.3
+  - XII.CS.4.1
+  - XII.CS.4.3
+  covers:
+  - D3.1
+- id: lmt.rromxii-d3-2
+  domain: D3
+  title: Curente culturale/literare și orientări tematice
+  serves:
+  - XII.CS.4.2
+  - XII.CS.4.4
+  - XII.CS.4.5
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.rromxii-d3-1
+- id: lmt.rromxii-d3-3
+  domain: D3
+  title: Contexte istorice și socioculturale
+  serves:
+  - XII.CS.4.2
+  - XII.CS.4.4
+  covers:
+  - D3.3
+  prerequisites:
+  - lmt.rromxii-d3-2

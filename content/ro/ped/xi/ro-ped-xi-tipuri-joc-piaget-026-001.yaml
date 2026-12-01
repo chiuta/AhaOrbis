@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-psihopedagogia-ludica-026-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-tipuri-joc-piaget-026-001
+title: Jocul în teoria lui Piaget
+concepts:
+- ped.v2a026xi-d3-1
+misconceptions:
+- id: tipuri-joc
+  description: Elevul amestecă tipurile de joc descrise de Piaget.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Un bebeluș scutură de mai multe ori o zdrăngănea doar pentru plăcerea mișcării. Ce tip de joc descrie Piaget aici?
+  options:
+  - id: a
+    text: Joc simbolic
+    feedback: Jocul simbolic apare când copilul se preface (de exemplu, că ceaiul din ceașcă este adevărat).
+    misconception: tipuri-joc
+  - id: b
+    text: Joc de exercițiu
+  - id: c
+    text: Joc cu reguli
+    feedback: Jocul cu reguli presupune reguli acceptate de mai mulți jucători, ceea ce apare mai târziu.
+    misconception: tipuri-joc
+  answer:
+    correct:
+    - b
+  on_correct: Repetarea unei acțiuni pentru plăcerea ei este caracteristică jocului de exercițiu.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Potrivește tipul de joc cu exemplul.
+  left:
+  - id: l1
+    text: Joc de exercițiu
+  - id: l2
+    text: Joc simbolic
+  - id: l3
+    text: Joc cu reguli
+  right:
+  - id: r1
+    text: copilul repetă lovitul unui obiect de masă
+  - id: r2
+    text: copilul se preface că este doctor
+  - id: r3
+    text: copiii joacă țară-țară vrem ostași, respectând regulile
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Tipurile de joc se schimbă odată cu dezvoltarea copilului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Jean Piaget a descris trei mari tipuri de joc: **jocul de exercițiu** (repetarea acțiunilor pentru plăcere), **jocul simbolic** (a se preface) și **jocul cu reguli** (reguli acceptate în comun). Ele reflectă etapele dezvoltării cognitive.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Doi copii de 8 ani stabilesc împreună reguli pentru un joc de cărți și le respectă. Ce tip de joc este?
+  options:
+  - id: a
+    text: Joc de exercițiu
+    feedback: Jocul de exercițiu este mai simplu și nu presupune reguli comune.
+    misconception: tipuri-joc
+  - id: b
+    text: Joc simbolic
+    feedback: Aici nu se preface nimic; contează regulile acceptate de toți.
+    misconception: tipuri-joc
+  - id: c
+    text: Joc cu reguli
+  answer:
+    correct:
+    - c
+  on_correct: Regulile acceptate de toți jucătorii definesc jocul cu reguli.
+  review_card: true
+serves:
+- XI.CS.1.1

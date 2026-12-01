@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-mate-stiinte-012-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-obiectiv-operational-001
+title: Obiectivul operațional într-o activitate matematică
+concepts:
+- ped.v1a012xi-d2-1
+- ped.v1a012xi-d2-2
+- ped.v1a012xi-d2-5
+misconceptions:
+- id: confuzie-obiectiv
+  description: Elevul confundă noțiunile de bază ale lecției.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care formulare este un obiectiv operațional pentru o activitate de matematică la grupa mare?
+  options:
+  - id: a
+    text: Copilul să înțeleagă matematica
+    feedback: Formularea este prea vagă pentru a fi observată.
+    misconception: confuzie-obiectiv
+  - id: b
+    text: Copilul să iubească numerele
+    feedback: Nu poate fi măsurat.
+    misconception: confuzie-obiectiv
+  - id: c
+    text: Copilul să numere obiectele de la 1 la 5
+  answer:
+    correct:
+    - c
+  on_correct: Obiectivul operațional descrie un comportament observabil.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește tipul de activitate cu un exemplu.
+  left:
+  - id: l1
+    text: Joc cu piese logice
+  - id: l2
+    text: Număratul
+  - id: l3
+    text: Măsurarea
+  right:
+  - id: r1
+    text: sortarea după formă și culoare
+  - id: r2
+    text: alegerea a trei cuburi
+  - id: r3
+    text: compararea a două lungimi cu o sfoară
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Matematica la preșcolari se învață prin acțiune cu obiecte.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  prompt: 'Un **obiectiv operațional** descrie ce va face copilul, într-un mod observabil: „să numere…”, „să grupeze…”. Verbe precum „a înțelege” sunt prea vagi. Activitățile matematice și de științe se bazează pe joc și explorare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.4.2
+  difficulty: 2
+  prompt: Care activitate de științe este adecvată la grupa mare?
+  options:
+  - id: a
+    text: Observarea germinării fasolei
+  - id: b
+    text: Memorarea unor formule
+    feedback: Nu este adecvat vârstei.
+    misconception: confuzie-obiectiv
+  - id: c
+    text: Un test scris
+    feedback: Vârsta nu permite evaluare scrisă.
+    misconception: confuzie-obiectiv
+  answer:
+    correct:
+    - a
+  on_correct: Experiența directă și observația sunt adecvate.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.4.2

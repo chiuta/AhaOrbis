@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-rom-ix-regionalisme-001
+title: Limba standard și regionalismele
+lang: ro
+programme: ro-rom-tc-ix
+grade: IX
+concepts:
+- rom.standard-regional
+serves:
+- IX.CS.3.1
+- IX.CS.3.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: regional-greseala
+  description: Elevul consideră regionalismele greșeli de limbă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: În unele zone se spune „păpușoi”, în altele „porumb”. Cum se numește fenomenul?
+  options:
+  - id: a
+    text: variație regională a limbii
+  - id: b
+    text: greșeală de ortografie
+    feedback: Nu este vorba de scriere, ci de cuvinte folosite în zone diferite.
+    misconception: regional-greseala
+  - id: c
+    text: limbaj profesional
+    feedback: Nu ține de o profesie, ci de zona geografică.
+  answer:
+    correct:
+    - a
+  on_correct: Aceleași realități pot fi numite diferit de la o regiune la alta.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Când este potrivit să folosești un regionalism?
+  options:
+  - id: a
+    text: în orice lucrare oficială sau în documente administrative
+    feedback: Textele oficiale cer limba standard.
+  - id: b
+    text: niciodată, pentru că regionalismele sunt întotdeauna greșite
+    feedback: Regionalismele sunt variante legitime, dar au contexte potrivite.
+  - id: c
+    text: în vorbirea familiară sau într-un text literar care vrea să creeze culoare locală
+  answer:
+    correct:
+    - c
+  on_correct: Alegerea variantei depinde de situația de comunicare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: '**Limba standard** este varianta cultivată, folosită în școală, administrație și mass-media. **Regionalismele** sunt cuvinte sau forme specifice unei zone; ele nu sunt greșeli, dar au o răspândire limitată.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Redactezi un e-mail către directorul școlii. Ce variantă alegi?
+  options:
+  - id: a
+    text: cuvinte din limba standard
+  - id: b
+    text: regionalisme din zona ta
+    feedback: Pot fi neînțelese și nu sunt potrivite într-un context oficial.
+  - id: c
+    text: argou
+    feedback: Argoul nu se potrivește unei comunicări oficiale.
+  answer:
+    correct:
+    - a
+  on_correct: Contextul oficial cere limba standard.
+  review_card: true

@@ -1,0 +1,265 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (CG/CS verbatim from MO nr. 4 bis/8.I.2026).
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-gc-ix
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul greco-catolic, clasele IX–XII, trunchi comun (TC) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Greco-Catolic, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 10
+  status: official
+  verification_note: "CG and the class IX CS read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 10); learning-activity examples omitted. Content domains and concept-to-CS links are the project's own layer and were not re-checked against the annex contents table."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Recunoașterea Bibliei ca expresie fundamentală a credinței creștine și ca „scrisoare” a lui Dumnezeu către om
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Manifestarea sentimentului de apartenență la comunitatea de credință prin rugăciune, sărbătoare și participare liturgică
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Prezentarea contribuției Bisericii Unite cu Roma și a clericilor greco-catolici la formarea identității spirituale și culturale a poporului român
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Explicarea sensului rugăciunii, a simbolurilor și a tradițiilor liturgice proprii ritului bizantin
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Valorificarea semnificației simbolurilor religioase în artă, arhitectură și cultură
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Analizarea modului în care credința creștină a influențat cultura europeană și universală (literatură, muzică, arte plastice)
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Aplicarea valorilor virtuților teologale și morale în situații concrete de viață
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Înțelegerea sensului păcatului, iertării și reconcilierii în viața personală și comunitară
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Argumentarea importanței credinței în orientarea deciziilor și atitudinilor zilnice
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Identificarea modurilor prin care Biserica susține formarea unei conștiințe morale la tineri
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Analizarea provocărilor lumii moderne (tehnologie, individualism, relativism) din perspectiva valorilor evanghelice
+- id: IX.CS.4.3
+  cg: CG.4
+  text: Promovarea dialogului și a respectului față de valorile religioase și culturale ale celorlalți
+domenii:
+- id: D1
+  area: Om și societate
+  title: Credință și Scriptură
+  items:
+  - Biblia – Cartea Cărților
+  - Sfânta Scriptură – Cuvântul lui Dumnezeu adresat omului
+  - Structura și mesajul Bibliei
+  - Cum se citește și se interpretează Biblia
+  - Crezul
+- id: D2
+  area: Om și societate
+  title: Istorie, identitate și tradiție (cultul greco-catolic)
+  items:
+  - Originile și misiunea Bisericii Române Unite cu Roma
+  - Moștenirea bizantină și comuniunea cu Roma
+  - Școala Ardeleană și rolul Bisericii Unite în afirmarea identității naționale
+- id: D3
+  area: Om și societate
+  title: Morală și spiritualitate
+  items:
+  - Conștiința morală
+  - Virtuțile creștine
+  - Păcatul și iertarea
+- id: D4
+  area: Om și societate
+  title: Religie și cultură
+  items:
+  - Relația dintre credință și cultură
+  - Biblia – izvor de cultură universală
+  - Simboluri religioase în artă și arhitectură
+  - Obiceiuri de Crăciun și Paști
+- id: D5
+  area: Om și societate
+  title: Biserica și societatea
+  items:
+  - Rolul Bisericii în formarea conștiinței morale a tinerilor
+  - Biserica în fața provocărilor lumii moderne
+  - 'Credința și implicarea socială: voluntariatul'
+concepte:
+- id: rel.gc-d1-1
+  domain: D1
+  title: Biblia – Cartea Cărților
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: rel.gc-d1-2
+  domain: D1
+  title: Sfânta Scriptură – Cuvântul lui Dumnezeu adresat omului
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.gc-d1-1
+- id: rel.gc-d1-3
+  domain: D1
+  title: Structura și mesajul Bibliei
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.gc-d1-2
+- id: rel.gc-d1-4
+  domain: D1
+  title: Cum se citește și se interpretează Biblia
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.gc-d1-3
+- id: rel.gc-d1-5
+  domain: D1
+  title: Crezul
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.gc-d1-4
+- id: rel.gc-d2-1
+  domain: D2
+  title: Originile și misiunea Bisericii Române Unite cu Roma
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.1
+- id: rel.gc-d2-2
+  domain: D2
+  title: Moștenirea bizantină și comuniunea cu Roma
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.gc-d2-1
+- id: rel.gc-d2-3
+  domain: D2
+  title: Școala Ardeleană și rolul Bisericii Unite în afirmarea identității naționale
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.gc-d2-2
+- id: rel.gc-d3-1
+  domain: D3
+  title: Conștiința morală
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D3.1
+- id: rel.gc-d3-2
+  domain: D3
+  title: Virtuțile creștine
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.gc-d3-1
+- id: rel.gc-d3-3
+  domain: D3
+  title: Păcatul și iertarea
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.gc-d3-2
+- id: rel.gc-d4-1
+  domain: D4
+  title: Relația dintre credință și cultură
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D4.1
+- id: rel.gc-d4-2
+  domain: D4
+  title: Biblia – izvor de cultură universală
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.gc-d4-1
+- id: rel.gc-d4-3
+  domain: D4
+  title: Simboluri religioase în artă și arhitectură
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.gc-d4-2
+- id: rel.gc-d4-4
+  domain: D4
+  title: Obiceiuri de Crăciun și Paști
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.gc-d4-3
+- id: rel.gc-d5-1
+  domain: D5
+  title: Rolul Bisericii în formarea conștiinței morale a tinerilor
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D5.1
+- id: rel.gc-d5-2
+  domain: D5
+  title: Biserica în fața provocărilor lumii moderne
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.gc-d5-1
+- id: rel.gc-d5-3
+  domain: D5
+  title: 'Credința și implicarea socială: voluntariatul'
+  serves:
+  - IX.CS.4.3
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.gc-d5-2

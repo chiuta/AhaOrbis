@@ -1,0 +1,164 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted, written in Romanian (no unreviewed minority-language text); a teacher must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-ebraica-ix
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: minoritati
+  title: Limba ebraică modernă, clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 2
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 156: Programa școlară pentru disciplina Limba ebraică modernă, clasele a IX-a – a XII-a (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_156_Limba_ebraic%C4%83_modern%C4%83_27.04.206.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the consultation PDF published on rocnee.eu on 21 May 2026 (Anexa nr. 156); it is a project with no order number, so the status stays draft-consultation and the text was not compared with any approved edition. Taken over: the general competences and all specific competences of the grade (verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired). The content domains are the project's grouping by general competence (each domain lists the specific competences of that competence); the 'Conținuturi' tables, activity examples, methodological suggestions and any text lists were not itemised. Hours per week: 2 (stated in the presentation note). The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this subject."
+competente_generale:
+- id: CG.1
+  text: Receptarea mesajului oral și scris în diferite situații de comunicare
+- id: CG.2
+  text: Producerea mesajului oral și scris în diferite situații de comunicare
+- id: CG.3
+  text: Interacțiunea orală și scrisă
+- id: CG.4
+  text: Medierea culturală în context plurilingv și pluricultural
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Înțelegerea globală a mesajului oral sau scris, formulat în limba ebraică, pe teme familiare și de interes general
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Exprimarea orală sau în scris a propriilor reacții și opinii privind textele receptare
+- id: IX.CS.2.1
+  cg: CG.2
+  text: 'Susținerea unui monolog în limba ebraică: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere'
+- id: IX.CS.2.2
+  cg: CG.2
+  text: 'Producerea unui text scris în limba ebraică: scriere creativă și redactarea de eseuri:'
+- id: IX.CS.2.3
+  cg: CG.2
+  text: 'Utilizarea strategiilor de producere orală și scrisă în limba ebraică:'
+- id: IX.CS.3.1
+  cg: CG.3
+  text: 'Participarea la interacțiuni orale în situații cotidiene sau pornind de la textele citite:'
+- id: IX.CS.3.2
+  cg: CG.3
+  text: 'Participarea la interacțiuni scrise în situații cotidiene sau pornind de la textele citite:'
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Facilitarea înțelegerii mesajului global și a unor informații cu caracter general în limba ebraică
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Stabilirea legăturilor între experiența de lectură și experiența de viață, pentru clarificarea propriilor principii și valori
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Receptarea mesajului oral și scris în diferite situații de comunicare
+  items:
+  - Înțelegerea globală a mesajului oral sau scris, formulat în limba ebraică, pe teme familiare și de interes general
+  - Exprimarea orală sau în scris a propriilor reacții și opinii privind textele receptare
+- id: D2
+  area: Limbă și comunicare
+  title: Producerea mesajului oral și scris în diferite situații de comunicare
+  items:
+  - 'Susținerea unui monolog în limba ebraică: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere'
+  - 'Producerea unui text scris în limba ebraică: scriere creativă și redactarea de eseuri:'
+  - 'Utilizarea strategiilor de producere orală și scrisă în limba ebraică:'
+- id: D3
+  area: Limbă și comunicare
+  title: Interacțiunea orală și scrisă
+  items:
+  - 'Participarea la interacțiuni orale în situații cotidiene sau pornind de la textele citite:'
+  - 'Participarea la interacțiuni scrise în situații cotidiene sau pornind de la textele citite:'
+- id: D4
+  area: Limbă și comunicare
+  title: Medierea culturală în context plurilingv și pluricultural
+  items:
+  - Facilitarea înțelegerii mesajului global și a unor informații cu caracter general în limba ebraică
+  - Stabilirea legăturilor între experiența de lectură și experiența de viață, pentru clarificarea propriilor principii și valori
+concepte:
+- id: lmt.ebraica-d1-1
+  domain: D1
+  title: Înțelegerea globală a mesajului oral sau scris, formulat în limba ebraică, pe teme familiare și de interes general
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: lmt.ebraica-d1-2
+  domain: D1
+  title: Exprimarea orală sau în scris a propriilor reacții și opinii privind textele receptare
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.ebraica-d1-1
+- id: lmt.ebraica-d2-1
+  domain: D2
+  title: 'Susținerea unui monolog în limba ebraică: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: lmt.ebraica-d2-2
+  domain: D2
+  title: 'Producerea unui text scris în limba ebraică: scriere creativă și redactarea de eseuri:'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.ebraica-d2-1
+- id: lmt.ebraica-d2-3
+  domain: D2
+  title: 'Utilizarea strategiilor de producere orală și scrisă în limba ebraică:'
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.ebraica-d2-2
+- id: lmt.ebraica-d3-1
+  domain: D3
+  title: 'Participarea la interacțiuni orale în situații cotidiene sau pornind de la textele citite:'
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D3.1
+- id: lmt.ebraica-d3-2
+  domain: D3
+  title: 'Participarea la interacțiuni scrise în situații cotidiene sau pornind de la textele citite:'
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.ebraica-d3-1
+- id: lmt.ebraica-d4-1
+  domain: D4
+  title: Facilitarea înțelegerii mesajului global și a unor informații cu caracter general în limba ebraică
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D4.1
+- id: lmt.ebraica-d4-2
+  domain: D4
+  title: Stabilirea legăturilor între experiența de lectură și experiența de viață, pentru clarificarea propriilor principii și valori
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - lmt.ebraica-d4-1

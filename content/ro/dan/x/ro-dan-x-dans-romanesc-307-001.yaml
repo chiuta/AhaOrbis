@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-romanesc-307-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-x-dans-romanesc-307-001
+title: 'Dans românesc, clasa a X-a: limbajul dansului, energie și echilibru'
+concepts:
+- dan.dans-romanesc-307-x-d1-1
+- dan.dans-romanesc-307-x-d2-1
+- dan.dans-romanesc-307-x-d3-1
+misconceptions:
+- id: domeniu-confundat
+  description: Elevul confundă conținuturile unui domeniu al programei (plasament, tehnică, coordonare expresivă) cu cele ale altui domeniu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce aliniere sprijină un plasament corect în dansul românesc?
+  options:
+  - id: a
+    text: umerii ridicați și brațele rigide
+    feedback: Tensiunea inutilă blochează mișcarea.
+    misconception: domeniu-confundat
+  - id: b
+    text: trunchiul aplecat înainte, privirea în pământ
+    feedback: Dezaliniază corpul și afectează echilibrul.
+    misconception: domeniu-confundat
+  - id: c
+    text: coloană dreaptă, umeri relaxați, genunchi ușor flexați
+  answer:
+    correct:
+    - c
+  on_correct: Aliniamentul corect pornește de la coloană și genunchi flexați.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Cum gestionezi limitele corporale într-o suită de dans cu bătăi și strigături?
+  options:
+  - id: a
+    text: alternez tensiunea cu relaxarea musculară și respect semnalele de oboseală
+  - id: b
+    text: mențin tensiunea maximă pe tot parcursul jocului
+    feedback: Duce la oboseală rapidă și la riscul de accidentare.
+    misconception: domeniu-confundat
+  - id: c
+    text: ignor oboseala până la finalul dansului
+    feedback: Efortul trebuie dozat, nu ignorat.
+    misconception: domeniu-confundat
+  answer:
+    correct:
+    - a
+  on_correct: Controlul muscular înseamnă tensiune, relaxare și echilibru.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: 'Limbajul dansului românesc urmărește **egalizarea energiei între strigăt, bătaie și mișcare** și **textura motrică** (greutate, pulsație, energie, întoarcere). Echilibrul și expresivitatea se obțin folosind **greutatea corporală și forța gravitațională**: greutatea se transferă conștient, cu genunchii ușor flexați, iar bătăile picioarelor se sincronizează cu strigătura.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 3
+  prompt: Cum folosești greutatea corpului pentru o bătaie sincronizată cu strigătura?
+  options:
+  - id: a
+    text: ridic umerii și lovesc podeaua cu forță maximă
+    feedback: Forța excesivă strică echilibrul și sincronizarea.
+    misconception: domeniu-confundat
+  - id: b
+    text: las greutatea să cadă controlat pe piciorul de sprijin, cu genunchiul flexat
+  - id: c
+    text: rămân complet rigid pe toată durata bătăii
+    feedback: Rigiditatea blochează transferul de greutate.
+    misconception: domeniu-confundat
+  answer:
+    correct:
+    - b
+  on_correct: Gravitația ajută bătaia, iar flexia absoarbe impactul.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

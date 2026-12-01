@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-instruire-evaluare-primar-018-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-tipuri-evaluare-001
+title: Tipurile de evaluare în învățământul primar
+concepts:
+- ped.v1a018x-d1-1
+- ped.v1a018x-d5-2
+- ped.v1a018x-d5-3
+misconceptions:
+- id: confuzie-tipuri
+  description: Elevul confundă tipurile de evaluare (inițială, formativă, sumativă) sau crede că rezultatele servesc doar notării.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Învățătoarea verifică la începutul anului ce știu elevii. Ce tip de evaluare este?
+  options:
+  - id: a
+    text: Evaluare finală
+    feedback: Evaluarea finală are loc la sfârșit.
+    misconception: confuzie-tipuri
+  - id: b
+    text: Evaluare inițială
+  - id: c
+    text: Evaluare sumativă anuală
+    feedback: Nu se face la început de an.
+    misconception: confuzie-tipuri
+  answer:
+    correct:
+    - b
+  on_correct: Evaluarea inițială arată nivelul de pornire.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Potrivește tipul de evaluare cu momentul și scopul lui.
+  left:
+  - id: l1
+    text: Evaluare inițială
+  - id: l2
+    text: Evaluare formativă
+  - id: l3
+    text: Evaluare sumativă
+  right:
+  - id: r1
+    text: la începutul unei etape, pentru diagnoză
+  - id: r2
+    text: pe parcurs, pentru reglarea învățării
+  - id: r3
+    text: la final, pentru bilanț
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Fiecare tip de evaluare are un moment și un scop.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  prompt: 'Evaluarea poate fi **inițială**, **formativă** (continuă) și **sumativă** (finală). Rezultatele nu servesc doar la notare: ajută la ajustarea predării.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 2
+  prompt: Ce faci cu rezultatele unei evaluări formative?
+  options:
+  - id: a
+    text: Le ignor
+    feedback: Ele sunt utile pentru reglare.
+    misconception: confuzie-tipuri
+  - id: b
+    text: Ajustez activitățile următoare
+  - id: c
+    text: Le folosesc doar pentru notă finală
+    feedback: Evaluarea formativă nu servește doar notei.
+    misconception: confuzie-tipuri
+  answer:
+    correct:
+    - b
+  on_correct: Evaluarea formativă reglează învățarea.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

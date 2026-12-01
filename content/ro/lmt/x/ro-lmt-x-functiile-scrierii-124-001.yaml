@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-germana-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-functiile-scrierii-124-001
+title: 'Funcțiile scrierii: a relata și a argumenta'
+concepts:
+- lmt.a124-d1-1
+misconceptions:
+- id: scriere-un-singur-scop
+  description: Elevul crede că orice text scris are aceeași funcție sau confundă funcțiile scrierii (a relata, a descrie, a argumenta).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Scrii o relatare despre o excursie. Ce funcție a scrierii folosești?
+  options:
+  - id: a
+    text: A argumenta.
+    feedback: Argumentarea susține un punct de vedere.
+    misconception: scriere-un-singur-scop
+  - id: b
+    text: A relata.
+  - id: c
+    text: A descrie.
+    feedback: Descrierea înfățișează trăsăturile unui obiect sau loc; aici se povestesc întâmplări, deci se relatează.
+    misconception: scriere-un-singur-scop
+  answer:
+    correct:
+    - b
+  on_correct: O relatare prezintă întâmplări, în ordinea lor.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează după funcția scrierii.
+  items:
+  - id: i1
+    text: „Gestern habe ich das Museum besucht und eine Ausstellung gesehen.”
+  - id: i2
+    text: „Mein Kollege ist gegangen, nachdem er die Hausaufgabe beendet hatte.”
+  - id: i3
+    text: „Ich finde, dass der Unterricht später beginnen sollte, weil …”
+  - id: i4
+    text: „Erstens sind die Vorteile …”
+  categories:
+  - id: c1
+    text: a relata
+  - id: c2
+    text: a argumenta
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Relatarea prezintă fapte petrecute; argumentarea susține o opinie cu motive.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Programa cere aplicarea diverselor **funcții ale scrierii**, printre care **a relata**, **a descrie** și **a argumenta**. Alegi funcția după scopul textului și după destinatar.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Un text care începe cu „Ich finde, dass …, weil …” are, în principal, funcția de...
+  options:
+  - id: a
+    text: a relata.
+    feedback: Nu povestește întâmplări.
+    misconception: scriere-un-singur-scop
+  - id: b
+    text: a argumenta.
+  - id: c
+    text: a descrie.
+    feedback: Nu înfățișează un obiect sau un loc.
+    misconception: scriere-un-singur-scop
+  answer:
+    correct:
+    - b
+  on_correct: Opinia susținută cu motive este argumentare.
+  review_card: true
+serves:
+- X.CS.1.1

@@ -1,0 +1,307 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-cs-militar-xii
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: cs
+  title: Matematică, clasele IX–XII, filiera vocațională, profilul militar, specializarea matematică-informatică militară (TC+CS) – clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 4
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică, clasele a IX-a – a XII-a, trunchi comun și curriculum de specialitate (TC+CS), filiera vocațională, profilul militar, specializarea matematică-informatică militară – anexa nr. 29
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 29
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: All 6 CG, all 24 CS of class XII, the weekly hours (TC+CS 4 h, from the presentation note) and the content table of class XII were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 29). Domains are the numbered themes of the content table; items are its 'x' bullets, cut where the text layer garbled formulas (mathematical symbols) and with footnote markers removed; the notes under the themes are not modelled. A theme without bullets is modelled as one item carrying its title. Concept-to-CS links and prerequisites are the project's own layer, set by content (each concept serves the CS whose learning activities it matches; every CS is served).
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Identificarea conicelor și a elementelor lor caracteristice
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Identificarea proprietăților unor funcții reprezentate în diferite moduri
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Identificarea legăturilor dintre o funcție și derivata sau primitiva acesteia
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Identificarea elementelor care conduc la calcularea și utilizarea unei integrale definite
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Utilizarea definițiilor geometrice ale conicelor pentru a le deduce ecuațiile canonice
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Utilizarea definițiilor geometrice și a cunoștințelor de analiză matematică pentru determinarea asimptotelor unor funcții
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Utilizarea unor concepte matematice pentru a stabili dacă o funcție admite sau nu primitive
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Prelucrarea unor concepte matematice pe baza cărora se obțin metode pentru determinarea integralelor definite ale unor funcții
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Utilizarea unor algoritmi pentru reprezentarea grafică a conicelor
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Prelucrarea calitativă a asimptotelor și proprietăților derivatei întâi și derivatei a doua ale unei funcții, în vederea trasării graficului acesteia
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Prelucrarea unor concepte matematice pe baza cărora se obțin metode pentru determinarea primitivelor unor funcții
+- id: XII.CS.3.4
+  cg: CG.3
+  text: Aplicarea metodelor de calcul pentru determinarea integralei definite a unei funcții
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Stabilirea elementelor unor configurații geometrice
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Trasarea reprezentării grafice a unei funcții utilizând informațiile din tabelul său de variație și eventualele sale asimptote
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Aplicarea unor metode de calcul adecvate pentru determinarea primitivelor unei funcții
+- id: XII.CS.4.4
+  cg: CG.4
+  text: Folosirea continuității sau a monotoniei unei funcții pentru a stabili proprietăți ale integralei sale definite
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Determinarea ecuațiilor unor conice cu diferite caracteristici particulare
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Implementarea unei strategii pentru rezolvarea unor situații concrete, utilizând reprezentarea grafică a funcțiilor
+- id: XII.CS.5.3
+  cg: CG.5
+  text: Interpretarea proprietăților unei funcții și a metodelor de integrare, pentru a îi determina primitivele
+- id: XII.CS.5.4
+  cg: CG.5
+  text: Alegerea criteriilor adecvate pentru stabilirea integrabilității unei funcții
+- id: XII.CS.6.1
+  cg: CG.6
+  text: Utilizarea funcțiilor integrabile pentru calcularea unor arii delimitate de conice
+- id: XII.CS.6.2
+  cg: CG.6
+  text: Modelarea unor situații concrete care conduc la studiul graficului unei funcții
+- id: XII.CS.6.3
+  cg: CG.6
+  text: Modelarea unor situații concrete care conduc la calcularea unei integrale nedefinite
+- id: XII.CS.6.4
+  cg: CG.6
+  text: Modelarea problemelor din diferite domenii prin utilizarea integralelor definite
+domenii:
+- id: D1
+  area: Matematică
+  title: Conice
+  items:
+  - Cercul, elipsa, hiperbola, parabola; reprezentare grafică, proprietăți
+  - Intersecția unei conice cu o dreaptă, intersecția a două conice, tangenta printr-un punct al unei conice la aceasta
+- id: D2
+  area: Matematică
+  title: Reprezentarea grafică a funcțiilor
+  items:
+  - Asimptotele funcțiilor reale (orizontale, oblice, verticale)
+  - Reprezentarea grafică a funcțiilor
+  - Rezolvarea grafică a ecuațiilor; utilizarea reprezentării grafice a funcțiilor pentru determinarea numărului de soluții ale unei ecuații
+- id: D3
+  area: Matematică
+  title: Primitive
+  items:
+  - Primitivele unei funcții; teorema lui Darboux și legătura dintre proprietatea valorilor intermediare și funcțiile care au primitive; integrala nedefinită a unei funcții, proprietăți
+  - Primitivele unor funcții continue uzuale
+  - Formula de integrare prin părți
+  - Formula ∫ (f∘u)(x)·u′(x) dx = (F∘u)(x) + C
+  - Primitivele funcțiilor raționale
+- id: D4
+  area: Matematică
+  title: Funcții integrabile
+  items:
+  - 'Diviziuni, sume Riemann; funcții integrabile, integrala definită; clase de funcții integrabile: funcții monotone și funcții continue; formula Leibniz-Newton; calculul limitelor unor șiruri folosind sume Riemann'
+  - 'Proprietățile funcțiilor integrabile: mărginire, liniaritate, monotonie, aditivitate în raport cu intervalul de integrare, proprietatea de ereditate, stabilitatea integralei față de modificarea valorilor funcției într-un număr finit de puncte'
+  - Teorema de medie, interpretare geometrică. Teorema de existență a primitivelor unei funcții continue
+  - 'Metode de integrare: integrarea prin părți, integrarea prin schimbare de variabilă'
+  - 'Aplicații: aria unei suprafețe plane, volumul unui corp de rotație, centrul de greutate al unei plăci plane omogene'
+concepte:
+- id: mat.xii-d1-1
+  domain: D1
+  title: 'Conice: cercul, elipsa, hiperbola, parabola'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  - XII.CS.3.1
+  - XII.CS.5.1
+  covers:
+  - D1.1
+- id: mat.xii-d1-2
+  domain: D1
+  title: 'Conice: intersecții și tangente'
+  serves:
+  - XII.CS.4.1
+  - XII.CS.5.1
+  - XII.CS.6.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.xii-d1-1
+- id: mat.xii-d2-1
+  domain: D2
+  title: Asimptotele funcțiilor reale
+  serves:
+  - XII.CS.2.2
+  - XII.CS.3.2
+  - XII.CS.4.2
+  covers:
+  - D2.1
+- id: mat.xii-d2-2
+  domain: D2
+  title: Reprezentarea grafică a funcțiilor
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.2
+  - XII.CS.4.2
+  - XII.CS.6.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.xii-d2-1
+- id: mat.xii-d2-3
+  domain: D2
+  title: Rezolvarea grafică a ecuațiilor
+  serves:
+  - XII.CS.5.2
+  - XII.CS.6.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.xii-d2-2
+- id: mat.xii-d3-1
+  domain: D3
+  title: Primitivele unei funcții, teorema lui Darboux, integrala nedefinită
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.3
+  - XII.CS.6.3
+  covers:
+  - D3.1
+- id: mat.xii-d3-2
+  domain: D3
+  title: Primitivele funcțiilor continue uzuale
+  serves:
+  - XII.CS.1.3
+  - XII.CS.3.3
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.xii-d3-1
+- id: mat.xii-d3-3
+  domain: D3
+  title: Integrarea prin părți (primitive)
+  serves:
+  - XII.CS.3.3
+  - XII.CS.4.3
+  - XII.CS.5.3
+  - XII.CS.6.3
+  covers:
+  - D3.3
+  prerequisites:
+  - mat.xii-d3-2
+- id: mat.xii-d3-4
+  domain: D3
+  title: Schimbarea de variabilă la primitive
+  serves:
+  - XII.CS.3.3
+  - XII.CS.4.3
+  - XII.CS.5.3
+  covers:
+  - D3.4
+  prerequisites:
+  - mat.xii-d3-2
+- id: mat.xii-d3-5
+  domain: D3
+  title: Primitivele funcțiilor raționale
+  serves:
+  - XII.CS.4.3
+  - XII.CS.5.3
+  covers:
+  - D3.5
+  prerequisites:
+  - mat.xii-d3-3
+  - mat.xii-d3-4
+- id: mat.xii-d4-1
+  domain: D4
+  title: 'Sume Riemann, integrala definită, formula Leibniz-Newton'
+  serves:
+  - XII.CS.1.3
+  - XII.CS.1.4
+  - XII.CS.2.4
+  - XII.CS.3.4
+  - XII.CS.5.4
+  - XII.CS.6.4
+  covers:
+  - D4.1
+  prerequisites:
+  - mat.xii-d3-1
+- id: mat.xii-d4-2
+  domain: D4
+  title: 'Proprietățile funcțiilor integrabile'
+  serves:
+  - XII.CS.4.4
+  - XII.CS.5.4
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.xii-d4-1
+- id: mat.xii-d4-3
+  domain: D4
+  title: Teorema de medie și teorema de existență a primitivelor
+  serves:
+  - XII.CS.4.4
+  covers:
+  - D4.3
+  prerequisites:
+  - mat.xii-d4-2
+- id: mat.xii-d4-4
+  domain: D4
+  title: 'Metode de integrare pentru integrala definită'
+  serves:
+  - XII.CS.2.4
+  - XII.CS.3.4
+  covers:
+  - D4.4
+  prerequisites:
+  - mat.xii-d4-2
+  - mat.xii-d3-3
+  - mat.xii-d3-4
+- id: mat.xii-d4-5
+  domain: D4
+  title: 'Aplicații ale integralei definite: arii, volume, centru de greutate'
+  serves:
+  - XII.CS.6.1
+  - XII.CS.6.4
+  covers:
+  - D4.5
+  prerequisites:
+  - mat.xii-d4-4
+  - mat.xii-d1-2

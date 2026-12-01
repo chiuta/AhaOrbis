@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-viii-reflexia-unghiuri-001
+title: Legile reflexiei
+lang: ro
+programme: ro-fiz-gimnaziu-viii
+grade: VIII
+concepts:
+- fiz.d5-2
+serves:
+- VIII.CS.2.2
+- VIII.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: unghi-suprafata
+  description: Elevul măsoară unghiurile față de suprafață, nu față de normală.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.2.2
+  difficulty: 1
+  prompt: 'Unghiul de incidență se măsoară între raza incidentă și:'
+  options:
+  - id: a
+    text: suprafața oglinzii
+    feedback: Se măsoară față de normală.
+    misconception: unghi-suprafata
+  - id: b
+    text: raza reflectată
+    feedback: Unghiul dintre raza incidentă și cea reflectată este altceva (dublul unghiului de incidență).
+  - id: c
+    text: normala la suprafață
+  answer:
+    correct:
+    - c
+  on_correct: Normala este perpendiculara în punctul de incidență.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.4.2
+  difficulty: 1
+  prompt: Unghiul de incidență este **30°**. Cât este unghiul de reflexie, în grade?
+  answer:
+    value: 30
+  verify:
+    sympy: '30'
+  hints:
+  - Legea reflexiei le face egale.
+  on_correct: i = r = 30°.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.2.2
+  prompt: '**Legile reflexiei**: raza incidentă, normala și raza reflectată se află în același plan, iar **unghiul de incidență este egal cu unghiul de reflexie**.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.4.2
+  difficulty: 3
+  prompt: Raza incidentă face **60°** cu suprafața oglinzii. Cât este unghiul de incidență, în grade?
+  answer:
+    value: 30
+  verify:
+    sympy: 90-60
+  hints:
+  - Unghiul se măsoară față de normală.
+  on_correct: 90° − 60° = 30°.
+  review_card: true

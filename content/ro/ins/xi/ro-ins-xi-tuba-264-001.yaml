@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-tuba-264-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-tuba-264-001
+title: 'Structura programei: Tubă, clasa a XI-a'
+concepts:
+- ins.tuba-264-xi-d1-1
+- ins.tuba-264-xi-d2-1
+- ins.tuba-264-xi-d3-1
+misconceptions:
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: La Tubă (instrument principal, instrument secundar și instrument la alegere), clasa a XI-a, ce competență specifică se subordonează competenței generale CG.1?
+  options:
+  - id: a
+    text: Redarea lucrării în studiu, respectând elementele de tehnică instrumentală specifice stilului
+    feedback: 'Cod XI.CS.2.2: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  - id: b
+    text: Analizarea elementelor de limbaj din textul muzical, corelate cu tehnica instrumentală corespunzătoare
+  - id: c
+    text: Diferențierea în audiție a diverselor interpretări, în scopul adoptării propriei versiuni
+    feedback: 'Cod XI.CS.2.3: altă competență generală (CG.2).'
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - b
+  on_correct: Potrivit programei, CG.1 include XI.CS.1.1.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: În clasa a XI-a, cât este alocarea săptămânală a disciplinei Tubă (instrument principal, instrument secundar și instrument la alegere) ca instrument principal în programa oficială?
+  options:
+  - id: a
+    text: 1 oră
+    feedback: 'Verifică tabelul de timp al programei: 3 ore.'
+    misconception: ore-confundate
+  - id: b
+    text: 2 ore
+    feedback: Programa clasei a XI-a prevede 3 ore pe săptămână, nu 2 ore.
+    misconception: ore-confundate
+  - id: c
+    text: 3 ore
+  answer:
+    correct:
+    - c
+  on_correct: Alocarea este de 3 ore pe săptămână ca instrument principal.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Programa pentru clasa a XI-a la **Tubă (instrument principal, instrument secundar și instrument la alegere)** nu enumeră competențele la întâmplare: cele 6 competențe specifice sunt ordonate pe competențe generale (CG.1: 3, CG.2: 3). Cifra de după «CS» din cod îți spune grupul; de pildă XI.CS.1.2 face parte din CG.1. Timp alocat: 3 ore pe săptămână ca instrument principal. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 3
+  prompt: Câte competențe specifice din clasa a XI-a se leagă de competența generală CG.1, la Tubă (instrument principal, instrument secundar și instrument la alegere)?
+  options:
+  - id: a
+    text: '3'
+  - id: b
+    text: '2'
+    feedback: 'Numărați din nou competențele specifice din programă: sunt 3, nu 2.'
+    misconception: numar-confundat
+  - id: c
+    text: '4'
+    feedback: Recitiți lista competențelor specifice; totalul corect este 3.
+    misconception: numar-confundat
+  answer:
+    correct:
+    - a
+  on_correct: CG.1 grupează 3 competențe specifice.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

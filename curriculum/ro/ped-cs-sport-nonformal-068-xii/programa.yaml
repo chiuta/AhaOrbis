@@ -1,0 +1,786 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-sport-nonformal-068-xii
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Sport (educație nonformală), clasa a XII-a (CS, profil pedagogic)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 068: Programa școlară pentru disciplina Sport (educație nonformală), clasa a XII-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_068_Sport_CS_%20Cl%20XI_XII_%20Pedagogia%20_educa%C8%9Biei_nonformale.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 068 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them.
+competente_generale:
+- id: CG.1
+  text: timp liber, în vederea menținerii unui stil de viață activ și sănătos. Participarea la activitățile motrice sportiv-recreative variate, în contexte de educație
+- id: CG.2
+  text: Participarea la activitățile motrice sportiv-recreative și de timp liber variate, în contexte
+- id: CG.3
+  text: motrice sportiv-recreative și de timp liber.
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Practicarea activităților motrice sportiv-recreative, în contexte variate, cu adaptarea conduitei motrice la complexitatea sarcinii, a mediului și la mărimea grupului de participanți.
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Implicarea în activități motrice pentru cooperare, expresivitate, participare socială și stil de viață activ, în contexte nonformale variate.
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Organizarea unor activități motrice și evenimente cu caracter sportiv, prin asumarea rolurilor extinse
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Evaluarea activităților motrice desfășurate și formularea unor propuneri de ameliorare, folosind instrumente variate
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Selectarea activităților motrice sportiv-recreative cu caracter multiculturale și incluzive, în funcție de particularitățile grupului de participanți
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Organizarea și desfășurarea unor activități motrice cu caracter multicultural și incluziv, în condiții variate
+domenii:
+- id: D1
+  area: om-societate
+  title: Activități motrice sportiv-recreative în aer liber
+  items:
+  - decizii de grup pe traseu;
+  - folosirea busolei și a altor instrumente de orientare;
+  - citirea reliefului și identificarea punctelor de reper naturale;
+  - respectarea regulilor de siguranță pe traseu și a mediului. („Vânătoare de comori”, „Traseu cu hartă simplă”).
+  - 'Trasee aplicativ-utilitare în aer liber:'
+  - parcurgerea etapizată a traseului;
+  - sarcini de transport, cooperare și orientare;
+  - adaptarea efortului la traseu și la grup;
+  - respectarea regulilor de siguranță și protecția personală;
+  - („Traseu cu transport de obiecte”, „Traseu cu obstacole și orientare”).
+  - 'Activități sezoniere tematice:'
+  - activități de iarnă (biatlon adaptat, concurs de construcție adăposturi-,,Igloo/Bivuac”);
+- id: D2
+  area: om-societate
+  title: Activități motrice sportiv
+  items:
+  - ștafete pe ateliere („Ștafeta pe posturi”, „Rotire pe ateliere”);
+  - alternarea probelor și schimbarea sarcinilor în aceeași activitate.
+  - 'Circuite motrice combinate și trasee:'
+  - circuite forță-coordonare („Circuit mixt cu sprijin și aruncare”, „Circuit cu echilibru și săritură”);
+  - circuite pe stații tematice („Stația de precizie”, „Stația de coordonare”);
+  - trasee cu schimbări de sarcini și sincronizare („Traseu în perechi sincronizate”, „Traseu cu comenzi schimbătoare”).
+  - respectarea regulilor de siguranță pe trasee și stații.
+  - 'Activități ludice tematice în spații interioare:'
+  - jocuri pe stații („Atelierul provocărilor”, „Circuitul misiunilor”);
+  - challenge indoor („Challenge indoor pe echipe”, „Misiunea din sală”);
+  - circuit pe zone („Circuit pe zone”, „Parcurs pe arii tematice”);
+  - joc tematic de grup („Misiunea echipei în sală mare”, „Joc de cooperare pe zone”);
+- id: D3
+  area: om-societate
+  title: Activități motrice ludice
+  items:
+  - mobilizare rapidă („Cercul rapid”, „Schimb de locuri în masă”);
+  - coordonare de grup („Mingea grăbită”, „Valul de mișcare”);
+  - utilizarea eficientă a spațiului și a timpului;
+  - respectarea regulilor de siguranță și a distanței între participanți.
+  - 'Jocuri pentru viteză de reacție, în contexte complexe:'
+  - reacție la semnale multiple („Duelul jaloanelor”, „Prinde semnalul corect”);
+  - schimbare de sarcină („Schimbarea sarcinii la semnal”, „Comanda dublă”);
+  - decizie rapidă în condiții variate;
+  - respectarea regulilor de siguranță și a spațiului de joc.
+  - 'Jocuri de teren și de misiune:'
+  - orientare și rezolvare de sarcini („Cercetașii”, „Căutarea reperelor”);
+  - cooperare pe traseu („Comoara comună”, „Misiunea echipei”);
+- id: D4
+  area: om-societate
+  title: Activități de expresie corporală
+  items:
+  - mișcări dinamice pe suport muzical modern (basic bounce, groove step);
+  - combinații simple de pași (pas lateral cu accent, secvență urbană pe 8 timpi);
+  - execuție sincronizată în grup (combo hip-hop de bază, linie urbană sincronă);
+  - respectarea spațiului și siguranța în timpul execuției.
+  - 'Structuri coregrafice simple de grup:'
+  - combinarea secvențelor motrice (frază coregrafică de 16 timpi, alternanță de secvențe);
+  - sincronizare și orientare în spațiu (schimb de diagonale, intrări și ieșiri din formație);
+  - realizarea unor momente coregrafice (coregrafie de grup, montaj pentru eveniment);
+  - respectarea spațiului și siguranța participanților.
+  - 'Dansuri tematice:'
+  - mișcare inspirată de o temă (dansul anotimpurilor, dansul orașului);
+  - expresivitate corporală (poveste prin mișcare, personaj colectiv);
+- id: D5
+  area: om-societate
+  title: Multiculturalitate și incluziune
+  items:
+  - pentru deficiențe de vedere („Goalball”, „Blind Football”);
+  - pentru deficiențe de auz („Volei cu semnal vizual”, „Badminton cu semnal vizual”);
+  - orientare și comunicare nonsonoră (traseu ghidat auditiv, start la semnal vizual la probe);
+  - respectarea regulilor de siguranță și adaptarea spațiului de joc.
+  - 'Activități sportive adaptate pentru dizabilități locomotorii și intelectuale:'
+  - pentru dizabilități locomotorii („Boccia”, „Volei din poziție șezând”);
+  - pentru dizabilitate intelectuală / echipe unificate („Baschet unificat”, „Fotbal unificat”);
+  - cooperare și participare în echipe mixte (organizarea unei probe comune, rotația rolurilor în echipe unificate);
+  - respectarea regulilor de siguranță și adaptarea spațiului și echipamentelor.
+  - 'Roluri extinse în activități și evenimente:'
+  - roluri de coordonare (lider de echipă, responsabil de traseu);
+  - roluri logistice (responsabil de punct de lucru, responsabil de materiale);
+- id: D6
+  area: om-societate
+  title: Organizarea, siguranța și evaluarea activităților motrice sportive
+  items:
+  - verificarea spațiilor de desfășurare (controlul traseului din parc, verificarea suprafeței în sală);
+  - verificarea echipamentelor și materialelor (verificarea bicicletelor, controlul stabilității step-urilor);
+  - planificarea minimă a activităților outdoor (estimarea duratei traseului, alegerea echipamentului de bază);
+  - măsuri de reacție și reorganizare (punct de întâlnire, întreruperea activității la risc).
+  - 'Reguli de siguranță în activități organizate în interior și în aer liber:'
+  - conduita pe traseu și în spațiul de activitate (deplasare în grup, respectarea reperelor și a limitelor traseului);
+  - utilizarea elementară a trusei de prim ajutor și apelarea la sprijin specializat (trusă de bază, apelarea serviciilor specializate);
+  - protecția mediului și conduita responsabilă (colectarea deșeurilor, respectarea spațiului natural și public);
+  - respectarea regulilor de utilizarea a echipamentelor și materialelor.
+  - 'Fișa post-activitate și feedback-ul de grup:'
+  - instrumente de consemnare (fișa post-activitate, checklist de materiale);
+  - reflecție ghidată („Debriefing” în cerc, „Plus-Delta”);
+concepte:
+- id: ped.v3a068xii-d1-1
+  domain: D1
+  title: decizii de grup pe traseu;
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: ped.v3a068xii-d1-2
+  domain: D1
+  title: folosirea busolei și a altor instrumente de orientare;
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a068xii-d1-1
+- id: ped.v3a068xii-d1-3
+  domain: D1
+  title: citirea reliefului și identificarea punctelor de reper naturale;
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a068xii-d1-2
+- id: ped.v3a068xii-d1-4
+  domain: D1
+  title: respectarea regulilor de siguranță pe traseu și a mediului. („Vânătoare de comori”, „Traseu cu hartă simplă”).
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v3a068xii-d1-3
+- id: ped.v3a068xii-d1-5
+  domain: D1
+  title: 'Trasee aplicativ-utilitare în aer liber:'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D1.5
+  prerequisites:
+  - ped.v3a068xii-d1-4
+- id: ped.v3a068xii-d1-6
+  domain: D1
+  title: parcurgerea etapizată a traseului;
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D1.6
+  prerequisites:
+  - ped.v3a068xii-d1-5
+- id: ped.v3a068xii-d1-7
+  domain: D1
+  title: sarcini de transport, cooperare și orientare;
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - ped.v3a068xii-d1-6
+- id: ped.v3a068xii-d1-8
+  domain: D1
+  title: adaptarea efortului la traseu și la grup;
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.8
+  prerequisites:
+  - ped.v3a068xii-d1-7
+- id: ped.v3a068xii-d1-9
+  domain: D1
+  title: respectarea regulilor de siguranță și protecția personală;
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.9
+  prerequisites:
+  - ped.v3a068xii-d1-8
+- id: ped.v3a068xii-d1-10
+  domain: D1
+  title: („Traseu cu transport de obiecte”, „Traseu cu obstacole și orientare”).
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D1.10
+  prerequisites:
+  - ped.v3a068xii-d1-9
+- id: ped.v3a068xii-d1-11
+  domain: D1
+  title: 'Activități sezoniere tematice:'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D1.11
+  prerequisites:
+  - ped.v3a068xii-d1-10
+- id: ped.v3a068xii-d1-12
+  domain: D1
+  title: activități de iarnă (biatlon adaptat, concurs de construcție adăposturi-,,Igloo/Bivuac”);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D1.12
+  prerequisites:
+  - ped.v3a068xii-d1-11
+- id: ped.v3a068xii-d2-1
+  domain: D2
+  title: ștafete pe ateliere („Ștafeta pe posturi”, „Rotire pe ateliere”);
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.1
+- id: ped.v3a068xii-d2-2
+  domain: D2
+  title: alternarea probelor și schimbarea sarcinilor în aceeași activitate.
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a068xii-d2-1
+- id: ped.v3a068xii-d2-3
+  domain: D2
+  title: 'Circuite motrice combinate și trasee:'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v3a068xii-d2-2
+- id: ped.v3a068xii-d2-4
+  domain: D2
+  title: circuite forță-coordonare („Circuit mixt cu sprijin și aruncare”, „Circuit cu echilibru și săritură”);
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v3a068xii-d2-3
+- id: ped.v3a068xii-d2-5
+  domain: D2
+  title: circuite pe stații tematice („Stația de precizie”, „Stația de coordonare”);
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - ped.v3a068xii-d2-4
+- id: ped.v3a068xii-d2-6
+  domain: D2
+  title: trasee cu schimbări de sarcini și sincronizare („Traseu în perechi sincronizate”, „Traseu cu comenzi schimbătoare”).
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.6
+  prerequisites:
+  - ped.v3a068xii-d2-5
+- id: ped.v3a068xii-d2-7
+  domain: D2
+  title: respectarea regulilor de siguranță pe trasee și stații.
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.7
+  prerequisites:
+  - ped.v3a068xii-d2-6
+- id: ped.v3a068xii-d2-8
+  domain: D2
+  title: 'Activități ludice tematice în spații interioare:'
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D2.8
+  prerequisites:
+  - ped.v3a068xii-d2-7
+- id: ped.v3a068xii-d2-9
+  domain: D2
+  title: jocuri pe stații („Atelierul provocărilor”, „Circuitul misiunilor”);
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.9
+  prerequisites:
+  - ped.v3a068xii-d2-8
+- id: ped.v3a068xii-d2-10
+  domain: D2
+  title: challenge indoor („Challenge indoor pe echipe”, „Misiunea din sală”);
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.10
+  prerequisites:
+  - ped.v3a068xii-d2-9
+- id: ped.v3a068xii-d2-11
+  domain: D2
+  title: circuit pe zone („Circuit pe zone”, „Parcurs pe arii tematice”);
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.11
+  prerequisites:
+  - ped.v3a068xii-d2-10
+- id: ped.v3a068xii-d2-12
+  domain: D2
+  title: joc tematic de grup („Misiunea echipei în sală mare”, „Joc de cooperare pe zone”);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.12
+  prerequisites:
+  - ped.v3a068xii-d2-11
+- id: ped.v3a068xii-d3-1
+  domain: D3
+  title: masă”);
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.1
+- id: ped.v3a068xii-d3-2
+  domain: D3
+  title: coordonare de grup („Mingea grăbită”, „Valul de mișcare”);
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a068xii-d3-1
+- id: ped.v3a068xii-d3-3
+  domain: D3
+  title: utilizarea eficientă a spațiului și a timpului;
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v3a068xii-d3-2
+- id: ped.v3a068xii-d3-4
+  domain: D3
+  title: respectarea regulilor de siguranță și a distanței între participanți.
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v3a068xii-d3-3
+- id: ped.v3a068xii-d3-5
+  domain: D3
+  title: 'Jocuri pentru viteză de reacție, în contexte complexe:'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - ped.v3a068xii-d3-4
+- id: ped.v3a068xii-d3-6
+  domain: D3
+  title: reacție la semnale multiple („Duelul jaloanelor”, „Prinde semnalul corect”);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D3.6
+  prerequisites:
+  - ped.v3a068xii-d3-5
+- id: ped.v3a068xii-d3-7
+  domain: D3
+  title: schimbare de sarcină („Schimbarea sarcinii la semnal”, „Comanda dublă”);
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.7
+  prerequisites:
+  - ped.v3a068xii-d3-6
+- id: ped.v3a068xii-d3-8
+  domain: D3
+  title: decizie rapidă în condiții variate;
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.8
+  prerequisites:
+  - ped.v3a068xii-d3-7
+- id: ped.v3a068xii-d3-9
+  domain: D3
+  title: respectarea regulilor de siguranță și a spațiului de joc.
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.9
+  prerequisites:
+  - ped.v3a068xii-d3-8
+- id: ped.v3a068xii-d3-10
+  domain: D3
+  title: 'Jocuri de teren și de misiune:'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.10
+  prerequisites:
+  - ped.v3a068xii-d3-9
+- id: ped.v3a068xii-d3-11
+  domain: D3
+  title: orientare și rezolvare de sarcini („Cercetașii”, „Căutarea reperelor”);
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D3.11
+  prerequisites:
+  - ped.v3a068xii-d3-10
+- id: ped.v3a068xii-d3-12
+  domain: D3
+  title: cooperare pe traseu („Comoara comună”, „Misiunea echipei”);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D3.12
+  prerequisites:
+  - ped.v3a068xii-d3-11
+- id: ped.v3a068xii-d4-1
+  domain: D4
+  title: bounce, groove step);
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D4.1
+- id: ped.v3a068xii-d4-2
+  domain: D4
+  title: combinații simple de pași (pas lateral cu accent, secvență urbană pe 8 timpi);
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v3a068xii-d4-1
+- id: ped.v3a068xii-d4-3
+  domain: D4
+  title: execuție sincronizată în grup (combo hip-hop de bază, linie urbană sincronă);
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v3a068xii-d4-2
+- id: ped.v3a068xii-d4-4
+  domain: D4
+  title: respectarea spațiului și siguranța în timpul execuției.
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v3a068xii-d4-3
+- id: ped.v3a068xii-d4-5
+  domain: D4
+  title: 'Structuri coregrafice simple de grup:'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - ped.v3a068xii-d4-4
+- id: ped.v3a068xii-d4-6
+  domain: D4
+  title: combinarea secvențelor motrice (frază coregrafică de 16 timpi, alternanță de secvențe);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - ped.v3a068xii-d4-5
+- id: ped.v3a068xii-d4-7
+  domain: D4
+  title: sincronizare și orientare în spațiu (schimb de diagonale, intrări și ieșiri din formație);
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D4.7
+  prerequisites:
+  - ped.v3a068xii-d4-6
+- id: ped.v3a068xii-d4-8
+  domain: D4
+  title: realizarea unor momente coregrafice (coregrafie de grup, montaj pentru eveniment);
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D4.8
+  prerequisites:
+  - ped.v3a068xii-d4-7
+- id: ped.v3a068xii-d4-9
+  domain: D4
+  title: respectarea spațiului și siguranța participanților.
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D4.9
+  prerequisites:
+  - ped.v3a068xii-d4-8
+- id: ped.v3a068xii-d4-10
+  domain: D4
+  title: 'Dansuri tematice:'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.10
+  prerequisites:
+  - ped.v3a068xii-d4-9
+- id: ped.v3a068xii-d4-11
+  domain: D4
+  title: mișcare inspirată de o temă (dansul anotimpurilor, dansul orașului);
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D4.11
+  prerequisites:
+  - ped.v3a068xii-d4-10
+- id: ped.v3a068xii-d4-12
+  domain: D4
+  title: expresivitate corporală (poveste prin mișcare, personaj colectiv);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D4.12
+  prerequisites:
+  - ped.v3a068xii-d4-11
+- id: ped.v3a068xii-d5-1
+  domain: D5
+  title: Football”);
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D5.1
+- id: ped.v3a068xii-d5-2
+  domain: D5
+  title: pentru deficiențe de auz („Volei cu semnal vizual”, „Badminton cu semnal vizual”);
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v3a068xii-d5-1
+- id: ped.v3a068xii-d5-3
+  domain: D5
+  title: orientare și comunicare nonsonoră (traseu ghidat auditiv, start la semnal vizual la probe);
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D5.3
+  prerequisites:
+  - ped.v3a068xii-d5-2
+- id: ped.v3a068xii-d5-4
+  domain: D5
+  title: respectarea regulilor de siguranță și adaptarea spațiului de joc.
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ped.v3a068xii-d5-3
+- id: ped.v3a068xii-d5-5
+  domain: D5
+  title: 'Activități sportive adaptate pentru dizabilități locomotorii și intelectuale:'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D5.5
+  prerequisites:
+  - ped.v3a068xii-d5-4
+- id: ped.v3a068xii-d5-6
+  domain: D5
+  title: pentru dizabilități locomotorii („Boccia”, „Volei din poziție șezând”);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D5.6
+  prerequisites:
+  - ped.v3a068xii-d5-5
+- id: ped.v3a068xii-d5-7
+  domain: D5
+  title: pentru dizabilitate intelectuală / echipe unificate („Baschet unificat”, „Fotbal unificat”);
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D5.7
+  prerequisites:
+  - ped.v3a068xii-d5-6
+- id: ped.v3a068xii-d5-8
+  domain: D5
+  title: cooperare și participare în echipe mixte (organizarea unei probe comune, rotația rolurilor în echipe unificate);
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D5.8
+  prerequisites:
+  - ped.v3a068xii-d5-7
+- id: ped.v3a068xii-d5-9
+  domain: D5
+  title: respectarea regulilor de siguranță și adaptarea spațiului și echipamentelor.
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D5.9
+  prerequisites:
+  - ped.v3a068xii-d5-8
+- id: ped.v3a068xii-d5-10
+  domain: D5
+  title: 'Roluri extinse în activități și evenimente:'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D5.10
+  prerequisites:
+  - ped.v3a068xii-d5-9
+- id: ped.v3a068xii-d5-11
+  domain: D5
+  title: roluri de coordonare (lider de echipă, responsabil de traseu);
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D5.11
+  prerequisites:
+  - ped.v3a068xii-d5-10
+- id: ped.v3a068xii-d5-12
+  domain: D5
+  title: roluri logistice (responsabil de punct de lucru, responsabil de materiale);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D5.12
+  prerequisites:
+  - ped.v3a068xii-d5-11
+- id: ped.v3a068xii-d6-1
+  domain: D6
+  title: verificarea spațiilor de desfășurare (controlul traseului din parc, verificarea suprafeței în sală);
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D6.1
+- id: ped.v3a068xii-d6-2
+  domain: D6
+  title: verificarea echipamentelor și materialelor (verificarea bicicletelor, controlul stabilității step-urilor);
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ped.v3a068xii-d6-1
+- id: ped.v3a068xii-d6-3
+  domain: D6
+  title: planificarea minimă a activităților outdoor (estimarea duratei traseului, alegerea echipamentului de bază);
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D6.3
+  prerequisites:
+  - ped.v3a068xii-d6-2
+- id: ped.v3a068xii-d6-4
+  domain: D6
+  title: măsuri de reacție și reorganizare (punct de întâlnire, întreruperea activității la risc).
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D6.4
+  prerequisites:
+  - ped.v3a068xii-d6-3
+- id: ped.v3a068xii-d6-5
+  domain: D6
+  title: 'Reguli de siguranță în activități organizate în interior și în aer liber:'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D6.5
+  prerequisites:
+  - ped.v3a068xii-d6-4
+- id: ped.v3a068xii-d6-6
+  domain: D6
+  title: conduita pe traseu și în spațiul de activitate (deplasare în grup, respectarea reperelor și a limitelor traseului);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D6.6
+  prerequisites:
+  - ped.v3a068xii-d6-5
+- id: ped.v3a068xii-d6-7
+  domain: D6
+  title: utilizarea elementară a trusei de prim ajutor și apelarea la sprijin specializat (trusă de bază, apelarea serviciilor specializate);
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D6.7
+  prerequisites:
+  - ped.v3a068xii-d6-6
+- id: ped.v3a068xii-d6-8
+  domain: D6
+  title: protecția mediului și conduita responsabilă (colectarea deșeurilor, respectarea spațiului natural și public);
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D6.8
+  prerequisites:
+  - ped.v3a068xii-d6-7
+- id: ped.v3a068xii-d6-9
+  domain: D6
+  title: respectarea regulilor de utilizarea a echipamentelor și materialelor.
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D6.9
+  prerequisites:
+  - ped.v3a068xii-d6-8
+- id: ped.v3a068xii-d6-10
+  domain: D6
+  title: 'Fișa post-activitate și feedback-ul de grup:'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D6.10
+  prerequisites:
+  - ped.v3a068xii-d6-9
+- id: ped.v3a068xii-d6-11
+  domain: D6
+  title: instrumente de consemnare (fișa post-activitate, checklist de materiale);
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D6.11
+  prerequisites:
+  - ped.v3a068xii-d6-10
+- id: ped.v3a068xii-d6-12
+  domain: D6
+  title: reflecție ghidată („Debriefing” în cerc, „Plus-Delta”);
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D6.12
+  prerequisites:
+  - ped.v3a068xii-d6-11

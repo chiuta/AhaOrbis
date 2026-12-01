@@ -1,0 +1,272 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-corn-262-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Corn (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Corn (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 262 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 262
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG, all 6 CS of class X (Instrument principal) and the content table of class X were re-checked line by line against the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 262, pp. 6261-6262); CS texts verbatim. Domains: the 3 'Conținuturi' domains and the 4 'Repertoriu (sugestii)' domains (Studii, Sonate, Concerte, Piese) listed in the same table. Items: one per bullet of the 'Conținuturi' table (leading dash dropped, first letter capitalised, trailing semicolon removed) and, for the repertoire domains, one per line of the source. Counts: 7 domains, 29 items (3+3+5+6+2+3+7), 15 concepts (one per content item for D1-D3; one concept per repertoire domain covering all its items). Concept-to-CS links and prerequisites are the project's own layer. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII); the annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption. Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Utilizarea conștientă a elementelor de tehnică instrumentală în interpretarea creațiilor muzicale
+- id: X.CS.1.2
+  cg: CG.1
+  text: Analiza și interpretarea expresivă a fragmentelor muzicale, în funcție de structura și stilul acestora
+- id: X.CS.1.3
+  cg: CG.1
+  text: Integrarea elementelor de limbaj specific în interpretări solistice și de ansamblu.
+- id: X.CS.2.1
+  cg: CG.2
+  text: Analiza expresivității interpretative și utilizarea conștientă a mijloacelor de expresie specifice instrumentului
+- id: X.CS.2.2
+  cg: CG.2
+  text: Aplicarea creativă a tehnicilor de interpretare în contexte muzicale variate (solo, cu acompaniament, muzică de cameră, orchestră)
+- id: X.CS.2.3
+  cg: CG.2
+  text: Manifestarea creativității interpretative prin interpretarea unei versiuni personale a unei lucrări
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - Exerciții de respirație, articulație și emisie
+  - Game și arpegii în tonalități majore și minore
+  - Omogenizare sonoră și timbrală
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - Analiza formală a lucrărilor studiate
+  - 'Studiul elementelor expresive: dinamică, agogică, caracter, timbru'
+  - Interpretarea în funcție de stilul diferitelor epoci
+- id: D3
+  area: Arte
+  title: Aspecte interpretative
+  items:
+  - Repertoriu solistic/cu acompaniament pentru nivel mediu
+  - Exerciții de sincronizare și echilibru sonor
+  - Intenție interpretativă și elemente de limbaj muzical
+  - 'Tehnici de ansamblu: sincronizare ritmică, echilibru sonor'
+  - Adaptarea sunetului și frazării în funcție de contextul stilistic
+- id: D4
+  area: Arte
+  title: Studii
+  items:
+  - Maxime Alphonse - caietul 1
+  - Georg Kopprasch - Studii caietul 1 și în transpoziții
+  - Jacques-François Gallay - 14 duete pt corn
+  - Giuseppe Concone
+  - Embouchure Building by Joseph Singer
+  - Phillip Farkas, The Art of French Horn Playing
+- id: D5
+  area: Arte
+  title: Sonate
+  items:
+  - Benedetto Marcello - Sonata 2
+  - Benedetto Marcello - Sonata 4
+- id: D6
+  area: Arte
+  title: Concerte
+  items:
+  - Wolfgang Amadeus Mozart - Concert Nr. 3
+  - Franz Strauss - Horn Concerto Op. 8
+  - Wolfgang Amadeus Mozart - Concert Nr. 4
+- id: D7
+  area: Arte
+  title: Piese
+  items:
+  - Johann Sebastian Bach - "Aria"
+  - Camille Saint-Saëns - Romance op. 36
+  - Franz Strauss - "les adieux - Romance"
+  - Franz Strauss – Nocturna op. 7
+  - Eugène Joseph Bozza - En Irlande
+  - Richard Strauss - Andante
+  - Arnold Jacobs - Song and Wind
+concepte:
+- id: ins.corn-262-x-d1-1
+  domain: D1
+  title: Exerciții de respirație, articulație și emisie
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  covers:
+  - D1.1
+- id: ins.corn-262-x-d1-2
+  domain: D1
+  title: Game și arpegii în tonalități majore și minore
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.corn-262-x-d1-1
+- id: ins.corn-262-x-d1-3
+  domain: D1
+  title: Omogenizare sonoră și timbrală
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.corn-262-x-d1-2
+- id: ins.corn-262-x-d2-1
+  domain: D2
+  title: Analiza formală a lucrărilor studiate
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: ins.corn-262-x-d2-2
+  domain: D2
+  title: 'Studiul elementelor expresive: dinamică, agogică, caracter, timbru'
+  serves:
+  - X.CS.1.2
+  - X.CS.2.1
+  - X.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.corn-262-x-d2-1
+- id: ins.corn-262-x-d2-3
+  domain: D2
+  title: Interpretarea în funcție de stilul diferitelor epoci
+  serves:
+  - X.CS.1.2
+  - X.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.corn-262-x-d2-2
+- id: ins.corn-262-x-d3-1
+  domain: D3
+  title: Repertoriu solistic/cu acompaniament pentru nivel mediu
+  serves:
+  - X.CS.1.3
+  - X.CS.2.3
+  covers:
+  - D3.1
+  prerequisites:
+  - ins.corn-262-x-d1-3
+- id: ins.corn-262-x-d3-2
+  domain: D3
+  title: Exerciții de sincronizare și echilibru sonor
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.corn-262-x-d3-1
+- id: ins.corn-262-x-d3-3
+  domain: D3
+  title: Intenție interpretativă și elemente de limbaj muzical
+  serves:
+  - X.CS.1.2
+  - X.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.corn-262-x-d2-2
+- id: ins.corn-262-x-d3-4
+  domain: D3
+  title: 'Tehnici de ansamblu: sincronizare ritmică, echilibru sonor'
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.corn-262-x-d3-2
+- id: ins.corn-262-x-d3-5
+  domain: D3
+  title: Adaptarea sunetului și frazării în funcție de contextul stilistic
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ins.corn-262-x-d3-3
+  - ins.corn-262-x-d2-3
+- id: ins.corn-262-x-d4-1
+  domain: D4
+  title: Studii
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  - D4.5
+  - D4.6
+  prerequisites:
+  - ins.corn-262-x-d1-2
+- id: ins.corn-262-x-d5-1
+  domain: D5
+  title: Sonate
+  serves:
+  - X.CS.1.2
+  - X.CS.2.2
+  covers:
+  - D5.1
+  - D5.2
+  prerequisites:
+  - ins.corn-262-x-d4-1
+- id: ins.corn-262-x-d6-1
+  domain: D6
+  title: Concerte
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  - X.CS.2.3
+  covers:
+  - D6.1
+  - D6.2
+  - D6.3
+  prerequisites:
+  - ins.corn-262-x-d5-1
+- id: ins.corn-262-x-d7-1
+  domain: D7
+  title: Piese
+  serves:
+  - X.CS.1.2
+  - X.CS.2.3
+  covers:
+  - D7.1
+  - D7.2
+  - D7.3
+  - D7.4
+  - D7.5
+  - D7.6
+  - D7.7
+  prerequisites:
+  - ins.corn-262-x-d5-1

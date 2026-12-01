@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-dpc-ix-ascultare-activa-001
+title: Ascultarea activă și empatia
+lang: ro
+programme: ro-dpc-tc-ix
+grade: IX
+concepts:
+- dpc.d1-2
+serves:
+- IX.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ascultare-pasiva
+  description: Elevul confundă ascultarea activă cu a vorbi despre sine sau a minimaliza emoția celuilalt.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Un coleg îți spune că este stresat. Care reacție arată ascultare activă?
+  options:
+  - id: a
+    text: treci repede la propriile probleme, ca să-l consolezi
+    feedback: Nu îi arăți că l-ai ascultat.
+    misconception: ascultare-pasiva
+  - id: b
+    text: îi spui că nu e nimic important și că exagerează
+    feedback: Minimalizezi emoția lui.
+    misconception: ascultare-pasiva
+  - id: c
+    text: îl privești, nu îl întrerupi și reiei pe scurt ce ai înțeles
+  answer:
+    correct:
+    - c
+  on_correct: Ascultarea activă validează interlocutorul.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Sortează comportamentele.
+  items:
+  - id: i1
+    text: contact vizual
+  - id: i2
+    text: parafrazare
+  - id: i3
+    text: întreruperi dese
+  - id: i4
+    text: privitul la telefon
+  categories:
+  - id: c1
+    text: ajută comunicarea
+  - id: c2
+    text: încurcă comunicarea
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Atenția și parafrazarea sprijină înțelegerea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: '**Ascultarea activă** include atenție, contact vizual adecvat, întrebări de clarificare și **parafrazare**. **Empatia** înseamnă să încerci să înțelegi emoțiile celuilalt, fără a fi neapărat de acord.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Care frază este o parafrazare?
+  options:
+  - id: a
+    text: „Nu ai de ce să te superi, nu e mare lucru.”
+    feedback: Minimalizează emoția celuilalt; nu este o parafrază.
+  - id: b
+    text: „Deci te-ai simțit ignorat când ți-au schimbat locul.”
+  - id: c
+    text: „Eu am avut o zi mult mai grea decât tine.”
+    feedback: Mută atenția asupra ta.
+  answer:
+    correct:
+    - b
+  on_correct: Parafraza reia ideea interlocutorului.
+  review_card: true

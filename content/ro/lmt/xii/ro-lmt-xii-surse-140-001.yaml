@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-studiul-limbii-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-surse-140-001
+title: 'Integrarea responsabilă a surselor: citare și parafrazare (ucraineană)'
+concepts:
+- lmt.uk140-d2-4
+misconceptions:
+- id: copiere-fara-sursa
+  description: Elevul crede că poate prelua fraze dintr-o sursă fără ghilimele și fără indicarea autorului, dacă schimbă câteva cuvinte.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.4
+  difficulty: 1
+  prompt: Preiei o frază dintr-un articol în eseul tău. Ce este obligatoriu?
+  options:
+  - id: a
+    text: ghilimele (sau parafrază) și indicarea sursei
+  - id: b
+    text: să schimbi două cuvinte și să nu spui nimic
+    feedback: Schimbarea unor cuvinte nu transformă fraza în text propriu.
+    misconception: copiere-fara-sursa
+  - id: c
+    text: să o pui la sfârșit, fără autor
+    feedback: Fără autor și sursă, preluarea rămâne plagiat.
+    misconception: copiere-fara-sursa
+  answer:
+    correct:
+    - a
+  on_correct: Orice idee preluată se marchează și se atribuie sursei.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.2.4
+  difficulty: 2
+  prompt: Sortează procedeele de integrare a unei surse într-un text autonom.
+  items:
+  - id: i1
+    text: citat între ghilimele, cu autor și an
+  - id: i2
+    text: parafrază în cuvinte proprii, cu trimitere la sursă
+  - id: i3
+    text: fragment copiat identic, fără ghilimele și fără sursă
+  - id: i4
+    text: mai multe paragrafe din Wikipedia lipite și semnate de elev
+  categories:
+  - id: c1
+    text: integrare corectă
+  - id: c2
+    text: integrare incorectă
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Integrarea responsabilă combină informația externă cu propria interpretare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.4
+  prompt: '**Integrarea responsabilă a surselor** înseamnă: **citat** (identic, între ghilimele, cu sursa), **parafrază** (idee reformulată, tot cu sursa) și **rezumat**. Textul tău autonom conține propria argumentare, iar sursele o susțin. În ucraineană, citatul se poate introduce cu „як зазначає…” (după cum observă…) și cu ghilimele „…”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.4
+  difficulty: 2
+  prompt: Care variantă integrează corect o idee din sursa unui autor în eseul tău ucrainean?
+  options:
+  - id: a
+    text: „Мова формує мислення.” scrisă ca ideea mea proprie, fără sursă
+    feedback: Ideea aparține autorului și trebuie atribuită.
+    misconception: copiere-fara-sursa
+  - id: b
+    text: Copierea întregului paragraf din articol
+    feedback: Preluarea unui paragraf întreg nu este integrare, ci plagiat.
+    misconception: copiere-fara-sursa
+  - id: c
+    text: „Як зазначає автор, мова формує мислення.” (După cum observă autorul, limba formează gândirea.) + trimitere la sursă
+  answer:
+    correct:
+    - c
+  on_correct: Atribuirea explicită face sursa verificabilă.
+  review_card: true
+serves:
+- XII.CS.2.4

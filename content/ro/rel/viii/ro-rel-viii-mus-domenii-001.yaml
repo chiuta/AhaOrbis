@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-viii-mus-domenii-001
+title: Domeniile programei de Religie, clasa a VIII-a
+lang: ro
+programme: ro-rel-mus-gimnaziu-viii
+grade: VIII
+concepts:
+- rel.viii-d1-1
+serves:
+- VIII.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: Programa de Religie (cultul musulman, clasa a VIII-a) are patru domenii de conținut. Care dintre ele este al patrulea?
+  options:
+  - id: a
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+    feedback: Acesta este al treilea domeniu al programei, nu al patrulea.
+    misconception: ordine
+  - id: b
+    text: Iubirea lui Allah și răspunsul omului
+    feedback: Acesta este al doilea domeniu al programei, nu al patrulea.
+    misconception: ordine
+  - id: c
+    text: Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate
+  answer:
+    correct:
+    - c
+  on_correct: Al patrulea domeniu al programei pentru clasa a VIII-a este „Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte în programa de Religie (cultul musulman, clasa a VIII-a).
+  items:
+  - id: i1
+    text: Ritualul postului în luna Ramazan
+  - id: i3
+    text: Iubirea pentru oameni și pentru mediul înconjurător
+  - id: i2
+    text: Binefacerile postului
+  - id: i4
+    text: Mohamedu’l-Emin
+  categories:
+  - id: c1
+    text: Iubirea lui Allah și răspunsul omului
+  - id: c2
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Temele „Ritualul postului în luna Ramazan” și „Binefacerile postului” țin de „Iubirea lui Allah și răspunsul omului”, iar „Iubirea pentru oameni și pentru mediul înconjurător” și „Mohamedu’l-Emin” de „Viața Preasfântului Mohammed, pildă pentru toți oamenii”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'Programa de Religie (cultul musulman) pentru clasa a VIII-a grupează temele în patru domenii, în această ordine: primul **Allah se face cunoscut omului** (de exemplu „Coranul ne învață fundamentele credinței”); al doilea **Iubirea lui Allah și răspunsul omului** (de exemplu „Ritualul postului în luna Ramazan”); al treilea **Viața Preasfântului Mohammed, pildă pentru toți oamenii** (de exemplu „Iubirea pentru oameni și pentru mediul înconjurător”); al patrulea **Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate** (de exemplu „Botezul numelui și circumcizia”). Când vezi o temă nouă, caută-o mai întâi în domeniul ei.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: La care domeniu se află tema „Botezul numelui și circumcizia”?
+  options:
+  - id: a
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+    feedback: 'Nu: „Viața Preasfântului Mohammed, pildă pentru toți oamenii” este al treilea domeniu și cuprinde alte teme, de exemplu „Iubirea pentru oameni și pentru mediul înconjurător”; tema „Botezul numelui și circumcizia” se află în al patrulea domeniu.'
+    misconception: domeniu
+  - id: b
+    text: Iubirea lui Allah și răspunsul omului
+    feedback: 'Nu: „Iubirea lui Allah și răspunsul omului” este al doilea domeniu și cuprinde alte teme, de exemplu „Ritualul postului în luna Ramazan”; tema „Botezul numelui și circumcizia” se află în al patrulea domeniu.'
+    misconception: domeniu
+  - id: c
+    text: Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Botezul numelui și circumcizia” este în domeniul „Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate”, al patrulea domeniu al programei pentru clasa a VIII-a.
+  review_card: true

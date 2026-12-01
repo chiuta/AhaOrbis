@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-militar-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-x-militar-001
+title: 'Numere complexe: modulul unui număr (distanța în plan)'
+concepts:
+- mat.x-d3-1
+misconceptions:
+- id: modul-suma
+  description: Elevul calculează $|a+bi|$ ca $a+b$, în loc de $\sqrt{a^2+b^2}$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.3
+  difficulty: 1
+  prompt: Un punct de observație are în planul complex afixul $z=8+15i$ (unitatea este kilometrul). La ce distanță se află de origine?
+  options:
+  - id: a
+    text: $17$ km
+  - id: b
+    text: $23$ km
+    feedback: 'Distanța nu este suma $a+b$: $|z|=\sqrt{a^2+b^2}$.'
+    misconception: modul-suma
+  - id: c
+    text: $289$ km
+    feedback: $289$ este $a^2+b^2$; mai trebuie extrasă rădăcina pătrată.
+  answer:
+    correct:
+    - a
+  on_correct: $|z|=\sqrt{64+225}=\sqrt{289}=17$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.3
+  difficulty: 2
+  prompt: Care este modulul numărului $z=20+21i$?
+  answer:
+    value: 29
+  verify:
+    sympy: (20**2+21**2)**0.5
+  hints:
+  - Aplică $|z|=\sqrt{a^2+b^2}$.
+  on_correct: $|z|=\sqrt{400+441}=\sqrt{841}=29$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: Numărul complex $z=a+bi$, cu $a,b\in\mathbb{R}$, are în planul complex afixul $M(a,b)$. Modulul $|z|=\sqrt{a^2+b^2}$ este distanța $OM$ de la origine la acest punct, deci același lucru ca lungimea ipotenuzei într-un triunghi dreptunghic cu catetele $|a|$ și $|b|$.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.3
+  difficulty: 2
+  prompt: Un punct are afixul $z=-9+40i$. Care este distanța de la origine până la el?
+  answer:
+    value: 41
+  verify:
+    sympy: ((-9)**2+40**2)**0.5
+  hints:
+  - Semnul lui $a$ nu contează, pentru că $a$ se ridică la pătrat.
+  on_correct: $|z|=\sqrt{81+1600}=\sqrt{1681}=41$.
+  review_card: true
+serves:
+- X.CS.1.3
+- X.CS.2.3

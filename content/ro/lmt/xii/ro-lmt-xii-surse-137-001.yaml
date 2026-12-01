@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-slovaca-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-surse-137-001
+title: Justificare și dovadă în mesajele orale (slovacă)
+concepts:
+- lmt.slovxii-d1-1
+misconceptions:
+- id: afirmatie-fara-dovada
+  description: Elevul crede că o afirmație rostită cu convingere este deja justificată, fără motiv sau dovadă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Un vorbitor spune: „Școala trebuie să înceapă mai târziu.” Ce îi lipsește pentru a fi convingător?'
+  options:
+  - id: a
+    text: un ton mai ridicat al vocii
+    feedback: Tonul nu înlocuiește motivul.
+    misconception: afirmatie-fara-dovada
+  - id: b
+    text: o justificare și o dovadă sau un exemplu
+  - id: c
+    text: mai multe repetări ale aceleiași afirmații
+    feedback: Repetarea nu este o dovadă.
+    misconception: afirmatie-fara-dovada
+  answer:
+    correct:
+    - b
+  on_correct: Afirmația devine argument când are justificare și dovadă.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ordonează un fragment oral argumentat, pe care îl evaluezi.
+  items:
+  - id: e1
+    text: 'Afirmația: Școala ar trebui să înceapă la 9:00.'
+  - id: e2
+    text: 'Justificarea: adolescenții au nevoie de mai mult somn.'
+  - id: e3
+    text: 'Dovada/exemplul: un studiu arată că elevii somnoroși au rezultate mai slabe.'
+  - id: e4
+    text: 'Încheierea: de aceea propun amânarea programului.'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Evaluezi un mesaj oral căutând justificarea și dovada din spatele afirmației.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Când asculți critic un mesaj oral, separă **afirmația** de **justificare** (de ce) și de **dovadă sau exemplu** (ce o sprijină). În slovacă, justificarea este adesea introdusă prin „pretože” (pentru că) sau „preto, že”, iar exemplul prin „napríklad” (de exemplu). Evaluezi și intenția, atitudinea și emoțiile exprimate de vorbitor.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Care replică slovacă oferă o dovadă, nu doar o părere?
+  options:
+  - id: a
+    text: „Podľa prieskumu 70 % žiakov spí menej ako osem hodín.” (Potrivit unui sondaj, 70% dintre elevi dorm mai puțin de opt ore.)
+  - id: b
+    text: „Je to jasné, každý to vie.” (E clar, toată lumea știe.)
+    feedback: Apelează la evidență, nu oferă date.
+    misconception: afirmatie-fara-dovada
+  - id: c
+    text: „Ja si myslím, že mám pravdu.” (Eu cred că am dreptate.)
+    feedback: Este o părere personală, nu o dovadă.
+    misconception: afirmatie-fara-dovada
+  answer:
+    correct:
+    - a
+  on_correct: Datele dintr-un sondaj sunt dovadă verificabilă.
+  review_card: true
+serves:
+- XII.CS.1.1

@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-v-bap-avraam-001
+title: Personaje biblice din programa baptistă a clasei a V-a
+lang: ro
+programme: ro-rel-bap-gimnaziu-v
+grade: V
+concepts:
+- rel.v-d1-4
+- rel.v-d1-5
+- rel.v-d1-6
+serves:
+- V.CS.1.2
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: pers
+  description: Elevul amestecă titlurile personajelor biblice.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.2
+  difficulty: 1
+  prompt: Cum este numit Avraam în conținuturile clasei a V-a?
+  options:
+  - id: a
+    text: Prietenul lui Dumnezeu
+  - id: b
+    text: Omul după inima lui Dumnezeu
+    feedback: Așa este numit David în programă.
+    misconception: pers
+  - id: c
+    text: Omul care a vorbit cu Dumnezeu
+    feedback: Așa este numit Moise în programă.
+    misconception: pers
+  answer:
+    correct:
+    - a
+  on_correct: Programa îl numește „Avraam, prietenul lui Dumnezeu”.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - V.CS.1.2
+  difficulty: 2
+  prompt: Potrivește personajul cu descrierea din programă.
+  left:
+  - id: l1
+    text: Avraam
+  - id: l2
+    text: Moise
+  - id: l3
+    text: David
+  right:
+  - id: r1
+    text: prietenul lui Dumnezeu
+  - id: r2
+    text: omul care a vorbit cu Dumnezeu
+  - id: r3
+    text: omul după inima lui Dumnezeu
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Aceste titluri apar în primul domeniu al conținuturilor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.2
+  prompt: 'Primul domeniu al clasei a V-a (cultul baptist), „Revelația de Sine a lui Dumnezeu”, include, printre alte teme, trei personaje din Vechiul Testament: Avraam, Moise și David.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.2
+  difficulty: 1
+  prompt: Cum este numit Moise în programă?
+  options:
+  - id: a
+    text: Omul care a vorbit cu Dumnezeu
+  - id: b
+    text: Prietenul lui Dumnezeu
+    feedback: Așa este numit Avraam.
+    misconception: pers
+  - id: c
+    text: Omul după inima lui Dumnezeu
+    feedback: Așa este numit David în programă.
+    misconception: pers
+  answer:
+    correct:
+    - a
+  on_correct: Programa îl numește „omul care a vorbit cu Dumnezeu”.
+  review_card: true

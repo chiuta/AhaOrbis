@@ -1,0 +1,228 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie adventist de ziua a șaptea, clasa a III-a; OMEN 5001/2014, copy from rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-adv-primar-iii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul adventist de ziua a șaptea, clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul adventist de ziua a șaptea, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file 'OMEN 5001_RELIGII.pdf' published on rocnee.eu (Programe școlare – Învățământ primar), received from the user. The file begins with the text of order 5001/02.12.2014, whose Art. 3 approves the III–IV programmes of annex 3, hence status official; the copy was NOT compared with the Monitorul Oficial. 1 hour per week (stated in the presentation note). Read for clasa a III-a: the three general competences, the seven specific competences of this class (own column of the two-column table) and the topic titles of the content table (headings and main bullets; Biblical references, parentheses and sub-points cut; domain assignment of a row follows the table layout). Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Analizarea unor opinii cu semnificație religioasă, exprimate în raport cu anumite situații de viață
+- id: III.CS.1.2
+  cg: CG.1
+  text: Identificarea principalelor îndatoriri ale unui creștin în relație cu semenii, pe baza valorificării unor experiențe din viața cotidiană
+- id: III.CS.1.3
+  cg: CG.1
+  text: Formularea unor reguli de comportament moral-creștin, cu ajutorul profesorului, pentru diferite contexte de viață
+- id: III.CS.2.1
+  cg: CG.2
+  text: Exersarea unor roluri în cadrul grupurilor de apartenență
+- id: III.CS.2.2
+  cg: CG.2
+  text: Descrierea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: III.CS.3.1
+  cg: CG.3
+  text: Analizarea semnificației unor evenimente religioase din viața comunității
+- id: III.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu semnificații religioase, din viața familiei și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu revelat – Creator și Salvator
+  items:
+  - Dumnezeu revelat prin Sfintele Scripturi
+  - Dumnezeu revelat prin natură
+  - Descoperirea Dumnezeului Creator
+  - Descoperirea Dumnezeului Salvator
+- id: D2
+  area: om-societate
+  title: Experiențe din viața poporului lui Dumnezeu
+  items:
+  - Învățături din istoria judecătorilor
+  - Învățături din perioada regilor
+  - Prezența lui Dumnezeu în mijlocul poporului – construirea Templului
+  - Un popor dezbinat
+  - Ioan Botezătorul – precursor al venirii Salvatorului
+- id: D3
+  area: om-societate
+  title: Domnul Isus Hristos – învățător și vindecător
+  items:
+  - Un Dumnezeu cu noi – Emanuel
+  - Pildele – un alt mod de a învăța pe oameni
+  - Isus Hristos – marele nostru medic
+- id: D4
+  area: om-societate
+  title: Viața de creștin – o experiență a evlaviei practice
+  items:
+  - Principii pentru viața personală și de familie
+  - Rugăciune și închinare
+  - Creștinul și semenii
+  - Pregătirea creștinului pentru împlinirea speranței
+concepte:
+- id: rel.z10adviii-d1-1
+  domain: D1
+  title: Dumnezeu revelat prin Sfintele Scripturi
+  serves:
+  - III.CS.1.1
+  - III.CS.3.2
+  covers:
+  - D1.1
+- id: rel.z10adviii-d1-2
+  domain: D1
+  title: Dumnezeu revelat prin natură
+  serves:
+  - III.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10adviii-d1-1
+- id: rel.z10adviii-d1-3
+  domain: D1
+  title: Descoperirea Dumnezeului Creator
+  serves:
+  - III.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10adviii-d1-2
+- id: rel.z10adviii-d1-4
+  domain: D1
+  title: Descoperirea Dumnezeului Salvator
+  serves:
+  - III.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10adviii-d1-3
+- id: rel.z10adviii-d2-1
+  domain: D2
+  title: Învățături din istoria judecătorilor
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10adviii-d2-2
+  domain: D2
+  title: Învățături din perioada regilor
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10adviii-d2-1
+- id: rel.z10adviii-d2-3
+  domain: D2
+  title: Prezența lui Dumnezeu în mijlocul poporului – construirea Templului
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10adviii-d2-2
+- id: rel.z10adviii-d2-4
+  domain: D2
+  title: Un popor dezbinat
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10adviii-d2-3
+- id: rel.z10adviii-d2-5
+  domain: D2
+  title: Ioan Botezătorul – precursor al venirii Salvatorului
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10adviii-d2-4
+- id: rel.z10adviii-d3-1
+  domain: D3
+  title: Un Dumnezeu cu noi – Emanuel
+  serves:
+  - III.CS.1.1
+  - III.CS.2.1
+  covers:
+  - D3.1
+- id: rel.z10adviii-d3-2
+  domain: D3
+  title: Pildele – un alt mod de a învăța pe oameni
+  serves:
+  - III.CS.1.2
+  - III.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10adviii-d3-1
+- id: rel.z10adviii-d3-3
+  domain: D3
+  title: Isus Hristos – marele nostru medic
+  serves:
+  - III.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10adviii-d3-2
+- id: rel.z10adviii-d4-1
+  domain: D4
+  title: Principii pentru viața personală și de familie
+  serves:
+  - III.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10adviii-d4-2
+  domain: D4
+  title: Rugăciune și închinare
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10adviii-d4-1
+- id: rel.z10adviii-d4-3
+  domain: D4
+  title: Creștinul și semenii
+  serves:
+  - III.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10adviii-d4-2
+- id: rel.z10adviii-d4-4
+  domain: D4
+  title: Pregătirea creștinului pentru împlinirea speranței
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10adviii-d4-3

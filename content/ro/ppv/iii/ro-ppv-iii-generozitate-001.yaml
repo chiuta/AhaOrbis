@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ppv-other-iii
+grade: III
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- ppv.z17iii-d2-4
+id: ro-ppv-iii-generozitate-001
+title: Generozitate, recunoștință și egoism
+misconceptions:
+- id: generozitate
+  description: Elevul confundă generozitatea cu recunoștința sau cu egoismul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care este o atitudine opusă generozității?
+  options:
+  - id: a
+    text: Recunoștința
+    feedback: Recunoștința este o atitudine pozitivă, alături de generozitate.
+    misconception: generozitate
+  - id: b
+    text: Egoismul
+  - id: c
+    text: Iertarea
+    feedback: Iertarea este o altă atitudine pozitivă din programă.
+  answer:
+    correct:
+    - b
+  on_correct: Programa pune față în față generozitatea, recunoștința și egoismul.
+  serves:
+  - III.CS.2.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Generozitate, recunoștință sau egoism? Așază exemplele.
+  items:
+  - id: i1
+    text: Dau o jucărie unui coleg care nu are
+  - id: i2
+    text: Spun „mulțumesc” pentru ajutor
+  - id: i3
+    text: Nu las pe nimeni să se atingă de lucrurile mele
+  categories:
+  - id: c1
+    text: Generozitate
+  - id: c2
+    text: Recunoștință
+  - id: c3
+    text: Egoism
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+  on_correct: Darul este generozitate, mulțumirea este recunoștință, refuzul de a împărți este egoism.
+  serves:
+  - III.CS.2.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La clasa a III-a discutăm despre **generozitate, recunoștință și egoism**, despre **respectarea promisiunilor, onoare și credibilitate** și despre **exprimarea recunoștinței, a iertării și a scuzelor**.
+  serves:
+  - III.CS.2.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Ce înseamnă să-ți ceri scuze?
+  options:
+  - id: a
+    text: O recunoaștere a greșelii și o încercare de a repara relația
+  - id: b
+    text: O dovadă de slăbiciune, de care ar fi mai bine să te ferești
+    feedback: Programa așază scuzele alături de recunoștință și iertare, ca atitudini pozitive.
+  - id: c
+    text: O pedeapsă primită de la profesor pentru o faptă greșită
+    feedback: Scuzele nu sunt o pedeapsă; programa le așază printre exprimările pozitive.
+  answer:
+    correct:
+    - a
+  on_correct: Scuzele, iertarea și recunoștința sunt exprimări pozitive din programă.
+  serves:
+  - III.CS.2.1
+serves:
+- III.CS.2.1

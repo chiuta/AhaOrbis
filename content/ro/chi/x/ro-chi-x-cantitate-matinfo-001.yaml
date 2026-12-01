@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-matinfo-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-x-cantitate-matinfo-001
+title: Cantitatea de substanță și masa molară
+concepts:
+- chi.x-d1-12
+misconceptions:
+- id: n-inmultire
+  description: Elevul calculează cantitatea de substanță înmulțind masa cu masa molară, în loc să le împartă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Cum se calculează cantitatea de substanță $n$ dintr-o probă de masă $m$ și masă molară $M$?
+  options:
+  - id: a
+    text: $n=m\cdot M$
+    feedback: 'Unitățile arată că împărțim: $\text{g}/(\text{g/mol})=\text{mol}$.'
+    misconception: n-inmultire
+  - id: b
+    text: $n=M/m$
+    feedback: Raportul $M/m$ este inversul cantității de substanță.
+  - id: c
+    text: $n=m/M$
+  answer:
+    correct:
+    - c
+  on_correct: $n=m/M$, în $\text{mol}$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Câți moli reprezintă $36\ \text{g}$ de apă ($M=18\ \text{g/mol}$)?
+  answer:
+    value: 2
+  verify:
+    sympy: 36/18
+  hints:
+  - Împarte masa probei la masa molară.
+  on_correct: $n=36/18=2\ \text{mol}$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Cantitatea de substanță** $n$ se măsoară în mol, iar $1\ \text{mol}$ conține $N_A\approx6{,}02\cdot10^{23}$ particule. Legătura cu masa este $n=m/M$, unde $M$ este masa molară în $\text{g/mol}$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Câți moli sunt în $88\ \text{g}$ de dioxid de carbon ($M=44\ \text{g/mol}$)?
+  answer:
+    value: 2
+  verify:
+    sympy: 88/44
+  hints:
+  - Folosește aceeași relație dintre masă, masă molară și cantitate de substanță.
+  on_correct: $n=88/44=2\ \text{mol}$.
+serves:
+- X.CS.1.1
+- X.CS.3.1

@@ -1,0 +1,274 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (approved annex), read in full as text from a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-geo-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: geo
+  variant: gimnaziu
+  title: Geografie, clasa a VI-a, gimnaziu
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: 'Programa școlară pentru Geografie, clasele a V-a – a VIII-a (anexă la OMEN 3393/28.02.2017; antetul copiei de pe lego.rdsor.ro: „Anexa nr. 2 la ordinul … nr. 3393 / 28.02.2017”)'
+    url: http://www.lego.rdsor.ro/Programe_Gimnaziu/45-Geografie.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of the 2017 gimnaziu programme for Geografie hosted on lego.rdsor.ro (a third-party copy; the PDF header reads 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393 / 28.02.2017', the document itself carries no Monitorul Oficial reference). Read: the 4 general competences, all 12 specific competences of class VI (wording as in the text, extraction spacing and cedilla letters normalised), hours per week (VI: 1, from the presentation note) and the content table (4 domains, 16 content headings; bullet points kept inside the heading in brackets, items condensed by the project and cut at about 170 characters). Not extracted: the learning-activity examples, the list of practical work and the methodological suggestions. Not compared with the Monitorul Oficial; not checked whether a later order replaced this programme. 'x.CS.n.m' codes and concept-to-CS links are the project's own layer. The lesson(s) are AI drafts and need a teacher's review."
+competente_generale:
+- id: CG.1
+  text: Prezentarea realității geografice, utilizând mijloace și limbaje specifice
+- id: CG.2
+  text: Raportarea realității geografice spațiale și temporale la reprezentări cartografice
+- id: CG.3
+  text: Studierea spațiului geografic, realizând conexiuni cu informații dobândite la alte discipline școlare
+- id: CG.4
+  text: Elaborarea unui demers investigativ din perspectiva educației permanente și pentru viața cotidiană Geografie – clasele a V-a – a VIII-a 4
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Precizarea prin cuvinte proprii a sensului termenilor geografici
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Descrierea relațiilor dintre elementele și fenomenele geografice utilizând termeni specifici
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Poziționarea elementelor geografice pe reprezentări cartografice
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Ordonarea spațială și/sau cronologică a elementelor, fenomenelor și proceselor geografice după criterii date
+- id: VI.CS.2.3
+  cg: CG.2
+  text: Utilizarea informațiilor oferite de suporturile cartografice, grafice și alte materiale vizuale în contexte/situații diferite
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Utilizarea informațiilor cu caracter geografic obținute cu ajutorul instrumentelor TIC/GIS și al elementelor din matematică și științe
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Prezentarea caracteristicilor elementelor, fenomenelor și proceselor geografice prin utilizarea instrumentelor TIC/GIS
+- id: VI.CS.3.3
+  cg: CG.3
+  text: Prezentarea diversității naturale, umane și culturale realizând corelații interdisciplinare
+- id: VI.CS.3.4
+  cg: CG.3
+  text: Descrierea patrimoniului local, național, european și mondial utilizând diverse surse
+- id: VI.CS.4.1
+  cg: CG.4
+  text: Construirea unui demers investigativ dirijat
+- id: VI.CS.4.2
+  cg: CG.4
+  text: Caracterizarea elementelor, fenomenelor și proceselor după un algoritm dat
+- id: VI.CS.4.3
+  cg: CG.4
+  text: Compararea elementelor, fenomenelor și proceselor după caracteristicile geografice
+domenii:
+- id: D1
+  area: Om și societate
+  title: Cunoașterea lumii în care trăim
+  items:
+  - Repere ale cunoașterii Terrei – de la marile descoperiri geografice la explorarea modernă
+  - Continente și țări – reprezentări cartografice. Harta politică a lumii
+  - 'Aplicații practice: Exerciții de apreciere a distanțelor și suprafețelor pe suporturi cartografice clasice și/sau digitale'
+- id: D2
+  area: Om și societate
+  title: Antroposfera - omul și activitățile umane
+  items:
+  - 'Populația Terrei: evoluția numerică, răspândirea geografică, diversitatea umană, mobilitatea teritorială'
+  - Așezările omenești – forme de locuire și diferențieri teritoriale
+  - Resursele naturale și valorificarea acestora
+  - 'Domeniile activităților economice pe Terra: agricultura, industria, serviciile (caracteristici generale)'
+  - Efectele activităților umane asupra mediului și calitatea vieții
+  - 'Aplicații practice: Analiza și interpretarea caracteristicilor demografice și de locuire din orizontul local și apropiat, Provocări locale în context mondial'
+- id: D3
+  area: Om și societate
+  title: Europa - identitate geografică
+  items:
+  - 'Mediul natural ca suport al locuirii umane (Poziția geografică. Țărmurile: golfuri, insule, peninsule și strâmtori)'
+  - Oameni și locuri (Harta politică – state și regiuni; Răspândirea geografică a populației. Elemente de diversitate umană (diversitate etnică, lingvistică, confesională))
+  - 'Economia (Resursele naturale și valorificarea lor; Activitățile economice: agricultura, industria, serviciile)'
+  - Uniunea Europeană
+  - Caracterizarea geografică a unor state (cel puțin un stat din fiecare regiune geografică)
+- id: D4
+  area: Om și societate
+  title: Europa în lumea contemporană
+  items:
+  - Valori culturale și umane europene
+  - Calitatea vieții în Europa
+concepte:
+- id: geo.vi-d1-1
+  domain: D1
+  title: Repere ale cunoașterii Terrei – de la marile descoperiri geografice la explorarea modernă
+  serves:
+  - VI.CS.1.1
+  - VI.CS.2.2
+  - VI.CS.3.2
+  - VI.CS.4.1
+  covers:
+  - D1.1
+- id: geo.vi-d1-2
+  domain: D1
+  title: Continente și țări – reprezentări cartografice. Harta politică a lumii
+  serves:
+  - VI.CS.1.2
+  - VI.CS.2.3
+  - VI.CS.3.3
+  - VI.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - geo.vi-d1-1
+- id: geo.vi-d1-3
+  domain: D1
+  title: 'Aplicații practice: Exerciții de apreciere a distanțelor și suprafețelor pe suporturi cartografice clasice și/sau digitale'
+  serves:
+  - VI.CS.2.1
+  - VI.CS.3.1
+  - VI.CS.3.4
+  - VI.CS.4.3
+  covers:
+  - D1.3
+  prerequisites:
+  - geo.vi-d1-2
+- id: geo.vi-d2-1
+  domain: D2
+  title: 'Populația Terrei: evoluția numerică, răspândirea geografică, diversitatea umană, mobilitatea teritorială'
+  serves:
+  - VI.CS.1.1
+  - VI.CS.3.2
+  covers:
+  - D2.1
+- id: geo.vi-d2-2
+  domain: D2
+  title: Așezările omenești – forme de locuire și diferențieri teritoriale
+  serves:
+  - VI.CS.1.2
+  - VI.CS.3.3
+  covers:
+  - D2.2
+  prerequisites:
+  - geo.vi-d2-1
+- id: geo.vi-d2-3
+  domain: D2
+  title: Resursele naturale și valorificarea acestora
+  serves:
+  - VI.CS.2.1
+  - VI.CS.3.4
+  covers:
+  - D2.3
+  prerequisites:
+  - geo.vi-d2-2
+- id: geo.vi-d2-4
+  domain: D2
+  title: 'Domeniile activităților economice pe Terra: agricultura, industria, serviciile (caracteristici generale)'
+  serves:
+  - VI.CS.2.2
+  - VI.CS.4.1
+  covers:
+  - D2.4
+  prerequisites:
+  - geo.vi-d2-3
+- id: geo.vi-d2-5
+  domain: D2
+  title: Efectele activităților umane asupra mediului și calitatea vieții
+  serves:
+  - VI.CS.2.3
+  - VI.CS.4.2
+  covers:
+  - D2.5
+  prerequisites:
+  - geo.vi-d2-4
+- id: geo.vi-d2-6
+  domain: D2
+  title: 'Aplicații practice: Analiza și interpretarea caracteristicilor demografice și de locuire din orizontul local și apropiat, Provocări locale în context mondial'
+  serves:
+  - VI.CS.3.1
+  - VI.CS.4.3
+  covers:
+  - D2.6
+  prerequisites:
+  - geo.vi-d2-5
+- id: geo.vi-d3-1
+  domain: D3
+  title: 'Mediul natural ca suport al locuirii umane (Poziția geografică. Țărmurile: golfuri, insule, peninsule și strâmtori)'
+  serves:
+  - VI.CS.1.1
+  - VI.CS.3.1
+  - VI.CS.4.2
+  covers:
+  - D3.1
+- id: geo.vi-d3-2
+  domain: D3
+  title: Oameni și locuri (Harta politică – state și regiuni; Răspândirea geografică a populației. Elemente de diversitate umană (diversitate etnică, lingvistică, confesională))
+  serves:
+  - VI.CS.1.2
+  - VI.CS.3.2
+  - VI.CS.4.3
+  covers:
+  - D3.2
+  prerequisites:
+  - geo.vi-d3-1
+- id: geo.vi-d3-3
+  domain: D3
+  title: 'Economia (Resursele naturale și valorificarea lor; Activitățile economice: agricultura, industria, serviciile)'
+  serves:
+  - VI.CS.2.1
+  - VI.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - geo.vi-d3-2
+- id: geo.vi-d3-4
+  domain: D3
+  title: Uniunea Europeană
+  serves:
+  - VI.CS.2.2
+  - VI.CS.3.4
+  covers:
+  - D3.4
+  prerequisites:
+  - geo.vi-d3-3
+- id: geo.vi-d3-5
+  domain: D3
+  title: Caracterizarea geografică a unor state (cel puțin un stat din fiecare regiune geografică)
+  serves:
+  - VI.CS.2.3
+  - VI.CS.4.1
+  covers:
+  - D3.5
+  prerequisites:
+  - geo.vi-d3-4
+- id: geo.vi-d4-1
+  domain: D4
+  title: Valori culturale și umane europene
+  serves:
+  - VI.CS.1.1
+  - VI.CS.2.1
+  - VI.CS.2.3
+  - VI.CS.3.2
+  - VI.CS.3.4
+  - VI.CS.4.2
+  covers:
+  - D4.1
+- id: geo.vi-d4-2
+  domain: D4
+  title: Calitatea vieții în Europa
+  serves:
+  - VI.CS.1.2
+  - VI.CS.2.2
+  - VI.CS.3.1
+  - VI.CS.3.3
+  - VI.CS.4.1
+  - VI.CS.4.3
+  covers:
+  - D4.2
+  prerequisites:
+  - geo.vi-d4-1

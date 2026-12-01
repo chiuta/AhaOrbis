@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-filologie-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registre-141-001
+title: 'Registrul academic în ucraineană: referat și citare'
+concepts:
+- lmt.uk141-d2-1
+- lmt.uk141-d2-5
+misconceptions:
+- id: un-singur-registru
+  description: Elevul folosește registrul colocvial într-un text academic.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Scrii un referat de filologie. Care propoziție se potrivește cel mai bine?
+  options:
+  - id: a
+    text: У статті проаналізовано основні причини змін. (În articol sunt analizate principalele cauze ale schimbărilor.)
+  - id: b
+    text: Ну, я тут трохи накидав, що знайшов. (Ei, am notat aici ce am găsit.)
+    feedback: Tonul colocvial nu se potrivește unui referat.
+    misconception: un-singur-registru
+  - id: c
+    text: Ну, там усе й так ясно, нема про що писати. (Ei, acolo totul e clar, nu e nimic de scris.)
+    feedback: Este colocvial și nu argumentează nimic.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: Stilul academic folosește construcții impersonale („проаналізовано”) și un vocabular precis.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Sortează enunțurile după stil.
+  items:
+  - id: i1
+    text: У статті проаналізовано основні поняття.
+  - id: i2
+    text: Ну, типу, воно працює.
+  - id: i3
+    text: Можна припустити, що причина інша.
+  - id: i4
+    text: Ну, там усе нормально.
+  categories:
+  - id: c1
+    text: academic
+  - id: c2
+    text: colocvial
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Stilul academic este impersonal, precis și prudent („можна припустити”); cel colocvial folosește interjecții și vorbire vagă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: 'Scrisul academic este un **proces conștient**: stabilești scopul și publicul (profesori, cercetători), apoi alegi stilul. În ucraineană, textul academic folosește forme impersonale (*проаналізовано*, *розглянуто*), termeni preciși, formule de prudență (*можна припустити, що*) și trimiteri la surse (*як зазначає автор*), fără interjecții și fără cuvinte vagi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Cum citezi corect ideea unui autor într-un text academic?
+  options:
+  - id: a
+    text: Як зазначає автор, мова відображає культуру. (Cum arată autorul, limba reflectă cultura.)
+  - id: b
+    text: Той автор каже, що мова щось відображає. (Autorul acela zice că limba reflectă ceva.)
+    feedback: Formularea este vagă și colocvială.
+    misconception: un-singur-registru
+  - id: c
+    text: Ну, там написано, що мова — це культура. (Ei, acolo scrie că limba e cultură.)
+    feedback: Nu indică sursa și folosește ton colocvial.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: Citarea academică numește sursa și folosește o formulă standard.
+  review_card: true
+serves:
+- X.CS.2.1

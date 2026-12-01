@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-repertoriu-individual-317-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-xi-repertoriu-individual-317-001
+title: 'Structura programei: Repertoriu individual, clasa a XI-a'
+concepts:
+- tea.repertoriu-individual-317-xi-d1-1
+- tea.repertoriu-individual-317-xi-d2-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: În programa disciplinei Repertoriu individual pentru clasa a XI-a, competența specifică XI.CS.1.1 («Desfășurarea colaborativă a procesului de lectură și cercetare-documentare») se subordonează unei singure competențe generale. Care este aceasta?
+  options:
+  - id: a
+    text: Operarea cu instrumente specifice artei actorului în lucrul individual
+    feedback: Textul acesta aparține lui CG.2; pentru XI.CS.1.1 programa indică CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Utilizarea mijloacelor de expresie specifice artei actorului
+    feedback: CG.3 este altă competență generală; XI.CS.1.1 nu se subordonează ei.
+    misconception: cg-confundata
+  - id: c
+    text: Cercetarea pentru selecția unor texte cu potențial scenic în vederea alcătuirii repertoriului individual
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: XI.CS.1.1 se leagă de CG.1.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Câte competențe specifice din clasa a XI-a se leagă de competența generală CG.1, la Repertoriu individual?
+  options:
+  - id: a
+    text: '3'
+  - id: b
+    text: '2'
+    feedback: Sunt 3, nu 2.
+    misconception: numar-confundat
+  - id: c
+    text: '4'
+    feedback: 'Numărați din nou competențele specifice din programă: sunt 3, nu 4.'
+    misconception: numar-confundat
+  answer:
+    correct:
+    - a
+  on_correct: CG.1 grupează 3 competențe specifice.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Programa pentru clasa a XI-a la **Repertoriu individual** nu enumeră competențele la întâmplare: cele 8 competențe specifice sunt ordonate pe competențe generale (CG.1: 3, CG.2: 3, CG.3: 2). Cifra de după «CS» din cod îți spune grupul; de pildă XI.CS.1.2 face parte din CG.1. Timp alocat: 1 oră pe săptămână. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 3
+  prompt: La Repertoriu individual, clasa a XI-a, ce competență specifică se subordonează competenței generale CG.1?
+  options:
+  - id: a
+    text: Utilizarea mijloacelor de expresie corporală
+    feedback: XI.CS.3.2 aparține competenței generale CG.3, nu lui CG.1.
+    misconception: cs-alt-cg
+  - id: b
+    text: Structurarea repertoriului și a unui moment scenic individual
+  - id: c
+    text: Execuția adecvată a procesului de asumare a mecanismelor de gândire
+    feedback: XI.CS.2.1 aparține competenței generale CG.2, nu lui CG.1.
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - b
+  on_correct: XI.CS.1.3 este una dintre competențele specifice legate de CG.1 în clasa a XI-a.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

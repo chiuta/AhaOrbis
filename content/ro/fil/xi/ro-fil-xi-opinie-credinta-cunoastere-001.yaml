@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fil-tc-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fil-xi-opinie-credinta-cunoastere-001
+title: Opinie, credință și cunoaștere
+concepts:
+- fil.u5filxi-d3-1
+misconceptions:
+- id: opinie-egal-cunoastere
+  description: Elevul consideră orice afirmație sinceră drept cunoaștere.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: „Filmul acesta este cel mai frumos.” Ce fel de enunț este, în primul rând?
+  options:
+  - id: a
+    text: Cunoaștere verificabilă
+    feedback: Cunoașterea cere temeiuri care pot fi verificate de oricine.
+  - id: b
+    text: O opinie, o judecată subiectivă
+  - id: c
+    text: O lege științifică
+    feedback: O lege științifică se sprijină pe observații și experimente, nu pe gust.
+  answer:
+    correct:
+    - b
+  on_correct: Judecata de gust exprimă o preferință personală.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Așază fiecare enunț în categoria potrivită.
+  items:
+  - id: i1
+    text: Muzica aceasta mi se pare plictisitoare.
+  - id: i2
+    text: Am încredere că prietenul meu va ține secretul.
+  - id: i3
+    text: Apa pură îngheață la 0 °C la presiune normală.
+  categories:
+  - id: c1
+    text: Opinie
+  - id: c2
+    text: Credință
+  - id: c3
+    text: Cunoaștere justificată
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+  on_correct: Diferența ține de temeiurile și de verificabilitatea enunțului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: În tradiția care pornește de la Platon, **cunoașterea** este socotită o credință adevărată și justificată. O **opinie** poate fi doar o părere, iar o **credință** poate exista și fără dovezi; de aceea distingem între ele după temeiuri.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Ce îi lipsește unei credințe adevărate, dar întâmplătoare, ca să devină cunoaștere?
+  options:
+  - id: a
+    text: Mai multă convingere
+    feedback: Convingerea puternică nu o face adevărată sau justificată.
+    misconception: opinie-egal-cunoastere
+  - id: b
+    text: Acordul majorității
+    feedback: Majoritatea poate greși; contează temeiurile, nu numărul.
+    misconception: opinie-egal-cunoastere
+  - id: c
+    text: Justificarea (temeiuri)
+  answer:
+    correct:
+    - c
+  on_correct: Justificarea este elementul care transformă o credință adevărată în cunoaștere.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

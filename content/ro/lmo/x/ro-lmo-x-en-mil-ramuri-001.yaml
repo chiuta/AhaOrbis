@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted. NEEDS NATIVE-SPEAKER REVIEW: the target-language text was written by an AI and not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-en-mil-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-x-en-mil-ramuri-001
+title: 'Military branches: Army, Navy, Air Force (engleză, profil militar)'
+concepts:
+- lmo.en-mil-d2-2
+- lmo.en-mil-d2-3
+- lmo.en-mil-d2-4
+- lmo.en-mil-d2-5
+misconceptions:
+- id: confuzie
+  description: Elevul confundă denumirile ramurilor forțelor armate (Army, Navy, Air Force) sau ale specialităților militare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Care ramură a forțelor armate operează nave de luptă și submarine?
+  options:
+  - id: a
+    text: The Air Force
+    feedback: Forțele aeriene operează aeronave, nu nave de luptă și submarine.
+    misconception: confuzie
+  - id: b
+    text: The Navy
+  - id: c
+    text: The Army
+    feedback: Armata de uscat operează în principal pe uscat, nu cu nave și submarine.
+    misconception: confuzie
+  answer:
+    correct:
+    - b
+  on_correct: '*The Navy* (marina militară) operează nave de luptă și submarine.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Care termen denumește forțele aeriene?
+  options:
+  - id: a
+    text: The Navy
+    feedback: '*The Navy* este marina militară, nu forțele aeriene.'
+    misconception: confuzie
+  - id: b
+    text: The Air Force
+  - id: c
+    text: The Land Forces
+    feedback: '*The Land Forces* sunt forțele terestre, nu cele aeriene.'
+    misconception: confuzie
+  answer:
+    correct:
+    - b
+  on_correct: '*The Air Force* denumește forțele aeriene.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: Forțele armate se împart în ramuri. **Army** (armata de uscat, forțele terestre) acționează în principal pe uscat; **Navy** (marina militară) operează pe mare, cu nave de luptă și submarine; **Air Force** (forțele aeriene) operează aeronave. Fiecare ramură are propriile specialități, de exemplu *military engineers* (geniștii militari) în armata de uscat.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Cu ce se ocupă *military engineers*?
+  options:
+  - id: a
+    text: Pilotează avioane de luptă în misiuni aeriene.
+    feedback: Aceasta este activitatea piloților, nu a geniștilor militari.
+    misconception: confuzie
+  - id: b
+    text: Construiesc și repară poduri, drumuri și fortificații.
+  - id: c
+    text: Comandă nave de război pe mare, în misiuni.
+    feedback: Aceasta este activitatea ofițerilor de marină, nu a geniștilor militari.
+    misconception: confuzie
+  answer:
+    correct:
+    - b
+  on_correct: '*Military engineers* (geniștii militari) construiesc și repară poduri, drumuri și fortificații.'
+serves:
+- X.CS.2.1

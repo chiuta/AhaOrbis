@@ -1,0 +1,266 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie ortodox III, annex 3 to OMEN 5001/2014, copy from e-religie.ro). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-other-iii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: other
+  title: Religie, cultul ortodox, clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul ortodox, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014
+    url: https://e-religie.ro/
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme published on e-religie.ro (Orthodox religion-teaching site). The title page says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5001 / 02.12.2014', hence status official; the copy was NOT compared with the Monitorul Oficial / the ministry file. Class III only: the three general competences and the seven class III CS (own column of the two-column table, spelling normalised); content: the bulleted topic titles of the class III content table (theme 'Dumnezeu este Viața', four domains); sub-points of the methodological suggestions not itemised. 1 hour per week (stated). This replaces the earlier draft-consultation build from the 2014 project copy (blank order), whose competence wording and topic titles differ in part. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Analizarea unor opinii cu semnificație religioasă, exprimate în raport cu anumite situații de viață
+- id: III.CS.1.2
+  cg: CG.1
+  text: Identificarea principalelor îndatoriri ale unui creștin în relație cu semenii, pe baza valorificării unor experiențe din viața cotidiană
+- id: III.CS.1.3
+  cg: CG.1
+  text: Formularea unor reguli de comportament moral-creștin, pentru diferite contexte de viață familiare
+- id: III.CS.2.1
+  cg: CG.2
+  text: Exersarea unor roluri în cadrul grupurilor de apartenență
+- id: III.CS.2.2
+  cg: CG.2
+  text: Descrierea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: III.CS.3.1
+  cg: CG.3
+  text: Analizarea semnificației unor evenimente religioase din viața comunității
+- id: III.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu semnificații religioase, din viața familiei și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Viața omului, darul lui Dumnezeu
+  - Bucuria de a trăi
+  - Omul în relație cu natura
+  - Viața pe pământ și Împărăția lui Dumnezeu
+- id: D2
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Când un om devine creștin
+  - Persoanele din viața unui creștin
+  - Primirea iertării prin spovedanie
+  - Primirea lui Hristos prin Sfânta Împărtășanie
+  - Dumnezeu ocrotește și dă putere, pentru a face fapte bune
+  - Alegerea binelui în viață
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Necesitatea de a spune întotdeauna adevărul
+  - Ascultarea și împlinirea sfaturilor bune
+  - Blândețea și bunătatea în relație cu ceilalți
+  - Importanța de a avea răbdare cu cei din jur
+  - Respectul față de sine și față de ceilalți
+  - Nevoia de efort pentru a obține rezultate
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Nașterea Domnului
+  - Botezul Domnului
+  - Învierea Domnului
+  - Înălțarea Domnului
+concepte:
+- id: rel.y3rel3-d1-1
+  domain: D1
+  title: Viața omului, darul lui Dumnezeu
+  serves:
+  - III.CS.1.1
+  - III.CS.3.2
+  covers:
+  - D1.1
+- id: rel.y3rel3-d1-2
+  domain: D1
+  title: Bucuria de a trăi
+  serves:
+  - III.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.y3rel3-d1-1
+- id: rel.y3rel3-d1-3
+  domain: D1
+  title: Omul în relație cu natura
+  serves:
+  - III.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.y3rel3-d1-2
+- id: rel.y3rel3-d1-4
+  domain: D1
+  title: Viața pe pământ și Împărăția lui Dumnezeu
+  serves:
+  - III.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.y3rel3-d1-3
+- id: rel.y3rel3-d2-1
+  domain: D2
+  title: Când un om devine creștin
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.1
+- id: rel.y3rel3-d2-2
+  domain: D2
+  title: Persoanele din viața unui creștin
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.y3rel3-d2-1
+- id: rel.y3rel3-d2-3
+  domain: D2
+  title: Primirea iertării prin spovedanie
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.y3rel3-d2-2
+- id: rel.y3rel3-d2-4
+  domain: D2
+  title: Primirea lui Hristos prin Sfânta Împărtășanie
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.y3rel3-d2-3
+- id: rel.y3rel3-d2-5
+  domain: D2
+  title: Dumnezeu ocrotește și dă putere, pentru a face fapte bune
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.y3rel3-d2-4
+- id: rel.y3rel3-d2-6
+  domain: D2
+  title: Alegerea binelui în viață
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.y3rel3-d2-5
+- id: rel.y3rel3-d3-1
+  domain: D3
+  title: Necesitatea de a spune întotdeauna adevărul
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.1
+- id: rel.y3rel3-d3-2
+  domain: D3
+  title: Ascultarea și împlinirea sfaturilor bune
+  serves:
+  - III.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.y3rel3-d3-1
+- id: rel.y3rel3-d3-3
+  domain: D3
+  title: Blândețea și bunătatea în relație cu ceilalți
+  serves:
+  - III.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.y3rel3-d3-2
+- id: rel.y3rel3-d3-4
+  domain: D3
+  title: Importanța de a avea răbdare cu cei din jur
+  serves:
+  - III.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.y3rel3-d3-3
+- id: rel.y3rel3-d3-5
+  domain: D3
+  title: Respectul față de sine și față de ceilalți
+  serves:
+  - III.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.y3rel3-d3-4
+- id: rel.y3rel3-d3-6
+  domain: D3
+  title: Nevoia de efort pentru a obține rezultate
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.y3rel3-d3-5
+- id: rel.y3rel3-d4-1
+  domain: D4
+  title: Nașterea Domnului
+  serves:
+  - III.CS.3.1
+  covers:
+  - D4.1
+- id: rel.y3rel3-d4-2
+  domain: D4
+  title: Botezul Domnului
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.y3rel3-d4-1
+- id: rel.y3rel3-d4-3
+  domain: D4
+  title: Învierea Domnului
+  serves:
+  - III.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.y3rel3-d4-2
+- id: rel.y3rel3-d4-4
+  domain: D4
+  title: Înălțarea Domnului
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.y3rel3-d4-3

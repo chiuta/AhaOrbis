@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ouk-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-ouk-parabola-001
+title: Sfânta Treime în Botezul Domnului
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: treime-trei-dumnezei
+  description: Elevul crede că învățătura despre Sfânta Treime înseamnă trei dumnezei diferiți.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce formulă a botezului dă Isus ucenicilor în Matei 28:19?
+  options:
+  - id: a
+    text: doar în numele lui Isus, fără Tatăl și Duhul
+    feedback: Matei 28:19 numește cele trei Persoane.
+  - id: b
+    text: în numele Tatălui, al Fiului și al Sfântului Duh
+  - id: c
+    text: în numele celor doisprezece apostoli și al Bisericii
+    feedback: Textul nu pomenește apostolii în formulă.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: formula botezului este trinitară.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: La Botezul lui Isus în Iordan (Matei 3:16-17), cum se arată Duhul Sfânt?
+  options:
+  - id: a
+    text: ca un foc pe munte
+    feedback: Focul este imaginea de la Cincizecime.
+  - id: b
+    text: ca un vânt puternic
+    feedback: Vântul este asociat Cincizecimii.
+  - id: c
+    text: ca un porumbel
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: potrivit Evangheliei după Matei, Duhul coboară ca un porumbel, iar glasul Tatălui se aude din cer.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Potrivit Evangheliei după Matei, la Botezul Domnului sunt arătate cele trei Persoane: **Fiul** în apele Iordanului, **Duhul Sfânt** ca un porumbel, **Tatăl** prin glasul din cer. În tradiția ortodoxă, această sărbătoare se numește Arătarea Domnului, iar Treimea este mărturisită în **Crez**: un singur Dumnezeu în **trei Persoane** deopotrivă dumnezeiești. Icoana *Ospitalității lui Avraam* a lui Rubliov este una dintre cele mai cunoscute imagini ale învățăturii despre Treime.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Cum mărturisește Crezul Sfânta Treime?
+  options:
+  - id: a
+    text: Trei dumnezei diferiți, fără legătură între ei
+    feedback: Crezul mărturisește un singur Dumnezeu, nu trei.
+    misconception: treime-trei-dumnezei
+  - id: b
+    text: O singură Persoană care schimbă doar numele
+    feedback: Crezul vorbește despre trei Persoane distincte.
+  - id: c
+    text: Un singur Dumnezeu în trei Persoane
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: un Dumnezeu în trei Persoane.'
+  review_card: true
+serves:
+- XII.CS.1.1

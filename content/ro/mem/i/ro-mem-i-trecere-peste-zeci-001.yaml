@@ -1,0 +1,128 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-i
+grade: I
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-i-trecere-peste-zeci-001
+title: Adunări și scăderi cu trecere peste zeci
+concepts:
+- mem.adunare-scadere-100
+misconceptions:
+- id: unitati-la-zeci
+  description: Elevul adaugă unitățile la cifra zecilor.
+- id: cifre-inversate
+  description: Elevul scade cifra mai mică din cea mai mare, indiferent de loc.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - I.CS.1.4
+  difficulty: 1
+  prompt: Cum poți calcula ușor 38 + 5?
+  options:
+  - id: a
+    text: 38 + 2 = 40, apoi 40 + 3
+  - id: b
+    text: Adun 5 la cifra 3 și obțin 88
+    feedback: 5 sunt unități, nu zeci. Cifra 3 are valoarea 30.
+    misconception: unitati-la-zeci
+  - id: c
+    text: 38 − 5
+    feedback: Problema cere adunare, nu scădere.
+  answer:
+    correct:
+    - a
+  on_correct: Completăm până la 40, apoi adăugăm restul.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - I.CS.1.4
+  difficulty: 2
+  prompt: 38 + 5 = ?
+  answer:
+    value: 43
+  verify:
+    sympy: 38+5
+  hints:
+  - Completează 38 până la 40.
+  - Câte unități mai rămân de adăugat după ce ai ajuns la 40?
+  on_correct: 38 + 2 = 40, apoi 40 + 3 = 43.
+  on_wrong:
+  - match: 88
+    feedback: Ai adăugat 5 zeci. Cei 5 sunt unități.
+    misconception: unitati-la-zeci
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - I.CS.1.4
+  difficulty: 2
+  prompt: 52 − 7 = ?
+  answer:
+    value: 45
+  verify:
+    sympy: 52-7
+  hints:
+  - Scade întâi 2, ca să ajungi la 50.
+  - Din cei 7 ai scăzut deja 2; scade din 50 restul de 5.
+  on_correct: 52 − 2 = 50, apoi 50 − 5 = 45.
+  on_wrong:
+  - match: 55
+    feedback: 'Ai scăzut cifra mai mică din cea mai mare (7 − 2 = 5). Dar 2 nu poate lua 7: completează întâi până la 50, apoi scade restul.'
+    misconception: cifre-inversate
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - I.CS.1.4
+  - I.CS.1.5
+  prompt: 'Când trecem peste o zece, descompunem numărul: completăm până la zecea întreagă, apoi adăugăm sau scădem ce a rămas.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - I.CS.1.4
+  difficulty: 2
+  prompt: Într-un autobuz sunt 46 de oameni. Coboară 9, apoi urcă 5. Câți oameni sunt acum?
+  answer:
+    value: 42
+  verify:
+    sympy: 46-9+5
+  hints:
+  - Mai întâi coboară oamenii.
+  - Apoi adaugă pe cei care urcă.
+  on_correct: 46 − 9 = 37, apoi 37 + 5 = 42.
+  on_wrong:
+  - match: 60
+    feedback: Ai adunat și pe cei care au coborât.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - I.CS.1.4
+  difficulty: 3
+  prompt: Care este rezultatul lui 71 − 24?
+  answer:
+    value: 47
+  verify:
+    sympy: 71-24
+  hints:
+  - 'Scade întâi zecile: 71 − 20.'
+  - Din rezultat scade unitățile rămase.
+  on_correct: 71 − 20 = 51, apoi 51 − 4 = 47.
+serves:
+- I.CS.1.4
+- I.CS.1.5

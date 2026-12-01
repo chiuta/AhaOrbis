@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-soc-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-soc-vii-drepturi-obligatii-001
+title: 'Separația puterilor: cine face, cine aplică, cine judecă?'
+concepts:
+- soc.d1-5
+- soc.d1-3
+- soc.d1-6
+misconceptions:
+- id: o-singura-putere
+  description: Elevul confundă atribuțiile celor trei puteri sau crede că o singură autoritate face legile, le aplică și judecă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Care autoritate a statului adoptă **legile**?
+  options:
+  - id: a
+    text: Parlamentul
+  - id: b
+    text: Instanțele judecătorești
+    feedback: Instanțele aplică legile în procese; nu le adoptă.
+    misconception: o-singura-putere
+  - id: c
+    text: Poliția
+    feedback: Poliția face parte din autoritățile executive.
+  answer:
+    correct:
+    - a
+  on_correct: Puterea legislativă aparține Parlamentului.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.1.1
+  difficulty: 2
+  prompt: Care autoritate **soluționează procesele** și aplică legea în cazuri concrete?
+  options:
+  - id: a
+    text: Instanțele judecătorești
+  - id: b
+    text: Parlamentul României
+    feedback: Parlamentul adoptă legile.
+    misconception: o-singura-putere
+  - id: c
+    text: Primăria orașului sau a comunei
+    feedback: Primăria face parte din administrația locală.
+  answer:
+    correct:
+    - a
+  on_correct: Puterea judecătorească aparține instanțelor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.3
+  prompt: '**Separația puterilor în stat:** legislativă (Parlamentul adoptă legile), executivă (Guvernul și administrația aplică legile), judecătorească (instanțele soluționează litigii). Fiecare putere limitează celelalte, pentru a preveni abuzurile.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.3
+  difficulty: 2
+  prompt: De ce este importantă separația puterilor într-un stat de drept?
+  options:
+  - id: a
+    text: Face legile mai lungi și mai greu de citit
+    feedback: Lungimea legilor nu are legătură cu separația puterilor.
+  - id: b
+    text: Elimină complet nevoia de legi într-un stat
+    feedback: Statul de drept se bazează pe legi.
+  - id: c
+    text: Împiedică concentrarea puterii la o singură autoritate
+  answer:
+    correct:
+    - c
+  on_correct: Separația puterilor previne abuzul de putere.
+  review_card: true
+serves:
+- VII.CS.1.1
+- VII.CS.1.3

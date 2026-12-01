@@ -1,0 +1,383 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (CG/CS verbatim from MO nr. 4 bis/8.I.2026).
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-orv-ix
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul ortodox de rit vechi, clasele IX–XII, trunchi comun (TC) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Ortodox de Rit Vechi, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 13
+  status: official
+  verification_note: "CG and the class IX CS read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 13); learning-activity examples omitted. Content domains and concept-to-CS links are the project's own layer and were not re-checked against the annex contents table."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale ale ortodoxiei de rit vechi
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Definirea componentelor majore ale identității religioase
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Descrierea elementelor care definesc comunitatea religioasă
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Identificarea elementelor definitorii ale credințelor și religiilor studiate
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Analizarea rolului valorilor religioase în luarea deciziilor din viața personală
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Sintetizarea rolului valorilor religioase în vederea menținerii solidarității comunitare
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Participarea la activități și proiecte individuale și de grup, prin aplicarea valorilor religioase
+domenii:
+- id: D1
+  area: Om și societate
+  title: Lumea – Creația lui Dumnezeu
+  items:
+  - Dumnezeu – Creatorul cerului și al pământului
+  - Creația omului după chipul și asemănarea lui Dumnezeu
+  - Păcatul strămoșesc și căderea omului
+  - Hristos – Calea, Adevărul și Viața
+  - Patimile, moartea și Învierea Domnului – temelia mântuirii
+  - Lucrarea Sfântului Duh în viața Bisericii și a creștinului
+  - Preasfânta Treime
+- id: D2
+  area: Om și societate
+  title: Pașii lumii în căutarea divinului
+  items:
+  - 'Religiile antice: mitologia egipteană, greacă și romană'
+  - Religiile mesopotamiene, mitologia nordică, celtică și slavă
+  - Vestigiile spiritualității antice
+- id: D3
+  area: Om și societate
+  title: Izvoarele credinței creștine
+  items:
+  - Sfânta Scriptură și Sfânta Tradiție – izvoarele Revelației divine
+  - Crezul – mărturisirea de credință a Bisericii
+  - Păstrarea credinței ortodoxe de rit vechi
+- id: D4
+  area: Om și societate
+  title: Biserica – Trupul lui Hristos
+  items:
+  - Biserica – Trupul lui Hristos
+  - Sfintele Taine – izvoare de sfințire și mântuire
+  - Praznicele Împărătești
+  - Praznicele Maicii Domnului
+  - Sfânta Cruce – semn al biruinței și al dreptei credințe
+  - Cinstirea sfinților
+- id: D5
+  area: Om și societate
+  title: Viața spirituală a creștinului
+  items:
+  - Chemarea omului la mântuire
+  - Liberul arbitru, dar divin și responsabilitate
+  - Virtuțile creștine
+  - Rugăciunea – legătura dintre om și Dumnezeu
+  - Prin alții spre mine – iubirea milostivă
+  - Postul trupesc și sufletesc
+- id: D6
+  area: Om și societate
+  title: Familia și comunitatea creștină
+  items:
+  - Familia creștină
+  - Comunitatea creștină
+  - Sfinții mărturisitori ai dreptei credințe
+  - Monahismul – formă a spiritualității creștine
+concepte:
+- id: rel.orv-d1-1
+  domain: D1
+  title: Dumnezeu – Creatorul cerului și al pământului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D1.1
+- id: rel.orv-d1-2
+  domain: D1
+  title: Creația omului după chipul și asemănarea lui Dumnezeu
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.orv-d1-1
+- id: rel.orv-d1-3
+  domain: D1
+  title: Păcatul strămoșesc și căderea omului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.orv-d1-2
+- id: rel.orv-d1-4
+  domain: D1
+  title: Hristos – Calea, Adevărul și Viața
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.orv-d1-3
+- id: rel.orv-d1-5
+  domain: D1
+  title: Patimile, moartea și Învierea Domnului – temelia mântuirii
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.orv-d1-4
+- id: rel.orv-d1-6
+  domain: D1
+  title: Lucrarea Sfântului Duh în viața Bisericii și a creștinului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.orv-d1-5
+- id: rel.orv-d1-7
+  domain: D1
+  title: Preasfânta Treime
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.orv-d1-6
+- id: rel.orv-d2-1
+  domain: D2
+  title: 'Religiile antice: mitologia egipteană, greacă și romană'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: rel.orv-d2-2
+  domain: D2
+  title: Religiile mesopotamiene, mitologia nordică, celtică și slavă
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.orv-d2-1
+- id: rel.orv-d2-3
+  domain: D2
+  title: Vestigiile spiritualității antice
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.orv-d2-2
+- id: rel.orv-d3-1
+  domain: D3
+  title: Sfânta Scriptură și Sfânta Tradiție – izvoarele Revelației divine
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D3.1
+- id: rel.orv-d3-2
+  domain: D3
+  title: Crezul – mărturisirea de credință a Bisericii
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.orv-d3-1
+- id: rel.orv-d3-3
+  domain: D3
+  title: Păstrarea credinței ortodoxe de rit vechi
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.orv-d3-2
+- id: rel.orv-d4-1
+  domain: D4
+  title: Biserica – Trupul lui Hristos
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D4.1
+- id: rel.orv-d4-2
+  domain: D4
+  title: Sfintele Taine – izvoare de sfințire și mântuire
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.orv-d4-1
+- id: rel.orv-d4-3
+  domain: D4
+  title: Praznicele Împărătești
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.orv-d4-2
+- id: rel.orv-d4-4
+  domain: D4
+  title: Praznicele Maicii Domnului
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.orv-d4-3
+- id: rel.orv-d4-5
+  domain: D4
+  title: Sfânta Cruce – semn al biruinței și al dreptei credințe
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.orv-d4-4
+- id: rel.orv-d4-6
+  domain: D4
+  title: Cinstirea sfinților
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.orv-d4-5
+- id: rel.orv-d5-1
+  domain: D5
+  title: Chemarea omului la mântuire
+  serves:
+  - IX.CS.3.1
+  - IX.CS.4.2
+  covers:
+  - D5.1
+- id: rel.orv-d5-2
+  domain: D5
+  title: Liberul arbitru, dar divin și responsabilitate
+  serves:
+  - IX.CS.3.1
+  - IX.CS.4.2
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.orv-d5-1
+- id: rel.orv-d5-3
+  domain: D5
+  title: Virtuțile creștine
+  serves:
+  - IX.CS.3.1
+  - IX.CS.4.2
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.orv-d5-2
+- id: rel.orv-d5-4
+  domain: D5
+  title: Rugăciunea – legătura dintre om și Dumnezeu
+  serves:
+  - IX.CS.3.1
+  - IX.CS.4.2
+  covers:
+  - D5.4
+  prerequisites:
+  - rel.orv-d5-3
+- id: rel.orv-d5-5
+  domain: D5
+  title: Prin alții spre mine – iubirea milostivă
+  serves:
+  - IX.CS.3.1
+  - IX.CS.4.2
+  covers:
+  - D5.5
+  prerequisites:
+  - rel.orv-d5-4
+- id: rel.orv-d5-6
+  domain: D5
+  title: Postul trupesc și sufletesc
+  serves:
+  - IX.CS.3.1
+  - IX.CS.4.2
+  covers:
+  - D5.6
+  prerequisites:
+  - rel.orv-d5-5
+- id: rel.orv-d6-1
+  domain: D6
+  title: Familia creștină
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D6.1
+- id: rel.orv-d6-2
+  domain: D6
+  title: Comunitatea creștină
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D6.2
+  prerequisites:
+  - rel.orv-d6-1
+- id: rel.orv-d6-3
+  domain: D6
+  title: Sfinții mărturisitori ai dreptei credințe
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.2
+  covers:
+  - D6.3
+  prerequisites:
+  - rel.orv-d6-2
+- id: rel.orv-d6-4
+  domain: D6
+  title: Monahismul – formă a spiritualității creștine
+  serves:
+  - IX.CS.1.2
+  - IX.CS.4.1
+  covers:
+  - D6.4
+  prerequisites:
+  - rel.orv-d6-3

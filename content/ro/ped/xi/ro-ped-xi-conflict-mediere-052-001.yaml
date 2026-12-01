@@ -1,0 +1,114 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-managementul-conflictelor-052-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-conflict-mediere-052-001
+title: Conflictul și medierea
+concepts:
+- ped.v3a052xi-d1-1
+- ped.v3a052xi-d4-2
+misconceptions:
+- id: conf-conflict-mediere
+  description: Elevul confundă conflictul cu o discuție prietenoasă sau cu un joc, și medierea cu o decizie impusă de mediator.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce este un conflict?
+  options:
+  - id: a
+    text: O opoziție între persoane cu nevoi sau interese diferite
+  - id: b
+    text: O discuție prietenoasă fără dezacorduri
+    feedback: 'Dezacordul este tocmai ce definește conflictul; o discuție fără dezacorduri nu este conflict.'
+    misconception: conf-conflict-mediere
+  - id: c
+    text: Un joc de echipă, la care participă prietenii
+    feedback: 'Într-un joc de echipă membrii cooperă; conflictul presupune opoziție între nevoi sau interese.'
+    misconception: conf-conflict-mediere
+  answer:
+    correct:
+    - a
+  on_correct: 'Conflictul apare când nevoile sau interesele persoanelor se opun.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Mediere
+  - id: l2
+    text: Negociere
+  - id: l3
+    text: Comunicare asertivă
+  - id: l4
+    text: Escaladare
+  right:
+  - id: r1
+    text: proces în care o terță parte neutră ajută părțile să ajungă la o înțelegere
+  - id: r2
+    text: discuție directă între părți pentru un acord
+  - id: r3
+    text: exprimarea clară și respectuoasă a nevoilor
+  - id: r4
+    text: creșterea intensității unui conflict
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: Conflictul apare când interesele sau nevoile se ciocnesc. În **mediere**, o terță persoană neutră ajută părțile să găsească ele soluția; mediatorul nu impune o decizie.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Mediatorul școlar decide în locul părților?
+  options:
+  - id: a
+    text: Da, el hotărăște cine are dreptate
+    feedback: 'Mediatorul este neutru și nu stabilește cine are dreptate.'
+    misconception: conf-conflict-mediere
+  - id: b
+    text: Nu, ajută părțile să găsească ele soluția
+  - id: c
+    text: Da, dar doar în scris
+    feedback: 'Mediatorul nu decide în locul părților, nici oral, nici în scris.'
+    misconception: conf-conflict-mediere
+  answer:
+    correct:
+    - b
+  on_correct: 'Mediatorul facilitează dialogul; soluția aparține părților.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.2.1

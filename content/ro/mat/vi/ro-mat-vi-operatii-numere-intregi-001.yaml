@@ -1,0 +1,126 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-vi-operatii-numere-intregi-001
+title: Operații cu numere întregi
+concepts:
+- mat.d3-2
+misconceptions:
+- id: aduna-modulele
+  description: Elevul adună valorile absolute indiferent de semne.
+- id: scade-negativ-gresit
+  description: Elevul scade un număr negativ ca și cum ar scădea un număr pozitiv.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.3.3
+  difficulty: 1
+  prompt: Temperatura este −7 °C și crește cu 3 grade. Care este noua temperatură?
+  options:
+  - id: a
+    text: −10 °C
+    feedback: −10 înseamnă că s-a răcit. Creșterea apropie temperatura de 0.
+    misconception: aduna-modulele
+  - id: b
+    text: −4 °C
+  - id: c
+    text: 4 °C
+    feedback: Temperatura rămâne sub 0 după o creștere de numai 3 grade.
+  answer:
+    correct:
+    - b
+  on_correct: (−7) + 3 = −4.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.3.3
+  difficulty: 2
+  prompt: Calculează (−12) + 5.
+  answer:
+    value: -7
+  verify:
+    sympy: -12+5
+  hints:
+  - 'Semnele sunt diferite: scazi modulele.'
+  - Rezultatul are semnul numărului cu modul mai mare.
+  on_correct: '|−12| − |5| = 7, semnul este minus: −7.'
+  on_wrong:
+  - match: -17
+    feedback: −17 înseamnă că ai adunat modulele. Semnele sunt diferite.
+    misconception: aduna-modulele
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.3.3
+  difficulty: 2
+  prompt: Calculează (−8) − (−3).
+  answer:
+    value: -5
+  verify:
+    sympy: -8-(-3)
+  hints:
+  - Scăderea unui număr înseamnă adunarea opusului.
+  - Opusul lui −3 este 3.
+  on_correct: (−8) + 3 = −5.
+  on_wrong:
+  - match: -11
+    feedback: −11 = (−8) − 3. Ai tratat −3 ca pe 3. Scăzând un negativ, adaugi opusul.
+    misconception: scade-negativ-gresit
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.3.3
+  prompt: Pentru semne diferite scădem modulele și păstrăm semnul numărului cu modul mai mare. Scăderea unui număr înseamnă adunarea opusului lui. Minus ori minus dă plus.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.3.3
+  difficulty: 2
+  prompt: Calculează (−4) · (−6).
+  answer:
+    value: 24
+  verify:
+    sympy: (-4)*(-6)
+  hints:
+  - Înmulțește modulele.
+  - Ce semn are produsul a două numere negative?
+  on_correct: 'Minus ori minus este plus: 24.'
+  on_wrong:
+  - match: -24
+    feedback: Produsul a două numere negative este pozitiv.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.3.3
+  difficulty: 3
+  prompt: 'Calculează (−3) · 4 + (−15) : (−5).'
+  answer:
+    value: -9
+  verify:
+    sympy: (-3)*4+(-15)/(-5)
+  hints:
+  - Calculează mai întâi produsul și câtul.
+  - Apoi adună rezultatele.
+  on_correct: −12 + 3 = −9.
+serves:
+- VI.CS.3.3

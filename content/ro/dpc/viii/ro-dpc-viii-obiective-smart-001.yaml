@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-dpc-viii-obiective-smart-001
+title: Din „vreau să învăț mai mult” în plan clar
+lang: ro
+programme: ro-dpc-gimnaziu-viii
+grade: VIII
+concepts:
+- dpc.obiective-smart
+serves:
+- VIII.CS.1.1
+- VIII.CS.2.1
+- VIII.CS.4.2
+estimated_minutes: 7
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: obiectiv-vag
+  description: Elevul formulează obiective vagi, fără măsură și termen.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: Care obiectiv este mai ușor de urmărit?
+  options:
+  - id: a
+    text: Vreau să citesc mai mult și mai des, fără să mă grăbesc
+    feedback: Fără măsură și termen, nu știi când l-ai atins.
+    misconception: obiectiv-vag
+  - id: b
+    text: Citesc 10 pagini pe zi, 5 zile pe săptămână, luna aceasta
+  - id: c
+    text: Voi citi cât de mult pot, ori de câte ori am timp liber
+    feedback: Nu are o măsură clară și nici un termen, deci nu știi când l-ai atins.
+    misconception: obiectiv-vag
+  answer:
+    correct:
+    - b
+  on_correct: Are măsură, frecvență și termen.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VIII.CS.2.1
+  difficulty: 2
+  prompt: Obiectiv clar sau vag?
+  items:
+  - id: i1
+    text: Vreau să fiu mai bun
+  - id: i2
+    text: Fac 15 minute de exercițiu de 3 ori pe săptămână timp de o lună
+  - id: i3
+    text: Vreau să mă descurc la mate
+  categories:
+  - id: c1
+    text: clar (măsurabil și cu termen)
+  - id: c2
+    text: vag
+  answer:
+    assign:
+      i1: c2
+      i2: c1
+      i3: c2
+  on_correct: Un obiectiv clar se poate verifica.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.2.1
+  prompt: Un obiectiv **SMART** este **specific, măsurabil, realizabil, relevant** și are **termen**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.4.2
+  difficulty: 2
+  prompt: Cum reformulezi „Vreau să învăț mai mult la istorie”?
+  options:
+  - id: a
+    text: Recitesc un capitol pe săptămână și fac un rezumat, până la sfârșitul semestrului
+  - id: b
+    text: Învăț istorie cât pot de mult, ori de câte ori am chef și timp
+    feedback: 'Rămâne vag: nu ai măsură sau termen.'
+    misconception: obiectiv-vag
+  - id: c
+    text: Învăț mai multă istorie și sper să iau o notă mai bună la sfârșit
+    feedback: Dorința de a avea o notă mai bună nu spune ce faci, cât și până când.
+    misconception: obiectiv-vag
+  answer:
+    correct:
+    - a
+  on_correct: Specific, măsurabil și cu termen.
+  review_card: true

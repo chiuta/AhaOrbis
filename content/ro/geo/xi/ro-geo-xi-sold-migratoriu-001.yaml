@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-geo-tc-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-geo-xi-sold-migratoriu-001
+title: 'Sold migratoriu: cine câștigă, cine pierde populație?'
+concepts:
+- geo.xi-d3-2
+misconceptions:
+- id: sold-semn
+  description: Elevul inversează diferența dintre imigranți și emigranți și obține semnul greșit al soldului migratoriu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.5.3
+  difficulty: 1
+  prompt: Cum se calculează **soldul migratoriu** al unei regiuni?
+  options:
+  - id: a
+    text: Emigranți minus imigranți
+    feedback: 'Așa obții semnul inversat: un sold negativ arată pierdere de populație prin migrație.'
+    misconception: sold-semn
+  - id: b
+    text: Imigranți minus emigranți
+  - id: c
+    text: Natalitate minus mortalitate
+    feedback: Aceasta este formula sporului natural.
+  answer:
+    correct:
+    - b
+  on_correct: Soldul migratoriu = imigranți − emigranți.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.4.3
+  difficulty: 2
+  prompt: O regiune are într-un an 12 000 de imigranți și 17 500 de emigranți. Cât este soldul migratoriu?
+  answer:
+    value: -5500
+  verify:
+    sympy: 12000-17500
+  hints:
+  - Scade emigranții din imigranți.
+  on_correct: '$12\,000-17\,500=-5\,500$: regiunea pierde populație prin migrație.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.5.3
+  prompt: '**Soldul migratoriu** = imigranți − emigranți. Dacă este **pozitiv**, regiunea câștigă populație prin migrație; dacă este **negativ**, o pierde. Împreună cu sporul natural, determină evoluția numărului de locuitori.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.4.3
+  difficulty: 2
+  prompt: Un oraș primește 8 000 de imigranți, iar 3 500 de locuitori pleacă (emigranți). Cât este soldul migratoriu?
+  answer:
+    value: 4500
+  verify:
+    sympy: 8000-3500
+  hints:
+  - Imigranți minus emigranți.
+  on_correct: $8\,000-3\,500=4\,500$.
+  review_card: true
+serves:
+- XI.CS.4.3
+- XI.CS.5.3

@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-viii-phishing-001
+title: Recunoașterea mesajelor de tip phishing
+lang: ro
+programme: ro-inf-gimnaziu-viii
+grade: VIII
+concepts:
+- inf.viii-d2-6
+serves:
+- VIII.CS.3.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: phishing-incredere
+  description: Elevul oferă date personale ca răspuns la un mesaj care le cere „urgent”.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.3.2
+  difficulty: 1
+  prompt: Primești un e-mail care cere „urgent” datele cardului. Ce faci?
+  options:
+  - id: a
+    text: trimiți datele cardului pe e-mail
+    feedback: Este tentativă de fraudă.
+    misconception: phishing-incredere
+  - id: b
+    text: nu răspunzi și nu apeși pe linkuri
+  - id: c
+    text: trimiți mesajul mai departe tuturor contactelor tale
+    feedback: Răspândești riscul.
+  answer:
+    correct:
+    - b
+  on_correct: 'Un mesaj care cere „urgent” datele cardului este phishing: nu răspunzi și nu apeși pe linkuri.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VIII.CS.3.2
+  difficulty: 2
+  prompt: Sortează indiciile.
+  items:
+  - id: i1
+    text: adresa expeditorului are litere schimbate
+  - id: i2
+    text: cere parola urgent
+  - id: i3
+    text: nu cere date secrete și nu te grăbește să acționezi
+  - id: i4
+    text: conține link către site-ul oficial verificat
+  categories:
+  - id: c1
+    text: sugerează phishing
+  - id: c2
+    text: sugerează mesaj legitim
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Adresa expeditorului cu litere schimbate și cererea de parolă sunt semne de phishing; un link către site-ul oficial verificat și lipsa cererilor de date secrete sau a presiunii de timp sugerează un mesaj legitim.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.3.2
+  prompt: '**Phishing** este o tentativă de a obține date personale prin mesaje false. Nu deschide linkuri suspecte, verifică expeditorul, nu oferi parole.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.3.2
+  difficulty: 2
+  prompt: Cum verifici un mesaj bancar suspect?
+  options:
+  - id: a
+    text: răspunzi la mesaj cu datele cerute
+    feedback: 'Nu răspunde cu datele cerute: mesajul poate fi o tentativă de phishing.'
+    misconception: phishing-incredere
+  - id: b
+    text: suni numărul de telefon din mesaj
+    feedback: Numărul din mesaj poate aparține atacatorului; caută numărul oficial al instituției.
+  - id: c
+    text: contactezi banca prin canalul oficial
+  answer:
+    correct:
+    - c
+  on_correct: Verifici mesajul contactând banca prin canalul oficial (aplicația sau numărul de pe site-ul băncii), nu prin datele din mesaj.
+  review_card: true

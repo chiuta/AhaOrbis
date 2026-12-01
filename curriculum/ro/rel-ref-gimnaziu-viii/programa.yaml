@@ -1,0 +1,416 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie reformat, OMEN 3393/2017) read through a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ref-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul reformat, clasa a VIII-a
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul reformat, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/07.03.2017); copie de pe un site terț
+    url: https://www.krek.ro/documents/cikkek/1337/03_b_5_8_RO.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from a copy hosted by the Reformed Church of Romania (krek.ro), whose first line reads Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017; not compared with the Monitorul Oficial page itself. Read for this class: the three general competences, all CS (verbatim, spelling normalised to comma-below diacritics) and the content table of the Reformed cult; group headings of the table are kept as items, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled). The methodological suggestions were not extracted. 1 hour per week (stated in the presentation note). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Formularea de argumente pentru susținerea rolului autoevaluării în viața omului
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Evidențierea aspectelor specifice ale vieții spirituale de zi cu zi
+- id: VIII.CS.1.3
+  cg: CG.1
+  text: Evaluarea comportamentului propriu, prin raportare la valori moral-religioase
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Argumentarea importanței comportamentelor social-active și responsabile în contexte variate de viață și activitate
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Inițierea unor activități de caritate, care susțin autocunoașterea și autoaprecierea
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Evaluarea talentelor personale primite de la Dumnezeu, în relație cu valorile moral-religioase
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Analizarea modului de practicare și valorificare a talentelor proprii în slujba comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu ni se adresează – povestiri biblice
+  items:
+  - 'Să ne privim în oglinda Cuvântului lui Dumnezeu:'
+  - Gedeon
+  - Maria și Marta
+  - Imnul iubirii
+  - Ieremia la olar
+  - 'Isus ne învață: sare și lumină'
+  - Pilda talanților
+  - Tânărul bogat
+  - Pilda despre grâu și neghină
+  - Curățarea templului
+  - Isus și femeia din Samaria
+  - Vindecarea la lacul din Vitezda
+- id: D2
+  area: om-societate
+  title: Dumnezeu ne arată calea de urmat în viața de zi cu zi
+  items:
+  - 'Auto-examinare în lumina Cuvântului:'
+  - Conștiință, ca oglindă
+  - În ce direcție? Viziune – carieră
+  - Calculatorul și internetul – chiar trebuie să exist într-o lume virtuală?
+  - 'Sunt creația lui Dumnezeu: viața e valoroasă – protejează viața!'
+  - Idoli, exemple - modele de viață
+  - A fi o binecuvântare – voluntariatul
+- id: D3
+  area: om-societate
+  title: Dumnezeu formează comunitatea
+  items:
+  - 'Înainte cu Dumnezeu, prin grația Lui:'
+  - Aparțin poporului lui Dumnezeu – sunt reformat
+  - Oportunități de servicii a tinerilor în cadrul bisericii – proiect real, imaginar
+  - „Faceți deci roadă, vrednică de pocăință” – roadele vieții creștine
+  - Alegerea carierei
+  - Activitatea misionară a Bisericii
+- id: D4
+  area: om-societate
+  title: A fi creștin reformat
+  items:
+  - 'Biserica contemporană în lumina Cuvântului lui Dumnezeu:'
+  - Viața și activitatea comunității de la parohia mea
+  - 'Slujitori în parohie: preot, cantor, curator /îngrijitor, bătrâni, uniunea femeilor, grupuri de tineret, cor'
+- id: D5
+  area: om-societate
+  title: Să sărbătorim împreună
+  items:
+  - 'Anul Bisericesc:'
+  - Prima și a doua perioadă de așteptare a Mântuitorului
+  - Învățătură despre înviere
+  - Roadele Sfântului Duh
+concepte:
+- id: rel.viii-d1-1
+  domain: D1
+  title: 'Să ne privim în oglinda Cuvântului lui Dumnezeu:'
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D1.1
+- id: rel.viii-d1-2
+  domain: D1
+  title: Gedeon
+  serves:
+  - VIII.CS.1.3
+  - VIII.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.viii-d1-1
+- id: rel.viii-d1-3
+  domain: D1
+  title: Maria și Marta
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.viii-d1-2
+- id: rel.viii-d1-4
+  domain: D1
+  title: Imnul iubirii
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.3
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.viii-d1-3
+- id: rel.viii-d1-5
+  domain: D1
+  title: Ieremia la olar
+  serves:
+  - VIII.CS.1.3
+  - VIII.CS.3.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.viii-d1-4
+- id: rel.viii-d1-6
+  domain: D1
+  title: 'Isus ne învață: sare și lumină'
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.3.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.viii-d1-5
+- id: rel.viii-d1-7
+  domain: D1
+  title: Pilda talanților
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.3
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.viii-d1-6
+- id: rel.viii-d1-8
+  domain: D1
+  title: Tânărul bogat
+  serves:
+  - VIII.CS.1.3
+  - VIII.CS.3.1
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.viii-d1-7
+- id: rel.viii-d1-9
+  domain: D1
+  title: Pilda despre grâu și neghină
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.3.1
+  covers:
+  - D1.9
+  prerequisites:
+  - rel.viii-d1-8
+- id: rel.viii-d1-10
+  domain: D1
+  title: Curățarea templului
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.3
+  covers:
+  - D1.10
+  prerequisites:
+  - rel.viii-d1-9
+- id: rel.viii-d1-11
+  domain: D1
+  title: Isus și femeia din Samaria
+  serves:
+  - VIII.CS.1.3
+  - VIII.CS.3.1
+  covers:
+  - D1.11
+  prerequisites:
+  - rel.viii-d1-10
+- id: rel.viii-d1-12
+  domain: D1
+  title: Vindecarea la lacul din Vitezda
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.3.1
+  covers:
+  - D1.12
+  prerequisites:
+  - rel.viii-d1-11
+- id: rel.viii-d2-1
+  domain: D2
+  title: 'Auto-examinare în lumina Cuvântului:'
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  covers:
+  - D2.1
+- id: rel.viii-d2-2
+  domain: D2
+  title: Conștiință, ca oglindă
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.viii-d2-1
+- id: rel.viii-d2-3
+  domain: D2
+  title: În ce direcție? Viziune – carieră
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.viii-d2-2
+- id: rel.viii-d2-4
+  domain: D2
+  title: Calculatorul și internetul – chiar trebuie să exist într-o lume virtuală?
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.viii-d2-3
+- id: rel.viii-d2-5
+  domain: D2
+  title: 'Sunt creația lui Dumnezeu: viața e valoroasă – protejează viața!'
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.3
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.viii-d2-4
+- id: rel.viii-d2-6
+  domain: D2
+  title: Idoli, exemple - modele de viață
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.viii-d2-5
+- id: rel.viii-d2-7
+  domain: D2
+  title: A fi o binecuvântare – voluntariatul
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.viii-d2-6
+- id: rel.viii-d3-1
+  domain: D3
+  title: 'Înainte cu Dumnezeu, prin grația Lui:'
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.2.2
+  covers:
+  - D3.1
+- id: rel.viii-d3-2
+  domain: D3
+  title: Aparțin poporului lui Dumnezeu – sunt reformat
+  serves:
+  - VIII.CS.2.2
+  - VIII.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.viii-d3-1
+- id: rel.viii-d3-3
+  domain: D3
+  title: Oportunități de servicii a tinerilor în cadrul bisericii – proiect real, imaginar
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.viii-d3-2
+- id: rel.viii-d3-4
+  domain: D3
+  title: „Faceți deci roadă, vrednică de pocăință” – roadele vieții creștine
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.viii-d3-3
+- id: rel.viii-d3-5
+  domain: D3
+  title: Alegerea carierei
+  serves:
+  - VIII.CS.2.2
+  - VIII.CS.3.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.viii-d3-4
+- id: rel.viii-d3-6
+  domain: D3
+  title: Activitatea misionară a Bisericii
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.2.2
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.viii-d3-5
+- id: rel.viii-d4-1
+  domain: D4
+  title: 'Biserica contemporană în lumina Cuvântului lui Dumnezeu:'
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D4.1
+- id: rel.viii-d4-2
+  domain: D4
+  title: Viața și activitatea comunității de la parohia mea
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.viii-d4-1
+- id: rel.viii-d4-3
+  domain: D4
+  title: 'Slujitori în parohie: preot, cantor, curator /îngrijitor, bătrâni, uniunea femeilor, grupuri de tineret, cor'
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.viii-d4-2
+- id: rel.viii-d5-1
+  domain: D5
+  title: 'Anul Bisericesc:'
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.2
+  covers:
+  - D5.1
+- id: rel.viii-d5-2
+  domain: D5
+  title: Prima și a doua perioadă de așteptare a Mântuitorului
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.viii-d5-1
+- id: rel.viii-d5-3
+  domain: D5
+  title: Învățătură despre înviere
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.2
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.viii-d5-2
+- id: rel.viii-d5-4
+  domain: D5
+  title: Roadele Sfântului Duh
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.2
+  covers:
+  - D5.4
+  prerequisites:
+  - rel.viii-d5-3

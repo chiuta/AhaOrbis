@@ -1,0 +1,122 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-uni-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10unicp-d2-4
+- rel.z10unicp-d3-1
+- rel.z10unicp-d4-2
+- rel.z10unicp-d1-6
+- rel.z10unicp-d2-6
+- rel.z10unicp-d4-1
+id: ro-rel-cp-uni-teme-001
+title: 'Domeniile programei: Omul, copilul lui Dumnezeu'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.3.2
+  difficulty: 1
+  prompt: Un coleg caută tema «Preotul în viața mea» în programa de Religie (cultul unitarian, clasa pregătitoare). În ce domeniu o va găsi?
+  options:
+  - id: a
+    text: Omul, copilul lui Dumnezeu
+    feedback: 'Nu: «Preotul în viața mea» nu este în domeniul «Omul, copilul lui Dumnezeu». Caută-l în «Obligațiile omului față de sine, față de semeni și față de lumea creată».'
+    misconception: domenii-confuzie
+  - id: b
+    text: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  - id: c
+    text: Relația omului cu Dumnezeu
+    feedback: 'Nu: «Preotul în viața mea» nu este în domeniul «Relația omului cu Dumnezeu». Caută-l în «Obligațiile omului față de sine, față de semeni și față de lumea creată».'
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - b
+  on_correct: «Preotul în viața mea» se găsește sub domeniul «Obligațiile omului față de sine, față de semeni și față de lumea creată», nu în celelalte.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - CS.1.1
+  - CS.1.3
+  - CS.2.2
+  - CS.3.2
+  difficulty: 2
+  prompt: Sortează temele după domeniile programei de Religie, clasa pregătitoare.
+  items:
+  - id: i1
+    text: Dumnezeu ne-a dăruit o lume frumoasă
+  - id: i2
+    text: Cum sărbătoresc Crăciunul?
+  - id: i3
+    text: Cum mă comport ca un creștin?
+  - id: i4
+    text: Oamenii din lumea întreagă
+  categories:
+  - id: c1
+    text: Relația omului cu Dumnezeu
+  - id: c2
+    text: Mari sărbători creștine
+  - id: c3
+    text: Omul, copilul lui Dumnezeu
+  - id: c4
+    text: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: «Dumnezeu ne-a dăruit o lume frumoasă» → «Relația omului cu Dumnezeu»; «Cum sărbătoresc Crăciunul?» → «Mari sărbători creștine»; «Cum mă comport ca un creștin?» → «Omul, copilul lui Dumnezeu»; «Oamenii din lumea întreagă» → «Obligațiile omului față de sine, față de semeni și față de lumea creată».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - CS.1.1
+  - CS.1.3
+  - CS.2.2
+  prompt: 'Ține minte structura programei de Religie (cultul unitarian, clasa pregătitoare): domeniile sunt «Omul, copilul lui Dumnezeu», «Obligațiile omului față de sine, față de semeni și față de lumea creată», «Relația omului cu Dumnezeu», «Mari sărbători creștine». Sub **Relația omului cu Dumnezeu** stau 2 teme, între care Dumnezeu ne-a dăruit o lume frumoasă; Iisus iubește copiii.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - CS.3.1
+  difficulty: 3
+  prompt: Care este prima temă a domeniului «Mari sărbători creștine» în programa clasei pregătitoare (cultul unitarian)?
+  options:
+  - id: a
+    text: Familia mea
+    feedback: 'Nu: «Familia mea» deschide domeniul «Obligațiile omului față de sine, față de semeni și față de lumea creată», nu pe «Mari sărbători creștine».'
+    misconception: domenii-confuzie
+  - id: b
+    text: Omul este cea mai importantă ființă de pe pământ
+    feedback: 'Nu: «Omul este cea mai importantă ființă de pe pământ» deschide domeniul «Omul, copilul lui Dumnezeu», nu pe «Mari sărbători creștine».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Nașterea Pruncului Iisus, bucuria copiilor
+  answer:
+    correct:
+    - c
+  on_correct: Domeniul «Mari sărbători creștine» începe cu tema «Nașterea Pruncului Iisus, bucuria copiilor».
+  review_card: true
+serves:
+- CS.1.1
+- CS.1.3
+- CS.2.2
+- CS.3.1
+- CS.3.2

@@ -1,0 +1,90 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or by the competent church authority.
+schema: heurion/lesson@0.2
+lang: ro
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-islam-cinci-stalpi-rchu-001
+title: 'Islamul: cei cinci stâlpi'
+concepts:
+- rel.rchu-d2-3
+misconceptions:
+- id: stalpi-islam
+  description: Elevul confundă stâlpii islamului cu elemente din alte religii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - XI.CS.2.3
+  difficulty: 1
+  prompt: Cum se numește cartea sfântă a musulmanilor?
+  options:
+  - id: a
+    text: Tora
+    feedback: Tora este cartea sfântă a iudeilor.
+  - id: b
+    text: Coranul
+  - id: c
+    text: Vedele
+    feedback: Vedele aparțin hinduismului.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: cartea sfântă a musulmanilor este Coranul.'
+- id: s2
+  type: choice
+  phase: discover
+  serves: *id001
+  difficulty: 1
+  prompt: Care dintre următoarele este unul dintre cei cinci stâlpi ai islamului?
+  options:
+  - id: a
+    text: Botezul
+    feedback: Botezul este un sacrament creștin.
+    misconception: stalpi-islam
+  - id: b
+    text: Pelerinajul la Mecca (hajj)
+  - id: c
+    text: Postul Mare
+    feedback: Postul Mare este o practică creștină, nu unul dintre stâlpii islamului.
+    misconception: stalpi-islam
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: pelerinajul la Mecca (hajj) este al cincilea stâlp al islamului.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'Cei **cinci stâlpi ai islamului** sunt: mărturisirea credinței (șahada), rugăciunea (salat), pomana (zakat), postul în luna Ramadan (sawm) și pelerinajul la Mecca (hajj).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: 'Postul din luna Ramadan se numește:'
+  options:
+  - id: a
+    text: sawm
+  - id: b
+    text: zakat
+    feedback: Zakat este pomana rituală.
+  - id: c
+    text: hajj
+    feedback: Hajj este pelerinajul la Mecca.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: postul din luna Ramadan se numește sawm.'
+programme: ro-rel-rc-hu-xi
+grade: XI
+serves:
+- XI.CS.2.3

@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-tehnici-comunicare-ed-timpurie-de-131-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-model-comunicare-131-001
+title: Elementele comunicării
+concepts:
+- ped.a131-d1-1
+misconceptions:
+- id: comunicare-un-sens
+  description: Elevul confundă elementele comunicării sau crede că ea merge într-un singur sens, de la cel care vorbește la cel care ascultă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cum se numește răspunsul care arată cum a fost înțeles un mesaj?
+  options:
+  - id: a
+    text: Feedback
+  - id: b
+    text: Canal
+    feedback: Canalul este calea de transmitere a mesajului.
+    misconception: comunicare-un-sens
+  - id: c
+    text: Cod
+    feedback: Codul este sistemul de semne folosit.
+    misconception: comunicare-un-sens
+  answer:
+    correct:
+    - a
+  on_correct: Feedbackul închide circuitul comunicării.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Potrivește elementul cu rolul lui.
+  left:
+  - id: l1
+    text: emițător
+  - id: l2
+    text: receptor
+  - id: l3
+    text: canal
+  - id: l4
+    text: feedback
+  right:
+  - id: r1
+    text: cel care transmite mesajul
+  - id: r2
+    text: cel care primește mesajul
+  - id: r3
+    text: calea prin care circulă mesajul
+  - id: r4
+    text: răspunsul care arată cum a fost înțeles mesajul
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Aceste patru elemente apar în orice model simplu al comunicării.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: Într-o comunicare, **emițătorul** transmite un **mesaj** printr-un **canal**, iar **receptorul** îl primește și oferă **feedback**. În educația timpurie, educatorul adaptează mesajul și canalul vârstei copilului (cuvinte simple, gest, imagine).
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Educatorul arată o imagine în timp ce explică. Ce element al comunicării a adăugat?
+  options:
+  - id: a
+    text: Un al doilea receptor.
+    feedback: Imaginea nu schimbă numărul receptorilor.
+    misconception: comunicare-un-sens
+  - id: b
+    text: O eliminare a feedbackului.
+    feedback: Nu elimină feedbackul.
+    misconception: comunicare-un-sens
+  - id: c
+    text: Un al doilea canal (vizual).
+  answer:
+    correct:
+    - c
+  on_correct: Imaginea adaugă un canal vizual.
+  review_card: true
+serves:
+- XI.CS.1.1

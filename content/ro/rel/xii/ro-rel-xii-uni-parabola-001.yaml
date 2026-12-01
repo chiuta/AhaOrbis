@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-uni-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-uni-parabola-001
+title: Biserica Unitariană în anii comunismului și după 1989
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: comunism-fara-efect
+  description: Elevul crede că perioada comunistă nu a influențat viața Bisericii și a școlilor ei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce s-a întâmplat în 1948 cu școlile confesionale din România?
+  options:
+  - id: a
+    text: au fost naționalizate, adică preluate de stat
+  - id: b
+    text: au primit finanțare suplimentară de la stat și mai multă autonomie
+    feedback: Dimpotrivă, au fost preluate de stat.
+    misconception: comunism-fara-efect
+  - id: c
+    text: au fost mutate în afara țării, sub protecția altor state
+    feedback: Nu a fost mutarea lor, ci preluarea de către stat.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în 1948 școlile confesionale au fost preluate de stat, ceea ce a afectat și Biserica Unitariană.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Cum a controlat statul comunist activitatea cultelor?
+  options:
+  - id: a
+    text: prin Departamentul Cultelor și prin legislația specială privind cultele
+  - id: b
+    text: nu a intervenit deloc în viața cultelor, lăsându-le libere
+    feedback: Statul comunist a supravegheat atent cultele.
+    misconception: comunism-fara-efect
+  - id: c
+    text: prin alegerea liberă a episcopilor de către toți credincioșii
+    feedback: Numirile erau supuse aprobării statului.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: statul a supravegheat cultele prin instituții și legi.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Sub regimul comunist, Biserica Unitariană a trebuit să își păstreze comunitatea în condiții de **control și presiune**: școlile au fost preluate, iar activitatea era urmărită. Liderii religioși au avut de găsit un echilibru între a **proteja viața comunității** și a nu pierde credința. După **1989**, Biserica și-a putut reorganiza activitatea, iar învățământul confesional a revenit treptat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce s-a schimbat pentru Biserica Unitariană după 1989?
+  options:
+  - id: a
+    text: A fost obligată să închidă toate parohiile și școlile rămase
+    feedback: După 1989 libertatea religioasă a crescut, nu a scăzut.
+  - id: b
+    text: A putut relua treptat învățământul confesional
+  - id: c
+    text: Nu a mai avut deloc legătură cu propria istorie și tradiție
+    feedback: Istoria Bisericii a continuat și a fost reevaluată după 1989.
+    misconception: comunism-fara-efect
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: libertatea religioasă permite refacerea vieții comunitare.'
+  review_card: true
+serves:
+- XII.CS.1.1

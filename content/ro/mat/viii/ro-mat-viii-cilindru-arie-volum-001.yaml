@@ -1,0 +1,120 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-viii
+grade: VIII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-viii-cilindru-arie-volum-001
+title: 'Cilindrul: arie și volum'
+concepts:
+- mat.d5-3
+misconceptions:
+- id: diametru-ca-raza
+  description: Elevul folosește diametrul în locul razei în formule.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.3.5
+  difficulty: 1
+  prompt: Care este formula volumului unui cilindru cu raza r și înălțimea h?
+  options:
+  - id: a
+    text: $V = 2\pi r h$
+    feedback: Aceasta este aria laterală, nu volumul.
+  - id: b
+    text: $V = \pi r h$
+    feedback: 'Lipsește pătratul razei: baza este un disc de arie $\pi r^2$.'
+  - id: c
+    text: $V = \pi r^2 h$
+  answer:
+    correct:
+    - c
+  on_correct: Volumul = aria bazei · înălțimea.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.3.5
+  difficulty: 2
+  prompt: Un cilindru are r = 3 cm și h = 5 cm. Volumul este kπ. Cât este k?
+  answer:
+    value: 45
+  verify:
+    sympy: 3^2*5
+  hints:
+  - Aria bazei este $\pi r^2$.
+  - Înmulțește cu înălțimea.
+  on_correct: $V = \pi · 9 · 5 = 45\pi$.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.3.5
+  difficulty: 2
+  prompt: Un cilindru are diametrul de 8 cm și h = 3 cm. Volumul este kπ. Cât este k?
+  answer:
+    value: 48
+  verify:
+    sympy: 4^2*3
+  hints:
+  - Raza este jumătate din diametru.
+  - Folosește r = 4 în formulă.
+  on_correct: $V = \pi · 16 · 3 = 48\pi$.
+  on_wrong:
+  - match: 192
+    feedback: Ai folosit diametrul 8 în loc de rază. Raza este jumătatea diametrului.
+    misconception: diametru-ca-raza
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.3.5
+  prompt: $A_l = 2\pi r h$, $A_t = 2\pi r(r + h)$ și $V = \pi r^2 h$. Verifică dacă ți se dă raza sau diametrul.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.3.5
+  difficulty: 2
+  prompt: Un cilindru are r = 4 cm și h = 5 cm. Aria laterală este kπ. Cât este k?
+  answer:
+    value: 40
+  verify:
+    sympy: 2*4*5
+  hints:
+  - Folosește $A_l = 2\pi r h$.
+  - Înlocuiește r și h.
+  on_correct: $A_l = 2 · 4 · 5 · \pi = 40\pi$.
+  on_wrong:
+  - match: 20
+    feedback: 20 ar fi $\pi r h$. Formula are factorul 2.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.6.5
+  difficulty: 3
+  prompt: Un cilindru cu r = 5 cm are volumul $150\pi$ cm³. Care este înălțimea, în cm?
+  answer:
+    value: 6
+  verify:
+    sympy: 150/5^2
+  hints:
+  - Scrie $150\pi = \pi · 25 · h$.
+  - Împarte 150 la 25.
+  on_correct: h = 6 cm.
+serves:
+- VIII.CS.3.5
+- VIII.CS.6.5

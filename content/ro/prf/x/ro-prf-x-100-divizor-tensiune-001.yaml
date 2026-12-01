@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-electronica-automatizari-100-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-100-divizor-tensiune-001
+title: Divizorul de tensiune rezistiv
+concepts:
+- prf.100x-d1-1
+misconceptions:
+- id: divizor-invers
+  description: Elevul crede că un divizor pasiv poate mări tensiunea sau inversează rolul rezistoarelor din raport.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce face un divizor de tensiune rezistiv?
+  options:
+  - id: a
+    text: Mărește tensiunea de intrare
+    feedback: Un divizor pasiv nu poate mări tensiunea.
+    misconception: divizor-invers
+  - id: b
+    text: Transformă curentul alternativ în curent continuu
+    feedback: Aceasta este rolul unui redresor, nu al divizorului.
+  - id: c
+    text: Obține o tensiune mai mică
+  answer:
+    correct:
+    - c
+  on_correct: Divizorul reduce tensiunea.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Un divizor are $U_{in}=12$ V, $R_1 = 1$ kΩ (în serie) și $R_2 = 2$ kΩ (la masă); ieșirea se ia pe $R_2$. Câți **V** are ieșirea?
+  answer:
+    value: 8
+  verify:
+    sympy: 12*2000/(1000+2000)
+  hints:
+  - $U_{ies} = U_{in} R_2/(R_1+R_2)$.
+  on_correct: $U_{ies} = 12\cdot 2/3 = 8$ V.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Divizorul de tensiune**: $U_{ies} = U_{in}\dfrac{R_2}{R_1+R_2}$, cu ieșirea luată pe $R_2$. Cu cât $R_2$ este mai mare față de $R_1$, cu atât ieșirea e mai apropiată de $U_{in}$.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Dacă $R_1=R_2$, ce fracțiune din $U_{in}$ se obține la ieșire?
+  options:
+  - id: a
+    text: Toată tensiunea de intrare
+    feedback: Ar fi cazul $R_1 = 0$.
+  - id: b
+    text: Jumătate
+  - id: c
+    text: Zero
+    feedback: Ieșirea ar fi zero doar dacă $R_2 = 0$.
+  answer:
+    correct:
+    - b
+  on_correct: Cu rezistențe egale, ieșirea este $U_{in}/2$.
+  review_card: true
+serves:
+- X.CS.1.1

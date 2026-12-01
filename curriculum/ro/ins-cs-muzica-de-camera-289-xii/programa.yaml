@@ -1,0 +1,165 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-muzica-de-camera-289-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Muzică de cameră, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Muzică de cameră, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 289 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 289
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 4 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 289) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared against the page layout. Weekly hours (1) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Muzică de cameră = 1 wherever it appears (sections I and II.1). Concept-to-CS links are the project's own layer (thematic). Reviewer needed: a specialty teacher of this discipline. Re-audited on 2026-12-01 against the page layout: the four content domains of class XII (two to three bullets each, as printed; the diacritics of the source text layer restored to comma-below) replace the earlier merged/garbled domains; the repertoire suggestions (SUGESTII DE REPERTORIU: strings, winds, canto) are not modelled; concept-to-CS links are thematic (project layer)."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului
+- id: CG.2
+  text: Cultivarea sensibilității estetice și a expresivității artistice
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Dezvoltarea capacității de analiză muzicală de bază a partiturilor camerale, în scopul susținerii interpretării artistice
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Coordonarea expresivă, ritmică și intonațională cu ceilalți membri ai formației
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Argumentarea deciziilor interpretative pe baza analizei muzicale și a contextului stilistic.
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Manifestarea spiritului de echipă și a responsabilității artistice în activitățile concertistice.
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente tehnice instrumentale/vocale
+  items:
+  - analizarea partiturilor camerale din punct de vedere a elementelor tehnice abordate
+  - coordonarea echilibrată a tuturor parametrilor interpretativi (tempo, dinamică, timbru, articulare)
+- id: D2
+  area: Arte
+  title: Elemente de structură muzicală
+  items:
+  - analizarea partiturilor camerale din punct de vedere a elementelor de formă și stil
+  - identificarea proceselor de creație a lucrărilor propuse
+  - stabilirea relațiilor dintre rimt și intonație în raport cu stilul lucrărilor și scoaterea în evidență a elementelor expresive
+- id: D3
+  area: Arte
+  title: Interpretare în ansamblu
+  items:
+  - cultivarea spiritului de echipă, a respectului reciproc și a autocontrolului în cadrul ansamblului
+  - coordonarea echilibrată a tuturor parametrilor interpretativi (tempo, dinamică, timbru, articulare)
+  - realizarea unei interpretări camerale expresive și stilistic corecte, adaptate repertoriului ales
+- id: D4
+  area: Arte
+  title: Elemente de conduită
+  items:
+  - optimizarea interpretării pe baza analizei reacției publicului
+  - gestionarea emoțiilor și afirmarea unei prezențe scenice mature în interpretările publice
+  - exersarea prezenței scenice și a gestionării emoțiilor în situații de interpretare colectivă
+concepte:
+- id: ins.muzica-de-camera-289-xii-d1-1
+  domain: D1
+  title: analizarea partiturilor camerale din punct de vedere a elementelor tehnice abordate
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: ins.muzica-de-camera-289-xii-d1-2
+  domain: D1
+  title: coordonarea echilibrată a tuturor parametrilor interpretativi (tempo, dinamică, timbru, articulare)
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.muzica-de-camera-289-xii-d1-1
+- id: ins.muzica-de-camera-289-xii-d2-1
+  domain: D2
+  title: analizarea partiturilor camerale din punct de vedere a elementelor de formă și stil
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D2.1
+- id: ins.muzica-de-camera-289-xii-d2-2
+  domain: D2
+  title: identificarea proceselor de creație a lucrărilor propuse
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.muzica-de-camera-289-xii-d2-1
+- id: ins.muzica-de-camera-289-xii-d2-3
+  domain: D2
+  title: stabilirea relațiilor dintre rimt și intonație în raport cu stilul lucrărilor și scoaterea în evidență a elementelor expresive
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.muzica-de-camera-289-xii-d2-2
+- id: ins.muzica-de-camera-289-xii-d3-1
+  domain: D3
+  title: cultivarea spiritului de echipă, a respectului reciproc și a autocontrolului în cadrul ansamblului
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.1
+- id: ins.muzica-de-camera-289-xii-d3-2
+  domain: D3
+  title: coordonarea echilibrată a tuturor parametrilor interpretativi (tempo, dinamică, timbru, articulare)
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.muzica-de-camera-289-xii-d3-1
+- id: ins.muzica-de-camera-289-xii-d3-3
+  domain: D3
+  title: realizarea unei interpretări camerale expresive și stilistic corecte, adaptate repertoriului ales
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.muzica-de-camera-289-xii-d3-2
+- id: ins.muzica-de-camera-289-xii-d4-1
+  domain: D4
+  title: optimizarea interpretării pe baza analizei reacției publicului
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.1
+- id: ins.muzica-de-camera-289-xii-d4-2
+  domain: D4
+  title: gestionarea emoțiilor și afirmarea unei prezențe scenice mature în interpretările publice
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ins.muzica-de-camera-289-xii-d4-1
+- id: ins.muzica-de-camera-289-xii-d4-3
+  domain: D4
+  title: exersarea prezenței scenice și a gestionării emoțiilor în situații de interpretare colectivă
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ins.muzica-de-camera-289-xii-d4-2

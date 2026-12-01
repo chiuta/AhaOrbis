@@ -1,0 +1,544 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: gimnaziu
+  title: Matematică, clasa a VII-a, gimnaziu
+  grades:
+  - VII
+  hours_per_week:
+    VII: 4
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Matematică, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VII are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note (the copy states 4 per week). Domain and item titles are the project's condensation of the content tables, not re-checked item by item; concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 7/7. The 2017 text may have been superseded since. Re-verified 2026-12-01 against the rendered page 23 of the source PDF (content table of class VII): the 7 content headings carry the official bullets verbatim (6+4+2+5+3+3+4 bullets, previously condensed and split into 36 shorter items); concepts keep their ids and each covers the bullet that contains its topic."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Identificarea numerelor aparținând diferitelor submulțimi ale lui ℝ
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Identificarea unei situații date rezolvabile prin ecuații sau sisteme de ecuații liniare
+- id: VII.CS.1.3
+  cg: CG.1
+  text: Identificarea unor informații din tabele, grafice și diagrame
+- id: VII.CS.1.4
+  cg: CG.1
+  text: Identificarea patrulaterelor particulare în configurații geometrice date
+- id: VII.CS.1.5
+  cg: CG.1
+  text: Identificarea elementelor cercului și/sau poligoanelor regulate în configurații geometrice date
+- id: VII.CS.1.6
+  cg: CG.1
+  text: Identificarea triunghiurilor asemenea în configurații geometrice date
+- id: VII.CS.1.7
+  cg: CG.1
+  text: Recunoașterea elementelor unui triunghi dreptunghic într-o configurație geometrică dată
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Aplicarea regulilor de calcul pentru estimarea și aproximarea numerelor reale
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Utilizarea regulilor de calcul cu numere reale pentru verificarea soluțiilor unor ecuații sau sisteme de ecuații liniare
+- id: VII.CS.2.3
+  cg: CG.2
+  text: Prelucrarea unor date sub formă de tabele, grafice sau diagrame în vederea înregistrării, reprezentării și prezentării acestora
+- id: VII.CS.2.4
+  cg: CG.2
+  text: Descrierea patrulaterelor utilizând definiții și proprietăți ale acestora, în configurații geometrice date
+- id: VII.CS.2.5
+  cg: CG.2
+  text: Descrierea proprietăților cercului și ale poligoanelor regulate înscrise într-un cerc
+- id: VII.CS.2.6
+  cg: CG.2
+  text: Stabilirea relației de asemănare între triunghiuri
+- id: VII.CS.2.7
+  cg: CG.2
+  text: Aplicarea relațiilor metrice într-un triunghi dreptunghic pentru determinarea unor elemente ale acestuia
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Utilizarea unor algoritmi și a proprietăților operațiilor în efectuarea unor calcule cu numere reale
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Utilizarea transformărilor echivalente în rezolvarea unor ecuații și sisteme de ecuații liniare
+- id: VII.CS.3.3
+  cg: CG.3
+  text: Alegerea metodei adecvate de reprezentare a problemelor în care intervin dependențe funcționale și reprezentări ale acestora
+- id: VII.CS.3.4
+  cg: CG.3
+  text: Utilizarea proprietăților patrulaterelor în rezolvarea unor probleme
+- id: VII.CS.3.5
+  cg: CG.3
+  text: Utilizarea proprietăților cercului în rezolvarea de probleme
+- id: VII.CS.3.6
+  cg: CG.3
+  text: Utilizarea asemănării triunghiurilor în configurații geometrice date pentru determinarea de lungimi, măsuri și arii
+- id: VII.CS.3.7
+  cg: CG.3
+  text: Deducerea relațiilor metrice într-un triunghi dreptunghic
+- id: VII.CS.4.1
+  cg: CG.4
+  text: Folosirea terminologiei aferente noțiunii de număr real (semn, modul, opus, invers)
+- id: VII.CS.4.2
+  cg: CG.4
+  text: Redactarea rezolvării ecuațiilor și sistemelor de ecuații liniare
+- id: VII.CS.4.3
+  cg: CG.4
+  text: Descrierea în limbajul specific matematicii a unor elemente de organizare a datelor
+- id: VII.CS.4.4
+  cg: CG.4
+  text: Exprimarea în limbaj geometric a noțiunilor legate de patrulatere
+- id: VII.CS.4.5
+  cg: CG.4
+  text: Exprimarea proprietăților cercului și ale poligoanelor în limbaj matematic
+- id: VII.CS.4.6
+  cg: CG.4
+  text: Exprimarea în limbaj matematic a proprietăților unor figuri geometrice folosind asemănarea
+- id: VII.CS.4.7
+  cg: CG.4
+  text: Exprimarea în limbaj matematic a relațiilor dintre elementele unui triunghi dreptunghic
+- id: VII.CS.5.1
+  cg: CG.5
+  text: Elaborarea de strategii pentru rezolvarea unor probleme cu numere reale
+- id: VII.CS.5.2
+  cg: CG.5
+  text: Stabilirea unor metode de rezolvare a ecuațiilor sau a sistemelor de ecuații liniare
+- id: VII.CS.5.3
+  cg: CG.5
+  text: Analizarea unor situații practice prin elemente de organizare a datelor
+- id: VII.CS.5.4
+  cg: CG.5
+  text: Alegerea reprezentărilor geometrice adecvate în vederea optimizării calculării unor lungimi de segmente, a unor măsuri de unghiuri și a unor arii
+- id: VII.CS.5.5
+  cg: CG.5
+  text: Interpretarea unor proprietăți ale cercului și ale poligoanelor regulate folosind reprezentări geometrice
+- id: VII.CS.5.6
+  cg: CG.5
+  text: Interpretarea asemănării triunghiurilor în configurații geometrice
+- id: VII.CS.5.7
+  cg: CG.5
+  text: Interpretarea unor relații metrice între elementele unui triunghi dreptunghic
+- id: VII.CS.6.1
+  cg: CG.6
+  text: Modelarea matematică a unor situații practice care implică operații cu numere reale
+- id: VII.CS.6.2
+  cg: CG.6
+  text: Transpunerea matematică a unor situații date, utilizând ecuații și/sau sisteme de ecuații liniare
+- id: VII.CS.6.3
+  cg: CG.6
+  text: Transpunerea unei situații date într-o reprezentare adecvată (text, formulă, diagramă, grafic)
+- id: VII.CS.6.4
+  cg: CG.6
+  text: Modelarea unor situații date prin reprezentări geometrice cu patrulatere
+- id: VII.CS.6.5
+  cg: CG.6
+  text: Modelarea matematică a unor situații practice în care intervin poligoane regulate sau cercuri
+- id: VII.CS.6.6
+  cg: CG.6
+  text: Implementarea unei strategii pentru rezolvarea unor situații date, utilizând asemănarea triunghiurilor
+- id: VII.CS.6.7
+  cg: CG.6
+  text: Implementarea unei strategii pentru rezolvarea unor situații date, utilizând relații metrice în triunghiul dreptunghic
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Mulțimea numerelor reale
+  items:
+  - Rădăcina pătrată a pătratului unui număr natural; estimarea rădăcinii pătrate dintr-un număr rațional
+  - Scoaterea factorilor de sub radical; introducerea factorilor sub radical
+  - Numere iraționale, exemple; mulțimea numerelor reale; incluziunile ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ; modulul unui număr real (definiție, proprietăți); compararea și ordonarea numerelor reale; reprezentarea numerelor reale pe axa numerelor prin aproximări
+  - Operații cu numere reale (adunare, scădere, înmulțire, împărțire, puteri cu exponent număr întreg); raționalizarea numitorului de forma a√b
+  - Media aritmetică ponderată a n numere reale, n ≥ 2; media geometrică a două numere reale pozitive
+  - Ecuația de forma x² = a, unde a ∈ ℝ
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Ecuații și sisteme de ecuații liniare
+  items:
+  - Transformarea unei egalități într-o egalitate echivalentă; identități
+  - Ecuații de forma ax + b = 0, unde a, b ∈ ℝ; mulțimea soluțiilor unei ecuații; ecuații echivalente
+  - Sisteme de două ecuații liniare cu două necunoscute; rezolvare prin metoda substituției și/sau prin metoda reducerii
+  - Probleme care se rezolvă cu ajutorul ecuațiilor sau a sistemelor de ecuații liniare
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Elemente de organizare a datelor
+  items:
+  - Produsul cartezian a două mulțimi nevide; sistem de axe ortogonale în plan; reprezentarea într-un sistem de axe ortogonale a unor perechi de numere reale; reprezentarea punctelor într-un sistem de axe ortogonale; distanța dintre două puncte din plan
+  - Reprezentarea și interpretarea unor dependențe funcționale prin tabele, diagrame și grafice; poligonul frecvențelor
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Patrulaterul
+  items:
+  - Patrulaterul convex; suma măsurilor unghiurilor unui patrulater convex
+  - 'Paralelogramul: proprietăți; aplicații în geometria triunghiului: linie mijlocie în triunghi, centrul de greutate al unui triunghi'
+  - 'Paralelograme particulare: dreptunghi, romb, pătrat; proprietăți'
+  - Trapezul, clasificare, proprietăți; linia mijlocie în trapez; trapezul isoscel, proprietăți
+  - 'Perimetre și arii: paralelogram, paralelograme particulare, triunghi, trapez'
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Cercul
+  items:
+  - 'Unghi înscris în cerc; coarde și arce în cerc, proprietăți: la arce congruente corespund coarde congruente și reciproc, diametrul perpendicular pe o coardă, arce cuprinse între coarde paralele, coarde egal depărtate de centru; tangente dintr-un punct exterior la un cerc'
+  - Poligoane regulate înscrise într-un cerc (construcție, măsuri de unghiuri)
+  - Lungimea cercului și aria discului
+- id: D6
+  area: Matematică și științe ale naturii
+  title: Asemănarea triunghiurilor
+  items:
+  - Segmente proporționale; teorema paralelelor echidistante (fără demonstrație)
+  - Teorema lui Thales (fără demonstrație); reciproca teoremei lui Thales; împărțirea unui segment în părți proporționale cu numere (segmente) date
+  - 'Triunghiuri asemenea; criterii de asemănare a triunghiurilor; teorema fundamentală a asemănării, aplicații: raportul ariilor a două triunghiuri asemenea, aproximarea în situații practice a distanțelor folosind asemănarea'
+- id: D7
+  area: Matematică și științe ale naturii
+  title: Relații metrice în triunghiul dreptunghic
+  items:
+  - Proiecții ortogonale pe o dreaptă; teorema înălțimii; teorema catetei
+  - Teorema lui Pitagora; reciproca teoremei lui Pitagora
+  - 'Noțiuni de trigonometrie în triunghiul dreptunghic: sinusul, cosinusul, tangenta și cotangenta unui unghi ascuțit'
+  - 'Rezolvarea triunghiului dreptunghic; aplicații: calculul elementelor (latură, apotemă, arie, perimetru) în triunghiul echilateral, în pătrat și în hexagonul regulat; aproximarea în situații practice a distanțelor folosind relații metrice'
+concepte:
+- id: mat.d1-1
+  domain: D1
+  title: Rădăcina pătrată; estimarea rădăcinii pătrate
+  serves:
+  - VII.CS.2.1
+  - VII.CS.3.1
+  covers:
+  - D1.1
+- id: mat.d1-2
+  domain: D1
+  title: Scoaterea și introducerea factorilor sub radical
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.d1-1
+- id: mat.d1-3
+  domain: D1
+  title: Numere iraționale; mulțimea ℝ; incluziunile ℕ, ℤ, ℚ, ℝ
+  serves:
+  - VII.CS.1.1
+  - VII.CS.4.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.d1-2
+- id: mat.d1-4
+  domain: D1
+  title: Modulul unui număr real; compararea și ordonarea
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.d1-3
+- id: mat.d1-5
+  domain: D1
+  title: Reprezentarea numerelor reale pe axă prin aproximări
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.d1-4
+- id: mat.d1-6
+  domain: D1
+  title: Operații cu numere reale; raționalizarea numitorului
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - mat.d1-5
+- id: mat.d1-7
+  domain: D1
+  title: Media aritmetică ponderată; media geometrică
+  serves:
+  - VII.CS.5.1
+  - VII.CS.6.1
+  covers:
+  - D1.5
+  prerequisites:
+  - mat.d1-6
+- id: mat.d1-8
+  domain: D1
+  title: Ecuația de forma x² = a
+  serves:
+  - VII.CS.5.1
+  covers:
+  - D1.6
+  prerequisites:
+  - mat.d1-7
+- id: mat.d2-1
+  domain: D2
+  title: Transformarea unei egalități într-o egalitate echivalentă; identități
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D2.1
+- id: mat.d2-2
+  domain: D2
+  title: Ecuații de forma ax + b = 0
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.d2-1
+- id: mat.d2-3
+  domain: D2
+  title: Sisteme de două ecuații liniare cu două necunoscute
+  serves:
+  - VII.CS.4.2
+  - VII.CS.5.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.d2-2
+- id: mat.d2-4
+  domain: D2
+  title: Probleme rezolvabile cu ecuații sau sisteme
+  serves:
+  - VII.CS.6.2
+  covers:
+  - D2.4
+  prerequisites:
+  - mat.d2-3
+- id: mat.d3-1
+  domain: D3
+  title: Produsul cartezian a două mulțimi
+  serves:
+  - VII.CS.1.3
+  covers:
+  - D3.1
+- id: mat.d3-2
+  domain: D3
+  title: Sistem de axe ortogonale; reprezentarea perechilor
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D3.1
+  prerequisites:
+  - mat.d3-1
+- id: mat.d3-3
+  domain: D3
+  title: Distanța dintre două puncte din plan
+  serves:
+  - VII.CS.2.3
+  covers:
+  - D3.1
+  prerequisites:
+  - mat.d3-2
+- id: mat.d3-4
+  domain: D3
+  title: Reprezentarea dependențelor funcționale prin tabele, diagrame, grafice
+  serves:
+  - VII.CS.6.3
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.d3-3
+- id: mat.d3-5
+  domain: D3
+  title: Poligonul frecvențelor
+  serves:
+  - VII.CS.4.3
+  - VII.CS.5.3
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.d3-4
+- id: mat.d4-1
+  domain: D4
+  title: Patrulaterul convex; suma unghiurilor
+  serves:
+  - VII.CS.1.4
+  covers:
+  - D4.1
+- id: mat.d4-2
+  domain: D4
+  title: Paralelogramul; linia mijlocie în triunghi
+  serves:
+  - VII.CS.2.4
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.d4-1
+- id: mat.d4-3
+  domain: D4
+  title: Dreptunghi, romb, pătrat
+  serves:
+  - VII.CS.3.4
+  covers:
+  - D4.3
+  prerequisites:
+  - mat.d4-2
+- id: mat.d4-4
+  domain: D4
+  title: Trapezul; linia mijlocie; trapezul isoscel
+  serves:
+  - VII.CS.4.4
+  covers:
+  - D4.4
+  prerequisites:
+  - mat.d4-3
+- id: mat.d4-5
+  domain: D4
+  title: Perimetre și arii
+  serves:
+  - VII.CS.5.4
+  - VII.CS.6.4
+  covers:
+  - D4.5
+  prerequisites:
+  - mat.d4-4
+- id: mat.d5-1
+  domain: D5
+  title: Unghi înscris; coarde și arce
+  serves:
+  - VII.CS.1.5
+  covers:
+  - D5.1
+- id: mat.d5-2
+  domain: D5
+  title: Diametrul perpendicular pe o coardă; tangente
+  serves:
+  - VII.CS.2.5
+  - VII.CS.3.5
+  covers:
+  - D5.1
+  prerequisites:
+  - mat.d5-1
+- id: mat.d5-3
+  domain: D5
+  title: Poligoane regulate înscrise într-un cerc
+  serves:
+  - VII.CS.6.5
+  covers:
+  - D5.2
+  prerequisites:
+  - mat.d5-2
+- id: mat.d5-4
+  domain: D5
+  title: Lungimea cercului și aria discului
+  serves:
+  - VII.CS.4.5
+  - VII.CS.5.5
+  covers:
+  - D5.3
+  prerequisites:
+  - mat.d5-3
+- id: mat.d6-1
+  domain: D6
+  title: Segmente proporționale; paralele echidistante
+  serves:
+  - VII.CS.1.6
+  covers:
+  - D6.1
+- id: mat.d6-2
+  domain: D6
+  title: Teorema lui Thales și reciproca ei
+  serves:
+  - VII.CS.2.6
+  covers:
+  - D6.2
+  prerequisites:
+  - mat.d6-1
+- id: mat.d6-3
+  domain: D6
+  title: Triunghiuri asemenea; criterii de asemănare
+  serves:
+  - VII.CS.3.6
+  covers:
+  - D6.3
+  prerequisites:
+  - mat.d6-2
+- id: mat.d6-4
+  domain: D6
+  title: Teorema fundamentală a asemănării; raportul ariilor
+  serves:
+  - VII.CS.4.6
+  - VII.CS.5.6
+  covers:
+  - D6.3
+  prerequisites:
+  - mat.d6-3
+- id: mat.d6-5
+  domain: D6
+  title: Aproximarea distanțelor prin asemănare
+  serves:
+  - VII.CS.6.6
+  covers:
+  - D6.3
+  prerequisites:
+  - mat.d6-4
+- id: mat.d7-1
+  domain: D7
+  title: Proiecții ortogonale; teorema înălțimii și a catetei
+  serves:
+  - VII.CS.1.7
+  - VII.CS.3.7
+  covers:
+  - D7.1
+- id: mat.d7-2
+  domain: D7
+  title: Teorema lui Pitagora și reciproca ei
+  serves:
+  - VII.CS.2.7
+  covers:
+  - D7.2
+  prerequisites:
+  - mat.d7-1
+- id: mat.d7-3
+  domain: D7
+  title: Sinus, cosinus, tangentă, cotangentă
+  serves:
+  - VII.CS.5.7
+  covers:
+  - D7.3
+  prerequisites:
+  - mat.d7-2
+- id: mat.d7-4
+  domain: D7
+  title: Rezolvarea triunghiului dreptunghic
+  serves:
+  - VII.CS.4.7
+  covers:
+  - D7.4
+  prerequisites:
+  - mat.d7-3
+- id: mat.d7-5
+  domain: D7
+  title: Aproximarea distanțelor prin relații metrice
+  serves:
+  - VII.CS.6.7
+  covers:
+  - D7.4
+  prerequisites:
+  - mat.d7-4

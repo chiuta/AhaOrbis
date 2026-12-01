@@ -1,0 +1,133 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-arv-primar-iv
+  country: RO
+  lang: ro
+  discipline: arv
+  variant: primar
+  title: Arte vizuale și abilități practice, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Arte vizuale și abilități practice, clasele a III-a și a IV-a
+    url: https://www.edums.ro/invprimar/ARTE%20VIZ%20SI%20ABILIT%20PRACT%20III%20IV%202014.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: x
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the mirror of annex 2 to OMEN 5003/02.12.2014 (school-inspectorate or ministry copy); diacritics normalised to comma-below. Hours per week as stated in the presentation note (IV: 1). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Explorarea de mesaje exprimate în limbaj vizual într-o diversitate de contexte
+- id: CG.2
+  text: Realizarea de creații funcționale și/sau estetice folosind materiale și tehnici adecvate
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Exprimarea de opinii proprii referitoare la mesajele comunicate prin limbaj vizual
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Evidențierea caracteristicilor diferitelor categorii de elemente de limbaj plastic, în compoziții în mediul înconjurător și în imagini
+- id: IV.CS.1.3
+  cg: CG.1
+  text: Manifestarea receptivității față de mesajele exprimate prin limbaj vizual
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Valorificarea unor materiale și tehnici adecvate, pentru exprimarea clară a unui mesaj intenționat
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Realizarea de compoziții la alegere, valorificând potențialul expresiv al limbajului plastic
+- id: IV.CS.2.3
+  cg: CG.2
+  text: Realizarea de produse unicat, personalizate și utilizabile, în urma desfășurării unor activități dominant manuale, creative și ludice
+- id: IV.CS.2.4
+  cg: CG.2
+  text: Remodelarea spațiilor și formelor printr-un demers plastic intenționat și prin tehnici variate
+- id: IV.CS.2.5
+  cg: CG.2
+  text: Participarea la activități integrate adaptate nivelului de vârstă, în care se asociază elemente de exprimare vizuală, muzicală, verbală, kinestezică
+domenii:
+- id: D1
+  area: Arte
+  title: Desen
+  items:
+  - Valoarea (contrastul tonal) ca element de limbaj plastic
+- id: D2
+  area: Arte
+  title: Pictură
+  items:
+  - Tehnici mixte; pictura pe textile
+- id: D3
+  area: Arte
+  title: Modelaj
+  items:
+  - Modelare liberă; forma
+- id: D4
+  area: Arte
+  title: Machete și modele
+  items:
+  - Plierea, țesutul, kirigami; forme și texturi
+- id: D5
+  area: Arte
+  title: Fotografie
+  items:
+  - Fotografia ca limbaj
+- id: D6
+  area: Arte
+  title: Activități integrate
+  items:
+  - Expresie vizuală, muzicală, verbală și kinestezică
+concepte:
+- id: arv.iv-valoare-contrast
+  domain: D1
+  title: Valoarea (contrastul tonal) ca element de limbaj plastic
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.1
+- id: arv.iv-tehnici-mixte
+  domain: D2
+  title: Tehnici mixte; pictura pe textile
+  serves:
+  - IV.CS.2.1
+  - IV.CS.2.2
+  covers:
+  - D2.1
+- id: arv.iv-modelaj
+  domain: D3
+  title: Modelare liberă; forma
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.1
+- id: arv.iv-machete
+  domain: D4
+  title: Plierea, țesutul, kirigami; forme și texturi
+  serves:
+  - IV.CS.2.3
+  - IV.CS.2.4
+  covers:
+  - D4.1
+- id: arv.iv-foto
+  domain: D5
+  title: Fotografia ca limbaj
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.3
+  covers:
+  - D5.1
+- id: arv.iv-integrat
+  domain: D6
+  title: Expresie vizuală, muzicală, verbală și kinestezică
+  serves:
+  - IV.CS.2.5
+  covers:
+  - D6.1

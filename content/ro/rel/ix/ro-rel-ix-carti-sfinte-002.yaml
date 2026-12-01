@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ouk-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-carti-sfinte-002
+title: Cărți sfinte ale religiilor lumii
+concepts:
+- rel.ouk-d4-1
+misconceptions:
+- id: carte-sfanta
+  description: Elevul confundă cărțile sfinte ale diferitelor religii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Care este cartea sfântă a unei religii apărute în Arabia, în secolul al VII-lea d.Hr.?
+  options:
+  - id: a
+    text: Vedele
+    feedback: Vedele aparțin tradiției hinduse și sunt mult mai vechi, din mileniul al II-lea î.Hr.
+    misconception: carte-sfanta
+  - id: b
+    text: Coranul
+  - id: c
+    text: Tora
+    feedback: Tora este textul central al iudaismului, mult mai vechi decât secolul al VII-lea d.Hr.
+    misconception: carte-sfanta
+  answer:
+    correct:
+    - b
+  on_correct: Coranul este cartea sfântă a islamului, născut în Arabia secolului al VII-lea d.Hr.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Potrivește fiecare religie din perspectivă istorică cu textul ei sacru.
+  left:
+  - id: l1
+    text: Hinduism
+  - id: l2
+    text: Zoroastrism
+  - id: l3
+    text: Budism
+  - id: l4
+    text: Islam
+  right:
+  - id: r1
+    text: Vedele
+  - id: r2
+    text: Avesta
+  - id: r3
+    text: Tripitaka
+  - id: r4
+    text: Coranul
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Religiile Antichității și cele care le-au urmat și-au păstrat credința în texte sacre, transmise întâi oral, apoi în scris.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: 'Privite istoric, cărțile sfinte apar în epoci diferite. **Vedele**, din India, sunt dintre cele mai vechi texte religioase păstrate (mileniul al II-lea î.Hr.). **Tora** aparține iudaismului, iar **Biblia** creștinilor adaugă Noul Testament. **Coranul**, cartea sfântă a islamului, este cel mai recent dintre ele, din secolul al VII-lea d.Hr.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Care dintre aceste cărți sfinte aparține celei mai vechi tradiții?
+  options:
+  - id: a
+    text: Coranul
+    feedback: Coranul datează din secolul al VII-lea d.Hr., deci este cel mai recent dintre ele.
+    misconception: carte-sfanta
+  - id: b
+    text: Vedele
+  - id: c
+    text: Biblia creștină
+    feedback: Biblia creștină a luat formă în primele secole d.Hr., la mult timp după Vedele.
+    misconception: carte-sfanta
+  answer:
+    correct:
+    - b
+  on_correct: Vedele sunt cel mai vechi dintre aceste texte sacre.
+  review_card: true
+serves:
+- IX.CS.2.2

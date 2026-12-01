@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-arta-actorului-309-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-x-arta-actorului-309-001
+title: 'Structura programei: Arta actorului, clasa a X-a'
+concepts:
+- tea.arta-actorului-309-x-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'La Arta actorului, clasa a X-a, programa leagă fiecare competență specifică de una generală. Pentru X.CS.1.1: «Aplicarea adecvată a jocului teatral exersând abilitățile individuale și lucrul în echipă», care este competența generală?'
+  options:
+  - id: a
+    text: Dezvoltarea mijloacelor de expresie specifice artei actorului în situații scenice diverse
+    feedback: Aceasta este formularea lui CG.3, dar X.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Exersarea principiilor de bază ale comportamentului scenic în mod conștient și autentic
+  - id: c
+    text: Manifestarea autonomiei artistice, responsabilității și eticii profesionale în procesul de creație individuală și colectivă
+    feedback: Aceasta este formularea lui CG.4, dar X.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programa de Arta actorului, X.CS.1.1 aparține CG.1, adică «Exersarea principiilor de bază ale comportamentului scenic în mod conștient și autentic».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: În programa de Arta actorului, clasa a X-a, CG.1 este «Exersarea principiilor de bază ale comportamentului scenic în mod conștient și autentic». Care competență specifică îi aparține?
+  options:
+  - id: a
+    text: Aplicarea mecanismului logic specific pentru a realiza un proces scenic autentic
+    feedback: Aceasta este X.CS.2.2, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Exersarea mijloacelor proprii de expresie corporală, utilizându-le în toate contextele de învățar
+    feedback: Aceasta este X.CS.3.2, care se leagă de CG.3, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Exersarea orientării și conștientizării spațiale pentru a dezvolta o prezență scenică activă
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: X.CS.1.2 se leagă de CG.1. Împreună cu X.CS.1.2, aceeași competență generală mai cuprinde: X.CS.1.1, X.CS.1.3, X.CS.1.4.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: 'Programa disciplinei **Arta actorului**, clasa a X-a, are patru competențe generale și zece competențe specifice. Disciplina are 4 ore pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (4 competențe specifice: X.CS.1.1–X.CS.1.4); CG.2 (2 competențe specifice: X.CS.2.1–X.CS.2.2); CG.3 (2 competențe specifice: X.CS.3.1–X.CS.3.2); CG.4 (2 competențe specifice: X.CS.4.1–X.CS.4.2). Conținutul este organizat în cinci domenii: **Mecanismul acțiunii scenice**; **Expresivitatea corporală și emoțională**; **Tehnici ale artei actorului aplicate**; **Analiza dramatică**; **Etica și colaborarea creativă**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 3
+  prompt: În programa de Arta actorului pentru clasa a X-a, X.CS.1.3 se leagă de CG.1. Câte competențe specifice se leagă în total de CG.1?
+  options:
+  - id: a
+    text: patru
+  - id: b
+    text: cinci
+    feedback: Programa are patru competențe specifice sub CG.1, nu cinci.
+  - id: c
+    text: trei
+    feedback: Programa are patru competențe specifice sub CG.1, nu trei.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: CG.1 cuprinde patru competențe specifice, printre care X.CS.1.3.'
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

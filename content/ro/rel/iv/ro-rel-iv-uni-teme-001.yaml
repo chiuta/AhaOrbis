@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-uni-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10uniiv-d1-1
+id: ro-rel-iv-uni-teme-001
+title: 'Domeniile programei: Omul, copilul lui Dumnezeu'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul unitarian, clasa a IV-a, tema «„Talanții”, capacitățile – daruri primite de la Dumnezeu» face parte din domeniul...
+  options:
+  - id: a
+    text: Omul, copilul lui Dumnezeu
+  - id: b
+    text: Obligațiile omului față de sine, față de semeni și față de lumea creată
+    feedback: Aceasta este altă temă a programei.
+    misconception: domenii-confuzie
+  - id: c
+    text: Nu aparține niciunui domeniu al programei
+    feedback: Fiecare temă a programei aparține unui domeniu; aceasta este în „Omul, copilul lui Dumnezeu”.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema face parte din domeniul „Omul, copilul lui Dumnezeu”.
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.3
+  - IV.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: „Talanții”, capacitățile – daruri primite de la Dumnezeu
+  - id: i2
+    text: Responsabilitatea în învățătura lui Iisus
+  - id: i3
+    text: Modalitățile de utilizare a darurilor primite de la Dumnezeu
+  - id: i4
+    text: Cunoașterea de sine și nevoia de dezvoltare
+  categories:
+  - id: c1
+    text: Omul, copilul lui Dumnezeu
+  - id: c2
+    text: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Talanții”, capacitățile și „Modalitățile de utilizare a darurilor primite de la Dumnezeu” țin de „Omul, copilul lui Dumnezeu”, iar „Responsabilitatea în învățătura lui Iisus” și „Cunoașterea de sine și nevoia de dezvoltare” de „Obligațiile omului față de sine, față de semeni și față de lumea creată”.
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.3
+  - IV.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Omul, copilul lui Dumnezeu** cuprinde teme precum: „Talanții”, capacitățile – daruri primite de la Dumnezeu; Modalitățile de utilizare a darurilor primite de la Dumnezeu.'
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.3
+  - IV.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Obligațiile omului față de sine, față de semeni și față de lumea creată”?
+  options:
+  - id: a
+    text: Responsabilitatea în învățătura lui Iisus
+  - id: b
+    text: „Talanții”, capacitățile – daruri primite de la Dumnezeu
+    feedback: Aceasta aparține altui domeniu.
+  - id: c
+    text: Modalitățile de utilizare a darurilor primite de la Dumnezeu
+    feedback: Aceasta aparține altui domeniu.
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Responsabilitatea în învățătura lui Iisus” este în domeniul „Obligațiile omului față de sine, față de semeni și față de lumea creată”.
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.3
+  - IV.CS.3.2
+serves:
+- IV.CS.1.1
+- IV.CS.1.3
+- IV.CS.3.2

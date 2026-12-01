@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-laboratorul-de-teatru-318-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-xi-laboratorul-de-teatru-318-001
+title: 'Structura programei: Laboratorul de teatru, clasa a XI-a'
+concepts:
+- tea.laboratorul-de-teatru-318-xi-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Alege competența generală pe care o dezvoltă, în programa Laboratorul de teatru pentru clasa a XI-a, competența specifică XI.CS.1.1: «Vizionarea și analiza de spectacole».'
+  options:
+  - id: a
+    text: Dezvoltarea abilităților de lucru într-o echipă teatrală
+    feedback: Aceasta este formularea lui CG.4, dar XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Recunoașterea și utilizarea adecvată a elementelor și mijloacelor de expresie scenică în contextul unui laborator teatral
+  - id: c
+    text: Manifestarea responsabilității față de societate prin realizarea unui spectacol de teatru cu și pentru adolescenți
+    feedback: Aceasta este formularea lui CG.5, dar XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programa de Laboratorul de teatru, XI.CS.1.1 aparține CG.1, adică «Recunoașterea și utilizarea adecvată a elementelor și mijloacelor de expresie scenică în contextul unui laborator teatral».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'Pornește de la competența generală CG.1 a disciplinei Laboratorul de teatru (clasa a XI-a): «Recunoașterea și utilizarea adecvată a elementelor și mijloacelor de expresie scenică în contextul unui laborator teatral». Care dintre competențele specifice de mai jos se leagă de ea?'
+  options:
+  - id: a
+    text: Identificarea problemelor sociale cu valoare teatrală
+    feedback: Aceasta este XI.CS.3.2, care se leagă de CG.3, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Aplicarea noțiunilor și principiilor în cadrul laboratorului teatral
+  - id: c
+    text: Conștientizarea traseului de evoluție de la imaginație la empatie prin arta actorului
+    feedback: Aceasta este XI.CS.2.2, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: XI.CS.1.2 se leagă de CG.1. Împreună cu XI.CS.1.2, aceeași competență generală mai cuprinde: XI.CS.1.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'Programa disciplinei **Laboratorul de teatru**, clasa a XI-a, are cinci competențe generale și unsprezece competențe specifice. Disciplina are 2 ore pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (2 competențe specifice: XI.CS.1.1–XI.CS.1.2); CG.2 (2 competențe specifice: XI.CS.2.1–XI.CS.2.2); CG.3 (2 competențe specifice: XI.CS.3.1–XI.CS.3.2); CG.4 (2 competențe specifice: XI.CS.4.1–XI.CS.4.2); CG.5 (3 competențe specifice: XI.CS.5.1–XI.CS.5.3). Conținutul este organizat în trei domenii: **Emoția în teatru**; **Scriere creativă**; **Structură spectacol de teatru profil**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: În programa de Laboratorul de teatru pentru clasa a XI-a, XI.CS.2.1 se leagă de CG.2. Câte competențe specifice se leagă în total de CG.2?
+  options:
+  - id: a
+    text: trei
+    feedback: Programa are două competențe specifice sub CG.2, nu trei.
+  - id: b
+    text: una
+    feedback: Programa are două competențe specifice sub CG.2, nu una.
+  - id: c
+    text: două
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: CG.2 cuprinde două competențe specifice, printre care XI.CS.2.1.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

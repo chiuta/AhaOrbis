@@ -1,0 +1,115 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-legislatie-specifica-055-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-legislatie-educatie-055-001
+title: Cadrul legislativ al educației
+concepts:
+- ped.v3a055xii-d2-1
+- ped.v3a055xii-d3-1
+- ped.v3a055xii-d2-2
+misconceptions:
+- id: conf-legislatie-educatie
+  description: Confuzie frecventă între noțiunile de bază ale disciplinei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce lege reglementează învățământul preuniversitar din România?
+  options:
+  - id: a
+    text: Legea instrucțiunii publice din 1864
+    feedback: 'Este o lege istorică, abrogată; învățământul preuniversitar este reglementat acum de Legea nr. 198/2023.'
+    misconception: conf-legislatie-educatie
+  - id: b
+    text: Legea învățământului preuniversitar nr. 198/2023
+  - id: c
+    text: Codul rutier al României, actualizat
+    feedback: 'Codul rutier reglementează circulația, nu educația.'
+    misconception: conf-legislatie-educatie
+  answer:
+    correct:
+    - b
+  on_correct: 'Învățământul preuniversitar din România este reglementat de Legea învățământului preuniversitar nr. 198/2023.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Legea nr. 198/2023
+  - id: l2
+    text: Convenția cu privire la drepturile copilului
+  - id: l3
+    text: Incluziune
+  - id: l4
+    text: Mediator școlar
+  right:
+  - id: r1
+    text: învățământul preuniversitar
+  - id: r2
+    text: drepturile persoanelor sub 18 ani
+  - id: r3
+    text: participarea tuturor elevilor, indiferent de dificultăți sau dizabilități
+  - id: r4
+    text: specialist care sprijină comunicarea dintre elevi, școală și familie
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  prompt: 'Activitatea educațională se sprijină pe legislație: legea învățământului preuniversitar, documente privind **drepturile copilului** și **incluziunea**. Un cadru didactic sau mediator trebuie să cunoască normele care îi privesc activitatea.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Cui i se aplică, în principiu, Convenția cu privire la drepturile copilului?
+  options:
+  - id: a
+    text: Doar elevilor din liceu
+    feedback: 'Convenția nu se limitează la elevii din liceu; se aplică tuturor copiilor, adică persoanelor sub 18 ani.'
+    misconception: conf-legislatie-educatie
+  - id: b
+    text: Doar adulților
+    feedback: 'Convenția protejează copiii, nu adulții.'
+    misconception: conf-legislatie-educatie
+  - id: c
+    text: Oricărei persoane sub 18 ani
+  answer:
+    correct:
+    - c
+  on_correct: 'Convenția cu privire la drepturile copilului se aplică, în principiu, oricărei persoane sub 18 ani.'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2

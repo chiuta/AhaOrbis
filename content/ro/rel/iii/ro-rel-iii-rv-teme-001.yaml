@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rv-primar-iii
+grade: III
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10rviii-d1-2
+id: ro-rel-iii-rv-teme-001
+title: Literele slavonei bisericești și echivalentele lor rusești
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  serves:
+  - III.CS.1.2
+  prompt: În clasa a III-a, tema «Literele slavonei bisericești și echivalentele lor rusești» apare lângă «Despre limba slavonă bisericească». Din ce domeniu al programei fac parte amândouă?
+  options:
+  - id: a
+    text: Sfânta Scriptură – cartea de căpătâi a unui creștin
+    feedback: În domeniul acesta sunt teme despre Patimi, Înviere sau sărbători ale Maicii Domnului, nu despre limba slavonă.
+    misconception: amestec-domenii
+  - id: b
+    text: Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi
+  answer:
+    correct:
+    - b
+  on_correct: Ambele teme sunt în „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”.
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  serves:
+  - III.CS.1.2
+  prompt: Alege domeniul potrivit pentru fiecare temă din clasa a III-a.
+  items:
+  - id: i1
+    text: Cărțile bisericești
+  - id: i2
+    text: Înălțarea Domnului
+  - id: i3
+    text: Liturghia divină
+  - id: i4
+    text: Adormirea Maicii Domnului
+  categories:
+  - id: c1
+    text: Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi
+  - id: c2
+    text: Sfânta Scriptură – cartea de căpătâi a unui creștin
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Cărțile bisericești și Liturghia divină sunt în „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”; Înălțarea Domnului și Adormirea Maicii Domnului sunt în „Sfânta Scriptură – cartea de căpătâi a unui creștin”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.1.2
+  prompt: 'În clasa a III-a, domeniul **Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi** are zece teme (de la limba slavonă bisericească, rugăciune și cărțile bisericești până la post, Sfintele Paști și motivul pentru care se vopsesc ouăle), iar domeniul **Sfânta Scriptură – cartea de căpătâi a unui creștin** are treisprezece teme: Patimile, Răstignirea, Moartea, Îngroparea și Învierea lui Isus Hristos, apoi sărbători ca Înălțarea Domnului, Pogorârea Sfântului Duh și Adormirea Maicii Domnului.'
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 3
+  serves:
+  - III.CS.1.2
+  prompt: Câte teme enumeră programa clasei a III-a în domeniul „Sfânta Scriptură – cartea de căpătâi a unui creștin”?
+  options:
+  - id: a
+    text: '10'
+    feedback: Atâtea teme are celălalt domeniu, „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”.
+    misconception: amestec-domenii
+  - id: b
+    text: '13'
+  - id: c
+    text: '9'
+    feedback: 'Numărați din nou: lista domeniului are mai multe teme.'
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - b
+  on_correct: Domeniul „Sfânta Scriptură – cartea de căpătâi a unui creștin” are 13 teme în clasa a III-a, față de 10 în celălalt.
+serves:
+- III.CS.1.2

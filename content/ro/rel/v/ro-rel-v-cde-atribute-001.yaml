@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-v-cde-atribute-001
+title: Atributele lui Dumnezeu în programa clasei a V-a
+lang: ro
+programme: ro-rel-cde-gimnaziu-v
+grade: V
+concepts:
+- rel.v-d1-4
+- rel.v-d1-3
+serves:
+- V.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: atr
+  description: Elevul amestecă atributele lui Dumnezeu cu alte teme din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Care atribut al lui Dumnezeu este însoțit în programă de formula „Creatorul Universului mă iubește”?
+  options:
+  - id: a
+    text: Dumnezeu este Veșnic
+    feedback: Veșnic este alt atribut din programă; formula „Creatorul Universului mă iubește” însoțește atributul „Dumnezeu este Dragoste”.
+    misconception: atr
+  - id: b
+    text: Dumnezeu este Dragoste
+  - id: c
+    text: Dumnezeu este Sfânt
+    feedback: Sfânt este alt atribut din programă; formula „Creatorul Universului mă iubește” însoțește atributul „Dumnezeu este Dragoste”.
+    misconception: atr
+  answer:
+    correct:
+    - b
+  on_correct: Formula însoțește „Dumnezeu este Dragoste”.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - V.CS.1.1
+  difficulty: 2
+  prompt: Potrivește temele din primul domeniu al clasei a V-a.
+  left:
+  - id: l1
+    text: Dumnezeu este Dragoste
+  - id: l2
+    text: Dumnezeu este Sfânt
+  - id: l3
+    text: Biblia
+  right:
+  - id: r1
+    text: Creatorul Universului mă iubește
+  - id: r2
+    text: definirea termenului
+  - id: r3
+    text: Cuvântul lui Dumnezeu
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Primul domeniu prezintă atribute ale lui Dumnezeu și Biblia.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.1
+  prompt: Primul domeniu al clasei a V-a cuprinde teme despre **Dumnezeu Creatorul**, Dumnezeul cel Viu și Adevărat, **Veșnic**, **Dragoste** și **Sfânt**, precum și despre Biblie.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Cum este numită Biblia în programă?
+  options:
+  - id: a
+    text: Cuvântul lui Dumnezeu
+  - id: b
+    text: Dumnezeu este Sfânt
+    feedback: „Dumnezeu este Sfânt” este un atribut al lui Dumnezeu, nu denumirea Bibliei.
+    misconception: atr
+  - id: c
+    text: Dumnezeul cel Viu și Adevărat
+    feedback: Aceasta este titlul altei teme din programă, nu denumirea Bibliei.
+    misconception: atr
+  answer:
+    correct:
+    - a
+  on_correct: Programa o numește „Biblia – Cuvântul lui Dumnezeu”.
+  review_card: true

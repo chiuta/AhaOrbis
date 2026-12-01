@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-inf-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-inf-x-imagini-raster-001
+title: Raster sau vectorial? Cât ocupă o imagine
+concepts:
+- inf.x-d2-3
+misconceptions:
+- id: raster-vector
+  description: Elevul confundă imaginea raster (grilă de pixeli) cu cea vectorială (forme descrise matematic) sau uită că dimensiunea necomprimată depinde de numărul de pixeli.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Care dintre aceste formate este, de regulă, **vectorial**?
+  options:
+  - id: a
+    text: JPEG
+    feedback: 'JPEG stochează pixeli: este un format raster.'
+    misconception: raster-vector
+  - id: b
+    text: SVG
+  - id: c
+    text: BMP
+    feedback: 'BMP stochează pixeli: este un format raster.'
+    misconception: raster-vector
+  answer:
+    correct:
+    - b
+  on_correct: SVG descrie imaginea prin forme geometrice, nu prin pixeli.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.5.2
+  difficulty: 2
+  prompt: O imagine are **640 × 480 pixeli**, iar fiecare pixel ocupă **3 octeți** (24 de biți de culoare). Câți octeți ocupă imaginea necomprimată?
+  answer:
+    value: 921600
+  verify:
+    sympy: 640*480*3
+  hints:
+  - Înmulțește lățimea cu înălțimea, apoi cu numărul de octeți pe pixel.
+  on_correct: $640\cdot 480\cdot 3 = 921600$ octeți.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.5.2
+  prompt: O imagine **raster** este o grilă de pixeli; mărită mult, se vede pixelată. O imagine **vectorială** descrie forme geometrice prin formule și rămâne clară la orice mărire. Dimensiunea unei imagini raster necomprimate este **lățime × înălțime × octeți pe pixel**; 24 de biți de culoare înseamnă 3 octeți pe pixel.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.5.2
+  difficulty: 2
+  prompt: O imagine are **1000 × 500 pixeli**, iar fiecare pixel ocupă **1 octet** (8 biți, tonuri de gri). Câți octeți ocupă imaginea necomprimată?
+  answer:
+    value: 500000
+  verify:
+    sympy: 1000*500*1
+  hints:
+  - Aplică aceeași formulă, cu 1 octet pe pixel.
+  on_correct: $1000\cdot 500\cdot 1 = 500000$ octeți.
+  review_card: true
+serves:
+- X.CS.1.2
+- X.CS.5.2

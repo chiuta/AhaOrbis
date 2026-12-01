@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-bio-vi-vase-sange-001
+title: Vase de sânge
+lang: ro
+programme: ro-bio-gimnaziu-vi
+grade: VI
+concepts:
+- bio.vi-d1-4
+serves:
+- VI.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: artera-oxigen
+  description: Elevul crede că toate arterele transportă sânge oxigenat.
+steps:
+- id: s1
+  type: match
+  phase: hook
+  serves:
+  - VI.CS.3.1
+  difficulty: 2
+  prompt: Potrivește vasul cu rolul.
+  left:
+  - id: l1
+    text: artere
+  - id: l2
+    text: vene
+  - id: l3
+    text: capilare
+  right:
+  - id: r1
+    text: duc sângele de la inimă
+  - id: r2
+    text: aduc sângele la inimă
+  - id: r3
+    text: au loc schimburi de substanțe
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Direcția fluxului definește arterele și venele.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.3.1
+  difficulty: 2
+  prompt: 'Prin artera pulmonară circulă:'
+  options:
+  - id: a
+    text: sânge bogat în oxigen
+    feedback: Artera pulmonară duce sângele la plămâni.
+    misconception: artera-oxigen
+  - id: b
+    text: sânge cu mult dioxid de carbon
+  - id: c
+    text: numai limfă
+    feedback: Limfa circulă prin vasele limfatice; artera pulmonară transportă sânge.
+  answer:
+    correct:
+    - b
+  on_correct: Arterele nu sunt definite de oxigen.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.3.1
+  prompt: '**Arterele** pleacă de la inimă, **venele** ajung la inimă, iar **capilarele** fac legătura dintre ele și permit schimburile de gaze și nutrienți.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.3.1
+  difficulty: 2
+  prompt: Unde se fac schimburile de substanțe între sânge și țesuturi?
+  options:
+  - id: a
+    text: în artere
+    feedback: Pereții lor sunt prea groși.
+  - id: b
+    text: în vene mari
+    feedback: Venele mari aduc sângele la inimă; nu sunt locul schimburilor cu țesuturile.
+  - id: c
+    text: în capilare
+  answer:
+    correct:
+    - c
+  on_correct: Pereții capilarelor sunt foarte subțiri.
+  review_card: true

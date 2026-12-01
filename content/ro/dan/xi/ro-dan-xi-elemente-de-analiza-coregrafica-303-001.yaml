@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-elemente-de-analiza-coregrafica-303-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-elemente-de-analiza-coregrafica-303-001
+title: 'Structura programei: Elemente de analiză coregrafică, clasa a XI-a'
+concepts:
+- dan.elemente-de-analiza-coregrafica-303-xi-d1-1
+- dan.elemente-de-analiza-coregrafica-303-xi-d2-1
+- dan.elemente-de-analiza-coregrafica-303-xi-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: La Elemente de analiză coregrafică, clasa a XI-a, o activitate urmărește competența specifică «Identificarea structurii secvențiale a unui fragment coregrafic» (XI.CS.1.1). Sub care competență generală o încadrează programa?
+  options:
+  - id: a
+    text: Concepte operaționale de analiză descriptiv-critică
+  - id: b
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: c
+    text: Dezvoltarea capacității de analiză a proceselor de învățare și interpretare a materialului coregrafic
+    feedback: Aceasta este CG.2; XI.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: XI.CS.1.1 intră sub CG.1, adică «Concepte operaționale de analiză descriptiv-critică».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.3
+  difficulty: 2
+  prompt: Pregătești o fișă de lucru la Elemente de analiză coregrafică și vrei s-o legi de competența specifică «Integrarea propriilor analize asupra procesului de cercetare». Pe care competență generală din programa clasei a XI-a se sprijină ea (XI.CS.2.3)?
+  options:
+  - id: a
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: b
+    text: Concepte operaționale de analiză descriptiv-critică
+    feedback: Aceasta este CG.1; XI.CS.2.3 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea capacității de analiză a proceselor de învățare și interpretare a materialului coregrafic
+  answer:
+    correct:
+    - c
+  on_correct: Da, programa așază XI.CS.2.3 la CG.2 — «Dezvoltarea capacității de analiză a proceselor de învățare și interpretare a materialului coregrafic».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: 'Programa de **Elemente de analiză coregrafică** pentru clasa a XI-a (anexa nr. 303) leagă fiecare dintre cele 6 competențe specifice de una din cele 2 competențe generale. Disciplina are 1 oră pe săptămână în această clasă. Un exemplu de citire a codului: XI.CS.1.2 se află sub CG.1, iar ultima cifră (2) este numărul lui în grup. Programa mai împarte conținuturile în 3 domenii («Definiția și importanța limbajului dansului», «Estetică, formă și intenție coregrafică», «Analiză expresivă interdisciplinară»); o temă nouă se așază mai întâi într-un domeniu, apoi se alege competența pe care o dezvoltă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: Câte competențe specifice din programa clasei a XI-a la Elemente de analiză coregrafică se leagă de CG.2?
+  options:
+  - id: a
+    text: '4'
+    feedback: 'Numără din nou în programă: sub CG.2 sunt 3 competențe specifice, nu 4.'
+  - id: b
+    text: '2'
+    feedback: 'Numără din nou în programă: sub CG.2 sunt 3 competențe specifice, nu 2.'
+  - id: c
+    text: '3'
+  answer:
+    correct:
+    - c
+  on_correct: Sub CG.2 programa grupează 3 competențe specifice (din totalul de 6).
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1
+- XI.CS.2.3

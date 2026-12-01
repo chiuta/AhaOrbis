@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-bap-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-bap-parabola-001
+title: 'Isus în pustie: „Este scris”'
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: ispita-pacat
+  description: Elevul crede că a fi ispitit este același lucru cu a păcătui.
+- id: isus-nu-ispitit
+  description: Elevul crede că Isus nu a fost cu adevărat ispitit, pentru că era Dumnezeu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce spune Evrei 4:15 despre ispitirea lui Isus?
+  options:
+  - id: a
+    text: Ispitit ca noi, dar fără păcat
+  - id: b
+    text: A fost ferit de orice ispită, pentru că era Dumnezeu
+    feedback: Textul spune că a fost ispitit „în toate felurile, ca și noi”.
+    misconception: isus-nu-ispitit
+  - id: c
+    text: A fost ispitit și a căzut o singură dată, apoi s-a pocăit
+    feedback: Textul spune „fără păcat”.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Isus a fost cu adevărat ispitit, dar fără păcat.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cu ce răspunde Isus fiecărei ispite din Matei 4:1-11?
+  options:
+  - id: a
+    text: Cu argumente proprii, găsite pe loc, ca într-o dezbatere
+    feedback: Isus nu își construiește un argument propriu, ci citează Scriptura.
+  - id: b
+    text: Cu o minune prin care să scape de ispită
+    feedback: În episod, Isus nu face minuni pentru a se feri.
+  - id: c
+    text: 'Cu texte din Deuteronom: „Este scris”'
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Isus citează Deuteronom 8:3, 6:16 și 6:13.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'În Matei 4:1-11, Isus este dus de Duhul în pustie, postește patruzeci de zile și este ispitit de diavol în trei feluri: pâinea, aruncarea de pe aripa Templului și stăpânirea împărățiilor lumii. Răspunde de fiecare dată cu Cuvântul scris. Pentru credincioșii baptiști, episodul este un model pentru ucenic: postul, rugăciunea și Cuvântul sunt arme în lupta cu ispita. A fi ispitit nu este păcat; păcatul începe când se cedează.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Un coleg te îndeamnă să copiezi la teză. Ce principiu din episodul din pustie se aplică?
+  options:
+  - id: a
+    text: Dacă ai simțit ispita, ai păcătuit deja, chiar dacă nu ai cedat
+    feedback: 'Textul arată că Isus a fost ispitit și totuși fără păcat: ispita nu este păcat.'
+    misconception: ispita-pacat
+  - id: b
+    text: Ispitele apar doar celor slabi în credință și lipsiți de rugăciune
+    feedback: Isus a fost ispitit chiar după patruzeci de zile de post; ispita nu arată slăbiciune.
+  - id: c
+    text: Ispita nu e păcat; rugăciunea și Cuvântul te ajută să reziști
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: ca Isus, putem răspunde ispitei cu hotărâre, sprijiniți de rugăciune și de Cuvânt.'
+  review_card: true
+serves:
+- XI.CS.1.1

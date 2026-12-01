@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ceha-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-argument-136-001
+title: 'Conectori logici în textul argumentativ (cehă)'
+concepts:
+- lmt.cehaxi-d3-8
+misconceptions:
+- id: conector-gresit
+  description: Elevul alege un conector care exprimă altă relație logică decât cea dintre idei (de exemplu cauză în loc de consecință sau opoziție).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.4
+  difficulty: 1
+  prompt: Care conector leagă o idee de **consecința** ei?
+  options:
+  - id: a
+    text: prin urmare
+  - id: b
+    text: deoarece
+    feedback: Introduce o cauză, nu o consecință.
+    misconception: conector-gresit
+  - id: c
+    text: totuși
+    feedback: Exprimă opoziție, nu consecință.
+    misconception: conector-gresit
+  answer:
+    correct:
+    - a
+  on_correct: Conectorii de consecință (deci, prin urmare, de aceea) arată ce rezultă din ideea precedentă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.3.4
+  difficulty: 2
+  prompt: Grupează conectorii cehi după relația pe care o exprimă.
+  items:
+  - id: i1
+    text: protože (pentru că)
+  - id: i2
+    text: proto (de aceea)
+  - id: i3
+    text: ale (dar)
+  - id: i4
+    text: například (de exemplu)
+  categories:
+  - id: c1
+    text: cauză
+  - id: c2
+    text: consecință
+  - id: c3
+    text: opoziție
+  - id: c4
+    text: exemplificare
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: Fiecare conector marchează o relație logică precisă între două enunțuri.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.4
+  prompt: Un text argumentativ simplu este coerent când ideile sunt legate prin **conectori logici** (cauză, consecință, opoziție, exemplificare) și prin **procedee de coeziune** (repetarea unui termen-cheie, pronume, sinonime). În limba cehă, aceleași relații se marchează prin cuvinte ca „protože”, „proto”, „ale” sau „například”.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.4
+  difficulty: 2
+  prompt: 'Completează în ceha scrisă: „Čtení je užitečné, ___ rozvíjí slovní zásobu.” (Lectura este utilă, ___ dezvoltă vocabularul.)'
+  options:
+  - id: a
+    text: ale
+    feedback: Ar introduce o opoziție, dar fraza dă un motiv.
+    misconception: conector-gresit
+  - id: b
+    text: například
+    feedback: Ar introduce un exemplu, nu motivul afirmației.
+    misconception: conector-gresit
+  - id: c
+    text: protože
+  answer:
+    correct:
+    - c
+  on_correct: Aici al doilea enunț este cauza primului, deci „protože” (pentru că) este potrivit.
+  review_card: true
+serves:
+- XI.CS.3.4

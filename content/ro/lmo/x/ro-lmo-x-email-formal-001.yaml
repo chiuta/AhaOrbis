@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-l1-en-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-x-email-formal-001
+title: E-mail formal sau informal? (engleză)
+concepts:
+- lmo.l1enx-d2-3
+- lmo.l1enx-d3-4
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru (cel de zi cu zi) merge în orice mesaj scris.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.4.4
+  difficulty: 1
+  prompt: Scrii o reclamație către o companie. Ce formulă de început alegi?
+  options:
+  - id: a
+    text: Hey you!
+    feedback: Prea familiar pentru un mesaj oficial.
+    misconception: registru-unic
+  - id: b
+    text: Yo, listen up,
+    feedback: 'Argou: nepotrivit într-o reclamație.'
+    misconception: registru-unic
+  - id: c
+    text: Dear Sir or Madam,
+  answer:
+    correct:
+    - c
+  on_correct: Formula neutră de adresare potrivită unui destinatar necunoscut este *Dear Sir or Madam*.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.4.4
+  difficulty: 2
+  prompt: Sortează expresiile după registru.
+  items:
+  - id: i1
+    text: I am writing to complain about…
+  - id: i2
+    text: I would be grateful if you could…
+  - id: i3
+    text: Guess what!
+  - id: i4
+    text: Gotta go!
+  categories:
+  - id: c1
+    text: formal
+  - id: c2
+    text: informal
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Reclamațiile și solicitările folosesc structuri complete, politicoase, fără contractări sau argou.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.4.4
+  prompt: Într-un **e-mail formal** (reclamație, solicitare) folosești o formulă de adresare, rezumi scopul din prima frază (*I am writing to…*), cauți politețea (*I would be grateful if…*) și închei cu o formulă de încheiere. Într-un mesaj **informal** poți folosi contractări și expresii colocviale.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.4.4
+  difficulty: 1
+  prompt: Cum închei un e-mail care începe cu *Dear Sir or Madam,* (convenție britanică)?
+  options:
+  - id: a
+    text: Cheers, mate!
+    feedback: Prea informal pentru acest început.
+    misconception: registru-unic
+  - id: b
+    text: Yours faithfully,
+  - id: c
+    text: Love and kisses,
+    feedback: Nepotrivit pentru un destinatar necunoscut.
+    misconception: registru-unic
+  answer:
+    correct:
+    - b
+  on_correct: După *Dear Sir or Madam* se folosește *Yours faithfully*.
+  review_card: true
+serves:
+- X.CS.4.4

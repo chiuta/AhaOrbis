@@ -1,0 +1,398 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie romano-catolic HU, CP–II, OMEN 3418/2013 annex 2, copy from varad.org). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-rc-hu-primar-i
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul romano-catolic de limba maghiară, clasa I
+  grades:
+  - I
+  hours_per_week:
+    I: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul romano-catolic de limba maghiară, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013 (copie publicată pe varad.org, Dieceza Romano-Catolică de Oradea)
+    url: https://varad.org/wp-content/uploads/2022/09/programa-scolara_o_I_II_din_2013_Religie_Cultul-romano-catolic-de-limba-maghiara_CP_I_II_OME.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme published on a diocesan site (varad.org). The title page says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013' and 'Aprobată prin ordin al ministrului Nr. 3418/19.03.2013', hence status official; the copy was NOT compared with the Monitorul Oficial / the ministry file. Read for clasa I: the three general competences, the seven specific competences of this class (own column of the three-column table, spelling normalised to comma-below diacritics) and the main topic titles of the content table in its five domains (the table is bilingual Romanian/Hungarian; only the Romanian part is kept, transcribed by hand, worksheet sub-entries abridged). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the Hungarian wording, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: I.CS.1.1
+  cg: CG.1
+  text: Descrierea unor aspecte de bază ale credinței religioase, prin apelul la experiența proprie
+- id: I.CS.1.2
+  cg: CG.1
+  text: Identificarea caracteristicilor comportamentale ale unui creștin, pe baza valorificării unor situații din viața de zi cu zi și a exemplelor unor persoane din Biblie
+- id: I.CS.1.3
+  cg: CG.1
+  text: Aplicarea unor reguli de comportament moral-creștin într-o serie de contexte de viață reale sau imaginare
+- id: I.CS.2.1
+  cg: CG.2
+  text: Manifestarea interesului pentru asumarea unor responsabilități în cadrul grupurilor din care face parte
+- id: I.CS.2.2
+  cg: CG.2
+  text: Observarea unor elemente de diversitate în cadrul diferitelor grupuri
+- id: I.CS.3.1
+  cg: CG.3
+  text: Explicarea semnificației unor evenimente religioase din viața comunității
+- id: I.CS.3.2
+  cg: CG.3
+  text: Prezentarea unor sărbători și evenimente cu conținuturi și semnificații religioase, cu incidență asupra vieții familiei și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Să cunoaștem lumea creată de Dumnezeu
+  items:
+  - Cei care au grijă de mine
+  - Îngerii – Îngerul meu păzitor
+  - Biserica – casa lui Dumnezeu
+  - Isus – învățătorul nostru
+- id: D2
+  area: om-societate
+  title: Suntem fii ai lui Dumnezeu
+  items:
+  - Isus iubește copiii
+  - În botez am devenit fiul lui Dumnezeu
+  - Prin Isus Cristos am devenit fiul lui Dumnezeu
+  - Bunavestirea – Crăciunul
+  - Nașterea lui Isus – Noaptea Sfântă
+  - Închinarea păstorilor – Trei crai de la răsărit
+  - Copilăria lui Isus
+- id: D3
+  area: om-societate
+  title: Providența lui Dumnezeu
+  items:
+  - Isus vindecă bolnavii
+  - Înmulțirea miraculoasă a pâinii
+  - Să iubim aproapele
+  - Duhul Sfânt ne călăuzește
+  - Coborârea Duhului Sfânt – Primii creștini
+  - Bunul Păstor – Papa de la Roma
+  - Isus ne învață în Sfânta Liturghie
+  - Euharistia
+  - Să ne bucurăm
+- id: D4
+  area: om-societate
+  title: Familia lui Dumnezeu
+  items:
+  - Aparțin familiei lui Dumnezeu
+  - Familia noastră – Avem și Părinte Ceresc
+  - Părinții au grijă de mine – Părintele ceresc ocrotitor
+  - Dialog cu părinții – Dialog cu Părintele ceresc
+  - Calea Crucii – Isus își dă viața pentru noi
+  - Învierea lui Isus
+  - Înălțarea Domnului
+- id: D5
+  area: om-societate
+  title: Sărbătoare în familia lui Dumnezeu
+  items:
+  - Tuturor Sfinților – Ziua Morților
+  - Onomastica
+  - Sf. Nicolae
+  - Isus – Mântuitorul
+  - Floriile
+  - Cina cea de taină
+concepte:
+- id: rel.z6rchui-d1-1
+  domain: D1
+  title: Cei care au grijă de mine
+  serves:
+  - I.CS.3.1
+  covers:
+  - D1.1
+- id: rel.z6rchui-d1-2
+  domain: D1
+  title: Îngerii – Îngerul meu păzitor
+  serves:
+  - I.CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z6rchui-d1-1
+- id: rel.z6rchui-d1-3
+  domain: D1
+  title: Biserica – casa lui Dumnezeu
+  serves:
+  - I.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z6rchui-d1-2
+- id: rel.z6rchui-d1-4
+  domain: D1
+  title: Isus – învățătorul nostru
+  serves:
+  - I.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z6rchui-d1-3
+- id: rel.z6rchui-d2-1
+  domain: D2
+  title: Isus iubește copiii
+  serves:
+  - I.CS.1.1
+  covers:
+  - D2.1
+- id: rel.z6rchui-d2-2
+  domain: D2
+  title: În botez am devenit fiul lui Dumnezeu
+  serves:
+  - I.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z6rchui-d2-1
+- id: rel.z6rchui-d2-3
+  domain: D2
+  title: Prin Isus Cristos am devenit fiul lui Dumnezeu
+  serves:
+  - I.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z6rchui-d2-2
+- id: rel.z6rchui-d2-4
+  domain: D2
+  title: Bunavestirea – Crăciunul
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z6rchui-d2-3
+- id: rel.z6rchui-d2-5
+  domain: D2
+  title: Nașterea lui Isus – Noaptea Sfântă
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z6rchui-d2-4
+- id: rel.z6rchui-d2-6
+  domain: D2
+  title: Închinarea păstorilor – Trei crai de la răsărit
+  serves:
+  - I.CS.1.1
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z6rchui-d2-5
+- id: rel.z6rchui-d2-7
+  domain: D2
+  title: Copilăria lui Isus
+  serves:
+  - I.CS.1.2
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.z6rchui-d2-6
+- id: rel.z6rchui-d3-1
+  domain: D3
+  title: Isus vindecă bolnavii
+  serves:
+  - I.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z6rchui-d3-2
+  domain: D3
+  title: Înmulțirea miraculoasă a pâinii
+  serves:
+  - I.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z6rchui-d3-1
+- id: rel.z6rchui-d3-3
+  domain: D3
+  title: Să iubim aproapele
+  serves:
+  - I.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z6rchui-d3-2
+- id: rel.z6rchui-d3-4
+  domain: D3
+  title: Duhul Sfânt ne călăuzește
+  serves:
+  - I.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z6rchui-d3-3
+- id: rel.z6rchui-d3-5
+  domain: D3
+  title: Coborârea Duhului Sfânt – Primii creștini
+  serves:
+  - I.CS.3.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z6rchui-d3-4
+- id: rel.z6rchui-d3-6
+  domain: D3
+  title: Bunul Păstor – Papa de la Roma
+  serves:
+  - I.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z6rchui-d3-5
+- id: rel.z6rchui-d3-7
+  domain: D3
+  title: Isus ne învață în Sfânta Liturghie
+  serves:
+  - I.CS.1.2
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.z6rchui-d3-6
+- id: rel.z6rchui-d3-8
+  domain: D3
+  title: Euharistia
+  serves:
+  - I.CS.1.3
+  covers:
+  - D3.8
+  prerequisites:
+  - rel.z6rchui-d3-7
+- id: rel.z6rchui-d3-9
+  domain: D3
+  title: Să ne bucurăm
+  serves:
+  - I.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - rel.z6rchui-d3-8
+- id: rel.z6rchui-d4-1
+  domain: D4
+  title: Aparțin familiei lui Dumnezeu
+  serves:
+  - I.CS.2.1
+  covers:
+  - D4.1
+- id: rel.z6rchui-d4-2
+  domain: D4
+  title: Familia noastră – Avem și Părinte Ceresc
+  serves:
+  - I.CS.2.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z6rchui-d4-1
+- id: rel.z6rchui-d4-3
+  domain: D4
+  title: Părinții au grijă de mine – Părintele ceresc ocrotitor
+  serves:
+  - I.CS.2.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z6rchui-d4-2
+- id: rel.z6rchui-d4-4
+  domain: D4
+  title: Dialog cu părinții – Dialog cu Părintele ceresc
+  serves:
+  - I.CS.2.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z6rchui-d4-3
+- id: rel.z6rchui-d4-5
+  domain: D4
+  title: Calea Crucii – Isus își dă viața pentru noi
+  serves:
+  - I.CS.2.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z6rchui-d4-4
+- id: rel.z6rchui-d4-6
+  domain: D4
+  title: Învierea lui Isus
+  serves:
+  - I.CS.2.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.z6rchui-d4-5
+- id: rel.z6rchui-d4-7
+  domain: D4
+  title: Înălțarea Domnului
+  serves:
+  - I.CS.2.1
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.z6rchui-d4-6
+- id: rel.z6rchui-d5-1
+  domain: D5
+  title: Tuturor Sfinților – Ziua Morților
+  serves:
+  - I.CS.1.1
+  - I.CS.3.2
+  covers:
+  - D5.1
+- id: rel.z6rchui-d5-2
+  domain: D5
+  title: Onomastica
+  serves:
+  - I.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.z6rchui-d5-1
+- id: rel.z6rchui-d5-3
+  domain: D5
+  title: Sf. Nicolae
+  serves:
+  - I.CS.1.3
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.z6rchui-d5-2
+- id: rel.z6rchui-d5-4
+  domain: D5
+  title: Isus – Mântuitorul
+  serves:
+  - I.CS.2.1
+  covers:
+  - D5.4
+  prerequisites:
+  - rel.z6rchui-d5-3
+- id: rel.z6rchui-d5-5
+  domain: D5
+  title: Floriile
+  serves:
+  - I.CS.2.2
+  covers:
+  - D5.5
+  prerequisites:
+  - rel.z6rchui-d5-4
+- id: rel.z6rchui-d5-6
+  domain: D5
+  title: Cina cea de taină
+  serves:
+  - I.CS.3.1
+  covers:
+  - D5.6
+  prerequisites:
+  - rel.z6rchui-d5-5

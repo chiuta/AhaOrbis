@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-soc-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-soc-xi-separatia-puterilor-001
+title: Cele trei puteri în stat
+concepts:
+- soc.xi-cs-d1-4
+misconceptions:
+- id: guvern-judeca
+  description: Elevul atribuie Guvernului sau unei singure puteri atribuții legislative și judecătorești.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Care instituție aparține puterii judecătorești?
+  options:
+  - id: a
+    text: Parlamentul
+    feedback: Parlamentul exercită puterea legislativă.
+  - id: b
+    text: Guvernul
+    feedback: Guvernul aparține puterii executive.
+    misconception: guvern-judeca
+  - id: c
+    text: Instanțele
+  answer:
+    correct:
+    - c
+  on_correct: Instanțele soluționează litigiile și aplică legea în cazuri concrete.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Cărei puteri în stat îi aparține fiecare element?
+  items:
+  - id: i1
+    text: adoptarea legilor
+  - id: i2
+    text: punerea în aplicare a legilor
+  - id: i3
+    text: soluționarea litigiilor
+  - id: i4
+    text: Parlamentul
+  - id: i5
+    text: Guvernul
+  - id: i6
+    text: instanțele
+  categories:
+  - id: c1
+    text: Legislativă
+  - id: c2
+    text: Executivă
+  - id: c3
+    text: Judecătorească
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c1
+      i5: c2
+      i6: c3
+  on_correct: Fiecare putere are atribuții distincte.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.3
+  prompt: '**Separația și echilibrul puterilor**: puterea legislativă, executivă și judecătorească sunt exercitate de instituții diferite, care se limitează reciproc. Acesta este un principiu al **statului de drept**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.3
+  difficulty: 2
+  prompt: Ce înseamnă echilibrul puterilor în stat?
+  options:
+  - id: a
+    text: O singură putere decide tot
+    feedback: Aceasta ar încălca separația puterilor.
+    misconception: guvern-judeca
+  - id: b
+    text: Puterile nu au voie să colaboreze deloc
+    feedback: Echilibrul presupune control reciproc, nu absența oricărei colaborări.
+  - id: c
+    text: Fiecare putere poate controla și limita celelalte
+  answer:
+    correct:
+    - c
+  on_correct: Echilibrul previne abuzul de putere.
+  review_card: true
+serves:
+- XI.CS.2.1
+- XI.CS.3.3

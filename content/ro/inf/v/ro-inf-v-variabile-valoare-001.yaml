@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-v-variabile-valoare-001
+title: Variabile și atribuire
+lang: ro
+programme: ro-inf-gimnaziu-v
+grade: V
+concepts:
+- inf.d7-3
+serves:
+- V.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: variabila-constanta
+  description: Elevul confundă variabila cu o constantă.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: Variabila x are valoarea 5. După instrucțiunea x ← x + 3, ce valoare are x?
+  answer:
+    value: 8
+  verify:
+    sympy: 5+3
+  hints:
+  - Calculează expresia din dreapta cu valoarea veche.
+  on_correct: x devine 8.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: Ce reprezintă o variabilă?
+  options:
+  - id: a
+    text: un număr care nu se schimbă niciodată în program
+    feedback: Aceasta este constantă.
+    misconception: variabila-constanta
+  - id: b
+    text: o instrucțiune care afișează valori pe ecran
+    feedback: Afișarea valorilor este o altă instrucțiune; o variabilă păstrează o valoare.
+  - id: c
+    text: un nume pentru o zonă de memorie cu valoare care se poate schimba
+  answer:
+    correct:
+    - c
+  on_correct: Variabila își schimbă valoarea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.2
+  prompt: O **variabilă** memorează o valoare ce se poate schimba; o **constantă** are valoare fixă. **Atribuirea** x ← expresie evaluează expresia și memorează rezultatul în x.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.2.2
+  difficulty: 2
+  prompt: a = 4, b = 6. După instrucțiunea c ← a · b, ce valoare are c?
+  answer:
+    value: 24
+  verify:
+    sympy: 4*6
+  hints:
+  - Înmulțește valorile.
+  on_correct: c = 24.
+  review_card: true

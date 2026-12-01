@@ -1,0 +1,163 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-acordeon-268-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Acordeon, filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Acordeon, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 268 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 268
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 268) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Second-pass re-verification (2026-12-01): the content table was compared against the Monitorul Oficial text; domain items are now the individual first-level bullets of the table (previously several bullets of a domain were merged into one item), and the concept-to-CS links were re-assigned by topic. Counts after the 2026-12-01 re-verification: 3 domains, 19 content items, 7 concepts, 6 specific competences."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbajului muzical în vederea interpretării unor lucrări muzicale
+- id: CG.2
+  text: Valorificarea capacităților tehnice și de interpretare instrumentală
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Explorarea capacităților tehnice și expresive ale instrumentului
+- id: X.CS.1.2
+  cg: CG.1
+  text: Identificarea elementelor de limbaj muzical
+- id: X.CS.1.3
+  cg: CG.1
+  text: Cunoașterea elementelor de limbaj muzical
+- id: X.CS.2.1
+  cg: CG.2
+  text: Redarea corectă a elementelor de limbaj muzical specifice fiecărui stil în parte
+- id: X.CS.2.2
+  cg: CG.2
+  text: Exprimarea caracterului specific lucrărilor muzicale studiate
+- id: X.CS.2.3
+  cg: CG.2
+  text: Participarea afectivă în interpretarea instrumentală
+domenii:
+- id: D1
+  area: Arte
+  title: Tehnică instrumentală
+  items:
+  - egalitate ritmică și dinamică
+  - gimnastică pentru egalitatea ritmică și dinamică
+  - operarea cu modurile diferite de atac (staccato, legato, articulato)
+  - exerciții de burduf
+  - game și arpegii – modalități de obținere a lejerității degetelor
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - tehnică tip hanon și de broderii (mordent, tril, apogiatură) pe întreaga claviatură
+  - citire la prima vedere a unui text muzical în funcție de stilul specific fiecărei lucrări în parte
+  - articularea corectă a sunetelor
+  - game majore și minore până la 7 alterații cu intervale de terță la mâna dreaptă
+  - 'acorduri și arpegii: majore, minore, de septimă de dominantă și micșorate cu septimă micșorată'
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - definirea caracteristicilor stilistice repertoriale
+  - alegerea mijloacelor de exprimare adecvate
+  - audiții comparate
+  - acompanierea de piese cu diferite stiluri muzicale
+  - să încadreze elementele de limbaj muzical în fraze
+  - să desprindă mesaje muzicale simple din piese accesibile
+  - să se exprime verbal asupra opțiunii interpretative
+  - să înregistreze și să analizeze piesele înainte de a le prezenta publicului
+  - interpretarea de piese populare cu ritmuri diferite
+concepte:
+- id: ins.acordeon-268-x-d1-1
+  domain: D1
+  title: egalitate ritmică și dinamică
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  covers:
+  - D1.1
+- id: ins.acordeon-268-x-d1-2
+  domain: D1
+  title: gimnastică pentru egalitatea ritmică și dinamică
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.acordeon-268-x-d1-1
+- id: ins.acordeon-268-x-d1-3
+  domain: D1
+  title: operarea cu modurile diferite de atac (staccato, legato, articulato)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.acordeon-268-x-d1-2
+- id: ins.acordeon-268-x-d1-4
+  domain: D1
+  title: exerciții de burduf
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.acordeon-268-x-d1-3
+- id: ins.acordeon-268-x-d1-5
+  domain: D1
+  title: game și arpegii – modalități de obținere a lejerității degetelor
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.5
+  prerequisites:
+  - ins.acordeon-268-x-d1-4
+- id: ins.acordeon-268-x-d2-1
+  domain: D2
+  title: Elemente de limbaj muzical
+  serves:
+  - X.CS.1.2
+  - X.CS.1.3
+  - X.CS.2.1
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  prerequisites:
+  - ins.acordeon-268-x-d1-5
+- id: ins.acordeon-268-x-d3-1
+  domain: D3
+  title: Aspecte culturale muzicale și interdisciplinare
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  - X.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  - D3.5
+  - D3.6
+  - D3.7
+  - D3.8
+  - D3.9
+  prerequisites:
+  - ins.acordeon-268-x-d2-1

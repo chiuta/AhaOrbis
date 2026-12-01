@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-gc-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10gccp-d1-2
+id: ro-rel-cp-gc-teme-001
+title: Dumnezeu este la originea tuturor lucrurilor
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Tema „Dumnezeu este la originea tuturor lucrurilor” face parte, în programa de la clasa pregătitoare, din domeniul...
+  options:
+  - id: a
+    text: Cu Isus Cristos să-L cunoaștem pe Tatăl
+    feedback: 'Acesta este alt domeniu al programei: aici sunt, de exemplu, „Așteptăm venirea lui Isus, Fiul lui Dumnezeu”.'
+    misconception: amestec-domenii
+  - id: b
+    text: Să descoperim iubirea lui Dumnezeu
+  - id: c
+    text: Prin Spiritul Sfânt trăim în familia creștină
+    feedback: 'Acesta este alt domeniu al programei: aici sunt, de exemplu, „Isus se înalță la Tatăl”.'
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - b
+  on_correct: Tema este în domeniul „Să descoperim iubirea lui Dumnezeu”.
+  serves:
+  - CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Dumnezeu este la originea tuturor lucrurilor
+  - id: i2
+    text: Noi vrem să-l cunoaștem pe Dumnezeu
+  - id: i3
+    text: Așteptăm venirea lui Isus, Fiul lui Dumnezeu
+  - id: i4
+    text: 'Crăciunul: Isus se naște'
+  categories:
+  - id: c1
+    text: Să descoperim iubirea lui Dumnezeu
+  - id: c2
+    text: Cu Isus Cristos să-L cunoaștem pe Tatăl
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două teme țin de „Să descoperim iubirea lui Dumnezeu”, ultimele două de „Cu Isus Cristos să-L cunoaștem pe Tatăl”.
+  serves:
+  - CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Să descoperim iubirea lui Dumnezeu** (clasa pregătitoare), programa enumeră, printre altele: Noi vrem să-l cunoaștem pe Dumnezeu; Dumnezeu este la originea tuturor lucrurilor; Dumnezeu ne-a creat; Dumnezeu ne iubește; Dumnezeu este prezent în fiecare dintre noi.'
+  serves:
+  - CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme NU face parte din domeniul „Să descoperim iubirea lui Dumnezeu”?
+  options:
+  - id: a
+    text: Așteptăm venirea lui Isus, Fiul lui Dumnezeu
+  - id: b
+    text: Noi vrem să-l cunoaștem pe Dumnezeu
+    feedback: Este o temă a acestui domeniu.
+  - id: c
+    text: Dumnezeu ne iubește
+    feedback: Este o temă a acestui domeniu.
+  answer:
+    correct:
+    - a
+  on_correct: „Așteptăm venirea lui Isus, Fiul lui Dumnezeu” este în domeniul „Cu Isus Cristos să-L cunoaștem pe Tatăl”.
+  serves:
+  - CS.1.2
+serves:
+- CS.1.2

@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stn-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stn-iv-lant-trofic-001
+title: Cine mănâncă pe cine?
+misconceptions:
+- id: producator-consumator
+  description: Elevul crede că animalul este producătorul unui lanț de hrănire.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.1.1
+  difficulty: 1
+  prompt: În lanțul **iarbă → iepure → vulpe**, care este **producătorul**, cel care își face singur hrana?
+  options:
+  - id: a
+    text: Iarba
+  - id: b
+    text: Iepurele
+    feedback: Iepurele mănâncă iarbă; el este consumator.
+    misconception: producator-consumator
+  - id: c
+    text: Vulpea
+    feedback: Vulpea mănâncă iepuri; ea este consumator.
+  answer:
+    correct:
+    - a
+  on_correct: Plantele își produc hrana folosind lumina; ele sunt producătorii.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - IV.CS.1.2
+  difficulty: 1
+  prompt: Pune în ordine lanțul de hrănire, de la producător la ultimul consumator.
+  items:
+  - id: e1
+    text: iarba
+  - id: e2
+    text: iepurele
+  - id: e3
+    text: vulpea
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Fiecare verigă este hrana celei următoare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.1.1
+  prompt: Un **lanț trofic** arată cine mănâncă pe cine. Începe cu un **producător** (planta), apoi urmează **consumatorii**.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.1.2
+  difficulty: 1
+  prompt: O vulpe mănâncă **2 iepuri** pe săptămână. Câți iepuri mănâncă în **4 săptămâni**?
+  answer:
+    value: 8
+  verify:
+    sympy: 2*4
+  hints:
+  - Înmulțește numărul de iepuri pe săptămână cu numărul de săptămâni.
+  on_correct: $2 \cdot 4 = 8$ iepuri.
+  review_card: true
+concepts:
+- stn.iv-relatii-hranire
+serves:
+- IV.CS.1.1
+- IV.CS.1.2

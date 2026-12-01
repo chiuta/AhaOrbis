@@ -1,0 +1,216 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie penticostal, clasa a IV-a, Ordinul ministrului educației naționale nr. 5001/02.12.2014). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-pen-primar-iv
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul penticostal, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul penticostal, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu, fișierul OMEN 5001_RELIGII.pdf)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the ministry-published PDF compilation of the approved programmes (OMEN 5001_RELIGII.pdf, hosted on rocnee.eu, the site of the național curriculum and assessment centre). The title page of the cult's programme says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5001 / 02.12.2014', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a IV-a: the three general competences, the seven specific competences of this class (own column of the table, spelling normalised to comma-below diacritics) and the topic titles of the content table in its four domains (the dash-marked topic lines of this class's column; the sub-points in brackets, the sub-headings without a dash and the confessional lists were not transcribed; obvious typos in the source were corrected). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, prayers, biblical texts, songs and poems, methodological suggestions. Concept-to-CS links and the domain-to-competence mapping are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed. Audit 2026-12-01: IV.CS.1.3 and IV.CS.3.2 re-read from the two-column table (activity text had been appended to them); checked against the layout text, not the page image."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Compararea unor opinii cu semnificație religioasă, exprimate în raport cu diferite situații de viață
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Sintetizarea principalelor îndatoriri ale unui creștin, pe baza valorificării unor situații din viața cotidiană, a exemplelor unor persoane din Biblie
+- id: IV.CS.1.3
+  cg: CG.1
+  text: 'Analizarea modului în care sunt aplicate reguli de comportament moral-creștin, în diferite contexte de viață'
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Descrierea comportamentelor relaționale din cadrul grupurilor de apartenență
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Analiza unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Analizarea semnificației unor evenimente religioase din viața comunității apropiate și a societății
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu conținuturi și semnificații religioase, din viața creștinilor
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Lumea în care trăim
+  - Fiecare om își caută propria cale prin viață
+  - Biblia arată calea spre Dumnezeu
+  - Nevoia de a primi îndrumare în viață
+  - Ajutorul lui Dumnezeu în situații dificile
+- id: D2
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Calea spre sfințenie, deschisă tuturor oamenilor prin Isus Hristos
+  - Proorocii au pregătit calea Domnului
+  - Apostolii și Evangheliștii au vestit învățătura Domnului
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Dumnezeu îi îndrumă pe oameni pentru o conviețuire armonioasă
+  - Domnul Isus Hristos a dat marea poruncă a iubirii
+  - Împlinirea poruncilor lui Dumnezeu
+  - Importanța exemplului personal de iubire creștină
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Căutarea Pruncului Isus de către magi
+  - Întâmpinarea Pruncului Isus de către Simeon
+  - Cu Hristos, în Săptămâna Patimilor
+concepte:
+- id: rel.z10peniv-d1-1
+  domain: D1
+  title: Lumea în care trăim
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10peniv-d1-2
+  domain: D1
+  title: Fiecare om își caută propria cale prin viață
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10peniv-d1-1
+- id: rel.z10peniv-d1-3
+  domain: D1
+  title: Biblia arată calea spre Dumnezeu
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10peniv-d1-2
+- id: rel.z10peniv-d1-4
+  domain: D1
+  title: Nevoia de a primi îndrumare în viață
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10peniv-d1-3
+- id: rel.z10peniv-d1-5
+  domain: D1
+  title: Ajutorul lui Dumnezeu în situații dificile
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10peniv-d1-4
+- id: rel.z10peniv-d2-1
+  domain: D2
+  title: Calea spre sfințenie, deschisă tuturor oamenilor prin Isus Hristos
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10peniv-d2-2
+  domain: D2
+  title: Proorocii au pregătit calea Domnului
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10peniv-d2-1
+- id: rel.z10peniv-d2-3
+  domain: D2
+  title: Apostolii și Evangheliștii au vestit învățătura Domnului
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10peniv-d2-2
+- id: rel.z10peniv-d3-1
+  domain: D3
+  title: Dumnezeu îi îndrumă pe oameni pentru o conviețuire armonioasă
+  serves:
+  - IV.CS.1.1
+  - IV.CS.2.2
+  covers:
+  - D3.1
+- id: rel.z10peniv-d3-2
+  domain: D3
+  title: Domnul Isus Hristos a dat marea poruncă a iubirii
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10peniv-d3-1
+- id: rel.z10peniv-d3-3
+  domain: D3
+  title: Împlinirea poruncilor lui Dumnezeu
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10peniv-d3-2
+- id: rel.z10peniv-d3-4
+  domain: D3
+  title: Importanța exemplului personal de iubire creștină
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10peniv-d3-3
+- id: rel.z10peniv-d4-1
+  domain: D4
+  title: Căutarea Pruncului Isus de către magi
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10peniv-d4-2
+  domain: D4
+  title: Întâmpinarea Pruncului Isus de către Simeon
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10peniv-d4-1
+- id: rel.z10peniv-d4-3
+  domain: D4
+  title: Cu Hristos, în Săptămâna Patimilor
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10peniv-d4-2

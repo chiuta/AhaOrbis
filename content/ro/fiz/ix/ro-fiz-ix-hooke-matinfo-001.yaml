@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-matinfo-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-ix-hooke-matinfo-001
+title: Legea lui Hooke și forța elastică
+concepts:
+- fiz.forta-elastica
+misconceptions:
+- id: hooke-invers
+  description: Elevul crede că forța elastică scade când alungirea crește.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: La laborator, un elev înregistrează într-un tabel alungirile $\Delta\ell$ ale unui resort pentru mai multe forțe $F$ și trasează graficul $F(\Delta\ell)$. Pentru deformări elastice mici, graficul obținut este...
+  options:
+  - id: a
+    text: o dreaptă care trece prin origine, cu panta $k$
+  - id: b
+    text: o hiperbolă, deoarece $F=k/\Delta\ell$
+    feedback: Forța crește odată cu alungirea; raportul $F/\Delta\ell$ este constanta $k$, deci graficul nu este o hiperbolă.
+    misconception: hooke-invers
+  - id: c
+    text: o parabolă, deoarece $F=k\,\Delta\ell^2$
+    feedback: Dependența este liniară, nu pătratică; graficul este o dreaptă.
+  answer:
+    correct:
+    - a
+  on_correct: 'Graficul $F(\Delta\ell)$ este o dreaptă prin origine, iar panta ei este constanta elastică $k$: $F=k\,\Delta\ell$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.3
+  difficulty: 1
+  prompt: Dintr-un tabel de măsurători reiese că o forță de $6\ \text{N}$ produce o alungire de $0{,}03\ \text{m}$. Care este constanta elastică $k$ a resortului, în $\text{N/m}$?
+  answer:
+    value: 200
+  verify:
+    sympy: 6/0.03
+  hints:
+  - 'Constanta $k$ este panta graficului: $k=F/\Delta\ell$, cu mărimile în unități SI.'
+  on_correct: $k=F/\Delta\ell=6/0{,}03=200\ \text{N/m}$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: '**Legea lui Hooke** în contextul modelării datelor: pentru deformări elastice mici, $F=k\,\Delta\ell$ este o funcție liniară de forma $y=kx$, cu $x=\Delta\ell$ și $y=F$. Panta dreptei se citește din grafic sau din tabel ca raportul $F/\Delta\ell$ și are unitatea $\text{N/m}$. Atenție: $\Delta\ell$ este variația lungimii, nu lungimea totală, iar modelul liniar nu mai este valabil la deformări mari.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Un program de simulare modelează un resort cu $k=250\ \text{N/m}$. Ce alungire, în metri, trebuie să returneze funcția pentru o forță aplicată de $10\ \text{N}$?
+  answer:
+    value: 0.04
+  verify:
+    sympy: 10/250
+  hints:
+  - 'Exprimă alungirea din legea lui Hooke: $\Delta\ell=F/k$.'
+  on_correct: $\Delta\ell=F/k=10/250=0{,}04\ \text{m}$.
+serves:
+- IX.CS.2.2
+- IX.CS.3.3

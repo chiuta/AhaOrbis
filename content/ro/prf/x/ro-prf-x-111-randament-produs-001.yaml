@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-industrie-alimentara-111-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-111-randament-produs-001
+title: Randamentul unui proces de prelucrare
+concepts:
+- prf.111x-d1-1
+misconceptions:
+- id: randament-alta-marime
+  description: Elevul confundă randamentul cu alte mărimi (preț, durată) și nu îl înțelege ca raport între cantitatea obținută și cea introdusă sau posibilă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce exprimă randamentul unui proces de producție?
+  options:
+  - id: a
+    text: Prețul de vânzare final al produsului finit pe piață
+    feedback: Prețul este o mărime economică, nu randamentul.
+    misconception: randament-alta-marime
+  - id: b
+    text: Raportul dintre cantitatea obținută și cea teoretic posibilă sau introdusă
+  - id: c
+    text: Durata procesului de producție în ore
+    feedback: Durata se măsoară în unități de timp.
+    misconception: randament-alta-marime
+  answer:
+    correct:
+    - b
+  on_correct: Randamentul compară ce s-a obținut cu ce s-a introdus sau era posibil.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Din **25 kg** materie primă se obțin **20 kg** de produs. Care este randamentul, în **%**?
+  answer:
+    value: 80
+  verify:
+    sympy: 20*100/25
+  hints:
+  - $\eta = (m_{obținut}/m_{introdus}) \cdot 100$.
+  on_correct: $20/25\cdot 100 = 80\%$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Randamentul** $\eta = \dfrac{m_{obținut}}{m_{introdus}}\cdot 100$ arată ce procent din cantitatea introdusă se regăsește în produsul obținut.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Un proces are randamentul **90%**. Din **200 kg** materie primă, câte kg de produs se obțin?
+  answer:
+    value: 180
+  verify:
+    sympy: 200*90/100
+  hints:
+  - Calculează 90% din 200 kg.
+  on_correct: $200\cdot 0{,}9=180$ kg.
+  review_card: true
+serves:
+- X.CS.1.1

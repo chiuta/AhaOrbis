@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-contrapunct-279-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-ix-contrapunct-279-001
+title: 'Renașterea muzicală: epoca de aur a polifoniei vocale'
+concepts:
+- tmz.contrapunct-279-ix-d1-1
+- tmz.contrapunct-279-ix-d2-1
+misconceptions:
+- id: epoca-gresita
+  description: Elevul atribuie polifonia vocală a Renașterii unei alte epoci (de exemplu barocului).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Care compozitor este reprezentativ pentru polifonia vocală a Renașterii târzii?
+  options:
+  - id: a
+    text: Giovanni Pierluigi da Palestrina
+  - id: b
+    text: Johann Sebastian Bach
+    feedback: Bach aparține barocului, nu Renașterii.
+    misconception: epoca-gresita
+  - id: c
+    text: Wolfgang Amadeus Mozart
+    feedback: Mozart aparține clasicismului.
+    misconception: epoca-gresita
+  answer:
+    correct:
+    - a
+  on_correct: Palestrina este exponentul școlii romane a polifoniei vocale a cappella.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: Sortează compozitorii după epocă.
+  items:
+  - id: i1
+    text: Josquin des Prez
+  - id: i2
+    text: Palestrina
+  - id: i3
+    text: Johann Sebastian Bach
+  - id: i4
+    text: Joseph Haydn
+  categories:
+  - id: c1
+    text: Renaștere
+  - id: c2
+    text: altă epocă
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Josquin și Palestrina sunt compozitori ai Renașterii; Bach (baroc) și Haydn (clasicism) aparțin altor epoci.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  prompt: '**Polifonia** înseamnă mai multe linii melodice independente, care sună simultan. În Renaștere, polifonia vocală (de regulă *a cappella*, adică fără instrumente) folosește imitația între voci și se sprijină pe **moduri** (sisteme modale), nu pe tonalitatea major–minor de mai târziu. Josquin des Prez și Palestrina au fixat un ideal de claritate și echilibru.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: Ce organizare a sunetului caracterizează muzica Renașterii?
+  options:
+  - id: a
+    text: modală, nu major–minor
+  - id: b
+    text: tonală, cu cadențe major–minor tipice clasicismului
+    feedback: Tonalitatea major–minor domină epocile ulterioare.
+    misconception: epoca-gresita
+  - id: c
+    text: dodecafonică, cu serii de 12 sunete
+    feedback: Dodecafonia este tehnica secolului XX.
+    misconception: epoca-gresita
+  answer:
+    correct:
+    - a
+  on_correct: Polifonia Renașterii se bazează pe moduri ecleziastice.
+  review_card: true
+serves:
+- IX.CS.1.2
+- IX.CS.1.3
+- IX.CS.1.1

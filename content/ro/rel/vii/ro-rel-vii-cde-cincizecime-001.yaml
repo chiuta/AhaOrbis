@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-vii-cde-cincizecime-001
+title: Pogorârea Duhului Sfânt în programa clasei a VII-a
+lang: ro
+programme: ro-rel-cde-gimnaziu-vii
+grade: VII
+concepts:
+- rel.vii-d1-2
+serves:
+- VII.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: clase
+  description: Elevul amestecă temele unui domeniu cu cele ale altui domeniu sau ale altei clase.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Ce eveniment apare în primul domeniu al clasei a VII-a?
+  options:
+  - id: a
+    text: Pogorârea Duhului Sfânt în Ziua Cincizecimii
+  - id: b
+    text: Descoperirea Sfintei Treimi la Botezul Domnului Isus Hristos
+    feedback: Aceasta este o temă a clasei a VIII-a.
+    misconception: clase
+  - id: c
+    text: Nașterea Domnului Isus Hristos
+    feedback: Această temă nu apare în primul domeniu al clasei a VII-a.
+  answer:
+    correct:
+    - a
+  on_correct: Programa include pogorârea Duhului Sfânt.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VII.CS.1.1
+  difficulty: 2
+  prompt: Potrivește tema cu completarea din programă.
+  left:
+  - id: l1
+    text: Rolul Duhului Sfânt
+  - id: l2
+    text: Duhul Sfânt
+  - id: l3
+    text: Pogorârea Duhului Sfânt
+  right:
+  - id: r1
+    text: în scrierea Sfintelor Scripturi
+  - id: r2
+    text: Persoana care locuiește în inima credinciosului
+  - id: r3
+    text: în Ziua Cincizecimii
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Primul domeniu tratează lucrarea Duhului Sfânt.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.1
+  prompt: 'Primul domeniu al clasei a VII-a tratează **lucrarea Duhului Sfânt**: în scrierea Scripturilor, la Cincizecime, în inima credinciosului și în viața omului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Care temă spune că Duhul Sfânt locuiește în inima credinciosului?
+  options:
+  - id: a
+    text: Duhul Sfânt, Persoana care locuiește în inima credinciosului
+  - id: b
+    text: Biserica, Trupul lui Hristos, resursă necesară pentru sfințirea vieții
+    feedback: Aceasta este o temă din al doilea domeniu.
+    misconception: clase
+  - id: c
+    text: O viață disciplinată (Discipline spirituale, Studierea Sfintelor Scripturi, Rugăciunea)
+    feedback: Aceasta este o temă din al doilea domeniu.
+  answer:
+    correct:
+    - a
+  on_correct: Tema este în primul domeniu.
+  review_card: true

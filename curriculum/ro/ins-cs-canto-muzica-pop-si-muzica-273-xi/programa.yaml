@@ -1,0 +1,203 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-canto-muzica-pop-si-muzica-273-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Canto muzică pop și muzică de jazz (disciplină principală de studiu și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Canto muzică pop și muzică de jazz (disciplină principală de studiu și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 273 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 273
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 273) and extracted by script. Domains are the left column of the content table and items all of its bullets (continuation lines joined; second-level markers kept as part of the item), re-extracted by script on 2026-12-01 from the same text layer after the earlier extraction was found to hold only fragments of the bullets; every item was matched against the annex text after normalising whitespace, case and diacritics, and ambiguous table layouts were checked on rendered pages. Concept-to-CS links are the project's own layer (each concept serves the CS whose wording and learning-activity examples share the most vocabulary with it, and every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h and Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Corelarea elementelor de limbaj muzical specific muzicii vocale de jazz și muzică pop cu tehnica vocală
+- id: CG.2
+  text: Interpretarea vocală, valorificând propriul potențial afectiv și estetic
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Consolidarea cunoștințelor despre tehnica de cânt
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Recunoașterea și aplicarea elementelor de bază ale tehnicii de cânt
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Aplicarea tehnicii vocale în contexte interpretative
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Înțelegerea mesajul poetic, melodic și estetic al pieselor
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Recunoașterea diferitelor genuri și stiluri interpretative
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Analizarea și adaptarea stilului interpretativ personal
+domenii:
+- id: D1
+  area: Arte
+  title: Integrarea tehnicii de cânt vocal în interpretare
+  items:
+  - Perfecționarea modurilor de respirație în cântul vocal
+  - Aplicarea particularităților anatomo-funcționale ale aparatului vocal
+  - Intonarea corectă și stabilă a tonului în contexte muzicale diverse
+  - Experimentarea și adaptarea tipurilor de emisie vocală în funcție de stil și registru
+- id: D2
+  area: Arte
+  title: Utilizarea elementelor teoretice și aplicarea lor
+  items:
+  - Organizarea acustico-matematică a fenomenului sonor
+  - Notația muzicală, dinamica și expresia sunetelor
+  - Teoria intervalelor muzicale
+  - Limbaj muzical tonal și modulații în jazz și muzica ușoară
+  - Ritmul muzical
+- id: D3
+  area: Arte
+  title: Procedee de dezvoltare melodică în improvizație
+  items:
+  - Memorarea și aplicarea modurilor pentatonice și de blues
+  - 'Cunoașterea și utilizarea modurilor diatonice: ionian, dorian, frigian, lidian, mixolidian, eolian, locrian'
+  - Crearea mentală și vocală de fragmente melodice pe un suport armonic dat
+- id: D4
+  area: Arte
+  title: Interpretarea corelată stilistic cu genul lucrării (spațial și temporal)
+  items:
+  - Diferențierea genurilor și formelor muzicale din Muzica vocală de jazz-muzică ușoară
+  - Compararea diferitelor interpretări și dezvoltarea propriei versiuni interpretative
+  - Formularea unor aprecieri asupra interpretărilor audiate, folosind limbajul de specialitate
+  - Interpretarea vocală creativ-expresivă, respectând textul muzical și integrând improvizația
+concepte:
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d1-1
+  domain: D1
+  title: Perfecționarea modurilor de respirație în cântul vocal
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  covers:
+  - D1.1
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d1-2
+  domain: D1
+  title: Aplicarea particularităților anatomo-funcționale ale aparatului vocal
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.2
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d1-3
+  domain: D1
+  title: Intonarea corectă și stabilă a tonului în contexte muzicale diverse
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D1.3
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d1-4
+  domain: D1
+  title: Experimentarea și adaptarea tipurilor de emisie vocală în funcție de stil și registru
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.4
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d2-1
+  domain: D2
+  title: Organizarea acustico-matematică a fenomenului sonor
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.1
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d2-2
+  domain: D2
+  title: Notația muzicală, dinamica și expresia sunetelor
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.2
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d2-3
+  domain: D2
+  title: Teoria intervalelor muzicale
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.3
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d2-4
+  domain: D2
+  title: Limbaj muzical tonal și modulații în jazz și muzica ușoară
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.4
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d2-5
+  domain: D2
+  title: Ritmul muzical
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.5
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d3-1
+  domain: D3
+  title: 'Memorarea și aplicarea modurilor pentatonice și de blues'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.1
+  covers:
+  - D3.1
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d3-2
+  domain: D3
+  title: 'Cunoașterea și utilizarea modurilor diatonice: ionian, dorian, frigian, lidian, mixolidian, eolian, locrian'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.1
+  covers:
+  - D3.2
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d3-3
+  domain: D3
+  title: Crearea mentală și vocală de fragmente melodice pe un suport armonic dat
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.1
+  covers:
+  - D3.3
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d4-1
+  domain: D4
+  title: Diferențierea genurilor și formelor muzicale din Muzica vocală de jazz-muzică ușoară
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D4.1
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d4-2
+  domain: D4
+  title: Compararea diferitelor interpretări și dezvoltarea propriei versiuni interpretative
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D4.2
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d4-3
+  domain: D4
+  title: Formularea unor aprecieri asupra interpretărilor audiate, folosind limbajul de specialitate
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.3
+  covers:
+  - D4.3
+- id: ins.canto-muzica-pop-si-muzica-273-xi-d4-4
+  domain: D4
+  title: Interpretarea vocală creativ-expresivă, respectând textul muzical și integrând improvizația
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D4.4

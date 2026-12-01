@@ -1,0 +1,186 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-practica-invatamant-primar-036-xii
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Practica pedagogică (invatamant primar), clasa a XII-a (CS, profil pedagogic)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 4
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 036: Programa școlară pentru disciplina Practica pedagogică, clasa a XII-a (CS, filiera vocațională, profilul pedagogic, pedagogia învățământului primar) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_036_Practic%C4%83_%20pedagogic%C4%83_cl%20XI-XII_CS_Pedagogic_%20%C3%8Env%C4%83%C8%9B%C4%83m%C3%A2nt%20primar.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 036 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu (profil pedagogic, pedagogia învățământului primar); it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos left as in the annex; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (sub-points are folded into the item, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). 'x.CS.n.m' codes, the domain-to-competence links and the concept-to-CS links are the project's own layer. The lesson is AI-drafted and unreviewed; a teacher-training practitioner must review it. On 2026-11-30 the text of some CS that had absorbed the learning-activity examples (bulleted lines) and the start of the next CS during extraction was cut back to the competence sentence itself. Audit 2026-12-01: content items re-extracted from the numbered item lines of the content table of the consultation PDF (one item per numbered line, sub-bullets and activity examples not modelled; domain titles cleaned of numbering and page-break artefacts) and compared with the source text; the concept layer was rebuilt one concept per item. Replaces the earlier condensed or merged titles."
+competente_generale:
+- id: CG.1
+  text: Analizează specificul instituțiilor și organizațiilor educaționale, precum și contextul de desfășurare al activității pedagogice
+- id: CG.2
+  text: Proiectează intervenții educaționale în baza documentelor legislative și curriculare în vigoare, valorificând integrat achizițiile învățării din curriculumul de specialitate și disciplinele din trunchiul comun
+- id: CG.3
+  text: Realizează activități cu specific educațional, utilizând o diversitate de abordări metodologice, adecvate nivelurilor de școlaritate și contextelor de activitate pedagogică
+- id: CG.4
+  text: Evaluează rezultatele învățării beneficiarilor și impactul implementării activităților educaționale
+- id: CG.5
+  text: Reflectează critic asupra activității profesionale, a contribuției personale, a oportunităților de îmbunătățire și evoluție în carieră
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Sintetizează tipul și structura instituției sau organizației educaționale în care se desfășoară practica pedagogică (instituții de învățământ).
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Aplică informații de la disciplinele de specialitate pentru a descrie mediul fizic și psihosocial al instituției / organizației de practică (spațiile, dotările, climatul educațional, relațiile între elevi și personalul didactic, cadrele didactice / personalul didactic auxiliar / personalul nedidactic, relațiile între elevi).
+- id: XII.CS.2.1
+  cg: CG.2
+  text: 'Proiectează intervenții educaționale în învățământul primar, la toate clasele și disciplinele predate de institutorii pentru învățământul primar, pe baza documentelor legislative și curriculare'
+- id: XII.CS.2.2
+  cg: CG.2
+  text: 'Aplică achizițiile învățării dobândite la disciplinele de specialitate și la cele din trunchiul comun în lecțiile și intervențiile educative desfășurate în învățământul primar'
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Realizează intervenții educaționale în învățământul primar
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Reflectează asupra eficienței abordărilor metodologice, formulând observații și posibile sugestii de îmbunătățire adaptate contextului educațional
+- id: XII.CS.4.1
+  cg: CG.4
+  text: 'Aplică metode, tehnici și instrumente de evaluare utilizate în învățământul primar'
+- id: XII.CS.4.2
+  cg: CG.4
+  text: 'Sintetizează situațiile de evaluare aplicate în intervențiile educaționale, raportându-se la efectele acestora asupra elevilor'
+- id: XII.CS.5.1
+  cg: CG.5
+  text: 'Sintetizează sarcinile desfășurate și experiențele dobândite în activitățile de predare-evaluare'
+- id: XII.CS.5.2
+  cg: CG.5
+  text: 'Evaluează propriile responsabilități și roluri în activitatea de practică pedagogică de predare'
+domenii:
+- id: D1
+  area: om-societate
+  title: Managementul și cultura organizațională a instituției de practică
+  items:
+  - Cultura organizațională și standardele de succes ale unității de învățământ
+  - Analiza instrumentelor de evaluare continuă și a planurilor de intervenție personalizată
+  - Participarea la viața metodică a școlii și strategii de dezvoltare profesională continuă
+- id: D2
+  area: om-societate
+  title: Monitorizarea progresului și asistența didactică specializată
+  items:
+  - Cercetarea bazei materiale și a strategiilor de personalizare a parcursului de învățare
+  - 'Managementul documentelor clasei: de la înregistrarea progresului la măsuri de remediere și dezvoltare'
+  - Implicarea directă și sprijinul la clasă
+- id: D3
+  area: om-societate
+  title: Design instrucțional, managementul învățării și evaluarea competențelor
+  items:
+  - 'Asumarea rolului de învățător: Exercitarea autonomiei în proiectarea secvențelor didactice și managementul activității la clasă'
+  - Elaborarea materialelor didactice inovatoare și designul instrumentelor de măsurare a competențelor
+  - Elaborarea proiectelor de lecție și optimizarea învățării
+- id: D4
+  area: om-societate
+  title: Consolidarea identității profesionale și managementul carierei didactice
+  items:
+  - 'Evaluarea metacognitivă a experienței de practică: dezvoltarea capacității de autoreglare profesională'
+  - Designul portofoliului profesional și managementul imaginii de sine în cariera didactică
+concepte:
+- id: ped.v2a036xii-d1-1
+  domain: D1
+  title: 'Cultura organizațională și standardele de succes ale unității de învățământ'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.5.2
+  covers:
+  - D1.1
+- id: ped.v2a036xii-d1-2
+  domain: D1
+  title: Analiza instrumentelor de evaluare continuă și a planurilor de intervenție personalizată
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v2a036xii-d1-1
+- id: ped.v2a036xii-d1-3
+  domain: D1
+  title: Participarea la viața metodică a școlii și strategii de dezvoltare profesională continuă
+  serves:
+  - XII.CS.5.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v2a036xii-d1-2
+- id: ped.v2a036xii-d2-1
+  domain: D2
+  title: 'Cercetarea bazei materiale și a strategiilor de personalizare a parcursului de învățare'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.1
+- id: ped.v2a036xii-d2-2
+  domain: D2
+  title: 'Managementul documentelor clasei: de la înregistrarea progresului la măsuri de remediere și dezvoltare'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v2a036xii-d2-1
+- id: ped.v2a036xii-d2-3
+  domain: D2
+  title: Implicarea directă și sprijinul la clasă
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.3
+- id: ped.v2a036xii-d3-1
+  domain: D3
+  title: 'Asumarea rolului de învățător: Exercitarea autonomiei în proiectarea secvențelor didactice și managementul activității la clasă'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D3.1
+- id: ped.v2a036xii-d3-2
+  domain: D3
+  title: 'Elaborarea materialelor didactice inovatoare și designul instrumentelor de măsurare a competențelor'
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v2a036xii-d3-1
+- id: ped.v2a036xii-d3-3
+  domain: D3
+  title: 'Elaborarea proiectelor de lecție și optimizarea învățării'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v2a036xii-d3-2
+- id: ped.v2a036xii-d4-1
+  domain: D4
+  title: 'Evaluarea metacognitivă a experienței de practică: dezvoltarea capacității de autoreglare profesională'
+  serves:
+  - XII.CS.4.1
+  - XII.CS.4.2
+  covers:
+  - D4.1
+- id: ped.v2a036xii-d4-2
+  domain: D4
+  title: Designul portofoliului profesional și managementul imaginii de sine în cariera didactică
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D4.2

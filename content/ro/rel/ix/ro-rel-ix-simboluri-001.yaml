@@ -1,0 +1,115 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-gc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-simboluri-001
+title: Ce este un simbol?
+concepts:
+- rel.gc-d4-3
+misconceptions:
+- id: simbol-universal
+  description: Elevul crede că un simbol are același sens în orice cultură.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Balanța este un simbol des întâlnit în fața instanțelor. Ce reprezintă?
+  options:
+  - id: a
+    text: pacea
+    feedback: Pacea este reprezentată mai des de ramura de măslin.
+  - id: b
+    text: justiția
+  - id: c
+    text: trecerea timpului
+    feedback: Trecerea timpului este reprezentată de clepsidră.
+  answer:
+    correct:
+    - b
+  on_correct: Balanța simbolizează dreptatea.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Potrivește simbolul cu ideea pe care o reprezintă.
+  left:
+  - id: l1
+    text: Balanța
+  - id: l2
+    text: Ramura de măslin
+  - id: l3
+    text: Clepsidra
+  - id: l4
+    text: Inelul de nuntă
+  - id: l5
+    text: Crucea
+  right:
+  - id: r1
+    text: justiția
+  - id: r2
+    text: pacea
+  - id: r3
+    text: trecerea timpului
+  - id: r4
+    text: legământul
+  - id: r5
+    text: jertfa lui Hristos, în tradiția creștină
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+    - left: l5
+      right: r5
+  on_correct: Simbolurile trimit la idei și valori.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: Un **simbol** este un semn care trimite la o idee sau la o valoare. Simbolurile apar în artă și în arhitectură, inclusiv în cea religioasă (în tradiția creștină, de exemplu, crucea trimite la jertfa lui Hristos); sensul lor se învață din tradiție și din context și poate diferi de la o cultură la alta.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Care afirmație despre simboluri este corectă?
+  options:
+  - id: a
+    text: Un simbol are același sens în toate culturile
+    feedback: Același semn poate avea sensuri diferite în culturi diferite.
+    misconception: simbol-universal
+  - id: b
+    text: Un simbol trimite la o idee, iar sensul lui depinde de context
+  - id: c
+    text: Un simbol este doar o decorație, fără vreun înțeles
+    feedback: Simbolurile poartă un înțeles, nu sunt doar decor.
+  answer:
+    correct:
+    - b
+  on_correct: Sensul unui simbol se citește din tradiție și context.
+  review_card: true
+serves:
+- IX.CS.2.2

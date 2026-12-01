@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-design-nonformal-025-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-formele-educatiei-025-001
+title: Educația formală, nonformală și informală
+concepts:
+- ped.v2a025x-d1-1
+misconceptions:
+- id: formele-confundate
+  description: Elevul confundă cele trei forme de educație (formală, nonformală, informală) sau crede că educația nonformală este doar o activitate fără scop sau fără organizare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Un club de robotică funcționează după-amiaza, cu un facilitator și un program, dar fără note și fără examen. Ce formă de educație este?
+  options:
+  - id: a
+    text: Educație formală
+    feedback: Educația formală se desfășoară în sistemul școlar, cu curriculum, note și certificare.
+    misconception: formele-confundate
+  - id: b
+    text: Educație nonformală
+  - id: c
+    text: Educație informală
+    feedback: Educația informală apare spontan, în viața de zi cu zi, fără organizare prealabilă.
+    misconception: formele-confundate
+  answer:
+    correct:
+    - b
+  on_correct: Activitatea este organizată și are obiective, dar în afara curriculumului școlar și fără evaluare cu note.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Potrivește situația cu forma de educație.
+  left:
+  - id: l1
+    text: Lecția de matematică din orarul clasei
+  - id: l2
+    text: Atelier de teatru organizat de un ONG
+  - id: l3
+    text: Învățatul gătitului urmărind-o pe bunica
+  right:
+  - id: r1
+    text: educație formală
+  - id: r2
+    text: educație nonformală
+  - id: r3
+    text: educație informală
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Formele se deosebesc prin organizare, scop explicit și evaluare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Educația formală** este organizată în sistemul școlar, cu curriculum și certificare. **Educația nonformală** este organizată, cu obiective, dar în afara sistemului școlar (cluburi, ONG-uri, tabere). **Educația informală** se produce spontan, din experiența de zi cu zi. Cele trei forme se completează.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: O bibliotecă organizează lunar ateliere de lectură pentru adolescenți, cu obiective, dar fără note. Ce afirmație este corectă?
+  options:
+  - id: a
+    text: Nu este educație, fiindcă nu are note
+    feedback: Lipsa notelor nu înseamnă lipsa educației; învățarea poate fi organizată și evaluată prin feedback.
+    misconception: formele-confundate
+  - id: b
+    text: Este educație formală, fiindcă are program
+    feedback: Programul și obiectivele nu fac activitatea formală; formalul ține de sistemul școlar și de certificare.
+    misconception: formele-confundate
+  - id: c
+    text: Este o activitate nonformală care completează școala
+  answer:
+    correct:
+    - c
+  on_correct: Atelierele organizate în afara școlii, cu scopuri educative, sunt educație nonformală.
+  review_card: true
+serves:
+- X.CS.1.1

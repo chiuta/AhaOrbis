@@ -1,0 +1,230 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft-consultation programme (optional discipline 'Educație pentru viață: Alege! Acționează! Inspiră!', annex with blank order number, Dec 2025). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dpc-other-vii
+  country: RO
+  lang: ro
+  discipline: dpc
+  variant: other
+  title: 'Educație pentru viață: Alege! Acționează! Inspiră! (opțional), clasa a VII-a'
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (anexă la un ordin cu număr necompletat; copie publicată pe edupedu.ro, decembrie 2025)
+    document: 'Programa școlară pentru disciplina opțională Educație pentru viață: Alege! Acționează! Inspiră!, clasele a V-a – a VII-a (Anexa nr. 1 la ordinul ministrului educației și cercetării nr. ......../......, propusă pentru oferta națională)'
+    url: https://cdn.edupedu.ro/wp-content/uploads/2025/12/Programa_scolara_pentru_disciplina_optionala_Educatie_pentru_viata_Alege_Actioneaza_Inspira.pdf
+    order: ''
+    edition_label: optional-proposal-2025-12
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the copy published on edupedu.ro (December 2025). The title page says 'Anexa nr. 1 la ordinul ministrului educației și cercetării nr. ........./.........' (number blank) and 'propusă pentru oferta națională', hence status draft-consultation: a published proposal, not a confirmed approved text. Class VII only: the four general competences, the eight specific competences of this class (two per general competence; wording as printed, trailing colon removed) and the bulleted content items of the class VII table, assigned to the four domains by the cell layout (the domain labels are vertically centred, so the split follows the printed groups). Content items are cut before parentheses. Subject area: Consiliere și orientare, 1 hour per week (stated). Not extracted: examples of learning activities, methodological suggestions and evaluation modalities. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft."
+competente_generale:
+- id: CG.1
+  text: Adoptarea unui set solid de valori personale și de leadership, aplicabile în viața cotidiană
+- id: CG.2
+  text: Formarea capacității de a transforma intențiile în acțiuni prin asumarea responsabilității personale
+- id: CG.3
+  text: Aplicarea abilităților de influență pozitivă și de leadership colaborativ, în contexte școlare și extrașcolare
+- id: CG.4
+  text: Exersarea capacității de a depăși dificultăți, de a lua inițiativă și de a gândi critic în fața provocărilor vieții
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Conștientizarea valorilor personale esențiale pentru construirea unui profil de lider autentic
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Manifestarea valorilor proprii și a responsabilității în luarea deciziilor, în contexte școlare și extrașcolare
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Asumarea responsabilității pentru consecințele deciziilor proprii și adaptarea comportamentului în funcție de acestea
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Implicarea în proiecte individuale sau de grup, aplicând consecvent pași de acțiune de la intenție la rezultat
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Asumarea rolului de lider prin promovarea integrității, respectului și sprijinului reciproc în grupuri
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Dezvoltarea și exersarea abilităților de influență pozitivă și de coordonare a proiectelor școlare și extrașcolare
+- id: VII.CS.4.1
+  cg: CG.4
+  text: Manifestarea rezilienței și a inițiativei prin asumarea responsabilității într-un proiect personal sau de grup, în fața unor provocări reale
+- id: VII.CS.4.2
+  cg: CG.4
+  text: Realizarea unei analize critice și argumentate a unor situații complexe, anticipând consecințele pe termen scurt și lung ale deciziilor
+domenii:
+- id: D1
+  area: consiliere
+  title: Autocunoaștere și valori personale
+  items:
+  - Definirea leadershipului și identificarea propriilor puncte forte ca lider
+  - Fundamentarea pe valori – recunoașterea și aplicarea valorilor personale în deciziile zilnice
+  - Autoevaluarea caracterului și identificarea zonelor de dezvoltare
+  - Corelarea obiectivelor personale cu viziunea de viitor
+- id: D2
+  area: consiliere
+  title: Dezvoltare emoțională și socială – de la intenție la acțiune și responsabilitate personală
+  items:
+  - Asumarea responsabilității pentru impactul acțiunilor proprii asupra altora
+  - Exersarea empatiei și a ascultării active în relațiile interpersonale
+  - Gestionarea emoțiilor în contexte de conducere și colaborare
+  - Stabilirea de obiective concrete și urmărirea lor până la îndeplinire
+- id: D3
+  area: consiliere
+  title: Leadership – influență pozitivă și colaborare
+  items:
+  - Influența ca esență a leadership-ului – metode de a inspira și motiva
+  - Servirea și sprijinirea echipei ca element central al conducerii
+  - Munca în echipă – roluri, responsabilități și comunicare eficientă
+  - Dezvoltarea pasiunii și a implicării active în proiectele de grup
+- id: D4
+  area: consiliere
+  title: Rezistență și adaptare în fața provocărilor
+  items:
+  - Curajul de a lua decizii dificile și de a-ți susține convingerile
+  - Perseverența în atingerea obiectivelor în ciuda obstacolelor
+  - Înțelegerea și aplicarea lecțiilor din eșecuri și reușite
+  - Dezvoltarea unei mentalități orientate spre soluții și creștere continuă
+concepte:
+- id: dpc.z15epvvii-d1-1
+  domain: D1
+  title: Definirea leadershipului și identificarea propriilor puncte forte ca lider
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.1
+- id: dpc.z15epvvii-d1-2
+  domain: D1
+  title: Fundamentarea pe valori – recunoașterea și aplicarea valorilor personale în deciziile zilnice
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - dpc.z15epvvii-d1-1
+- id: dpc.z15epvvii-d1-3
+  domain: D1
+  title: Autoevaluarea caracterului și identificarea zonelor de dezvoltare
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - dpc.z15epvvii-d1-2
+- id: dpc.z15epvvii-d1-4
+  domain: D1
+  title: Corelarea obiectivelor personale cu viziunea de viitor
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - dpc.z15epvvii-d1-3
+- id: dpc.z15epvvii-d2-1
+  domain: D2
+  title: Asumarea responsabilității pentru impactul acțiunilor proprii asupra altora
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.1
+- id: dpc.z15epvvii-d2-2
+  domain: D2
+  title: Exersarea empatiei și a ascultării active în relațiile interpersonale
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - dpc.z15epvvii-d2-1
+- id: dpc.z15epvvii-d2-3
+  domain: D2
+  title: Gestionarea emoțiilor în contexte de conducere și colaborare
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - dpc.z15epvvii-d2-2
+- id: dpc.z15epvvii-d2-4
+  domain: D2
+  title: Stabilirea de obiective concrete și urmărirea lor până la îndeplinire
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - dpc.z15epvvii-d2-3
+- id: dpc.z15epvvii-d3-1
+  domain: D3
+  title: Influența ca esență a leadership-ului – metode de a inspira și motiva
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.1
+- id: dpc.z15epvvii-d3-2
+  domain: D3
+  title: Servirea și sprijinirea echipei ca element central al conducerii
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - dpc.z15epvvii-d3-1
+- id: dpc.z15epvvii-d3-3
+  domain: D3
+  title: Munca în echipă – roluri, responsabilități și comunicare eficientă
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - dpc.z15epvvii-d3-2
+- id: dpc.z15epvvii-d3-4
+  domain: D3
+  title: Dezvoltarea pasiunii și a implicării active în proiectele de grup
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - dpc.z15epvvii-d3-3
+- id: dpc.z15epvvii-d4-1
+  domain: D4
+  title: Curajul de a lua decizii dificile și de a-ți susține convingerile
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D4.1
+- id: dpc.z15epvvii-d4-2
+  domain: D4
+  title: Perseverența în atingerea obiectivelor în ciuda obstacolelor
+  serves:
+  - VII.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - dpc.z15epvvii-d4-1
+- id: dpc.z15epvvii-d4-3
+  domain: D4
+  title: Înțelegerea și aplicarea lecțiilor din eșecuri și reușite
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - dpc.z15epvvii-d4-2
+- id: dpc.z15epvvii-d4-4
+  domain: D4
+  title: Dezvoltarea unei mentalități orientate spre soluții și creștere continuă
+  serves:
+  - VII.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - dpc.z15epvvii-d4-3

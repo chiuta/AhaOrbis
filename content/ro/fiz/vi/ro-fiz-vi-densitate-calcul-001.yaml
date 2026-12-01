@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-vi-densitate-calcul-001
+title: 'Densitatea: masă și volum'
+lang: ro
+programme: ro-fiz-gimnaziu-vi
+grade: VI
+concepts:
+- fiz.d2-4
+serves:
+- VI.CS.4.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: densitate-masa
+  description: 'Elevul nu leagă masa de densitate: crede că, la volum egal, masa este aceeași sau mai mare pentru materialul „mai ușor”.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.4.1
+  difficulty: 1
+  prompt: Un cub de lemn și unul de fier au același volum. Care are masa mai mare?
+  options:
+  - id: a
+    text: cel de fier
+  - id: b
+    text: cel de lemn
+    feedback: Fierul are densitate mai mare.
+    misconception: densitate-masa
+  - id: c
+    text: au aceeași masă
+    feedback: Masa depinde de densitate.
+    misconception: densitate-masa
+  answer:
+    correct:
+    - a
+  on_correct: Densitatea fierului este mai mare.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.4.1
+  difficulty: 1
+  prompt: Un corp are masa **200 g** și volumul **50 cm³**. Care este densitatea, în g/cm³?
+  answer:
+    value: 4
+  verify:
+    sympy: 200/50
+  hints:
+  - Împarte masa la volum.
+  on_correct: ρ = m/V = 200/50 = 4 g/cm³.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.4.1
+  prompt: '**Densitatea** $\rho = m/V$ arată masa unității de volum. Unități: kg/m³ sau g/cm³.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.4.1
+  difficulty: 2
+  prompt: Un corp are densitatea **2 g/cm³** și volumul **30 cm³**. Care este masa lui, în g?
+  answer:
+    value: 60
+  verify:
+    sympy: 2*30
+  hints:
+  - Folosește $m = \rho V$.
+  on_correct: m = 2 · 30 = 60 g.
+  review_card: true

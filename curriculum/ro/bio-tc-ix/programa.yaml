@@ -1,0 +1,152 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (TC+CS annex read verbatim from the full text of MO Partea I nr. 4 bis/8.I.2026, anexa 35). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-bio-tc-ix
+  country: RO
+  lang: ro
+  discipline: bio
+  variant: tc+cs
+  title: Biologie, clasa a IX-a, TC/CS – filiera teoretică, profilul real, specializarea științe ale naturii
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Biologie, clasa a IX-a, trunchi comun (TC) și curriculum de specialitate (CS) – anexa nr. 35
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 35
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 35, class IX); the annex is one TC+CS document and the CS wording is shared by both columns. Weekly hours: TC 1 h, CS 2 h (field holds the TC hour). The five domain titles are verbatim; items are the sub-headings of the TC column (2.1, 2.2, 4.1-4.4) or a condensed title where the TC cell is a single bullet list (D1, D3, D5), so item wording is the project's condensation. Each concept covers all items of its domain (coarse). Variant is TC+CS (real, științe ale naturii); the id keeps the earlier outline name. Concept-to-CS links are the project's own layer."
+  hours_per_week:
+    IX: 1
+competente_generale:
+- id: CG.1
+  text: Investighează sisteme și procese biologice, pentru a forma abilități de cercetare și a evidenția știința ca proces de cunoaștere
+- id: CG.2
+  text: Interpretează date, informații și concepte științifice despre lumea vie pentru a elabora explicații bazate pe dovezi și a valoriza știința ca produs al cunoașterii
+- id: CG.3
+  text: Integrează potențialul inovativ și creativ al cunoașterii științifice pentru a propune soluții la probleme reale din lumea vie și din viața cotidiană
+- id: CG.4
+  text: Corelează date, informații și concepte științifice despre lumea vie pentru a exersa comunicarea în știință și în situații reale
+- id: CG.5
+  text: Valorifică potențialul transformativ al educației în științele biologice prin comportamente responsabile pentru protecția mediului și menținerea unui stil de viață sănătos
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Utilizează tehnici și metode de observare pentru a pune în evidență relația structură–funcție la diferite niveluri de integrare și organizare sistemică a lumii vii, diversitatea ecosistemelor și principiile de clasificare a organismelor vii
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Aplică metoda științifică pentru a pune în evidență relația structură–funcție la diferite niveluri de integrare și organizare sistemică a lumii vii, diversitatea ecosistemelor și principiile de clasificare a organismelor vii, pe baza unui protocol de lucru
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Organizează date și informații din surse variate pentru a documenta principiul relației structură–funcție în organizarea lumii vii, diversitatea și clasificarea organismelor, adaptările și relațiile lor în cadrul ecosistemelor
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Analizează date, informații și concepte științifice din surse variate pentru a elabora explicații bazate pe dovezi științifice privind principiul relației structură–funcție în organizarea lumii vii, diversitatea și clasificarea organismelor, adaptările și relațiile lor în cadrul ecosistemelor
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Formulează măsuri simple de acțiune împotriva declinului diversității speciilor și ecosistemelor pentru a sprijini conservarea acestora
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Propune modalități de utilizare responsabilă a aplicațiilor rezultate din cunoașterea lumii vii pentru a sprijini îmbunătățirea calității vieții și protecția ecosistemelor
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Prezintă materialele realizate utilizând informații și concepte științifice despre lumea vie pentru a exersa comunicarea științifică
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Elaborează mesaje argumentate despre aplicațiile practice rezultate din cunoașterea lumii vii pentru a sprijini valorizarea responsabilă a acestora și a combate dezinformarea pseudoștiințifică
+- id: IX.CS.5.1
+  cg: CG.5
+  text: Manifestă comportamente ecologice responsabile pentru conservarea diversității speciilor, a ecosistemelor și pentru utilizarea responsabilă a resurselor biologice
+- id: IX.CS.5.2
+  cg: CG.5
+  text: Demonstrează comportamente corecte pentru un stil de viață sănătos
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Știința ca proces
+  items:
+  - Metoda științifică. Etica cercetării. Observația și experimentul în biologie (condensat)
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Celula – unitate structurală și funcțională a lumii vii
+  items:
+  - 2.1. Moleculele vieții
+  - 2.2. Celula
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Niveluri de integrare și organizare a lumii vii
+  items:
+  - 'Niveluri de integrare: de la celulă la organism; niveluri de organizare: de la individ la biosferă (condensat)'
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Diversitatea și conservarea lumii vii
+  items:
+  - 4.1. Procariote. Domeniile Bacteria și Archaea
+  - 4.2. Domeniul Eukaryota
+  - 4.3. Educație pentru sănătate
+  - '4.4. Diversitatea vieții pe Pământ: valoare, vulnerabilități și responsabilitatea conservării'
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Impactul activităților umane asupra ecosistemelor
+  items:
+  - Prezența omului în mediu în era modernă; schimbările climatice; amprenta ecologică (condensat)
+concepte:
+- id: bio.stiinta-proces
+  domain: D1
+  title: Știința ca proces
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  covers:
+  - D1.1
+- id: bio.celula
+  domain: D2
+  title: Celula – unitate structurală și funcțională a lumii vii
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D2.1
+  - D2.2
+  prerequisites:
+  - bio.stiinta-proces
+- id: bio.niveluri
+  domain: D3
+  title: Niveluri de integrare și organizare a lumii vii
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D3.1
+  prerequisites:
+  - bio.celula
+- id: bio.diversitate
+  domain: D4
+  title: Diversitatea și conservarea lumii vii
+  serves:
+  - IX.CS.3.1
+  - IX.CS.5.1
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  prerequisites:
+  - bio.niveluri
+- id: bio.impact
+  domain: D5
+  title: Impactul activităților umane asupra ecosistemelor
+  serves:
+  - IX.CS.3.2
+  - IX.CS.4.2
+  - IX.CS.5.2
+  covers:
+  - D5.1
+  prerequisites:
+  - bio.diversitate

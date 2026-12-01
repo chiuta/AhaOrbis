@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-istoria-muzicii-si-forme-muzicale-281-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-ix-istoria-muzicii-si-forme-muzicale-281-001
+title: 'Structura programei: Istoria muzicii și forme muzicale, clasa a IX-a'
+concepts:
+- tmz.istoria-muzicii-si-forme-muzicale-281-ix-d2-2
+- tmz.istoria-muzicii-si-forme-muzicale-281-ix-d2-4
+- tmz.istoria-muzicii-si-forme-muzicale-281-ix-d4-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: La Istoria muzicii și forme muzicale, clasa a IX-a, o activitate urmărește competența specifică «Recunoaște caracteristicile definitorii ale genurilor artistice abordate, în funcție de elementele de limbaj specific analizându-le conform epocii și stilului artistic studiat» (IX.CS.2.1). Sub care competență generală o încadrează programa?
+  options:
+  - id: a
+    text: Valorifică identitatea culturală românească
+    feedback: Aceasta este CG.3; IX.CS.2.1 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: Analizează funcțiile sociale și culturale ale muzicii
+    feedback: Aceasta este CG.1; IX.CS.2.1 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Investighează genuri, stiluri, forme și tehnici muzicale
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: IX.CS.2.1 intră sub CG.2, adică «Investighează genuri, stiluri, forme și tehnici muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.3.3
+  difficulty: 2
+  prompt: Pregătești o fișă de lucru la Istoria muzicii și forme muzicale și vrei s-o legi de competența specifică «Analizează relația dintre muzica românească și contextul istoric, social și cultural în care s-a dezvoltat». Pe care competență generală din programa clasei a IX-a se sprijină ea (IX.CS.3.3)?
+  options:
+  - id: a
+    text: Valorifică identitatea culturală românească
+  - id: b
+    text: Investighează genuri, stiluri, forme și tehnici muzicale
+    feedback: Aceasta este CG.2; IX.CS.3.3 se leagă de CG.3.
+    misconception: cg-confundata
+  - id: c
+    text: Analizează funcțiile sociale și culturale ale muzicii
+    feedback: Aceasta este CG.1; IX.CS.3.3 se leagă de CG.3.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: Da, programa așază IX.CS.3.3 la CG.3 — «Valorifică identitatea culturală românească».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.3
+  prompt: 'Programa de **Istoria muzicii și forme muzicale** pentru clasa a IX-a (anexa nr. 281) leagă fiecare dintre cele 8 competențe specifice de una din cele 3 competențe generale. Disciplina are 1 oră pe săptămână în această clasă. Un exemplu de citire a codului: IX.CS.2.3 se află sub CG.2, iar ultima cifră (3) este numărul lui în grup. Programa mai împarte conținuturile în 5 domenii («Epoci muzicale», «Tehnici și scriituri muzicale, caracteristici de limbaj», «Genuri și forme muzicale în Renaștere și Baroc»); o temă nouă se așază mai întâi într-un domeniu, apoi se alege competența pe care o dezvoltă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.3
+  difficulty: 3
+  prompt: În programa clasei a IX-a la Istoria muzicii și forme muzicale, conținutul «polifonia instrumentală în baroc» este asociat unei singure competențe specifice. Care este aceea?
+  options:
+  - id: a
+    text: Analizează relația dintre muzica românească și contextul istoric, social și cultural în care s-a dezvoltat
+    feedback: IX.CS.3.3 nu este legată de conținutul «polifonia instrumentală în baroc»; programa leagă acest conținut de IX.CS.2.3.
+    misconception: cg-confundata
+  - id: b
+    text: Integrează fenomenul muzical în context cultural, artistic și istoric, evidențiind compozitori reprezentativi ai epocilor
+  - id: c
+    text: Identifică elemente morfologice în lucrări din perioadele studiate comparând elementele de limbaj muzical
+    feedback: IX.CS.2.2 nu este legată de conținutul «polifonia instrumentală în baroc»; programa leagă acest conținut de IX.CS.2.3.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Conținutul «polifonia instrumentală în baroc» se leagă de IX.CS.2.3: «Integrează fenomenul muzical în context cultural, artistic și istoric, evidențiind compozitori reprezentativi ai epocilor».'
+  review_card: true
+serves:
+- IX.CS.2.1
+- IX.CS.2.3
+- IX.CS.3.3

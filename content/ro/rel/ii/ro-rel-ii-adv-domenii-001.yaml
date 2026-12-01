@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-adv-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10advii-d1-1
+- rel.z10advii-d1-2
+- rel.z10advii-d3-1
+- rel.z10advii-d2-3
+id: ro-rel-ii-adv-domenii-001
+title: 'Domeniile programei de Religie (adventist de ziua a șaptea), clasa a II-a: unde se așază temele'
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - II.CS.1.1
+  difficulty: 1
+  prompt: 'Cultul adventist de ziua a șaptea, clasa a II-a: în ce domeniu de conținut al programei se studiază tema „Dumnezeu – Eliberator și Salvator”?'
+  options:
+  - id: a
+    text: Prezența lui Dumnezeu în mijlocul poporului Său
+    feedback: Domeniul „Prezența lui Dumnezeu în mijlocul poporului Său” (al treilea din programă) cuprinde alte teme, de exemplu „Un Dumnezeu prezent și implicat în viața familiei și societății”.
+    misconception: amestec-domenii
+  - id: b
+    text: Dumnezeu – Părintele nostru Creator și Eliberator
+  - id: c
+    text: Personajele biblice – experiențe minunate alături de Dumnezeu
+    feedback: Domeniul „Personajele biblice – experiențe minunate alături de Dumnezeu” (al doilea din programă) cuprinde alte teme, de exemplu „Principii de viață personală, familială și socială”.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programă, „Dumnezeu – Eliberator și Salvator” se află sub „Dumnezeu – Părintele nostru Creator și Eliberator”, alături de alte 4 teme.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - II.CS.1.2
+  difficulty: 2
+  prompt: Împarte cele patru teme între domeniile „Dumnezeu – Părintele nostru Creator și Eliberator” și „Personajele biblice – experiențe minunate alături de Dumnezeu”, după programa de Religie (cultul adventist de ziua a șaptea, clasa a II-a).
+  items:
+  - id: i1
+    text: Principii de viață personală, familială și socială
+  - id: i2
+    text: Moise – un slujitor credincios al eliberării
+  - id: i3
+    text: Principii de guvernare divină
+  - id: i4
+    text: Biblia – un „Mărgăritar” care ilustrează marile virtuți
+  categories:
+  - id: c1
+    text: Dumnezeu – Părintele nostru Creator și Eliberator
+  - id: c2
+    text: Personajele biblice – experiențe minunate alături de Dumnezeu
+  answer:
+    assign:
+      i1: c2
+      i2: c1
+      i3: c2
+      i4: c1
+  on_correct: Două teme („Biblia – un „Mărgăritar” care ilustrează marile virtuți”; „Moise – un slujitor credincios al eliberării”) țin de „Dumnezeu – Părintele nostru Creator și Eliberator”, iar celelalte două („Principii de viață personală, familială și socială”; „Principii de guvernare divină”) de „Personajele biblice – experiențe minunate alături de Dumnezeu”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - II.CS.1.1
+  prompt: 'În programa clasei (cultul adventist de ziua a șaptea, clasa a II-a) conținutul este împărțit în 4 domenii, cu 22 teme în total: „Dumnezeu – Părintele nostru Creator și Eliberator” (5 teme); „Personajele biblice – experiențe minunate alături de Dumnezeu” (4 teme); „Prezența lui Dumnezeu în mijlocul poporului Său” (7 teme); „Relația cu semenii – Domnul Iisus Hristos, Modelul suprem” (6 teme). Exemplu: „Un Dumnezeu prezent și implicat în viața familiei și societății” deschide domeniul „Prezența lui Dumnezeu în mijlocul poporului Său”, iar „Biruitori prin credință” îl încheie.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - II.CS.3.1
+  difficulty: 2
+  prompt: Care dintre aceste teme NU face parte din domeniul „Prezența lui Dumnezeu în mijlocul poporului Său” (programa clasei, cultul adventist de ziua a șaptea)?
+  options:
+  - id: a
+    text: Principii pentru viața personală și de familie
+  - id: b
+    text: Un Dumnezeu prezent și implicat în viața familiei și societății
+    feedback: Această temă face parte din domeniul „Prezența lui Dumnezeu în mijlocul poporului Său”, iar întrebarea cere tema care nu face parte din el.
+    misconception: amestec-domenii
+  - id: c
+    text: Dumnezeu în mijlocul poporului Său – Templul din pustie
+    feedback: Această temă face parte din domeniul „Prezența lui Dumnezeu în mijlocul poporului Său”, iar întrebarea cere tema care nu face parte din el.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - a
+  on_correct: „Principii pentru viața personală și de familie” este în domeniul „Personajele biblice – experiențe minunate alături de Dumnezeu”, nu în „Prezența lui Dumnezeu în mijlocul poporului Său”.
+serves:
+- II.CS.1.1
+- II.CS.1.2
+- II.CS.3.1

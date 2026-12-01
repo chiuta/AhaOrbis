@@ -1,0 +1,114 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-animatie-socio-educationala-048-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-obiectiv-grup-048-001
+title: Obiectivul și grupul țintă
+concepts:
+- ped.v3a048xi-d1-4
+- ped.v3a048xi-d3-1
+misconceptions:
+- id: conf-obiectiv-grup
+  description: Elevul crede că animația socio-educativă urmărește doar distracția sau notarea, nu implicarea grupului pornind de la obiectiv și grup țintă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce urmărește animația socio-educativă?
+  options:
+  - id: a
+    text: Doar distracția participanților, fără niciun scop educativ
+    feedback: 'Animația socio-educativă urmărește și un scop educativ și social, nu doar distracția.'
+    misconception: conf-obiectiv-grup
+  - id: b
+    text: Implicarea activă a grupului în activități cu scop educativ și social
+  - id: c
+    text: Notarea participanților la sfârșitul activității
+    feedback: 'Animația nu urmărește notarea participanților, ci implicarea lor activă.'
+    misconception: conf-obiectiv-grup
+  answer:
+    correct:
+    - b
+  on_correct: 'Animația socio-educativă implică activ grupul în activități cu scop educativ și social.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Obiectiv
+  - id: l2
+    text: Grup țintă
+  - id: l3
+    text: Joc de rol
+  - id: l4
+    text: Feedback
+  right:
+  - id: r1
+    text: ceea ce se urmărește prin activitate
+  - id: r2
+    text: persoanele cărora li se adresează activitatea
+  - id: r3
+    text: tehnică în care participanții exersează situații jucând roluri
+  - id: r4
+    text: informație oferită participanților despre desfășurarea activității
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: Animația socio-educativă pornește de la un **obiectiv** și de la un **grup țintă** bine cunoscut. Tehnicile (jocuri, jocuri de rol, ateliere) sunt alese pentru a implica grupul, iar **feedbackul** arată ce se poate îmbunătăți.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care este primul lucru pe care îl clarifici înainte să alegi o tehnică de animație?
+  options:
+  - id: a
+    text: Obiectivul și cine participă
+  - id: b
+    text: Culoarea materialelor
+    feedback: 'Culoarea materialelor este un detaliu secundar; tehnica se alege după obiectiv și grup.'
+    misconception: conf-obiectiv-grup
+  - id: c
+    text: Cât de repede se termină activitatea
+    feedback: 'Durata nu este primul criteriu; tehnica se alege după obiectiv și grupul țintă.'
+    misconception: conf-obiectiv-grup
+  answer:
+    correct:
+    - a
+  on_correct: 'Tehnica se alege după obiectiv și după grupul țintă.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

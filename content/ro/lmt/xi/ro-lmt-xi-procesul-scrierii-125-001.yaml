@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-germana-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-procesul-scrierii-125-001
+title: Etapele procesului de scriere
+concepts:
+- lmt.a125-d1-2
+misconceptions:
+- id: scrie-direct-final
+  description: Elevul crede că un text bun se scrie dintr-o dată, fără etape (planificare, redactare, revizuire), sau că o etapă o poate înlocui pe alta.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Care este ordinea corectă a etapelor procesului de scriere?
+  options:
+  - id: a
+    text: Planificare, redactare, revizuire.
+  - id: b
+    text: Revizuire, redactare, planificare.
+    feedback: Nu poți revizui ce nu ai scris.
+    misconception: scrie-direct-final
+  - id: c
+    text: Redactare, apoi doar planificare.
+    feedback: Planificarea vine înaintea redactării.
+    misconception: scrie-direct-final
+  answer:
+    correct:
+    - a
+  on_correct: Procesul de scriere are etapele planificare, redactare, revizuire.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Pune în ordine etapele.
+  items:
+  - id: e1
+    text: planificarea (idei, plan, surse)
+  - id: e2
+    text: redactarea unei prime variante
+  - id: e3
+    text: revizuirea textului (claritate, coerență)
+  - id: e4
+    text: versiunea finală
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Fiecare etapă pregătește următoarea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: 'Programa cuprinde planificarea și redactarea textelor (inclusiv elaborarea planurilor de scriere) și revizuirea lor, individual sau în echipă. Planul, cuvintele-cheie și schemele de text ajută la organizarea ideilor. În limba germană, etapele se numesc de obicei *Planen* (planificare), *Schreiben* (redactare) și *Überarbeiten* (revizuire).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: De ce faci un plan înainte de a scrie un text informativ?
+  options:
+  - id: a
+    text: Pentru că planul înlocuiește textul.
+    feedback: Planul pregătește textul, nu îl înlocuiește.
+    misconception: scrie-direct-final
+  - id: b
+    text: Pentru că revizuirea devine inutilă.
+    feedback: Revizuirea rămâne necesară.
+    misconception: scrie-direct-final
+  - id: c
+    text: Pentru a-ți organiza ideile și sursele.
+  answer:
+    correct:
+    - c
+  on_correct: Planul ordonează ideile înainte de redactare.
+  review_card: true
+serves:
+- XI.CS.1.2

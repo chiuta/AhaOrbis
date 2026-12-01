@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-rc-parabola-001
+title: Iudeea în vremea lui Isus
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: iudeea-independenta
+  description: Elevul crede că Iudeea din vremea lui Isus era un stat independent, fără stăpânire romană.
+- id: farisei-saducei-identici
+  description: Elevul crede că fariseii și saducheii erau același grup, cu aceleași convingeri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cine guverna Iudeea la procesul lui Isus?
+  options:
+  - id: a
+    text: Un rege evreu independent, fără control roman
+    feedback: Iudeea era sub administrare romană.
+    misconception: iudeea-independenta
+  - id: b
+    text: Marele preot Caiafa, singurul conducător
+    feedback: Caiafa avea autoritate religioasă, dar prefectul roman avea puterea politică.
+  - id: c
+    text: Poncius Pilat, prefect roman
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Poncius Pilat era prefectul roman al Iudeei.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care grup nega învierea morților, potrivit Faptelor Apostolilor 23:8?
+  options:
+  - id: a
+    text: Fariseii, pioși și legați de Lege
+    feedback: Fariseii credeau în înviere.
+    misconception: farisei-saducei-identici
+  - id: b
+    text: Saducheii
+  - id: c
+    text: Zeloții, mișcarea de rezistență
+    feedback: Textul vorbește despre farisei și saduchei, nu despre zeloți.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: saducheii, apropiați de preoția Templului, negau învierea.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Noul Testament s-a născut într-o lume anume: Iudeea era provincie romană, cu taxe și garnizoane; Templul din Ierusalim și sinagogile erau centrele vieții religioase; existau grupări ca fariseii, saducheii, esenienii și zeloții. În viața de zi cu zi se vorbea aramaica, iar greaca era limba comună a comerțului; de aceea Noul Testament a fost scris în greacă. Cunoașterea contextului ajută la înțelegerea textelor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Cum a ajutat contextul roman și grec răspândirea Evangheliei?
+  options:
+  - id: a
+    text: Drumurile romane și greaca comună au înlesnit misiunea
+  - id: b
+    text: Imperiul a sprijinit activ creștinismul din primul secol
+    feedback: Primii creștini au fost persecutați în Imperiul Roman.
+  - id: c
+    text: Toți citeau Noul Testament în limba aramaică, limba lui Isus
+    feedback: Noul Testament a fost scris în greacă.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Pax Romana, drumurile și greaca au înlesnit misiunea.'
+  review_card: true
+serves:
+- XI.CS.1.1

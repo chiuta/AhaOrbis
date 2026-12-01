@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-viii-cde-lucrarea-001
+title: Lucrarea Sfintei Treimi în programa clasei a VIII-a
+lang: ro
+programme: ro-rel-cde-gimnaziu-viii
+grade: VIII
+concepts:
+- rel.viii-d1-4
+- rel.viii-d1-5
+- rel.viii-d1-6
+serves:
+- VIII.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: pers
+  description: Elevul amestecă lucrările Persoanelor Sfintei Treimi.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: 'Despre ce Persoană a Sfintei Treimi spune programa: „se jertfește, mântuiește, domnește”?'
+  options:
+  - id: a
+    text: Tatăl Ceresc
+    feedback: Pentru Tatăl, programa vorbește despre lege, iubirea lumii și daruri.
+    misconception: pers
+  - id: b
+    text: Fiul Divin
+  - id: c
+    text: Duhul Sfânt
+    feedback: Pentru Duhul Sfânt, programa vorbește despre regenerare, energizare și sfințire.
+    misconception: pers
+  answer:
+    correct:
+    - b
+  on_correct: Aceasta este lucrarea Fiului Divin.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VIII.CS.1.1
+  difficulty: 2
+  prompt: Potrivește Persoana Sfintei Treimi cu lucrarea ei din programă.
+  left:
+  - id: l1
+    text: Tatăl Ceresc
+  - id: l2
+    text: Fiul Divin
+  - id: l3
+    text: Duhul Sfânt
+  right:
+  - id: r1
+    text: lege, iubește lumea, dă daruri
+  - id: r2
+    text: se jertfește, mântuiește, domnește
+  - id: r3
+    text: regenerează, energizează, sfințește
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Programa descrie lucrarea fiecărei Persoane a Sfintei Treimi.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.1.1
+  prompt: Programa clasei a VIII-a descrie lucrarea **Tatălui Ceresc**, a **Fiului Divin** și a **Duhului Sfânt** în cadrul învățăturii despre Sfânta Treime.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: Cine „regenerează, energizează, sfințește”?
+  options:
+  - id: a
+    text: Tatăl Ceresc
+    feedback: Pentru Tatăl, programa vorbește despre lege, iubirea lumii și daruri.
+    misconception: pers
+  - id: b
+    text: Fiul Divin
+    feedback: Pentru Fiul, programa vorbește despre jertfă, mântuire și domnie.
+    misconception: pers
+  - id: c
+    text: Duhul Sfânt
+  answer:
+    correct:
+    - c
+  on_correct: Aceasta este lucrarea Duhului Sfânt.
+  review_card: true

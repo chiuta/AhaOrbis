@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-productie-media-97-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-097-frecventa-sunet-001
+title: Frecvența și perioada unui semnal sonor
+concepts:
+- prf.097x-d2-1
+misconceptions:
+- id: hz-unitate
+  description: Elevul confundă frecvența (Hz) cu intensitatea sunetului (dB).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: În ce unitate se măsoară frecvența unui sunet?
+  options:
+  - id: a
+    text: Decibel (dB)
+    feedback: Decibelul exprimă nivelul de intensitate, nu frecvența.
+    misconception: hz-unitate
+  - id: b
+    text: Watt (W)
+    feedback: Watt este unitatea de putere.
+  - id: c
+    text: Hertz (Hz)
+  answer:
+    correct:
+    - c
+  on_correct: Frecvența se măsoară în hertzi.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Un semnal sonor are **50** de perioade pe secundă. Care este perioada lui, în **ms**?
+  answer:
+    value: 20
+  verify:
+    sympy: 1000/50
+  hints:
+  - $T = 1/f$; transformă secundele în milisecunde.
+  on_correct: $T = 1/50 = 0{,}02$ s = 20 ms.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: '**Frecvența** $f$ (Hz) și **perioada** $T$ (s) sunt legate prin $T = 1/f$. Urechea umană percepe, aproximativ, sunete între **20 Hz și 20 kHz**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Dacă frecvența unui sunet crește, cum se modifică înălțimea percepută?
+  options:
+  - id: a
+    text: Sunetul devine mai înalt (mai acut)
+  - id: b
+    text: Sunetul devine mai grav
+    feedback: Frecvența mai mare corespunde unui sunet mai acut.
+  - id: c
+    text: Înălțimea nu depinde de frecvență
+    feedback: Înălțimea percepută depinde în primul rând de frecvență.
+  answer:
+    correct:
+    - a
+  on_correct: O frecvență mai mare înseamnă sunet mai acut.
+  review_card: true
+serves:
+- X.CS.2.1

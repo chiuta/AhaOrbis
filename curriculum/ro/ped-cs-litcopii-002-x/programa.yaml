@@ -1,0 +1,338 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-litcopii-002-x
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Limba și literatura română – Literatură pentru copii, clasa a X-a (CS, profil pedagogic)
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 2: Programa școlară pentru disciplina Limba și literatura română – Literatură pentru copii, clasa a X-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_002_Literatur%C4%83_pentru_copii_CS_CLX_CS_Pedagogic_Ed_timpurie_Primar.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 2 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (restored to the full wording of the source where the source text could be matched; sub-items kept inside the item). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Intended for: specializările educație timpurie și pedagogia învățământului primar. The annex states no hours per week in the text read; the field is omitted. The lesson is AI-drafted and unreviewed; a teacher-training practitioner must review it. Weekly hours read on 2026-11-30 from the 'Precizări privind curriculumul de specialitate (CS)' table of the cadre plan for filiera vocațională, profil pedagogic, OMEC 4350/20.06.2025 (annexes 17 and 18, row Limba și literatura română, class X, Literatură pentru copii: 1). Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+  hours_per_week:
+    X: 1
+competente_generale:
+- id: CG.1
+  text: Receptarea textelor literare pentru copii, inclusiv în format digital și multimodal, în scopul evidențierii valorilor educative, a temelor și a particularităților stilistice.
+- id: CG.2
+  text: Elaborarea de texte diverse, originale și adaptate, prin utilizarea resurselor tradiționale și digitale, pentru dezvoltarea expresivității și a creativității.
+- id: CG.3
+  text: Exersarea gândirii critice și reflexive în interpretarea textelor literare pentru copii, în procesul dezvoltării personale și sociale prin lectură.
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Identificarea particularităților de gen, specie și structură ale textelor literare pentru copii, pentru înțelegerea specificului estetic și tematic al acestora
+- id: X.CS.1.2
+  cg: CG.1
+  text: Analizarea mesajului educativ, etic și valoric al textelor literare pentru copii, pentru formarea unei receptări critice și reflexive
+- id: X.CS.1.3
+  cg: CG.1
+  text: Corelarea textelor literare pentru copii cu domenii conexe (psihologie, pedagogie, arte etc.), pentru dezvoltarea exprimării artistice, a creativității și a competențelor de comunicare
+- id: X.CS.2.1
+  cg: CG.2
+  text: Analizarea critică a poveștilor digitale și a produselor media destinate copiilor, pentru înțelegerea relației dintre textul literar și adaptările sale multimodale
+- id: X.CS.2.2
+  cg: CG.2
+  text: Argumentarea rolului literaturii pentru copii, pentru formarea valorilor morale, culturale și a identității personale
+- id: X.CS.2.3
+  cg: CG.2
+  text: Utilizarea strategiilor adecvate de creare și adaptare a textelor literare pentru copii, pentru producerea unor texte originale, expresive și adecvate contextului educațional
+- id: X.CS.3.1
+  cg: CG.3
+  text: Utilizarea lecturii literare pentru copii ca instrument de reflecție personală, pentru dezvoltarea competențelor socio-emoționale și a capacității de raportare a experiențelor proprii la textele studiate
+- id: X.CS.3.2
+  cg: CG.3
+  text: Analizarea mesajelor din textele literare pentru copii, pentru dezvoltarea competențelor de învățare colaborativă.
+- id: X.CS.3.3
+  cg: CG.3
+  text: Evaluarea critică și argumentată a textelor literare pentru copii, pentru asumarea responsabilității etice în actul lecturii și adecvarea mesajului la particularitățile de vârstă ale copiilor.
+domenii:
+- id: D1
+  area: om-societate
+  title: Conceptul de literatură pentru
+  items:
+  - Specificul literaturii pentru copii
+  - Genuri și specii literare accesibile copiilor
+  - Teme literare accesibile copiilor
+  - Valori morale și culturale în literatura pentru copii
+  - Literatura pentru copii în mediul online
+- id: D2
+  area: om-societate
+  title: Literatură română clasică pentru copii
+  items:
+  - 'creația populară (folclorul literar: basmul popular, legenda, poezia obiceiurilor; folclorul copiilor: recitative, numărători etc.)'
+  - 'texte lirice – teme: copilărie, natură, viețuitoare, de inspirație istorică etc.'
+  - 'texte narative (în versuri sau în proză: fabula, schița, povestirea, romanul pentru și despre copii, legendă, basm cult, snoavă etc.)'
+  - 'teatrul pentru copii Notă. Se vor studia: un text din creația populară, două texte lirice pe teme diferite, trei texte narative și dramatice (integral sau fragmente).'
+- id: D3
+  area: om-societate
+  title: Literatură română contemporană pentru copii
+  items:
+  - texte lirice pe teme diferite (copilărie, natură, viețuitoare, de inspirație istorică etc.)
+  - texte narative (în versuri sau în proză) Notă. Se vor studia două texte lirice pe teme diferite și două texte narative (integral sau fragmente).
+- id: D4
+  area: om-societate
+  title: Literatură universală clasică pentru copii
+  items:
+  - textul narativ (teme, valori, specii narative, elemente de structură și limbaj etc.) Notă. Se vor studia două texte narative (integral sau fragmente).
+- id: D5
+  area: om-societate
+  title: Literatură universală modernă și contemporană
+  items:
+  - 'texte lirice (elemente ludice în poezie: limbaj, versificație, lumi imaginate etc.)'
+  - 'texte narative (în versuri sau în proză): valori morale și grupări tematice Notă. Se vor studia trei texte (lirice, narative, în versuri sau în proză, integral sau fragmente).'
+- id: D6
+  area: om-societate
+  title: Texte destinate educației timpurii și școlarilor mici
+  items:
+  - povestiri, texte suport pentru memorare/memorizare, lucrul cu cartea, citire de imagini
+  - jocuri de cuvinte, jocuri verbal-imitative, exerciții onomatopeice
+- id: D7
+  area: om-societate
+  title: Texte media și multimodale
+  items:
+  - Audiobookuri, filme de animație, povești digitale interactive.
+  - Povești digitale, benzi desenate educative, aplicații de lectură interactivă.
+- id: D8
+  area: om-societate
+  title: Elemente transdisciplinare
+  items:
+  - Literatura pentru copii și pedagogia jocului.
+  - Literatura pentru copii și artele vizuale – ilustrație, afiș, poster etc.
+  - Literatura pentru copii și artele spectacolului – dramatizare, joc de rol, storytelling, storyboard, desen animat, booktrailer, film, teatru de păpuși, teatru de umbre etc.
+  - Literatura pentru copii și muzică – cântece inspirate din basme.
+concepte:
+- id: ped.v1a002x-d1-1
+  domain: D1
+  title: Specificul literaturii pentru copii
+  serves:
+  - X.CS.1.1
+  - X.CS.2.3
+  covers:
+  - D1.1
+- id: ped.v1a002x-d1-2
+  domain: D1
+  title: Genuri și specii literare accesibile copiilor
+  serves:
+  - X.CS.1.2
+  - X.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v1a002x-d1-1
+- id: ped.v1a002x-d1-3
+  domain: D1
+  title: Teme literare accesibile copiilor
+  serves:
+  - X.CS.1.3
+  - X.CS.3.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v1a002x-d1-2
+- id: ped.v1a002x-d1-4
+  domain: D1
+  title: Valori morale și culturale în literatura pentru copii
+  serves:
+  - X.CS.2.1
+  - X.CS.3.3
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v1a002x-d1-3
+- id: ped.v1a002x-d1-5
+  domain: D1
+  title: Literatura pentru copii în mediul online
+  serves:
+  - X.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - ped.v1a002x-d1-4
+- id: ped.v1a002x-d2-1
+  domain: D2
+  title: 'creația populară (folclorul literar: basmul popular, legenda, poezia obiceiurilor; folclorul copiilor: recitative, numărători etc.)'
+  serves:
+  - X.CS.1.1
+  - X.CS.2.2
+  - X.CS.3.3
+  covers:
+  - D2.1
+- id: ped.v1a002x-d2-2
+  domain: D2
+  title: 'texte lirice – teme: copilărie, natură, viețuitoare, de inspirație istorică etc.'
+  serves:
+  - X.CS.1.2
+  - X.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v1a002x-d2-1
+- id: ped.v1a002x-d2-3
+  domain: D2
+  title: 'texte narative (în versuri sau în proză: fabula, schița, povestirea, romanul pentru și despre copii, legendă, basm cult, snoavă etc.)'
+  serves:
+  - X.CS.1.3
+  - X.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v1a002x-d2-2
+- id: ped.v1a002x-d2-4
+  domain: D2
+  title: 'teatrul pentru copii Notă. Se vor studia: un text din creația populară, două texte lirice pe teme diferite, trei texte narative și dramatice (integral sau fragmente).'
+  serves:
+  - X.CS.2.1
+  - X.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v1a002x-d2-3
+- id: ped.v1a002x-d3-1
+  domain: D3
+  title: texte lirice pe teme diferite (copilărie, natură, viețuitoare, de inspirație istorică etc.)
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  - X.CS.2.2
+  - X.CS.3.1
+  - X.CS.3.3
+  covers:
+  - D3.1
+- id: ped.v1a002x-d3-2
+  domain: D3
+  title: texte narative (în versuri sau în proză) Notă. Se vor studia două texte lirice pe teme diferite și două texte narative (integral sau fragmente).
+  serves:
+  - X.CS.1.2
+  - X.CS.2.1
+  - X.CS.2.3
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v1a002x-d3-1
+- id: ped.v1a002x-d4-1
+  domain: D4
+  title: textul narativ (teme, valori, specii narative, elemente de structură și limbaj etc.) Notă. Se vor studia două texte narative (integral sau fragmente).
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  - X.CS.1.3
+  - X.CS.2.1
+  - X.CS.2.2
+  - X.CS.2.3
+  - X.CS.3.1
+  - X.CS.3.2
+  - X.CS.3.3
+  covers:
+  - D4.1
+- id: ped.v1a002x-d5-1
+  domain: D5
+  title: 'texte lirice (elemente ludice în poezie: limbaj, versificație, lumi imaginate etc.)'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  - X.CS.2.2
+  - X.CS.3.1
+  - X.CS.3.3
+  covers:
+  - D5.1
+- id: ped.v1a002x-d5-2
+  domain: D5
+  title: 'texte narative (în versuri sau în proză): valori morale și grupări tematice Notă. Se vor studia trei texte (lirice, narative, în versuri sau în proză, integral sau fragmente).'
+  serves:
+  - X.CS.2.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v1a002x-d5-1
+- id: ped.v1a002x-d6-1
+  domain: D6
+  title: povestiri, texte suport pentru memorare/memorizare, lucrul cu cartea, citire de imagini
+  serves:
+  - X.CS.2.3
+  covers:
+  - D6.1
+- id: ped.v1a002x-d6-2
+  domain: D6
+  title: jocuri de cuvinte, jocuri verbal-imitative, exerciții onomatopeice
+  serves:
+  - X.CS.1.2
+  - X.CS.2.1
+  - X.CS.2.3
+  - X.CS.3.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ped.v1a002x-d6-1
+- id: ped.v1a002x-d7-1
+  domain: D7
+  title: Audiobookuri, filme de animație, povești digitale interactive.
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  - X.CS.2.2
+  - X.CS.3.1
+  - X.CS.3.3
+  covers:
+  - D7.1
+- id: ped.v1a002x-d7-2
+  domain: D7
+  title: Povești digitale, benzi desenate educative, aplicații de lectură interactivă.
+  serves:
+  - X.CS.2.1
+  covers:
+  - D7.2
+  prerequisites:
+  - ped.v1a002x-d7-1
+- id: ped.v1a002x-d8-1
+  domain: D8
+  title: Literatura pentru copii și pedagogia jocului.
+  serves:
+  - X.CS.1.1
+  - X.CS.2.2
+  - X.CS.3.3
+  covers:
+  - D8.1
+- id: ped.v1a002x-d8-2
+  domain: D8
+  title: Literatura pentru copii și artele vizuale – ilustrație, afiș, poster etc.
+  serves:
+  - X.CS.1.2
+  - X.CS.2.3
+  covers:
+  - D8.2
+  prerequisites:
+  - ped.v1a002x-d8-1
+- id: ped.v1a002x-d8-3
+  domain: D8
+  title: Literatura pentru copii și artele spectacolului – dramatizare, joc de rol, storytelling, storyboard, desen animat, booktrailer, film, teatru de păpuși, teatru de umbre etc.
+  serves:
+  - X.CS.1.1
+  covers:
+  - D8.3
+  prerequisites:
+  - ped.v1a002x-d8-2
+- id: ped.v1a002x-d8-4
+  domain: D8
+  title: Literatura pentru copii și muzică – cântece inspirate din basme.
+  serves:
+  - X.CS.2.1
+  - X.CS.3.2
+  covers:
+  - D8.4
+  prerequisites:
+  - ped.v1a002x-d8-3

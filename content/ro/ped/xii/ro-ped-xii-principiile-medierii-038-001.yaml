@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-mediere-scolara-038-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-principiile-medierii-038-001
+title: Principiile medierii
+concepts:
+- ped.v2a038xii-d1-1
+misconceptions:
+- id: principii-mediere
+  description: Elevul confundă imparțialitatea mediatorului cu confidențialitatea.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Mediatorul nu ia partea niciunui elev. Ce principiu respectă?
+  options:
+  - id: a
+    text: Confidențialitatea
+    feedback: Confidențialitatea înseamnă că discuțiile nu sunt dezvăluite altora.
+    misconception: principii-mediere
+  - id: b
+    text: Obligativitatea
+    feedback: Medierea se bazează pe acceptarea participanților.
+  - id: c
+    text: Imparțialitatea
+  answer:
+    correct:
+    - c
+  on_correct: A nu lua partea nimănui este imparțialitatea.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Potrivește principiul cu sensul lui.
+  left:
+  - id: l1
+    text: Imparțialitate
+  - id: l2
+    text: Confidențialitate
+  - id: l3
+    text: Voluntariat
+  - id: l4
+    text: Neutralitate față de soluție
+  right:
+  - id: r1
+    text: mediatorul nu favorizează o parte
+  - id: r2
+    text: ce se discută nu este dezvăluit altora
+  - id: r3
+    text: părțile acceptă să participe
+  - id: r4
+    text: mediatorul nu impune rezultatul
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Principiile protejează încrederea în proces.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Principii ale medierii: **imparțialitatea**, **confidențialitatea**, **caracterul voluntar** și **neutralitatea** față de rezultat. Ele creează încrederea necesară ca părțile să dialogheze și să găsească singure soluția.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Un elev îl roagă pe mediator să povestească colegilor ce a spus celălalt participant. Ce ar trebui să facă mediatorul?
+  options:
+  - id: a
+    text: Să povestească, pentru a ajuta clasa
+    feedback: Dezvăluirea ar încălca încrederea participanților.
+  - id: b
+    text: Să refuze, păstrând confidențialitatea
+  - id: c
+    text: Să povestească doar jumătate
+    feedback: Confidențialitatea nu se respectă parțial.
+  answer:
+    correct:
+    - b
+  on_correct: Mediatorul păstrează confidențialitatea discuțiilor.
+  review_card: true
+serves:
+- XII.CS.1.1

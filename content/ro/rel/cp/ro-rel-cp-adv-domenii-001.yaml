@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-adv-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10advcp-d1-1
+- rel.z10advcp-d1-2
+- rel.z10advcp-d3-1
+id: ro-rel-cp-adv-domenii-001
+title: 'Domeniile programei de Religie (adventist de ziua a șaptea), clasa pregătitoare: unde se așază temele'
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.1.1
+  difficulty: 1
+  prompt: În programa de Religie (cultul adventist de ziua a șaptea, clasa pregătitoare), tema „Cine sunt eu” face parte din domeniul...
+  options:
+  - id: a
+    text: Personajele biblice – experiențe minunate alături de Dumnezeu
+    feedback: 'Nu: în domeniul „Personajele biblice – experiențe minunate alături de Dumnezeu” se află, de exemplu, „Primii oameni pe pământ și familiile lor”; tema „Cine sunt eu” este în „Dumnezeu – Părintele nostru Creator și Eliberator”.'
+    misconception: amestec-domenii
+  - id: b
+    text: Prezența lui Dumnezeu în mijlocul poporului Său
+    feedback: 'Nu: în domeniul „Prezența lui Dumnezeu în mijlocul poporului Său” se află, de exemplu, „Dumnezeu și experiențele noastre de viață”; tema „Cine sunt eu” este în „Dumnezeu – Părintele nostru Creator și Eliberator”.'
+    misconception: amestec-domenii
+  - id: c
+    text: Dumnezeu – Părintele nostru Creator și Eliberator
+  answer:
+    correct:
+    - c
+  on_correct: „Cine sunt eu” este o temă din domeniul „Dumnezeu – Părintele nostru Creator și Eliberator”, primul domeniu al programei clasei.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - CS.1.2
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: De unde venim?
+  - id: i2
+    text: Primii oameni pe pământ și familiile lor
+  - id: i3
+    text: Tatăl nostru
+  - id: i4
+    text: Virtuțile creștine, ilustrate în viața primilor oameni pe pământ Adam, Enoh, Noe
+  categories:
+  - id: c1
+    text: Dumnezeu – Părintele nostru Creator și Eliberator
+  - id: c2
+    text: Personajele biblice – experiențe minunate alături de Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: '„Dumnezeu – Părintele nostru Creator și Eliberator”: Tatăl nostru; De unde venim?. „Personajele biblice – experiențe minunate alături de Dumnezeu”: Primii oameni pe pământ și familiile lor; Virtuțile creștine, ilustrate în viața primilor oameni pe pământ Adam, Enoh, Noe.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - CS.1.1
+  - CS.2.1
+  prompt: 'Programa de Religie (cultul adventist de ziua a șaptea, clasa pregătitoare) are 4 domenii de conținut, în ordine: „Dumnezeu – Părintele nostru Creator și Eliberator” (6 teme); „Personajele biblice – experiențe minunate alături de Dumnezeu” (6 teme); „Prezența lui Dumnezeu în mijlocul poporului Său” (3 teme); „Relația cu semenii – Domnul Iisus Hristos, Modelul suprem” (3 teme). Domeniul „Prezența lui Dumnezeu în mijlocul poporului Său” începe cu tema „Dumnezeu și experiențele noastre de viață” și se încheie cu tema „Prezența lui Dumnezeu în viața noastră personală, a familiei și a prietenilor”. Când planifici o lecție, încadrează mai întâi tema în domeniul ei.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - CS.1.1
+  - CS.2.1
+  difficulty: 2
+  prompt: Care dintre aceste teme aparține domeniului „Prezența lui Dumnezeu în mijlocul poporului Său”?
+  options:
+  - id: a
+    text: Eu, familia și societatea
+    feedback: Tema „Eu, familia și societatea” este în domeniul „Relația cu semenii – Domnul Iisus Hristos, Modelul suprem”, nu în „Prezența lui Dumnezeu în mijlocul poporului Său”.
+    misconception: amestec-domenii
+  - id: b
+    text: Dumnezeu, Creatorul tuturor lucrurilor
+    feedback: Tema „Dumnezeu, Creatorul tuturor lucrurilor” este în domeniul „Dumnezeu – Părintele nostru Creator și Eliberator”, nu în „Prezența lui Dumnezeu în mijlocul poporului Său”.
+    misconception: amestec-domenii
+  - id: c
+    text: Dumnezeu și experiențele noastre de viață
+  answer:
+    correct:
+    - c
+  on_correct: „Dumnezeu și experiențele noastre de viață” este o temă a domeniului „Prezența lui Dumnezeu în mijlocul poporului Său”, al treilea domeniu din programă.
+serves:
+- CS.1.1
+- CS.1.2
+- CS.2.1

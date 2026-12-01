@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-rel-v-decalog-reguli-001
+title: Decalogul și regulile de zi cu zi
+lang: ro
+programme: ro-rel-orv-gimnaziu-v
+grade: V
+concepts:
+- rel.v-d2-1
+serves:
+- V.CS.2.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: persoane
+  description: Elevul confundă personajele din Vechiul Testament.
+- id: termen
+  description: Elevul reține „zece” dar nu și ce anume.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.2.1
+  difficulty: 1
+  prompt: Cine a primit Decalogul pe Muntele Sinai, potrivit Vechiului Testament?
+  options:
+  - id: a
+    text: Moise
+  - id: b
+    text: David
+    feedback: David este regele poporului Israel, nu cel care a primit Decalogul.
+    misconception: persoane
+  - id: c
+    text: Noe
+    feedback: Noe este legat de potop și de legământ.
+    misconception: persoane
+  answer:
+    correct:
+    - a
+  on_correct: Potrivit Vechiului Testament, Decalogul a fost primit de Moise.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - V.CS.2.1
+  difficulty: 2
+  prompt: Așază comportamentele în categoria potrivită, în raport cu porunca „Cinstește pe tatăl tău și pe mama ta”.
+  items:
+  - id: i1
+    text: Îți ajuți părinții la treburile casei
+  - id: i2
+    text: Răspunzi obraznic părinților
+  - id: i3
+    text: Asculți un sfat al părinților
+  categories:
+  - id: c1
+    text: În acord
+  - id: c2
+    text: Nu în acord
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+  on_correct: Respectul față de părinți se vede în fapte de zi cu zi.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.1
+  prompt: '**Decalogul** (cele zece porunci) este, potrivit Vechiului Testament, un set de reguli date lui Moise; poate fi folosit ca reper pentru comportamentul din familie, din școală și din comunitate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.2.1
+  difficulty: 1
+  prompt: Ce înseamnă cuvântul **Decalog**?
+  options:
+  - id: a
+    text: Zece zile
+    feedback: „Deca” înseamnă zece, dar este vorba de porunci.
+    misconception: termen
+  - id: b
+    text: Zece porunci
+  - id: c
+    text: Zece cărți
+    feedback: 'Decalogul nu înseamnă zece cărți: „deca” înseamnă zece, iar „logos” înseamnă cuvânt, adică zece cuvinte (porunci).'
+  answer:
+    correct:
+    - b
+  on_correct: Decalog = zece cuvinte / porunci.
+  review_card: true

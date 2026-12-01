@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-geo-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-geo-vi-scara-hartii-001
+title: 'Scara hărții: câți kilometri sunt pe teren?'
+concepts:
+- geo.vi-d1-3
+- geo.vi-d1-2
+misconceptions:
+- id: zerouri
+  description: Elevul greșește numărul de zerouri la transformarea centimetrilor în kilometri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.2.3
+  difficulty: 1
+  prompt: 'La scara **1:100 000**, 1 cm pe hartă corespunde pe teren la:'
+  options:
+  - id: a
+    text: 1 km
+  - id: b
+    text: 100 m
+    feedback: '100 m ar corespunde scării 1:10 000: aici 100 000 cm = 1 km.'
+    misconception: zerouri
+  - id: c
+    text: 10 km
+    feedback: 10 km ar corespunde scării 1:1 000 000.
+  answer:
+    correct:
+    - a
+  on_correct: 100 000 cm = 1000 m = 1 km.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.2.3
+  difficulty: 2
+  prompt: Pe o hartă la scara **1:500 000**, distanța dintre două orașe este de **4 cm**. Care este distanța pe teren, în km?
+  answer:
+    value: 20
+  verify:
+    sympy: 4*500000/100000
+  hints:
+  - Înmulțește 4 cm cu 500 000, apoi împarte la 100 000 pentru km.
+  on_correct: $4\cdot 500\,000 = 2\,000\,000$ cm $=20$ km.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.3.1
+  prompt: '**Scara numerică 1:N** înseamnă că 1 cm pe hartă reprezintă N cm pe teren. Distanța pe teren = distanța pe hartă × N; 100 000 cm = 1 km.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.3.1
+  difficulty: 2
+  prompt: La scara **1:200 000**, două localități sunt la **7,5 cm** pe hartă. Care este distanța pe teren, în km?
+  answer:
+    value: 15
+  verify:
+    sympy: 7.5*200000/100000
+  hints:
+  - Înmulțește cu 200 000 și transformă în km.
+  on_correct: $7{,}5\cdot 200\,000=1\,500\,000$ cm $=15$ km.
+  review_card: true
+serves:
+- VI.CS.2.3
+- VI.CS.3.1

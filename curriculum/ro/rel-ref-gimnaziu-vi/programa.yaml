@@ -1,0 +1,417 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie reformat, OMEN 3393/2017) read through a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ref-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul reformat, clasa a VI-a
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul reformat, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/07.03.2017); copie de pe un site terț
+    url: https://www.krek.ro/documents/cikkek/1337/03_b_5_8_RO.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from a copy hosted by the Reformed Church of Romania (krek.ro), whose first line reads Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017; not compared with the Monitorul Oficial page itself. Read for this class: the three general competences, all CS (verbatim, spelling normalised to comma-below diacritics) and the content table of the Reformed cult; group headings of the table are kept as items, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled). The methodological suggestions were not extracted. 1 hour per week (stated in the presentation note). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Identificarea elementelor definitorii ale vieții creștine, pe baza Decalogului
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Exemplificarea unor comportamente moral-religioase și civice bazate pe valorile Decalogului
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Realizarea unui profil al creștinului, cu elemente specifice pentru propria identitate religioasă
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Identificarea modalităților de aplicare a învățăturilor biblice în viața de zi cu zi, în relație cu normele etice contemporane
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Selectarea unor reguli de comportament moral-religios din diferite contexte de viață
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Analizarea comportamentelor personajelor biblice, prin raportare la Decalog
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Identificarea modalităților de utilizare în viața personală a Decalogului, în relație cu Dumnezeu și semenii
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu ni se adresează – povestiri biblice
+  items:
+  - 'În lumina Decalogului:'
+  - Prima poruncă – Eliberarea din Egipt
+  - A doua poruncă – Vițelul de aur
+  - A treia poruncă – David și Goliat
+  - A patra poruncă – Solomon construiește biserica Domnului
+  - A cincea poruncă – David și Absolon
+  - A șasea poruncă – Cain și Abel
+  - A șaptea poruncă – David și femeia lui Urie
+  - A opta poruncă – Lăcomia și pedeapsa lui Ghehazi
+  - A noua poruncă – Sinedriul decide asupra morții lui Isus
+  - A zecea poruncă – Via lui Nabot
+  - 'Isus, Lumina lumii:'
+  - Isus și Decalogul
+  - Pilda slujitorului datornic
+  - Pilda fiului risipitor
+  - Vindecarea celor zece leproși
+- id: D2
+  area: om-societate
+  title: Dumnezeu ne arată calea de urmat în viața de zi cu zi
+  items:
+  - 'Beneficiile Decalogului:'
+  - Viața mea în lumina lui Dumnezeu – auto-examinare în lumina Cuvântului lui Dumnezeu
+  - Legile lui Dumnezeu și legile civile
+  - Ce mărturisesc prin vorbele mele și cum acționez? – cum se reflectă prin mine Lumina lui Dumnezeu (acțiune de caritate, muncă de voluntariat, proiecte)
+- id: D3
+  area: om-societate
+  title: Dumnezeu formează comunitatea
+  items:
+  - 'Vreau să merg pe calea Luminii:'
+  - Mărturisirea credinței
+  - Parohia reformată și obiceiurile
+  - Istoria parohiei de proveniență a elevului
+  - Lumea personală a elevului – familia strânsă, extinsă, prieteni
+- id: D4
+  area: om-societate
+  title: A fi creștin reformat
+  items:
+  - 'A fi creștin reformat în Lumina lui Dumnezeu:'
+  - Crezul
+  - Luther și Calvin
+  - 'Domnitorul cu Biblie: Bethlen Gabor'
+- id: D5
+  area: om-societate
+  title: Să sărbătorim împreună
+  items:
+  - 'Să sărbătorim împreună:'
+  - Perioada sărbătorilor de iarnă – Cuvântul a devenit trup
+  - Paștele evreiesc și cina cea de taină, împărtășanie
+  - Învierea lui Isus
+  - Prima comunitate creștină
+  - 'Ziua Reformei: reforma bisericii'
+concepte:
+- id: rel.vi-d1-1
+  domain: D1
+  title: 'În lumina Decalogului:'
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.1
+- id: rel.vi-d1-2
+  domain: D1
+  title: Prima poruncă – Eliberarea din Egipt
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.vi-d1-1
+- id: rel.vi-d1-3
+  domain: D1
+  title: A doua poruncă – Vițelul de aur
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.vi-d1-2
+- id: rel.vi-d1-4
+  domain: D1
+  title: A treia poruncă – David și Goliat
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.vi-d1-3
+- id: rel.vi-d1-5
+  domain: D1
+  title: A patra poruncă – Solomon construiește biserica Domnului
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.vi-d1-4
+- id: rel.vi-d1-6
+  domain: D1
+  title: A cincea poruncă – David și Absolon
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.vi-d1-5
+- id: rel.vi-d1-7
+  domain: D1
+  title: A șasea poruncă – Cain și Abel
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.vi-d1-6
+- id: rel.vi-d1-8
+  domain: D1
+  title: A șaptea poruncă – David și femeia lui Urie
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.vi-d1-7
+- id: rel.vi-d1-9
+  domain: D1
+  title: A opta poruncă – Lăcomia și pedeapsa lui Ghehazi
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.9
+  prerequisites:
+  - rel.vi-d1-8
+- id: rel.vi-d1-10
+  domain: D1
+  title: A noua poruncă – Sinedriul decide asupra morții lui Isus
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.10
+  prerequisites:
+  - rel.vi-d1-9
+- id: rel.vi-d1-11
+  domain: D1
+  title: A zecea poruncă – Via lui Nabot
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D1.11
+  prerequisites:
+  - rel.vi-d1-10
+- id: rel.vi-d1-12
+  domain: D1
+  title: 'Isus, Lumina lumii:'
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D1.12
+  prerequisites:
+  - rel.vi-d1-11
+- id: rel.vi-d1-13
+  domain: D1
+  title: Isus și Decalogul
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D1.13
+  prerequisites:
+  - rel.vi-d1-12
+- id: rel.vi-d1-14
+  domain: D1
+  title: Pilda slujitorului datornic
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D1.14
+  prerequisites:
+  - rel.vi-d1-13
+- id: rel.vi-d1-15
+  domain: D1
+  title: Pilda fiului risipitor
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D1.15
+  prerequisites:
+  - rel.vi-d1-14
+- id: rel.vi-d1-16
+  domain: D1
+  title: Vindecarea celor zece leproși
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D1.16
+  prerequisites:
+  - rel.vi-d1-15
+- id: rel.vi-d2-1
+  domain: D2
+  title: 'Beneficiile Decalogului:'
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.1
+- id: rel.vi-d2-2
+  domain: D2
+  title: Viața mea în lumina lui Dumnezeu – auto-examinare în lumina Cuvântului lui Dumnezeu
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.vi-d2-1
+- id: rel.vi-d2-3
+  domain: D2
+  title: Legile lui Dumnezeu și legile civile
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.vi-d2-2
+- id: rel.vi-d2-4
+  domain: D2
+  title: Ce mărturisesc prin vorbele mele și cum acționez? – cum se reflectă prin mine Lumina lui Dumnezeu (acțiune de caritate, muncă de voluntariat, proiecte)
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.vi-d2-3
+- id: rel.vi-d3-1
+  domain: D3
+  title: 'Vreau să merg pe calea Luminii:'
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D3.1
+- id: rel.vi-d3-2
+  domain: D3
+  title: Mărturisirea credinței
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.vi-d3-1
+- id: rel.vi-d3-3
+  domain: D3
+  title: Parohia reformată și obiceiurile
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.vi-d3-2
+- id: rel.vi-d3-4
+  domain: D3
+  title: Istoria parohiei de proveniență a elevului
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.vi-d3-3
+- id: rel.vi-d3-5
+  domain: D3
+  title: Lumea personală a elevului – familia strânsă, extinsă, prieteni
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.vi-d3-4
+- id: rel.vi-d4-1
+  domain: D4
+  title: 'A fi creștin reformat în Lumina lui Dumnezeu:'
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D4.1
+- id: rel.vi-d4-2
+  domain: D4
+  title: Crezul
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.vi-d4-1
+- id: rel.vi-d4-3
+  domain: D4
+  title: Luther și Calvin
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.vi-d4-2
+- id: rel.vi-d4-4
+  domain: D4
+  title: 'Domnitorul cu Biblie: Bethlen Gabor'
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.vi-d4-3
+- id: rel.vi-d5-1
+  domain: D5
+  title: 'Să sărbătorim împreună:'
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D5.1
+- id: rel.vi-d5-2
+  domain: D5
+  title: Perioada sărbătorilor de iarnă – Cuvântul a devenit trup
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.vi-d5-1
+- id: rel.vi-d5-3
+  domain: D5
+  title: Paștele evreiesc și cina cea de taină, împărtășanie
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.vi-d5-2
+- id: rel.vi-d5-4
+  domain: D5
+  title: Învierea lui Isus
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D5.4
+  prerequisites:
+  - rel.vi-d5-3
+- id: rel.vi-d5-5
+  domain: D5
+  title: Prima comunitate creștină
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D5.5
+  prerequisites:
+  - rel.vi-d5-4
+- id: rel.vi-d5-6
+  domain: D5
+  title: 'Ziua Reformei: reforma bisericii'
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D5.6
+  prerequisites:
+  - rel.vi-d5-5

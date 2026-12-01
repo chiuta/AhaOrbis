@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-canto-popular-272-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xii-canto-popular-272-001
+title: 'Melismele și subdiviziunile ritmice pe structura versului'
+concepts:
+- ins.canto-popular-272-xii-d1-1
+- ins.canto-popular-272-xii-d1-3
+misconceptions:
+- id: melisma-silaba
+  description: Elevul crede că într-o melismă fiecare sunet primește o silabă proprie.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: Pe silaba „Foa-” din „Foaie verde” interpretul cântă cinci sunete legate. Cum se numește acest procedeu?
+  options:
+  - id: a
+    text: melismă
+  - id: b
+    text: cânt silabic
+    feedback: În cântul silabic fiecare silabă are un singur sunet.
+    misconception: melisma-silaba
+  - id: c
+    text: recitativ pe o singură notă
+    feedback: Recitativul păstrează aceeași înălțime, nu cinci sunete diferite.
+    misconception: melisma-silaba
+  answer:
+    correct:
+    - a
+  on_correct: Melisma este un grup de sunete cântate pe o singură silabă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Sortează situațiile după felul în care se leagă textul de melodie.
+  items:
+  - id: i1
+    text: o notă pentru fiecare silabă
+  - id: i2
+    text: cinci sunete legate pe aceeași silabă
+  - id: i3
+    text: fiecare silabă a versului pe o optime
+  - id: i4
+    text: un ornament lung pe o vocală
+  categories:
+  - id: c1
+    text: silabic
+  - id: c2
+    text: melismatic
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Cântul silabic leagă o notă de o silabă, iar melismatic cântă mai multe sunete pe aceeași silabă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  - XII.CS.1.3
+  prompt: În cântecul popular, **melismele** ornamentează silabele-cheie ale versului, iar vocalizele speciale (pe întreg ambitusul) fac pasajele dificile ușor de cântat. Interpretul redă **fidel** elementele tehnice ale stilului, memorează structura **ritmico-melodică** și o poate citi la prima vedere. În balade și romanțe, subdiviziunile ritmice se așază pe structura versului.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 2
+  prompt: Un vers de 8 silabe se cântă silabic, câte o optime pe silabă, în măsura de 2/4 (patru optimi pe măsură). Câte măsuri ocupă versul?
+  answer:
+    value: 2
+  verify:
+    sympy: 8/4
+  hints:
+  - Împarte numărul de optimi la numărul de optimi dintr-o măsură.
+  on_correct: $8:4=2$ măsuri.
+  review_card: true
+serves:
+- XII.CS.1.2
+- XII.CS.1.1
+- XII.CS.1.3

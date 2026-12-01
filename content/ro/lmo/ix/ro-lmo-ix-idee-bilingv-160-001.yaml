@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-bilingv-l1-160-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-idee-bilingv-160-001
+title: Subiectul unei prezentări cotidiene
+concepts:
+- lmo.bilingv-l1-160-d1-1
+misconceptions:
+- id: subiect-parte
+  description: Elevul ia o parte din prezentare (un detaliu de organizare) drept subiectul ei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'La o întâlnire școlară, o elevă începe: „Bună ziua! Astăzi vă prezint clubul de robotică al liceului: cine suntem, ce construim și cum vă puteți alătura.” Care este subiectul prezentării?'
+  options:
+  - id: a
+    text: Clubul de robotică al liceului
+  - id: b
+    text: Cum te poți alătura clubului
+    feedback: Este doar ultima parte anunțată; subiectul acoperă toată prezentarea.
+    misconception: subiect-parte
+  - id: c
+    text: Un concurs național de robotică
+    feedback: Nu se spune nimic despre un concurs; subiectul este cel anunțat la început.
+    misconception: subiect-parte
+  answer:
+    correct:
+    - a
+  on_correct: Subiectul este anunțat în prima propoziție, iar enumerarea („cine suntem, ce construim, cum vă alăturați”) arată părțile prezentării.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Din prezentarea clubului de robotică, separă subiectul de detalii.
+  items:
+  - id: i1
+    text: Clubul de robotică al liceului
+  - id: i2
+    text: Ne întâlnim miercuri la ora 15
+  - id: i3
+    text: Construim un robot care urmărește o linie
+  - id: i4
+    text: Înscrierile se fac la profesorul de informatică
+  categories:
+  - id: c1
+    text: subiectul prezentării
+  - id: c2
+    text: detaliu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c2
+  on_correct: Subiectul răspunde la „despre ce vorbește?”, iar ziua, ora, proiectele și locul înscrierii sunt detalii.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'La o prezentare cotidiană pe o temă familiară, **subiectul** se anunță de obicei la început și se reia pe parcurs. Ascultă: (1) prima propoziție, (2) cuvintele care se repetă, (3) enumerările anunțate („mai întâi… apoi…”). Un ritm accesibil și o articulare clară te ajută să le prinzi, chiar dacă nu înțelegi fiecare cuvânt.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Într-o prezentare, vorbitoarea repetă de trei ori cuvântul „reciclare” și dă exemple de la școală și de acasă. Ce arată această repetiție?
+  options:
+  - id: a
+    text: Subiectul central al prezentării este reciclarea
+  - id: b
+    text: Reciclarea este doar un detaliu de la sfârșit
+    feedback: Un cuvânt repetat de mai multe ori este, de regulă, cheia subiectului, nu un detaliu.
+    misconception: subiect-parte
+  - id: c
+    text: Vorbitoarea nu a pregătit prezentarea
+    feedback: Repetiția este o tehnică de a sublinia subiectul, nu un semn de nepregătire.
+  answer:
+    correct:
+    - a
+  on_correct: Cuvintele repetate și exemplele care le însoțesc indică subiectul central.
+  review_card: true
+serves:
+- IX.CS.1.1

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-laboratorul-de-creatie-295-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-x-laboratorul-de-creatie-295-001
+title: 'Structura programei: Laboratorul de creație, clasa a X-a'
+concepts:
+- dan.laboratorul-de-creatie-295-x-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Câte ore pe săptămână are disciplina Laboratorul de creație în clasa a X-a, potrivit programei?
+  options:
+  - id: a
+    text: 1 oră
+  - id: b
+    text: 2 ore
+    feedback: 'Verifică tabelul de timp al programei: 1 oră.'
+    misconception: ore-confundate
+  - id: c
+    text: 3 ore
+    feedback: Programa clasei a X-a prevede 1 oră pe săptămână, nu 3 ore.
+    misconception: ore-confundate
+  answer:
+    correct:
+    - a
+  on_correct: Clasa a X-a are 1 oră pe săptămână la această disciplină.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: 'Care dintre competențele specifice ale clasei a X-a se leagă de competența generală CG.1: «Cultivarea conștientizării corporale și a expresivității prin procesul de improvizație»?'
+  options:
+  - id: a
+    text: Analizarea propriilor experiențe în procesul de creație individuală și de grup
+    feedback: 'Cod X.CS.3.1: altă competență generală (CG.3).'
+    misconception: cs-alt-cg
+  - id: b
+    text: Aplicarea mijloacelor expresive complexe în construcția momentelor coregrafice
+  - id: c
+    text: Formularea argumentelor privind deciziile artistice luate în procesul de creație
+    feedback: 'Cod X.CS.3.2: altă competență generală (CG.3).'
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - b
+  on_correct: Potrivit programei, CG.1 include X.CS.1.2.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'În clasa a X-a, **Laboratorul de creație** este descrisă prin 9 competențe specifice (CG.1: 3, CG.2: 3, CG.3: 3). Ca să afli de ce competență generală ține una dintre ele, privește numărul grupului din cod: în X.CS.1.2 este 1, deci CG.1. Programa prevede 1 oră pe săptămână. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 3
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică X.CS.1.3: «Dezvoltarea prezenței scenice și a conștiinței de sine în situații artistice variate»?'
+  options:
+  - id: a
+    text: Valorificarea creativității în procesul de creație coregrafică prin explorarea variabilelor spațiale și temporale
+    feedback: 'Nu: CG.2 grupează alte competențe specifice decât X.CS.1.3.'
+    misconception: cg-confundata
+  - id: b
+    text: Dezvoltarea colaborării artistice și a reflecției critice asupra procesului de creație coregrafică
+    feedback: Aceasta este formularea lui CG.3, dar X.CS.1.3 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Cultivarea conștientizării corporale și a expresivității prin procesul de improvizație
+  answer:
+    correct:
+    - c
+  on_correct: Exact, în clasa a X-a programa o subordonează pe X.CS.1.3 lui CG.1.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

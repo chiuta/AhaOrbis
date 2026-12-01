@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-constructii-92-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-092-scara-planuri-001
+title: 'Scara desenului de construcții: de la plan la dimensiunea reală'
+concepts:
+- prf.092x-d2-7
+misconceptions:
+- id: scara-inversata
+  description: Elevul înmulțește cu numitorul scării când ar trebui să citească o scară de mărire sau invers.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Un plan este desenat la scara 1:50. Ce înseamnă aceasta?
+  options:
+  - id: a
+    text: Un centimetru în realitate apare ca 50 cm pe desen
+    feedback: Aceasta ar fi o scară de mărire (50:1); planurile de construcții folosesc de regulă scări de micșorare.
+    misconception: scara-inversata
+  - id: b
+    text: Un centimetru pe desen reprezintă 50 cm în realitate
+  - id: c
+    text: Desenul este de 50 de ori mai mare decât construcția
+    feedback: Scara 1:50 micșorează de 50 de ori.
+  answer:
+    correct:
+    - b
+  on_correct: Scara 1:50 este o scară de micșorare.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Un perete măsoară pe plan **6 cm**, la scara 1:50. Câți **cm** are în realitate?
+  answer:
+    value: 300
+  verify:
+    sympy: 6*50
+  hints:
+  - Înmulțește lungimea de pe desen cu 50.
+  on_correct: $6\cdot 50 = 300$ cm, adică 3 m.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Dimensiunea reală = dimensiunea de pe desen × numitorul scării** (pentru scări de micșorare 1:n). Pe plan, **cotele** indică dimensiunile reale ale elementelor, nu cele măsurate pe hârtie.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Care este rolul cotelor trecute pe un desen de construcții?
+  options:
+  - id: a
+    text: Indică dimensiunile reale ale elementelor reprezentate
+  - id: b
+    text: Indică dimensiunile de pe hârtie, după scară
+    feedback: Cotele se trec cu valorile reale, indiferent de scara de reprezentare.
+  - id: c
+    text: Arată doar materialele folosite
+    feedback: Materialele se indică prin semne convenționale și legendă, nu prin cote.
+  answer:
+    correct:
+    - a
+  on_correct: Cotele dau dimensiunile reale, nu cele măsurate pe hârtie.
+  review_card: true
+serves:
+- X.CS.1.1

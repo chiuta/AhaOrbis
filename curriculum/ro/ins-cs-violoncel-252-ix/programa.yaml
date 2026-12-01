@@ -1,0 +1,126 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-violoncel-252-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Violoncel (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Violoncel (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 252 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 252
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 252) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Audit 2026-12-01: Domains and first-level bullets re-read from the page text (the stylistics bullet that wraps over two lines was joined); repertory table not modelled; concept-to-CS links re-derived by content."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Utilizarea unor simboluri și termeni de dinamică și agogică în concordanța cu repertoriul abordat
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Aplicarea în interpretare a elementelor de sintaxă (construcție) muzicală corespunzătoare repertoriului abordat
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Analizarea comparată a diferitelor stiluri și genuri muzicale.
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Dezvoltarea expresivității artistice, exprimarea intențiilor muzicale prin dinamică și frazare, interpretarea muzicală coerentă în diferite stiluri și epoci.
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Utilizarea vibrato-ului și a legato-ului pentru expresivitate.
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Pregătirea repertoriului în vederea prezentării în fața publicului a lucrărilor studiate
+domenii:
+- id: D1
+  area: Arte
+  title: Dezvoltarea și consolidarea tehnici instrumentale
+  items:
+  - tehnici de arcuș (détaché, legato, staccato, spiccato, sautillé, richose, martelé, etc)
+  - tehnici de mână stângă (schimbări de poziție, vibrato, intonație)
+  - studiul gamelor și arpegiilor în poziții variate
+  - dexteritate și agilitate tehnică
+- id: D2
+  area: Arte
+  title: Aplicarea limbajului muzical în interpretare
+  items:
+  - elemente de agogică, dinamică și articulație aplicate în repertoriu
+  - analiza formei muzicale (perioadă, frază, structură)
+  - aspecte ale stilisticii muzicale (baroc, clasic, romantic, modern, contemporan)
+- id: D3
+  area: Arte
+  title: Creativitate și identitate interpretativă
+  items:
+  - construirea identității artistice cu ajutorul tehnicii, imaginației și curajului interpretativ
+  - stimularea gândirii narative, controlul culorii sunetului
+  - libertate în frazare, respirația muzicală controlată
+  - rubato, tensiune și relaxare în linia melodică
+  - tehnici de concentrare, respirație, gestionarea emoțiilor
+  - colaborarea cu corepetitorul și/sau alți instrumentiști
+concepte:
+- id: ins.violoncel-252-ix-d1-1
+  domain: D1
+  title: Dezvoltarea și consolidarea tehnici instrumentale
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+- id: ins.violoncel-252-ix-d2-1
+  domain: D2
+  title: elemente de agogică, dinamică și articulație aplicate în repertoriu
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.1
+- id: ins.violoncel-252-ix-d2-2
+  domain: D2
+  title: analiza formei muzicale (perioadă, frază, structură)
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.violoncel-252-ix-d2-1
+- id: ins.violoncel-252-ix-d2-3
+  domain: D2
+  title: aspecte ale stilisticii muzicale (baroc, clasic, romantic, modern, contemporan)
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.violoncel-252-ix-d2-2
+- id: ins.violoncel-252-ix-d3-1
+  domain: D3
+  title: Creativitate și identitate interpretativă
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  - D3.5
+  - D3.6

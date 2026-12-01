@@ -1,0 +1,396 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (CG/CS verbatim from MO nr. 4 bis/8.I.2026).
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-evca-ix
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul evanghelic C.A., clasele IX–XII, trunchi comun (TC) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Evanghelic C.A., clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 9
+  status: official
+  verification_note: "CG and the class IX CS read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 9); learning-activity examples omitted. Content domains and concept-to-CS links are the project's own layer and were not re-checked against the annex contents table."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Definirea trăsăturilor propriei identități religioase
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Explicarea semnificației conceptelor-cheie ale credinței evanghelice în diferite contexte de viață
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Diferențierea modurilor de exprimare ale credinței și spiritualității în comunitățile creștine
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Analizarea conexiunilor istorice și teologice dintre religiile monoteiste
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Dezvoltarea unei decizii în privința unei probleme etice relevante pentru propria persoană
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Planificarea unui proiect social sau moral în baza valorilor creștine
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Evaluarea semnificației colaborării ecumenice și interreligioase în comunitatea locală
+domenii:
+- id: D1
+  area: Om și societate
+  title: Om – Ce este omul?
+  items:
+  - În căutarea propriei identități
+  - 'Oameni și animale: asemănări, diferențe, nevoi'
+  - Omul și Dumnezeu
+  - Cine e omul? Cine sunt eu? Propria socializare religioasă
+- id: D2
+  area: Om și societate
+  title: Lume și responsabilitate – Iubirea
+  items:
+  - Ce este iubirea?
+  - Ce zice Biblia despre iubire?
+  - Fete și băieți
+  - Parteneriat și căsătorie
+  - Dependență
+- id: D3
+  area: Om și societate
+  title: 'Biblia – Proiect: Biblia'
+  items:
+  - Apariția Bibliei
+  - Cărțile și conținuturile sfintelor scripturi în religiile monoteiste
+  - Conținutul Bibliei
+  - Texte despre creație
+  - Evangheliile sinoptice
+- id: D4
+  area: Om și societate
+  title: Dumnezeu
+  items:
+  - Întrebând despre Dumnezeu
+  - Cine este Dumnezeu?
+  - Cum acționează Dumnezeu?
+- id: D5
+  area: Om și societate
+  title: Isus Christos – Calea lui Isus
+  items:
+  - Ce știm despre Isus?
+  - Botezul lui Isus
+  - Parabole și minuni
+  - Patimile și Paștele
+- id: D6
+  area: Om și societate
+  title: Biserica și bisericile – Biserica
+  items:
+  - Întemeierea bisericii creștine
+  - Biserica din orașul nostru
+  - Alte biserici creștine din zonă
+  - Slujba religioasă
+  - Biserica – o comunitate de credincioși
+- id: D7
+  area: Om și societate
+  title: Religii și confesiuni – Evrei și creștini
+  items:
+  - Iudaism și creștinism – ce au în comun?
+  - Antisemitismul și ostilitatea față de evrei – din punct de vedere istoric
+  - Antisemitismul și ostilitatea față de evrei – azi
+  - Promovarea culturii memoriei
+concepte:
+- id: rel.evca-d1-1
+  domain: D1
+  title: În căutarea propriei identități
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: rel.evca-d1-2
+  domain: D1
+  title: 'Oameni și animale: asemănări, diferențe, nevoi'
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.evca-d1-1
+- id: rel.evca-d1-3
+  domain: D1
+  title: Omul și Dumnezeu
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.evca-d1-2
+- id: rel.evca-d1-4
+  domain: D1
+  title: Cine e omul? Cine sunt eu? Propria socializare religioasă
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.evca-d1-3
+- id: rel.evca-d2-1
+  domain: D2
+  title: Ce este iubirea?
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D2.1
+- id: rel.evca-d2-2
+  domain: D2
+  title: Ce zice Biblia despre iubire?
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.evca-d2-1
+- id: rel.evca-d2-3
+  domain: D2
+  title: Fete și băieți
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.evca-d2-2
+- id: rel.evca-d2-4
+  domain: D2
+  title: Parteneriat și căsătorie
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.evca-d2-3
+- id: rel.evca-d2-5
+  domain: D2
+  title: Dependență
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.evca-d2-4
+- id: rel.evca-d3-1
+  domain: D3
+  title: Apariția Bibliei
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D3.1
+- id: rel.evca-d3-2
+  domain: D3
+  title: Cărțile și conținuturile sfintelor scripturi în religiile monoteiste
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.evca-d3-1
+- id: rel.evca-d3-3
+  domain: D3
+  title: Conținutul Bibliei
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.evca-d3-2
+- id: rel.evca-d3-4
+  domain: D3
+  title: Texte despre creație
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.evca-d3-3
+- id: rel.evca-d3-5
+  domain: D3
+  title: Evangheliile sinoptice
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.evca-d3-4
+- id: rel.evca-d4-1
+  domain: D4
+  title: Întrebând despre Dumnezeu
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D4.1
+- id: rel.evca-d4-2
+  domain: D4
+  title: Cine este Dumnezeu?
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.evca-d4-1
+- id: rel.evca-d4-3
+  domain: D4
+  title: Cum acționează Dumnezeu?
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.evca-d4-2
+- id: rel.evca-d5-1
+  domain: D5
+  title: Ce știm despre Isus?
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D5.1
+- id: rel.evca-d5-2
+  domain: D5
+  title: Botezul lui Isus
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.evca-d5-1
+- id: rel.evca-d5-3
+  domain: D5
+  title: Parabole și minuni
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.evca-d5-2
+- id: rel.evca-d5-4
+  domain: D5
+  title: Patimile și Paștele
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D5.4
+  prerequisites:
+  - rel.evca-d5-3
+- id: rel.evca-d6-1
+  domain: D6
+  title: Întemeierea bisericii creștine
+  serves:
+  - IX.CS.2.1
+  - IX.CS.3.2
+  covers:
+  - D6.1
+- id: rel.evca-d6-2
+  domain: D6
+  title: Biserica din orașul nostru
+  serves:
+  - IX.CS.2.1
+  - IX.CS.3.2
+  covers:
+  - D6.2
+  prerequisites:
+  - rel.evca-d6-1
+- id: rel.evca-d6-3
+  domain: D6
+  title: Alte biserici creștine din zonă
+  serves:
+  - IX.CS.2.1
+  - IX.CS.3.2
+  covers:
+  - D6.3
+  prerequisites:
+  - rel.evca-d6-2
+- id: rel.evca-d6-4
+  domain: D6
+  title: Slujba religioasă
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D6.4
+  prerequisites:
+  - rel.evca-d6-3
+- id: rel.evca-d6-5
+  domain: D6
+  title: Biserica – o comunitate de credincioși
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D6.5
+  prerequisites:
+  - rel.evca-d6-4
+- id: rel.evca-d7-1
+  domain: D7
+  title: Iudaism și creștinism – ce au în comun?
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D7.1
+- id: rel.evca-d7-2
+  domain: D7
+  title: Antisemitismul și ostilitatea față de evrei – din punct de vedere istoric
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D7.2
+  prerequisites:
+  - rel.evca-d7-1
+- id: rel.evca-d7-3
+  domain: D7
+  title: Antisemitismul și ostilitatea față de evrei – azi
+  serves:
+  - IX.CS.2.2
+  - IX.CS.4.1
+  covers:
+  - D7.3
+  prerequisites:
+  - rel.evca-d7-2
+- id: rel.evca-d7-4
+  domain: D7
+  title: Promovarea culturii memoriei
+  serves:
+  - IX.CS.2.2
+  - IX.CS.4.1
+  covers:
+  - D7.4
+  prerequisites:
+  - rel.evca-d7-3

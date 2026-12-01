@@ -1,0 +1,90 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-pian-248-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-pian-248-001
+title: 'Structura programei: Pian (instrument principal, instrument secundar), clasa a IX-a'
+concepts:
+- ins.pian-248-ix-d1-1
+- ins.pian-248-ix-d2-1
+- ins.pian-248-ix-d2-2
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.1.1: «Manifestă abilități fundamentale ale tehnicii pianistice avansate»?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+    feedback: Aceasta este formularea lui CG.2, dar IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, IX.CS.1.1 se leagă de CG.1: «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.1.2: «Analizează structura și elementele fundamentale ale scriiturii muzicale în lucrări de factură tonală»?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+    feedback: Aceasta este formularea lui CG.2, dar IX.CS.1.2 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+  answer:
+    correct:
+    - b
+  on_correct: 'În programă, IX.CS.1.2 se leagă de CG.1: «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: Programa disciplinei **Pian (instrument principal, instrument secundar)**, clasa a IX-a, organizează conținutul pe domenii de conținut, iar fiecare competență specifică se leagă de o competență generală. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.1.3: «Redă coerent textul lucrării, corelând elementele tehnice și de limbaj cu intenția expresivă»?'
+  options:
+  - id: a
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+  - id: b
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+    feedback: Aceasta este formularea lui CG.2, dar IX.CS.1.3 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, IX.CS.1.3 se leagă de CG.1: «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale».'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

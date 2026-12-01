@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stia-cs-timpuriu-primar-167-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stia-xii-inv-167-001
+title: Etapele unei investigații științifice
+concepts:
+- stia.cs-timpuriu-primar-167-d1-1
+misconceptions:
+- id: concluzie-prima
+  description: 'Elevul nu respectă logica investigației: compară strategii didactice fără întrebare clară, schimbă mai mulți factori deodată sau trage concluzii înainte de date.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: O învățătoare vrea să afle dacă lucrul cu cuburi îi ajută pe elevii din clasa a II-a să rezolve adunări până la $100$. Ce face mai întâi?
+  options:
+  - id: a
+    text: Folosește cuburile la toate lecțiile și presupune că funcționează.
+    feedback: Fără ipoteză și date, nu putem ști dacă strategia a ajutat.
+    misconception: concluzie-prima
+  - id: b
+    text: Notează doar rezultatele elevilor la sfârșitul anului școlar.
+    feedback: Fără o întrebare și un plan, datele nu pot fi interpretate.
+    misconception: concluzie-prima
+  - id: c
+    text: 'Formulează întrebarea și ipoteza despre adunările corecte.'
+  answer:
+    correct:
+    - c
+  on_correct: Investigația didactică începe cu întrebarea și ipoteza.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele investigației din clasă.
+  items:
+  - id: e3
+    text: Aceeași sarcină (10 adunări), strategie diferită pe grupe
+  - id: e5
+    text: Concluzia
+  - id: e2
+    text: 'Ipoteza: grupa cu cuburi are mai multe răspunsuri corecte'
+  - id: e4
+    text: Notarea numărului de răspunsuri corecte
+  - id: e1
+    text: 'Întrebarea: ajută cuburile la adunări?'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Sarcina este aceeași, strategia este variabila, iar concluzia urmează datelor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Într-o investigație didactică, **sarcina** de învățare rămâne aceeași pentru ambele grupe, **strategia** didactică este variabila modificată, iar **rezultatele** elevilor sunt datele măsurate. Concluzia spune dacă datele susțin ipoteza; la final, ambele grupe pot beneficia de strategia care ajută.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Clasa A (cu cuburi) a avut $7, 9, 8, 8, 8$ răspunsuri corecte din $10$; clasa B (fără cuburi) a avut $6, 7, 7, 8, 7$. Cu cât este media clasei A mai mare decât a clasei B?
+  answer:
+    value: 1
+  verify:
+    sympy: (7+9+8+8+8)/5-(6+7+7+8+7)/5
+  hints:
+  - Calculează separat cele două medii, apoi scade-le.
+  on_correct: Media A $=\dfrac{40}{5}=8$, media B $=\dfrac{35}{5}=7$; diferența este $1$ (eșantion mic, concluzie prudentă).
+  review_card: true
+serves:
+- XII.CS.1.1

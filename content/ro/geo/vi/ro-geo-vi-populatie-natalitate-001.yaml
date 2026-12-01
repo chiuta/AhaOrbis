@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-vi-populatie-natalitate-001
+title: 'Sporul natural: natalitate și mortalitate'
+lang: ro
+programme: ro-geo-gimnaziu-vi
+grade: VI
+concepts:
+- geo.vi-d2-1
+serves:
+- VI.CS.1.2
+- VI.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: spor-natural
+  description: Elevul confundă sporul natural cu sporul (soldul) migratoriu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: 'Sporul natural este diferența dintre:'
+  options:
+  - id: a
+    text: natalitate și mortalitate
+  - id: b
+    text: imigrare și emigrare
+    feedback: Aceasta este diferența care dă sporul (soldul) migratoriu.
+    misconception: spor-natural
+  - id: c
+    text: număr de locuitori și suprafață
+    feedback: Raportul dintre numărul de locuitori și suprafață este densitatea populației.
+  answer:
+    correct:
+    - a
+  on_correct: Natalitate − mortalitate.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.4.2
+  difficulty: 1
+  prompt: Natalitatea este **14‰**, mortalitatea **9‰**. Care este sporul natural, în ‰?
+  answer:
+    value: 5
+  verify:
+    sympy: 14-9
+  hints:
+  - Scade mortalitatea din natalitate.
+  on_correct: 14 − 9 = 5‰.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.2
+  prompt: '**Natalitatea** și **mortalitatea** se exprimă în ‰. **Sporul natural** = natalitate − mortalitate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.4.2
+  difficulty: 2
+  prompt: 'Dacă mortalitatea depășește natalitatea, sporul natural este:'
+  options:
+  - id: a
+    text: pozitiv
+    feedback: Dacă mortalitatea este mai mare, diferența natalitate − mortalitate este negativă.
+  - id: b
+    text: negativ
+  - id: c
+    text: zero
+    feedback: Sporul natural este zero doar când natalitatea și mortalitatea sunt egale.
+  answer:
+    correct:
+    - b
+  on_correct: Declin natural.
+  review_card: true

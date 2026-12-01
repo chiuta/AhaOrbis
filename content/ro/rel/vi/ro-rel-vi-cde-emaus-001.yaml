@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until then.
+schema: heurion/lesson@0.2
+id: ro-rel-vi-cde-emaus-001
+title: Drumul spre Emaus în programa clasei a VI-a
+lang: ro
+programme: ro-rel-cde-gimnaziu-vi
+grade: VI
+concepts:
+- rel.vi-d1-1
+- rel.vi-d2-5
+serves:
+- VI.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: clase
+  description: Elevul amestecă temele claselor diferite.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Care temă apare în conținuturi sub titlul „De la descurajare la entuziasm”?
+  options:
+  - id: a
+    text: Predica de pe munte
+    feedback: Aceasta este în domeniul „Viața creștinului împreună cu semenii”.
+  - id: b
+    text: Pogorârea Duhului Sfânt
+    feedback: Aceasta nu este tema care apare sub titlul „De la descurajare la entuziasm”.
+    misconception: clase
+  - id: c
+    text: Drumul spre Emaus
+  answer:
+    correct:
+    - c
+  on_correct: Titlul include „Drumul spre Emaus”.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VI.CS.1.1
+  difficulty: 2
+  prompt: Potrivește titlurile Domnului Isus Hristos cu locul lor în al doilea domeniu al clasei a VI-a (în ordinea din programă).
+  left:
+  - id: l1
+    text: Domn al Păcii
+  - id: l2
+    text: Unsul Domnului
+  - id: l3
+    text: Mielul lui Dumnezeu
+  right:
+  - id: r1
+    text: prima temă
+  - id: r2
+    text: a doua temă
+  - id: r3
+    text: a treia temă
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: 'În programă, titlurile urmează în ordinea: Domn al Păcii, Unsul Domnului, Mielul lui Dumnezeu.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.1
+  prompt: Al doilea domeniu al clasei a VI-a prezintă titluri ale Domnului Isus (**Domn al Păcii**, **Unsul Domnului**, **Mielul lui Dumnezeu**) și întâlnirea cu ucenicii după Înviere.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Care este tema despre întâlnirea cu ucenicii?
+  options:
+  - id: a
+    text: Predica de pe munte. Fericirile.
+    feedback: Aceasta ține de alt domeniu și nu este tema despre întâlnirea cu ucenicii.
+  - id: b
+    text: Pogorârea Duhului Sfânt
+    feedback: Aceasta nu este tema despre întâlnirea cu ucenicii.
+    misconception: clase
+  - id: c
+    text: Întâlnirea cu ucenicii după Înviere
+  answer:
+    correct:
+    - c
+  on_correct: Tema apare în al doilea domeniu.
+  review_card: true

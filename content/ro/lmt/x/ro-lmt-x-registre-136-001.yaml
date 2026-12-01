@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ceha-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registre-136-001
+title: 'Čeština spisovná și obecná: vocabularul și forma în context'
+concepts:
+- lmt.cehax-d2-8
+misconceptions:
+- id: registru-unic
+  description: Elevul folosește aceeași varietate a limbii cehe în eseu și în conversația cu prietenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.4
+  difficulty: 1
+  prompt: Scrii un eseu pentru ora de cehă. Care propoziție se potrivește?
+  options:
+  - id: a
+    text: Je to velmi dobrý nápad.
+  - id: b
+    text: Je to hodně dobrej nápad.
+    feedback: Terminația „-ej” aparține limbii cehe comune (obecná čeština), potrivită în vorbirea curentă.
+    misconception: registru-unic
+  - id: c
+    text: Je to fakt dobrej nápad, ne?
+    feedback: Conține „fakt”, „-ej” și „ne?”, tipice conversației, nu eseului.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: 'Eseul cere limba standard (spisovná čeština): „dobrý”, „velmi”.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.2.4
+  difficulty: 2
+  prompt: Sortează formele după varietatea limbii cehe.
+  items:
+  - id: i1
+    text: okno
+  - id: i2
+    text: vokno
+  - id: i3
+    text: být
+  - id: i4
+    text: bejt
+  categories:
+  - id: c1
+    text: spisovná čeština (standard)
+  - id: c2
+    text: obecná čeština (comună)
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Forma standard este „okno”, „být”; în vorbirea curentă se aud „vokno” (cu v- protetic) și „bejt”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.4
+  prompt: 'Limba cehă are o varietate standard, **spisovná čeština**, folosită în scris oficial și în școală, și o varietate comună, **obecná čeština**, folosită în vorbirea de zi cu zi. Diferențe frecvente: *dobrý* / *dobrej*, *okno* / *vokno*, *být* / *bejt*, *mléko* / *mlíko*. Alegerea depinde de situație și de relația dintre parteneri, nu de „corect” sau „greșit”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.4
+  difficulty: 2
+  prompt: În care situație este firească obecná čeština?
+  options:
+  - id: a
+    text: un mesaj scurt către un prieten apropiat
+  - id: b
+    text: o lucrare scrisă pentru examenul de bacalaureat
+    feedback: Lucrarea scrisă cere limba standard.
+    misconception: registru-unic
+  - id: c
+    text: un discurs oficial la o ceremonie a școlii
+    feedback: Discursul oficial cere limba standard.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: Varietatea comună este potrivită în comunicarea informală orală sau în mesaje între apropiați.
+  review_card: true
+serves:
+- X.CS.2.4

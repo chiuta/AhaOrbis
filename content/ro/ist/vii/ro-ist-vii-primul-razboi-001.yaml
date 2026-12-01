@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-vii-primul-razboi-001
+title: 'Primul Război Mondial: două tabere, o hartă nouă'
+concepts:
+- ist.d1-2
+misconceptions:
+- id: alianta-gresita
+  description: Elevul confundă alianța din care a făcut parte România în 1916 cu cea a Puterilor Centrale.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.2
+  difficulty: 1
+  prompt: Din ce alianță a făcut parte România după intrarea în război, în 1916?
+  options:
+  - id: a
+    text: Puterile Centrale, alături de Germania și Austro-Ungaria
+    feedback: România a semnat în 1916 tratatul cu Antanta; Puterile Centrale erau tabăra adversă.
+    misconception: alianta-gresita
+  - id: b
+    text: Antanta, alături de Franța, Marea Britanie și Rusia
+  - id: c
+    text: Nu a făcut parte din nicio alianță
+    feedback: În 1916 România a intrat în război de partea Antantei.
+  answer:
+    correct:
+    - b
+  on_correct: Tratatul din 1916 cu Antanta a precedat intrarea în război.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Primul Război Mondial a început în **1914** și s-a încheiat în **1918**. Câți ani calendaristici separă cele două date?
+  answer:
+    value: 4
+  verify:
+    sympy: 1918-1914
+  hints:
+  - Scade anul de început din anul final.
+  on_correct: $1918-1914=4$ ani.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.1
+  prompt: '**Două tabere:** Antanta (Franța, Marea Britanie, Rusia, apoi și România, SUA și alții) față de Puterile Centrale (Germania, Austro-Ungaria, Imperiul Otoman, Bulgaria).'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.1.2
+  difficulty: 1
+  prompt: România a intrat în război în **1916**. Câți ani au mai trecut până la sfârșitul războiului, în 1918?
+  answer:
+    value: 2
+  verify:
+    sympy: 1918-1916
+  hints:
+  - Scade 1916 din 1918.
+  on_correct: $1918-1916=2$ ani.
+  review_card: true
+serves:
+- VII.CS.1.1
+- VII.CS.1.2

@@ -1,0 +1,245 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-gc-xi
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul greco-catolic, clasele IX–XII, trunchi comun (TC) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Greco-Catolic, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 10
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 12 CS of class XI were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 10); weekly hours (TC 1 h) from the presentation note. The 16 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Identificarea principalelor aspecte ale credinței apostolilor și modul în care ei au mărturisit Evanghelia în lume
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Explicarea sensului și actualității virtuților credinței, speranței și iubirii în lumina textelor pauline și ioaneice
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Prezentarea importanței cunoașterii modelelor biblice de rugăciune și a iubirii active în propria viață spirituală
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Analizarea etapelor prin care a trecut comunitatea religioasă locală/națională și a semnificației lor pentru identitatea comunitară
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Valorificarea în mod personal a moștenirii spirituale a martirilor și mărturisitorilor credinței.
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Manifestarea unei atitudini respect și atașament față de tradițiile liturgice și spirituale ale propriei Biserici.
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Analizarea importanței coerenței morale în mărturisirea credinței
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Argumentarea legăturii dintre gestionarea timpului, responsabilitate și maturizarea spirituală
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Aplicarea principiilor morale creștine în alegerile și relațiile din viața cotidiană.
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Interpretarea modul în care valorile religioase sunt reflectate în literatura și filmul contemporan
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Analizarea responsabilității civice a creștinului în viața publică.
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Manifestarea unei atitudini de respect, echitate și implicare activă în viața socială.
+domenii:
+- id: D1
+  area: Religie
+  title: 1. Credință și Scriptură
+  items:
+  - Credința apostolilor și mărturia lor în lume De la experiența Învierii la vestirea Evangheliei
+  - Rugăciunea în Scriptură Modele de rugăciune din Psalmi și din Noul Testament.
+  - 'Virtuțile credinței: speranța și iubirea în lumina Scripturii Analiză a textelor pauline și ioaneice.'
+- id: D2
+  area: Religie
+  title: 2. Istorie, identitate și tradiție (cultul greco-catolic)
+  items:
+  - Iuliu Hossu – cardinalul unității și al iubirii nebiruite De la Marea Unire din 1918 la martiriul tăcerii.
+  - Renașterea Bisericii Române Unite după 1989 Redeschiderea lăcașurilor, formarea de noi preoți, redescoperirea comunității.
+  - 'Tradiția liturgică bizantino-română: frumusețea credinței celebrate Semnificația gesturilor, cântărilor și simbolurilor din ritul bizantin'
+- id: D3
+  area: Religie
+  title: "3. Morală și spiritualitate"
+  items:
+  - Curajul de a cere ajutor Recunoașterea propriilor limite și deschiderea către Dumnezeu.
+  - Sacramentele vindecării (Spovada și Maslul)
+  - Mărturisirea credinței prin viață morală Integritatea, cinstea și curajul de a trăi valorile creștine.
+  - Timpul și responsabilitatea personală Gestionarea timpului pentru creștere spirituală și implicare în comunitate
+- id: D4
+  area: Religie
+  title: 4. Religie și cultură
+  items:
+  - 'Scriitori și poeți inspirați de credință Exemple: Dante, Eminescu, Rilke, Dostoievski, Arghezi.'
+  - Arta icoanei – teologie în culori Limbajul simbolic al icoanei și rolul ei formativ în cultura creștină.
+  - Religia în literatură și filmul contemporan Cum sunt reflectate valorile spirituale în cultura populară de azi.
+- id: D5
+  area: Religie
+  title: "5. Biserica și societatea"
+  items:
+  - Biserica și pacea socială Cum promovează creștinismul reconcilierea, iertarea și justiția.
+  - Creștinul și responsabilitatea civică Participarea la viața comunității, votul, respectul pentru lege și binele comun.
+  - Sărăcia și solidaritatea – perspectiva creștină asupra justiției sociale „Fericiți cei milostivi…” – chemarea la compasiune și echitate.
+concepte:
+- id: rel.xi-d1-1
+  domain: D1
+  title: Credința apostolilor și mărturia lor în lume De la experiența Învierii la vestirea Evangheliei
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: rel.xi-d1-2
+  domain: D1
+  title: Rugăciunea în Scriptură Modele de rugăciune din Psalmi și din Noul Testament.
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.xi-d1-1
+- id: rel.xi-d1-3
+  domain: D1
+  title: 'Virtuțile credinței: speranța și iubirea în lumina Scripturii Analiză a textelor pauline și ioaneice.'
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.xi-d1-2
+- id: rel.xi-d2-1
+  domain: D2
+  title: Iuliu Hossu – cardinalul unității și al iubirii nebiruite De la Marea Unire din 1918 la martiriul tăcerii.
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.1
+- id: rel.xi-d2-2
+  domain: D2
+  title: Renașterea Bisericii Române Unite după 1989 Redeschiderea lăcașurilor, formarea de noi preoți, redescoperirea comunității.
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xi-d2-1
+- id: rel.xi-d2-3
+  domain: D2
+  title: 'Tradiția liturgică bizantino-română: frumusețea credinței celebrate Semnificația gesturilor, cântărilor și simbolurilor din ritul bizantin'
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.xi-d2-2
+- id: rel.xi-d3-1
+  domain: D3
+  title: Curajul de a cere ajutor Recunoașterea propriilor limite și deschiderea către Dumnezeu.
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.1
+- id: rel.xi-d3-2
+  domain: D3
+  title: Sacramentele vindecării (Spovada și Maslul)
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xi-d3-1
+- id: rel.xi-d3-3
+  domain: D3
+  title: Mărturisirea credinței prin viață morală Integritatea, cinstea și curajul de a trăi valorile creștine.
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.xi-d3-2
+- id: rel.xi-d3-4
+  domain: D3
+  title: Timpul și responsabilitatea personală Gestionarea timpului pentru creștere spirituală și implicare în comunitate
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.xi-d3-3
+- id: rel.xi-d4-1
+  domain: D4
+  title: 'Scriitori și poeți inspirați de credință Exemple: Dante, Eminescu, Rilke, Dostoievski, Arghezi.'
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D4.1
+- id: rel.xi-d4-2
+  domain: D4
+  title: Arta icoanei – teologie în culori Limbajul simbolic al icoanei și rolul ei formativ în cultura creștină.
+  serves:
+  - XI.CS.4.3
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xi-d4-1
+- id: rel.xi-d4-3
+  domain: D4
+  title: Religia în literatură și filmul contemporan Cum sunt reflectate valorile spirituale în cultura populară de azi.
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.xi-d4-2
+- id: rel.xi-d5-1
+  domain: D5
+  title: Biserica și pacea socială Cum promovează creștinismul reconcilierea, iertarea și justiția.
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D5.1
+- id: rel.xi-d5-2
+  domain: D5
+  title: Creștinul și responsabilitatea civică Participarea la viața comunității, votul, respectul pentru lege și binele comun.
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.xi-d5-1
+- id: rel.xi-d5-3
+  domain: D5
+  title: Sărăcia și solidaritatea – perspectiva creștină asupra justiției sociale „Fericiți cei milostivi…” – chemarea la compasiune și echitate.
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.xi-d5-2

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-studiul-limbii-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registre-138-001
+title: 'Adresarea formală în ucraineană: vocativul și „Ви”'
+concepts:
+- lmt.uk138-d2-5
+misconceptions:
+- id: un-singur-registru
+  description: Elevul crede că limba maternă se folosește la fel în orice situație de comunicare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Îi scrii un e-mail profesoarei Олена Петрівна. Cum începi?
+  options:
+  - id: a
+    text: Шановна Олено Петрівно,
+  - id: b
+    text: Привіт, Олена!
+    feedback: Este adresare informală și folosește nominativul, nu vocativul.
+    misconception: un-singur-registru
+  - id: c
+    text: Ей, Петрівна!
+    feedback: Este nepoliticos și nu respectă numele și patronimicul.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: Adresarea formală folosește „Шановна” + prenumele și patronimicul la vocativ.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Sortează formulele ucrainene de adresare după registru.
+  items:
+  - id: i1
+    text: Шановний пане директоре,
+  - id: i2
+    text: Привіт, Андрію!
+  - id: i3
+    text: Вельмишановна Маріє Іванівно,
+  - id: i4
+    text: Здоров, друже!
+  categories:
+  - id: c1
+    text: formal
+  - id: c2
+    text: informal
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Formulele cu „Шановний/Вельмишановна”, „пане” și patronimic sunt formale; „Привіт” și „Здоров” sunt informale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: 'În ucraineană, adresarea se face la **cazul vocativ**: *Олена Петрівна* devine *Олено Петрівно*, *директор* devine *директоре*, *Андрій* devine *Андрію*. În registrul formal se folosesc *Шановний/Шановна*, prenumele și patronimicul și pronumele **Ви**; în cel informal, doar prenumele (adesea în formă scurtă) și **ти**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Care adresare către Іван Петрович este corectă gramatical într-o scrisoare formală?
+  options:
+  - id: a
+    text: Шановний Іване Петровичу,
+  - id: b
+    text: Шановний Іван Петрович,
+    feedback: Forma este de nominativ; în adresare se cere vocativul.
+    misconception: un-singur-registru
+  - id: c
+    text: Шановного Івана Петровича,
+    feedback: Forma este de genitiv/acuzativ, nepotrivită pentru adresare.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: Vocativul „Іване Петровичу” este forma corectă de adresare.
+  review_card: true
+serves:
+- X.CS.2.1

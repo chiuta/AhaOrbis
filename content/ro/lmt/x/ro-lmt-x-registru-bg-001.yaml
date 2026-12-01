@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-bulgara-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registru-bg-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- lmt.bulgara-d1-4
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru, cel de zi cu zi, se potrivește în orice mesaj.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.4
+  difficulty: 1
+  prompt: Îi scrii directorului școlii o cerere în limba bulgară. Cum începi mesajul?
+  options:
+  - id: a
+    text: Уважаеми господин директор,
+  - id: b
+    text: Здрасти, шефе, как върви?
+    feedback: Prea familiar pentru un mesaj oficial.
+    misconception: registru-unic
+  - id: c
+    text: Хей, имаш ли минутка?
+    feedback: Registru colocvial, potrivit între prieteni.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: Într-o cerere oficială folosești o formulă de adresare politicoasă și respectuoasă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.4
+  difficulty: 2
+  prompt: 'Sortează formulele bulgărești după forma de adresare: politețe (Вие) sau familiară (ти).'
+  items:
+  - id: i1
+    text: Как сте? (Cum sunteți?)
+  - id: i2
+    text: Благодаря Ви за вниманието. (Vă mulțumesc pentru atenție.)
+  - id: i3
+    text: Как си? (Ce mai faci?)
+  - id: i4
+    text: Благодаря ти! (Îți mulțumesc!)
+  categories:
+  - id: c1
+    text: formal
+  - id: c2
+    text: informal
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Formele „сте” și „Ви” aparțin adresării de politețe (Вие), iar „си” și „ти” adresării familiare; alegerea depinde de interlocutor și de context.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.4
+  prompt: 'În bulgară, registrul se vede mai ales în **adresare**: pentru o persoană pe care o respecți folosești pronumele de politețe *Вие* (cu verbul la plural, *сте*, și cu *Ви*), iar pentru prieteni și familie pronumele *ти* (*си*, *ти*). Scrisorile oficiale se încheie cu *С уважение,*, iar mesajele între apropiați pot avea formule ca *Чао, до скоро!*.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.4
+  difficulty: 1
+  prompt: Cu ce formulă de încheiere termini o scrisoare bulgărească către un institut?
+  options:
+  - id: a
+    text: Чао, до скоро! (Pa, pe curând!)
+    feedback: Este o formulă între prieteni, nepotrivită într-o scrisoare oficială.
+    misconception: registru-unic
+  - id: b
+    text: С уважение, (Cu respect,)
+    misconception: registru-unic
+  - id: c
+    text: Прегръдки! (Îmbrățișări!)
+    feedback: Se folosește în familie sau între prieteni, nu într-un mesaj oficial.
+  answer:
+    correct:
+    - b
+  on_correct: Scrisorile oficiale în bulgară se încheie cu o formulă de respect.
+  review_card: true
+serves:
+- X.CS.1.4

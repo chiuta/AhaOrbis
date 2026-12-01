@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-comunicare-inv-primar-hu-117-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-structura-concentrica-117-001
+title: Structura concentrică a programei de limbă maternă
+concepts:
+- ped.a117-d1-2
+misconceptions:
+- id: concentric-repetitie
+  description: Structura concentrică înseamnă repetarea identică a temelor în fiecare an.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: O temă (de exemplu povestirea) apare în mai multe clase, dar la fiecare nivel cu cerințe mai complexe. Cum se numește această organizare?
+  options:
+  - id: a
+    text: Structură liniară
+    feedback: În structura liniară o temă apare o singură dată, într-o ordine fixă.
+    misconception: concentric-repetitie
+  - id: b
+    text: Structură concentrică
+  - id: c
+    text: Structură aleatorie
+    feedback: 'Programa nu este aleatorie: revenirea la teme este planificată.'
+    misconception: concentric-repetitie
+  answer:
+    correct:
+    - b
+  on_correct: Revenirea la aceleași teme, tot mai complex, este organizare concentrică.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Sortează exemplele.
+  items:
+  - id: i1
+    text: povestirea orală în clasa pregătitoare și, mai amplu, în clasa a IV-a
+  - id: i2
+    text: citirea textelor narative în clasele I–IV, cu dificultate crescândă
+  - id: i3
+    text: o noțiune predată în clasa a II-a și niciodată reluată
+  - id: i4
+    text: un capitol care apare un singur an
+  categories:
+  - id: c1
+    text: revenire la aceeași temă, cu cerințe mai complexe
+  - id: c2
+    text: temă tratată o singură dată
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Concentric înseamnă revenire planificată pe niveluri mai complexe, nu repetare identică.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: 'Programa de limbă maternă este construită **concentric**: temele și competențele revin pe parcursul claselor, adaptate particularităților de vârstă și cu cerințe tot mai complexe. Astfel, ce s-a învățat într-un an este reluat și aprofundat în anii următori.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: De ce reia programa aceeași temă în clase diferite?
+  options:
+  - id: a
+    text: Pentru că autorii programei nu au avut alte teme.
+    feedback: Reluarea este o alegere pedagogică planificată.
+    misconception: concentric-repetitie
+  - id: b
+    text: Pentru a repeta aceleași exerciții fără nicio schimbare.
+    feedback: Cerințele cresc ca dificultate de la un nivel la altul.
+    misconception: concentric-repetitie
+  - id: c
+    text: Pentru a o aprofunda treptat, potrivit vârstei elevilor.
+  answer:
+    correct:
+    - c
+  on_correct: Aprofundarea treptată, adaptată vârstei, este scopul structurii concentrice.
+  review_card: true
+serves:
+- X.CS.1.2

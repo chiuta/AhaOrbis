@@ -1,0 +1,257 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (annex 75, rocnee.eu, 21.05.2026; no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-bio-tc-x
+  country: RO
+  lang: ro
+  discipline: bio
+  variant: tc
+  title: Biologie, clasa a X-a, trunchi comun (TC) – toate filierele
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 75: Programa școlară pentru disciplina Biologie, clasa a X-a, trunchi comun (TC) și curriculum de specialitate (CS), științe ale naturii (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_075_Biologie_X_TC_CS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as text (pdftotext of the PDF downloaded from rocnee.eu, 21.05.2026 consultation set): presentation note, general competences, all specific competences (statement only, verbatim except extraction spacing repaired), and the content table. The programme is a consultation draft with no order number, so status stays draft-consultation and the text may change before approval. Content items are a condensation by the project of the 'Conținuturi' table (first-level topics; sub-bullets, the practical-work lists and the learning-activity examples are not itemised). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Hours: 1 per week in the TC (stated in the presentation note); the science-of-nature CS column adds 2 hours and is a separate programme. The lesson is AI-drafted and needs review by a biology/history/social-studies teacher."
+competente_generale:
+- id: CG.1
+  text: Investighează sisteme și procese biologice, pentru a forma abilități de cercetare și a evidenția știința ca proces de cunoaștere
+- id: CG.2
+  text: Interpretează date, informații și concepte științifice despre lumea vie pentru a elabora explicații bazate pe dovezi și a valoriza știința ca produs al cunoașterii
+- id: CG.3
+  text: Integrează potențialul inovativ și creativ al cunoașterii științifice pentru a propune soluții la probleme reale din lumea vie și din viața cotidiană
+- id: CG.4
+  text: Corelează date, informații și concepte științifice despre lumea vie pentru a exersa comunicarea în știință și în situații reale
+- id: CG.5
+  text: Valorifică potențialul transformativ al educației în științele biologice prin comportamente responsabile pentru protecția mediului și menținerea unui stil de viață sănătos
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Parcurge etape de bază ale demersului investigativ pentru a pune în evidență relația structură–funcție în lumea vie, fluxul de materie și energie din unele sisteme biologice, principii ale eredității, funcții ale sistemelor de organe la om
+- id: X.CS.1.2
+  cg: CG.1
+  text: Aplică metoda științifică pentru a analiza, pe baza unui protocol de lucru, relația structură–funcție în lumea vie, fluxul de materie și energie din unele sisteme biologice, transmiterea unor caractere ereditare, funcții ale sistemelor de organe la om
+- id: X.CS.2.1
+  cg: CG.2
+  text: Structurează date și informații din surse variate pentru a explica relația structură–funcție în lumea vie, fluxul de materie și energie din unele sisteme biologice, principii ale eredității, integrarea funcțiilor sistemelor de organe la om
+- id: X.CS.2.2
+  cg: CG.2
+  text: Analizează date, informații și concepte științifice din surse variate pentru a formula explicații bazate pe dovezi științifice privind relația structură–funcție în lumea vie, fluxul de materie și energie din unele sisteme biologice, principii ale eredității, integrarea funcțiilor sistemelor de organe la om
+- id: X.CS.3.1
+  cg: CG.3
+  text: Formulează măsuri concrete de acțiune pentru reducerea impactului antropic asupra proceselor desfășurate în ecosisteme și pentru menținerea homeostaziei organismului uman
+- id: X.CS.3.2
+  cg: CG.3
+  text: Propune modalități de utilizare responsabilă a rezultatelor aplicative ale cunoașterii lumii vii pentru menținerea echilibrului dinamic al ecosistemelor și a sustenabilității acestora, precum și a stării de sănătate a organismului uman
+- id: X.CS.4.1
+  cg: CG.4
+  text: Prezintă materialele realizate, utilizând informații și concepte științifice despre fluxul de materie și energie din unele sisteme biologice, principii ale eredității, integrarea funcțiilor sistemelor de organe la om pentru a exersa comunicarea științifică
+- id: X.CS.4.2
+  cg: CG.4
+  text: Elaborează mesaje argumentate pentru a combate dezinformarea pseudoștiințifică și pentru a promova utilizarea responsabilă a aplicațiilor practice privind fluxul de materie și energie din unele sisteme biologice, principii ale eredității și integrarea funcțiilor sistemelor de organe la om
+- id: X.CS.5.1
+  cg: CG.5
+  text: Manifestă comportamente responsabile față de mediu pentru menținerea echilibrului ecologic și valorizarea durabilă a ecosistemelor
+- id: X.CS.5.2
+  cg: CG.5
+  text: Exersează comportamente responsabile pentru menținerea sănătății proprii și colective, în vederea dezvoltării unui stil de viață sustenabil
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: 'Fluxul de energie și materie la nivel individual: fotosinteza, respirația celulară, metabolismul'
+  items:
+  - Clasificarea organismelor după sursele de energie și de carbon
+  - 'Fotosinteza: transformarea energiei luminoase în energie chimică; structura și rolul frunzelor'
+  - 'Respirația celulară: utilizarea substanțelor organice pentru energie'
+  - 'Metabolismul: anabolism, catabolism, răspuns metabolic adaptativ'
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Fluxul de energie și materie la nivel de ecosisteme
+  items:
+  - Categorii, lanțuri și rețele trofice
+  - 'Cicluri biogeochimice: carbonul, azotul, apa'
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Transmiterea ereditară a caracterelor în lumea vie
+  items:
+  - 'Ereditate și variabilitate: rolul meiozei'
+  - Legile mendeliene ale eredității; alele dominante și recesive
+  - 'Abateri de la legile mendeliene: codominanța'
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Integrarea funcțiilor sistemelor de organe la om și educație pentru sănătate
+  items:
+  - Reproducerea la om și sănătatea sistemului reproducător
+  - Circulația
+  - Respirația
+  - Digestia
+  - Excreția
+  - Imunitatea și apărarea antiinfecțioasă
+  - 'Coordonarea organismului: sistemul nervos, analizatorii, sistemul locomotor'
+  - Comportamente umane și starea de sănătate
+concepte:
+- id: bio.x-tc-d1-1
+  domain: D1
+  title: Clasificarea organismelor după sursele de energie și de carbon
+  serves:
+  - X.CS.1.1
+  - X.CS.4.1
+  covers:
+  - D1.1
+- id: bio.x-tc-d1-2
+  domain: D1
+  title: 'Fotosinteza: transformarea energiei luminoase în energie chimică; structura și rolul frunzelor'
+  serves:
+  - X.CS.1.2
+  - X.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - bio.x-tc-d1-1
+- id: bio.x-tc-d1-3
+  domain: D1
+  title: 'Respirația celulară: utilizarea substanțelor organice pentru energie'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - bio.x-tc-d1-2
+- id: bio.x-tc-d1-4
+  domain: D1
+  title: 'Metabolismul: anabolism, catabolism, răspuns metabolic adaptativ'
+  serves:
+  - X.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - bio.x-tc-d1-3
+- id: bio.x-tc-d2-1
+  domain: D2
+  title: Categorii, lanțuri și rețele trofice
+  serves:
+  - X.CS.2.1
+  - X.CS.3.1
+  - X.CS.5.1
+  covers:
+  - D2.1
+- id: bio.x-tc-d2-2
+  domain: D2
+  title: 'Cicluri biogeochimice: carbonul, azotul, apa'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  - X.CS.5.2
+  covers:
+  - D2.2
+  prerequisites:
+  - bio.x-tc-d2-1
+- id: bio.x-tc-d3-1
+  domain: D3
+  title: 'Ereditate și variabilitate: rolul meiozei'
+  serves:
+  - X.CS.1.1
+  - X.CS.2.2
+  covers:
+  - D3.1
+- id: bio.x-tc-d3-2
+  domain: D3
+  title: Legile mendeliene ale eredității; alele dominante și recesive
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  covers:
+  - D3.2
+  prerequisites:
+  - bio.x-tc-d3-1
+- id: bio.x-tc-d3-3
+  domain: D3
+  title: 'Abateri de la legile mendeliene: codominanța'
+  serves:
+  - X.CS.2.1
+  - X.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - bio.x-tc-d3-2
+- id: bio.x-tc-d4-1
+  domain: D4
+  title: Reproducerea la om și sănătatea sistemului reproducător
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.1
+- id: bio.x-tc-d4-2
+  domain: D4
+  title: Circulația
+  serves:
+  - X.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - bio.x-tc-d4-1
+- id: bio.x-tc-d4-3
+  domain: D4
+  title: Respirația
+  serves:
+  - X.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - bio.x-tc-d4-2
+- id: bio.x-tc-d4-4
+  domain: D4
+  title: Digestia
+  serves:
+  - X.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - bio.x-tc-d4-3
+- id: bio.x-tc-d4-5
+  domain: D4
+  title: Excreția
+  serves:
+  - X.CS.5.1
+  covers:
+  - D4.5
+  prerequisites:
+  - bio.x-tc-d4-4
+- id: bio.x-tc-d4-6
+  domain: D4
+  title: Imunitatea și apărarea antiinfecțioasă
+  serves:
+  - X.CS.5.2
+  covers:
+  - D4.6
+  prerequisites:
+  - bio.x-tc-d4-5
+- id: bio.x-tc-d4-7
+  domain: D4
+  title: 'Coordonarea organismului: sistemul nervos, analizatorii, sistemul locomotor'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.7
+  prerequisites:
+  - bio.x-tc-d4-6
+- id: bio.x-tc-d4-8
+  domain: D4
+  title: Comportamente umane și starea de sănătate
+  serves:
+  - X.CS.3.2
+  covers:
+  - D4.8
+  prerequisites:
+  - bio.x-tc-d4-7

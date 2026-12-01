@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-acordeon-268-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-acordeon-268-001
+title: 'Structura programei: Acordeon, clasa a IX-a'
+concepts:
+- ins.acordeon-268-ix-d1-1
+misconceptions:
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Câte ore pe săptămână are disciplina Acordeon ca instrument principal în clasa a IX-a, potrivit programei?
+  options:
+  - id: a
+    text: 3 ore
+  - id: b
+    text: 1 oră
+    feedback: 'Nu 1 oră: în programă apare 3 ore.'
+    misconception: ore-confundate
+  - id: c
+    text: 2 ore
+    feedback: 'Verifică tabelul de timp al programei: 3 ore.'
+    misconception: ore-confundate
+  answer:
+    correct:
+    - a
+  on_correct: Clasa a IX-a are 3 ore pe săptămână la această disciplină ca instrument principal.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a IX-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'IX.CS.2.1: Redarea elementelor de limbaj muzical specifice în interpretarea textului muzical'
+  - id: i2
+    text: 'IX.CS.1.3: Cunoașterea elementelor de limbaj muzical'
+  - id: i3
+    text: 'IX.CS.1.2: Identificarea elementelor de limbaj muzical'
+  - id: i4
+    text: 'IX.CS.1.1: Explorarea capacităților tehnice și expresive ale instrumentului'
+  categories:
+  - id: c1
+    text: 'CG.1: Operarea cu elemente de limbajului muzical în vederea interpretării unor lucrări muzicale'
+  - id: c2
+    text: 'CG.2: Valorificarea capacităților tehnice și de interpretare instrumentală'
+  answer:
+    assign:
+      i1: c2
+      i2: c1
+      i3: c1
+      i4: c1
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: IX.CS.2.1 la CG.2; IX.CS.1.3 la CG.1; IX.CS.1.2 la CG.1; IX.CS.1.1 la CG.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Reține structura clasei a IX-a la **Acordeon**: competențe generale, apoi competențe specifice (6 în total; pe grupuri: CG.1: 3, CG.2: 3), apoi domenii de conținut. Un exemplu de lectură a codului: IX.CS.1.2 = clasa IX, grupul 1 (CG.1). Orele: 3 ore/săptămână ca instrument principal. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: Câte competențe specifice are programa disciplinei Acordeon pentru clasa a IX-a?
+  options:
+  - id: a
+    text: '5'
+    feedback: Recitiți lista competențelor specifice; totalul corect este 6.
+    misconception: numar-confundat
+  - id: b
+    text: '7'
+    feedback: Sunt 6, nu 7.
+    misconception: numar-confundat
+  - id: c
+    text: '6'
+  answer:
+    correct:
+    - c
+  on_correct: Programa clasei a IX-a are 6 competențe specifice.
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

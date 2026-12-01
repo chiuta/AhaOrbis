@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-orga-clasica-249-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xii-orga-clasica-249-001
+title: 'Orga: propria versiune interpretativă și acustica sălii'
+concepts:
+- ins.orga-clasica-249-xii-d1-1
+misconceptions:
+- id: versiune-fixa
+  description: Elevul crede că interpretarea unei lucrări pentru orgă este aceeași pe orice instrument și în orice sală.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Pregătești un preludiu și o fugă de Bach într-o biserică cu reverberație foarte lungă. Ce adaptezi?
+  options:
+  - id: a
+    text: tempoul și articulația, pentru ca liniile să rămână clare
+  - id: b
+    text: 'nimic: interpretarea trebuie să fie identică în orice sală'
+    feedback: Sala și instrumentul influențează timpul de reverberație și claritatea.
+    misconception: versiune-fixa
+  - id: c
+    text: numai registrația, la tempo mai rapid
+    feedback: Un tempo rapid în reverberație lungă amestecă notele.
+    misconception: versiune-fixa
+  answer:
+    correct:
+    - a
+  on_correct: În acustici reverberante, tempoul mai moderat și articulația clară păstrează vocile distincte.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.3
+  difficulty: 2
+  prompt: Sortează elementele după locul în care apar.
+  items:
+  - id: i1
+    text: notele și ritmul
+  - id: i2
+    text: tonalitatea
+  - id: i3
+    text: alegerea registrelor
+  - id: i4
+    text: tempoul și articulația
+  categories:
+  - id: c1
+    text: dat de textul muzical
+  - id: c2
+    text: ales de interpret
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Textul fixează notele, ritmul și tonalitatea; registrația, tempoul și articulația țin de alegerile interpretului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.3
+  prompt: 'Interpretul își formează **propria versiune** comparând mai multe variante: ascultă înregistrări de pe instrumente diferite, notează diferențele de registrație, tempo și articulație, apoi decide ce se potrivește stilului lucrării și instrumentului pe care cântă. În clasa a XII-a repertoriul acoperă de la Frescobaldi, Buxtehude și Bach până la Dupré, Vierne și Messiaen.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ascultând două înregistrări ale aceleiași fugi de Bach pe orgi diferite, ce compari?
+  options:
+  - id: a
+    text: registrația, tempoul și articulația, la instrument
+  - id: b
+    text: doar durata totală a piesei din înregistrare
+    feedback: Durata nu spune nimic despre alegerile de stil.
+    misconception: versiune-fixa
+  - id: c
+    text: doar numele organistului care a înregistrat-o
+    feedback: Numele nu ajută la formarea unei versiuni proprii.
+    misconception: versiune-fixa
+  answer:
+    correct:
+    - a
+  on_correct: Compararea alegerilor interpretative te ajută să îți construiești versiunea proprie.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.3

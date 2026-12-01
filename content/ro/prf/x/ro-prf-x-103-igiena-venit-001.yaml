@@ -1,0 +1,90 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-estetica-igiena-103-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-103-igiena-venit-001
+title: Igiena instrumentelor și calculul venitului zilnic
+concepts:
+- prf.103x-d2-2
+- prf.103x-d1-1
+misconceptions:
+- id: igiena-optionala
+  description: Elevul consideră dezinfecția instrumentelor opțională între clienți.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Ce trebuie făcut cu instrumentele reutilizabile între doi clienți?
+  options:
+  - id: a
+    text: Curățare și dezinfecție conform procedurilor
+  - id: b
+    text: Se șterg doar cu o cârpă uscată
+    feedback: Ștergerea simplă nu elimină riscul de contaminare.
+    misconception: igiena-optionala
+  - id: c
+    text: Nu se face nimic dacă arată curate
+    feedback: Aspectul curat nu garantează igiena.
+  answer:
+    correct:
+    - a
+  on_correct: Instrumentele se curăță și se dezinfectează între clienți.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: O tunsoare costă **60 lei**. Câți **lei** se încasează de la **12** clienți?
+  answer:
+    value: 720
+  verify:
+    sympy: 12*60
+  hints:
+  - Înmulțește prețul cu numărul de clienți.
+  on_correct: $12\cdot 60 = 720$ lei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  - X.CS.1.1
+  prompt: '**Igiena** (dezinfecția instrumentelor, mâinilor, spațiului de lucru) protejează clientul și specialistul. Veniturile se calculează din prețurile serviciilor × numărul de servicii prestate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Care este scopul principal al respectării normelor de igienă într-un salon?
+  options:
+  - id: a
+    text: Prevenirea transmiterii infecțiilor
+  - id: b
+    text: Doar un aspect plăcut al salonului
+    feedback: Aspectul este secundar față de siguranța sănătății.
+  - id: c
+    text: Reducerea timpului de lucru
+    feedback: Igiena nu urmărește scurtarea serviciilor.
+  answer:
+    correct:
+    - a
+  on_correct: Igiena previne transmiterea infecțiilor.
+  review_card: true
+serves:
+- X.CS.2.1
+- X.CS.1.1

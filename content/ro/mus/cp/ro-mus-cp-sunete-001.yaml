@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-cp-sunete-001
+title: Sunet lung, sunet scurt
+misconceptions:
+- id: lung-scurt
+  description: Elevul nu diferențiază duratele sunetelor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.1.1
+  difficulty: 1
+  prompt: Un sunet de **clopoțel** care răsună mult este...
+  options:
+  - id: a
+    text: lung
+  - id: b
+    text: scurt
+    feedback: Sunetul care răsună mult este lung.
+    misconception: lung-scurt
+  - id: c
+    text: înalt
+    feedback: Înalt sau jos arată cât de ascuțit este sunetul, nu cât durează.
+    misconception: lung-scurt
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: un sunet care răsună mult timp este lung.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - CS.1.2
+  difficulty: 1
+  prompt: Un **pocnet de palme** este un sunet...
+  options:
+  - id: a
+    text: scurt
+  - id: b
+    text: lung
+    feedback: 'Pocnetul se aude puțin: este scurt.'
+    misconception: lung-scurt
+  - id: c
+    text: cântat
+    feedback: Un pocnet de palme nu este cântat; întrebarea este despre durată.
+    misconception: lung-scurt
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: pocnetul de palme se aude puțin timp, deci este scurt.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - CS.1.1
+  prompt: Sunetele pot fi **lungi** sau **scurte**, **înalte** sau **joase**, **tari** sau **încete**. Le recunoaștem ascultând atent.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - CS.1.2
+  difficulty: 2
+  prompt: O **singură lovitură de tobă**, care se stinge repede, este un sunet...
+  options:
+  - id: a
+    text: lung
+    feedback: 'O lovitură de tobă care se stinge repede durează puțin: sunetul este scurt.'
+  - id: b
+    text: scurt
+  - id: c
+    text: care nu se mai oprește
+    feedback: Lovitura se stinge repede, deci nu durează la nesfârșit.
+    misconception: lung-scurt
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect. O lovitură care se stinge repede durează puțin: sunetul este scurt.'
+  review_card: true
+concepts:
+- mus.cp-sunete
+serves:
+- CS.1.1
+- CS.1.2

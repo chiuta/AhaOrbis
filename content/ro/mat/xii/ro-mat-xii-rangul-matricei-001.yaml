@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xii-rangul-matricei-001
+title: Rangul unei matrice
+concepts:
+- mat.xii-d1-2
+misconceptions:
+- id: rang-egal-numar-linii
+  description: Elevul crede că rangul este egal cu numărul de linii nenule, fără să verifice dependența dintre ele.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: Care este rangul matricei $\begin{pmatrix}1 & 2\\ 2 & 4\end{pmatrix}$?
+  options:
+  - id: a
+    text: '2'
+    feedback: A doua linie este de 2 ori prima, deci nu aduce nimic nou.
+    misconception: rang-egal-numar-linii
+  - id: b
+    text: '1'
+  - id: c
+    text: '0'
+    feedback: Matricea nu este nulă, deci rangul este cel puțin 1.
+  answer:
+    correct:
+    - b
+  on_correct: Liniile sunt proporționale, deci rangul este 1.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Pentru ce m matricea $\begin{pmatrix}1 & 2\\ 3 & m\end{pmatrix}$ are rangul 1?
+  answer:
+    value: 6
+  verify:
+    sympy: 2*3
+  hints:
+  - Rangul 1 înseamnă că determinantul este 0.
+  - Rezolvă ecuația determinantului egal cu 0.
+  on_correct: $m − 6 = 0$, deci m = 6.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Care este rangul matricei cu liniile (1, 2, 3), (2, 4, 6) și (1, 0, 1)?
+  answer:
+    value: 2
+  verify:
+    sympy: '2'
+  hints:
+  - Linia a doua este de 2 ori prima.
+  - Rămân două linii independente.
+  on_correct: Rangul este 2.
+  on_wrong:
+  - match: 3
+    feedback: Linia a doua depinde de prima, deci nu putem avea 3 linii independente.
+    misconception: rang-egal-numar-linii
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  prompt: Rangul unei matrice este ordinul maxim al unui minor nenul, adică numărul maxim de linii (sau coloane) independente. Rangul nu depășește min(m, n).
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Care este rangul maxim posibil al unei matrice cu 3 linii și 5 coloane?
+  answer:
+    value: 3
+  verify:
+    sympy: Min(3,5)
+  hints:
+  - Rangul nu depășește numărul de linii.
+  - Nu depășește nici numărul de coloane.
+  on_correct: min(3, 5) = 3.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.1.2
+  difficulty: 3
+  prompt: Pentru ce m matricea $\begin{pmatrix}1 & 2 & 1\\ 2 & 4 & m+1\end{pmatrix}$ are rangul 1?
+  answer:
+    value: 1
+  verify:
+    sympy: 2*1-1
+  hints:
+  - Liniile trebuie să fie proporționale.
+  - A doua linie este de 2 ori prima.
+  on_correct: $m + 1 = 2$, deci m = 1.
+serves:
+- XII.CS.1.2

@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-matinfo-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-x-ecuatia-de-stare-001
+title: Ecuația termică de stare a gazului ideal
+concepts:
+- fiz.csmatinfox-d1-7
+- fiz.csmatinfox-d1-6
+misconceptions:
+- id: temperatura-celsius
+  description: Elevul introduce temperatura în grade Celsius în ecuația de stare, în loc de kelvin.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: În ecuația $pV=nRT$, în ce unitate se exprimă temperatura $T$?
+  options:
+  - id: a
+    text: grade Celsius (°C)
+    feedback: Ecuația cere temperatura absolută; $T(\mathrm{K})=t(^\circ\mathrm{C})+273$.
+    misconception: temperatura-celsius
+  - id: b
+    text: kelvin (K)
+  - id: c
+    text: joule (J)
+    feedback: Joule-ul măsoară energia, nu temperatura.
+  answer:
+    correct:
+    - b
+  on_correct: Temperatura din ecuația de stare este temperatura absolută, în kelvin.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.3
+  difficulty: 1
+  prompt: Un mol de gaz ideal ($n=1$ mol) are temperatura de **300 K** și ocupă volumul **0,0831 m³**. Care este presiunea, în Pa? Folosește $R=8{,}31\ \mathrm{J/(mol\cdot K)}$.
+  answer:
+    value: 30000
+  verify:
+    sympy: 1*8.31*300/0.0831
+  hints:
+  - Din $pV=nRT$ rezultă $p=\dfrac{nRT}{V}$.
+  - Calculează $nRT=8{,}31\cdot300$ și împarte la volum.
+  on_correct: $p=\dfrac{1\cdot8{,}31\cdot300}{0{,}0831}=30\,000$ Pa.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.3
+  prompt: '**Ecuația termică de stare** $pV=nRT$ leagă parametrii de stare ai gazului ideal. La cantitate de gaz constantă, dacă volumul rămâne constant, presiunea este direct proporțională cu temperatura absolută.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.3
+  difficulty: 2
+  prompt: Același gaz este încălzit izocor până la **600 K**. Care este noua presiune, în Pa?
+  answer:
+    value: 60000
+  verify:
+    sympy: 30000*600/300
+  hints:
+  - La volum constant, $p/T$ este constant.
+  on_correct: $p_2=p_1\cdot T_2/T_1=30\,000\cdot2=60\,000$ Pa.
+  review_card: true
+serves:
+- X.CS.2.2
+- X.CS.2.3

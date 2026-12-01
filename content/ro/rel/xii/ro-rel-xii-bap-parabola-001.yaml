@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-bap-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-bap-parabola-001
+title: Hristos, Domn al istoriei (Daniel 4)
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: istorie-doar-imperii
+  description: Elevul crede că istoria este doar o succesiune de imperii și puteri omenești, fără un plan mai larg.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Care rege al Babilonului este personajul central al capitolului 4 din Daniel?
+  options:
+  - id: a
+    text: Belșațar, regele ospățului cu vasele Templului
+    feedback: Belșațar apare în Daniel 5, la ospățul cu vasele Templului.
+  - id: b
+    text: Darius Medul, regele din episodul cu groapa leilor
+    feedback: Darius apare în Daniel 6, în episodul groapei cu lei.
+  - id: c
+    text: Nebucadnețar, regele care visează un pom mare tăiat
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Nebucadnețar învață în Daniel 4 o lecție despre smerenie.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce afirmă Daniel 4:17 despre împărățiile oamenilor?
+  options:
+  - id: a
+    text: că Cel Preaînalt stăpânește peste împărățiile oamenilor și le dă cui voiește
+  - id: b
+    text: că împărățiile se mențin numai prin forța armatelor și prin bogăție
+    feedback: Textul spune că stăpânirea este a lui Dumnezeu, nu a forței armate.
+    misconception: istorie-doar-imperii
+  - id: c
+    text: că împărații nu sunt răspunzători în fața nimănui, nici a lui Dumnezeu
+    feedback: Daniel 4 arată regele înjosit și apoi readus la minte.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: textul afirmă suveranitatea lui Dumnezeu asupra împărățiilor.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'În **Daniel 4**, Nebucadnețar visează un pom mare tăiat și Daniel îi tâlcuiește visul: regele va fi smerit până recunoaște că Cel Preaînalt stăpânește. În tradiția baptistă, această idee este numită **suveranitatea lui Dumnezeu** și este legată de titlul dat lui Hristos în **Apocalipsa 19:16**: „Împărat al împăraților și Domn al domnilor”.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce titlu primește Hristos în Apocalipsa 19:16?
+  options:
+  - id: a
+    text: Păstor al oilor, imaginea din Ioan 10
+    feedback: Este o imagine a lui Hristos (Ioan 10), dar nu titlul din Apoc. 19:16.
+  - id: b
+    text: Judecător al tuturor neamurilor, la sfârșitul istoriei
+    feedback: Hristos este numit și Judecător, dar nu acesta este titlul din verset.
+  - id: c
+    text: Împărat al împăraților și Domn al domnilor
+  - id: d
+    text: Rege doar al poporului Israel, nu și al celorlalte neamuri
+    feedback: Versetul vorbește despre stăpânirea asupra tuturor împăraților.
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Apocalipsa 19:16 îl numește pe Hristos Împărat al împăraților și Domn al domnilor.'
+  review_card: true
+serves:
+- XII.CS.1.1

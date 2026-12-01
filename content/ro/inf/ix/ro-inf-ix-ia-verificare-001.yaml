@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-ix-ia-verificare-001
+title: Folosirea responsabilă a răspunsurilor generate de IA
+lang: ro
+programme: ro-inf-tc-ix
+grade: IX
+concepts:
+- inf.ix-d1-3
+serves:
+- IX.CS.1.3
+- IX.CS.5.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ia-adevar
+  description: Elevul consideră orice răspuns al unui sistem de IA corect.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.3
+  difficulty: 1
+  prompt: Un sistem de IA îți dă o dată istorică. Ce faci înainte să o folosești la temă?
+  options:
+  - id: a
+    text: o verifici într-o sursă de încredere
+  - id: b
+    text: o copiezi, pentru că IA nu greșește
+    feedback: Sistemele de IA pot oferi informații greșite.
+    misconception: ia-adevar
+  - id: c
+    text: o modifici la întâmplare
+    feedback: Nu verifici astfel corectitudinea.
+  answer:
+    correct:
+    - a
+  on_correct: Verificarea în surse fiabile este obligatorie.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: Care practici sunt responsabile și care nu?
+  items:
+  - id: i1
+    text: verific informațiile în mai multe surse
+  - id: i2
+    text: menționez că am folosit IA, dacă regulile cer asta
+  - id: i3
+    text: predau textul generat ca fiind scris de mine
+  - id: i4
+    text: introduc date personale ale colegilor în aplicație
+  categories:
+  - id: c1
+    text: responsabil
+  - id: c2
+    text: iresponsabil
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Responsabilitatea înseamnă verificare, transparență și protecția datelor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: Sistemele de **inteligență artificială** generează răspunsuri pe baza datelor de antrenare și pot greși sau pot reflecta prejudecăți. Utilizatorul verifică informațiile, respectă regulile școlii și nu partajează date personale.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.5.2
+  difficulty: 2
+  prompt: De ce nu trebuie să introduci date personale într-un serviciu online de IA?
+  options:
+  - id: a
+    text: pentru că aplicația devine mult mai lentă când primește astfel de date
+    feedback: Motivul principal este confidențialitatea.
+  - id: b
+    text: pentru că sistemele de IA nu pot citi numele scrise corect
+    feedback: Nu aceasta este problema.
+  - id: c
+    text: pentru că datele pot fi stocate sau folosite în afara controlului tău
+  answer:
+    correct:
+    - c
+  on_correct: Datele personale pot fi stocate sau folosite în afara controlului tău, deci nu se introduc în serviciile online de IA.
+  review_card: true

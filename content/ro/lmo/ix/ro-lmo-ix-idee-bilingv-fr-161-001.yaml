@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-bilingv-fr-l1-161-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-idee-bilingv-fr-161-001
+title: Informațiile esențiale dintr-o conversație, în funcție de scop
+concepts:
+- lmo.bilingv-fr-l1-161-d1-1
+misconceptions:
+- id: informatie-scop
+  description: Elevul reține orice informație auzită, fără a o raporta la scopul pentru care ascultă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Vrei să prinzi trenul spre Lyon. La ghișeu auzi: „— Le prochain train pour Lyon part à 14 h 20, voie 4. — Il y a un changement ? — Non, c’est direct.” Care informații îți sunt necesare pentru a urca în tren?'
+  options:
+  - id: a
+    text: Ora 14 h 20 și linia (voie) 4
+  - id: b
+    text: Faptul că trenul este „direct” și numele orașului
+    feedback: Orașul îl știai, iar „direct” este util, dar nu îți spune când și de unde pleacă trenul.
+    misconception: informatie-scop
+  - id: c
+    text: Doar faptul că există un tren spre Lyon
+    feedback: Știai deja că există tren; scopul tău cere ora și linia.
+    misconception: informatie-scop
+  answer:
+    correct:
+    - a
+  on_correct: Pentru scopul „să urc în tren” contează ora de plecare (*l’heure de départ*) și linia (*la voie*).
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Sortează enunțurile auzite în funcție de scopul „să urc în tren”.
+  items:
+  - id: i1
+    text: Le train part à 14 h 20
+  - id: i2
+    text: C’est la voie 4
+  - id: i3
+    text: Bonjour, madame
+  - id: i4
+    text: Il fait beau aujourd’hui
+  categories:
+  - id: c1
+    text: esențială pentru scop
+  - id: c2
+    text: secundară
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Ora și linia te duc la tren; salutul și vorba despre vreme sunt secundare pentru acest scop.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Înainte să asculți o conversație în franceză, stabilește-ți **scopul** (*le but*): ce trebuie să fac după ce o aud? Apoi reții doar informațiile care ți le servesc: *quand* (ora), *où* (locul), *combien* (cât). Limbajul standard, spus clar, te ajută să le recunoști și când nu înțelegi tot restul.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: 'Un prieten spune: „On se retrouve devant le cinéma à 19 h ; le film commence à 19 h 30.” Scopul tău este să ajungi la întâlnire. Care informație contează?'
+  options:
+  - id: a
+    text: 'Ora 19 h și locul: în fața cinematografului'
+  - id: b
+    text: Ora 19 h 30, când începe filmul
+    feedback: Aceasta este ora filmului; ora întâlnirii este 19 h.
+    misconception: informatie-scop
+  - id: c
+    text: Titlul filmului, dacă s-ar fi spus
+    feedback: Titlul nu apare și nu ar schimba ora și locul întâlnirii.
+  answer:
+    correct:
+    - a
+  on_correct: Pentru a ajunge la întâlnire ai nevoie de ora și locul stabilite, nu de ora filmului.
+  review_card: true
+serves:
+- IX.CS.1.1

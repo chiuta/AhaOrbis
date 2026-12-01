@@ -1,0 +1,171 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (optional discipline Pregătiți pentru viață, clasa pregătitoare, OMEN 5863/2017 annex 2, third-party copy). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ppv-other-cp
+  country: RO
+  lang: ro
+  discipline: ppv
+  variant: other
+  title: Pregătiți pentru viață. Educație pentru viață și comunitate (opțional), clasa pregătitoare
+  grades:
+  - CP
+  hours_per_week:
+    CP: 1
+  source:
+    publisher: Ministerul Educației Naționale (copie publicată pe lifelearning.ro, site al promotorilor opționalului)
+    document: Programa școlară pentru disciplina opțională Pregătiți pentru viață. Educație pentru viață și comunitate, clasa pregătitoare – clasa a IV-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017
+    url: https://lifelearning.ro/wp-content/uploads/2020/02/PREGATITI_Programa_0-VIII_cu_aprecieri_FINALE.pdf
+    order: Ordinul ministrului educației naționale nr. 5863/28.12.2017, anexa nr. 2
+    edition_label: omen-5863-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy published on a third-party site (lifelearning.ro; the PDF also carries three endorsement paragraphs by university professors before the programme). The title page of the annex says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017', hence status official; the copy was NOT compared with the Monitorul Oficial or the ministry file, and not checked against portal document 197292. Read for class CP only: the three general competences, the specific competences of this class (own wording, spelling normalised to comma-below diacritics; the exact count is as printed) and the bullets of the content table (main sentences; sub-points after 'Forme de manifestare' and parentheses abridged; titles cut at about 170 characters; the domain labels are vertically centred in the table, so bullets were assigned to domains by position). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the endorsement texts. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; the programme deals with family life and sexuality education, so review by a teacher or counsellor is needed. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Manifestarea unor atitudini pozitive față de sine și față de mediul înconjurător
+- id: CG.2
+  text: Identificarea unor norme de relaționare dezirabile în contexte de viață familiare
+- id: CG.3
+  text: Aplicarea unor comportamente adecvate, din perspectiva sănătății și a vieții de familie
+competente_specifice:
+- id: CS.1.1
+  cg: CG.1
+  text: Identificarea aspectelor care caracterizează identitatea fizică și personală
+- id: CS.1.2
+  cg: CG.1
+  text: Explorarea rolului mediului fizic înconjurător în viața oamenilor
+- id: CS.2.1
+  cg: CG.2
+  text: 'Identificarea unor norme simple de comportament în comunitățile de apartenență: familie, clasă'
+- id: CS.2.2
+  cg: CG.2
+  text: Recunoașterea propriilor emoții și sentimente manifestate în relaționarea cu persoane din contexte de viață familiare
+- id: CS.3.1
+  cg: CG.3
+  text: Evidențierea locului unui copil în cadrul propriei familii
+- id: CS.3.2
+  cg: CG.3
+  text: Recunoașterea aspectelor care caracterizează starea de sănătate personală și îngrijirea propriului corp
+domenii:
+- id: D1
+  area: consiliere
+  title: Ființa umană și mediul înconjurător
+  items:
+  - Omul și mediul înconjurător. Elemente importante pentru viața omului
+  - 'Caracteristici ale ființei umane: capacitatea de a gândi, de a înțelege, de a vorbi, de a crea. Manifestări ale sentimentelor'
+  - Responsabilitatea oamenilor față de natură. Norme de comportament în contexte de viață curente
+- id: D2
+  area: consiliere
+  title: Autocunoaștere și stil de viață sănătos
+  items:
+  - 'Identitatea personală: importanța prenumelui și numelui; diferența dintre prenume și numele de familie'
+  - 'Asemănări și diferențe între un copil și colegii lui: trăsături fizice, preferințe, comportamente'
+  - Sănătatea, curățenia, igiena personală. Examene medicale curente sau obligatorii
+- id: D3
+  area: consiliere
+  title: Dezvoltare emoțională, morală și socială; familie și comunitate
+  items:
+  - Părinții. Membrii familiei
+  - Relațiile de afecțiune în familie. Familia ca expresie a iubirii. Copilul ca manifestare a iubirii părinților
+  - Părinții sunt cei care îngrijesc copilul în primii ani de viață
+  - Acțiuni prin care se manifestă iubirea părinților față de copil
+  - Acțiuni prin care se manifestă iubirea copilului față de părinți
+concepte:
+- id: ppv.z17cp-d1-1
+  domain: D1
+  title: Omul și mediul înconjurător. Elemente importante pentru viața omului
+  serves:
+  - CS.1.2
+  covers:
+  - D1.1
+- id: ppv.z17cp-d1-2
+  domain: D1
+  title: 'Caracteristici ale ființei umane: capacitatea de a gândi, de a înțelege, de a vorbi, de a crea. Manifestări ale sentimentelor'
+  serves:
+  - CS.2.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ppv.z17cp-d1-1
+- id: ppv.z17cp-d1-3
+  domain: D1
+  title: Responsabilitatea oamenilor față de natură. Norme de comportament în contexte de viață curente
+  serves:
+  - CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ppv.z17cp-d1-2
+- id: ppv.z17cp-d2-1
+  domain: D2
+  title: 'Identitatea personală: importanța prenumelui și numelui; diferența dintre prenume și numele de familie'
+  serves:
+  - CS.1.1
+  covers:
+  - D2.1
+- id: ppv.z17cp-d2-2
+  domain: D2
+  title: 'Asemănări și diferențe între un copil și colegii lui: trăsături fizice, preferințe, comportamente'
+  serves:
+  - CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ppv.z17cp-d2-1
+- id: ppv.z17cp-d2-3
+  domain: D2
+  title: Sănătatea, curățenia, igiena personală. Examene medicale curente sau obligatorii
+  serves:
+  - CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ppv.z17cp-d2-2
+- id: ppv.z17cp-d3-1
+  domain: D3
+  title: Părinții. Membrii familiei
+  serves:
+  - CS.2.2
+  covers:
+  - D3.1
+- id: ppv.z17cp-d3-2
+  domain: D3
+  title: Relațiile de afecțiune în familie. Familia ca expresie a iubirii. Copilul ca manifestare a iubirii părinților
+  serves:
+  - CS.2.2
+  - CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ppv.z17cp-d3-1
+- id: ppv.z17cp-d3-3
+  domain: D3
+  title: Părinții sunt cei care îngrijesc copilul în primii ani de viață
+  serves:
+  - CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ppv.z17cp-d3-2
+- id: ppv.z17cp-d3-4
+  domain: D3
+  title: Acțiuni prin care se manifestă iubirea părinților față de copil
+  serves:
+  - CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ppv.z17cp-d3-3
+- id: ppv.z17cp-d3-5
+  domain: D3
+  title: Acțiuni prin care se manifestă iubirea copilului față de părinți
+  serves:
+  - CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ppv.z17cp-d3-4

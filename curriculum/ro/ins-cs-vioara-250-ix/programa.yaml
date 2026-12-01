@@ -1,0 +1,260 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-vioara-250-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Vioară (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Vioară (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 250 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 250
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 9 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 250) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were then compared against the rendered page (re-verification 2026-12-01): the content table has three domains; the REPERTORIU (SUGESTII) tables that follow it are modelled as the further domains D4-D9, one item per table block (suggestions, not binding content). Concept-to-CS links are the project's own layer (each concept serves the CS its content item really supports; every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Dezvoltarea gândirii muzicale prin analize armonice și conștientizarea planului tonal al lucrărilor abordate
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Formularea unor impresii personale în urma audițiilor muzicale, utilizând vocabular muzical adecvat
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Recunoașterea și aplicarea în interpretare a elementelor de sintaxă muzicală corespunzătoare repertoriului abordat
+- id: IX.CS.1.4
+  cg: CG.1
+  text: Explorarea unor limbaje modale/seriale
+- id: IX.CS.1.5
+  cg: CG.1
+  text: Transfigurarea expresivă a gamelor și arpegiilor în cadrul procesului interpretativ
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Utilizarea tehnicilor de bază ale arcușului (détaché, legato, staccato) în exerciții și piese
+- id: IX.CS.2.2
+  cg: CG.2
+  text: 'Aprofundarea unor cunoștințe despre folosirea elementelor de tehnică instrumentală: schimburi de poziție, extensii, détaché, legato, spiccato/sautillé, staccato'
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Adecvarea intonației și a emisiei sonore la cerințele diferitelor creații muzicale prin studiul gamelor, arpegiilor și al unor exerciții specifice
+- id: IX.CS.2.4
+  cg: CG.2
+  text: Dezvoltarea capacității de redare expresivă a lucrărilor muzicale, cu înțelegerea indicațiilor de interpretare (tempo, agogică, dinamică, articulare etc)
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - tehnici de arcuș (détaché, legato, staccato, spiccato, martellato etc)
+  - tehnici de mână stângă (schimbări de poziție, vibrato, intonație avansată)
+  - game și arpegii în poziții variate
+  - dexteritate și agilități tehnice
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - elemente de agogică, dinamică și articulație aplicate în repertoriu
+  - interpretarea indicațiilor de stil, caracter, tempo, expresivitate
+  - analiza formei muzicale (perioadă, frază, structură)
+- id: D3
+  area: Arte
+  title: Elemente de interpretare muzicală
+  items:
+  - tehnici de concentrare și de gestionare a emoțiilor
+  - colaborarea cu corepetitorul și/sau alte instrumente
+  - aspecte ale stilisticii muzicale (baroc, clasic, romantic, modern, contemporan)
+- id: D4
+  area: Arte
+  title: Exerciții tehnice
+  items:
+  - "Anton Adrian Sarvaș: Studii tehnice pentru vioară op. 3 - „Studiul dublelor coarde”, op. 4 - „Cinci studii în terțe”, op. 5 – Studiul acordurilor; Carl Flesch: Game și arpegii, Studii de bază pentru vioară (Urstudien fur violine); Demetrius Constantine Dounis: Exerciții pentru absoluta independență a degetelor - op. 15, Exerciții zilnice - op. 20; Dumitru Vlădescu: Tehnica viorii (exerciții pentru mâna stângă); Emil Cobilovici: Sunetele armonice la vioară; Elisabeth Gilels: Exerciții zilnice pentru vioară – 24 Game și arpegii; Eugène Ysaye: op. 35 - Exerciții și game - op. 35; Henry Schradieck: „Școala tehnicii viorii”, caietele I, II; Ivan Galamian: Game și arpegii; Lucien Capet: La technique supérieure de l'archet; Mathieu Crickboom: Tehnica viorii; Modest Iftinchi: Schimburile de poziții în duble coarde; Otakar Ševčik: Caietele II, III, IV (Tehnica viorii) - Op. 1, Caietele III, IV, V, VI (Tehnica arcușului) - Op. 2, Caietele I, II (Trilul) - Op. 7, „Schimburile de poziție” - Op. 8, „Duble coarde” - Op. 9; Robert Klenck: Studiul gamelor"
+- id: D5
+  area: Arte
+  title: Studii tehnico-melodice
+  items:
+  - "Jean - Delphin Alard: 24 Studii - Capricii (24 Études-Caprices), op. 41; Federico Fiorillo: 36 Studii sau Capricii; Hans Sitt: Studii, op. 69; Henri Vieuxtemps: 6 Studii de concert, op. 16; Henryk Wieniawski: Études Caprices op. 18; Jean-Baptiste Charles Dancla: 20 Studii, op. 73; Jakob Dont: Studii și capricii, op. 35; Jacques Féréol Mazas: „Studii artistice”, op. 36; Joseph Mayseder: 6 studii, op. 29; Lambert Joseph Massart: Arta exersării studiilor de Kreutzer (L'art de travailler les etudes de Kreutzer); Pierre Rode: 24 Capricii; Rodolphe Kreutzer: 42 Studii sau Capricii"
+- id: D6
+  area: Arte
+  title: Sonate și sonatine
+  items:
+  - 'Arcangelo Corelli: Sonate, Sonate op. 5, op. 7; Élisabeth Jacquet de La Guerre: Sonata nr. 6; Francesco Geminiani: Sonata în do minor; Francesco Maria Veracini: Sonata în mi minor (p. 1 - Ritomello), Sonata în sol minor; Franz Schubert: Sonatine în Re major și la minor (op. 137), în sol minor D 408 (anul 1816); Georg Friedrich Haendel: Sonatele II, V; Giuseppe Tartini: Sonata în sol minor ( Didona ); Henry Purcell: Sonata în la minor, Sonata în Do major; Isabella Leonarda: Sonata op. 16 nr. 12; Joseph Haydn: Sonata în Sol major, Hob XV:32; Jean-Marie Leclair: Sonata în Re major; Johann Paul von Westhoff: Partite solo pentru vioară; Johann Sebastian Bach: Sonate pentru vioară și clavecin BWV.1014 - 1019 Sonata în La major (cu pian), Sarabanda și Giga din Partita a II-a în re minor, BWV 1004, Sarabanda și Double din Partita I în si minor, BWV 1002, Partita a III-a în Mi major, BWV 1006, Menuet I, Menuet II, Bouree și Giga din Partita a III-a în Mi major, BWV 1006, Allemanda și Courante din Partita a II-a în re minor, BWV 1004; Louise. Farrenc: Sonate op. 37, 39; Pietro Locatelli: Sonata în sol minor; Pietro Nardini: Sonata în Re major; Sigismund Toduță: Sonatina; Wolfgang Amadeus Mozart: Sonata în Sol major, KV.301, Sonata în Mi b major, KV.302, Sonata în Do major, KV.303'
+- id: D7
+  area: Arte
+  title: Concerte
+  items:
+  - 'Antonio Vivaldi: Concert RV 243, 254, 278; Camille Saint-Saëns: Concert nr. 3 în si minor, op. 61; Charles-Auguste de Bériot: Concert nr. 1 în Re major, op. 16; Édouard Lalo: Concert nr. 1 în Fa major, op. 20, Concert rus, op. 29, Simfonia spaniolă, op. 21; Ferdinand David: Concert nr. 1, Concert nr. 4 în Mi major, op. 23; Felix Mendelssohn-Bartholdi: Concert în mi minor, op. 64, Concert în re minor MWV O 3; Giovanni Battista Viotti: Concert nr. 22 în la minor; Giuseppe Tartini: Concerte D. 86, D. 96, Concert în Mi major; Henri Vieuxtemps: Concert nr. 1 în Mi major, op. 10, Concert nr. 5 în la minor, op. 37; Joseph Haydn: Concert nr. 2 în Sol major; Karol Józef Lipiński: Concert militar în Re major, op. 21; Luigi Boccherini: Concert în Re major; Louis Spohr: Concert nr. 11 în Sol major, op. 70, Concert nr. 2 în re minor, op. 2; Pietro Nardini: Concert în mi minor; Robert Kreutzer: Concert nr. 19 în re minor'
+- id: D8
+  area: Arte
+  title: Piese din literatura muzicală românească
+  items:
+  - 'Dumitru Bughici: Suita în stil românesc, op. L; George Enescu: Balada, op. 4, Airs dans le genre roumain (1926); Mircea Chiriac: Serenada; Vasile Filip: Suită românească pentru vioară solo (părțile I-II), Poem pentru vioară cu acompaniament de pian, Capriciul nr. 3; Alte piese românești de același nivel - din Catalogul Uniunii Compozitorilor'
+- id: D9
+  area: Arte
+  title: Piese din literatura muzicală universală
+  items:
+  - "Aleksandr Glazunov: Meditație, op. 32; Béla Bartók: Sonatina; Boccherini-Kreisler: Allegretto; Clara Schumann: 3 Romanțe; Charles-Auguste de Bériot: Variațiuni op. 1 în re minor, Variațiuni op. 15 în Mi major, Variațiuni op. 79 în La major, 3 Duete concertante, op. 57; Couperin-Kreisler: La Précieuse; František Drdla: „Perpetuo”, op. 125; Fritz Kreisler: Tambourine chinoise, Gitane, Frumosul rozmarin, „Suferința dragostei” (Liebesleid); Francoeur-Kreisler: Siciliana și Rigaudon; Georg Philipp Telemann: 12 Fantezii solo; Henry Schradieck: „Perpetuum mobile” în Sib major, op. 1; Henryk Wieniawski: Legenda, op. 17, Adagio elegiac, op. 5; Jean Baptiste Senaillé: „Introducere și Presto” (J. Manén); Johann Jakob Walther: Scherzi da violino; Jean Sibelius: Două serenade op. 69; Ludwig van Beethoven: Romanța în Sol major, op. 40, Romanța în Fa major, op. 50; Max Bruch: „Kol Nidrei”, op. 47; Moritz Moszkowski: Dansuri spaniole nr. 1 și nr. 2, op. 12; Nicola Matteis Jr.: Alia fantesia; Pablo de Sarasate: Dansuri spaniole, Malagueña, op. 21, Zortzico („Adios Montañas Mias”), Zortzico (d' Iparaguirre), op. 39; Piotr Ilici Ceaikovski: Vals sentimental, op. 51, nr. 6, Vals sentimental; Pancho Vladigherov: Suita „Vardarul”; Tartini-Kreisler: Variațiuni pe o tema de Corelli; Wolfgang Amadeus Mozart: Rondo în Sol major, Rondo în Do major, KV 373, Rondo concertant în Sib major, KV 269"
+concepte:
+- id: ins.vioara-250-ix-d1-1
+  domain: D1
+  title: tehnici de arcuș (détaché, legato, staccato, spiccato, martellato etc)
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D1.1
+- id: ins.vioara-250-ix-d1-2
+  domain: D1
+  title: tehnici de mână stângă (schimbări de poziție, vibrato, intonație avansată)
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.vioara-250-ix-d1-1
+- id: ins.vioara-250-ix-d1-3
+  domain: D1
+  title: game și arpegii în poziții variate
+  serves:
+  - IX.CS.1.5
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.vioara-250-ix-d1-2
+- id: ins.vioara-250-ix-d1-4
+  domain: D1
+  title: dexteritate și agilități tehnice
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.vioara-250-ix-d1-3
+- id: ins.vioara-250-ix-d2-1
+  domain: D2
+  title: elemente de agogică, dinamică și articulație aplicate în repertoriu
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.4
+  covers:
+  - D2.1
+- id: ins.vioara-250-ix-d2-2
+  domain: D2
+  title: interpretarea indicațiilor de stil, caracter, tempo, expresivitate
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.4
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.vioara-250-ix-d2-1
+- id: ins.vioara-250-ix-d2-3
+  domain: D2
+  title: analiza formei muzicale (perioadă, frază, structură)
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.vioara-250-ix-d2-2
+- id: ins.vioara-250-ix-d3-1
+  domain: D3
+  title: tehnici de concentrare și de gestionare a emoțiilor
+  serves:
+  - IX.CS.2.4
+  covers:
+  - D3.1
+- id: ins.vioara-250-ix-d3-2
+  domain: D3
+  title: colaborarea cu corepetitorul și/sau alte instrumente
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.4
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.vioara-250-ix-d3-1
+- id: ins.vioara-250-ix-d3-3
+  domain: D3
+  title: aspecte ale stilisticii muzicale (baroc, clasic, romantic, modern, contemporan)
+  serves:
+  - IX.CS.1.2
+  - IX.CS.1.3
+  - IX.CS.1.4
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.vioara-250-ix-d3-2
+- id: ins.vioara-250-ix-d4-1
+  domain: D4
+  title: Exerciții tehnice
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D4.1
+- id: ins.vioara-250-ix-d5-1
+  domain: D5
+  title: Studii tehnico-melodice
+  serves:
+  - IX.CS.1.5
+  - IX.CS.2.2
+  - IX.CS.2.4
+  covers:
+  - D5.1
+- id: ins.vioara-250-ix-d6-1
+  domain: D6
+  title: Sonate și sonatine
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.3
+  covers:
+  - D6.1
+- id: ins.vioara-250-ix-d7-1
+  domain: D7
+  title: Concerte
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.4
+  covers:
+  - D7.1
+- id: ins.vioara-250-ix-d8-1
+  domain: D8
+  title: Piese din literatura muzicală românească
+  serves:
+  - IX.CS.1.4
+  - IX.CS.2.4
+  covers:
+  - D8.1
+- id: ins.vioara-250-ix-d9-1
+  domain: D9
+  title: Piese din literatura muzicală universală
+  serves:
+  - IX.CS.1.2
+  - IX.CS.1.4
+  - IX.CS.2.4
+  covers:
+  - D9.1

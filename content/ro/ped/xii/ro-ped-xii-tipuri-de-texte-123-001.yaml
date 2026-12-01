@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-literatie-scriere-creativa-hu-123-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-tipuri-de-texte-123-001
+title: 'Tipuri de texte: narativ sau informativ?'
+concepts:
+- ped.a123-d1-1
+misconceptions:
+- id: text-aceeasi-intentie
+  description: Toate textele au aceeași intenție de comunicare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Textul „A fost odată un împărat care avea trei fii…” are, în primul rând, intenția de...
+  options:
+  - id: a
+    text: a povesti o întâmplare.
+  - id: b
+    text: a da informații științifice.
+    feedback: Nu aceasta este intenția unei povești.
+    misconception: text-aceeasi-intentie
+  - id: c
+    text: a da instrucțiuni.
+    feedback: Nu cere nimănui să facă ceva.
+    misconception: text-aceeasi-intentie
+  answer:
+    correct:
+    - a
+  on_correct: Începutul unui basm are intenție narativă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Sortează după tipul de text.
+  items:
+  - id: i1
+    text: „Ieri m-am dus la piață și am întâlnit o veche prietenă.”
+  - id: i2
+    text: „A fost odată un pescar sărac…”
+  - id: i3
+    text: „Apa fierbe la 100 °C, la presiune normală.”
+  - id: i4
+    text: „Muzeul este deschis între orele 9 și 17.”
+  categories:
+  - id: c1
+    text: text narativ
+  - id: c2
+    text: text informativ
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Textul narativ relatează evenimente; cel informativ transmite fapte.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Intenția de comunicare diferă de la un text la altul: textul **narativ** relatează întâmplări, cel **informativ** transmite fapte, cel **argumentativ** susține un punct de vedere. Recunoașterea intenției te ajută să alegi registrul potrivit și să-l înțelegi corect.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Un afiș cu programul unui muzeu este, în principal, un text...
+  options:
+  - id: a
+    text: informativ.
+  - id: b
+    text: narativ.
+    feedback: Nu relatează o poveste.
+    misconception: text-aceeasi-intentie
+  - id: c
+    text: poetic.
+    feedback: Nu urmărește un efect artistic.
+    misconception: text-aceeasi-intentie
+  answer:
+    correct:
+    - a
+  on_correct: Afișul oferă informații practice.
+  review_card: true
+serves:
+- XII.CS.1.1

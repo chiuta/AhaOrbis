@@ -1,0 +1,111 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-laboratorul-de-creatie-302-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-ix-laboratorul-de-creatie-302-001
+title: 'Structura programei: Laboratorul de creație, clasa a IX-a'
+concepts:
+- dan.laboratorul-de-creatie-302-ix-d1-1
+- dan.laboratorul-de-creatie-302-ix-d2-1
+misconceptions:
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Care dintre competențele specifice ale clasei a IX-a se leagă de competența generală CG.1: «Cultivarea conștientizării corporale și a expresivității prin procesul de improvizație»?'
+  options:
+  - id: a
+    text: Formularea feedback-ului constructiv în contexte artistice colaborative
+    feedback: 'Cod IX.CS.3.2: altă competență generală (CG.3).'
+    misconception: cs-alt-cg
+  - id: b
+    text: Identificarea relației dintre intenție, emoție și expresivitate corporală
+  - id: c
+    text: Reflectează asupra propriului proces de creație coregrafică prin autoevaluare și analiză critică
+    feedback: 'Cod IX.CS.3.3: altă competență generală (CG.3).'
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - b
+  on_correct: Potrivit programei, CG.1 include IX.CS.1.1.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a IX-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'IX.CS.1.2: Utilizarea mijloacelor corporale, gestuale și emoționale pentru a transmite sensuri și stări'
+  - id: i2
+    text: 'IX.CS.1.1: Identificarea relației dintre intenție, emoție și expresivitate corporală'
+  - id: i3
+    text: 'IX.CS.2.1: Explorarea variabilelor spațiale cardinale și de nivel în construcția mișcării'
+  - id: i4
+    text: 'IX.CS.3.1: Participarea activă la procesul de creație coregrafică în context colectiv'
+  categories:
+  - id: c1
+    text: 'CG.1: Cultivarea conștientizării corporale și a expresivității prin procesul de improvizație'
+  - id: c2
+    text: 'CG.2: Valorificarea creativității în procesul de creație coregrafică prin explorarea variabilelor spațiale și temporale'
+  - id: c3
+    text: 'CG.3: Dezvoltarea colaborării artistice și a reflecției critice asupra procesului de creație coregrafică'
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c3
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: IX.CS.1.2 la CG.1; IX.CS.1.1 la CG.1; IX.CS.2.1 la CG.2; IX.CS.3.1 la CG.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'La **Laboratorul de creație**, clasa a IX-a, programa are 9 competențe specifice, împărțite pe competențe generale astfel: CG.1: 3, CG.2: 3, CG.3: 3. Disciplina se desfășoară 1 oră pe săptămână. Codul IX.CS.1.2 arată că aparține grupului 1, adică lui CG.1. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: Câte ore pe săptămână are disciplina Laboratorul de creație în clasa a IX-a, potrivit programei?
+  options:
+  - id: a
+    text: 1 oră
+  - id: b
+    text: 2 ore
+    feedback: Programa clasei a IX-a prevede 1 oră pe săptămână, nu 2 ore.
+    misconception: ore-confundate
+  - id: c
+    text: 3 ore
+    feedback: 'Nu 3 ore: în programă apare 1 oră.'
+    misconception: ore-confundate
+  answer:
+    correct:
+    - a
+  on_correct: Alocarea este de 1 oră pe săptămână.
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

@@ -1,0 +1,261 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-turism-105-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Turism și alimentație, turism, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 105: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Turism și alimentație, turism (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_105_Turism_%C8%99i_alimenta%C8%9Bie_CS_X_Turism.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 105 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (21 content items in 3 module domains: 7 + 7 + 7, extracted automatically from the text layer, sub-items, resource lists and methodological suggestions dropped; the assignment of headings to modules follows the order of the tables and may be imperfect). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision. Repair pass 2026-12-01 (and independent re-verification the same day against the PDF text): the procedures of the accounting method were split into three items (a, b, c) in the order of the source table; module title spelling corrected to the source (Contabilitate generală); 'Funcțiunile întreprinderii' and 'Sistemul informațional la nivelul întreprinderii' (second-level bullets of the module II table) are separate items in the source spelling. 21 concepts, one per item."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 3: Utilizarea metodelor, procedeelor și principiilor contabilității'
+- id: CG.2
+  text: 'URÎ 9: Administrarea firmei'
+- id: CG.3
+  text: 'URÎ 7: Valorificarea patrimoniului turistic'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Contabilitate generală (52 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Administrarea firmei (52 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Patrimoniul turistic (156 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Contabilitate generală'
+  items:
+  - 'Procedeele comune disciplinelor economice: a) Evaluarea (definiție, importanță, componențe; metode de evaluare: evaluarea la data intrării în entitate, evaluarea la inventar și prezentarea elementelor în bilanț, evaluarea la data ieșirii din entitate, reevaluarea în contabilitate); b) Calculația (definiție, importanță; exemple de calculații); c) Inventarierea (definiție, importanță, scop, obiect; clasificarea inventarierii; principiile inventarierii; organizarea și desfășurarea inventarierii; documentele utilizate în inventarierea gestiunilor)'
+  - Principiile contabile generale
+  - 'Procedeele specifice metodei contabilității: a) Bilanțul contabil (situația poziției financiare): definiție, importanță, funcții, structură (active, datorii și capitaluri proprii); tipuri de modificări bilanțiere; situația performanței financiare (cheltuieli, venituri, rezultate)'
+  - 'Procedeele specifice metodei contabilității: b) Contul – instrument de înregistrare, calcul și control: definiție, importanță, structură, formă; planul de conturi general; regulile de funcționare a conturilor; dubla înregistrare și corespondența conturilor; analiza contabilă; formula și articolul contabil'
+  - 'Procedeele specifice metodei contabilității: c) Balanța de verificare: definiție, importanță, funcții; clasificarea balanțelor de verificare; întocmirea balanțelor de verificare; tipuri de erori relevate și nerelevate de balanța de verificare'
+  - 'Prețurile mărfurilor, definiție, caracteristici, clasificare: a) Prețurile en gros; b) Prețurile en detail; c) Reducerile de preț'
+  - 'Documentele specifice operațiilor economice cu mărfuri: a) Documente de intrare/recepție mărfuri (factură (e-Factură); notă de recepție constatare de diferențe (NIR-CD)); b) Documente de livrare/vânzare (factura (e-Factură); aviz de însoțire a mărfii; borderou de vânzare; bon fiscal; chitanță; registrul de casă); c) Documente de evidență, mișcare internă și control al gestiunii (raport de gestiune zilnic; fișa de magazie; bon de predare–primire / transfer / restituire)'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Administrarea firmei'
+  items:
+  - Întreprinderea veriga de bază a economiei
+  - Procesul de înființare și funcționare al întreprinderii
+  - Funcțiunile întreprinderii (funcțiunea de cercetare-dezvoltare, de producție, de marketing, comercializare, financiar-contabilă, de personal)
+  - Sistemul informațional la nivelul întreprinderii (definire; componentele sistemului informațional; fluxurile și circuitele informaționale la nivelul întreprinderii)
+  - Managementul resurselor umane
+  - Procesul de planificare și evaluare în întreprindere
+  - Identitatea vizuală a întreprinderii
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Patrimoniul turistic'
+  items:
+  - Patrimoniul turistic – noțiuni introductive
+  - Patrimoniul turistic natural
+  - Patrimoniul turistic antropic
+  - Regiunile turistice ale României
+  - 'Circulația turistică internațională: formele de turism (criterii: motivația călătoriei, locul de proveniență al turiștilor, modul și momentul angajării prestației, gradul de mobilitate a turistului, sezonalitate, mijlocul de transport folosit, caracteristicile socio-economice ale cererii, caracteristicile prestației turistice principale, categoria de vârstă și ocupația turiștilor)'
+  - 'Circulația turistică internațională: indicatorii circulației turistice la nivelul hotelului (număr total de sosiri, număr mediu de sosiri, durata medie a sejurului, încasările din turismul intern și internațional, capacitatea de cazare)'
+  - 'Circulația turistică internațională: principalele destinații turistice internaționale (Franța, Spania, SUA, China, Italia, etc.)'
+concepte:
+- id: prf.105x-d1-1
+  domain: D1
+  title: 'Procedeele comune disciplinelor economice: a) Evaluarea (definiție, importanță, componențe; metode de evaluare: evaluarea la data intrării în entitate, evaluarea la inventar și prezentarea elementelor în bilanț, evaluarea la data ieșirii din entitate, reevaluarea în contabilitate); b) Calculația (definiție, importanță; exemple de calculații); c) Inventarierea (definiție, importanță, scop, obiect; clasificarea inventarierii; principiile inventarierii; organizarea și desfășurarea inventarierii; documentele utilizate în inventarierea gestiunilor)'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.105x-d1-2
+  domain: D1
+  title: Principiile contabile generale
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.105x-d1-1
+- id: prf.105x-d1-3
+  domain: D1
+  title: 'Procedeele specifice metodei contabilității: a) Bilanțul contabil (situația poziției financiare): definiție, importanță, funcții, structură (active, datorii și capitaluri proprii); tipuri de modificări bilanțiere; situația performanței financiare (cheltuieli, venituri, rezultate)'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.105x-d1-2
+- id: prf.105x-d1-4
+  domain: D1
+  title: 'Procedeele specifice metodei contabilității: b) Contul – instrument de înregistrare, calcul și control: definiție, importanță, structură, formă; planul de conturi general; regulile de funcționare a conturilor; dubla înregistrare și corespondența conturilor; analiza contabilă; formula și articolul contabil'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.105x-d1-3
+- id: prf.105x-d1-5
+  domain: D1
+  title: 'Procedeele specifice metodei contabilității: c) Balanța de verificare: definiție, importanță, funcții; clasificarea balanțelor de verificare; întocmirea balanțelor de verificare; tipuri de erori relevate și nerelevate de balanța de verificare'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.105x-d1-4
+- id: prf.105x-d1-6
+  domain: D1
+  title: 'Prețurile mărfurilor, definiție, caracteristici, clasificare: a) Prețurile en gros; b) Prețurile en detail; c) Reducerile de preț'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.105x-d1-5
+- id: prf.105x-d1-7
+  domain: D1
+  title: 'Documentele specifice operațiilor economice cu mărfuri: a) Documente de intrare/recepție mărfuri (factură (e-Factură); notă de recepție constatare de diferențe (NIR-CD)); b) Documente de livrare/vânzare (factura (e-Factură); aviz de însoțire a mărfii; borderou de vânzare; bon fiscal; chitanță; registrul de casă); c) Documente de evidență, mișcare internă și control al gestiunii (raport de gestiune zilnic; fișa de magazie; bon de predare–primire / transfer / restituire)'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.105x-d1-6
+- id: prf.105x-d2-1
+  domain: D2
+  title: Întreprinderea veriga de bază a economiei
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.105x-d2-2
+  domain: D2
+  title: Procesul de înființare și funcționare al întreprinderii
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.105x-d2-1
+- id: prf.105x-d2-3
+  domain: D2
+  title: Funcțiunile întreprinderii (funcțiunea de cercetare-dezvoltare, de producție, de marketing, comercializare, financiar-contabilă, de personal)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.105x-d2-2
+- id: prf.105x-d2-4
+  domain: D2
+  title: Sistemul informațional la nivelul întreprinderii (definire; componentele sistemului informațional; fluxurile și circuitele informaționale la nivelul întreprinderii)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.105x-d2-3
+- id: prf.105x-d2-5
+  domain: D2
+  title: Managementul resurselor umane
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.105x-d2-4
+- id: prf.105x-d2-6
+  domain: D2
+  title: Procesul de planificare și evaluare în întreprindere
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.105x-d2-5
+- id: prf.105x-d2-7
+  domain: D2
+  title: Identitatea vizuală a întreprinderii
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.105x-d2-6
+- id: prf.105x-d3-1
+  domain: D3
+  title: Patrimoniul turistic – noțiuni introductive
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.105x-d3-2
+  domain: D3
+  title: Patrimoniul turistic natural
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.105x-d3-1
+- id: prf.105x-d3-3
+  domain: D3
+  title: Patrimoniul turistic antropic
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.105x-d3-2
+- id: prf.105x-d3-4
+  domain: D3
+  title: Regiunile turistice ale României
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.105x-d3-3
+- id: prf.105x-d3-5
+  domain: D3
+  title: 'Circulația turistică internațională: formele de turism (criterii: motivația călătoriei, locul de proveniență al turiștilor, modul și momentul angajării prestației, gradul de mobilitate a turistului, sezonalitate, mijlocul de transport folosit, caracteristicile socio-economice ale cererii, caracteristicile prestației turistice principale, categoria de vârstă și ocupația turiștilor)'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.105x-d3-4
+- id: prf.105x-d3-6
+  domain: D3
+  title: 'Circulația turistică internațională: indicatorii circulației turistice la nivelul hotelului (număr total de sosiri, număr mediu de sosiri, durata medie a sejurului, încasările din turismul intern și internațional, capacitatea de cazare)'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.105x-d3-5
+- id: prf.105x-d3-7
+  domain: D3
+  title: 'Circulația turistică internațională: principalele destinații turistice internaționale (Franța, Spania, SUA, China, Italia, etc.)'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.105x-d3-6

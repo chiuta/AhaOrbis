@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-ped-prescolar-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-surse-146-001
+title: Integrarea surselor într-o fișă informativă pentru părinți (ucraineană)
+concepts:
+- lmt.uk146-d2-4
+misconceptions:
+- id: sursa-necritica
+  description: Elevul preia informații despre educația copiilor din orice sursă și le include într-un material pentru părinți fără să verifice autorul și fără să le atribuie.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.4
+  difficulty: 1
+  prompt: Pregătești o fișă pentru părinți despre somnul copiilor de grădiniță. Care sursă este cea mai potrivită?
+  options:
+  - id: a
+    text: un ghid al unei organizații de sănătate, cu autor și dată
+  - id: b
+    text: o postare anonimă de pe un forum
+    feedback: Sursa anonimă nu poate fi verificată.
+    misconception: sursa-necritica
+  - id: c
+    text: un comentariu sub un clip video
+    feedback: Părerile din comentarii nu sunt informație verificată.
+    misconception: sursa-necritica
+  answer:
+    correct:
+    - a
+  on_correct: Alegi surse cu autor, dată și instituție recunoscută.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.2.4
+  difficulty: 2
+  prompt: Ordonează pașii prin care integrezi o informație dintr-o sursă în fișa ta.
+  items:
+  - id: e1
+    text: Aleg o sursă credibilă (autor, dată, instituție).
+  - id: e2
+    text: Notez ideea importantă și locul din care provine.
+  - id: e3
+    text: Reformulez ideea în cuvinte proprii, adaptate părinților.
+  - id: e4
+    text: Trec numele sursei la finalul fișei.
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Informația externă se verifică, se reformulează pentru public și se atribuie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.4
+  prompt: 'Într-un material educațional pentru părinți, **integrarea critică a surselor** presupune: alegerea unor surse credibile, **parafrazarea** lor în limbaj accesibil și **atribuirea** clară (autor, an, titlu). Textul rămâne autonom: sursa sprijină mesajul tău, nu îl înlocuiește. În ucraineană poți scrie „За рекомендаціями…” (Conform recomandărilor…).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.4
+  difficulty: 2
+  prompt: Care propoziție ucraineană din fișă atribuie corect informația?
+  options:
+  - id: a
+    text: „Усі знають, що дітям потрібен сон.” (Toată lumea știe că copiii au nevoie de somn.)
+    feedback: Nu indică nicio sursă.
+    misconception: sursa-necritica
+  - id: b
+    text: „За рекомендаціями ВООЗ, дітям потрібен достатній сон.” (Conform recomandărilor OMS, copiii au nevoie de somn suficient.)
+  - id: c
+    text: „Я десь читала про сон дітей.” (Am citit undeva despre somnul copiilor.)
+    feedback: Sursa rămâne neprecizată.
+    misconception: sursa-necritica
+  answer:
+    correct:
+    - b
+  on_correct: Formula „за рекомендаціями” leagă informația de o sursă identificabilă.
+  review_card: true
+serves:
+- XII.CS.2.4

@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-cs-filologie-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-xi-marcatori-discursivi-001
+title: Marcatorii discursivi
+concepts:
+- rom.fxi-d2-2
+misconceptions:
+- id: marcator-gol
+  description: Elevul nu recunoaște rolul de organizare a discursului al marcatorilor și le atribuie alte funcții (enumerare, vocativ etc.).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - XI.CS.3.2
+  difficulty: 1
+  prompt: 'În „Păi, ce să-ți zic...”, cuvântul „păi” are rolul de:'
+  options:
+  - id: a
+    text: a numi o acțiune din propoziție
+    feedback: Nu este verb și nu denumește o acțiune.
+    misconception: marcator-gol
+  - id: b
+    text: a desemna un obiect din propoziție
+    feedback: Nu este substantiv.
+    misconception: marcator-gol
+  - id: c
+    text: a-și lua timp și a introduce un răspuns
+  answer:
+    correct:
+    - c
+  on_correct: „Păi” organizează conversația.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Care sunt marcatori discursivi?
+  items:
+  - id: i1
+    text: deci
+  - id: i2
+    text: masă
+  - id: i3
+    text: adică
+  - id: i4
+    text: citește
+  categories:
+  - id: c1
+    text: marcator discursiv
+  - id: c2
+    text: nu este marcator
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Marcatorii (deci, adică, păi, uite) organizează discursul; substantivele și verbele numesc obiecte și acțiuni.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: '**Marcatorii discursivi** (deci, adică, păi, ei bine, uite) nu schimbă conținutul enunțului, dar organizează și orientează conversația: reiau, explică, concluzionează, atrag atenția.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: 'În „Adică, vrei să spui că nu vii?”, „adică” introduce:'
+  options:
+  - id: a
+    text: o enumerare
+    feedback: Nu se enumeră elemente.
+    misconception: marcator-gol
+  - id: b
+    text: un vocativ
+    feedback: Nu se adresează cuiva prin nume.
+  - id: c
+    text: o reformulare
+  answer:
+    correct:
+    - c
+  on_correct: Marcatorul introduce o reformulare.
+  review_card: true
+serves:
+- XI.CS.3.2

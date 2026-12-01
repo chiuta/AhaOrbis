@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-saxofon-259-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-saxofon-259-001
+title: 'Saxofon, clasa a XI-a: registrul supraacut, forma și stilul epocii'
+concepts:
+- ins.saxofon-259-xi-d1-1
+- ins.saxofon-259-xi-d2-1
+- ins.saxofon-259-xi-d2-2
+misconceptions:
+- id: sax-fara-stil
+  description: Elevul crede că un saxofonist interpretează orice lucrare în același stil, indiferent de epocă, și că registrul supraacut se cântă doar forte.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce se urmărește la cântatul în registrul supraacut al saxofonului, inclusiv în nuanțe mari?
+  options:
+  - id: a
+    text: sunet stabil și intonat, fără crispare
+  - id: b
+    text: sunet cât mai ascuțit, indiferent de intonație
+    feedback: Calitatea sunetului și intonația rămân esențiale.
+    misconception: sax-fara-stil
+  - id: c
+    text: evitarea completă a nuanțelor mari
+    feedback: Programa cere control și în nuanțe mari.
+    misconception: sax-fara-stil
+  answer:
+    correct:
+    - a
+  on_correct: Controlul sunetului în supraacut cere echilibru între aer și ambușură.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Ordonează pașii identificării structurii formale a unei piese pentru saxofon.
+  items:
+  - id: e1
+    text: Ascult piesa și notez schimbările de caracter
+  - id: e2
+    text: Identific secțiunile (de exemplu A–B–A)
+  - id: e3
+    text: Notez tonalitatea și tempoul fiecărei secțiuni
+  - id: e4
+    text: Aleg frazarea și respirațiile după structură
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Structura formală ghidează interpretarea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.3
+  prompt: 'Interpretarea saxofonului presupune **identificarea structurilor formale** (de exemplu forma ternară A–B–A) și **respectarea stilului epocii**: o piesă clasică modernă se cântă cu vibrato moderat și sunet pur, iar una de jazz admite articulare liberă și vibrato mai larg. În toate cazurile urmărești intonația și timbrul.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Ai de cântat o piesă din repertoriul clasic pentru saxofon. Ce alegi pentru stil?
+  options:
+  - id: a
+    text: sunet aspru, ca într-o improvizație de jazz
+    feedback: Stilul clasic cere un sunet rotunjit și controlat.
+    misconception: sax-fara-stil
+  - id: b
+    text: tempo liber și fără respectarea formei
+    feedback: Forma și tempoul indicat trebuie respectate.
+    misconception: sax-fara-stil
+  - id: c
+    text: sunet curat, vibrato moderat și articulație precisă
+  answer:
+    correct:
+    - c
+  on_correct: Stilul epocii și al genului ghidează alegerea timbrului.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

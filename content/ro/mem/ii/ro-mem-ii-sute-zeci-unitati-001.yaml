@@ -1,0 +1,131 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-ii
+grade: II
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-ii-sute-zeci-unitati-001
+title: Sute, zeci, unități până la 1000
+concepts:
+- mem.ii-numere-1000
+misconceptions:
+- id: zero-lipsa
+  description: Elevul omite cifra 0 când nu sunt zeci și scrie 47 în loc de 407.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - II.CS.1.1
+  difficulty: 1
+  prompt: Cum se scrie numărul format din 4 sute și 7 unități?
+  options:
+  - id: a
+    text: '47'
+    feedback: 'Între sute și unități sunt 0 zeci. Cifra 0 ține locul zecilor: 407.'
+    misconception: zero-lipsa
+  - id: b
+    text: '407'
+  - id: c
+    text: '470'
+    feedback: 470 are 7 zeci, nu 7 unități.
+  answer:
+    correct:
+    - b
+  on_correct: 4 sute, 0 zeci, 7 unități = 407.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - II.CS.1.1
+  difficulty: 2
+  prompt: Scrie numărul format din 6 sute, 0 zeci și 9 unități.
+  answer:
+    value: 609
+  verify:
+    sympy: 6*100+9
+  hints:
+  - O sută are 100 de unități.
+  - 'Pune cifrele în ordinea: sute, zeci, unități.'
+  on_correct: 600 + 9 = 609.
+  on_wrong:
+  - match: 69
+    feedback: Ai uitat locul zecilor. Fără zeci, cifra 0 rămâne pe poziție.
+    misconception: zero-lipsa
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - II.CS.1.1
+  difficulty: 2
+  prompt: Care este cifra zecilor în numărul 825?
+  answer:
+    value: 2
+  verify:
+    sympy: '2'
+  hints:
+  - 'Citește cifrele de la dreapta la stânga: unități, zeci, sute.'
+  - Cifra din mijloc a unui număr de 3 cifre este cifra zecilor.
+  on_correct: 'În 825: 8 sute, 2 zeci, 5 unități.'
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - II.CS.1.1
+  - II.CS.1.2
+  prompt: Într-un număr de 3 cifre, prima cifră arată sutele, a doua zecile, a treia unitățile. Pentru a compara, începem cu sutele.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - II.CS.1.2
+  difficulty: 2
+  prompt: Care este numărul cu 1 mai mare decât 699?
+  answer:
+    value: 700
+  verify:
+    sympy: 699+1
+  hints:
+  - Adaugă 1 la 699.
+  - Unitățile și zecile devin 0 când se completează o sută.
+  on_correct: 699 + 1 = 700.
+- id: s6
+  type: reorder
+  phase: transfer
+  serves:
+  - II.CS.1.3
+  difficulty: 3
+  prompt: Așază numerele de la cel mai mic la cel mai mare.
+  items:
+  - id: e1
+    text: '209'
+  - id: e2
+    text: '290'
+  - id: e3
+    text: '309'
+  - id: e4
+    text: '390'
+  - id: e5
+    text: '902'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Ai comparat sutele, apoi zecile.
+serves:
+- II.CS.1.1
+- II.CS.1.2
+- II.CS.1.3

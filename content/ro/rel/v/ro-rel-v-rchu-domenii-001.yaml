@@ -1,0 +1,122 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-v-rchu-domenii-001
+title: 'Domeniile programei: Dumnezeu revelat omului ca iubire milostivă'
+lang: ro
+programme: ro-rel-rc-hu-gimnaziu-v
+grade: V
+concepts:
+- rel.v-d2-5
+- rel.v-d1-2
+- rel.v-d2-6
+- rel.v-d3-7
+- rel.v-d4-3
+- rel.v-d3-1
+- rel.v-d4-1
+serves:
+- V.CS.1.1
+- V.CS.2.1
+- V.CS.2.2
+- V.CS.3.2
+- V.CS.3.3
+- V.CS.3.4
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.2.1
+  difficulty: 1
+  prompt: Un coleg caută tema «Cadourile mele pentru Isus; Boboteaza» în programa de Religie (cultul romano-catolic de limba maghiară, clasa a V-a). În ce domeniu o va găsi?
+  options:
+  - id: a
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  - id: b
+    text: Omul creștin în mijlocul semenilor
+    feedback: 'Nu: «Cadourile mele pentru Isus; Boboteaza» nu este în domeniul «Omul creștin în mijlocul semenilor». Caută-l în «Răspunsul omului dat iubirii lui Dumnezeu».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Viața omului în Cristos
+    feedback: 'Nu: «Cadourile mele pentru Isus; Boboteaza» nu este în domeniul «Viața omului în Cristos». Caută-l în «Răspunsul omului dat iubirii lui Dumnezeu».'
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: «Cadourile mele pentru Isus; Boboteaza» se găsește sub domeniul «Răspunsul omului dat iubirii lui Dumnezeu», nu în celelalte.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - V.CS.1.1
+  - V.CS.2.1
+  - V.CS.3.2
+  - V.CS.3.4
+  difficulty: 2
+  prompt: 'Pentru clasa a V-a (cultul romano-catolic de limba maghiară): potrivește fiecare temă cu domeniul ei.'
+  items:
+  - id: i1
+    text: Dumnezeu promite Fiul unul născut. „Steaua care răsare din Iacob”
+  - id: i2
+    text: Miercurea Cenușii. Disciplina de post – îndreptarea
+  - id: i3
+    text: Paștele
+  - id: i4
+    text: Până la hotarele pământului – Apostolul Sfântul Paul
+  categories:
+  - id: c1
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: c2
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  - id: c3
+    text: Viața omului în Cristos
+  - id: c4
+    text: Omul creștin în mijlocul semenilor
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: «Dumnezeu promite Fiul unul născut. „Steaua care răsare din Iacob”» → «Dumnezeu revelat omului ca iubire milostivă»; «Miercurea Cenușii. Disciplina de post – îndreptarea» → «Răspunsul omului dat iubirii lui Dumnezeu»; «Paștele» → «Viața omului în Cristos»; «Până la hotarele pământului – Apostolul Sfântul Paul» → «Omul creștin în mijlocul semenilor».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.2
+  prompt: 'Clasa a V-a, Religie (cultul romano-catolic de limba maghiară): programa are 4 domenii de conținut, în ordinea «Dumnezeu revelat omului ca iubire milostivă», «Răspunsul omului dat iubirii lui Dumnezeu», «Viața omului în Cristos», «Omul creștin în mijlocul semenilor». Domeniul **Viața omului în Cristos** numără 8 teme: Sfințirea timpului – anul bisericesc; Spațiul liturgic – biserica, obiecte liturgice; Lucruri sfințite; Calea Crucii....'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.3.3
+  difficulty: 3
+  prompt: Cu ce temă începe domeniul «Omul creștin în mijlocul semenilor» din programa de Religie (cultul romano-catolic de limba maghiară, clasa a V-a)?
+  options:
+  - id: a
+    text: Dumnezeu l-a creat „bun” pe om
+    feedback: 'Nu: «Dumnezeu l-a creat „bun” pe om» deschide domeniul «Dumnezeu revelat omului ca iubire milostivă», nu pe «Omul creștin în mijlocul semenilor».'
+    misconception: domenii-confuzie
+  - id: b
+    text: Respectul omului față de creație
+    feedback: 'Nu: «Respectul omului față de creație» deschide domeniul «Răspunsul omului dat iubirii lui Dumnezeu», nu pe «Omul creștin în mijlocul semenilor».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Isus clădește pe stâncă Biserica Sa; Petru – primul papă
+  answer:
+    correct:
+    - c
+  on_correct: Domeniul «Omul creștin în mijlocul semenilor» începe cu tema «Isus clădește pe stâncă Biserica Sa; Petru – primul papă».
+  review_card: true

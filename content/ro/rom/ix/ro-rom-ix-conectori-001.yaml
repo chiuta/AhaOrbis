@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-rom-ix-conectori-001
+title: Conectori și coeziunea textului
+lang: ro
+programme: ro-rom-tc-ix
+grade: IX
+concepts:
+- rom.constructia-textului
+serves:
+- IX.CS.3.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: conector-confuzie
+  description: Elevul folosește conectori cauzali sau consecutivi în locul celor adversativi.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.2
+  difficulty: 1
+  prompt: 'Care dintre variante leagă corect ideile: „Am studiat mult, ... am luat o notă mică”?'
+  options:
+  - id: a
+    text: deoarece
+    feedback: Exprimă o cauză, iar a doua idee contrazice așteptarea.
+    misconception: conector-confuzie
+  - id: b
+    text: prin urmare
+    feedback: Exprimă o consecință firească, nu o opoziție.
+    misconception: conector-confuzie
+  - id: c
+    text: dar
+  answer:
+    correct:
+    - c
+  on_correct: Ideea a doua se opune celei dintâi, deci este nevoie de un conector adversativ.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.3.2
+  difficulty: 2
+  prompt: Împarte conectorii după relația pe care o exprimă.
+  items:
+  - id: i1
+    text: pentru că
+  - id: i2
+    text: deoarece
+  - id: i3
+    text: însă
+  - id: i4
+    text: totuși
+  categories:
+  - id: c1
+    text: cauză
+  - id: c2
+    text: opoziție
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Conectorii marchează relațiile logice dintre enunțuri.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.2
+  prompt: '**Coeziunea** este legătura gramaticală și lexicală dintre enunțuri (conectori, pronume, repetări), iar **coerența** este legătura de sens dintre idei. Un text poate avea conectori și totuși să nu fie coerent.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.2
+  difficulty: 2
+  prompt: Care enunț este coeziv prin folosirea unui pronume personal?
+  options:
+  - id: a
+    text: Maria a venit devreme; ea a pregătit sala.
+  - id: b
+    text: Maria a venit devreme; Maria a pregătit sala; Maria a plecat.
+    feedback: Repetarea numelui asigură legătura, dar textul sună greoi.
+  - id: c
+    text: Maria a venit devreme; sala are trei ferestre.
+    feedback: Enunțurile sunt alăturate, fără o legătură marcată.
+  answer:
+    correct:
+    - a
+  on_correct: Pronumele „ea” preia referentul „Maria”.
+  review_card: true

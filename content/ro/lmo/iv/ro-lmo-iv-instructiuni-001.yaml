@@ -1,0 +1,78 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-iv-instructiuni-001
+title: Spune-mi pe unde s-o iau
+misconceptions:
+- id: pasi-gresiti
+  description: Elevul adună pașii înainte și înapoi.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - IV.CS.1.2
+  difficulty: 1
+  prompt: 'Instrucțiuni: **3 pași înainte**, apoi **2 pași înapoi**. La câți pași ești față de start?'
+  answer:
+    value: 1
+  verify:
+    sympy: 3-2
+  hints:
+  - Pașii înapoi se scad din cei înainte.
+  on_correct: $3 - 2 = 1$ pas față de start.
+  on_wrong:
+  - match: 5
+    feedback: Ai adunat toți pașii. Pașii înapoi te întorc spre start.
+    misconception: pasi-gresiti
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IV.CS.1.2
+  difficulty: 1
+  prompt: 'Instrucțiuni: **5 pași înainte**, **2 înapoi**, apoi **1 înainte**. La câți pași ești față de start?'
+  answer:
+    value: 4
+  verify:
+    sympy: 5-2+1
+  hints:
+  - Calculează pe rând, de la stânga la dreapta.
+  on_correct: $5 - 2 + 1 = 4$ pași.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.1.2
+  prompt: Instrucțiunile de orientare folosesc cuvinte ca **înainte**, **înapoi**, **la stânga**, **la dreapta**. Urmărește-le pe rând, în ordine.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IV.CS.1.2
+  difficulty: 2
+  prompt: 'Instrucțiuni: **6 pași înainte**, **4 înapoi**, **3 înainte**. La câți pași ești față de start?'
+  answer:
+    value: 5
+  verify:
+    sympy: 6-4+3
+  hints:
+  - Calculează pe rând, de la stânga la dreapta.
+  on_correct: $6 - 4 + 3 = 5$ pași.
+  review_card: true
+concepts:
+- lmo.iv-instructiuni-orientare
+serves:
+- IV.CS.1.2

@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: hu
+programme: ro-lmt-hu-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-iii-egyszeru-osszetett-001
+title: Egyszerű vagy összetett szó?
+concepts:
+- lmt.huiii-d4-1
+misconceptions:
+- id: hosszu-szo
+  description: A tanuló azt hiszi, hogy minden hosszú szó összetett szó.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.2.3
+  difficulty: 1
+  prompt: Melyik összetett szó?
+  options:
+  - id: a
+    text: labda
+    feedback: Egy szóból áll, egyszerű szó.
+    misconception: hosszu-szo
+  - id: b
+    text: napsugár
+  - id: c
+    text: kutya
+    feedback: Egy szóból áll, egyszerű szó.
+    misconception: hosszu-szo
+  answer:
+    correct:
+    - b
+  on_correct: A napsugár a nap és a sugár szóból áll.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - III.CS.2.3
+  difficulty: 2
+  prompt: Sorold be a szavakat.
+  items:
+  - id: i1
+    text: ház
+  - id: i2
+    text: iskolatáska
+  - id: i3
+    text: kistestvér
+  - id: i4
+    text: virág
+  categories:
+  - id: c1
+    text: egyszerű szó
+  - id: c2
+    text: összetett szó
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c1
+  on_correct: Az összetett szó két szóból áll össze.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.2.3
+  prompt: 'Az **összetett szó** két (vagy több) szó összetételéből jön létre: *vas + macska = vasmacska*. Az **egyszerű szó** nem bontható ilyen szavakra: *ház, kutya*. A hosszú szó még nem biztos, hogy összetett.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - III.CS.2.3
+  difficulty: 1
+  prompt: Melyik szóból lehet összetett szót alkotni a *nap* szóval?
+  options:
+  - id: a
+    text: sugár
+  - id: b
+    text: tegnap
+    feedback: Ez egy szó, nem két szó összetétele.
+    misconception: hosszu-szo
+  answer:
+    correct:
+    - a
+  on_correct: Nap + sugár = napsugár.
+  review_card: true
+serves:
+- III.CS.2.3

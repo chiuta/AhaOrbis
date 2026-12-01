@@ -1,0 +1,135 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-cp-comparare-31-001
+title: Care număr este mai mare?
+concepts:
+- mem.cp-numere-31
+misconceptions:
+- id: cifra-mare
+  description: Copilul crede că numărul cu cifra cea mai mare este mai mare (9 > 12).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.1.2
+  difficulty: 1
+  prompt: Ana are 12 mere, iar Dan are 9 mere. Cine are mai multe mere?
+  options:
+  - id: a
+    text: Dan
+    feedback: 9 este o cifră mare, dar 12 înseamnă o zece și încă două mere, deci mai mult de 9.
+    misconception: cifra-mare
+  - id: b
+    text: Ana
+  - id: c
+    text: Au la fel de multe
+    feedback: 'Numără: 12 mere sunt mai multe decât 9 mere.'
+  answer:
+    correct:
+    - b
+  on_correct: 12 are o zece și încă două, deci este mai mare decât 9.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - CS.1.2
+  difficulty: 2
+  prompt: Câte numere naturale se află între 18 și 23? (18 și 23 nu se numără.)
+  answer:
+    value: 4
+  verify:
+    sympy: 22-19+1
+  hints:
+  - Scrie numerele în ordine, de la 18 la 23.
+  - Taie primul și ultimul număr din șir, apoi numără ce a rămas.
+  on_correct: Între 18 și 23 sunt 19, 20, 21 și 22.
+  on_wrong:
+  - match: 5
+    feedback: Ai numărat și unul dintre capete. Numerele 18 și 23 nu sunt între ele.
+- id: s3
+  type: choice
+  phase: discover
+  serves:
+  - CS.1.2
+  difficulty: 2
+  prompt: 'Care număr este mai mare: 29 sau 31?'
+  options:
+  - id: a
+    text: '31'
+  - id: b
+    text: '29'
+    feedback: 'Cifra 9 este mare, dar contează întâi zecile: 29 are 2 zeci, iar 31 are 3 zeci.'
+    misconception: cifra-mare
+  - id: c
+    text: Sunt egale
+    feedback: Cele două numere au zeci diferite, deci nu sunt egale.
+  answer:
+    correct:
+    - a
+  on_correct: 'Mai întâi comparăm zecile: 3 zeci sunt mai multe decât 2 zeci.'
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - CS.1.2
+  - CS.1.3
+  prompt: Comparăm numerele începând cu zecile. Dacă zecile sunt egale, comparăm unitățile. Numărul mai mare vine mai târziu când numărăm.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - CS.1.3
+  difficulty: 2
+  prompt: 'Așază numerele în ordine crescătoare: 25, 17, 30, 21. Care număr este al treilea?'
+  answer:
+    value: 25
+  verify:
+    sympy: '25'
+  hints:
+  - Caută întâi cel mai mic număr.
+  - Scrie-le în ordine, de la cel mai mic la cel mai mare, și arată-l pe al treilea.
+  on_correct: Ordinea este 17, 21, 25, 30.
+  on_wrong:
+  - match: 21
+    feedback: 21 este al doilea. Numără încă un loc.
+- id: s6
+  type: reorder
+  phase: transfer
+  serves:
+  - CS.1.3
+  difficulty: 2
+  prompt: Așază numerele de la cel mai mic la cel mai mare.
+  items:
+  - id: e1
+    text: '8'
+  - id: e2
+    text: '14'
+  - id: e3
+    text: '19'
+  - id: e4
+    text: '27'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: 'Ai ordonat corect: 8, 14, 19, 27.'
+serves:
+- CS.1.2
+- CS.1.3

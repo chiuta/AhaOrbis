@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-specialitatii-151-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-intrebari-151-001
+title: Întrebări deschise și închise în evaluarea formativă
+concepts:
+- ped.p151-d2-4
+misconceptions:
+- id: doar-raspuns-scurt
+  description: Cadrul didactic folosește numai întrebări cu răspuns scurt, care nu arată înțelegerea.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.4
+  difficulty: 1
+  prompt: Care întrebare cere un răspuns **deschis**?
+  options:
+  - id: a
+    text: Cum se numește personajul?
+    feedback: Admite un singur răspuns scurt.
+    misconception: doar-raspuns-scurt
+  - id: b
+    text: De ce crezi că personajul a plecat?
+  - id: c
+    text: A plecat personajul, da sau nu?
+    feedback: Răspuns da/nu.
+    misconception: doar-raspuns-scurt
+  answer:
+    correct:
+    - b
+  on_correct: Întrebările cu „de ce” cer explicații.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.2.4
+  difficulty: 2
+  prompt: Sortează întrebările.
+  items:
+  - id: i1
+    text: Ce ai fi făcut tu în locul lui?
+  - id: i2
+    text: Cum ai descrie finalul?
+  - id: i3
+    text: Câte personaje sunt în poveste?
+  - id: i4
+    text: 'Cum se termină: bine sau rău?'
+  categories:
+  - id: c1
+    text: deschisă
+  - id: c2
+    text: închisă
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Întrebările deschise cer gândire și explicare, cele închise verifică un fapt.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.4
+  prompt: În **evaluarea formativă** combini întrebări închise (verificare rapidă) cu întrebări deschise (înțelegere), pentru a oferi feedback în timp ce elevii învață.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.4
+  difficulty: 1
+  prompt: Vrei să afli dacă elevii au înțeles un text. Pe lângă întrebarea „Cine este personajul principal?”, ce adaugi?
+  options:
+  - id: a
+    text: O altă întrebare cu răspuns „da/nu”
+    feedback: Verifică tot un fapt.
+    misconception: doar-raspuns-scurt
+  - id: b
+    text: O întrebare „De ce a acționat așa?”
+  - id: c
+    text: Nimic, e suficient
+    feedback: Nu arată înțelegerea.
+    misconception: doar-raspuns-scurt
+  answer:
+    correct:
+    - b
+  on_correct: Întrebarea deschisă arată modul în care elevii gândesc.
+  review_card: true
+serves:
+- X.CS.2.4

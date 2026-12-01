@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-v-miscari-pamant-001
+title: 'Rotație și revoluție: consecințe'
+lang: ro
+programme: ro-geo-gimnaziu-v
+grade: V
+concepts:
+- geo.v-d2-2
+serves:
+- V.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: rotatie-revolutie
+  description: Elevul confundă rotația cu revoluția.
+steps:
+- id: s1
+  type: categorize
+  phase: hook
+  serves:
+  - V.CS.1.2
+  difficulty: 2
+  prompt: Sortează consecințele.
+  items:
+  - id: i1
+    text: alternanța zi–noapte
+  - id: i2
+    text: succesiunea anotimpurilor
+  - id: i3
+    text: deplasarea aparentă a Soarelui pe cer, de la est la vest
+  - id: i4
+    text: durata anului
+  categories:
+  - id: c1
+    text: rotație
+  - id: c2
+    text: revoluție
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Rotația produce ziua și noaptea.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - V.CS.1.2
+  difficulty: 1
+  prompt: Cât durează rotația completă a Pământului?
+  options:
+  - id: a
+    text: aproximativ 24 de ore
+  - id: b
+    text: aproximativ 365 de zile
+    feedback: Aceasta este durata revoluției.
+    misconception: rotatie-revolutie
+  - id: c
+    text: o lună
+    feedback: O lună este durata aproximativă a unei revoluții a Lunii în jurul Pământului, nu a rotației Pământului.
+  answer:
+    correct:
+    - a
+  on_correct: O zi.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.2
+  prompt: '**Rotația** durează aproximativ 24 h și produce alternanța zi–noapte. **Revoluția** durează aproximativ 365,25 zile și, împreună cu înclinarea axei, produce anotimpurile.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.2
+  difficulty: 2
+  prompt: 'Anul bisect are 366 de zile pentru că:'
+  options:
+  - id: a
+    text: revoluția durează aproximativ 365,25 zile
+  - id: b
+    text: rotația durează 25 de ore la ecuator
+    feedback: Nu este motivul.
+  - id: c
+    text: Luna orbitează mai lent în jurul Pământului
+    feedback: Nu este motivul.
+  answer:
+    correct:
+    - a
+  on_correct: 'Cele 0,25 zile în plus se adună: la patru ani rezultă o zi întreagă.'
+  review_card: true

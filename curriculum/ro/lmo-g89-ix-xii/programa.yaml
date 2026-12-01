@@ -1,0 +1,2203 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (CG/CS from MO nr. 4 bis/8.I.2026, annex 89); German/Russian/Japanese share one text.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmo-g89-ix-xii
+  country: RO
+  lang: ro
+  discipline: lmo
+  variant: tc
+  title: Limba modernă germană/rusă/japoneză (L1/L2/L3), nivel A1–B2, clasele IX–XII, trunchi comun (TC)
+  grades:
+  - IX
+  - X
+  - XI
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Limba modernă germană/rusă/japoneză, L1/L2/L3, Nivel A1–B2, clasele a IX-a – a XII-a, trunchi comun (TC), toate filierele, toate profilurile, toate specializările/calificările profesionale; CS; CDEOȘ
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 89
+  status: official
+  verification_note: "CG 1–5 and the 196 CS (levels A1.1, A1.2, A2.1, A2.2, B1.1, B1.2, B2.1, B2.2) read from the Monitorul Oficial text (nr. 4 bis/8.I.2026, annex 89); learning-activity examples, methodological sections and hours omitted (hours per week not extracted). The programme is organised by CEFR level, not by grade: CS ids are CS.<level 1-8>.<cg>.<n> (1=A1.1, 2=A1.2, 3=A2.1, 4=A2.2, 5=B1.1, 6=B1.2, 7=B2.1, 8=B2.2) and the CS text carries a [level] prefix; the grade-to-level mapping is not modelled. Content domains are prefixed by level group (A1, A2.1, A2.2, B1, B2); B1.1 and B1.2 share one content table; the B2.2 content table was not extracted, so B2 domains are linked to both B2.1 and B2.2 CS. CG 5 (mediation) has joint A2/B2 wording in places. The published MO text contains an editorial comment inside the B2.1 content table, which was dropped. Concept-to-CS links are the project's own round-robin assignment, not the official text. Weekly hours (IX–XII: 2) set on 2026-11-30 by interpretation: the programme is organised by CEFR level, not by class; the value is the trunchi comun hours of Limba modernă 1 (L1) in all liceu plans of OMEC 6932/2025 (2/2/2/2). Limba modernă 2 has 1 hour per week and Limba modernă 3 has no TC allocation (CS or CDEOȘ); the programme is common to L1, L2 and L3."
+  hours_per_week:
+    IX: 2
+    X: 2
+    XI: 2
+    XII: 2
+competente_generale:
+- id: CG.1
+  text: Receptarea de mesaje orale în situații diverse de comunicare
+- id: CG.2
+  text: Exprimarea și interacțiunea orală în situații diverse de comunicare
+- id: CG.3
+  text: Receptarea de mesaje scrise în situații diverse de comunicare
+- id: CG.4
+  text: Redactarea de mesaje și interacțiunea scrisă în situații diverse de comunicare
+- id: CG.5
+  text: Medierea lingvistică și culturală, în contexte plurilingve și pluriculturale
+competente_specifice:
+- id: CS.1.1.1
+  cg: CG.1
+  text: '[A1.1] Analizarea mesajelor orale scurte pentru identificarea și organizarea vocabularului-cheie în funcție de intenția comunicativă și context.'
+- id: CS.1.1.2
+  cg: CG.1
+  text: '[A1.1] Selectarea ideii principale al unui mesaj oral simplu, utilizând indicii contextuale și paraverbale.'
+- id: CS.1.1.3
+  cg: CG.1
+  text: '[A1.1] Corelarea informațiilor concrete din mesaje orale simple pentru a reconstruirea sensului global al situației de comunicare.'
+- id: CS.1.1.4
+  cg: CG.1
+  text: '[A1.1] Clasificarea informațiilor dintr-un mesaj pe categorii simple.'
+- id: CS.1.1.5
+  cg: CG.1
+  text: '[A1.1] Redarea conținutului esențial al unui mesaj simplu.'
+- id: CS.1.2.1
+  cg: CG.2
+  text: '[A1.1] Utilizarea selectivă a vocabularului uzual pentru a construi mesaje orale proprii, adaptate contextului și interlocutorului.'
+- id: CS.1.2.2
+  cg: CG.2
+  text: '[A1.1] Exprimarea ideilor esențiale despre propria persoană, familie și mediul apropiat, folosind modele oferite.'
+- id: CS.1.2.3
+  cg: CG.2
+  text: '[A1.1] Participarea activă la dialoguri ghidate pe teme familiare (școală, timp liber, obiecte cotidiene), formulând intervenții proprii și ajustându-și răspunsurile în funcție de reacțiile interlocutorului.'
+- id: CS.1.2.4
+  cg: CG.2
+  text: '[A1.1] Recunoașterea și selectarea expresiilor potrivite pentru situații de comunicare simple (cereri, oferte, mulțumiri, scuze).'
+- id: CS.1.2.5
+  cg: CG.2
+  text: '[A1.1] Elaborarea unei prezentări orale structurate despre sine sau mediul apropiat, selectând informațiile relevante pentru scopul comunicării.'
+- id: CS.1.3.1
+  cg: CG.3
+  text: '[A1.1] Recunoașterea cuvintelor și expresiilor uzuale în texte scurte și familiare (anunțuri, liste, etichete).'
+- id: CS.1.3.2
+  cg: CG.3
+  text: '[A1.1] Identificarea informațiilor esențiale (nume, locuri, date) în texte simple (afișe, invitații, orare).'
+- id: CS.1.3.3
+  cg: CG.3
+  text: '[A1.1] Completarea sarcinilor de bază pe baza unui text scurt (formular, program, mesaj scris).'
+- id: CS.1.3.4
+  cg: CG.3
+  text: '[A1.1] Compararea mesajelor scurte pentru a identifica scopul comunicării (informare, invitație, ofertă).'
+- id: CS.1.3.5
+  cg: CG.3
+  text: '[A1.1] Selectarea și reorganizarea informațiilor din texte foarte simple pentru a transmite un mesaj personalizat (ex. un mini-anunț propriu).'
+- id: CS.1.4.1
+  cg: CG.4
+  text: '[A1.1] Reproducerea de cuvinte, expresii și formule uzuale în mesaje foarte simple (salut, mulțumire, cerere).'
+- id: CS.1.4.2
+  cg: CG.4
+  text: '[A1.1] Redactarea de enunțuri simple despre propria persoană și mediul apropiat, pe baza unor modele oferite, respectând structura și scopul comunicativ al textului.'
+- id: CS.1.4.3
+  cg: CG.4
+  text: '[A1.1] Scrierea de mesaje scurte cu sprijin (e-mail, SMS, notiță) în contexte familiare.'
+- id: CS.1.4.4
+  cg: CG.4
+  text: '[A1.1] Selectarea expresiilor potrivite pentru diferite tipuri de texte (informare, cerere, invitație).'
+- id: CS.1.4.5
+  cg: CG.4
+  text: '[A1.1] Crearea unor texte foarte simple (mesaje, felicitări, scurte descrieri) pe teme familiare.'
+- id: CS.1.5.1
+  cg: CG.5
+  text: '[A1.1] Recunoașterea și redarea unor informații simple din contexte familiare (școală, familie, activități).'
+- id: CS.1.5.2
+  cg: CG.5
+  text: '[A1.1] Explicarea în limba maternă a sensului unor mesaje simple din contexte personale (e-mail, anunț, orar).'
+- id: CS.1.5.3
+  cg: CG.5
+  text: '[A1.1] Transmiterea de informații simple dintr-o limbă în alta (limba maternă ↔ limba modernă) cu ajutorul modelelor oferite.'
+- id: CS.1.5.4
+  cg: CG.5
+  text: '[A1.1] Compararea expresiilor din limba modernă și limba maternă pentru a înțelege diferențele culturale și de formulare.'
+- id: CS.1.5.5
+  cg: CG.5
+  text: '[A1.1] Formularea de mesaje scurte prin combinarea informațiilor din mai multe surse (comunicare orală, scrisă, digitală).'
+- id: CS.2.1.1
+  cg: CG.1
+  text: '[A1.2] Recunoașterea cuvintelor și expresiilor familiare în enunțuri scurte despre teme cunoscute'
+- id: CS.2.1.2
+  cg: CG.1
+  text: '[A1.2] Identificarea informațiilor esențiale din mesaje scurte, clare (instrucțiuni, anunțuri, conversații simple).'
+- id: CS.2.1.3
+  cg: CG.1
+  text: '[A1.2] Înțelegerea intenției de bază a vorbitorului (salutare, cerere, mulțumire, invitație).'
+- id: CS.2.1.4
+  cg: CG.1
+  text: '[A1.2] Înțelegerea sensului general (global) al unor conversații scurte pe teme familiare.'
+- id: CS.2.1.5
+  cg: CG.1
+  text: '[A1.2] Utilizarea indiciilor contextuale (situația de comunicare, tonul, asemănarea lexicală, suportul vizual) pentru a deduce sensul unor cuvinte necunoscute din mesaje orale scurte și simple, specifice situațiilor cotidiene.'
+- id: CS.2.2.1
+  cg: CG.2
+  text: '[A1.2] Utilizarea independentă a expresiilor și structurilor conversaționale de bază în contexte familiare.'
+- id: CS.2.2.2
+  cg: CG.2
+  text: '[A1.2] Descrierea orală coerentă a experiențelor personale și a activităților cotidiene, folosind propoziții simple și conectori elementari.'
+- id: CS.2.2.3
+  cg: CG.2
+  text: '[A1.2] Participarea activă la conversații scurte, exprimând clar nevoi, preferințe și opinii în situații previzibile.'
+- id: CS.2.2.4
+  cg: CG.2
+  text: '[A1.2] Compararea și alegerea expresiilor adecvate pentru a exprima intenții comunicative diferite'
+- id: CS.2.2.5
+  cg: CG.2
+  text: '[A1.2] Crearea de mesaje orale simple, coerente și corecte pe teme personale și cotidiene, cu grad crescut de autonomie.'
+- id: CS.2.3.1
+  cg: CG.3
+  text: '[A1.2] Recunoașterea autonomă a vocabularului de bază în texte scurte (mesaje, broșuri, e-mailuri simple).'
+- id: CS.2.3.2
+  cg: CG.3
+  text: '[A1.2] Înțelegerea sensului global al textelor simple cu sprijin vizual (postări online, anunțuri, instrucțiuni).'
+- id: CS.2.3.3
+  cg: CG.3
+  text: '[A1.2] Extragerea informațiilor specifice din texte familiare pentru a îndeplini o sarcină concretă'
+- id: CS.2.3.4
+  cg: CG.3
+  text: '[A1.2] Identificarea tonului și scopului comunicării în texte scurte (invitație, cerere, informare)'
+- id: CS.2.3.5
+  cg: CG.3
+  text: '[A1.2] Reformularea și combinarea informațiilor din mai multe texte simple (afișe, mesaje) pentru a crea un text propriu scurt (ex: program personal).'
+- id: CS.2.4.1
+  cg: CG.4
+  text: '[A1.2] Utilizarea autonomă a expresiilor de bază și a formulelor simple în texte scurte și previzibile.'
+- id: CS.2.4.2
+  cg: CG.4
+  text: '[A1.2] Redactarea de texte scurte cu sprijin minim (prezentări, descrieri, notițe personale).'
+- id: CS.2.4.3
+  cg: CG.4
+  text: '[A1.2] Scrierea de mesaje și texte simple, adaptate la situații cotidiene (e-mailuri, postări, note).'
+- id: CS.2.4.4
+  cg: CG.4
+  text: '[A1.2] Revizuirea și corectarea textelor proprii pentru claritate, ortografie și adecvare la context.'
+- id: CS.2.4.5
+  cg: CG.4
+  text: '[A1.2] Crearea autonomă de texte scurte și coerente (e-mail, jurnal, postare online) despre teme personale.'
+- id: CS.2.5.1
+  cg: CG.5
+  text: '[A1.2] Identificarea și reproducerea informațiilor esențiale din mesaje scurte în limba modernă, pentru a fi comunicate mai departe.'
+- id: CS.2.5.2
+  cg: CG.5
+  text: '[A1.2] Explicarea în limba modernă a unor informații simple din texte sau conversații în limba maternă.'
+- id: CS.2.5.3
+  cg: CG.5
+  text: '[A1.2] Transmiterea informațiilor între interlocutori folosind formule simple și mijloace variate'
+- id: CS.2.5.4
+  cg: CG.5
+  text: '[A1.2] Identificarea diferențelor de exprimare și adaptarea mesajului la contextul cultural și lingvistic.'
+- id: CS.2.5.5
+  cg: CG.5
+  text: '[A1.2] Crearea de mesaje scurte și clare care integrează informații din surse diferite și reflectă conștientizarea culturală.'
+- id: CS.3.1.1
+  cg: CG.1
+  text: '[A2.1] Recunoașterea cuvintelor-cheie tematice în situații familiare.'
+- id: CS.3.1.2
+  cg: CG.1
+  text: '[A2.1] Identificarea ideii principale dintr-o conversație scurtă pe o temă cunoscută.'
+- id: CS.3.1.3
+  cg: CG.1
+  text: '[A2.1] Extragerea de informații specifice din texte audio simple.'
+- id: CS.3.1.4
+  cg: CG.1
+  text: '[A2.1] Asocierea afirmațiilor audio cu imagini sau reprezentări grafice.'
+- id: CS.3.1.5
+  cg: CG.1
+  text: '[A2.1] Notarea unor informații simple în timpul ascultării (ex: nume, oră, loc).'
+- id: CS.3.2.1
+  cg: CG.2
+  text: '[A2.1] Folosirea expresiilor simple pentru a descrie persoane, obiecte sau activități zilnice.'
+- id: CS.3.2.2
+  cg: CG.2
+  text: '[A2.1] Exprimarea acordului sau dezacordului în situații simple.'
+- id: CS.3.2.3
+  cg: CG.2
+  text: '[A2.1] Participarea la conversații scurte despre activități cotidiene.'
+- id: CS.3.2.4
+  cg: CG.2
+  text: '[A2.1] Răspunsul la întrebări personale cu propoziții simple.'
+- id: CS.3.2.5
+  cg: CG.2
+  text: '[A2.1] Prezentarea verbală a unor informații simple despre sine sau colegi.'
+- id: CS.3.3.1
+  cg: CG.3
+  text: '[A2.1] Recunoașterea unor cuvinte și expresii familiare în texte cotidiene (ex: afișe, etichete, postări online).'
+- id: CS.3.3.2
+  cg: CG.3
+  text: '[A2.1] Identificarea ideii principale într-un mesaj scris scurt (postare, e-mail informal, comentariu).'
+- id: CS.3.3.3
+  cg: CG.3
+  text: '[A2.1] Extragerea de informații concrete din texte (ex: program de festival, invitație, mesaj de grup).'
+- id: CS.3.3.4
+  cg: CG.3
+  text: '[A2.1] Asocierea paragrafului cu un titlu sau o imagine relevantă (articole scurte, bloguri).'
+- id: CS.3.3.5
+  cg: CG.3
+  text: '[A2.1] Completarea unor formulare simple pe baza unor informații scrise (ex: profil social, formular de participare).'
+- id: CS.3.4.1
+  cg: CG.4
+  text: '[A2.1] Utilizarea formulelor standardizate în texte personale (ex: salut, mulțumire, încheiere).'
+- id: CS.3.4.2
+  cg: CG.4
+  text: '[A2.1] Elaborarea unor texte scurte despre activități cotidiene, utilizând conectori elementari pentru coerență. (familie, școală, hobby).'
+- id: CS.3.4.3
+  cg: CG.4
+  text: '[A2.1] Completarea unor formulare simple cu date personale.'
+- id: CS.3.4.4
+  cg: CG.4
+  text: '[A2.1] Redactarea de texte scurte, cu structură simplă, pentru a informa sau invita pe cineva în contexte familiare'
+- id: CS.3.4.5
+  cg: CG.4
+  text: '[A2.1] Descrierea unei persoane, a unui loc sau a unui obiect într-un text scurt.'
+- id: CS.3.5.1
+  cg: CG.5
+  text: '[A2.1] Reformularea de informații simple dintr-un text sau mesaj pentru un coleg'
+- id: CS.3.5.2
+  cg: CG.5
+  text: '[A2.1] Compararea a două texte sau surse simple în limba modernă pentru a fi explicate unui coleg'
+- id: CS.3.5.3
+  cg: CG.5
+  text: '[A2.1] Rezumarea în comunicarea orală sau scrisă a informațiilor esențiale dintr-un text scurt în limba modernă pentru un coleg'
+- id: CS.3.5.4
+  cg: CG.5
+  text: '[A2.1] Transmite informații dintr-o sursă germană către o altă persoană, adaptând limbajul la nivelul interlocutorului'
+- id: CS.4.1.1
+  cg: CG.1
+  text: '[A2.2] Identificarea opiniilor sau intențiilor în conversații scurte, cotidiene.'
+- id: CS.4.1.2
+  cg: CG.1
+  text: '[A2.2] Extragerea informațiilor specifice din texte audio ușor extinse.'
+- id: CS.4.1.3
+  cg: CG.1
+  text: '[A2.2] Recunoașterea scopului unei conversații sau al unui mesaj.'
+- id: CS.4.1.4
+  cg: CG.1
+  text: '[A2.2] Clasificarea informațiilor pe câmpuri tematice (Cine? Ce? Unde? De ce?).'
+- id: CS.4.1.5
+  cg: CG.1
+  text: '[A2.2] Identificarea diferențelor de opinie între vorbitori.'
+- id: CS.4.2.1
+  cg: CG.2
+  text: '[A2.2] Povestirea unor evenimente personale sau școlare din trecut.'
+- id: CS.4.2.2
+  cg: CG.2
+  text: '[A2.2] Susținerea unei opinii personale în conversații tematice.'
+- id: CS.4.2.3
+  cg: CG.2
+  text: '[A2.2] Formularea de întrebări și răspunsuri în cadrul unui dialog structurat.'
+- id: CS.4.2.4
+  cg: CG.2
+  text: '[A2.2] Descrierea unor planuri sau intenții viitoare.'
+- id: CS.4.2.5
+  cg: CG.2
+  text: '[A2.2] Participarea activă în conversații tematice scurte (ex: școală, tehnologie, sport).'
+- id: CS.4.3.1
+  cg: CG.3
+  text: '[A2.2] Identificarea scopului unui text scurt (ex: invitație, informare, solicitare).'
+- id: CS.4.3.2
+  cg: CG.3
+  text: '[A2.2] Înțelegerea opiniei sau atitudinii autorului într-un text scurt (ex: postare, recenzie).'
+- id: CS.4.3.3
+  cg: CG.3
+  text: '[A2.2] Extragerea informațiilor relevante din texte structurate (ex: articole, mail-uri, notificări).'
+- id: CS.4.3.4
+  cg: CG.3
+  text: '[A2.2] Clasificarea informațiilor dintr-un text după conținut („Cine?”, „ Ce?”, „ Când?”, „ De ce?”).'
+- id: CS.4.3.5
+  cg: CG.3
+  text: '[A2.2] Compararea opiniilor sau argumentelor exprimate în mai multe texte scurte (ex: comentarii, articole).'
+- id: CS.4.4.1
+  cg: CG.4
+  text: '[A2.2] Redactarea unui text coerent despre experiențe personale (ex: excursii, evenimente școlare).'
+- id: CS.4.4.2
+  cg: CG.4
+  text: '[A2.2] Exprimarea opiniei proprii într-un text argumentativ scurt.'
+- id: CS.4.4.3
+  cg: CG.4
+  text: '[A2.2] Structurarea unui text prin ordonarea corectă a propozițiilor sau paragrafelor într-o succesiune logică. ( introducere, conținut și încheiere)'
+- id: CS.4.4.4
+  cg: CG.4
+  text: '[A2.2] Adaptarea mesajului scris la context și destinatar (ex: formal/informal).'
+- id: CS.4.4.5
+  cg: CG.4
+  text: '[A2.2] Redactarea unui text descriptiv extins (persoană, loc, eveniment).'
+- id: CS.4.5.1
+  cg: CG.5
+  text: '[A2.2] Reformularea de informații simple dintr-un text sau mesaj pentru un coleg'
+- id: CS.4.5.2
+  cg: CG.5
+  text: '[A2.2] Compararea a două texte sau surse simple în limba modernă pentru a fi explicate unui coleg'
+- id: CS.4.5.3
+  cg: CG.5
+  text: '[A2.2] Rezumarea în comunicarea orală sau scrisă a informațiilor esențiale dintr-un text scurt în limba modernă pentru un coleg'
+- id: CS.4.5.4
+  cg: CG.5
+  text: '[A2.2] Transmite informații dintr-o sursă germană către o altă persoană, adaptând limbajul la nivelul interlocutorului'
+- id: CS.5.1.1
+  cg: CG.1
+  text: '[B1.1] Înțelegerea ideii principale și ale informațiilor relevante din texte orale autentice, cu suport vizual sau contextual.'
+- id: CS.5.1.2
+  cg: CG.1
+  text: '[B1.1] Extragerea informațiilor esențiale din materiale audio autentice (anunțuri, instrucțiuni).'
+- id: CS.5.1.3
+  cg: CG.1
+  text: '[B1.1] Analizarea diferențelor de intenție comunicativă în mesaje orale similare.'
+- id: CS.5.1.4
+  cg: CG.1
+  text: '[B1.1] Evaluarea argumentelor și opiniilor exprimate într-o dezbatere audio.'
+- id: CS.5.1.5
+  cg: CG.1
+  text: '[B1.1] Transferarea informațiilor ascultate într-un produs propriu (rezumat, prezentare).'
+- id: CS.5.2.1
+  cg: CG.2
+  text: '[B1.1] Recunoașterea și utilizarea elementelor lexicale, gramaticale și funcționale de bază în situații orale familiare.'
+- id: CS.5.2.2
+  cg: CG.2
+  text: '[B1.1] Înțelegerea și formularea de întrebări și răspunsuri simple pentru obținerea de informații și clarificări.'
+- id: CS.5.2.3
+  cg: CG.2
+  text: '[B1.1] Exprimarea clară a mesajelor orale și participarea activă la conversații simple, respectând formulele de inițiere, menținere și încheiere a dialogului.'
+- id: CS.5.2.4
+  cg: CG.2
+  text: '[B1.1] Compararea și exprimarea de opinii elementare în conversații uzuale, identificând asemănări și diferențe între puncte de vedere.'
+- id: CS.5.2.5
+  cg: CG.2
+  text: '[B1.1] Realizarea unui discurs oral scurt și coerent, adaptat interlocutorului și situației de comunicare.'
+- id: CS.5.3.1
+  cg: CG.3
+  text: '[B1.1] Identificarea ideilor principale și a detaliilor esențiale din texte scurte.'
+- id: CS.5.3.2
+  cg: CG.3
+  text: '[B1.1] Urmarea instrucțiunilor scrise și transferarea informațiilor din text în sarcini practice sau reprezentări grafice.'
+- id: CS.5.3.3
+  cg: CG.3
+  text: '[B1.1] Identificarea mesajului textului prin analizarea punctelor de vedere exprimate și a elementelor lingvistice și structurale.'
+- id: CS.5.3.4
+  cg: CG.3
+  text: '[B1.1] Formularea unei opinii argumentate despre informațiile prezentate într-un text.'
+- id: CS.5.3.5
+  cg: CG.3
+  text: '[B1.1] Redactarea unui text propriu, utilizând informații preluate și integrate din surse diferite.'
+- id: CS.5.4.1
+  cg: CG.4
+  text: '[B1.1] Recunoașterea formelor de scriere utilizate în situații cotidiene (mesaje, e-mailuri, formulare, anunțuri).'
+- id: CS.5.4.2
+  cg: CG.4
+  text: '[B1.1] Înțelegerea scopului și structurii unui mesaj scris în contexte familiare.'
+- id: CS.5.4.3
+  cg: CG.4
+  text: '[B1.1] Aplicarea modelelor de redactare pentru realizarea unor texte funcționale scurte (e-mail-uri, invitații, mesaje).'
+- id: CS.5.4.4
+  cg: CG.4
+  text: '[B1.1] Analizarea elementelor de conținut și de formă ale unui text scris pentru a asigura claritatea și coerența mesajului.'
+- id: CS.5.4.5
+  cg: CG.4
+  text: '[B1.1] Redactarea de texte proprii, coerente, organizate logic, adaptate situației de comunicare, interlocutorului și scopului comunicativ.'
+- id: CS.5.5.1
+  cg: CG.5
+  text: '[B1.1] Redarea în cuvinte proprii a informațiilor esențiale dintr-un mesaj oral sau scris.'
+- id: CS.5.5.2
+  cg: CG.5
+  text: '[B1.1] Transmiterea de informații între două persoane care nu împărtășesc aceeași limbă.'
+- id: CS.5.5.3
+  cg: CG.5
+  text: '[B1.1] Reformularea și simplificarea mesajelor complexe pentru un interlocutor.'
+- id: CS.5.5.4
+  cg: CG.5
+  text: '[B1.1] Utilizarea limbii în situații de viață funcțională prin mediere orală și scrisă.'
+- id: CS.5.5.5
+  cg: CG.5
+  text: '[B1.1] Adaptarea limbajului și a formei mesajului la interlocutor și la contextul de comunicare.'
+- id: CS.6.1.1
+  cg: CG.1
+  text: '[B1.2] Recunoașterea vocabularului și a structurilor familiare în mesaje orale din contexte cotidiene și școlare.'
+- id: CS.6.1.2
+  cg: CG.1
+  text: '[B1.2] Înțelegerea ideilor principale și a detaliilor esențiale din conversații, instrucțiuni sau relatări scurte.'
+- id: CS.6.1.3
+  cg: CG.1
+  text: '[B1.2] Aplicarea strategiilor de ascultare (anticipare, verificare, selecție) pentru extragerea informațiilor relevante din texte audio.'
+- id: CS.6.1.4
+  cg: CG.1
+  text: '[B1.2] Analizarea intenției comunicative, a atitudinii și a punctului de vedere al vorbitorului în mesaje orale.'
+- id: CS.6.1.5
+  cg: CG.1
+  text: '[B1.2] Evaluarea adecvării mesajului oral la contextul comunicativ și formularea unei reacții adecvate.'
+- id: CS.6.2.1
+  cg: CG.2
+  text: '[B1.2] Utilizarea vocabularului și a structurilor familiare pentru a exprima idei, preferințe și intenții în contexte cotidiene.'
+- id: CS.6.2.2
+  cg: CG.2
+  text: '[B1.2] Formularea de mesaje orale clare și coerente pentru a transmite informații, instrucțiuni sau opinii.'
+- id: CS.6.2.3
+  cg: CG.2
+  text: '[B1.2] Interacționarea orală în conversații, schimburi de opinii și situații de viață funcționale, respectând normele de politețe.'
+- id: CS.6.2.4
+  cg: CG.2
+  text: '[B1.2] Adaptarea limbajului oral la interlocutor, context și scopul comunicării.'
+- id: CS.6.2.5
+  cg: CG.2
+  text: '[B1.2] Elaborarea și susținerea unor prezentări orale structurate, argumentate și expresive pe teme familiare sau de interes personal.'
+- id: CS.6.3.1
+  cg: CG.3
+  text: '[B1.2] Recunoașterea vocabularului și a structurilor familiare în texte scrise din contexte cotidiene, școlare și media.'
+- id: CS.6.3.2
+  cg: CG.3
+  text: '[B1.2] Interpretează texte descriptive și narative simple, evidențiind relații cauză–efect și elemente de coerență textuală.'
+- id: CS.6.3.3
+  cg: CG.3
+  text: '[B1.2] Extragerea informațiilor relevante din texte autentice prin aplicarea strategiilor de citire (anticipare, deducție, selecție).'
+- id: CS.6.3.4
+  cg: CG.3
+  text: '[B1.2] Identificarea si interpretarea sensului global prin analizarea intenției autorului, a structurii și a relațiilor logice din text.'
+- id: CS.6.3.5
+  cg: CG.3
+  text: '[B1.2] Exprimarea de opinii argumentate despre mesajul autorului.'
+- id: CS.6.4.1
+  cg: CG.4
+  text: '[B1.2] Recunoașterea modelelor de texte scrise și a convențiilor de redactare (e-mailuri, scrisori, postări, formulare).'
+- id: CS.6.4.2
+  cg: CG.4
+  text: '[B1.2] Redactarea de texte funcționale scurte, clare și coerente, adaptate scopului comunicativ și contextului.'
+- id: CS.6.4.3
+  cg: CG.4
+  text: '[B1.2] Utilizarea strategiilor de planificare, redactare și revizuire pentru structurarea unui text coerent.'
+- id: CS.6.4.4
+  cg: CG.4
+  text: '[B1.2] Analizarea și ajustarea propriilor texte în funcție de claritate, coerență, ton și registru lingvistic.'
+- id: CS.6.4.5
+  cg: CG.4
+  text: '[B1.2] Crearea de texte originale, structurate și expresive (opinii, argumentări, relatări), integrate în contexte autentice de comunicare.'
+- id: CS.6.5.1
+  cg: CG.5
+  text: '[B1.2] Redarea în cuvinte proprii a ideilor principale și a informațiilor esențiale dintr-un mesaj oral sau scris care descriu un element de cultură și civilizație din spațiul vorbitor de limbă modernă.'
+- id: CS.6.5.2
+  cg: CG.5
+  text: '[B1.2] Identificarea elementelor de cultură și civilizație comune spațiului român cu cel vorbitor de limbă germană. Reformularea și simplificarea unui mesaj pentru a facilita înțelegerea interlocutorului.'
+- id: CS.6.5.3
+  cg: CG.5
+  text: '[B1.2] Identificarea elementelor de cultură și civilizație comune spațiului limbii materne cu cel vorbitor de limbă modernă.'
+- id: CS.6.5.4
+  cg: CG.5
+  text: '[B1.2] Adaptarea mesajului la context, scop și interlocutor prin selectarea limbajului adecvat.'
+- id: CS.6.5.5
+  cg: CG.5
+  text: '[B1.2] Integrarea informațiilor din surse diferite în crearea unui mesaj nou, coerent și relevant pentru situația de comunicare.'
+- id: CS.7.1.1
+  cg: CG.1
+  text: '[B2.1] Selectarea informațiilor generale și a informațiilor esențiale din texte orale de uz cotidian și profesional.'
+- id: CS.7.1.2
+  cg: CG.1
+  text: '[B2.1] Identificarea informațiilor specifice din programele de știri și emisiuni radio.'
+- id: CS.7.1.3
+  cg: CG.1
+  text: '[B2.1] Folosirea strategiilor de ascultare activă în vederea realizării unor sarcini concrete de comunicare.'
+- id: CS.7.1.4
+  cg: CG.1
+  text: '[B2.1] Analizarea diferențelor de intenție comunicativă din prelegeri complexe, discursuri și prezentări în domenii de specializare sau de interes.'
+- id: CS.7.1.5
+  cg: CG.1
+  text: '[B2.1] Evaluarea argumentelor și opiniilor exprimate într-o dezbatere audio pe teme de actualitate si interes.'
+- id: CS.7.2.1
+  cg: CG.2
+  text: '[B2.1] Folosirea expresiilor adecvate pentru exprimarea sentimentelor și reacția la emoțiile celorlalți.'
+- id: CS.7.2.2
+  cg: CG.2
+  text: '[B2.1] Transmiterea de informații detaliate.'
+- id: CS.7.2.3
+  cg: CG.2
+  text: '[B2.1] Participarea la conversații ce presupun oferirea de sfaturi sau recomandări.'
+- id: CS.7.2.4
+  cg: CG.2
+  text: '[B2.1] Participarea activă la discuții formale, argumentând propriul punct de vedere.'
+- id: CS.7.2.5
+  cg: CG.2
+  text: '[B2.1] Elaborarea unui discurs scurt și coerent pe teme diverse.'
+- id: CS.7.3.1
+  cg: CG.3
+  text: '[B2.1] Identificarea ideilor principale și a detaliilor esențiale din texte formale și informal........'
+- id: CS.7.3.2
+  cg: CG.3
+  text: '[B2.1] Extragerea de informații concrete, opinii și concluzii din texte extinse/detaliate.'
+- id: CS.7.3.3
+  cg: CG.3
+  text: '[B2.1] Urmarea instrucțiunilor scrise și transferarea informațiilor din text în sarcini practice sau reprezentări grafice.'
+- id: CS.7.3.4
+  cg: CG.3
+  text: '[B2.1] Identificarea mesajului textului prin analizarea punctelor de vedere exprimate și a elementelor lingvistice și structurale.'
+- id: CS.7.3.5
+  cg: CG.3
+  text: '[B2.1] Formularea unei opinii argumentate despre informațiile prezentate într-un text.'
+- id: CS.7.4.1
+  cg: CG.4
+  text: '[B2.1] Recunoașterea unor tipuri de text, care utilizează formule standardizate.'
+- id: CS.7.4.2
+  cg: CG.4
+  text: '[B2.1] Identificarea și explicarea elementelor structurale ale unui text argumentativ ( teză -argumente-concluzie.'
+- id: CS.7.4.3
+  cg: CG.4
+  text: '[B2.1] Adaptarea stilului si registrului la tipul de text - formal/informal.'
+- id: CS.7.4.4
+  cg: CG.4
+  text: '[B2.1] Integrarea și sintetizarea informațiilor din surse diferite.'
+- id: CS.7.4.5
+  cg: CG.4
+  text: '[B2.1] Crearea de texte originale integrate în contexte autentice de comunicare adaptate interlocutorului și scopului comunicativ.'
+- id: CS.7.5.1
+  cg: CG.5
+  text: '[B2.1] Transferul informațiilor esențiale între interlocutori care se exprimă clar, în cadrul unor schimburi verbale pe teme din viața cotidiană.'
+- id: CS.7.5.2
+  cg: CG.5
+  text: '[B2.1] Transmiterea (rezumarea) în scris în limba modernă studiată a informațiilor esențiale dintr-un document/ un mesaj oral simplu, formulat în limba maternă, sau invers, pe teme din viața cotidiană'
+- id: CS.7.5.3
+  cg: CG.5
+  text: '[B2.1] Transmiterea de instrucțiuni simple în limba modernă studiată, în cadrul unui schimb verbal/ pe baza unui document elaborat în limba maternă'
+- id: CS.7.5.4
+  cg: CG.5
+  text: '[B2.1] Identificarea unor diferențe culturale în cadrul unor schimburi de mesaje simple, pe teme din viața cotidiană.'
+- id: CS.8.1.1
+  cg: CG.1
+  text: '[B2.2] Recunoașterea informațiilor complexe din mesaje orale privind subiecte cotidiene sau profesionale.'
+- id: CS.8.1.2
+  cg: CG.1
+  text: '[B2.2] Înțelegerea sensului global și a intenției comunicative din diverse tipuri de mesaje audio'
+- id: CS.8.1.3
+  cg: CG.1
+  text: '[B2.2] Distingerea relațiilor dintre ideile exprimate în discursul oral.'
+- id: CS.8.1.4
+  cg: CG.1
+  text: '[B2.2] Analizarea atitudinii vorbitorului și credibilității unui mesaj.'
+- id: CS.8.1.5
+  cg: CG.1
+  text: '[B2.2] Argumentarea unui punct de vedere sau a unei decizii luate pe baza informațiilor din mesaje orale autentice în diferite situații de comunicare.'
+- id: CS.8.2.1
+  cg: CG.2
+  text: '[B2.2] Solicitarea de sfaturi și ajutor în relație cu instituții, organizații, autorități sau furnizori de servicii.'
+- id: CS.8.2.2
+  cg: CG.2
+  text: '[B2.2] Gestionarea de situații complexe din punct de vedere lingvistic în relațiile cu autoritățile sau cu furnizorii de servicii.'
+- id: CS.8.2.3
+  cg: CG.2
+  text: '[B2.2] Formularea de întrebări și răspunsuri în dialoguri structurate.'
+- id: CS.8.2.4
+  cg: CG.2
+  text: '[B2.2] Expunerea clară a unei sitații prin formularea de ipoteze privind cauzele și consecințele acesteia.'
+- id: CS.8.2.5
+  cg: CG.2
+  text: '[B2.2] Participarea activă în conversații tematice complexe.'
+- id: CS.8.3.1
+  cg: CG.3
+  text: '[B2.2] Recunoașterea vocabularului și a structurilor familiare și nefamiliare în texte scrise care depășesc domeniul de specializare sau interes.'
+- id: CS.8.3.2
+  cg: CG.3
+  text: '[B2.2] Înțelegerea ideilor principale și a detaliilor semnificative din texte narative, descriptive și informative.'
+- id: CS.8.3.3
+  cg: CG.3
+  text: '[B2.2] Extragerea anumitor atitudini și puncte de vedere din texte autentice prin aplicarea strategiilor de citire (anticipare, deducție, selecție).'
+- id: CS.8.3.4
+  cg: CG.3
+  text: '[B2.2] Identificarea și interpretarea sensului global în texte literare/nonliterare prin analizarea intenției autorului, a structurii și a relațiilor logice din text.'
+- id: CS.8.3.5
+  cg: CG.3
+  text: '[B2.2] Exprimarea de opinii argumentate despre mesajul autorului.'
+- id: CS.8.4.1
+  cg: CG.4
+  text: '[B2.2] Recunoașterea tipurilor de texte scrise (e-mail funcțional, mesaj argumentativ, cerere, reclamație) și a structurilor sintactice și conective necesare redactării lor.'
+- id: CS.8.4.2
+  cg: CG.4
+  text: '[B2.2] Redactarea de mesaje funcționale adecvate situației, distingând între elementele obligatorii și opționale ale diverselor tipologii de texte.'
+- id: CS.8.4.3
+  cg: CG.4
+  text: '[B2.2] Utilizarea strategiilor de redactare a unui text în registre diferite în funcție de destinatar și de intenție.'
+- id: CS.8.4.4
+  cg: CG.4
+  text: '[B2.2] Evaluarea propriilor texte în funcție de progresia ideilor, de consistența argumentării, de acuratețea lexicală și gramaticală.'
+- id: CS.8.4.5
+  cg: CG.4
+  text: '[B2.2] Elaborarea de texte complexe, structurate coerent, adaptate situațiilor autentice de comunicare.'
+- id: CS.8.5.1
+  cg: CG.5
+  text: '[B2.2] Transferul informațiilor esențiale între interlocutori care se exprimă clar, în cadrul unor schimburi verbale pe teme din viața cotidiană.'
+- id: CS.8.5.2
+  cg: CG.5
+  text: '[B2.2] Transmiterea (rezumarea) în scris în limba modernă studiată a informațiilor esențiale dintr-un document/ un mesaj oral simplu, formulat în limba maternă, sau invers, pe teme din viața cotidiană'
+- id: CS.8.5.3
+  cg: CG.5
+  text: '[B2.2] Transmiterea de instrucțiuni simple în limba modernă studiată, în cadrul unui schimb verbal/ pe baza unui document elaborat în limba maternă'
+- id: CS.8.5.4
+  cg: CG.5
+  text: '[B2.2] Identificarea unor diferențe culturale în cadrul unor schimburi de mesaje simple, pe teme din viața cotidiană.'
+domenii:
+- id: D1
+  area: Limbi moderne
+  title: '[A1] Comunicarea orală în limba modernă'
+  items:
+  - 'Situații de comunicare uzuală: salut, prezentare, exprimarea preferințelor, cererea și oferirea de informații simple'
+  - 'Exprimarea personală: descrierea propriei persoane, familiei, prietenilor, locuinței, activităților zilnice.'
+  - 'Dialoguri ghidate: la școală, la magazin, la restaurant, în mijloace de transport; formule de politețe.'
+- id: D2
+  area: Limbi moderne
+  title: '[A1] Comunicarea scrisă în limba modernă'
+  items:
+  - 'Receptarea textelor scurte: mesaje, e-mailuri, anunțuri, pliante, postări simple pe rețele sociale'
+  - 'Redactarea textelor uzuale: completarea formularelor, scrierea de e-mailuri, invitații, felicitări, note.'
+  - 'Organizarea ideilor în texte: utilizarea conectorilor simpli în propoziții scurte.'
+- id: D3
+  area: Limbi moderne
+  title: '[A1] Mediul cultural și social din spațiul limbii studiate'
+  items:
+  - 'Elemente de viață cotidiană: școala, obiceiurile, sărbătorile, alimentele tipice, orașe și regiuni din spațiul germanofon'
+  - 'Personalități și simboluri culturale: muzică, sport, filme, evenimente din Germania, Austria, Elveția.'
+  - 'Aspecte interculturale: asemănări și diferențe între cultura română și cea germană/rusă/japoneză..'
+- id: D4
+  area: Limbi moderne
+  title: '[A1] Competența lingvistică'
+  items:
+  - 'Vocabular: teme de bază – familie, școală, corpul uman, profesii, timp liber, culori, numere, zilele săptămânii, anotimpuri.'
+  - 'Gramatică: articole, genul substantivelor, verbe la prezent, pronume personale, propoziții declarative și interogative.'
+  - 'Pronunție și ortografie: sunete specifice limbii moderne, intonație, ortografie corectă a cuvintelor frecvente.'
+- id: D5
+  area: Limbi moderne
+  title: '[A1] Mediere interculturală și competențe digitale'
+  items:
+  - 'Mediere lingvistică: transmiterea de informații simple între colegi;'
+  - 'Utilizarea resurselor digitale: aplicații pentru vocabular, comunicare online (Padlet, Duolingo, Wordwall).'
+  - 'Crearea de conținut digital: postări scurte, afișe, prezentări multimedia simple în limba modernă.'
+- id: D6
+  area: Limbi moderne
+  title: '[A2.1] Comunicarea în contexte personale familiare'
+  items:
+  - Formule de salut, prezentare și despărțire
+  - Descrierea persoanelor (caracteristici, vârstă, ocupație)
+  - Exprimarea stării, a dorințelor și a opiniei personale
+  - Descrierea propriei rutine zilnice
+  - Participarea la conversații scurte în contexte familiare
+- id: D7
+  area: Limbi moderne
+  title: '[A2.1] Timpul liber și activități cotidiene'
+  items:
+  - Exprimarea hobby-urilor și a intereselor
+  - Descrierea activităților din timpul liber, jocuri, activități artistice
+  - 'Organizarea timpului liber: planuri pentru sfârșitul de săptămână sau vacanță'
+  - Exprimarea preferințelor în activități
+  - Comentarii scurte despre filme, jocuri, sport
+- id: D8
+  area: Limbi moderne
+  title: '[A2.1] Viața școlară și educațională'
+  items:
+  - Exprimarea rutinei școlare (orar, materii, profesori)
+  - Participarea la conversații simple despre școală
+  - Exprimarea opiniei despre activitățile și proiectele școlare
+  - Relatarea unor întâmplări personale legate de școală
+  - Participarea activă la conversații în clasă sau online
+- id: D9
+  area: Limbi moderne
+  title: '[A2.1] Comunicarea orală în contexte personale, sociale și școlare'
+  items:
+  - Solicitarea de informații în contexte funcționale
+  - Extragerea informațiilor dintr-un anunț, invitație, mesaj
+  - Recunoașterea expresiilor uzuale din conversații sau texte informative
+- id: D10
+  area: Limbi moderne
+  title: '[A2.1] Comunicarea scrisă în contexte personale, sociale și școlare'
+  items:
+  - Redactarea unui text scurt despre sine sau familie
+  - Completarea unui formular cu date personale
+  - Scrierea unui mesaj scurt (e-mail informal, invitație, mesaj digital)
+- id: D11
+  area: Limbi moderne
+  title: '[A2.2] Comunicarea în contexte personale și sociale'
+  items:
+  - Exprimarea preferințelor și a opiniilor personale
+  - Discuții despre prieteni, familie, activități comune
+  - Descrierea unor experiențe personale din trecut
+  - Exprimarea emoțiilor în situații familiare
+  - Descrierea propriei zile sau a unei sărbători în familie
+- id: D12
+  area: Limbi moderne
+  title: '[A2.2] Viața socială și culturală'
+  items:
+  - Exprimarea acordului și dezacordului în conversații
+  - Participarea la conversații despre evenimente școlare sau culturale
+  - Descrierea planurilor viitoare (excursii, activități extracurriculare)
+  - Descrierea obiceiurilor și tradițiilor culturale
+  - Schimb de opinii despre teme de actualitate pentru tineri
+- id: D13
+  area: Limbi moderne
+  title: '[A2.2] Situații cotidiene și funcționale'
+  items:
+  - Cererea și oferirea de informații (loc, oră, preț)
+  - Exprimarea nevoilor sau solicitărilor în contexte uzuale
+  - Formularea unor întrebări și răspunsuri în contexte familiare
+  - Solicitarea de ajutor sau informații într-un spațiu public
+  - Realizarea unui dialog într-un magazin sau restaurant
+- id: D14
+  area: Limbi moderne
+  title: '[A2.2] Comunicarea orală în contexte personale, sociale și școlare'
+  items:
+  - Identificarea scopului comunicativ al unui mesaj
+  - Selectarea informațiilor relevante dintr-un text mai complex
+  - Clasificarea ideilor în funcție de tema și intenția comunicativă
+  - Recunoașterea punctului de vedere exprimat într-un text
+  - Compararea informațiilor din două surse diferite
+- id: D15
+  area: Limbi moderne
+  title: '[A2.2] Comunicarea scrisă în contexte personale, sociale și școlare'
+  items:
+  - Redactarea unui text coerent despre o experiență
+  - Scrierea unei opinii structurate pe o temă cunoscută
+  - Completarea de mesaje scrise în contexte autentice (e-mailuri, formulare)
+  - Realizarea unei invitații scrise pentru un eveniment
+  - Redactarea unei descrieri scurte a unei persoane, loc sau activitate
+- id: D16
+  area: Limbi moderne
+  title: '[B1] Identitatea personală și relațiile sociale'
+  items:
+  - 'Prezentarea personală: date biografice, familie, prieteni.'
+  - Descrierea fizică și morală a unei persoane.
+  - Relații de familie, prietenie, colegialitate.
+  - Emoții, stări și sentimente.
+  - Exprimarea acordului / dezacordului, a preferințelor și opiniilor personale.
+- id: D17
+  area: Limbi moderne
+  title: '[B1] Timpul liber și activitățile cotidiene'
+  items:
+  - Hobby-uri, sporturi, activități culturale și artistice.
+  - Planificarea timpului liber și a vacanțelor.
+  - Exprimarea preferințelor și intențiilor.
+  - Organizarea unei întâlniri, ieșiri sau excursii.
+  - Comentarii despre filme, spectacole și evenimente.
+- id: D18
+  area: Limbi moderne
+  title: '[B1] Viața școlară și educația'
+  items:
+  - Orarul și materiile preferate.
+  - Activități și proiecte școlare.
+  - Relația cu profesorii și colegii.
+  - Evaluarea și învățarea autonomă.
+  - Participarea la activități școlare sau online.
+- id: D19
+  area: Limbi moderne
+  title: '[B1] Locuința și mediul de viață'
+  items:
+  - Descrierea casei / apartamentului și a mediului local.
+  - Obiecte, mobilier, spații de locuit.
+  - Activități domestice și responsabilități zilnice.
+  - Vecinătatea, orașul, mediul înconjurător.
+  - Probleme ecologice simple și soluții de protejare a mediului.
+- id: D20
+  area: Limbi moderne
+  title: '[B1] Alimentația și sănătatea'
+  items:
+  - Alimente, mese, rețete simple.
+  - Obiceiuri alimentare și preferințe culinare.
+  - Vizita la medic / farmacie.
+  - Igiena personală și stil de viață sănătos.
+  - Exprimarea stării de bine / rău și solicitarea de ajutor.
+- id: D21
+  area: Limbi moderne
+  title: '[B1] Călătoriile și transportul'
+  items:
+  - Tipuri de transport și mijloace de deplasare.
+  - 'Orientarea în spațiu: cererea și oferirea de indicații.'
+  - Rezervări la hotel, cumpărarea de bilete.
+  - Experiențe de călătorie.
+  - Probleme și soluții în timpul unei călătorii.
+- id: D22
+  area: Limbi moderne
+  title: '[B1] Viața profesională și meseriile'
+  items:
+  - Descrierea ocupațiilor și a locului de muncă.
+  - Calități și competențe profesionale.
+  - Planuri de carieră și dorințe de viitor.
+  - Anunțuri de angajare, redactarea unui CV simplu.
+  - Situații de comunicare la locul de muncă.
+- id: D23
+  area: Limbi moderne
+  title: '[B1] Media, tehnologia și comunicarea digitală'
+  items:
+  - Utilizarea internetului și a rețelelor sociale.
+  - Mesaje, e-mailuri, forumuri și chat.
+  - Avantaje și riscuri ale tehnologiei.
+  - Informații și fake news.
+  - Comportamente digitale responsabile.
+- id: D24
+  area: Limbi moderne
+  title: '[B1] Cultura și viața cotidiană în spațiul limbii moderne studiate / european'
+  items:
+  - Obiceiuri, tradiții, sărbători și evenimente culturale.
+  - Compararea aspectelor culturale.
+  - Formule de politețe și comportament social.
+  - Timp liber și gastronomie în alte culturi.
+  - Importanța diversității culturale.
+  - Schimbări climatice și protecția mediului.
+  - Sănătate și stil de viață responsabil.
+  - Solidaritate, voluntariat, drepturi și responsabilități.
+  - Viața într-o comunitate multiculturală.
+  - Participarea tinerilor la viața publică.
+- id: D25
+  area: Limbi moderne
+  title: '[B2] Comunicare și viața cotidiană'
+  items:
+  - Relații interpersonale
+  - Familie, prietenie, societate
+  - Modele de comportament, comunicare interculturală
+  - Probleme cotidiene și soluții
+- id: D26
+  area: Limbi moderne
+  title: '[B2] Educație și formare'
+  items:
+  - Sistemul educațional
+  - Învățarea pe tot parcursul vieții
+  - Experiențe de studiu, cursuri, formări
+  - Strategii de învățare, examinări
+- id: D27
+  area: Limbi moderne
+  title: '[B2] Munca și viața profesională'
+  items:
+  - Profesia, cariera, competențe profesionale
+  - Cerințele locului de muncă
+  - Interviuri, CV, situații profesionale
+  - Cultura organizațională și etica muncii
+- id: D28
+  area: Limbi moderne
+  title: '[B2] Știință, tehnologie și media'
+  items:
+  - Digitalizare, social media
+  - Tehnologii moderne, inteligență artificială
+  - 'Mass-media: știri, publicitate, fake news'
+  - Evoluții științifice și impact social
+- id: D29
+  area: Limbi moderne
+  title: '[B2] Sănătate, stil de viață și alimentație'
+  items:
+  - Sănătate fizică și mentală
+  - Nutriție, sport, echilibru între viața personală și profesională
+  - Sistemul medical, stiluri de viață sănătoase
+- id: D30
+  area: Limbi moderne
+  title: '[B2] Natură, mediu și sustenabilitate'
+  items:
+  - Probleme de mediu (poluare, reciclare)
+  - Energie regenerabilă
+  - Stil de viață eco
+  - Responsabilitate globală
+- id: D31
+  area: Limbi moderne
+  title: '[B2] Cultură, artă și societate'
+  items:
+  - Literatură, filme, teatru
+  - Tradiții, obiceiuri, identitate culturală
+  - Multiculturalism și integrare
+  - Evenimente culturale
+- id: D32
+  area: Limbi moderne
+  title: '[B2] Politică, economie și actualitate'
+  items:
+  - Sistem politic, democrație, drepturi
+  - Economie, piața globală, consum
+  - Probleme sociale (migrație, sărăcie, discriminare)
+  - Conflicte, cooperare internațională
+- id: D33
+  area: Limbi moderne
+  title: '[B2] Turism și mobilitate'
+  items:
+  - Călătorii, planificarea vacanțelor
+  - Transport, orientare, siguranță în călătorii
+  - Prezentarea unor locuri și experiențe culturale
+concepte:
+- id: lmo.g89-d1-1
+  domain: D1
+  title: 'Situații de comunicare uzuală: salut, prezentare, exprimarea preferințelor, cererea și oferirea de informații simple'
+  serves:
+  - CS.1.1.1
+  - CS.1.4.1
+  - CS.2.2.1
+  - CS.2.5.1
+  covers:
+  - D1.1
+- id: lmo.g89-d1-2
+  domain: D1
+  title: 'Exprimarea personală: descrierea propriei persoane, familiei, prietenilor, locuinței, activităților zilnice.'
+  serves:
+  - CS.1.1.2
+  - CS.1.4.2
+  - CS.2.2.2
+  - CS.2.5.2
+  covers:
+  - D1.2
+  prerequisites:
+  - lmo.g89-d1-1
+- id: lmo.g89-d1-3
+  domain: D1
+  title: 'Dialoguri ghidate: la școală, la magazin, la restaurant, în mijloace de transport; formule de politețe.'
+  serves:
+  - CS.1.1.3
+  - CS.1.4.3
+  - CS.2.2.3
+  - CS.2.5.3
+  covers:
+  - D1.3
+  prerequisites:
+  - lmo.g89-d1-2
+- id: lmo.g89-d2-1
+  domain: D2
+  title: 'Receptarea textelor scurte: mesaje, e-mailuri, anunțuri, pliante, postări simple pe rețele sociale'
+  serves:
+  - CS.1.1.4
+  - CS.1.4.4
+  - CS.2.2.4
+  - CS.2.5.4
+  covers:
+  - D2.1
+- id: lmo.g89-d2-2
+  domain: D2
+  title: 'Redactarea textelor uzuale: completarea formularelor, scrierea de e-mailuri, invitații, felicitări, note.'
+  serves:
+  - CS.1.1.5
+  - CS.1.4.5
+  - CS.2.2.5
+  - CS.2.5.5
+  covers:
+  - D2.2
+  prerequisites:
+  - lmo.g89-d2-1
+- id: lmo.g89-d2-3
+  domain: D2
+  title: 'Organizarea ideilor în texte: utilizarea conectorilor simpli în propoziții scurte.'
+  serves:
+  - CS.1.2.1
+  - CS.1.5.1
+  - CS.2.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - lmo.g89-d2-2
+- id: lmo.g89-d3-1
+  domain: D3
+  title: 'Elemente de viață cotidiană: școala, obiceiurile, sărbătorile, alimentele tipice, orașe și regiuni din spațiul germanofon'
+  serves:
+  - CS.1.2.2
+  - CS.1.5.2
+  - CS.2.3.2
+  covers:
+  - D3.1
+- id: lmo.g89-d3-2
+  domain: D3
+  title: 'Personalități și simboluri culturale: muzică, sport, filme, evenimente din Germania, Austria, Elveția.'
+  serves:
+  - CS.1.2.3
+  - CS.1.5.3
+  - CS.2.3.3
+  covers:
+  - D3.2
+  prerequisites:
+  - lmo.g89-d3-1
+- id: lmo.g89-d3-3
+  domain: D3
+  title: 'Aspecte interculturale: asemănări și diferențe între cultura română și cea germană/rusă/japoneză..'
+  serves:
+  - CS.1.2.4
+  - CS.1.5.4
+  - CS.2.3.4
+  covers:
+  - D3.3
+  prerequisites:
+  - lmo.g89-d3-2
+- id: lmo.g89-d4-1
+  domain: D4
+  title: 'Vocabular: teme de bază – familie, școală, corpul uman, profesii, timp liber, culori, numere, zilele săptămânii, anotimpuri.'
+  serves:
+  - CS.1.2.5
+  - CS.1.5.5
+  - CS.2.3.5
+  covers:
+  - D4.1
+- id: lmo.g89-d4-2
+  domain: D4
+  title: 'Gramatică: articole, genul substantivelor, verbe la prezent, pronume personale, propoziții declarative și interogative.'
+  serves:
+  - CS.1.3.1
+  - CS.2.1.1
+  - CS.2.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - lmo.g89-d4-1
+- id: lmo.g89-d4-3
+  domain: D4
+  title: 'Pronunție și ortografie: sunete specifice limbii moderne, intonație, ortografie corectă a cuvintelor frecvente.'
+  serves:
+  - CS.1.3.2
+  - CS.2.1.2
+  - CS.2.4.2
+  covers:
+  - D4.3
+  prerequisites:
+  - lmo.g89-d4-2
+- id: lmo.g89-d5-1
+  domain: D5
+  title: 'Mediere lingvistică: transmiterea de informații simple între colegi;'
+  serves:
+  - CS.1.3.3
+  - CS.2.1.3
+  - CS.2.4.3
+  covers:
+  - D5.1
+- id: lmo.g89-d5-2
+  domain: D5
+  title: 'Utilizarea resurselor digitale: aplicații pentru vocabular, comunicare online (Padlet, Duolingo, Wordwall).'
+  serves:
+  - CS.1.3.4
+  - CS.2.1.4
+  - CS.2.4.4
+  covers:
+  - D5.2
+  prerequisites:
+  - lmo.g89-d5-1
+- id: lmo.g89-d5-3
+  domain: D5
+  title: 'Crearea de conținut digital: postări scurte, afișe, prezentări multimedia simple în limba modernă.'
+  serves:
+  - CS.1.3.5
+  - CS.2.1.5
+  - CS.2.4.5
+  covers:
+  - D5.3
+  prerequisites:
+  - lmo.g89-d5-2
+- id: lmo.g89-d6-1
+  domain: D6
+  title: Formule de salut, prezentare și despărțire
+  serves:
+  - CS.3.1.1
+  - CS.3.5.2
+  covers:
+  - D6.1
+- id: lmo.g89-d6-2
+  domain: D6
+  title: Descrierea persoanelor (caracteristici, vârstă, ocupație)
+  serves:
+  - CS.3.1.2
+  - CS.3.5.3
+  covers:
+  - D6.2
+  prerequisites:
+  - lmo.g89-d6-1
+- id: lmo.g89-d6-3
+  domain: D6
+  title: Exprimarea stării, a dorințelor și a opiniei personale
+  serves:
+  - CS.3.1.3
+  - CS.3.5.4
+  covers:
+  - D6.3
+  prerequisites:
+  - lmo.g89-d6-2
+- id: lmo.g89-d6-4
+  domain: D6
+  title: Descrierea propriei rutine zilnice
+  serves:
+  - CS.3.1.4
+  covers:
+  - D6.4
+  prerequisites:
+  - lmo.g89-d6-3
+- id: lmo.g89-d6-5
+  domain: D6
+  title: Participarea la conversații scurte în contexte familiare
+  serves:
+  - CS.3.1.5
+  covers:
+  - D6.5
+  prerequisites:
+  - lmo.g89-d6-4
+- id: lmo.g89-d7-1
+  domain: D7
+  title: Exprimarea hobby-urilor și a intereselor
+  serves:
+  - CS.3.2.1
+  covers:
+  - D7.1
+- id: lmo.g89-d7-2
+  domain: D7
+  title: Descrierea activităților din timpul liber, jocuri, activități artistice
+  serves:
+  - CS.3.2.2
+  covers:
+  - D7.2
+  prerequisites:
+  - lmo.g89-d7-1
+- id: lmo.g89-d7-3
+  domain: D7
+  title: 'Organizarea timpului liber: planuri pentru sfârșitul de săptămână sau vacanță'
+  serves:
+  - CS.3.2.3
+  covers:
+  - D7.3
+  prerequisites:
+  - lmo.g89-d7-2
+- id: lmo.g89-d7-4
+  domain: D7
+  title: Exprimarea preferințelor în activități
+  serves:
+  - CS.3.2.4
+  covers:
+  - D7.4
+  prerequisites:
+  - lmo.g89-d7-3
+- id: lmo.g89-d7-5
+  domain: D7
+  title: Comentarii scurte despre filme, jocuri, sport
+  serves:
+  - CS.3.2.5
+  covers:
+  - D7.5
+  prerequisites:
+  - lmo.g89-d7-4
+- id: lmo.g89-d8-1
+  domain: D8
+  title: Exprimarea rutinei școlare (orar, materii, profesori)
+  serves:
+  - CS.3.3.1
+  covers:
+  - D8.1
+- id: lmo.g89-d8-2
+  domain: D8
+  title: Participarea la conversații simple despre școală
+  serves:
+  - CS.3.3.2
+  covers:
+  - D8.2
+  prerequisites:
+  - lmo.g89-d8-1
+- id: lmo.g89-d8-3
+  domain: D8
+  title: Exprimarea opiniei despre activitățile și proiectele școlare
+  serves:
+  - CS.3.3.3
+  covers:
+  - D8.3
+  prerequisites:
+  - lmo.g89-d8-2
+- id: lmo.g89-d8-4
+  domain: D8
+  title: Relatarea unor întâmplări personale legate de școală
+  serves:
+  - CS.3.3.4
+  covers:
+  - D8.4
+  prerequisites:
+  - lmo.g89-d8-3
+- id: lmo.g89-d8-5
+  domain: D8
+  title: Participarea activă la conversații în clasă sau online
+  serves:
+  - CS.3.3.5
+  covers:
+  - D8.5
+  prerequisites:
+  - lmo.g89-d8-4
+- id: lmo.g89-d9-1
+  domain: D9
+  title: Solicitarea de informații în contexte funcționale
+  serves:
+  - CS.3.4.1
+  covers:
+  - D9.1
+- id: lmo.g89-d9-2
+  domain: D9
+  title: Extragerea informațiilor dintr-un anunț, invitație, mesaj
+  serves:
+  - CS.3.4.2
+  covers:
+  - D9.2
+  prerequisites:
+  - lmo.g89-d9-1
+- id: lmo.g89-d9-3
+  domain: D9
+  title: Recunoașterea expresiilor uzuale din conversații sau texte informative
+  serves:
+  - CS.3.4.3
+  covers:
+  - D9.3
+  prerequisites:
+  - lmo.g89-d9-2
+- id: lmo.g89-d10-1
+  domain: D10
+  title: Redactarea unui text scurt despre sine sau familie
+  serves:
+  - CS.3.4.4
+  covers:
+  - D10.1
+- id: lmo.g89-d10-2
+  domain: D10
+  title: Completarea unui formular cu date personale
+  serves:
+  - CS.3.4.5
+  covers:
+  - D10.2
+  prerequisites:
+  - lmo.g89-d10-1
+- id: lmo.g89-d10-3
+  domain: D10
+  title: Scrierea unui mesaj scurt (e-mail informal, invitație, mesaj digital)
+  serves:
+  - CS.3.5.1
+  covers:
+  - D10.3
+  prerequisites:
+  - lmo.g89-d10-2
+- id: lmo.g89-d11-1
+  domain: D11
+  title: Exprimarea preferințelor și a opiniilor personale
+  serves:
+  - CS.4.1.1
+  covers:
+  - D11.1
+- id: lmo.g89-d11-2
+  domain: D11
+  title: Discuții despre prieteni, familie, activități comune
+  serves:
+  - CS.4.1.2
+  covers:
+  - D11.2
+  prerequisites:
+  - lmo.g89-d11-1
+- id: lmo.g89-d11-3
+  domain: D11
+  title: Descrierea unor experiențe personale din trecut
+  serves:
+  - CS.4.1.3
+  covers:
+  - D11.3
+  prerequisites:
+  - lmo.g89-d11-2
+- id: lmo.g89-d11-4
+  domain: D11
+  title: Exprimarea emoțiilor în situații familiare
+  serves:
+  - CS.4.1.4
+  covers:
+  - D11.4
+  prerequisites:
+  - lmo.g89-d11-3
+- id: lmo.g89-d11-5
+  domain: D11
+  title: Descrierea propriei zile sau a unei sărbători în familie
+  serves:
+  - CS.4.1.5
+  covers:
+  - D11.5
+  prerequisites:
+  - lmo.g89-d11-4
+- id: lmo.g89-d12-1
+  domain: D12
+  title: Exprimarea acordului și dezacordului în conversații
+  serves:
+  - CS.4.2.1
+  covers:
+  - D12.1
+- id: lmo.g89-d12-2
+  domain: D12
+  title: Participarea la conversații despre evenimente școlare sau culturale
+  serves:
+  - CS.4.2.2
+  covers:
+  - D12.2
+  prerequisites:
+  - lmo.g89-d12-1
+- id: lmo.g89-d12-3
+  domain: D12
+  title: Descrierea planurilor viitoare (excursii, activități extracurriculare)
+  serves:
+  - CS.4.2.3
+  covers:
+  - D12.3
+  prerequisites:
+  - lmo.g89-d12-2
+- id: lmo.g89-d12-4
+  domain: D12
+  title: Descrierea obiceiurilor și tradițiilor culturale
+  serves:
+  - CS.4.2.4
+  covers:
+  - D12.4
+  prerequisites:
+  - lmo.g89-d12-3
+- id: lmo.g89-d12-5
+  domain: D12
+  title: Schimb de opinii despre teme de actualitate pentru tineri
+  serves:
+  - CS.4.2.5
+  covers:
+  - D12.5
+  prerequisites:
+  - lmo.g89-d12-4
+- id: lmo.g89-d13-1
+  domain: D13
+  title: Cererea și oferirea de informații (loc, oră, preț)
+  serves:
+  - CS.4.3.1
+  covers:
+  - D13.1
+- id: lmo.g89-d13-2
+  domain: D13
+  title: Exprimarea nevoilor sau solicitărilor în contexte uzuale
+  serves:
+  - CS.4.3.2
+  covers:
+  - D13.2
+  prerequisites:
+  - lmo.g89-d13-1
+- id: lmo.g89-d13-3
+  domain: D13
+  title: Formularea unor întrebări și răspunsuri în contexte familiare
+  serves:
+  - CS.4.3.3
+  covers:
+  - D13.3
+  prerequisites:
+  - lmo.g89-d13-2
+- id: lmo.g89-d13-4
+  domain: D13
+  title: Solicitarea de ajutor sau informații într-un spațiu public
+  serves:
+  - CS.4.3.4
+  covers:
+  - D13.4
+  prerequisites:
+  - lmo.g89-d13-3
+- id: lmo.g89-d13-5
+  domain: D13
+  title: Realizarea unui dialog într-un magazin sau restaurant
+  serves:
+  - CS.4.3.5
+  covers:
+  - D13.5
+  prerequisites:
+  - lmo.g89-d13-4
+- id: lmo.g89-d14-1
+  domain: D14
+  title: Identificarea scopului comunicativ al unui mesaj
+  serves:
+  - CS.4.4.1
+  covers:
+  - D14.1
+- id: lmo.g89-d14-2
+  domain: D14
+  title: Selectarea informațiilor relevante dintr-un text mai complex
+  serves:
+  - CS.4.4.2
+  covers:
+  - D14.2
+  prerequisites:
+  - lmo.g89-d14-1
+- id: lmo.g89-d14-3
+  domain: D14
+  title: Clasificarea ideilor în funcție de tema și intenția comunicativă
+  serves:
+  - CS.4.4.3
+  covers:
+  - D14.3
+  prerequisites:
+  - lmo.g89-d14-2
+- id: lmo.g89-d14-4
+  domain: D14
+  title: Recunoașterea punctului de vedere exprimat într-un text
+  serves:
+  - CS.4.4.4
+  covers:
+  - D14.4
+  prerequisites:
+  - lmo.g89-d14-3
+- id: lmo.g89-d14-5
+  domain: D14
+  title: Compararea informațiilor din două surse diferite
+  serves:
+  - CS.4.4.5
+  covers:
+  - D14.5
+  prerequisites:
+  - lmo.g89-d14-4
+- id: lmo.g89-d15-1
+  domain: D15
+  title: Redactarea unui text coerent despre o experiență
+  serves:
+  - CS.4.5.1
+  covers:
+  - D15.1
+- id: lmo.g89-d15-2
+  domain: D15
+  title: Scrierea unei opinii structurate pe o temă cunoscută
+  serves:
+  - CS.4.5.2
+  covers:
+  - D15.2
+  prerequisites:
+  - lmo.g89-d15-1
+- id: lmo.g89-d15-3
+  domain: D15
+  title: Completarea de mesaje scrise în contexte autentice (e-mailuri, formulare)
+  serves:
+  - CS.4.5.3
+  covers:
+  - D15.3
+  prerequisites:
+  - lmo.g89-d15-2
+- id: lmo.g89-d15-4
+  domain: D15
+  title: Realizarea unei invitații scrise pentru un eveniment
+  serves:
+  - CS.4.5.4
+  covers:
+  - D15.4
+  prerequisites:
+  - lmo.g89-d15-3
+- id: lmo.g89-d15-5
+  domain: D15
+  title: Redactarea unei descrieri scurte a unei persoane, loc sau activitate
+  serves:
+  - CS.4.1.1
+  covers:
+  - D15.5
+  prerequisites:
+  - lmo.g89-d15-4
+- id: lmo.g89-d16-1
+  domain: D16
+  title: 'Prezentarea personală: date biografice, familie, prieteni.'
+  serves:
+  - CS.5.1.1
+  covers:
+  - D16.1
+- id: lmo.g89-d16-2
+  domain: D16
+  title: Descrierea fizică și morală a unei persoane.
+  serves:
+  - CS.5.1.2
+  covers:
+  - D16.2
+  prerequisites:
+  - lmo.g89-d16-1
+- id: lmo.g89-d16-3
+  domain: D16
+  title: Relații de familie, prietenie, colegialitate.
+  serves:
+  - CS.5.1.3
+  covers:
+  - D16.3
+  prerequisites:
+  - lmo.g89-d16-2
+- id: lmo.g89-d16-4
+  domain: D16
+  title: Emoții, stări și sentimente.
+  serves:
+  - CS.5.1.4
+  covers:
+  - D16.4
+  prerequisites:
+  - lmo.g89-d16-3
+- id: lmo.g89-d16-5
+  domain: D16
+  title: Exprimarea acordului / dezacordului, a preferințelor și opiniilor personale.
+  serves:
+  - CS.5.1.5
+  covers:
+  - D16.5
+  prerequisites:
+  - lmo.g89-d16-4
+- id: lmo.g89-d17-1
+  domain: D17
+  title: Hobby-uri, sporturi, activități culturale și artistice.
+  serves:
+  - CS.5.2.1
+  covers:
+  - D17.1
+- id: lmo.g89-d17-2
+  domain: D17
+  title: Planificarea timpului liber și a vacanțelor.
+  serves:
+  - CS.5.2.2
+  covers:
+  - D17.2
+  prerequisites:
+  - lmo.g89-d17-1
+- id: lmo.g89-d17-3
+  domain: D17
+  title: Exprimarea preferințelor și intențiilor.
+  serves:
+  - CS.5.2.3
+  covers:
+  - D17.3
+  prerequisites:
+  - lmo.g89-d17-2
+- id: lmo.g89-d17-4
+  domain: D17
+  title: Organizarea unei întâlniri, ieșiri sau excursii.
+  serves:
+  - CS.5.2.4
+  covers:
+  - D17.4
+  prerequisites:
+  - lmo.g89-d17-3
+- id: lmo.g89-d17-5
+  domain: D17
+  title: Comentarii despre filme, spectacole și evenimente.
+  serves:
+  - CS.5.2.5
+  covers:
+  - D17.5
+  prerequisites:
+  - lmo.g89-d17-4
+- id: lmo.g89-d18-1
+  domain: D18
+  title: Orarul și materiile preferate.
+  serves:
+  - CS.5.3.1
+  covers:
+  - D18.1
+- id: lmo.g89-d18-2
+  domain: D18
+  title: Activități și proiecte școlare.
+  serves:
+  - CS.5.3.2
+  covers:
+  - D18.2
+  prerequisites:
+  - lmo.g89-d18-1
+- id: lmo.g89-d18-3
+  domain: D18
+  title: Relația cu profesorii și colegii.
+  serves:
+  - CS.5.3.3
+  covers:
+  - D18.3
+  prerequisites:
+  - lmo.g89-d18-2
+- id: lmo.g89-d18-4
+  domain: D18
+  title: Evaluarea și învățarea autonomă.
+  serves:
+  - CS.5.3.4
+  covers:
+  - D18.4
+  prerequisites:
+  - lmo.g89-d18-3
+- id: lmo.g89-d18-5
+  domain: D18
+  title: Participarea la activități școlare sau online.
+  serves:
+  - CS.5.3.5
+  covers:
+  - D18.5
+  prerequisites:
+  - lmo.g89-d18-4
+- id: lmo.g89-d19-1
+  domain: D19
+  title: Descrierea casei / apartamentului și a mediului local.
+  serves:
+  - CS.5.4.1
+  covers:
+  - D19.1
+- id: lmo.g89-d19-2
+  domain: D19
+  title: Obiecte, mobilier, spații de locuit.
+  serves:
+  - CS.5.4.2
+  covers:
+  - D19.2
+  prerequisites:
+  - lmo.g89-d19-1
+- id: lmo.g89-d19-3
+  domain: D19
+  title: Activități domestice și responsabilități zilnice.
+  serves:
+  - CS.5.4.3
+  covers:
+  - D19.3
+  prerequisites:
+  - lmo.g89-d19-2
+- id: lmo.g89-d19-4
+  domain: D19
+  title: Vecinătatea, orașul, mediul înconjurător.
+  serves:
+  - CS.5.4.4
+  covers:
+  - D19.4
+  prerequisites:
+  - lmo.g89-d19-3
+- id: lmo.g89-d19-5
+  domain: D19
+  title: Probleme ecologice simple și soluții de protejare a mediului.
+  serves:
+  - CS.5.4.5
+  covers:
+  - D19.5
+  prerequisites:
+  - lmo.g89-d19-4
+- id: lmo.g89-d20-1
+  domain: D20
+  title: Alimente, mese, rețete simple.
+  serves:
+  - CS.5.5.1
+  covers:
+  - D20.1
+- id: lmo.g89-d20-2
+  domain: D20
+  title: Obiceiuri alimentare și preferințe culinare.
+  serves:
+  - CS.5.5.2
+  covers:
+  - D20.2
+  prerequisites:
+  - lmo.g89-d20-1
+- id: lmo.g89-d20-3
+  domain: D20
+  title: Vizita la medic / farmacie.
+  serves:
+  - CS.5.5.3
+  covers:
+  - D20.3
+  prerequisites:
+  - lmo.g89-d20-2
+- id: lmo.g89-d20-4
+  domain: D20
+  title: Igiena personală și stil de viață sănătos.
+  serves:
+  - CS.5.5.4
+  covers:
+  - D20.4
+  prerequisites:
+  - lmo.g89-d20-3
+- id: lmo.g89-d20-5
+  domain: D20
+  title: Exprimarea stării de bine / rău și solicitarea de ajutor.
+  serves:
+  - CS.5.5.5
+  covers:
+  - D20.5
+  prerequisites:
+  - lmo.g89-d20-4
+- id: lmo.g89-d21-1
+  domain: D21
+  title: Tipuri de transport și mijloace de deplasare.
+  serves:
+  - CS.6.1.1
+  covers:
+  - D21.1
+- id: lmo.g89-d21-2
+  domain: D21
+  title: 'Orientarea în spațiu: cererea și oferirea de indicații.'
+  serves:
+  - CS.6.1.2
+  covers:
+  - D21.2
+  prerequisites:
+  - lmo.g89-d21-1
+- id: lmo.g89-d21-3
+  domain: D21
+  title: Rezervări la hotel, cumpărarea de bilete.
+  serves:
+  - CS.6.1.3
+  covers:
+  - D21.3
+  prerequisites:
+  - lmo.g89-d21-2
+- id: lmo.g89-d21-4
+  domain: D21
+  title: Experiențe de călătorie.
+  serves:
+  - CS.6.1.4
+  covers:
+  - D21.4
+  prerequisites:
+  - lmo.g89-d21-3
+- id: lmo.g89-d21-5
+  domain: D21
+  title: Probleme și soluții în timpul unei călătorii.
+  serves:
+  - CS.6.1.5
+  covers:
+  - D21.5
+  prerequisites:
+  - lmo.g89-d21-4
+- id: lmo.g89-d22-1
+  domain: D22
+  title: Descrierea ocupațiilor și a locului de muncă.
+  serves:
+  - CS.6.2.1
+  covers:
+  - D22.1
+- id: lmo.g89-d22-2
+  domain: D22
+  title: Calități și competențe profesionale.
+  serves:
+  - CS.6.2.2
+  covers:
+  - D22.2
+  prerequisites:
+  - lmo.g89-d22-1
+- id: lmo.g89-d22-3
+  domain: D22
+  title: Planuri de carieră și dorințe de viitor.
+  serves:
+  - CS.6.2.3
+  covers:
+  - D22.3
+  prerequisites:
+  - lmo.g89-d22-2
+- id: lmo.g89-d22-4
+  domain: D22
+  title: Anunțuri de angajare, redactarea unui CV simplu.
+  serves:
+  - CS.6.2.4
+  covers:
+  - D22.4
+  prerequisites:
+  - lmo.g89-d22-3
+- id: lmo.g89-d22-5
+  domain: D22
+  title: Situații de comunicare la locul de muncă.
+  serves:
+  - CS.6.2.5
+  covers:
+  - D22.5
+  prerequisites:
+  - lmo.g89-d22-4
+- id: lmo.g89-d23-1
+  domain: D23
+  title: Utilizarea internetului și a rețelelor sociale.
+  serves:
+  - CS.6.3.1
+  covers:
+  - D23.1
+- id: lmo.g89-d23-2
+  domain: D23
+  title: Mesaje, e-mailuri, forumuri și chat.
+  serves:
+  - CS.6.3.2
+  covers:
+  - D23.2
+  prerequisites:
+  - lmo.g89-d23-1
+- id: lmo.g89-d23-3
+  domain: D23
+  title: Avantaje și riscuri ale tehnologiei.
+  serves:
+  - CS.6.3.3
+  covers:
+  - D23.3
+  prerequisites:
+  - lmo.g89-d23-2
+- id: lmo.g89-d23-4
+  domain: D23
+  title: Informații și fake news.
+  serves:
+  - CS.6.3.4
+  covers:
+  - D23.4
+  prerequisites:
+  - lmo.g89-d23-3
+- id: lmo.g89-d23-5
+  domain: D23
+  title: Comportamente digitale responsabile.
+  serves:
+  - CS.6.3.5
+  covers:
+  - D23.5
+  prerequisites:
+  - lmo.g89-d23-4
+- id: lmo.g89-d24-1
+  domain: D24
+  title: Obiceiuri, tradiții, sărbători și evenimente culturale.
+  serves:
+  - CS.6.4.1
+  covers:
+  - D24.1
+- id: lmo.g89-d24-2
+  domain: D24
+  title: Compararea aspectelor culturale.
+  serves:
+  - CS.6.4.2
+  covers:
+  - D24.2
+  prerequisites:
+  - lmo.g89-d24-1
+- id: lmo.g89-d24-3
+  domain: D24
+  title: Formule de politețe și comportament social.
+  serves:
+  - CS.6.4.3
+  covers:
+  - D24.3
+  prerequisites:
+  - lmo.g89-d24-2
+- id: lmo.g89-d24-4
+  domain: D24
+  title: Timp liber și gastronomie în alte culturi.
+  serves:
+  - CS.6.4.4
+  covers:
+  - D24.4
+  prerequisites:
+  - lmo.g89-d24-3
+- id: lmo.g89-d24-5
+  domain: D24
+  title: Importanța diversității culturale.
+  serves:
+  - CS.6.4.5
+  covers:
+  - D24.5
+  prerequisites:
+  - lmo.g89-d24-4
+- id: lmo.g89-d24-6
+  domain: D24
+  title: Schimbări climatice și protecția mediului.
+  serves:
+  - CS.6.5.1
+  covers:
+  - D24.6
+  prerequisites:
+  - lmo.g89-d24-5
+- id: lmo.g89-d24-7
+  domain: D24
+  title: Sănătate și stil de viață responsabil.
+  serves:
+  - CS.6.5.2
+  covers:
+  - D24.7
+  prerequisites:
+  - lmo.g89-d24-6
+- id: lmo.g89-d24-8
+  domain: D24
+  title: Solidaritate, voluntariat, drepturi și responsabilități.
+  serves:
+  - CS.6.5.3
+  covers:
+  - D24.8
+  prerequisites:
+  - lmo.g89-d24-7
+- id: lmo.g89-d24-9
+  domain: D24
+  title: Viața într-o comunitate multiculturală.
+  serves:
+  - CS.6.5.4
+  covers:
+  - D24.9
+  prerequisites:
+  - lmo.g89-d24-8
+- id: lmo.g89-d24-10
+  domain: D24
+  title: Participarea tinerilor la viața publică.
+  serves:
+  - CS.6.5.5
+  covers:
+  - D24.10
+  prerequisites:
+  - lmo.g89-d24-9
+- id: lmo.g89-d25-1
+  domain: D25
+  title: Relații interpersonale
+  serves:
+  - CS.7.1.1
+  - CS.8.3.1
+  covers:
+  - D25.1
+- id: lmo.g89-d25-2
+  domain: D25
+  title: Familie, prietenie, societate
+  serves:
+  - CS.7.1.2
+  - CS.8.3.2
+  covers:
+  - D25.2
+  prerequisites:
+  - lmo.g89-d25-1
+- id: lmo.g89-d25-3
+  domain: D25
+  title: Modele de comportament, comunicare interculturală
+  serves:
+  - CS.7.1.3
+  - CS.8.3.3
+  covers:
+  - D25.3
+  prerequisites:
+  - lmo.g89-d25-2
+- id: lmo.g89-d25-4
+  domain: D25
+  title: Probleme cotidiene și soluții
+  serves:
+  - CS.7.1.4
+  - CS.8.3.4
+  covers:
+  - D25.4
+  prerequisites:
+  - lmo.g89-d25-3
+- id: lmo.g89-d26-1
+  domain: D26
+  title: Sistemul educațional
+  serves:
+  - CS.7.1.5
+  - CS.8.3.5
+  covers:
+  - D26.1
+- id: lmo.g89-d26-2
+  domain: D26
+  title: Învățarea pe tot parcursul vieții
+  serves:
+  - CS.7.2.1
+  - CS.8.4.1
+  covers:
+  - D26.2
+  prerequisites:
+  - lmo.g89-d26-1
+- id: lmo.g89-d26-3
+  domain: D26
+  title: Experiențe de studiu, cursuri, formări
+  serves:
+  - CS.7.2.2
+  - CS.8.4.2
+  covers:
+  - D26.3
+  prerequisites:
+  - lmo.g89-d26-2
+- id: lmo.g89-d26-4
+  domain: D26
+  title: Strategii de învățare, examinări
+  serves:
+  - CS.7.2.3
+  - CS.8.4.3
+  covers:
+  - D26.4
+  prerequisites:
+  - lmo.g89-d26-3
+- id: lmo.g89-d27-1
+  domain: D27
+  title: Profesia, cariera, competențe profesionale
+  serves:
+  - CS.7.2.4
+  - CS.8.4.4
+  covers:
+  - D27.1
+- id: lmo.g89-d27-2
+  domain: D27
+  title: Cerințele locului de muncă
+  serves:
+  - CS.7.2.5
+  - CS.8.4.5
+  covers:
+  - D27.2
+  prerequisites:
+  - lmo.g89-d27-1
+- id: lmo.g89-d27-3
+  domain: D27
+  title: Interviuri, CV, situații profesionale
+  serves:
+  - CS.7.3.1
+  - CS.8.5.1
+  covers:
+  - D27.3
+  prerequisites:
+  - lmo.g89-d27-2
+- id: lmo.g89-d27-4
+  domain: D27
+  title: Cultura organizațională și etica muncii
+  serves:
+  - CS.7.3.2
+  - CS.8.5.2
+  covers:
+  - D27.4
+  prerequisites:
+  - lmo.g89-d27-3
+- id: lmo.g89-d28-1
+  domain: D28
+  title: Digitalizare, social media
+  serves:
+  - CS.7.3.3
+  - CS.8.5.3
+  covers:
+  - D28.1
+- id: lmo.g89-d28-2
+  domain: D28
+  title: Tehnologii moderne, inteligență artificială
+  serves:
+  - CS.7.3.4
+  - CS.8.5.4
+  covers:
+  - D28.2
+  prerequisites:
+  - lmo.g89-d28-1
+- id: lmo.g89-d28-3
+  domain: D28
+  title: 'Mass-media: știri, publicitate, fake news'
+  serves:
+  - CS.7.3.5
+  covers:
+  - D28.3
+  prerequisites:
+  - lmo.g89-d28-2
+- id: lmo.g89-d28-4
+  domain: D28
+  title: Evoluții științifice și impact social
+  serves:
+  - CS.7.4.1
+  covers:
+  - D28.4
+  prerequisites:
+  - lmo.g89-d28-3
+- id: lmo.g89-d29-1
+  domain: D29
+  title: Sănătate fizică și mentală
+  serves:
+  - CS.7.4.2
+  covers:
+  - D29.1
+- id: lmo.g89-d29-2
+  domain: D29
+  title: Nutriție, sport, echilibru între viața personală și profesională
+  serves:
+  - CS.7.4.3
+  covers:
+  - D29.2
+  prerequisites:
+  - lmo.g89-d29-1
+- id: lmo.g89-d29-3
+  domain: D29
+  title: Sistemul medical, stiluri de viață sănătoase
+  serves:
+  - CS.7.4.4
+  covers:
+  - D29.3
+  prerequisites:
+  - lmo.g89-d29-2
+- id: lmo.g89-d30-1
+  domain: D30
+  title: Probleme de mediu (poluare, reciclare)
+  serves:
+  - CS.7.4.5
+  covers:
+  - D30.1
+- id: lmo.g89-d30-2
+  domain: D30
+  title: Energie regenerabilă
+  serves:
+  - CS.7.5.1
+  covers:
+  - D30.2
+  prerequisites:
+  - lmo.g89-d30-1
+- id: lmo.g89-d30-3
+  domain: D30
+  title: Stil de viață eco
+  serves:
+  - CS.7.5.2
+  covers:
+  - D30.3
+  prerequisites:
+  - lmo.g89-d30-2
+- id: lmo.g89-d30-4
+  domain: D30
+  title: Responsabilitate globală
+  serves:
+  - CS.7.5.3
+  covers:
+  - D30.4
+  prerequisites:
+  - lmo.g89-d30-3
+- id: lmo.g89-d31-1
+  domain: D31
+  title: Literatură, filme, teatru
+  serves:
+  - CS.7.5.4
+  covers:
+  - D31.1
+- id: lmo.g89-d31-2
+  domain: D31
+  title: Tradiții, obiceiuri, identitate culturală
+  serves:
+  - CS.8.1.1
+  covers:
+  - D31.2
+  prerequisites:
+  - lmo.g89-d31-1
+- id: lmo.g89-d31-3
+  domain: D31
+  title: Multiculturalism și integrare
+  serves:
+  - CS.8.1.2
+  covers:
+  - D31.3
+  prerequisites:
+  - lmo.g89-d31-2
+- id: lmo.g89-d31-4
+  domain: D31
+  title: Evenimente culturale
+  serves:
+  - CS.8.1.3
+  covers:
+  - D31.4
+  prerequisites:
+  - lmo.g89-d31-3
+- id: lmo.g89-d32-1
+  domain: D32
+  title: Sistem politic, democrație, drepturi
+  serves:
+  - CS.8.1.4
+  covers:
+  - D32.1
+- id: lmo.g89-d32-2
+  domain: D32
+  title: Economie, piața globală, consum
+  serves:
+  - CS.8.1.5
+  covers:
+  - D32.2
+  prerequisites:
+  - lmo.g89-d32-1
+- id: lmo.g89-d32-3
+  domain: D32
+  title: Probleme sociale (migrație, sărăcie, discriminare)
+  serves:
+  - CS.8.2.1
+  covers:
+  - D32.3
+  prerequisites:
+  - lmo.g89-d32-2
+- id: lmo.g89-d32-4
+  domain: D32
+  title: Conflicte, cooperare internațională
+  serves:
+  - CS.8.2.2
+  covers:
+  - D32.4
+  prerequisites:
+  - lmo.g89-d32-3
+- id: lmo.g89-d33-1
+  domain: D33
+  title: Călătorii, planificarea vacanțelor
+  serves:
+  - CS.8.2.3
+  covers:
+  - D33.1
+- id: lmo.g89-d33-2
+  domain: D33
+  title: Transport, orientare, siguranță în călătorii
+  serves:
+  - CS.8.2.4
+  covers:
+  - D33.2
+  prerequisites:
+  - lmo.g89-d33-1
+- id: lmo.g89-d33-3
+  domain: D33
+  title: Prezentarea unor locuri și experiențe culturale
+  serves:
+  - CS.8.2.5
+  covers:
+  - D33.3
+  prerequisites:
+  - lmo.g89-d33-2

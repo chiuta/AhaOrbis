@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-cs-filologie-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-xii-paronime-001
+title: Paronime care induc în eroare
+concepts:
+- rom.fxii-d2-2
+misconceptions:
+- id: paronim-sinonim
+  description: Elevul crede că paronimele sunt sinonime.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - XII.CS.3.3
+  difficulty: 1
+  prompt: 'Care formă este potrivită: „un obicei ........” (referitor la familie)?'
+  options:
+  - id: a
+    text: familiar
+    feedback: „Familiar” înseamnă obișnuit, cunoscut.
+    misconception: paronim-sinonim
+  - id: b
+    text: familial
+  - id: c
+    text: familie
+    feedback: Aici este nevoie de un adjectiv.
+  answer:
+    correct:
+    - b
+  on_correct: „Familial” = de familie.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Alege perechea potrivită pentru fiecare context.
+  items:
+  - id: i1
+    text: persoana care pleacă din țara de origine
+  - id: i2
+    text: persoana care vine și se stabilește într-o altă țară
+  - id: i3
+    text: a pleca definitiv din țara de origine
+  - id: i4
+    text: a se stabili într-o țară străină
+  categories:
+  - id: c1
+    text: emigrant
+  - id: c2
+    text: imigrant
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Emigrantul pleacă; imigrantul sosește.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: '**Paronimele** sunt cuvinte asemănătoare ca formă, dar diferite ca sens (familiar/familial, emigra/imigra). Confuzia dintre ele afectează claritatea mesajului, deci alegem cuvântul după sens.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: Vorbim despre cineva care pleacă din țara lui. Care frază folosește corect cuvântul potrivit?
+  options:
+  - id: a
+    text: Imigrantul și-a părăsit țara.
+    feedback: Imigrantul vine într-o țară.
+    misconception: paronim-sinonim
+  - id: b
+    text: Emigrantul și-a părăsit țara.
+  - id: c
+    text: Familial îmi este orice vecin.
+    feedback: Sensul nu se potrivește.
+  answer:
+    correct:
+    - b
+  on_correct: Alegerea corectă a paronimului asigură claritatea.
+  review_card: true
+serves:
+- XII.CS.3.3

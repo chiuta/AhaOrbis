@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-taragot-320-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-taragot-320-001
+title: 'Structura programei: Taragot, clasa a X-a'
+concepts:
+- ins.taragot-320-x-d1-1
+- ins.taragot-320-x-d2-1
+- ins.taragot-320-x-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'La Taragot, clasa a X-a, programa leagă fiecare competență specifică de una generală. Pentru X.CS.1.1: «Formarea deprinderilor de tehnică instrumentală în intonație și ritmică», care este competența generală?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+    feedback: Aceasta este formularea lui CG.2, dar X.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+  - id: c
+    text: 'Nicio competență generală: X.CS.1.1 este independentă de ele'
+    feedback: Fiecare competență specifică din programa de Taragot se leagă de o competență generală; X.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: în programa de Taragot, X.CS.1.1 aparține CG.1, adică «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: În programa de Taragot, clasa a X-a, CG.1 este «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale». Care competență specifică îi aparține?
+  options:
+  - id: a
+    text: Dezvoltarea calităților interpretative
+    feedback: Aceasta este X.CS.2.3, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Identificarea tehnicilor de execuție și articulație în interpretarea partiturilor.
+  - id: c
+    text: Interpretarea unor lucrări cu dificultate ridicată, caracterizate prin schimbarea tonalităților
+    feedback: Aceasta este X.CS.2.2, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: X.CS.1.2 se leagă de CG.1. Împreună cu X.CS.1.2, aceeași competență generală mai cuprinde: X.CS.1.1, X.CS.1.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: 'Programa disciplinei **Taragot**, clasa a X-a, are două competențe generale și șase competențe specifice. Disciplina are 3 ore pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (3 competențe specifice: X.CS.1.1–X.CS.1.3); CG.2 (3 competențe specifice: X.CS.2.1–X.CS.2.3). Conținutul este organizat în trei domenii: **Elemente de tehnică instrumentală**; **Elemente de limbaj muzical**; **Aspecte culturale muzicale și interdisciplinare SUGESTII Tehnică instrumentală Game majore și minore cu 5 alterații Ioan Berci – Metoda de taragot K.**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 3
+  prompt: În programa de Taragot pentru clasa a X-a, X.CS.1.3 se leagă de CG.1. Câte competențe specifice se leagă în total de CG.1?
+  options:
+  - id: a
+    text: trei
+  - id: b
+    text: două
+    feedback: Programa are trei competențe specifice sub CG.1, nu două.
+  - id: c
+    text: patru
+    feedback: Programa are trei competențe specifice sub CG.1, nu patru.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: CG.1 cuprinde trei competențe specifice, printre care X.CS.1.3.'
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

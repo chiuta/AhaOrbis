@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-arv-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-arv-vi-ritmul-001
+title: Ritmul într-o compoziție decorativă
+concepts:
+- arv.d4-4
+misconceptions:
+- id: ritm-aleator
+  description: Elevul crede că ritmul apare când elementele sunt așezate la întâmplare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.2
+  difficulty: 1
+  prompt: 'Ritmul într-o compoziție decorativă se obține prin:'
+  options:
+  - id: a
+    text: repetarea ordonată a unor elemente (motive)
+  - id: b
+    text: așezarea elementelor la întâmplare
+    feedback: Ritmul cere o repetiție ordonată, nu o așezare aleatorie.
+    misconception: ritm-aleator
+  - id: c
+    text: folosirea unei singure culori
+    feedback: Ritmul nu depinde de numărul culorilor; contează repetiția ordonată a elementelor.
+  answer:
+    correct:
+    - a
+  on_correct: Un modul repetat creează ritm.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.2.2
+  difficulty: 2
+  prompt: Un motiv are **3 elemente** (cerc, pătrat, triunghi) și se repetă pe o bandă decorativă de **20 de elemente**. De câte ori apare motivul complet?
+  answer:
+    value: 6
+  verify:
+    sympy: 20//3
+  hints:
+  - Câte grupuri de 3 încap în 20?
+  on_correct: '$20 = 6\cdot 3 + 2$: motivul apare complet de 6 ori.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.3.1
+  prompt: '**Modulul** este motivul care se repetă; **ritmul** rezultă din repetarea lui la intervale regulate. Banda decorativă se poate lungi adăugând module.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.3.1
+  difficulty: 2
+  prompt: Un motiv are **4 elemente** și se repetă pe o bandă de **30 de elemente**. De câte ori apare motivul complet?
+  answer:
+    value: 7
+  verify:
+    sympy: 30//4
+  hints:
+  - Câte grupuri de 4 încap în 30?
+  on_correct: '$30 = 7\cdot 4 + 2$: motivul apare complet de 7 ori.'
+  review_card: true
+serves:
+- VI.CS.1.2
+- VI.CS.2.2
+- VI.CS.3.1

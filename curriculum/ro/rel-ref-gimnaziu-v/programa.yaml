@@ -1,0 +1,397 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie reformat, OMEN 3393/2017) read through a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ref-gimnaziu-v
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul reformat, clasa a V-a
+  grades:
+  - V
+  hours_per_week:
+    V: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul reformat, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/07.03.2017); copie de pe un site terț
+    url: https://www.krek.ro/documents/cikkek/1337/03_b_5_8_RO.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from a copy hosted by the Reformed Church of Romania (krek.ro), whose first line reads Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017; not compared with the Monitorul Oficial page itself. Read for this class: the three general competences, all CS (verbatim, spelling normalised to comma-below diacritics) and the content table of the Reformed cult; group headings of the table are kept as items, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled). The methodological suggestions were not extracted. 1 hour per week (stated in the presentation note). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Descrierea unor aspecte caracteristice religiei proprii, utilizând termeni religioși specifici
+- id: V.CS.1.2
+  cg: CG.1
+  text: Exprimarea unui punct de vedere personal cu privire la situații/momente de decizie
+- id: V.CS.1.3
+  cg: CG.1
+  text: Clasificarea diferiților factori decizionali din viața de zi cu zi, prin raportare la valorile moral religioase
+- id: V.CS.2.1
+  cg: CG.2
+  text: Identificarea sarcinilor moral-religioase deprinse din învățătura creștină
+- id: V.CS.2.2
+  cg: CG.2
+  text: Analizarea unor situații decizionale din viața creștină
+- id: V.CS.3.1
+  cg: CG.3
+  text: Descrierea consecințelor deciziilor luate de către personajelor biblice
+- id: V.CS.3.2
+  cg: CG.3
+  text: Enumerarea modalităților de aplicare în practică a virtuților creștine în diferite contexte de viață
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu ni se adresează – povestiri biblice
+  items:
+  - 'Situații de decizie și consecințele deciziilor:'
+  - 'Exemple din Vechiul Testament:'
+  - Fapta și răsplata omului
+  - Turnul din Babel
+  - Profetul Ilie
+  - Elisei și Naaman
+  - Trei tineri în cuptorul de foc
+  - Daniel în gaura leilor
+  - Profetul Iona
+  - 'Exemple din Noul Testament:'
+  - Profetul Ioan Botezătorul
+  - Botezul lui Isus
+  - Ispita lui Isus
+  - Chemarea lui Matei
+  - Pilda semănătorului
+  - Cel care construiește pe stâncă
+  - Iuda Îl trădează pe Isus
+- id: D2
+  area: om-societate
+  title: Dumnezeu ne arată calea de urmat în viața de zi cu zi
+  items:
+  - 'Impactul deciziilor asupra vieții personale și asupra mediului înconjurător:'
+  - 'Ispite de zi cu zi: armură spirituală'
+  - Valori, valoros în secolul XXI
+- id: D3
+  area: om-societate
+  title: Dumnezeu formează comunitatea
+  items:
+  - 'Am hotărât să Îl slujesc pe Dumnezeu:'
+  - Cuvântul lui Dumnezeu pune omul în fața deciziilor
+  - Dumnezeu acționează prin oameni
+  - Parohiile reformate /Biserica reformată și ordinea interioară
+  - Ce înseamnă să crezi
+- id: D4
+  area: om-societate
+  title: A fi creștin reformat
+  items:
+  - 'Ce înseamnă să fiu creștin reformat:'
+  - Formarea Bisericii, prima comunitate creștină
+  - Apostolul Pavel, „apostolul păgânilor”
+- id: D5
+  area: om-societate
+  title: Să sărbătorim împreună
+  items:
+  - Advent – Perioada de așteptare în Vechiul Testament
+  - Profețiile Vechiului Testament despre nașterea lui Mesia
+  - Isus spală picioarele ucenicilor Săi
+  - Isus și Toma
+  - Convertirea lui Saul
+concepte:
+- id: rel.v-d1-1
+  domain: D1
+  title: 'Situații de decizie și consecințele deciziilor:'
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.1
+- id: rel.v-d1-2
+  domain: D1
+  title: 'Exemple din Vechiul Testament:'
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.v-d1-1
+- id: rel.v-d1-3
+  domain: D1
+  title: Fapta și răsplata omului
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.v-d1-2
+- id: rel.v-d1-4
+  domain: D1
+  title: Turnul din Babel
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.v-d1-3
+- id: rel.v-d1-5
+  domain: D1
+  title: Profetul Ilie
+  serves:
+  - V.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.v-d1-4
+- id: rel.v-d1-6
+  domain: D1
+  title: Elisei și Naaman
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.v-d1-5
+- id: rel.v-d1-7
+  domain: D1
+  title: Trei tineri în cuptorul de foc
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.v-d1-6
+- id: rel.v-d1-8
+  domain: D1
+  title: Daniel în gaura leilor
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.v-d1-7
+- id: rel.v-d1-9
+  domain: D1
+  title: Profetul Iona
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.9
+  prerequisites:
+  - rel.v-d1-8
+- id: rel.v-d1-10
+  domain: D1
+  title: 'Exemple din Noul Testament:'
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.10
+  prerequisites:
+  - rel.v-d1-9
+- id: rel.v-d1-11
+  domain: D1
+  title: Profetul Ioan Botezătorul
+  serves:
+  - V.CS.1.3
+  covers:
+  - D1.11
+  prerequisites:
+  - rel.v-d1-10
+- id: rel.v-d1-12
+  domain: D1
+  title: Botezul lui Isus
+  serves:
+  - V.CS.1.3
+  covers:
+  - D1.12
+  prerequisites:
+  - rel.v-d1-11
+- id: rel.v-d1-13
+  domain: D1
+  title: Ispita lui Isus
+  serves:
+  - V.CS.1.3
+  covers:
+  - D1.13
+  prerequisites:
+  - rel.v-d1-12
+- id: rel.v-d1-14
+  domain: D1
+  title: Chemarea lui Matei
+  serves:
+  - V.CS.1.3
+  covers:
+  - D1.14
+  prerequisites:
+  - rel.v-d1-13
+- id: rel.v-d1-15
+  domain: D1
+  title: Pilda semănătorului
+  serves:
+  - V.CS.1.3
+  covers:
+  - D1.15
+  prerequisites:
+  - rel.v-d1-14
+- id: rel.v-d1-16
+  domain: D1
+  title: Cel care construiește pe stâncă
+  serves:
+  - V.CS.2.1
+  covers:
+  - D1.16
+  prerequisites:
+  - rel.v-d1-15
+- id: rel.v-d1-17
+  domain: D1
+  title: Iuda Îl trădează pe Isus
+  serves:
+  - V.CS.2.1
+  covers:
+  - D1.17
+  prerequisites:
+  - rel.v-d1-16
+- id: rel.v-d2-1
+  domain: D2
+  title: 'Impactul deciziilor asupra vieții personale și asupra mediului înconjurător:'
+  serves:
+  - V.CS.2.1
+  covers:
+  - D2.1
+- id: rel.v-d2-2
+  domain: D2
+  title: 'Ispite de zi cu zi: armură spirituală'
+  serves:
+  - V.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.v-d2-1
+- id: rel.v-d2-3
+  domain: D2
+  title: Valori, valoros în secolul XXI
+  serves:
+  - V.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.v-d2-2
+- id: rel.v-d3-1
+  domain: D3
+  title: 'Am hotărât să Îl slujesc pe Dumnezeu:'
+  serves:
+  - V.CS.2.2
+  covers:
+  - D3.1
+- id: rel.v-d3-2
+  domain: D3
+  title: Cuvântul lui Dumnezeu pune omul în fața deciziilor
+  serves:
+  - V.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.v-d3-1
+- id: rel.v-d3-3
+  domain: D3
+  title: Dumnezeu acționează prin oameni
+  serves:
+  - V.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.v-d3-2
+- id: rel.v-d3-4
+  domain: D3
+  title: Parohiile reformate /Biserica reformată și ordinea interioară
+  serves:
+  - V.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.v-d3-3
+- id: rel.v-d3-5
+  domain: D3
+  title: Ce înseamnă să crezi
+  serves:
+  - V.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.v-d3-4
+- id: rel.v-d4-1
+  domain: D4
+  title: 'Ce înseamnă să fiu creștin reformat:'
+  serves:
+  - V.CS.3.1
+  covers:
+  - D4.1
+- id: rel.v-d4-2
+  domain: D4
+  title: Formarea Bisericii, prima comunitate creștină
+  serves:
+  - V.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.v-d4-1
+- id: rel.v-d4-3
+  domain: D4
+  title: Apostolul Pavel, „apostolul păgânilor”
+  serves:
+  - V.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.v-d4-2
+- id: rel.v-d5-1
+  domain: D5
+  title: Advent – Perioada de așteptare în Vechiul Testament
+  serves:
+  - V.CS.3.1
+  covers:
+  - D5.1
+- id: rel.v-d5-2
+  domain: D5
+  title: Profețiile Vechiului Testament despre nașterea lui Mesia
+  serves:
+  - V.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.v-d5-1
+- id: rel.v-d5-3
+  domain: D5
+  title: Isus spală picioarele ucenicilor Săi
+  serves:
+  - V.CS.3.2
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.v-d5-2
+- id: rel.v-d5-4
+  domain: D5
+  title: Isus și Toma
+  serves:
+  - V.CS.3.2
+  covers:
+  - D5.4
+  prerequisites:
+  - rel.v-d5-3
+- id: rel.v-d5-5
+  domain: D5
+  title: Convertirea lui Saul
+  serves:
+  - V.CS.3.2
+  covers:
+  - D5.5
+  prerequisites:
+  - rel.v-d5-4

@@ -1,0 +1,119 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-pen-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10pencp-d3-4
+- rel.z10pencp-d1-4
+- rel.z10pencp-d2-4
+- rel.z10pencp-d4-2
+- rel.z10pencp-d3-2
+- rel.z10pencp-d4-1
+- rel.z10pencp-d4-3
+id: ro-rel-cp-pen-teme-001
+title: 'Domeniile programei: Omul ființă creată de Dumnezeu'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.2.1
+  difficulty: 1
+  prompt: În programa de Religie (cultul penticostal, clasa pregătitoare), tema «Îngerii sunt păzitorii copiilor» este așezată în domeniul...
+  options:
+  - id: a
+    text: Sărbători creștine
+    feedback: 'Nu: «Îngerii sunt păzitorii copiilor» nu este în domeniul «Sărbători creștine». Caută-l în «Creștinul în Biserică și societate».'
+    misconception: domenii-confuzie
+  - id: b
+    text: Omul ființă creată de Dumnezeu
+    feedback: 'Nu: «Îngerii sunt păzitorii copiilor» nu este în domeniul «Omul ființă creată de Dumnezeu». Caută-l în «Creștinul în Biserică și societate».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Creștinul în Biserică și societate
+  answer:
+    correct:
+    - c
+  on_correct: Tema «Îngerii sunt păzitorii copiilor» aparține domeniului «Creștinul în Biserică și societate».
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - CS.3.1
+  - CS.3.2
+  - CS.1.2
+  difficulty: 2
+  prompt: Așază fiecare temă în domeniul din programă căruia îi aparține.
+  items:
+  - id: i1
+    text: Cum vorbesc cu cei din jur
+  - id: i2
+    text: Pastorul în viața mea
+  - id: i3
+    text: Cum sărbătoresc Crăciunul
+  - id: i4
+    text: Isus Hristos iubește copiii
+  categories:
+  - id: c1
+    text: Omul ființă creată de Dumnezeu
+  - id: c2
+    text: Trăirea vieții creștine
+  - id: c3
+    text: Sărbători creștine
+  - id: c4
+    text: Creștinul în Biserică și societate
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: «Cum vorbesc cu cei din jur» → «Omul ființă creată de Dumnezeu»; «Pastorul în viața mea» → «Trăirea vieții creștine»; «Cum sărbătoresc Crăciunul» → «Sărbători creștine»; «Isus Hristos iubește copiii» → «Creștinul în Biserică și societate».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - CS.3.1
+  prompt: 'În programa de Religie (cultul penticostal) pentru clasa pregătitoare, domeniul **Sărbători creștine** cuprinde 4 teme, începând cu «Nașterea Pruncului Isus, bucuria copiilor» și încheind cu «Cum sărbătoresc Paștile». Domeniile clasei, în ordinea programei, sunt: «Omul ființă creată de Dumnezeu», «Trăirea vieții creștine», «Creștinul în Biserică și societate», «Sărbători creștine».'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - CS.3.1
+  difficulty: 3
+  prompt: Care dintre aceste teme face parte din domeniul «Sărbători creștine» din programa clasei pregătitoare (cultul penticostal)?
+  options:
+  - id: a
+    text: Bucuria copiilor la Florii și la Paști
+  - id: b
+    text: Sunt creștin și la școală
+    feedback: 'Nu: «Sunt creștin și la școală» este în «Trăirea vieții creștine», nu în «Sărbători creștine».'
+    misconception: domenii-confuzie
+  - id: c
+    text: Ce simt față de ceilalți
+    feedback: 'Nu: «Ce simt față de ceilalți» este în «Omul ființă creată de Dumnezeu», nu în «Sărbători creștine».'
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema «Bucuria copiilor la Florii și la Paști» este în domeniul «Sărbători creștine».
+  review_card: true
+serves:
+- CS.1.2
+- CS.2.1
+- CS.3.1
+- CS.3.2

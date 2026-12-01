@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-cs-stsoc-175-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-ix-rmm-175-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- rmm.tc-cs-stsoc-175-d1-1
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru se potrivește în orice mesaj, fie cel de zi cu zi, fie un ton oficial folosit la întâmplare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Vrei să ceri primăriei localității date despre numărul de elevi din comună, pentru un proiect de științe sociale. Cum începi e-mailul?
+  options:
+  - id: a
+    text: Bună, sunteți de la primărie?
+    feedback: Este politicos, dar nu are formula de adresare și nu spune scopul.
+    misconception: registru-unic
+  - id: b
+    text: Stimați reprezentanți ai primăriei,
+  - id: c
+    text: Hei, ai niște cifre pentru mine?
+    feedback: Registru colocvial, potrivit între prieteni, nu într-o solicitare către o instituție.
+    misconception: registru-unic
+  answer:
+    correct:
+    - b
+  on_correct: Către o instituție folosești o formulă de adresare respectuoasă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Sortează formulele după registrul în care se potrivesc.
+  items:
+  - id: i1
+    text: Zi-mi și mie ce-ai găsit!
+  - id: i2
+    text: Solicit date statistice pentru un proiect școlar.
+  - id: i3
+    text: Vă mulțumesc anticipat pentru sprijin.
+  - id: i4
+    text: Ai statistica aia, te rog?
+  categories:
+  - id: c1
+    text: formal
+  - id: c2
+    text: informal
+  answer:
+    assign:
+      i1: c2
+      i2: c1
+      i3: c1
+      i4: c2
+  on_correct: Registrul formal folosește formule de politețe („solicit”, „vă mulțumesc anticipat”); cel informal folosește „tu” și expresii colocviale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: '**Registrul** este alegerea limbii după interlocutor și situație. În științe sociale scrii des către instituții sau persoane pe care nu le cunoști: adresare, prezentare (cine ești), scop clar, „dumneavoastră”, mulțumire și semnătură. Cu colegii, în același proiect, poți folosi un registru mai relaxat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Cum încheii un mesaj către o instituție?
+  options:
+  - id: a
+    text: Pa, mersi!
+    feedback: Prea familiar pentru un mesaj oficial.
+    misconception: registru-unic
+  - id: b
+    text: Aștept răspunsul azi, să nu uitați!
+    feedback: Ton poruncitor, nepotrivit față de o instituție.
+    misconception: registru-unic
+  - id: c
+    text: Cu mulțumiri și respect, [nume, clasa]
+  answer:
+    correct:
+    - c
+  on_correct: Încheierea politicoasă și semnătura completează un mesaj formal.
+  review_card: true
+serves:
+- IX.CS.1.1

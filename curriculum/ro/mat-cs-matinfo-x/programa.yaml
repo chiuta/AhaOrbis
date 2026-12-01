@@ -1,0 +1,357 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-cs-matinfo-x
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: cs
+  title: Matematică, clasele IX–XII, profilul real, specializarea matematică-informatică (TC+CS) – clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 4
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică, clasele a IX-a – a XII-a, trunchi comun și curriculum de specialitate (TC+CS), profilul real, specializarea matematică-informatică – anexa nr. 27
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 27
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All 6 CG, all 30 CS of class X, the weekly hours (TC+CS 4 h, from the presentation note) and the content table of class X were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 27). Domains are the numbered themes of the content table; items are its 'x' bullets, cut where the text layer garbled formulas (mathematical symbols) and with footnote markers removed; the notes under the themes are not modelled. A theme without bullets is modelled as one item carrying its title. Concept-to-CS links are the project's own layer (each concept serves the CS it topically supports; every CS is served). Re-checked on 2026-12-01: CG, CS and content items match the source text; concept ids stay stable."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Identificarea unor expresii ce conțin puteri, exponențiale și logaritmi, în diferite contexte matematice și practice
+- id: X.CS.1.2
+  cg: CG.1
+  text: Identificarea elementelor de combinatorică în diferite contexte matematice și din viața cotidiană
+- id: X.CS.1.3
+  cg: CG.1
+  text: Identificarea numerelor complexe și a formelor de reprezentare a lor în diferite contexte
+- id: X.CS.1.4
+  cg: CG.1
+  text: Identificarea unor polinoame, funcții polinomiale sau ecuații algebrice care verifică condiții date
+- id: X.CS.1.5
+  cg: CG.1
+  text: Identificarea unor exemple de fenomene care pot fi modelate matematic, utilizând concepte statistice/probabilități
+- id: X.CS.2.1
+  cg: CG.2
+  text: Prelucrarea datelor descrise cu ajutorul funcțiilor putere, exponențială sau logaritmică, pentru a stabili proprietăți ale acestora
+- id: X.CS.2.2
+  cg: CG.2
+  text: Prelucrarea unor situații matematice sau din viața cotidiană, a căror rezolvare necesită elemente de combinatorică
+- id: X.CS.2.3
+  cg: CG.2
+  text: Efectuarea operațiilor cu numere complexe, în contexte variate de calcul
+- id: X.CS.2.4
+  cg: CG.2
+  text: Efectuarea operațiilor cu polinoame, prin analogie cu calculul numeric, folosind coeficienții pentru extragerea de informații
+- id: X.CS.2.5
+  cg: CG.2
+  text: 'Prelucrarea unor informații cuprinse în seturi de date (probabilistice sau statistice) extrase din contexte practice și prezentate sub diferite forme: text, tabele, diagrame, grafice'
+- id: X.CS.3.1
+  cg: CG.3
+  text: Utilizarea algoritmilor și a proprietăților funcțiilor putere, exponențială și logaritmică pentru rezolvarea de ecuații, inecuații și probleme din contexte matematice
+- id: X.CS.3.2
+  cg: CG.3
+  text: Utilizarea elementelor de combinatorică pentru rezolvarea unor probleme matematice
+- id: X.CS.3.3
+  cg: CG.3
+  text: Aplicarea unor algoritmi specifici calculului pentru rezolvarea de probleme cu numere complexe
+- id: X.CS.3.4
+  cg: CG.3
+  text: Folosirea calculului polinomial și a descompunerii în factori a polinoamelor în probleme de divizibilitate și în rezolvări de ecuații
+- id: X.CS.3.5
+  cg: CG.3
+  text: Aplicarea algoritmilor de calcul și a funcțiilor numerice în studiul seriilor de date (probabilistice sau statistice)
+- id: X.CS.4.1
+  cg: CG.4
+  text: Exprimarea matematică a proprietăților funcțiilor putere, exponențială și logaritmică, pentru aplicarea lor în ecuații/inecuații corespunzătoare
+- id: X.CS.4.2
+  cg: CG.4
+  text: Exprimarea matematică a proprietăților permutărilor, aranjamentelor, combinărilor și a binomului lui Newton
+- id: X.CS.4.3
+  cg: CG.4
+  text: Exprimarea în limbaj specific numerelor complexe a redactării raționamentelor matematice
+- id: X.CS.4.4
+  cg: CG.4
+  text: Utilizarea limbajului specific polinoamelor în probleme de divizibilitate, ireductibilitate și în studiul ecuațiilor asociate
+- id: X.CS.4.5
+  cg: CG.4
+  text: Descrierea în limbajul specific statisticii matematice/probabilităților a unor fenomene și a metodelor de analizare a acestora
+- id: X.CS.5.1
+  cg: CG.5
+  text: Analizarea proprietăților și comportamentului funcțiilor putere, exponențială și logaritmică, precum și a relațiilor dintre acestea, în contexte matematice sau cotidiene
+- id: X.CS.5.2
+  cg: CG.5
+  text: Analizarea relațiilor și a proprietăților permutărilor, aranjamentelor, combinărilor și a binomului lui Newton
+- id: X.CS.5.3
+  cg: CG.5
+  text: Interpretarea geometrică a operațiilor și a relațiilor dintre numere complexe
+- id: X.CS.5.4
+  cg: CG.5
+  text: Analizarea unor situații date, prin determinarea, verificarea și implementarea elementelor specifice studiului polinoamelor
+- id: X.CS.5.5
+  cg: CG.5
+  text: Analizarea informațiilor privind contexte practice/fenomene din realitatea imediată pentru alegerea/optimizarea metodelor de prelucrare a acestora și de prezentare a concluziilor extrase
+- id: X.CS.6.1
+  cg: CG.6
+  text: Modelarea matematică a situațiilor cotidiene din domenii care implică funcția putere, exponențială sau logaritmică, inclusiv ecuații și inecuații în care acestea apar
+- id: X.CS.6.2
+  cg: CG.6
+  text: Modelarea situațiilor matematice sau din viața cotidiană, utilizând elemente de combinatorică
+- id: X.CS.6.3
+  cg: CG.6
+  text: Modelarea unor situații practice utilizând numere complexe
+- id: X.CS.6.4
+  cg: CG.6
+  text: Modelarea unor situații practice utilizând noțiunea de polinom sau ecuații algebrice
+- id: X.CS.6.5
+  cg: CG.6
+  text: Elaborarea unor proiecte care au ca obiectiv studiul unor fenomene din viața cotidiană, utilizând metode statistice/probabilistice de prelucrare, de analizare a datelor și de extragere a concluziilor
+domenii:
+- id: D1
+  area: Matematică
+  title: Funcții
+  items:
+  - 'Puteri cu exponent real. Funcția putere cu exponent real: proprietăți, reprezentare grafică'
+  - 'Funcția exponențială: proprietăți, reprezentare grafică; ecuații și inecuații exponențiale'
+  - 'Logaritmi: operații, formula de schimbare a bazei. Funcția logaritmică: proprietăți, reprezentare grafică; ecuații și inecuații logaritmice'
+- id: D2
+  area: Matematică
+  title: Elemente de combinatorică
+  items:
+  - Metode de numărare (regula sumei și regula produsului). Permutări, aranjamente
+  - Combinări, formula de recurență a combinărilor, formula combinărilor complementare, triunghiul lui Pascal
+  - Binomul lui Newton
+- id: D3
+  area: Matematică
+  title: Numere complexe
+  items:
+  - "Forma algebrică a unui număr complex: z = a + bi, unde a, b ∈ ℝ și i² = −1; planul complex; operații cu numere complexe scrise sub formă algebrică, proprietăți; modulul și conjugatul unui număr complex: proprietăți, interpretare geometrică; ecuația de gradul al doilea cu coeficienți complecși, relațiile lui Viète"
+  - 'Forma trigonometrică a unui număr complex: înmulțirea și împărțirea numerelor complexe scrise sub formă trigonometrică; interpretare geometrică; puterea cu exponent întreg a unui număr complex, formula lui Moivre; rădăcinile de ordinul n ale unui număr complex; interpretare geometrică; ecuații binome'
+  - 'Aplicații ale numerelor complexe în geometrie: distanțe și unghiuri în planul complex; afixul unui punct care împarte un segment într-un raport dat (aplicații: afixul mijlocului unui segment și afixul centrului de greutate al unui triunghi); condiții de coliniaritate a trei puncte, de paralelism/perpendicularitate a două drepte'
+- id: D4
+  area: Matematică
+  title: Polinoame cu coeficienți complecși
+  items:
+  - Forma algebrică a unui polinom, egalitatea a două polinoame, adunarea și înmulțirea polinoamelor, valoarea unui polinom într-un punct, rădăcinile unui polinom, funcția polinomială
+  - "Împărțirea polinoamelor, teorema împărțirii cu rest, împărțirea cu X − a, schema lui Horner"
+  - Divizibilitatea polinoamelor, teorema lui Bézout
+  - Teorema fundamentală a algebrei (fără demonstrație), rădăcini multiple, descompunerea canonică a unui polinom, relațiile lui Viète; descompunerea în factori ireductibili a polinoamelor cu coeficienți în ℂ, respectiv în ℝ
+  - Ecuații algebrice cu coeficienți reali, raționali, întregi; ecuații bipătrate, ecuații reciproce
+- id: D5
+  area: Matematică
+  title: Probabilități și statistică matematică
+  items:
+  - Mulțimea evenimentelor posibile ale unui experiment; eveniment sigur/imposibil, evenimente disjuncte
+  - Probabilitatea unui eveniment; operații (probabilitatea intersecției, probabilitatea reuniunii); probabilități condiționate, evenimente independente, legea probabilității totale
+  - Scheme clasice de probabilitate (hipergeometrică, Bernoulli, Poisson)
+  - 'Colectarea și organizarea datelor statistice: frecvențe absolute (tabele de frecvențe), frecvențe relative, frecvențe cumulate. Reprezentări grafice ale seturilor de date statistice: diagrame cu bare, histograme, poligonul frecvențelor/frecvențelor cumulate, diagrame boxplot, diagrame circulare; utilizarea mijloacelor digitale pentru reprezentarea datelor în diferite diagrame'
+  - 'Mărimi caracteristice ale seturilor de date statistice: medie, mediană, mod, cuartile, amplitudine, abatere standard; compararea a două seturi de date pe baza mărimilor caracteristice'
+  - 'Sondaje, eșantionare: concepte de bază (sondaj, populație, eșantion), etapele realizării unui sondaj, limitări și erori de eșantionare: sondaj aleator simplu/sondaj stratificat, interpretare'
+concepte:
+- id: mat.x-d1-1
+  domain: D1
+  title: 'Puteri cu exponent real. Funcția putere cu exponent real: proprietăți, reprezentare grafică'
+  serves:
+  - X.CS.1.1
+  - X.CS.5.1
+  covers:
+  - D1.1
+- id: mat.x-d1-2
+  domain: D1
+  title: 'Funcția exponențială: proprietăți, reprezentare grafică; ecuații și inecuații exponențiale'
+  serves:
+  - X.CS.2.1
+  - X.CS.4.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.x-d1-1
+- id: mat.x-d1-3
+  domain: D1
+  title: 'Logaritmi: operații, formula de schimbare a bazei. Funcția logaritmică: proprietăți, reprezentare grafică; ecuații și inecuații logaritmice'
+  serves:
+  - X.CS.3.1
+  - X.CS.6.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.x-d1-2
+- id: mat.x-d2-1
+  domain: D2
+  title: Metode de numărare (regula sumei și regula produsului). Permutări, aranjamente
+  serves:
+  - X.CS.1.2
+  - X.CS.2.2
+  covers:
+  - D2.1
+- id: mat.x-d2-2
+  domain: D2
+  title: Combinări, formula de recurență a combinărilor, formula combinărilor complementare, triunghiul lui Pascal
+  serves:
+  - X.CS.3.2
+  - X.CS.4.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.x-d2-1
+- id: mat.x-d2-3
+  domain: D2
+  title: Binomul lui Newton
+  serves:
+  - X.CS.5.2
+  - X.CS.6.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.x-d2-2
+- id: mat.x-d3-1
+  domain: D3
+  title: "Forma algebrică a unui număr complex: z = a + bi, unde a, b ∈ ℝ și i² = −1; planul complex; operații cu numere complexe scrise sub formă algebrică, proprietăți; modulul și conjugatul unui număr complex: proprietăți, interpretare geometrică; ecuația de gradul al doilea cu coeficienți complecși, relațiile lui Viète"
+  serves:
+  - X.CS.1.3
+  - X.CS.2.3
+  covers:
+  - D3.1
+- id: mat.x-d3-2
+  domain: D3
+  title: 'Forma trigonometrică a unui număr complex: înmulțirea și împărțirea numerelor complexe scrise sub formă trigonometrică; interpretare geometrică; puterea cu exponent întreg a unui număr complex, formula lui Moivre; rădăcinile de ordinul n ale unui număr complex; interpretare geometrică; ecuații binome'
+  serves:
+  - X.CS.1.3
+  - X.CS.3.3
+  - X.CS.4.3
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.x-d3-1
+- id: mat.x-d3-3
+  domain: D3
+  title: 'Aplicații ale numerelor complexe în geometrie: distanțe și unghiuri în planul complex; afixul unui punct care împarte un segment într-un raport dat (aplicații: afixul mijlocului unui segment și afixul centrului de greutate al unui triunghi); condiții de coliniaritate a trei puncte, de paralelism/perpendicularitate a două drepte'
+  serves:
+  - X.CS.5.3
+  - X.CS.6.3
+  covers:
+  - D3.3
+  prerequisites:
+  - mat.x-d3-2
+- id: mat.x-d4-1
+  domain: D4
+  title: Forma algebrică a unui polinom, egalitatea a două polinoame, adunarea și înmulțirea polinoamelor, valoarea unui polinom într-un punct, rădăcinile unui polinom, funcția polinomială
+  serves:
+  - X.CS.1.4
+  - X.CS.2.4
+  covers:
+  - D4.1
+- id: mat.x-d4-2
+  domain: D4
+  title: "Împărțirea polinoamelor, teorema împărțirii cu rest, împărțirea cu X − a, schema lui Horner"
+  serves:
+  - X.CS.3.4
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.x-d4-1
+- id: mat.x-d4-3
+  domain: D4
+  title: Divizibilitatea polinoamelor, teorema lui Bézout
+  serves:
+  - X.CS.4.4
+  covers:
+  - D4.3
+  prerequisites:
+  - mat.x-d4-2
+- id: mat.x-d4-4
+  domain: D4
+  title: Teorema fundamentală a algebrei (fără demonstrație), rădăcini multiple, descompunerea canonică a unui polinom, relațiile lui Viète; descompunerea în factori ireductibili a polinoamelor cu coeficienți în ℂ, respectiv în ℝ
+  serves:
+  - X.CS.3.4
+  - X.CS.5.4
+  covers:
+  - D4.4
+  prerequisites:
+  - mat.x-d4-3
+- id: mat.x-d4-5
+  domain: D4
+  title: Ecuații algebrice cu coeficienți reali, raționali, întregi; ecuații bipătrate, ecuații reciproce
+  serves:
+  - X.CS.6.4
+  covers:
+  - D4.5
+  prerequisites:
+  - mat.x-d4-4
+- id: mat.x-d5-1
+  domain: D5
+  title: Mulțimea evenimentelor posibile ale unui experiment; eveniment sigur/imposibil, evenimente disjuncte
+  serves:
+  - X.CS.1.5
+  covers:
+  - D5.1
+- id: mat.x-d5-2
+  domain: D5
+  title: Probabilitatea unui eveniment; operații (probabilitatea intersecției, probabilitatea reuniunii); probabilități condiționate, evenimente independente, legea probabilității totale
+  serves:
+  - X.CS.2.5
+  - X.CS.4.5
+  covers:
+  - D5.2
+  prerequisites:
+  - mat.x-d5-1
+- id: mat.x-d5-3
+  domain: D5
+  title: Scheme clasice de probabilitate (hipergeometrică, Bernoulli, Poisson)
+  serves:
+  - X.CS.3.5
+  covers:
+  - D5.3
+  prerequisites:
+  - mat.x-d5-2
+- id: mat.x-d5-4
+  domain: D5
+  title: 'Colectarea și organizarea datelor statistice: frecvențe absolute (tabele de frecvențe), frecvențe relative, frecvențe cumulate. Reprezentări grafice ale seturilor de date statistice: diagrame cu bare, histograme, poligonul frecvențelor/frecvențelor cumulate, diagrame boxplot, diagrame circulare; utilizarea mijloacelor digitale pentru reprezentarea datelor în diferite diagrame'
+  serves:
+  - X.CS.2.5
+  covers:
+  - D5.4
+  prerequisites:
+  - mat.x-d5-3
+- id: mat.x-d5-5
+  domain: D5
+  title: 'Mărimi caracteristice ale seturilor de date statistice: medie, mediană, mod, cuartile, amplitudine, abatere standard; compararea a două seturi de date pe baza mărimilor caracteristice'
+  serves:
+  - X.CS.3.5
+  - X.CS.5.5
+  covers:
+  - D5.5
+  prerequisites:
+  - mat.x-d5-4
+- id: mat.x-d5-6
+  domain: D5
+  title: 'Sondaje, eșantionare: concepte de bază (sondaj, populație, eșantion), etapele realizării unui sondaj, limitări și erori de eșantionare: sondaj aleator simplu/sondaj stratificat, interpretare'
+  serves:
+  - X.CS.6.5
+  covers:
+  - D5.6
+  prerequisites:
+  - mat.x-d5-5

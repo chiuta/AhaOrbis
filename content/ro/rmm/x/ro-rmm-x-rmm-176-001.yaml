@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-cs-filologie-176-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-x-rmm-176-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- rmm.tc-cs-filologie-176-d1-1
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru se potrivește în orice mesaj, fie cel de zi cu zi, fie un ton oficial folosit la întâmplare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Propui un articol redacției revistei școlii și îi scrii redactoarei-șefe. Cum deschizi mesajul?
+  options:
+  - id: a
+    text: Ce faci, șefule? Am și eu un articol de dat.
+    feedback: Prea familiar pentru un mesaj către redacție.
+    misconception: registru-unic
+  - id: b
+    text: Stimată doamnă redactor-șef, vă propun un articol despre lectură.
+  - id: c
+    text: Salut, publicați ce scriu eu, sau doar ce scriu alții?
+    feedback: Ton colocvial și cerere neclară.
+    misconception: registru-unic
+  answer:
+    correct:
+    - b
+  on_correct: Mesajul formal are formulă de adresare și spune scopul din prima propoziție.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează enunțurile după registrul lor.
+  items:
+  - id: i1
+    text: Ți-am trimis articolul, zic să-l publicăm!
+  - id: i2
+    text: Vă propun spre publicare un articol despre lectură.
+  - id: i3
+    text: Cu deosebită considerație,
+  - id: i4
+    text: Hai, spor la treabă!
+  categories:
+  - id: c1
+    text: formal
+  - id: c2
+    text: informal
+  answer:
+    assign:
+      i1: c2
+      i2: c1
+      i3: c1
+      i4: c2
+  on_correct: Registrul formal folosește formule ca „vă propun”, „cu deosebită considerație”; cel informal folosește „tu” și exclamații colocviale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Registrul se alege după **destinatar, scop și canal**. Semne ale registrului formal: pronumele „dumneavoastră”, formule ca „vă rog” și „vă propun”, propoziții complete, fără abrevieri. Semne ale celui informal: „tu”, exclamații, expresii colocviale.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Cum rescrii în registru formal enunțul «Ți-am atașat articolul, zic să îl vezi»?
+  options:
+  - id: a
+    text: Ți-am atașat articolul, sper să-ți placă, ok?
+    feedback: Rămâne colocvial („ți-am”, „ok”).
+    misconception: registru-unic
+  - id: b
+    text: Articol atașat!!! Răspunde repede.
+    feedback: Ton poruncitor, fără politețe.
+    misconception: registru-unic
+  - id: c
+    text: Vă transmit atașat articolul; aștept observațiile dumneavoastră.
+  answer:
+    correct:
+    - c
+  on_correct: Formularea formală folosește „vă” și „dumneavoastră” și un ton politicos.
+  review_card: true
+serves:
+- X.CS.1.1

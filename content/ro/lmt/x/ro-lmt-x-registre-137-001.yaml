@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-slovaca-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registre-137-001
+title: Contextul comunicării și informația implicită (slovacă)
+concepts:
+- lmt.slovx-d1-1
+misconceptions:
+- id: doar-explicit
+  description: Elevul înțelege doar ce este spus explicit și nu ține seama de contextul comunicării.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'Profesorul intră în clasă și spune: „Je tu dosť hlučno.” Ce înțelegi din context?'
+  options:
+  - id: a
+    text: Ne cere să facem liniște
+  - id: b
+    text: Constată doar că sala are acustică proastă
+    feedback: Informația implicită, într-o clasă agitată, este o cerere de liniște.
+    misconception: doar-explicit
+  - id: c
+    text: Ne anunță că lecția a fost anulată
+    feedback: Nu există nimic care să sugereze anularea.
+  answer:
+    correct:
+    - a
+  on_correct: Locul (clasa), momentul (începutul orei) și relația profesor–elevi arată că enunțul este o cerere politicoasă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Asociază informațiile cu elementul contextului comunicării.
+  items:
+  - id: i1
+    text: Discuția are loc pe coridorul școlii
+  - id: i2
+    text: Se aude clopoțelul de recreație
+  - id: i3
+    text: Vorbește directorul cu un elev
+  - id: i4
+    text: Ambii au citit același text ieri
+  categories:
+  - id: c1
+    text: locul
+  - id: c2
+    text: momentul
+  - id: c3
+    text: relația dintre parteneri
+  - id: c4
+    text: cunoștințele comune
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: Contextul cuprinde locul, momentul, relația și identitatea partenerilor și cunoștințele comune.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Într-un mesaj oral simplu, **informația explicită** este ce se spune direct, iar **cea implicită** se deduce din **context**: locul și momentul interacțiunii, relația dintre parteneri, identitatea lor și cunoștințele comune. Același enunț, de exemplu *Je tu zima*, poate fi o simplă constatare sau o rugăminte de a închide fereastra.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: 'Un prieten cu care ai planificat o excursie sâmbătă îți spune: „Zajtra bude pršať.” Care este mesajul implicit?'
+  options:
+  - id: a
+    text: Poate ar fi mai bine să amânăm excursia
+  - id: b
+    text: Vrea să afle ce ai mâncat la prânz
+    feedback: Nu are legătură cu planul comun; informația despre ploaie are rost în context.
+    misconception: doar-explicit
+  - id: c
+    text: Nu spune nimic important
+    feedback: Cunoștințele comune (planul) fac enunțul relevant.
+    misconception: doar-explicit
+  answer:
+    correct:
+    - a
+  on_correct: Cunoștințele comune despre excursie dau enunțului sensul unui avertisment.
+  review_card: true
+serves:
+- X.CS.1.1

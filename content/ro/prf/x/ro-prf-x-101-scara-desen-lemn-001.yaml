@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-lemn-101-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-101-scara-desen-lemn-001
+title: Scara în desenul produselor din lemn
+concepts:
+- prf.101x-d1-1
+misconceptions:
+- id: scara-mare
+  description: 'Elevul inversează sensul scării: citește o scară de micșorare ca pe una de mărire.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: La scara 1:5, ce relație există între dimensiunea reală și cea de pe desen?
+  options:
+  - id: a
+    text: Dimensiunea reală este de 5 ori mai mică
+    feedback: Scara 1:5 micșorează de 5 ori obiectul pe desen.
+    misconception: scara-mare
+  - id: b
+    text: Cele două dimensiuni sunt egale
+    feedback: Egalitatea corespunde scării 1:1.
+  - id: c
+    text: Dimensiunea reală este de 5 ori mai mare
+  answer:
+    correct:
+    - c
+  on_correct: La 1:5, desenul este de 5 ori mai mic decât piesa.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: O piesă de mobilier apare pe desen cu lungimea de **12 cm**, la scara 1:5. Câți **cm** are în realitate?
+  answer:
+    value: 60
+  verify:
+    sympy: 12*5
+  hints:
+  - Înmulțește cu 5.
+  on_correct: $12\cdot 5 = 60$ cm.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Dimensiunea reală = dimensiunea de pe desen × n** la scara 1:n. Pe desenul tehnic, **cotele** precizează dimensiunile reale ale piesei.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce scară ai folosi pentru a desena un obiect mic (de 5 cm) mărit, astfel încât detaliile să se vadă bine?
+  options:
+  - id: a
+    text: O scară de micșorare (de exemplu 1:2)
+    feedback: Micșorarea ar face detaliile și mai mici.
+  - id: b
+    text: O scară de mărire (de exemplu 2:1)
+  - id: c
+    text: Nu se pot folosi scări pe desenul tehnic
+    feedback: Standardele prevăd scări de micșorare, naturală și de mărire.
+  answer:
+    correct:
+    - b
+  on_correct: Pentru detalii mici se folosește o scară de mărire.
+  review_card: true
+serves:
+- X.CS.1.1

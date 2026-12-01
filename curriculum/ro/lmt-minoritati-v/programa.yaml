@@ -1,0 +1,239 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (Limba maghiară maternă V, 2017 project copy, order blank). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-minoritati-v
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: minoritati
+  title: Limba și literatura maghiară (limba maternă), clasa a V-a
+  grades:
+  - V
+  hours_per_week:
+    V: 4
+  source:
+    publisher: Ministerul Educației Naționale (Institutul de Științe ale Educației)
+    document: Programa școlară pentru disciplina Limba și literatura maternă maghiară, clasele a V-a – a VIII-a, versiunea în limba română (proiect 2017; fără număr de ordin)
+    url: https://www.ise.ro/wp-content/uploads/2017/01/Limba_literatura_materna_maghiara_varianta_romana.pdf
+    order: ''
+    edition_label: project-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext -layout) from the Romanian-language version of the January 2017 project 'Limba și literatura maternă maghiară, clasele a V-a – a VIII-a' hosted by the Institutul de Științe ale Educației (heading: 'Anexa nr. ….. la ordinul … /…….2017', order number blank), so the status stays draft-consultation; the approved annex (OMEN 3393/2017) was not found and not compared, and the Hungarian-language original was not read. Modelled: four general competences and all class V specific competences (verbatim, spelling normalised). The four content domains are condensed by the project from the 'Conținuturi' table (top-level headings only; the 'Conținuturi' lists, learning-activity examples and methodological suggestions are not itemised). 4 hours per week for the Hungarian-medium school (stated). Concept-to-CS links are the project's own layer. The replaced outline's Hungarian seed lesson (vowel harmony) was re-linked to a class V language CS; it is an unreviewed AI draft and must be reviewed by a Hungarian-language teacher. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Participarea la interacțiuni verbale în diverse situații de comunicare, prin receptarea și producerea textului oral
+- id: CG.2
+  text: Receptarea textului scris de diverse tipuri
+- id: CG.3
+  text: Redactarea textului scris de diverse tipuri
+- id: CG.4
+  text: Utilizarea adecvată și eficientă a limbii în procesul comunicării orale și scrise
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: Înțelegerea globală a diferitelor tipuri de texte în variate situații de comunicare, cu evidențierea ideilor fundamentale
+- id: V.CS.1.2
+  cg: CG.1
+  text: Realizarea unor interacțiuni verbale în situații de comunicare în viața personală, în fața unui colectiv, luând în considerare elementele nonverbale și factorii de comunicare
+- id: V.CS.1.3
+  cg: CG.1
+  text: Selectarea unor informații, idei pe baza unei teme date sau liber alese în diferite tipuri de texte în vederea prezentării orale
+- id: V.CS.1.4
+  cg: CG.1
+  text: Recunoașterea diferențelor dintre varianta limbii proprii și varianta limbii standard
+- id: V.CS.1.5
+  cg: CG.1
+  text: Manifestarea unui comportament deschis față de inițierea și intreținerea comunicării
+- id: V.CS.2.1
+  cg: CG.2
+  text: Recunoașterea caracteristicilor situațiilor de comunicare nonliterară și literară
+- id: V.CS.2.2
+  cg: CG.2
+  text: Identificarea ideilor principale din texte diverse tipărite și electronice
+- id: V.CS.2.3
+  cg: CG.2
+  text: Mobilizarea experiențelor de citire și a cunoștințelor prealabile în receptarea textelor
+- id: V.CS.2.4
+  cg: CG.2
+  text: Recunoașterea caracteristicilor comunicării literare
+- id: V.CS.2.5
+  cg: CG.2
+  text: Recunoașterea valorilor morale fundamentale în textele citite
+- id: V.CS.3.1
+  cg: CG.3
+  text: Organizarea în scris a unor idei, informații, sentimente, păreri pe teme alese
+- id: V.CS.3.2
+  cg: CG.3
+  text: Producerea unor texte scurte, de tipuri diferite, în diferite situații de comunicare
+- id: V.CS.3.3
+  cg: CG.3
+  text: Alegerea elementelor lingvistice adecvate intenției vorbirii
+- id: V.CS.3.4
+  cg: CG.3
+  text: Utilizarea unor surse diverse, cu îndrumarea profesorului
+- id: V.CS.3.5
+  cg: CG.3
+  text: Organizarea lizibilă a imaginii mesajului scris
+- id: V.CS.3.6
+  cg: CG.3
+  text: Analizarea constantă a propriului scris/a diverselor texte din punctul de vedere al coerenței și al corectitudinii
+- id: V.CS.4.1
+  cg: CG.4
+  text: Compararea varintelor de formulare a propozițiilor elementare
+- id: V.CS.4.2
+  cg: CG.4
+  text: Recunoașterea diferențelor de sens datorate topicii, accentului și intonației utilizate în diverse situații de comunicare
+- id: V.CS.4.3
+  cg: CG.4
+  text: Recunoașterea sensurilor, a sferei de utilizare și a registrului de limbaj ale cuvintelor
+- id: V.CS.4.4
+  cg: CG.4
+  text: Manifestarea unei atitudini adaptate la partenerii de vorbire și împrejurări în diferite situații comunicaționale
+domenii:
+- id: D1
+  area: limba-comunicare
+  title: Comunicare orală
+  items:
+  - Factorii situației de comunicare
+  - Rolul elementelor paraverbale și nonverbale în situația de comunicare
+  - Strategiile receptării și producerii mesajelor orale
+  - Tipuri de texte (comunicare orală)
+- id: D2
+  area: limba-comunicare
+  title: Lectură
+  items:
+  - Strategii de înțelegere a textului
+  - Forme și coduri literare
+  - Rețea de teme și sens valoric
+  - Tipuri de texte (lectură)
+- id: D3
+  area: limba-comunicare
+  title: Redactare
+  items:
+  - Tipuri de texte și tehnici de producere de texte
+  - Modelul centrat pe procesul scrierii și etapele elaborării acestuia
+- id: D4
+  area: limba-comunicare
+  title: Elemente de construcție a comunicării
+  items:
+  - Aspecte morfosintactice, lexicale, semantico-pragmatice și fonetice ale actelor de limbaj
+  - 'Atitudinea socială față de limbajul folosit: eticheta limbajului'
+concepte:
+- id: lmt.y3hu5-d1-1
+  domain: D1
+  title: Factorii situației de comunicare
+  serves:
+  - V.CS.1.2
+  - V.CS.2.1
+  covers:
+  - D1.1
+- id: lmt.y3hu5-d1-2
+  domain: D1
+  title: Rolul elementelor paraverbale și nonverbale în situația de comunicare
+  serves:
+  - V.CS.1.2
+  - V.CS.3.3
+  - V.CS.4.1
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.y3hu5-d1-1
+- id: lmt.y3hu5-d1-3
+  domain: D1
+  title: Strategiile receptării și producerii mesajelor orale
+  serves:
+  - V.CS.1.3
+  - V.CS.1.4
+  - V.CS.2.3
+  - V.CS.3.2
+  - V.CS.3.5
+  covers:
+  - D1.3
+  prerequisites:
+  - lmt.y3hu5-d1-2
+- id: lmt.y3hu5-d1-4
+  domain: D1
+  title: Tipuri de texte (comunicare orală)
+  serves:
+  - V.CS.2.2
+  - V.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - lmt.y3hu5-d1-3
+- id: lmt.y3hu5-d2-1
+  domain: D2
+  title: Strategii de înțelegere a textului
+  serves:
+  - V.CS.1.1
+  - V.CS.3.4
+  covers:
+  - D2.1
+- id: lmt.y3hu5-d2-2
+  domain: D2
+  title: Forme și coduri literare
+  serves:
+  - V.CS.2.4
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.y3hu5-d2-1
+- id: lmt.y3hu5-d2-3
+  domain: D2
+  title: Rețea de teme și sens valoric
+  serves:
+  - V.CS.2.5
+  - V.CS.3.1
+  - V.CS.4.2
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.y3hu5-d2-2
+- id: lmt.y3hu5-d2-4
+  domain: D2
+  title: Tipuri de texte (lectură)
+  serves:
+  - V.CS.3.2
+  - V.CS.3.6
+  covers:
+  - D2.4
+  prerequisites:
+  - lmt.y3hu5-d2-3
+- id: lmt.y3hu5-d3-1
+  domain: D3
+  title: Tipuri de texte și tehnici de producere de texte
+  serves:
+  - V.CS.3.2
+  covers:
+  - D3.1
+- id: lmt.y3hu5-d3-2
+  domain: D3
+  title: Modelul centrat pe procesul scrierii și etapele elaborării acestuia
+  serves:
+  - V.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.y3hu5-d3-1
+- id: lmt.y3hu5-d4-1
+  domain: D4
+  title: Aspecte morfosintactice, lexicale, semantico-pragmatice și fonetice ale actelor de limbaj
+  serves:
+  - V.CS.4.3
+  covers:
+  - D4.1
+- id: lmt.y3hu5-d4-2
+  domain: D4
+  title: 'Atitudinea socială față de limbajul folosit: eticheta limbajului'
+  serves:
+  - V.CS.1.5
+  - V.CS.4.4
+  covers:
+  - D4.2
+  prerequisites:
+  - lmt.y3hu5-d4-1

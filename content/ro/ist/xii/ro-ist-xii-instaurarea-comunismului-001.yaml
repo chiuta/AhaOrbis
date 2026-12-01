@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-cs-stsoc-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-xii-instaurarea-comunismului-001
+title: Drumul României spre regimul comunist (1944–1947)
+concepts:
+- ist.xii-d5-1
+misconceptions:
+- id: comunism-an
+  description: Elevul consideră că regimul comunist s-a instaurat dintr-odată, la 23 august 1944.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ordonează cronologic evenimentele.
+  items:
+  - id: e1
+    text: Actul de la 23 august 1944
+  - id: e2
+    text: Alegerile parlamentare din noiembrie 1946
+  - id: e3
+    text: Abdicarea regelui Mihai I (30 decembrie 1947)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Instaurarea regimului comunist a fost un proces gradual între 1944 și 1947.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce eveniment din 30 decembrie 1947 a marcat proclamarea Republicii Populare Române?
+  options:
+  - id: a
+    text: Actul de la 23 august
+    feedback: Actul de la 23 august 1944 a scos România din alianța cu Axa, dar nu a proclamat republica.
+    misconception: comunism-an
+  - id: b
+    text: Unirea Principatelor
+    feedback: Unirea Principatelor a avut loc în 1859.
+  - id: c
+    text: Abdicarea regelui Mihai I
+  answer:
+    correct:
+    - c
+  on_correct: Abdicarea forțată a regelui Mihai I a fost urmată de proclamarea republicii.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'După **23 august 1944**, România a ieșit din alianța cu Germania nazistă. Sub presiunea prezenței sovietice, Partidul Comunist a preluat treptat puterea: guvernul Groza (1945), alegerile din 1946 și **abdicarea regelui Mihai I** (30 decembrie 1947) au deschis drumul spre **regimul comunist**, caracterizat prin partid unic, poliție politică și represiune.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Care este o trăsătură a unui regim totalitar, spre deosebire de unul democratic?
+  options:
+  - id: a
+    text: Alegeri libere cu mai multe partide
+    feedback: Alegerile libere și pluralismul sunt caracteristici ale democrației.
+  - id: b
+    text: Partidul unic și monopolul ideologic
+  - id: c
+    text: Separarea puterilor în stat
+    feedback: Separarea puterilor este un principiu democratic.
+  answer:
+    correct:
+    - b
+  on_correct: Partidul unic, ideologia oficială și represiunea definesc regimurile totalitare.
+  review_card: true
+serves:
+- XII.CS.1.1

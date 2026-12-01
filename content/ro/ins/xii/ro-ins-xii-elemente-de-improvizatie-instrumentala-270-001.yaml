@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-elemente-de-improvizatie-instrumentala-270-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xii-elemente-de-improvizatie-instrumentala-270-001
+title: 'Improvizație instrumentală, clasa a XII-a: variații ritmice, exprimare personală și dialog'
+concepts:
+- ins.elemente-de-improvizatie-instrumentala-270-xii-d1-1
+misconceptions:
+- id: improvizatie-izolata
+  description: Elevul crede că improvizația este un solo izolat, fără raportare la pulsul comun și la dialogul cu ceilalți membri ai formației.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce înseamnă **augmentarea** unui pattern ritmic?
+  options:
+  - id: a
+    text: dublarea valorilor de notă ale pattern-ului
+  - id: b
+    text: înjumătățirea valorilor de notă
+    feedback: Aceasta este diminuarea.
+    misconception: improvizatie-izolata
+  - id: c
+    text: deplasarea pattern-ului față de jaloanele metrice, cu aceleași valori
+    feedback: Aceasta este decalarea.
+    misconception: improvizatie-izolata
+  answer:
+    correct:
+    - a
+  on_correct: Augmentarea mărește valorile; diminuarea le scade; decalarea le deplasează.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Sortează procedeele de personalizare a unui pattern ritmic.
+  items:
+  - id: i1
+    text: diminuare
+  - id: i2
+    text: augmentare
+  - id: i3
+    text: decalare
+  - id: i4
+    text: plasare pe contratimp
+  categories:
+  - id: c1
+    text: modifică valorile
+  - id: c2
+    text: modifică poziția în metru
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Exprimarea personală pornește de la transformarea unor modele cunoscute.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.2
+  prompt: 'În formație, improvizația este un **dialog**: menții **coeziunea ritmică** cu ceilalți, îți adaptezi dinamica și caracterul la sonoritatea colectivă și lași spațiu partenerilor. **Exprimarea personală** apare prin transformarea ritmică a unor modele consacrate (diminuare, augmentare, decalare), nu prin ieșirea din puls.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.2
+  difficulty: 3
+  prompt: Un coleg improvizează un solo. Ce faci ca membru al formației?
+  options:
+  - id: a
+    text: mențin pulsul și adaptez dinamica, lăsându-i loc
+  - id: b
+    text: cânt mai tare, ca să fiu auzit și eu
+    feedback: Volumul mare acoperă solistul și strică dialogul.
+    misconception: improvizatie-izolata
+  - id: c
+    text: opresc acompaniamentul fără să anunț
+    feedback: Oprirea bruscă rupe coeziunea ritmică.
+    misconception: improvizatie-izolata
+  answer:
+    correct:
+    - a
+  on_correct: Acompaniamentul atent susține solistul.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.2.1
+- XII.CS.2.2

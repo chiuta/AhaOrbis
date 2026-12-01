@@ -1,0 +1,272 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme, class IX (approved text, OMEC 3716/2026, MO 410 bis/14.V.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-rom-ix
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: minoritati
+  title: Limba și literatura rromani maternă, clasa a IX-a, trunchi comun (TC) și curriculum de specialitate (CS)
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Limba rromani maternă, clasele a IX-a – a XII-a – clasa a IX-a (TC+CS) – anexa nr. 17 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/1.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.V.2026, anexa nr. 17
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read from the approved text (OMEC 3716/2026, Monitorul Oficial 410 bis/14.V.2026), part 1 of the 1-321 annexes (pages 1-987) published by edupedu.ro and downloaded in full, not through a summarising reader. General and specific competences are verbatim, with cedilla letters normalised to comma-below and extraction spacing repaired. Domain titles were checked against the annex; the content item titles are the project's condensation of the annex's content tables (not verbatim). Hours per week are given only where the text states them. 'IX.CS.x.y' codes and the concept-to-CS links are the project's own layer. The order's signing date was not found. Compare with the Monitorul Oficial front page before relying on it. The annex covers classes IX-XII; only class IX is modelled. Weekly hours (IX: 5) set on 2026-11-30 by interpretation: TC 3 + CS 2 of the filologie profile (plan 1.4 of OMEC 6932/2025 (Monitorul Oficial 5 bis/8.I.2026), Anexa 1, cadre plans 1.1–1.23 for liceu teaching in minority languages; TC 3/3/2/2, CS 2/2/2/2). Profiles without CS take the TC part only (3); the plan gives CS rows only to filologie, științe sociale and the pedagogic profiles. This matches the sums recorded for the Romanian programmes `rom-cs-filologie-*` and `rom-cs-stsoc-*`. Not checked against the Monitorul Oficial page images. Audit 2026-12-01: CG.4 re-read from the annex (page header text had been appended to it)."
+  hours_per_week:
+    IX: 5
+competente_generale:
+- id: CG.1
+  text: Receptarea mesajului oral și scris în diferite situații de comunicare
+- id: CG.2
+  text: Producerea mesajului oral și scris în diferite situații de comunicare
+- id: CG.3
+  text: Interacțiunea orală și scrisă
+- id: CG.4
+  text: Medierea culturală în context plurilingv și pluricurricular
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Înțelegerea globală a mesajului oral sau scris, formulat în limba rromani maternă, pe teme familiare și de interes general
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea informațiilor de detaliu dintr-un mesaj oral sau scris, formulat în limba rromani maternă
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Sesizarea atitudinii și a opiniei vorbitorului față de mesajul oral sau scris, în limba rromani maternă
+- id: IX.CS.1.4
+  cg: CG.1
+  text: Recunoașterea registrului în care este formulat mesajul oral sau scris
+- id: IX.CS.2.1
+  cg: CG.2
+  text: 'Susținerea unui monolog în limba rromani: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere, pe o temă familiară'
+- id: IX.CS.2.2
+  cg: CG.2
+  text: 'Producerea unui text scris în limba rromani: scriere creativă și redactarea de eseuri'
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Utilizarea strategiilor de producere orală și scrisă în limba rromani
+- id: IX.CS.2.4
+  cg: CG.2
+  text: Utilizarea corectă a normelor gramaticale și ortografice
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Participarea la interacțiuni orale în situații cotidiene de viață sau pornind de la textele citite
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Participarea la interacțiuni scrise în situații cotidiene de viață sau pornind de la textele citite
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Utilizarea strategiilor de interacțiune orală și scrisă
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Stabilirea unor legături între experiența de lectură și experiența de viață, pentru clarificarea propriilor principii și valori
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Valorificarea valențelor cultural-identitare ale limbii în diverse contexte
+- id: IX.CS.4.3
+  cg: CG.4
+  text: Facilitarea comunicării în contexte care actualizează puncte de vedere divergente, urmărindu-se asigurarea consensului
+- id: IX.CS.4.4
+  cg: CG.4
+  text: Manifestarea sensibilității, a empatiei și a respectului față de diversitatea culturală
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Comunicare orală
+  items:
+  - Exprimarea opiniei, acordului și dezacordului
+  - Conversații tematice
+  - Emoții, atitudini, intenții; formule de politețe
+  - Registrele formal și neformal
+- id: D2
+  area: Limbă și comunicare
+  title: Receptarea și producerea textului scris
+  items:
+  - Ideile principale și secundare; structura compozițională
+  - Texte narative, descriptive și argumentative
+  - Rezumat și parafrazare
+  - Reguli gramaticale, ortografice și de punctuație
+  - Texte recomandate (Courthiade, Alecsandri, Maximoff, Grigore și alții)
+- id: D3
+  area: Limbă și comunicare
+  title: Elemente de construcție a comunicării
+  items:
+  - Ortografie și punctuație
+  - 'Lexic: straturile indian, prebalcanic, balcanic și neologic'
+  - 'Fonetică: alfabetul oficial, transformări fonetice'
+  - Morfologie
+  - Sintaxă
+- id: D4
+  area: Limbă și comunicare
+  title: Elemente de interculturalitate
+  items:
+  - Tradiții, obiceiuri și sărbători ale comunității rrome
+  - Cultură și civilizație rromă
+  - Proiecte și campanii despre diversitatea culturală
+concepte:
+- id: lmt.rom-d1-1
+  domain: D1
+  title: Exprimarea opiniei, acordului și dezacordului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.3.1
+  covers:
+  - D1.1
+- id: lmt.rom-d1-2
+  domain: D1
+  title: Conversații tematice
+  serves:
+  - IX.CS.1.2
+  - IX.CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.rom-d1-1
+- id: lmt.rom-d1-3
+  domain: D1
+  title: Emoții, atitudini, intenții; formule de politețe
+  serves:
+  - IX.CS.1.3
+  - IX.CS.3.3
+  covers:
+  - D1.3
+  prerequisites:
+  - lmt.rom-d1-2
+- id: lmt.rom-d1-4
+  domain: D1
+  title: Registrele formal și neformal
+  serves:
+  - IX.CS.1.4
+  covers:
+  - D1.4
+  prerequisites:
+  - lmt.rom-d1-3
+- id: lmt.rom-d2-1
+  domain: D2
+  title: Ideile principale și secundare; structura compozițională
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.2
+  - IX.CS.3.3
+  covers:
+  - D2.1
+- id: lmt.rom-d2-2
+  domain: D2
+  title: Texte narative, descriptive și argumentative
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.rom-d2-1
+- id: lmt.rom-d2-3
+  domain: D2
+  title: Rezumat și parafrazare
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.4
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.rom-d2-2
+- id: lmt.rom-d2-4
+  domain: D2
+  title: Reguli gramaticale, ortografice și de punctuație
+  serves:
+  - IX.CS.1.4
+  - IX.CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - lmt.rom-d2-3
+- id: lmt.rom-d2-5
+  domain: D2
+  title: Texte recomandate (Courthiade, Alecsandri, Maximoff, Grigore și alții)
+  serves:
+  - IX.CS.2.1
+  - IX.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - lmt.rom-d2-4
+- id: lmt.rom-d3-1
+  domain: D3
+  title: Ortografie și punctuație
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.1
+- id: lmt.rom-d3-2
+  domain: D3
+  title: 'Lexic: straturile indian, prebalcanic, balcanic și neologic'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.rom-d3-1
+- id: lmt.rom-d3-3
+  domain: D3
+  title: 'Fonetică: alfabetul oficial, transformări fonetice'
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - lmt.rom-d3-2
+- id: lmt.rom-d3-4
+  domain: D3
+  title: Morfologie
+  serves:
+  - IX.CS.2.4
+  covers:
+  - D3.4
+  prerequisites:
+  - lmt.rom-d3-3
+- id: lmt.rom-d3-5
+  domain: D3
+  title: Sintaxă
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - lmt.rom-d3-4
+- id: lmt.rom-d4-1
+  domain: D4
+  title: Tradiții, obiceiuri și sărbători ale comunității rrome
+  serves:
+  - IX.CS.4.1
+  - IX.CS.4.4
+  covers:
+  - D4.1
+- id: lmt.rom-d4-2
+  domain: D4
+  title: Cultură și civilizație rromă
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - lmt.rom-d4-1
+- id: lmt.rom-d4-3
+  domain: D4
+  title: Proiecte și campanii despre diversitatea culturală
+  serves:
+  - IX.CS.4.3
+  covers:
+  - D4.3
+  prerequisites:
+  - lmt.rom-d4-2

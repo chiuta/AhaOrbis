@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-inf-cs-matinfo-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-inf-ix-euclid-matinfo-001
+title: Algoritmul lui Euclid pentru cel mai mare divizor comun
+concepts:
+- inf.ix-d2-2
+misconceptions:
+- id: euclid-cat
+  description: Elevul continuă algoritmul cu câtul împărțirii în loc de rest.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: În algoritmul lui Euclid cu împărțiri repetate, ce valoare devine noul împărțitor la pasul următor (iar vechiul împărțitor devine noul deîmpărțit)?
+  options:
+  - id: a
+    text: câtul împărțirii
+    feedback: Câtul nu intră în pasul următor; algoritmul continuă cu restul.
+    misconception: euclid-cat
+  - id: b
+    text: restul împărțirii
+  - id: c
+    text: suma celor două numere
+    feedback: Suma nu apare în algoritm.
+  answer:
+    correct:
+    - b
+  on_correct: Perechea $(a,b)$ devine $(b,\ a \bmod b)$, până când restul este $0$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Care este cel mai mare divizor comun al numerelor $48$ și $18$, calculat cu algoritmul lui Euclid?
+  answer:
+    value: 6
+  verify:
+    sympy: gcd(48,18)
+  hints:
+  - Împarte numărul mai mare la cel mai mic, apoi continuă cu împărțitorul și restul.
+  on_correct: $48=2\cdot18+12$, $18=1\cdot12+6$, $12=2\cdot6+0$, deci cel mai mare divizor comun este $6$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: '**Algoritmul lui Euclid** (cu împărțiri repetate): cât timp $b\ne0$, se înlocuiește perechea $(a,b)$ cu $(b,\ a \bmod b)$. Când $b$ devine $0$, valoarea lui $a$ este cel mai mare divizor comun. Algoritmul se oprește mereu, pentru că restul scade strict la fiecare pas.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Care este cel mai mare divizor comun al numerelor $84$ și $36$?
+  answer:
+    value: 12
+  verify:
+    sympy: gcd(84,36)
+  hints:
+  - Aplică aceiași pași și oprește-te când restul este nul.
+  on_correct: $84=2\cdot36+12$, $36=3\cdot12+0$, deci cel mai mare divizor comun este $12$.
+serves:
+- IX.CS.1.2
+- IX.CS.3.1

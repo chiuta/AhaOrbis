@@ -1,0 +1,217 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-orv-xii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul ortodox de rit vechi, clasele IX–XII, trunchi comun (TC) – clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Ortodox de Rit Vechi, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 13
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 6 CS of class XII were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 13); weekly hours (TC 1 h) from the presentation note. The 15 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale ale ortodoxiei de rit vechi
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Afirmarea identității religioase în diferite interacțiuni socio-culturale, valorificând elemente de patrimoniu local, național și universal
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Reflecția critică în raport cu importanța conștientizării identității naționale, în context european
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Respectarea diversității religioase, fundamentată pe cunoașterea și asumarea învățăturii de credință proprii
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Argumentarea unor alegeri în situații problematice din viața personală și a comunității, prin valorificarea învățăturilor de credință ca surse de reziliență
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Reflecția critică asupra propriilor comportamente, atitudini și valori religioase, manifestate în diferite contexte ale vieții
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Participarea, în calitate de cetățean responsabil, la activități care promovează respectarea valorilor religioase
+domenii:
+- id: D1
+  area: Religie
+  title: I. Omul în lumina credinței
+  items:
+  - Omul - vârful creației divine
+  - Misiunea personală - a fi lumină în lume
+  - Omul contemporan între tehnologie și transcendență
+- id: D2
+  area: Religie
+  title: II. Pașii lumii în căutarea divinului
+  items:
+  - Ortodoxia în dialog cu lumea globală
+  - Adevăr și iluzie
+- id: D3
+  area: Religie
+  title: III. Conștiința - glasul lui Dumnezeu în om
+  items:
+  - Harul - lucrarea tainică a lui Dumnezeu
+  - Lumina conștiinței și lupta dintre „glasuri”
+  - Maica Domnului - Maica neamului omenesc
+- id: D4
+  area: Religie
+  title: IV. Viața spirituală a creștinului
+  items:
+  - Liturghia - inima bisericii
+  - Etica responsabilității - respectul față de viață, natură, adevăr
+  - Rugăciunea inimii – respirația sufletului
+  - Chipuri vii ale credinței - modele de sfințenie
+- id: D5
+  area: Religie
+  title: "V. Familia și comunitatea creștină"
+  items:
+  - Familia - icoana iubirii lui Dumnezeu
+  - Monahism și lăcașuri sfinte ale ortodoxiei de rit vechi
+  - Credința până la jertfa de sine - martirii necunoscuți ai Rascolului
+concepte:
+- id: rel.xii-d1-1
+  domain: D1
+  title: Omul - vârful creației divine
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.xii-d1-2
+  domain: D1
+  title: Misiunea personală - a fi lumină în lume
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.xii-d1-1
+- id: rel.xii-d1-3
+  domain: D1
+  title: Omul contemporan între tehnologie și transcendență
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.xii-d1-2
+- id: rel.xii-d2-1
+  domain: D2
+  title: Ortodoxia în dialog cu lumea globală
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.1
+- id: rel.xii-d2-2
+  domain: D2
+  title: Adevăr și iluzie
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xii-d2-1
+- id: rel.xii-d3-1
+  domain: D3
+  title: Harul - lucrarea tainică a lui Dumnezeu
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D3.1
+- id: rel.xii-d3-2
+  domain: D3
+  title: Lumina conștiinței și lupta dintre „glasuri”
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xii-d3-1
+- id: rel.xii-d3-3
+  domain: D3
+  title: Maica Domnului - Maica neamului omenesc
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.xii-d3-2
+- id: rel.xii-d4-1
+  domain: D4
+  title: Liturghia - inima bisericii
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D4.1
+- id: rel.xii-d4-2
+  domain: D4
+  title: Etica responsabilității - respectul față de viață, natură, adevăr
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xii-d4-1
+- id: rel.xii-d4-3
+  domain: D4
+  title: Rugăciunea inimii – respirația sufletului
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.xii-d4-2
+- id: rel.xii-d4-4
+  domain: D4
+  title: Chipuri vii ale credinței - modele de sfințenie
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.xii-d4-3
+- id: rel.xii-d5-1
+  domain: D5
+  title: Familia - icoana iubirii lui Dumnezeu
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D5.1
+- id: rel.xii-d5-2
+  domain: D5
+  title: Monahism și lăcașuri sfinte ale ortodoxiei de rit vechi
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.xii-d5-1
+- id: rel.xii-d5-3
+  domain: D5
+  title: Credința până la jertfa de sine - martirii necunoscuți ai Rascolului
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.xii-d5-2

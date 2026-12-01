@@ -1,0 +1,511 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-agricultura-110-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Agricultură, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 110: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Agricultură (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_110_Agricultura_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 110 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (16 + 21 + 13 = 50 content headings in 3 module domains, in the order of the 'Conținuturile învățării' tables, re-checked on 2026-12-01 against the module text; sub-items are folded into the item text only for long headings, resource lists and methodological suggestions excluded). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 1: Utilizarea elementelor de agropedologie'
+- id: CG.2
+  text: 'URÎ 2: Creșterea animalelor'
+- id: CG.3
+  text: 'URÎ 6: Conservarea mediului înconjurător'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Agropedologie (104 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Creșterea animalelor (104 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Conservarea mediului înconjurător (52 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Agropedologie'
+  items:
+  - Factorii de vegetație ai plantelor și factorii de mediu
+  - Procesele de formare a orizonturilor de sol. Tipuri de soluri
+  - Rotația culturilor
+  - Lucrările solului
+  - Înființarea culturilor agricole prin semănat
+  - Înființarea culturilor agricole prin plantat
+  - Obținerea răsadurilor de legume în răsadnițe
+  - Calitatea lucrărilor de semănat/plantat
+  - Buruienile din culturile agricole
+  - Dăunătorii culturilor agricole
+  - Bolile plantelor cultivate
+  - Nutriția plantelor și aprovizionarea cu elemente nutritive
+  - Apa în viața plantelor; aprovizionarea plantelor cu apă
+  - Lucrările de îngrijire
+  - Recoltarea produselor
+  - Depozitarea produselor
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Creșterea animalelor'
+  items:
+  - Animalul, mijloc de producție
+  - Exteriorul animalelor și păsărilor
+  - Igiena corporală a animalelor domestice
+  - Igienizarea adăposturilor
+  - Sisteme de întreținere a animalelor și păsărilor domestice
+  - Aparatul digestiv
+  - Sortimente de furaje (nutrețuri)
+  - Prelucrarea și conservarea nutrețurilor
+  - Hrănirea pe specii și categorii de animale
+  - Aparatul genital la animale și păsări
+  - Tehnica folosirii animalelor la reproducție
+  - Monta
+  - Gestația
+  - Fătarea și asistența la fătare
+  - Producții furnizate de animale și păsări domestice
+  - Producția de lapte
+  - Producția de carne
+  - Producția de lână, pielicele, piei și blănuri
+  - Producția de ouă
+  - 'Măsuri de protecția mediului în sectorul zootehnic: aerul, factor ce influențează sănătatea și producția animală; solul, factor ce influențează sănătatea și producția animală; apa, factor ce influențează sănătatea și producția animală; apa, mijloc de răspândire a bolii la animale; evacuarea dejecțiilor și protecția mediului înconjurător'
+  - 'Valorificarea producțiilor animaliere: formele de valorificare a produselor animaliere (piața liberă, piața agenților economici, piața unităților integrate, piață specializată); transformarea, distribuirea, transportul și comercializarea produselor animaliere; valorificarea directă a produselor animaliere; valorificarea animalelor pentru carne, a laptelui și a produselor lactate, a lânii, a producției de ouă'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Conservarea mediului înconjurător'
+  items:
+  - 'Caracteristicile sistemelor biologice: sisteme izolate, sisteme închise, sisteme deschise; evoluția sistemelor biologice; caracterul informațional al sistemelor biologice; integritatea sistemelor biologice; echilibrul dinamic al sistemelor biologice; programul sistemelor biologice; autoreglarea sistemelor biologice'
+  - Componentele ecosistemului (componenta anorganică - habitat; componenta biologică - biocenoza)
+  - Tipuri de relații între componentele ecosistemului (acțiunile – generate de factorii abiotici ai mediului; reacțiunile – răspunsurile corespunzătoare ale ființelor vii; coacțiunile – relații între organismele de aceeași specie sau de specii diferite)
+  - 'Tipuri de ecosisteme și descrierea relațiilor intra și inter specifice ale acestora: ecosistemul (trăsături ecologice ale ecosistemului; sistemele biologice și mediul lor; clasificarea principalilor factori de influență a mediului, configurația ecosistemelor, organizarea ecosistemelor; dinamica ecosistemelor; evoluția ecosistemelor; clasificarea ecosistemelor; relații între componentele ecosistemelor); biotop (structuri și caracteristici); biocenoza (structuri și caracteristici; relații interspecifice; relații interspecifice stabilite pe criteriul efectului direct; relații interspecifice stabilite pe criteriul rolului în viața populațiilor; relații trofice; relații complexe); tipuri de ecosisteme (ecosisteme acvatice, ecosisteme terestre, ecosisteme urbane, ecosisteme rurale, agroecosisteme)'
+  - Factori care influențează echilibrul ecologic
+  - 'Poluarea apei: apa - generalități; poluanții apei; surse de poluare a apei; influența poluanților apelor asupra mediului; modul de dispersie a apelor poluante'
+  - 'Poluarea aerului: aerul - generalități, poluanții aerului; surse de poluare a aerului; influența poluanților aerului asupra mediului; modul de dispersie al poluanților aerului'
+  - 'Poluarea solului: solul - generalități; poluanții solului; surse de poluare a solului; influența poluanților solului asupra mediului; modul de dispersie a poluanților solului'
+  - Efectele factorilor poluanți asupra productivității solului
+  - 'Efectele factorilor poluanți asupra echilibrului ecologic: efectele majore ale poluării mediului: efectul de seră și încălzirea globală a pământului; ploile acide; stratul de ozon'
+  - 'Metode de analiză a poluării: analiza organoleptică – analiza olfactivă, vizuală, gustativă, auditivă a poluanților; indicatorii biologici; analize fizico-chimice ale poluanților'
+  - 'Măsuri pentru protecția mediului și combaterea poluării: epurarea apelor (epurarea mecanică, epurarea chimică, epurarea avansată, stații de epurare); purificarea emisiilor gazoase; combaterea vibrațiilor și zgomotelor; descărcarea, drenarea, fixarea și stabilizarea terenurilor; folosirea rațională a îngrășămintelor și pesticidelor în agricultură și silvicultură'
+  - Norme de sănătate și securitatea muncii
+concepte:
+- id: prf.110x-d1-1
+  domain: D1
+  title: 'Procesele de formare a orizonturilor de sol. Tipuri de soluri'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.110x-d1-15
+- id: prf.110x-d1-2
+  domain: D1
+  title: Rotația culturilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.110x-d1-1
+- id: prf.110x-d1-3
+  domain: D1
+  title: Lucrările solului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.110x-d1-2
+- id: prf.110x-d1-4
+  domain: D1
+  title: Înființarea culturilor agricole prin semănat
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.110x-d1-3
+- id: prf.110x-d1-5
+  domain: D1
+  title: Înființarea culturilor agricole prin plantat
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.110x-d1-4
+- id: prf.110x-d1-6
+  domain: D1
+  title: Obținerea răsadurilor de legume în răsadnițe
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.110x-d1-5
+- id: prf.110x-d1-7
+  domain: D1
+  title: Calitatea lucrărilor de semănat/plantat
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.110x-d1-6
+- id: prf.110x-d1-8
+  domain: D1
+  title: Buruienile din culturile agricole
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.110x-d1-7
+- id: prf.110x-d1-9
+  domain: D1
+  title: Dăunătorii culturilor agricole
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - prf.110x-d1-8
+- id: prf.110x-d1-10
+  domain: D1
+  title: Bolile plantelor cultivate
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.11
+  prerequisites:
+  - prf.110x-d1-9
+- id: prf.110x-d1-11
+  domain: D1
+  title: Nutriția plantelor și aprovizionarea cu elemente nutritive
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.12
+  prerequisites:
+  - prf.110x-d1-10
+- id: prf.110x-d1-12
+  domain: D1
+  title: Apa în viața plantelor; aprovizionarea plantelor cu apă
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.13
+  prerequisites:
+  - prf.110x-d1-11
+- id: prf.110x-d1-13
+  domain: D1
+  title: Recoltarea produselor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.15
+  prerequisites:
+  - prf.110x-d1-16
+- id: prf.110x-d1-14
+  domain: D1
+  title: Depozitarea produselor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.16
+  prerequisites:
+  - prf.110x-d1-13
+- id: prf.110x-d1-15
+  domain: D1
+  title: Factorii de vegetație ai plantelor și factorii de mediu
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.110x-d1-16
+  domain: D1
+  title: Lucrările de îngrijire
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.14
+  prerequisites:
+  - prf.110x-d1-12
+- id: prf.110x-d2-1
+  domain: D2
+  title: Aparatul digestiv
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.110x-d2-19
+- id: prf.110x-d2-2
+  domain: D2
+  title: Sortimente de furaje (nutrețuri)
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.110x-d2-1
+- id: prf.110x-d2-3
+  domain: D2
+  title: Prelucrarea și conservarea nutrețurilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.8
+  prerequisites:
+  - prf.110x-d2-2
+- id: prf.110x-d2-4
+  domain: D2
+  title: Hrănirea pe specii și categorii de animale
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.9
+  prerequisites:
+  - prf.110x-d2-3
+- id: prf.110x-d2-5
+  domain: D2
+  title: Aparatul genital la animale și păsări
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.10
+  prerequisites:
+  - prf.110x-d2-4
+- id: prf.110x-d2-6
+  domain: D2
+  title: Tehnica folosirii animalelor la reproducție
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.11
+  prerequisites:
+  - prf.110x-d2-5
+- id: prf.110x-d2-7
+  domain: D2
+  title: Gestația
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.13
+  prerequisites:
+  - prf.110x-d2-20
+- id: prf.110x-d2-8
+  domain: D2
+  title: Fătarea și asistența la fătare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.14
+  prerequisites:
+  - prf.110x-d2-7
+- id: prf.110x-d2-9
+  domain: D2
+  title: Producții furnizate de animale și păsări domestice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.15
+  prerequisites:
+  - prf.110x-d2-8
+- id: prf.110x-d2-10
+  domain: D2
+  title: Producția de lapte
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.16
+  prerequisites:
+  - prf.110x-d2-9
+- id: prf.110x-d2-11
+  domain: D2
+  title: Producția de carne
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.17
+  prerequisites:
+  - prf.110x-d2-10
+- id: prf.110x-d2-12
+  domain: D2
+  title: Producția de lână, pielicele, piei și blănuri
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.18
+  prerequisites:
+  - prf.110x-d2-11
+- id: prf.110x-d2-13
+  domain: D2
+  title: Producția de ouă
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.19
+  prerequisites:
+  - prf.110x-d2-12
+- id: prf.110x-d2-14
+  domain: D2
+  title: 'Măsuri de protecția mediului în sectorul zootehnic'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.20
+  prerequisites:
+  - prf.110x-d2-13
+- id: prf.110x-d2-15
+  domain: D2
+  title: Animalul, mijloc de producție
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.110x-d2-16
+  domain: D2
+  title: Exteriorul animalelor și păsărilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.110x-d2-15
+- id: prf.110x-d2-17
+  domain: D2
+  title: Igiena corporală a animalelor domestice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.110x-d2-16
+- id: prf.110x-d2-18
+  domain: D2
+  title: Igienizarea adăposturilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.110x-d2-17
+- id: prf.110x-d2-19
+  domain: D2
+  title: Sisteme de întreținere a animalelor și păsărilor domestice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.110x-d2-18
+- id: prf.110x-d2-20
+  domain: D2
+  title: Monta
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.12
+  prerequisites:
+  - prf.110x-d2-6
+- id: prf.110x-d2-21
+  domain: D2
+  title: Valorificarea producțiilor animaliere
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.21
+  prerequisites:
+  - prf.110x-d2-14
+- id: prf.110x-d3-1
+  domain: D3
+  title: 'Tipuri de ecosisteme și descrierea relațiilor intra și inter specifice ale acestora'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.110x-d3-7
+- id: prf.110x-d3-2
+  domain: D3
+  title: 'Efectele majore ale poluării mediului'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.110x-d3-5
+- id: prf.110x-d3-3
+  domain: D3
+  title: 'Metode de analiză a poluării'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.11
+  prerequisites:
+  - prf.110x-d3-2
+- id: prf.110x-d3-4
+  domain: D3
+  title: 'Măsuri pentru protecția mediului și combaterea poluării'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.12
+  prerequisites:
+  - prf.110x-d3-3
+- id: prf.110x-d3-5
+  domain: D3
+  title: 'Factori care influențează echilibrul ecologic: poluarea apei, a aerului și a solului'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  - D3.6
+  - D3.7
+  - D3.8
+  - D3.9
+  prerequisites:
+  - prf.110x-d3-1
+- id: prf.110x-d3-6
+  domain: D3
+  title: 'Caracteristicile sistemelor biologice'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.110x-d3-7
+  domain: D3
+  title: Componentele ecosistemului și relațiile dintre ele
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  - D3.3
+  prerequisites:
+  - prf.110x-d3-6
+- id: prf.110x-d3-8
+  domain: D3
+  title: Norme de sănătate și securitatea muncii
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.13
+  prerequisites:
+  - prf.110x-d3-4

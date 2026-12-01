@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-turism-105-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-105-patrimoniu-turistic-001
+title: Patrimoniul turistic natural și antropic
+concepts:
+- prf.105x-d3-1
+misconceptions:
+- id: natural-antropic
+  description: Elevul confundă patrimoniul turistic (resursele) cu baza materială turistică (hoteluri, pensiuni) sau încadrează greșit resursele în natural/antropic.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Ce este patrimoniul turistic?
+  options:
+  - id: a
+    text: Resursele naturale și antropice care pot fi valorificate turistic
+  - id: b
+    text: Doar hotelurile și pensiunile dintr-o stațiune turistică
+    feedback: Hotelurile sunt infrastructură turistică, nu patrimoniu.
+    misconception: natural-antropic
+  - id: c
+    text: Doar muzeele naționale și monumentele istorice
+    feedback: Patrimoniul include și resurse naturale și alte resurse culturale.
+  answer:
+    correct:
+    - a
+  on_correct: Patrimoniul turistic cuprinde resursele naturale și antropice.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Încadrează fiecare element în categoria potrivită.
+  items:
+  - id: i1
+    text: o peșteră
+  - id: i2
+    text: o cascadă
+  - id: i3
+    text: o cetate medievală
+  - id: i4
+    text: o mănăstire
+  categories:
+  - id: c1
+    text: Patrimoniu natural
+  - id: c2
+    text: Patrimoniu antropic
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Peștera și cascada sunt naturale; cetatea și mănăstirea sunt antropice (create de om).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.1
+  prompt: '**Patrimoniul turistic natural**: relief, ape, vegetație, faună. **Patrimoniul turistic antropic**: monumente, muzee, obiceiuri, meșteșuguri.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: 'Un festival de folclor face parte din:'
+  options:
+  - id: a
+    text: Patrimoniul antropic (cultural)
+  - id: b
+    text: Patrimoniul natural
+    feedback: Festivalul este creat de oameni.
+  - id: c
+    text: Infrastructura de transport
+    feedback: Infrastructura se referă la căi și mijloace de transport.
+  answer:
+    correct:
+    - a
+  on_correct: Festivalurile aparțin patrimoniului antropic.
+  review_card: true
+serves:
+- X.CS.3.1

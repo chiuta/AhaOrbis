@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-uni-primar-iii
+grade: III
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10uniiii-d3-1
+- rel.z10uniiii-d4-1
+- rel.z10uniiii-d4-2
+id: ro-rel-iii-uni-teme-001
+title: 'Teme și domenii în programa clasei a III-a: recunoștință și duminică'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.3.1
+  difficulty: 1
+  prompt: În programa de Religie, cultul unitarian, clasa a III-a, tema „Rolul duminicii în viața omului” aparține domeniului...
+  options:
+  - id: a
+    text: Mari sărbători creștine
+  - id: b
+    text: Omul, copilul lui Dumnezeu
+    feedback: Acest domeniu cuprinde temele despre creație și despre om ca partener al lui Dumnezeu, nu duminica.
+    misconception: domenii-confuzie
+  - id: c
+    text: Relația omului cu Dumnezeu
+    feedback: Acolo se află tema modalităților de recunoștință; duminica este tratată la sărbători.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Duminica este tratată în domeniul „Mari sărbători creștine”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - III.CS.3.2
+  - III.CS.1.1
+  difficulty: 2
+  prompt: Așază temele clasei a III-a în domeniul lor.
+  items:
+  - id: i1
+    text: Ziua recunoștinței de toamnă
+  - id: i2
+    text: Modalitățile de recunoștință ale oamenilor
+  - id: i3
+    text: Omul este colaboratorul lui Dumnezeu
+  - id: i4
+    text: Rolul duminicii în viața omului
+  categories:
+  - id: c1
+    text: Omul, copilul lui Dumnezeu
+  - id: c2
+    text: Relația omului cu Dumnezeu
+  - id: c3
+    text: Mari sărbători creștine
+  answer:
+    assign:
+      i1: c3
+      i2: c2
+      i3: c1
+      i4: c3
+  on_correct: Recunoștința ca atitudine (modalitățile ei) ține de relația cu Dumnezeu, iar ziua recunoștinței de toamnă și duminica sunt sărbători.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.3.2
+  prompt: 'În clasa a III-a, domeniul **Mari sărbători creștine** are două teme: *Rolul duminicii în viața omului* și *Ziua recunoștinței de toamnă*. Ele se leagă de competența de a prezenta importanța unor sărbători din viața familiei și a comunității, iar tema recunoștinței se leagă de modul în care oamenii îi mulțumesc lui Dumnezeu.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - III.CS.1.3
+  difficulty: 2
+  prompt: Care dintre aceste teme se află în domeniul „Relația omului cu Dumnezeu” la clasa a III-a?
+  options:
+  - id: a
+    text: Modalitățile de recunoștință ale oamenilor
+  - id: b
+    text: Familia mea
+    feedback: Aceasta este în domeniul obligațiilor omului față de sine și de semeni.
+    misconception: domenii-confuzie
+  - id: c
+    text: Ziua recunoștinței de toamnă
+    feedback: Aceasta este o sărbătoare, deci aparține domeniului „Mari sărbători creștine”.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Modalitățile de recunoștință ale oamenilor” este singura temă a domeniului „Relația omului cu Dumnezeu” la această clasă.
+  review_card: true
+serves:
+- III.CS.3.1
+- III.CS.3.2
+- III.CS.1.1
+- III.CS.1.3

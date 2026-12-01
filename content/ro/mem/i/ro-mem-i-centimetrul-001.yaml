@@ -1,0 +1,119 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-i
+grade: I
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-i-centimetrul-001
+title: 'Măsurăm cu rigla: centimetrul'
+concepts:
+- mem.lungime
+misconceptions:
+- id: citeste-doar-capatul
+  description: Elevul citește doar capătul final și uită de punctul de început.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - I.CS.6.4
+  difficulty: 1
+  prompt: Cu ce măsori lungimea unui creion?
+  options:
+  - id: a
+    text: Cu cântarul
+    feedback: Cântarul măsoară masa, nu lungimea.
+  - id: b
+    text: Cu ceasul
+    feedback: Ceasul măsoară timpul.
+  - id: c
+    text: Cu rigla
+  answer:
+    correct:
+    - c
+  on_correct: Lungimea se măsoară cu rigla, în centimetri.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - I.CS.6.4
+  difficulty: 2
+  prompt: Un creion începe la semnul 3 al riglei și se termină la semnul 11. Cât măsoară, în cm?
+  answer:
+    value: 8
+  verify:
+    sympy: 11-3
+  hints:
+  - Creionul nu începe de la 0.
+  - Câți centimetri sunt între 3 și 11?
+  on_correct: 11 − 3 = 8 cm.
+  on_wrong:
+  - match: 11
+    feedback: 11 arată unde se termină, nu cât este de lung. Scade punctul de început.
+    misconception: citeste-doar-capatul
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - I.CS.6.4
+  difficulty: 2
+  prompt: Pui cap la cap două rigle de câte 20 cm. Cât măsoară împreună, în cm?
+  answer:
+    value: 40
+  verify:
+    sympy: 2*20
+  hints:
+  - Adună lungimile celor două rigle.
+  - 20 + 20.
+  on_correct: 20 + 20 = 40 cm.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - I.CS.6.4
+  prompt: Centimetrul (cm) este unitatea cu care măsurăm lungimi mici. Punem capătul obiectului la 0 și citim unde se termină. Dacă pornim din alt loc, scădem.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - I.CS.6.4
+  difficulty: 2
+  prompt: Un șnur are 25 cm. Tai din el 9 cm. Cât rămâne, în cm?
+  answer:
+    value: 16
+  verify:
+    sympy: 25-9
+  hints:
+  - Cât mai rămâne după ce tai o parte?
+  - Scade lungimea tăiată din lungimea totală.
+  on_correct: 25 − 9 = 16 cm.
+  on_wrong:
+  - match: 34
+    feedback: Ai adunat în loc să scazi.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - I.CS.6.4
+  difficulty: 3
+  prompt: Trei bețe au lungimile 8 cm, 9 cm și 7 cm. Puse cap la cap, cât măsoară, în cm?
+  answer:
+    value: 24
+  verify:
+    sympy: 8+9+7
+  hints:
+  - Cap la cap înseamnă că lungimile se adună.
+  - Adună pe rând cele trei numere.
+  on_correct: 8 + 9 + 7 = 24 cm.
+serves:
+- I.CS.6.4

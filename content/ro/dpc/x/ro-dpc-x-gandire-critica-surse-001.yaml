@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-dpc-x-gandire-critica-surse-001
+title: 'Gândirea critică: evaluarea unei surse'
+lang: ro
+programme: ro-dpc-tc-x
+grade: X
+concepts:
+- dpc.x-d2-2
+serves:
+- X.CS.2.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: sursa-autoritate
+  description: Elevul consideră orice informație online corectă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: 'Găsești o știre senzațională fără autor și fără sursă. Primul pas rațional este:'
+  options:
+  - id: a
+    text: să verifici informația în surse independente
+  - id: b
+    text: s-o distribui imediat
+    feedback: Riști să răspândești o informație falsă.
+    misconception: sursa-autoritate
+  - id: c
+    text: s-o consideri adevărată dacă are multe aprecieri
+    feedback: Popularitatea nu garantează adevărul.
+    misconception: sursa-autoritate
+  answer:
+    correct:
+    - a
+  on_correct: Verificarea înainte de distribuire.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Care indicii cresc și care scad încrederea într-o sursă?
+  items:
+  - id: i1
+    text: autor identificabil
+  - id: i2
+    text: trimiteri la surse verificabile
+  - id: i3
+    text: titlu exagerat și emoțional
+  - id: i4
+    text: lipsa oricărei date
+  categories:
+  - id: c1
+    text: cresc încrederea
+  - id: c2
+    text: scad încrederea
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Transparența crește credibilitatea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: '**Gândirea critică** înseamnă analiza surselor: cine a scris, cu ce scop, pe ce dovezi, ce spun alte surse. Distingem **faptele** de **opinii**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Care enunț este un fapt verificabil?
+  options:
+  - id: a
+    text: Apa fierbe la 100 °C la presiune normală.
+  - id: b
+    text: Fizica este cea mai interesantă materie.
+    feedback: Este o opinie.
+  - id: c
+    text: Toți elevii ar trebui să iubească matematica.
+    feedback: Este o opinie.
+  answer:
+    correct:
+    - a
+  on_correct: Faptele pot fi verificate.
+  review_card: true

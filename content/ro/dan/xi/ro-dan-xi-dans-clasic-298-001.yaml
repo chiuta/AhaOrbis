@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-clasic-298-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-dans-clasic-298-001
+title: 'Structura programei: Dans clasic, clasa a XI-a'
+concepts:
+- dan.dans-clasic-298-xi-d1-1
+- dan.dans-clasic-298-xi-d2-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care dintre aceste coduri de competențe specifice ale clasei a XI-a (disciplina Dans clasic) se grupează sub CG.1, «Operarea cu elemente de limbaj corporal specifice dansului clasic, în abordarea partiturii coregrafice»?
+  options:
+  - id: a
+    text: XI.CS.2.3
+    feedback: Codul acesta aparține lui CG.2 («Receptarea mesajelor exprimate în diferite contexte, printr-un demers artistic intenționat»), nu lui CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: XI.CS.1.1
+  - id: c
+    text: XI.CS.3.1
+    feedback: Codul acesta aparține lui CG.3 («Caracteristici spațio-temporale a exercițiilor de antrenament în dansul clasic»), nu lui CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Așa este: în codul XI.CS.1.1 («Aprofundarea elementelor coregrafice care influențează adoptarea unui plasament corporal corect»), cifra de după CS indică CG.1.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.3
+  difficulty: 2
+  prompt: În programa de Dans clasic, clasa a XI-a, competențele specifice sub CG.2 sunt numerotate în ordine. Care cod le încheie?
+  options:
+  - id: a
+    text: XI.CS.2.2
+    feedback: 'XI.CS.2.2 nu încheie șirul lui CG.2: ultimul este XI.CS.2.3.'
+  - id: b
+    text: XI.CS.2.3
+  - id: c
+    text: XI.CS.2.1
+    feedback: 'XI.CS.2.1 nu încheie șirul lui CG.2: ultimul este XI.CS.2.3.'
+  answer:
+    correct:
+    - b
+  on_correct: XI.CS.2.3 («Receptarea mesajelor exprimate în diferite contexte, printr-un demers artistic intenționat») este ultima competență specifică a lui CG.2 în clasa a XI-a.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  prompt: 'Programa de **Dans clasic** pentru clasa a XI-a leagă fiecare competență specifică de o singură competență generală. În total sunt 3 competențe generale și 9 competențe specifice. Cheia este codul: în XI.CS.2.2, „2” arată CG.2, iar „2” este numărul de ordine în interiorul ei. Disciplina are 2 ore pe săptămână în clasa a XI-a.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.3.3
+  difficulty: 3
+  prompt: 'La Dans clasic, în clasa a XI-a, unei competențe specifice i se atribuie codul XI.CS.3.3: «Manifestarea atitudinii de fair-play și etică profesională în contextul coregrafic». Cărei competențe generale îi aparține?'
+  options:
+  - id: a
+    text: Utilizarea variabilelor spațiale în limbajul specific dansului clasic
+  - id: b
+    text: Utilizarea vocabularului dansului clasic, în situații de comunicare verbală
+    feedback: Aceasta este CG.2; XI.CS.3.3 se leagă de CG.3.
+    misconception: cg-confundata
+  - id: c
+    text: Operarea cu elemente de limbaj corporal specifice dansului clasic, în abordarea partiturii coregrafice
+    feedback: Aceasta este CG.1; XI.CS.3.3 se leagă de CG.3.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, XI.CS.3.3 se leagă de CG.3: «Utilizarea variabilelor spațiale în limbajul specific dansului clasic».'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.2.2
+- XI.CS.2.3
+- XI.CS.3.3

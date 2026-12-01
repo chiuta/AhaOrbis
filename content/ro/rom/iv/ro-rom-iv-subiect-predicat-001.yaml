@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-iv-subiect-predicat-001
+title: Subiect și predicat
+misconceptions:
+- id: subiect-predicat-confuzie
+  description: Elevul confundă subiectul cu predicatul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.4.1
+  difficulty: 1
+  prompt: În propoziția **Ana citește o carte.** cine face acțiunea?
+  options:
+  - id: a
+    text: citește
+    feedback: „Citește” este acțiunea, adică predicatul.
+    misconception: subiect-predicat-confuzie
+  - id: b
+    text: o carte
+    feedback: „O carte” arată ce citește Ana, nu cine face acțiunea.
+  - id: c
+    text: Ana
+  answer:
+    correct:
+    - c
+  on_correct: 'Cel care face acțiunea este subiectul: Ana.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IV.CS.4.1
+  difficulty: 1
+  prompt: În propoziția **Elevii scriu tema.** care cuvânt este predicatul?
+  options:
+  - id: a
+    text: Elevii
+    feedback: „Elevii” este subiectul.
+    misconception: subiect-predicat-confuzie
+  - id: b
+    text: scriu
+  - id: c
+    text: tema
+    feedback: „Tema” arată ce scriu elevii; predicatul spune ce fac ei.
+  answer:
+    correct:
+    - b
+  on_correct: 'Predicatul spune ce face subiectul: scriu.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.4.1
+  prompt: '**Subiectul** arată cine face acțiunea (*Ana*). **Predicatul** arată ce face subiectul (*citește*). Întreabă: **Cine?** pentru subiect și **Ce face?** pentru predicat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IV.CS.4.1
+  difficulty: 1
+  prompt: În propoziția **Pisica doarme pe covor.** care este subiectul?
+  options:
+  - id: a
+    text: doarme
+    feedback: „Doarme” este predicatul.
+    misconception: subiect-predicat-confuzie
+  - id: b
+    text: pe covor
+    feedback: „Pe covor” arată locul, nu cine face acțiunea.
+  - id: c
+    text: Pisica
+  answer:
+    correct:
+    - c
+  on_correct: Subiectul este „Pisica”.
+  review_card: true
+concepts:
+- rom.iv-subiect-predicat
+serves:
+- IV.CS.4.1

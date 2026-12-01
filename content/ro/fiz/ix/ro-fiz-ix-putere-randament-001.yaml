@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-ix-putere-randament-001
+title: Puterea mecanică și randamentul
+lang: ro
+programme: ro-fiz-tc-ix
+grade: IX
+concepts:
+- fiz.putere-randament
+serves:
+- IX.CS.3.4
+- IX.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: putere-lucru
+  description: Elevul confundă puterea cu lucrul mecanic.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.4
+  difficulty: 1
+  prompt: Două motoare ridică aceeași greutate la aceeași înălțime, dar unul în 10 s și celălalt în 20 s. Care are putere mai mare?
+  options:
+  - id: a
+    text: cel care a lucrat 20 s
+    feedback: Același lucru mecanic efectuat într-un timp mai lung înseamnă putere mai mică, nu mai mare.
+  - id: b
+    text: cel care a lucrat 10 s
+  - id: c
+    text: au aceeași putere
+    feedback: Lucrul este egal, dar timpul diferă.
+    misconception: putere-lucru
+  answer:
+    correct:
+    - b
+  on_correct: P = L/t.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.4
+  difficulty: 1
+  prompt: Un motor efectuează **600 J** în **20 s**. Ce putere dezvoltă, în W?
+  answer:
+    value: 30
+  verify:
+    sympy: 600/20
+  hints:
+  - Folosește $P = L/t$.
+  on_correct: P = 600/20 = 30 W.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.4
+  prompt: '**Puterea mecanică** $P = L/t$ se măsoară în **watt** (W). **Randamentul** $\eta = L_{util}/L_{consumat}$ este mereu mai mic decât 1 în sistemele reale.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.4.2
+  difficulty: 2
+  prompt: Un motor consumă **100 J** și furnizează **80 J** de lucru util. Care este randamentul, în procente?
+  answer:
+    value: 80
+  verify:
+    sympy: 80/100*100
+  hints:
+  - Împarte lucrul util la cel consumat.
+  on_correct: $\eta = 80/100 = 0{,}8 = 80\%$.
+  review_card: true

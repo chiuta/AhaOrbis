@@ -1,0 +1,132 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-taragot-320-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Taragot, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Taragot, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 320 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 320
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 320) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give 3 h Instrument principal and 2 h Instrument secundar (classes IX–XII; annex introduction). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item. Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Dobândirea unor tehnici avansate
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Identificarea caracteristicilor muzicale din diferite zone, în piesele interpretate
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Aprofundarea deprinderilor de utilizare a elementelor e limbaj muzical
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Interpretarea pieselor muzicale din diferite zone, respectând caracterul și stilul zonal
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Aprofundarea deprinderilor interpretative
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Pregătirea de către profesor a elevului pentru comunicarea cu publicul în timpul prestației artistice
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - Controlul respirației în timpul interpretării
+  - Tehnica articulării sunetelor prin utilizarea staccato-ului
+  - Tehnica utilizării legato-ului
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - Apogiatura - element de ornamentare specific folclorului românesc
+  - Mordentul – element de ornamentare specific folclorului românesc
+  - Trilul – element de ornamentare specific folclorului românesc
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - Repertoriu folcloric de dificultate medie
+  - Audierea critică a unor interpretări consacrate
+concepte:
+- id: ins.taragot-320-xi-d1-1
+  domain: D1
+  title: Controlul respirației în timpul interpretării
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  covers:
+  - D1.1
+- id: ins.taragot-320-xi-d1-2
+  domain: D1
+  title: Tehnica articulării sunetelor prin utilizarea staccato-ului
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.2
+- id: ins.taragot-320-xi-d1-3
+  domain: D1
+  title: Tehnica utilizării legato-ului
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.3
+- id: ins.taragot-320-xi-d2-1
+  domain: D2
+  title: Apogiatura - element de ornamentare specific folclorului românesc
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.1
+- id: ins.taragot-320-xi-d2-2
+  domain: D2
+  title: Mordentul – element de ornamentare specific folclorului românesc
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.2
+- id: ins.taragot-320-xi-d2-3
+  domain: D2
+  title: Trilul – element de ornamentare specific folclorului românesc
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.3
+- id: ins.taragot-320-xi-d3-1
+  domain: D3
+  title: Repertoriu folcloric de dificultate medie
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D3.1
+- id: ins.taragot-320-xi-d3-2
+  domain: D3
+  title: Audierea critică a unor interpretări consacrate
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.2

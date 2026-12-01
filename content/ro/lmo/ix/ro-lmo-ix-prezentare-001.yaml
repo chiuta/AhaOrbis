@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-int2d-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-prezentare-001
+title: Hello! My name is… – prima prezentare
+concepts:
+- lmo.int2d-d3-2
+misconceptions:
+- id: salut-raspuns
+  description: Elevul confundă formula de prezentare cu răspunsul la *How are you?* sau alege o replică nepotrivită situației.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: Cum te prezinți la prima întâlnire?
+  options:
+  - id: a
+    text: My name is Ana.
+  - id: b
+    text: I am fine, thank you.
+    feedback: Așa răspunzi la *How are you?*, nu când te prezinți.
+    misconception: salut-raspuns
+  - id: c
+    text: Goodbye.
+    feedback: '*Goodbye* este o formulă de rămas-bun.'
+  answer:
+    correct:
+    - a
+  on_correct: '*My name is …* este formula de prezentare.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: Sortează formulele.
+  items:
+  - id: i1
+    text: Hello
+  - id: i2
+    text: Good morning
+  - id: i3
+    text: Goodbye
+  - id: i4
+    text: See you later
+  categories:
+  - id: c1
+    text: salut
+  - id: c2
+    text: rămas-bun
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: '*Hello* și *Good morning* deschid conversația; *Goodbye* și *See you later* o încheie.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.4
+  prompt: 'Prezentare scurtă: **Hello! My name is … I am from … Nice to meet you.** Dacă ți se spune *How are you?*, răspunzi: **I am fine, thank you. And you?**'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: 'Cineva te întreabă: *How are you?* Ce răspunzi?'
+  options:
+  - id: a
+    text: My name is Ana.
+    feedback: Așa te prezinți, nu răspunzi la *How are you?*.
+    misconception: salut-raspuns
+  - id: b
+    text: I am fine, thank you.
+  - id: c
+    text: Yes, please.
+    feedback: '*Yes, please* acceptă o ofertă.'
+    misconception: salut-raspuns
+  answer:
+    correct:
+    - b
+  on_correct: Răspunsul firesc la *How are you?*.
+  review_card: true
+serves:
+- IX.CS.2.4

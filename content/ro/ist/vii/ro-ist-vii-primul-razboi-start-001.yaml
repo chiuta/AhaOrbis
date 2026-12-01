@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-vii-primul-razboi-start-001
+title: Începutul Primului Război Mondial
+lang: ro
+programme: ro-ist-gimnaziu-vii
+grade: VII
+concepts:
+- ist.d1-2
+serves:
+- VII.CS.1.2
+- VII.CS.2.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: razboi-eveniment-gresit
+  description: Elevul confundă evenimentul care a declanșat Primul Război Mondial cu evenimente din alte epoci.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.2
+  difficulty: 1
+  prompt: Care eveniment a declanșat imediat Primul Război Mondial?
+  options:
+  - id: a
+    text: căderea Zidului Berlinului și reunificarea Germaniei
+    feedback: Zidul Berlinului a căzut în 1989, iar Germania s-a reunificat în 1990.
+    misconception: razboi-eveniment-gresit
+  - id: b
+    text: asasinarea arhiducelui Franz Ferdinand la Sarajevo
+  - id: c
+    text: Conferința de la Yalta dintre marii aliați
+    feedback: Conferința de la Yalta a avut loc în 1945, spre sfârșitul celui de-al Doilea Război Mondial.
+    misconception: razboi-eveniment-gresit
+  answer:
+    correct:
+    - b
+  on_correct: Asasinatul din 28 iunie 1914 a declanșat războiul.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.1.2
+  difficulty: 2
+  prompt: Care a fost o cauză profundă a războiului?
+  options:
+  - id: a
+    text: rivalități între marile puteri și sistemele de alianțe
+  - id: b
+    text: invenția radioului și a telegrafului fără fir
+    feedback: Nu este cauza principală.
+  - id: c
+    text: apariția democrației în Grecia Antichității
+    feedback: Nu este legată.
+  answer:
+    correct:
+    - a
+  on_correct: 'Războiul a avut cauze multiple: alianțe, rivalități și naționalisme.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.2.1
+  prompt: Primul Război Mondial a început în **1914** și s-a încheiat în **1918**. Cauzele includ alianțe militare, naționalisme, rivalități coloniale și economice; asasinatul de la Sarajevo a fost **cauza imediată**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.1.2
+  difficulty: 2
+  prompt: Care sunt cele două mari alianțe ale începutului războiului?
+  options:
+  - id: a
+    text: NATO și Pactul de la Varșovia
+    feedback: Sunt alianțe ale Războiului Rece.
+  - id: b
+    text: Antanta și Puterile Centrale
+  - id: c
+    text: Liga Națiunilor și ONU
+    feedback: Sunt organizații internaționale.
+  answer:
+    correct:
+    - b
+  on_correct: Antanta și Puterile Centrale erau cele două tabere.
+  review_card: true

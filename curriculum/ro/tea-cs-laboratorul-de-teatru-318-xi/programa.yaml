@@ -1,0 +1,154 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-laboratorul-de-teatru-318-xi
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Laboratorul de teatru, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Laboratorul de teatru, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 318 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 318
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 11 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 318) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared with the page layout. Weekly hours (2) read from the budget-of-time table of the annex. Reviewer needed: a specialty teacher of this discipline. Re-audited on 2026-12-01 against the page layout of the source: domains are the printed content-table rows and items their first-level bullets (3 domains, 21 items; page headers, specialisation-column text and the repertoire tables are not content); concept-to-CS links are assigned by theme (project layer), no longer a rotation."
+  hours_per_week:
+    XI: 2
+competente_generale:
+- id: CG.1
+  text: Recunoașterea și utilizarea adecvată a elementelor și mijloacelor de expresie scenică în contextul unui laborator teatral
+- id: CG.2
+  text: Înțelegerea și utilizarea adecvată a conceptelor și limbajelor specifice artei teatrale
+- id: CG.3
+  text: Exprimarea de opinii civice în crearea de scenarii dramatice
+- id: CG.4
+  text: Dezvoltarea abilităților de lucru într-o echipă teatrală
+- id: CG.5
+  text: Manifestarea responsabilității față de societate prin realizarea unui spectacol de teatru cu și pentru adolescenți
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Vizionarea și analiza de spectacole
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Aplicarea noțiunilor și principiilor în cadrul laboratorului teatral
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Identificarea elementelor de bază ale limbajului scenic (11)
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Conștientizarea traseului de evoluție de la imaginație la empatie prin arta actorului
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Aplicarea conceptelor, teoriilor și metodelor analizei textului dramatic în procesul creației scenice
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Identificarea problemelor sociale cu valoare teatrală
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Dezvoltarea competențelor de creație artistică și colaborare
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Elaborarea de lucrări/activități practice cu utilizarea principiilor și metodelor în domeniul artelor spectacolului
+- id: XI.CS.5.1
+  cg: CG.5
+  text: Înțelegerea limbajului regizoral în arta teatrului
+- id: XI.CS.5.2
+  cg: CG.5
+  text: Utilizarea elementelor de scenografie, coregrafie și multi-media în construcția spectacolului de teatru
+- id: XI.CS.5.3
+  cg: CG.5
+  text: Elaborarea de lucrări/ activități practice cu utilizarea principiilor și metodelor acumulate
+domenii:
+- id: D1
+  area: Arte
+  title: Emoția în teatru
+  items:
+  - empatie față de colegii mei
+  - jocuri teatrale - Emoțiile pozitive, emoțiile negative
+  - evoluție de la conflict la rezolvarea de probleme
+  - exprimare verbală în public
+  - jocuri de stimulare a expresivității corporale în comunicarea scenică
+  - 'reacții scenice: cauză - efect'
+- id: D2
+  area: Arte
+  title: Scriere creativă
+  items:
+  - analiza lumii înconjurătoare ca inspirație pentru scenariul dramatic
+  - „eu vs alți oameni”, „acest spațiu vs. alte spații”, „acest univers vs. alte universuri”
+  - 'lectură: Autori clasici în viziunea adolescentului de azi'
+  - 'jocuri teatrale: Tipologii de oameni și personaje dramatice'
+  - 'jocuri teatrale: Tipologiile feminine în literatură, sursă de inspirație'
+  - 'jocuri teatrale: Figuri masculine, figuri legendare, eroul, non eroul'
+  - 'jocuri teatrale: Personaje pozitive, personaje negative'
+  - 'sscriere dramatică: scenariul dramatic ca formă de conștientizare a problemelor sociale'
+- id: D3
+  area: Arte
+  title: Structură spectacol de teatru
+  items:
+  - arta regizorului și organizarea scenică. Conceptul de repetiție
+  - arta actorului și crearea rolului
+  - arta scenografiei ca formă de expresie scenică
+  - muzica și ritmul. Elemente esențiale în spectacolul de teatru
+  - creativitate corporală în spațiul scenic
+  - 'ședințe de analiză: Spectatorul, principalul partener de dialog'
+  - 'ședințe de analiză: Teatrul – artă participativă'
+concepte:
+- id: tea.laboratorul-de-teatru-318-xi-d1-1
+  domain: D1
+  title: Emoția în teatru
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  - XI.CS.2.2
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+- id: tea.laboratorul-de-teatru-318-xi-d2-1
+  domain: D2
+  title: Scriere creativă
+  serves:
+  - XI.CS.3.1
+  - XI.CS.3.2
+  - XI.CS.4.1
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  - D2.6
+  - D2.7
+  - D2.8
+- id: tea.laboratorul-de-teatru-318-xi-d3-1
+  domain: D3
+  title: Structură spectacol de teatru
+  serves:
+  - XI.CS.1.2
+  - XI.CS.4.2
+  - XI.CS.5.1
+  - XI.CS.5.2
+  - XI.CS.5.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  - D3.5
+  - D3.6
+  - D3.7

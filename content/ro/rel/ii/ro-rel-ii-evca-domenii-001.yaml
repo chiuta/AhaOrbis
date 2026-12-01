@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-evca-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10evcaii-d2-3
+- rel.z10evcaii-d1-4
+- rel.z10evcaii-d2-5
+- rel.z10evcaii-d3-4
+- rel.z10evcaii-d4-3
+- rel.z10evcaii-d2-1
+- rel.z10evcaii-d3-1
+id: ro-rel-ii-evca-domenii-001
+title: 'Domeniile programei, clasa a II-a: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - II.CS.3.1
+  difficulty: 1
+  prompt: În programa de Religie (cultul evanghelic C.A., clasa a II-a), tema «Iertarea celor care ne fac rău» este așezată în domeniul...
+  options:
+  - id: a
+    text: Relația omului cu Dumnezeu
+    feedback: 'Nu: «Iertarea celor care ne fac rău» nu este în domeniul «Relația omului cu Dumnezeu». Caută-l în «Obligațiile omului față de sine, față de semeni și față de lumea creată».'
+    misconception: domeniu-confuz
+  - id: b
+    text: Omul, copilul lui Dumnezeu
+    feedback: 'Nu: «Iertarea celor care ne fac rău» nu este în domeniul «Omul, copilul lui Dumnezeu». Caută-l în «Obligațiile omului față de sine, față de semeni și față de lumea creată».'
+    misconception: domeniu-confuz
+  - id: c
+    text: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  answer:
+    correct:
+    - c
+  on_correct: Tema «Iertarea celor care ne fac rău» aparține domeniului «Obligațiile omului față de sine, față de semeni și față de lumea creată».
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - II.CS.3.1
+  - II.CS.2.1
+  difficulty: 2
+  prompt: Așază fiecare temă în domeniul din programă căruia îi aparține.
+  items:
+  - id: i1
+    text: Dumnezeu ne iartă greșelile
+  - id: i2
+    text: Rezolvarea conflictelor prin iubire
+  - id: i3
+    text: Rugăciunile de mulțumire și de laudă aduse lui Dumnezeu
+  - id: i4
+    text: Anul Nou
+  categories:
+  - id: c1
+    text: Omul, copilul lui Dumnezeu
+  - id: c2
+    text: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  - id: c3
+    text: Relația omului cu Dumnezeu
+  - id: c4
+    text: Mari sărbători creștine
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: «Dumnezeu ne iartă greșelile» → «Omul, copilul lui Dumnezeu»; «Rezolvarea conflictelor prin iubire» → «Obligațiile omului față de sine, față de semeni și față de lumea creată»; «Rugăciunile de mulțumire și de laudă aduse lui Dumnezeu» → «Relația omului cu Dumnezeu»; «Anul Nou» → «Mari sărbători creștine».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - II.CS.3.1
+  prompt: 'Ține minte structura programei de Religie (cultul evanghelic C.A., clasa a II-a): domeniile sunt «Omul, copilul lui Dumnezeu», «Obligațiile omului față de sine, față de semeni și față de lumea creată», «Relația omului cu Dumnezeu», «Mari sărbători creștine». Sub **Obligațiile omului față de sine, față de semeni și față de lumea creată** stau 5 teme, între care Oamenii își arată iubirea unii față de alții; Recunoștința față de cei care ne fac bine; Iertarea celor care ne fac rău; Ajutorul dat prietenilor....'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - II.CS.1.1
+  difficulty: 3
+  prompt: 'Numără temele: câte se află în domeniul «Relația omului cu Dumnezeu» din programa de Religie (cultul evanghelic C.A., clasa a II-a)?'
+  options:
+  - id: a
+    text: '5'
+  - id: b
+    text: '6'
+    feedback: 'Numără temele domeniului din programă: sunt 5, nu 6.'
+    misconception: domeniu-confuz
+  - id: c
+    text: '4'
+    feedback: 'Numără temele domeniului din programă: sunt 5, nu 4.'
+    misconception: domeniu-confuz
+  answer:
+    correct:
+    - a
+  on_correct: Domeniul «Relația omului cu Dumnezeu» are 5 teme în programă.
+  review_card: true
+serves:
+- II.CS.1.1
+- II.CS.2.1
+- II.CS.3.1

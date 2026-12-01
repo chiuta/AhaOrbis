@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-litcopii-002-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-litera-copii-trasaturi-001
+title: Trăsăturile literaturii pentru copii
+concepts:
+- ped.v1a002x-d1-1
+misconceptions:
+- id: confuzie-litera
+  description: Elevul nu distinge textele potrivite copiilor mici (limbaj accesibil, imaginație, acțiune concretă) de cele nepotrivite.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care dintre aceste texte este scris special pentru cititori foarte tineri și are, de obicei, limbaj accesibil și imaginație bogată?
+  options:
+  - id: a
+    text: Un basm cu animale care vorbesc
+  - id: b
+    text: Un contract de muncă standard
+    feedback: Este un text funcțional, nu literatură pentru copii.
+    misconception: confuzie-litera
+  - id: c
+    text: Un articol de lege din Codul civil
+    feedback: Este un text normativ, fără imaginație literară.
+    misconception: confuzie-litera
+  answer:
+    correct:
+    - a
+  on_correct: Basmul și povestirea cu animale folosesc limbaj accesibil și imaginație.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Potrivește specia literară cu descrierea ei.
+  left:
+  - id: l1
+    text: Basm
+  - id: l2
+    text: Fabulă
+  - id: l3
+    text: Ghicitoare
+  right:
+  - id: r1
+    text: narațiune fantastică, cu personaje supranaturale și victoria binelui
+  - id: r2
+    text: scurtă poveste cu animale, cu învățătură morală
+  - id: r3
+    text: text scurt în care un obiect este descris indirect
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Fiecare specie are trăsături proprii, utile la alegerea textelor pentru copii.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  prompt: 'Literatura pentru copii cuprinde texte alese după vârstă: **limbaj accesibil**, imaginație, personaje ușor de urmărit și, adesea, o **învățătură morală**. Educatorul sau învățătorul alege textele după nivelul de înțelegere al copiilor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 2
+  prompt: Alegi o poveste pentru copii de 4–5 ani. Ce criteriu este cel mai potrivit?
+  options:
+  - id: a
+    text: Multe cuvinte rare, ca să învețe vocabular dificil
+    feedback: Un text prea greu nu poate fi urmărit de copiii mici.
+    misconception: confuzie-litera
+  - id: b
+    text: Un subiect abstract, fără personaje
+    feedback: Copiii mici au nevoie de personaje și acțiune concretă.
+    misconception: confuzie-litera
+  - id: c
+    text: Limbaj simplu și acțiune ușor de urmărit
+  answer:
+    correct:
+    - c
+  on_correct: Textul se alege după vârsta și nivelul de înțelegere al copiilor.
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

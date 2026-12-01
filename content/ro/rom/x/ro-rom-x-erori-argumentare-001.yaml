@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-cs-stsoc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-x-erori-argumentare-001
+title: Erori de argumentare
+concepts:
+- rom.ssx-d2-3
+misconceptions:
+- id: popularitate-adevar
+  description: Elevul crede că o idee este adevărată pentru că o susțin mulți oameni.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.3
+  difficulty: 1
+  prompt: „Toată clasa face așa, deci este corect.” Ce lipsește acestui raționament?
+  options:
+  - id: a
+    text: Nimic, deoarece majoritatea are mereu dreptate.
+    feedback: Majoritatea poate greși.
+    misconception: popularitate-adevar
+  - id: b
+    text: Un argument legat de teză; popularitatea nu dovedește adevărul.
+  - id: c
+    text: O concluzie clară la sfârșitul raționamentului.
+    feedback: Concluzia există, dar nu este susținută.
+  answer:
+    correct:
+    - b
+  on_correct: Numărul celor care fac ceva nu este un motiv pentru a o face.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.3.3
+  difficulty: 2
+  prompt: Clasifică enunțurile.
+  items:
+  - id: i1
+    text: Sportul reduce stresul, deci ar trebui mai multe ore de mișcare.
+  - id: i2
+    text: Nu ai dreptate, pentru că ești prea tânăr.
+  - id: i3
+    text: Mulți oameni cred asta, deci este adevărat.
+  - id: i4
+    text: Cercetările arată că somnul consolidează amintirile din timpul zilei, deci somnul ajută învățarea.
+  categories:
+  - id: c1
+    text: argument relevant
+  - id: c2
+    text: eroare de argumentare
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c1
+  on_correct: Un argument aduce un motiv legat de teză; eroarea îl înlocuiește cu un atac sau cu popularitatea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.3
+  prompt: 'O **eroare de argumentare** apare când motivul invocat nu susține teza: argumentul lipsește, este irelevant, termenii nu sunt definiți sau raționamentul este greșit. Recunoașterea lor ne ajută să evaluăm discursul altora.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.3
+  difficulty: 1
+  prompt: Care este un argument relevant pentru teza „Școala ar trebui să înceapă mai târziu”?
+  options:
+  - id: a
+    text: Profesorii ar fi mai relaxați dimineața, la începutul orelor.
+    feedback: Nu se leagă de nevoile elevilor.
+  - id: b
+    text: Adolescenții au nevoie de somn, iar un program mai târziu le-ar îmbunătăți atenția.
+  - id: c
+    text: Așa cred mulți elevi din școala noastră și din altele.
+    feedback: Opinia mulțimii nu este un argument.
+    misconception: popularitate-adevar
+  answer:
+    correct:
+    - b
+  on_correct: Argumentul trebuie să lege teza de un motiv verificabil.
+  review_card: true
+serves:
+- X.CS.3.3

@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-geo-tc-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-geo-xii-aderare-ue-001
+title: Anii extinderilor Uniunii Europene
+concepts:
+- geo.xii-d1-2
+misconceptions:
+- id: an-aderare
+  description: Elevul confundă anul aderării României (2007) cu cel al marii extinderi din 2004.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: În ce an a aderat **România** la Uniunea Europeană?
+  options:
+  - id: a
+    text: '2004'
+    feedback: 2004 este anul marii extinderi spre Europa Centrală, în care România nu a intrat.
+    misconception: an-aderare
+  - id: b
+    text: '2007'
+  - id: c
+    text: '2013'
+    feedback: 2013 este anul aderării Croației.
+  answer:
+    correct:
+    - b
+  on_correct: România a aderat la 1 ianuarie 2007.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.2.2
+  difficulty: 2
+  prompt: Croația a aderat la UE în 2013, România în 2007. Câți ani au trecut între cele două aderări?
+  answer:
+    value: 6
+  verify:
+    sympy: 2013-2007
+  hints:
+  - Scade anul mai mic din cel mai mare.
+  on_correct: $2013-2007=6$ ani.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.2
+  prompt: Uniunea Europeană s-a extins în **valuri**. Marea extindere din **2004** a adus state din Europa Centrală și de Est; **România** și **Bulgaria** au aderat în **2007**; **Croația** în **2013**.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.2.2
+  difficulty: 2
+  prompt: Câți ani au trecut între marea extindere din 2004 și aderarea României din 2007?
+  answer:
+    value: 3
+  verify:
+    sympy: 2007-2004
+  hints:
+  - Diferența dintre cei doi ani.
+  on_correct: $2007-2004=3$ ani.
+  review_card: true
+serves:
+- XII.CS.2.2

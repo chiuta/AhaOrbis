@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-cde-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-sinceritate-002
+title: Sinceritate sau ipocrizie
+concepts:
+- rel.cde-d4-3
+misconceptions:
+- id: sinceritate-duritate
+  description: Elevul crede că sinceritatea înseamnă să spui orice, fără respect pentru celălalt.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: '**Ipocrizia** înseamnă:'
+  options:
+  - id: a
+    text: să spui mereu adevărul, oricât de dur
+    feedback: Aceasta ar fi duritate, nu ipocrizie.
+    misconception: sinceritate-duritate
+  - id: b
+    text: să taci întotdeauna
+    feedback: Tăcerea nu este în sine ipocrizie.
+  - id: c
+    text: să pari altfel decât ești
+  answer:
+    correct:
+    - c
+  on_correct: Ipocrizia este diferența dintre aparență și ce gândești.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: 'Un coleg are greșeli în proiect. Răspunsul sincer și respectuos este:'
+  options:
+  - id: a
+    text: „E groaznic, nu te pricepi.”
+    feedback: Răspunsul este dur și nu ajută.
+    misconception: sinceritate-duritate
+  - id: b
+    text: „E perfect.” (deși nu crezi)
+    feedback: Aceasta este lipsă de sinceritate.
+  - id: c
+    text: „Ideea e bună; hai să corectăm greșelile.”
+  answer:
+    correct:
+    - c
+  on_correct: Sinceritatea se spune cu respect.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: '**Sinceritatea** înseamnă să spui adevărul și să te porți în acord cu ceea ce gândești. **Ipocrizia** înseamnă să pari altfel decât ești. Sinceritatea se spune cu respect: nu înseamnă să rănești pe cineva fără motiv.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Care afirmație este corectă?
+  options:
+  - id: a
+    text: Sinceritatea înseamnă să jignești
+    feedback: Sinceritatea nu cere duritate.
+    misconception: sinceritate-duritate
+  - id: b
+    text: Sinceritatea poate fi spusă cu respect
+  - id: c
+    text: Ipocrizia înseamnă să fii politicos
+    feedback: Politețea nu este ipocrizie.
+  answer:
+    correct:
+    - b
+  on_correct: Sinceritatea și respectul merg împreună.
+  review_card: true
+serves:
+- IX.CS.2.2

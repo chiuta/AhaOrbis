@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-literatura-copii-inv-primar-de-130-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-structura-narativa-primar-130-001
+title: Structura narativă a unui text pentru copii
+concepts:
+- ped.a130-d1-1
+misconceptions:
+- id: structura-ignorata
+  description: Elevul confundă părțile structurii narative (început, mijloc cu punct de cotitură, sfârșit) și rolul fiecăreia.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Într-un text, „Era o dimineață liniștită în sat” are rolul de...
+  options:
+  - id: a
+    text: deznodământ (finalul poveștii).
+    feedback: Deznodământul vine la final.
+    misconception: structura-ignorata
+  - id: b
+    text: punct de cotitură (momentul-cheie).
+    feedback: Nu schimbă acțiunea.
+    misconception: structura-ignorata
+  - id: c
+    text: început (prezintă cadrul).
+  answer:
+    correct:
+    - c
+  on_correct: Propoziția fixează timpul și locul.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează fragmentele pe părți ale textului.
+  items:
+  - id: i1
+    text: Era o dimineață liniștită în sat.
+  - id: i2
+    text: Deodată, podul s-a prăbușit.
+  - id: i3
+    text: De atunci, toți au avut grijă de pod.
+  categories:
+  - id: c1
+    text: început
+  - id: c2
+    text: mijloc
+  - id: c3
+    text: sfârșit
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+  on_correct: Începutul prezintă cadrul, mijlocul aduce întâmplarea-cheie, sfârșitul încheie acțiunea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Poți descrie **structura** unui text narativ: **început**, **mijloc** (cu **punctul de cotitură**) și **sfârșit**. O schemă a acțiunii și a personajelor ajută la înțelegere și la comparare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Punctul de cotitură al acțiunii este momentul în care...
+  options:
+  - id: a
+    text: povestea se termină.
+    feedback: Finalul închide acțiunea.
+    misconception: structura-ignorata
+  - id: b
+    text: se schimbă cursul întâmplărilor.
+  - id: c
+    text: sunt prezentate numele personajelor.
+    feedback: Aceasta ține de început.
+    misconception: structura-ignorata
+  answer:
+    correct:
+    - b
+  on_correct: Punctul de cotitură reorientează acțiunea.
+  review_card: true
+serves:
+- X.CS.1.1

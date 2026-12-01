@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-trompeta-261-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xii-trompeta-261-001
+title: 'Structura programei: Trompetă, clasa a XII-a'
+concepts:
+- ins.trompeta-261-xii-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+- id: cs-alt-cg
+  description: Elevul atribuie unei competențe generale o competență specifică care aparține alteia.
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Câte competențe specifice are programa disciplinei Trompetă (instrument principal, instrument secundar și instrument la alegere) pentru clasa a XII-a?
+  options:
+  - id: a
+    text: '6'
+    feedback: Recitiți lista competențelor specifice; totalul corect este 7.
+    misconception: numar-confundat
+  - id: b
+    text: '8'
+    feedback: Sunt 7, nu 8.
+    misconception: numar-confundat
+  - id: c
+    text: '7'
+  answer:
+    correct:
+    - c
+  on_correct: 'În total: 7.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: 'Care dintre competențele specifice ale clasei a XII-a se leagă de competența generală CG.1: «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale»?'
+  options:
+  - id: a
+    text: Dezvoltarea tehnicii de staccato, dublu staccato și triplu staccato
+  - id: b
+    text: Pregătirea pentru evoluția scenică
+    feedback: Aceasta este XII.CS.2.4, legată de CG.2.
+    misconception: cs-alt-cg
+  - id: c
+    text: Dezvoltarea expresivității și interpretării muzicale
+    feedback: Aceasta este XII.CS.2.1, legată de CG.2.
+    misconception: cs-alt-cg
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: răspunsul este XII.CS.1.2, din grupul lui CG.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'În clasa a XII-a, **Trompetă (instrument principal, instrument secundar și instrument la alegere)** este descrisă prin 7 competențe specifice (CG.1: 3, CG.2: 4). Ca să afli de ce competență generală ține una dintre ele, privește numărul grupului din cod: în XII.CS.1.2 este 1, deci CG.1. Programa prevede 3 ore pe săptămână ca instrument principal. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 3
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XII.CS.1.3: «Dezvoltarea autonomiei în studiu și a disciplinei interpretative»?'
+  options:
+  - id: a
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+    feedback: 'Nu: CG.2 grupează alte competențe specifice decât XII.CS.1.3.'
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+  - id: c
+    text: De amândouă, în egală măsură
+    feedback: Programa asociază XII.CS.1.3 unei singure competențe generale, CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: XII.CS.1.3 se leagă de CG.1.'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.1.3

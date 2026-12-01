@@ -1,0 +1,285 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (CG/CS verbatim from MO nr. 4 bis/8.I.2026).
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-mus-ix
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul musulman, clasele IX–XII, trunchi comun (TC) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Musulman, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 11
+  status: official
+  verification_note: "CG and the class IX CS read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 11); learning-activity examples omitted. Content domains and concept-to-CS links are the project's own layer and were not re-checked against the annex contents table. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served. Content items re-checked verbatim against the text of annex 11, class IX, on 2026-12-01 (items shortened earlier were restored to the official wording; 8 + 10 + 3 items)."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Utilizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei persoane
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Definirea componentelor majore ale identității religioase
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Descrierea elementelor care definesc comunitatea religioasă
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Explicarea caracteristicilor care definesc învățătura de credință islamică
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Identificarea elementelor definitorii ale credințelor și religiilor studiate
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Prezentarea principalelor religii din perspectivă istorică
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Susținerea unor decizii din viața personală în corelare cu valorile religioase
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Sintetizarea valorilor islamice necesare în alegerea unor comportamente adecvate în familie, școală și comunitate
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Sintetizarea rolului valorilor religioase în vederea menținerii solidarității comunitare
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Schițarea/Identificarea/Propunerea de activități și proiecte individuale și de grup, prin raportare la învățăturile islamice
+domenii:
+- id: D1
+  area: Om și societate
+  title: Credința în Islam
+  items:
+  - Sursele cunoașterii în Islam
+  - Importanța credinței în Islam
+  - 'Mesaje din Coran: Versetul 36 din sura Al-Isrā’ și versetul 23 din sura Al-Mulk'
+  - Definiția și originea religiei
+  - Natura umană și religia
+  - Legătura dintre credință și Islam
+  - Caracteristicile principiilor de credință islamică
+  - 'Mesaje din Coran: Versetul 136 din Sura An-Nisā'
+- id: D2
+  area: Om și societate
+  title: Practica religioasă și valorile morale în Islam
+  items:
+  - Rugăciunea și punerea în practică a acesteia
+  - Scopul și importanța rugăciunii în Islam
+  - Obligația rugăciunii în Islam
+  - Principiile de bază ale modului de a ne ruga în Islam
+  - Relația dintre rugăciune și morală în Islam
+  - 'Mesaje din Coran: Versetul 177 din Sura Al-Baqara'
+  - Valorile islamului și originea lor
+  - Rolul și semnificația valorilor religioase în dezvoltarea personalității tinerilor
+  - Valorile fundamentale
+  - 'Mesaje din Coran: Versetele 23–29 din Sura Isrâ'
+- id: D3
+  area: Om și societate
+  title: Civilizația islamică și contribuția ei la umanitate
+  items:
+  - Cultura și civilizația islamică și caracteristicile sale
+  - Influența culturii civilizației islamice în diverse spații geografice
+  - Recunoașterea influențelor civilizației islamice în diferite regiuni ale lumii
+concepte:
+- id: rel.mus-d1-1
+  domain: D1
+  title: Sursele cunoașterii în Islam
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.1
+- id: rel.mus-d1-2
+  domain: D1
+  title: Importanța credinței în Islam
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.mus-d1-1
+- id: rel.mus-d1-3
+  domain: D1
+  title: 'Mesaje din Coran: Versetul 36 din sura Al-Isrā’ și versetul 23 din sura Al-Mulk'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.mus-d1-2
+- id: rel.mus-d1-4
+  domain: D1
+  title: Definiția și originea religiei
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.mus-d1-3
+- id: rel.mus-d1-5
+  domain: D1
+  title: Natura umană și religia
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.mus-d1-4
+- id: rel.mus-d1-6
+  domain: D1
+  title: Legătura dintre credință și Islam
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.mus-d1-5
+- id: rel.mus-d1-7
+  domain: D1
+  title: Caracteristicile principiilor de credință islamică
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.mus-d1-6
+- id: rel.mus-d1-8
+  domain: D1
+  title: 'Mesaje din Coran: Versetul 136 din Sura An-Nisā'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.mus-d1-7
+- id: rel.mus-d2-1
+  domain: D2
+  title: Rugăciunea și punerea în practică a acesteia
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.1
+- id: rel.mus-d2-2
+  domain: D2
+  title: Scopul și importanța rugăciunii în Islam
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.mus-d2-1
+- id: rel.mus-d2-3
+  domain: D2
+  title: Obligația rugăciunii în Islam
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.mus-d2-2
+- id: rel.mus-d2-4
+  domain: D2
+  title: Principiile de bază ale modului de a ne ruga în Islam
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.mus-d2-3
+- id: rel.mus-d2-5
+  domain: D2
+  title: Relația dintre rugăciune și morală în Islam
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.mus-d2-4
+- id: rel.mus-d2-6
+  domain: D2
+  title: 'Mesaje din Coran: Versetul 177 din Sura Al-Baqara'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.mus-d2-5
+- id: rel.mus-d2-7
+  domain: D2
+  title: Valorile islamului și originea lor
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.mus-d2-6
+- id: rel.mus-d2-8
+  domain: D2
+  title: Rolul și semnificația valorilor religioase în dezvoltarea personalității tinerilor
+  serves:
+  - IX.CS.3.1
+  - IX.CS.4.1
+  covers:
+  - D2.8
+  prerequisites:
+  - rel.mus-d2-7
+- id: rel.mus-d2-9
+  domain: D2
+  title: Valorile fundamentale
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D2.9
+  prerequisites:
+  - rel.mus-d2-8
+- id: rel.mus-d2-10
+  domain: D2
+  title: 'Mesaje din Coran: Versetele 23–29 din Sura Isrâ'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.10
+  prerequisites:
+  - rel.mus-d2-9
+- id: rel.mus-d3-1
+  domain: D3
+  title: Cultura și civilizația islamică și caracteristicile sale
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D3.1
+- id: rel.mus-d3-2
+  domain: D3
+  title: Influența culturii civilizației islamice în diverse spații geografice
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.mus-d3-1
+- id: rel.mus-d3-3
+  domain: D3
+  title: Recunoașterea influențelor civilizației islamice în diferite regiuni ale lumii
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.mus-d3-2

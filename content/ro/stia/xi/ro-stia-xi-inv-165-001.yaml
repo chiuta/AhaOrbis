@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stia-cs-stsoc-165-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stia-xi-inv-165-001
+title: Etapele unei investigații științifice
+concepts:
+- stia.cs-stsoc-165-d1-1
+misconceptions:
+- id: concluzie-prima
+  description: 'Elevul nu respectă logica investigației: trage concluzii înainte de date sau observă și modifică variabile fără întrebare și fără control.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Vrei să afli dacă o plantă crește mai bine la lumină. Ce faci mai întâi?
+  options:
+  - id: a
+    text: Scriu concluzia experimentului
+    feedback: Concluzia vine după date.
+    misconception: concluzie-prima
+  - id: b
+    text: Formulez întrebarea și o ipoteză
+  - id: c
+    text: Fotografiez planta de mai multe ori
+    feedback: Fără o întrebare, observațiile nu au direcție.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - b
+  on_correct: Investigația începe cu întrebarea și ipoteza.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele investigației.
+  items:
+  - id: e1
+    text: Întrebare
+  - id: e2
+    text: Ipoteză
+  - id: e3
+    text: Experiment/observație
+  - id: e4
+    text: Colectarea datelor
+  - id: e5
+    text: Concluzie
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Concluzia se formulează numai după ce datele au fost colectate.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: O **ipoteză** este un răspuns provizoriu, care se poate verifica. Într-un experiment schimbi o singură **variabilă**, iar restul rămân constante. **Concluzia** spune dacă datele susțin ipoteza.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: De ce modifici o singură variabilă într-un experiment?
+  options:
+  - id: a
+    text: ca să termini mai repede
+    feedback: Scopul nu este viteza, ci izolarea cauzei unui efect.
+    misconception: concluzie-prima
+  - id: b
+    text: ca să știi ce a produs efectul
+  - id: c
+    text: ca să obții rezultatul dorit
+    feedback: Un experiment verifică ipoteza, nu confirmă ceea ce ne dorim.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - b
+  on_correct: Doar așa poți lega efectul de o cauză.
+  review_card: true
+serves:
+- XI.CS.1.1

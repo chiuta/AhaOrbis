@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-mus-primar-iii
+grade: III
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10diii-d1-5
+id: ro-rel-iii-mus-conditii-001
+title: Cele șase condiții ale credinței
+misconceptions:
+- id: conditii-numar
+  description: Elevul nu știe câte condiții ale credinței există în învățătura islamică.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Câte condiții ale credinței sunt tratate în tema clasei a III-a?
+  options:
+  - id: a
+    text: Șapte
+    feedback: Sunt șase condiții, nu șapte.
+    misconception: conditii-numar
+  - id: b
+    text: Cinci
+    feedback: Sunt șase condiții.
+    misconception: conditii-numar
+  - id: c
+    text: Șase
+  answer:
+    correct:
+    - c
+  on_correct: Tema clasei a III-a este despre cele șase condiții ale credinței.
+  serves:
+  - III.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Care este condiție a credinței (clasa a III-a) și care este temă din clasa a IV-a?
+  items:
+  - id: i1
+    text: A crede în Îngerii lui
+  - id: i2
+    text: A crede în Profeții lui
+  - id: i3
+    text: Prosternarea în fața lui Allah (Namaz)
+  - id: i4
+    text: Pelerinajul la Mecca (Hac)
+  categories:
+  - id: c1
+    text: Condiție a credinței (clasa a III-a)
+  - id: c2
+    text: Temă din clasa a IV-a
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Îngerii și Profeții sunt între condițiile credinței; Namaz și Hac sunt teme din clasa a IV-a.
+  serves:
+  - III.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Tema **Cele șase condiții ale credinței** din clasa a III-a numește, în învățătura islamică, următoarele: a crede în Allah, în Îngerii lui, în Cărțile lui, în Profeții lui, în Ziua Judecății de Apoi și în Soartă.'
+  serves:
+  - III.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre acestea este una dintre cele șase condiții ale credinței?
+  options:
+  - id: a
+    text: A crede în Ziua Judecății de Apoi
+  - id: b
+    text: Pelerinajul la Mecca (Hac)
+    feedback: Aceasta este o temă din clasa a IV-a, nu o condiție a credinței.
+  - id: c
+    text: A crede în Kaaba
+    feedback: Aceasta nu este una dintre cele șase condiții ale credinței.
+  answer:
+    correct:
+    - a
+  on_correct: Ziua Judecății de Apoi este a cincea condiție.
+  serves:
+  - III.CS.3.2
+serves:
+- III.CS.3.2

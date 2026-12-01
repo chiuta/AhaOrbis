@@ -1,0 +1,257 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie reformat CP–II, OMEN 3418/2013 annex 2, copy from krek.ro). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-ref-primar-i
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul reformat, clasa I
+  grades:
+  - I
+  hours_per_week:
+    I: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul reformat, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013 (copie publicată de Biserica Reformată din România, krek.ro)
+    url: https://www.krek.ro/documents/cikkek/1246/01_elokeszito_1_2.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme published on a church site (krek.ro, Biserica Reformată din România). The title page says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013' and 'Aprobată prin ordin al ministrului Nr. 3418/19.03.2013', hence status official; the copy was NOT compared with the Monitorul Oficial / the ministry file. Read for clasa I: the three general competences, the seven specific competences of this class (own column of the three-column table, spelling normalised to comma-below diacritics) and the topic titles of the content table, transcribed by hand from the four domains (headings and main bullets; sub-points abridged where the table runs over several lines). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: I.CS.1.1
+  cg: CG.1
+  text: Descrierea unor aspecte de bază ale credinței religioase, prin apelul la experiența proprie
+- id: I.CS.1.2
+  cg: CG.1
+  text: Identificarea caracteristicilor comportamentale ale unui creștin, pe baza valorificării unor situații din viața de zi cu zi și a exemplelor unor persoane din Biblie
+- id: I.CS.1.3
+  cg: CG.1
+  text: Aplicarea unor reguli de comportament moral-creștin într-o serie de contexte de viață reale sau imaginare
+- id: I.CS.2.1
+  cg: CG.2
+  text: Manifestarea interesului pentru asumarea unor responsabilități în cadrul grupurilor din care face parte
+- id: I.CS.2.2
+  cg: CG.2
+  text: Observarea unor elemente de diversitate în cadrul diferitelor grupuri
+- id: I.CS.3.1
+  cg: CG.3
+  text: Explicarea semnificației unor evenimente religioase din viața comunității
+- id: I.CS.3.2
+  cg: CG.3
+  text: Prezentarea unor sărbători și evenimente cu conținuturi și semnificații religioase, cu incidență asupra vieții familiei și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Sunt copilul lui Dumnezeu
+  items:
+  - Dumnezeu îmi poartă de grijă/ Dumnezeu are grijă de mine
+  - 'Trăiesc într-o familie: am părinți, frați/ surori, bunici, rude'
+  - Am prieteni, tovarăși de joacă, colegi de clasă
+  - Aparțin unei congregații/ biserici, unui grup de copii de la biserică
+  - 'Aparțin unui popor: avem limba maternă, tradiții și obiceiuri, strămoși cu care ne mândrim'
+- id: D2
+  area: om-societate
+  title: Mereu cu Dumnezeu
+  items:
+  - Dumnezeu este cu mine
+  - 'Când lucrez: bucuria/ roadele muncii, ajut acasă și la școală, învăț'
+  - 'Cu ocazia sărbătorilor (atunci când sunt fericit): botezul, cununia, ziua de naștere, consacrarea, sfințirea duminicii, mersul la biserică'
+  - 'În situații de dificultate: atunci când mă tem, atunci când sunt nefericit, sunt bolnav, am pierdut pe cineva sau ceva'
+- id: D3
+  area: om-societate
+  title: În grija lui Dumnezeu
+  items:
+  - Providența lui Dumnezeu mă învață să am grijă de alții și să devin recunoscător
+  - 'Am grijă: de lumea creată; de semenii mei'
+  - 'Sunt recunoscător, de aceea: merg la slujbă/ biserică/ mă închin; mă rog; Îl slăvesc cu cântec pe Dumnezeu'
+- id: D4
+  area: om-societate
+  title: Să sărbătorim împreună!
+  items:
+  - Crăciunul
+  - 'Advent: Dumnezeu asigură ca drumul/ calea lui Iisus să fie pregătită'
+  - 'Nașterea lui Iisus: Dumnezeu a asigurat un loc unde să se nască Iisus'
+  - Paștele
+  - 'Floriile: Dumnezeu a asigurat ca cele vestite și promise să se împlinească'
+  - 'Vinerea Mare: Dumnezeu a asigurat ajutor în timpul suferinței'
+  - 'Paștele: Dumnezeu a avut grijă să trimită crainic/ vestitor'
+concepte:
+- id: rel.z2refi-d1-1
+  domain: D1
+  title: Dumnezeu îmi poartă de grijă/ Dumnezeu are grijă de mine
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z2refi-d1-2
+  domain: D1
+  title: 'Trăiesc într-o familie: am părinți, frați/ surori, bunici, rude'
+  serves:
+  - I.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z2refi-d1-1
+- id: rel.z2refi-d1-3
+  domain: D1
+  title: Am prieteni, tovarăși de joacă, colegi de clasă
+  serves:
+  - I.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z2refi-d1-2
+- id: rel.z2refi-d1-4
+  domain: D1
+  title: Aparțin unei congregații/ biserici, unui grup de copii de la biserică
+  serves:
+  - I.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z2refi-d1-3
+- id: rel.z2refi-d1-5
+  domain: D1
+  title: 'Aparțin unui popor: avem limba maternă, tradiții și obiceiuri, strămoși cu care ne mândrim'
+  serves:
+  - I.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z2refi-d1-4
+- id: rel.z2refi-d2-1
+  domain: D2
+  title: Dumnezeu este cu mine
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z2refi-d2-2
+  domain: D2
+  title: 'Când lucrez: bucuria/ roadele muncii, ajut acasă și la școală, învăț'
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z2refi-d2-1
+- id: rel.z2refi-d2-3
+  domain: D2
+  title: 'Cu ocazia sărbătorilor (atunci când sunt fericit): botezul, cununia, ziua de naștere, consacrarea, sfințirea duminicii, mersul la biserică'
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z2refi-d2-2
+- id: rel.z2refi-d2-4
+  domain: D2
+  title: 'În situații de dificultate: atunci când mă tem, atunci când sunt nefericit, sunt bolnav, am pierdut pe cineva sau ceva'
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z2refi-d2-3
+- id: rel.z2refi-d3-1
+  domain: D3
+  title: Providența lui Dumnezeu mă învață să am grijă de alții și să devin recunoscător
+  serves:
+  - I.CS.1.1
+  - I.CS.2.1
+  covers:
+  - D3.1
+- id: rel.z2refi-d3-2
+  domain: D3
+  title: 'Am grijă: de lumea creată; de semenii mei'
+  serves:
+  - I.CS.1.2
+  - I.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z2refi-d3-1
+- id: rel.z2refi-d3-3
+  domain: D3
+  title: 'Sunt recunoscător, de aceea: merg la slujbă/ biserică/ mă închin; mă rog; Îl slăvesc cu cântec pe Dumnezeu'
+  serves:
+  - I.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z2refi-d3-2
+- id: rel.z2refi-d4-1
+  domain: D4
+  title: Crăciunul
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z2refi-d4-2
+  domain: D4
+  title: 'Advent: Dumnezeu asigură ca drumul/ calea lui Iisus să fie pregătită'
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z2refi-d4-1
+- id: rel.z2refi-d4-3
+  domain: D4
+  title: 'Nașterea lui Iisus: Dumnezeu a asigurat un loc unde să se nască Iisus'
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z2refi-d4-2
+- id: rel.z2refi-d4-4
+  domain: D4
+  title: Paștele
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z2refi-d4-3
+- id: rel.z2refi-d4-5
+  domain: D4
+  title: 'Floriile: Dumnezeu a asigurat ca cele vestite și promise să se împlinească'
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z2refi-d4-4
+- id: rel.z2refi-d4-6
+  domain: D4
+  title: 'Vinerea Mare: Dumnezeu a asigurat ajutor în timpul suferinței'
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.z2refi-d4-5
+- id: rel.z2refi-d4-7
+  domain: D4
+  title: 'Paștele: Dumnezeu a avut grijă să trimită crainic/ vestitor'
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.z2refi-d4-6

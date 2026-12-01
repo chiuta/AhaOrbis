@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-artele-spectacolului-311-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-ix-artele-spectacolului-311-001
+title: 'Structura programei: Artele spectacolului, clasa a IX-a'
+concepts:
+- tea.artele-spectacolului-311-ix-d1-1
+- tea.artele-spectacolului-311-ix-d2-1
+- tea.artele-spectacolului-311-ix-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'În programa de Artele spectacolului (clasa a IX-a), competența specifică IX.CS.1.1 este formulată astfel: «Recunoașterea principalelor forme de spectacol (teatral, coregrafic, muzical, multimedia, cinematografic etc.) din perspectiva mijloacelor expresive utilizate». Cu ce competență generală se leagă?'
+  options:
+  - id: a
+    text: Dezvoltarea capacității de analiză și interpretarea diferitelor forme de spectacol
+    feedback: Aceasta este formularea lui CG.3, dar IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Înțelegerea adecvată a conceptelor și limbajelor specifice artelor spectacolului
+    feedback: Aceasta este formularea lui CG.2, dar IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: în programa de Artele spectacolului, IX.CS.1.1 aparține CG.1, adică «Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Care dintre competențele specifice ale programei de Artele spectacolului (clasa a IX-a) se leagă de CG.1: «Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate»?'
+  options:
+  - id: a
+    text: Compararea diferitele forme de spectacol, explicând diferențele dintre ele
+  - id: b
+    text: Înțelegerea diversității formelor artistice și a influențelor interculturale.
+    feedback: Aceasta este IX.CS.2.3, care se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Recunoașterea rolului pe care îl are tehnologia în spectacolul contemporan
+    feedback: Aceasta este IX.CS.5.1, care se leagă de CG.5, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: IX.CS.1.2 se leagă de CG.1. Împreună cu IX.CS.1.2, aceeași competență generală mai cuprinde: IX.CS.1.1, IX.CS.1.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: 'Programa disciplinei **Artele spectacolului**, clasa a IX-a, are cinci competențe generale și șaptesprezece competențe specifice. Disciplina are 1 oră pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (3 competențe specifice: IX.CS.1.1–IX.CS.1.3); CG.2 (3 competențe specifice: IX.CS.2.1–IX.CS.2.3); CG.3 (3 competențe specifice: IX.CS.3.1–IX.CS.3.3); CG.4 (4 competențe specifice: IX.CS.4.1–IX.CS.4.4); CG.5 (4 competențe specifice: IX.CS.5.1–IX.CS.5.4). Conținutul este organizat în cinci domenii: **Introducere în artele spectacolului**; **Instituțiile de spectacol**; **Elementele de bază ale - T spectacolului de teatru**; **Creatorii de spectacol**; **Limbajul specific al teatrului**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: În programa de Artele spectacolului pentru clasa a IX-a, IX.CS.1.3 se leagă de CG.1. Câte competențe specifice se leagă în total de CG.1?
+  options:
+  - id: a
+    text: două
+    feedback: Programa are trei competențe specifice sub CG.1, nu două.
+  - id: b
+    text: patru
+    feedback: Programa are trei competențe specifice sub CG.1, nu patru.
+  - id: c
+    text: trei
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: CG.1 cuprinde trei competențe specifice, printre care IX.CS.1.3.'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

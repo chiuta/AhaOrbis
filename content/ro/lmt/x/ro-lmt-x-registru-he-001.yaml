@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ebraica-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registru-he-001
+title: 'Alegerea registrului: formal sau informal?'
+concepts:
+- lmt.ebraica-d3-2
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că un singur registru, cel de zi cu zi, se potrivește în orice mesaj.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.2
+  difficulty: 1
+  prompt: Dirigintele îți scrie un e-mail în ebraică, iar tu răspunzi în scris. Cum începi răspunsul?
+  options:
+  - id: a
+    text: לכבוד המחנך, (Stimate domnule diriginte,)
+    misconception: registru-unic
+  - id: b
+    text: נו, מה קורה? (Ei, ce se întâmplă?)
+    feedback: Salut colocvial, nepotrivit pentru un răspuns către un profesor.
+  - id: c
+    text: היי, מה נשמע? (Hei, ce mai faci?)
+    feedback: Este un salut între prieteni, nu o adresare către un profesor.
+    misconception: registru-unic
+  answer:
+    correct:
+    - a
+  on_correct: Un răspuns scris către un profesor începe cu o formulă de adresare politicoasă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.3.2
+  difficulty: 2
+  prompt: Sortează elementele după tipul de mesaj scris în care se potrivesc.
+  items:
+  - id: i1
+    text: formulă de adresare și semnătură completă
+  - id: i2
+    text: emoticoane și abrevieri
+  - id: i3
+    text: cerere formulată într-o propoziție completă, politicoasă
+  - id: i4
+    text: mesaj de un cuvânt, fără punctuație
+  categories:
+  - id: c1
+    text: e-mail către un profesor
+  - id: c2
+    text: mesaj rapid între colegi
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Interacțiunea scrisă oficială cere adresare, propoziții complete și semnătură; mesajele rapide între colegi admit abrevieri și emoticoane.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.2
+  prompt: 'În interacțiunea scrisă, **registrul** rămâne același pe tot parcursul schimbului de mesaje: dacă interlocutorul scrie politicos, răspunzi în același registru. Un răspuns formal are adresare (*לכבוד המחנך,*), răspunsul clar la întrebare, mulțumire și încheiere (*בכבוד רב,*). Între colegi, un mesaj poate fi scurt și colocvial.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.2
+  difficulty: 1
+  prompt: Un profesor îți scrie un mesaj politicos, cu adresare. Cum răspunzi în scris?
+  options:
+  - id: a
+    text: 'Păstrez registrul: adresare, răspuns clar și încheiere'
+    misconception: registru-unic
+  - id: b
+    text: Răspund cu un emoticon și un cuvânt, fără adresare
+    feedback: Un răspuns atât de scurt, fără adresare, nu respectă registrul mesajului primit.
+    misconception: registru-unic
+  - id: c
+    text: Răspund ca unui coleg, cu abrevieri și glume
+    feedback: Tonul colocvial nu se potrivește cu un schimb de mesaje cu un profesor.
+  answer:
+    correct:
+    - a
+  on_correct: Răspunsul se adaptează registrului interlocutorului.
+  review_card: true
+serves:
+- X.CS.3.2

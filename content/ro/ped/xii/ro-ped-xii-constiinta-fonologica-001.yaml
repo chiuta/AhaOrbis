@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-litera-emergenta-004-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-constiinta-fonologica-001
+title: Conștiința fonologică la preșcolari
+concepts:
+- ped.v1a004xii-d3-1
+- ped.v1a004xii-d3-2
+- ped.v1a004xii-d3-4
+misconceptions:
+- id: confuzie-constiinta
+  description: Elevul confundă noțiunile de bază ale lecției.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: Care activitate ajută cel mai direct dezvoltarea conștiinței fonologice a unui preșcolar?
+  options:
+  - id: a
+    text: Copierea unor litere pe un caiet
+    feedback: Aceasta ține de scrierea grafică, nu de conștiința sunetelor.
+    misconception: confuzie-constiinta
+  - id: b
+    text: Bătutul silabelor unui cuvânt din palme
+  - id: c
+    text: Memorarea unei liste de date
+    feedback: Nu se leagă de sunetele limbii.
+    misconception: confuzie-constiinta
+  answer:
+    correct:
+    - b
+  on_correct: Segmentarea cuvintelor în silabe sprijină conștiința fonologică.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Ordonează unitățile după mărime, de la cea mai mare la cea mai mică.
+  items:
+  - id: e1
+    text: propoziția
+  - id: e2
+    text: cuvântul
+  - id: e3
+    text: silaba
+  - id: e4
+    text: sunetul
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Limba orală se poate segmenta în unități tot mai mici.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: '**Conștiința fonologică** este capacitatea de a observa că limba orală se compune din unități: cuvinte, silabe, sunete. Rimele, jocurile cu silabe și cu primul sunet al cuvintelor o dezvoltă înainte de învățarea cititului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Cum poți pregăti un grup de preșcolari pentru învățarea cititului prin joc?
+  options:
+  - id: a
+    text: Cu teste scrise de ortografie
+    feedback: La această vârstă, accentul cade pe oral și joc.
+    misconception: confuzie-constiinta
+  - id: b
+    text: Cu dictări lungi
+    feedback: Dictările nu sunt adecvate vârstei preșcolare.
+    misconception: confuzie-constiinta
+  - id: c
+    text: Cu jocuri de rime și de silabe
+  answer:
+    correct:
+    - c
+  on_correct: Jocurile de rime și silabe pregătesc pentru citit.
+  review_card: true
+serves:
+- XII.CS.2.1

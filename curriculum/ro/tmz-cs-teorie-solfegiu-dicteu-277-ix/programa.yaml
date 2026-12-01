@@ -1,0 +1,268 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-teorie-solfegiu-dicteu-277-ix
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Teorie – Solfegiu – Dicteu, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Teorie – Solfegiu – Dicteu, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 277 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 277
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 277) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), as in the source; they were not compared line by line against the page. Weekly hours (3) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Teorie–solfegiu–dicteu (main discipline of section III) = 3 in every grade. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Identificarea elementelor de limbaj muzical în creațiile abordate
+- id: CG.2
+  text: Operarea cu elemente de limbaj muzical
+- id: CG.3
+  text: Valorificarea creativă a elementelor de limbaj muzical
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Sistematizarea unor elemente de limbaj muzical
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Descifrarea exemplelor muzicale, asocierea semnului cu sunetul
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Recunoașterea auditivă a elementelor de limbaj
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Reprezentarea grafică a elementelor de limbaj
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Aplicarea cunoștințelor de limbaj muzical
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Recunoașterea în creații muzicale a elementelor de limbaj muzical
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Corelarea elementelor de limbaj în compoziții originale
+domenii:
+- id: D1
+  area: Arte
+  title: Sunetul muzical
+  items:
+  - definirea sunetului muzical și a zgomotului
+  - 'proprietăți fizice ale sunetului: frecvența, continuitate în timp, amplitudinea, forma spectrală a vibrației'
+  - 'proprietățile fiziologice ale sunetului muzical: înălțime, durată, intensitate, timbru.'
+- id: D2
+  area: Arte
+  title: Organizarea materialului sonor
+  items:
+  - scara generală sonoră, registre sonore, sistemul octavelor
+  - sisteme de identificare a sunetelor
+- id: D3
+  area: Arte
+  title: Elemente de notație muzicală
+  items:
+  - notația înălțimii
+  - notația duratei
+  - notația intensității
+  - notația timbrului.
+- id: D4
+  area: Arte
+  title: Intervale
+  items:
+  - 'teoria intervalelor: criterii de clasificare'
+- id: D5
+  area: Arte
+  title: Sistemul tonal-funcțional
+  items:
+  - variantele majorului și minorului
+  - acordul de 3 sunete
+  - funcțiile armonice în tonalitate (tonică, dominantă și subdominantă)
+  - 'cadențe tonale: cadența autentică simplă, plagală și autentică compusă.'
+- id: D6
+  area: Arte
+  title: Sistemul modal
+  items:
+  - 'scări modale: bitonii, bicordii, tricordii, tritonii, tetratonii si tetracordii'
+- id: D7
+  area: Arte
+  title: Problematica metro-ritmică
+  items:
+  - elemente constitutive ale ritmului muzical
+  - diviziunea normală și excepțională a valorilor binare
+  - măsurile de 5 și 7 timpi
+  - sincopa simetrică și asimetrică, sincopa falsă, contratimpul, anacruza
+concepte:
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d1-1
+  domain: D1
+  title: definirea sunetului muzical și a zgomotului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  - IX.CS.2.1
+  - IX.CS.2.2
+  - IX.CS.2.3
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D1.1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d1-2
+  domain: D1
+  title: 'proprietăți fizice ale sunetului: frecvența, continuitate în timp, amplitudinea, forma spectrală a vibrației'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d1-1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d1-3
+  domain: D1
+  title: 'proprietățile fiziologice ale sunetului muzical: înălțime, durată, intensitate, timbru.'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d1-2
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d2-1
+  domain: D2
+  title: scara generală sonoră, registre sonore, sistemul octavelor
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d2-2
+  domain: D2
+  title: sisteme de identificare a sunetelor
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d2-1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d3-1
+  domain: D3
+  title: notația înălțimii
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d3-2
+  domain: D3
+  title: notația duratei
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d3-1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d3-3
+  domain: D3
+  title: notația intensității
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.3
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d3-2
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d3-4
+  domain: D3
+  title: notația timbrului.
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.4
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d3-3
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d4-1
+  domain: D4
+  title: 'teoria intervalelor: criterii de clasificare'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d5-1
+  domain: D5
+  title: variantele majorului și minorului
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D5.1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d5-2
+  domain: D5
+  title: acordul de 3 sunete
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D5.2
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d5-1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d5-3
+  domain: D5
+  title: funcțiile armonice în tonalitate (tonică, dominantă și subdominantă)
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D5.3
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d5-2
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d5-4
+  domain: D5
+  title: 'cadențe tonale: cadența autentică simplă, plagală și autentică compusă.'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D5.4
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d5-3
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d6-1
+  domain: D6
+  title: 'scări modale: bitonii, bicordii, tricordii, tritonii, tetratonii si tetracordii'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D6.1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d7-1
+  domain: D7
+  title: elemente constitutive ale ritmului muzical
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d7-2
+  domain: D7
+  title: diviziunea normală și excepțională a valorilor binare
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.2
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d7-1
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d7-3
+  domain: D7
+  title: măsurile de 5 și 7 timpi
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.3
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d7-2
+- id: tmz.teorie-solfegiu-dicteu-277-ix-d7-4
+  domain: D7
+  title: sincopa simetrică și asimetrică, sincopa falsă, contratimpul, anacruza
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D7.4
+  prerequisites:
+  - tmz.teorie-solfegiu-dicteu-277-ix-d7-3

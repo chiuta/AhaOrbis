@@ -1,0 +1,120 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-vii-teorema-lui-thales-001
+title: Teorema lui Thales
+concepts:
+- mat.d6-2
+- mat.d6-5
+misconceptions:
+- id: raport-gresit
+  description: Elevul compară o parte cu întregul în stânga și o parte cu cealaltă parte în dreapta.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.2.6
+  difficulty: 1
+  prompt: În triunghiul ABC, D ∈ AB, E ∈ AC și DE ∥ BC. Care raport este egal cu $\frac{AD}{DB}$?
+  options:
+  - id: a
+    text: $\frac{AE}{AC}$
+    feedback: $\frac{AE}{AC}$ este egal cu $\frac{AD}{AB}$ (parte la întreg), nu cu $\frac{AD}{DB}$ (parte la parte).
+    misconception: raport-gresit
+  - id: b
+    text: $\frac{EC}{AE}$
+    feedback: '$\frac{EC}{AE}$ este inversul raportului corect: segmentele de pe AC trebuie scrise în aceeași ordine ca pe AB (de la A spre C).'
+  - id: c
+    text: $\frac{AE}{EC}$
+  answer:
+    correct:
+    - c
+  on_correct: 'Teorema lui Thales: $\frac{AD}{DB} = \frac{AE}{EC}$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.2.6
+  difficulty: 2
+  prompt: DE ∥ BC, AD = 4, DB = 6, AE = 6. Află EC.
+  answer:
+    value: 9
+  verify:
+    sympy: 6*6/4
+  hints:
+  - Scrie $\frac{AD}{DB} = \frac{AE}{EC}$.
+  - Înlocuiește valorile și rezolvă proporția.
+  on_correct: $\frac{4}{6} = \frac{6}{EC}$, deci EC = 9.
+  on_wrong:
+  - match: 15
+    feedback: 15 vine din $\frac{AD}{AB} = \frac{AE}{EC}$. Rapoartele trebuie să compare aceleași tipuri de segmente.
+    misconception: raport-gresit
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.2.6
+  difficulty: 2
+  prompt: DE ∥ BC, AD = 3, AB = 9, AE = 4. Află AC.
+  answer:
+    value: 12
+  verify:
+    sympy: 4*9/3
+  hints:
+  - Scrie $\frac{AD}{AB} = \frac{AE}{AC}$.
+  - Rezolvă proporția.
+  on_correct: $\frac{3}{9} = \frac{4}{AC}$, deci AC = 12.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.2.6
+  prompt: 'Teorema lui Thales: o paralelă la o latură determină pe celelalte două laturi segmente proporționale. Reciproca spune că, dacă segmentele sunt proporționale, dreapta este paralelă.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.2.6
+  difficulty: 2
+  prompt: Trei drepte paralele determină pe o secantă segmente de 4 cm și 6 cm. Pe altă secantă primul segment are 10 cm. Cât are al doilea?
+  answer:
+    value: 15
+  verify:
+    sympy: 10*6/4
+  hints:
+  - Segmentele corespunzătoare sunt proporționale.
+  - Scrie $\frac{4}{6} = \frac{10}{x}$.
+  on_correct: x = 15 cm.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.2.6
+  - VII.CS.6.6
+  difficulty: 3
+  prompt: Un băț vertical de 2 m are umbra de 3 m. În același moment, umbra unui copac este de 12 m. Ce înălțime are copacul, în m?
+  answer:
+    value: 8
+  verify:
+    sympy: 2*12/3
+  hints:
+  - Razele soarelui sunt paralele, deci rapoartele sunt egale.
+  - Scrie $\frac{2}{3} = \frac{h}{12}$.
+  on_correct: h = 8 m.
+serves:
+- VII.CS.2.6
+- VII.CS.6.6

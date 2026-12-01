@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-viii-evca-domenii-001
+title: Domeniile programei de Religie, clasa a VIII-a
+lang: ro
+programme: ro-rel-evca-gimnaziu-viii
+grade: VIII
+concepts:
+- rel.viii-d1-1
+serves:
+- VIII.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - VIII.CS.1.1
+  difficulty: 1
+  prompt: Care este domeniul numerotat D4 în programa de Religie (cultul evanghelic C.A.) pentru clasa a VIII-a?
+  options:
+  - id: a
+    text: Viața comunității și sărbătorile religioase
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: Acesta este D2, nu D4.
+    misconception: ordine
+  - id: c
+    text: Viața creștinului împreună cu semenii
+    feedback: Acesta este D3, nu D4.
+    misconception: ordine
+  answer:
+    correct:
+    - a
+  on_correct: D4 este „Viața comunității și sărbătorile religioase”, în programa de Religie (cultul evanghelic C.A.) pentru clasa a VIII-a.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Programa de Religie (cultul evanghelic C.A.) pentru clasa a VIII-a își împarte temele pe domenii. Împerechează fiecare temă cu domeniul ei.
+  items:
+  - id: i1
+    text: Iubirea, temeiul vieții
+  - id: i3
+    text: Muzica religioasă
+  - id: i2
+    text: Descoperirea lui Dumnezeu în istoria biblică
+  - id: i4
+    text: Literatura religioasă
+  categories:
+  - id: c1
+    text: Dumnezeu se face cunoscut omului
+  - id: c2
+    text: Viața comunității și sărbătorile religioase
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: În clasa a VIII-a, „Dumnezeu se face cunoscut omului” este domeniul temelor „Iubirea, temeiul vieții” și „Descoperirea lui Dumnezeu în istoria biblică”, iar „Viața comunității și sărbătorile religioase” al temelor „Muzica religioasă” și „Literatura religioasă”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'Programa pentru clasa a VIII-a, la Religie (cultul evanghelic C.A.), are patru domenii de conținut: primul **Dumnezeu se face cunoscut omului** (de exemplu „Iubirea, temeiul vieții”); al doilea **Iubirea lui Dumnezeu și răspunsul omului** (de exemplu „Cuvântul lui Dumnezeu, lumină pentru oameni”); al treilea **Viața creștinului împreună cu semenii** (de exemplu „Viața omului în lumina credinței”); al patrulea **Viața comunității și sărbătorile religioase** (de exemplu „Muzica religioasă”). Pentru fiecare temă, întreabă-te din ce domeniu face parte.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: Unde așezi tema „Viața omului în lumina credinței” în structura programei de Religie, clasa a VIII-a?
+  options:
+  - id: a
+    text: Viața creștinului împreună cu semenii
+  - id: b
+    text: Iubirea lui Dumnezeu și răspunsul omului
+    feedback: 'Nu: „Iubirea lui Dumnezeu și răspunsul omului” este al doilea domeniu și cuprinde alte teme, de exemplu „Cuvântul lui Dumnezeu, lumină pentru oameni”; tema „Viața omului în lumina credinței” se află în al treilea domeniu.'
+    misconception: domeniu
+  - id: c
+    text: Dumnezeu se face cunoscut omului
+    feedback: 'Nu: „Dumnezeu se face cunoscut omului” este primul domeniu și cuprinde alte teme, de exemplu „Iubirea, temeiul vieții”; tema „Viața omului în lumina credinței” se află în al treilea domeniu.'
+    misconception: domeniu
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Viața omului în lumina credinței” este în domeniul „Viața creștinului împreună cu semenii”, al treilea domeniu al programei pentru clasa a VIII-a.
+  review_card: true

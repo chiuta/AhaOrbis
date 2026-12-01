@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-arta-actorului-319-ix
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Arta actorului, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Arta actorului, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 319 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 319
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 8 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 319) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched and where the text layer garbled glyphs. Weekly hours (1) read from the cadre plan, Anexa nr. 14 la OMEC 4350/2025 (plan-cadru liceal vocațional, coregrafie): Arta actorului in the dance contemporary section (the annex text is for specializarea coregrafie, dans contemporan) = 1 in every grade. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Re-verified 2026-12-01 against the rendered pages 7235-7236: the content table has 2 domains (Jocuri teatrale; Improvizație); each first-level dash bullet with its description is one item (8 and 5); the earlier extraction mixed in column bleed and a page footer."
+  hours_per_week:
+    IX: 1
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente ale artei actorului și improvizației scenice în jocuri, exerciții și situații scenice diverse, explorând potențialul creativ
+- id: CG.2
+  text: Participarea la activități artistice ce presupun exersarea adaptabilității și creativității, contribuind la dezvoltarea personală
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Aplicarea instrumentelor și regulilor de bază ale jocului teatral și exercițiului de improvizație exersând lucrul în echipă – condiție esențială a artelor scenice
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Aplicarea principiilor de orientare și conștientizare spațială pentru a dezvolta o prezență scenică activă
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Identificarea instrumentelor de bază ale artei actorului exersându-le prin jocuri și exerciții specifice de inițiere
+- id: IX.CS.1.4
+  cg: CG.1
+  text: Exersarea mijloacelor de expresie artistică prin tehnici ale artei actorului și improvizației scenice
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Aplicarea cunoștințelor și deprinderilor dobândite în situații de viață/ experiențe de viață
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Exersarea unor comportamente noi, testarea unor situații (necunoscute anterior) rezultate în cadrul exercițiilor de arta actorului și improvizație
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Implicarea în activități de grup cu scopul de a promova colaborarea
+- id: IX.CS.2.4
+  cg: CG.2
+  text: Exersarea capacității de a susține și de a promova o educație liberă, echitabilă și de calitate
+domenii:
+- id: D1
+  area: Arte
+  title: Jocuri teatrale
+  items:
+  - atenție focusată și distributivă Elaborarea unui set de jocuri/exerciții de observare care au ca scop potențarea acuității vizuale și dezvoltarea atenției distributive (Cine conduce mișcarea?, Tava cu obiecte, Câte scaune sunt în sală?, Oglinda în trei, ș.a)
+  - colaborare Elaborarea unui set de jocuri/exerciții care au ca scop concesie, cooperarea, colaborare (Mecanismul, Mașinăria, Mașina de scris, Laserele, Indienii, Lasă-te condus ș.a)
+  - asociere liberă Elaborarea unui set de jocuri/exerciții -cu asocieri rapide de cuvinte pe cerc (Banana) -cu asocieri de obiecte – se lucrează cu obiecte invizibile (Obiectul magic)
+  - memorie și concentrare („Memorie pe cerc”, ”Crucea”)
+  - senzorialitatea conștientă („Pipăitul mâinilor, „Găsirea partenerului după sunetul vocii/pipăitul mâinilor ș.a.)
+  - coordonare („Oglinda”, „Pașii sincron”, „Preia mișcarea”)
+  - 'Jocuri de transformare (Utilizează și transformă: transformarea obiectului invizibil într-un lanț de acțiune)'
+  - Jocuri specifice teatrului de improvizație Elaborarea unui set de jocuri ce exersează tehnicile de preluare și colaborare (Dă și Preia; Da și…)
+- id: D2
+  area: Arte
+  title: Improvizație
+  items:
+  - improvizație non-verbală
+  - elemente de spații (UNDE fără obiecte, UNDE cu obiecte)
+  - elementele Situației scenice
+  - improvizație pe text (se poate lucra pe textele alese spre studiul unor scene simple)
+  - improvizație verbală
+concepte:
+- id: tea.arta-actorului-319-ix-d1-1
+  domain: D1
+  title: Jocuri teatrale
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  - IX.CS.1.3
+  - IX.CS.2.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+  - D1.7
+  - D1.8
+- id: tea.arta-actorului-319-ix-d2-1
+  domain: D2
+  title: Improvizație
+  serves:
+  - IX.CS.1.4
+  - IX.CS.2.1
+  - IX.CS.2.2
+  - IX.CS.2.4
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  prerequisites:
+  - tea.arta-actorului-319-ix-d1-1

@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-tc-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-xii-punctuatie-virgula-001
+title: Virgula și structura enunțului
+concepts:
+- rom.tcxii-d2-2
+misconceptions:
+- id: virgula-pauza
+  description: Elevul pune virgula oriunde face pauză când citește.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - XII.CS.3.2
+  difficulty: 1
+  prompt: Care enunț este punctuat corect?
+  options:
+  - id: a
+    text: Maria vino, încoace!
+    feedback: Vocativul se desparte prin virgulă, nu adverbul de verb.
+    misconception: virgula-pauza
+  - id: b
+    text: Maria vino încoace,!
+    feedback: Virgula nu se pune înaintea semnului de exclamare.
+  - id: c
+    text: Maria, vino încoace!
+  answer:
+    correct:
+    - c
+  on_correct: Vocativul „Maria” se izolează prin virgulă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: *id001
+  difficulty: 2
+  prompt: Unde este nevoie de virgulă?
+  items:
+  - id: i1
+    text: Voia să plece, dar a rămas.
+  - id: i2
+    text: Elevul, a citit lecția.
+  - id: i3
+    text: Am cumpărat pâine, lapte și ouă.
+  - id: i4
+    text: Ea a spus, că vine.
+  categories:
+  - id: c1
+    text: virgulă necesară
+  - id: c2
+    text: virgulă greșită
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Virgula leagă propoziții adversative și separă elementele unei enumerări; nu desparte subiectul de predicat.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'Punctuația marchează **structura sintactică**: virgula separă vocativul, elementele unei enumerări și propozițiile legate prin „dar”, „iar”. Nu desparte subiectul de predicat și nu depinde de pauzele din vorbire.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: Care variantă este corectă?
+  options:
+  - id: a
+    text: Am citit cartea dar nu mi-a plăcut.
+    feedback: Înaintea lui „dar” se pune virgulă.
+    misconception: virgula-pauza
+  - id: b
+    text: Am citit cartea, dar nu mi-a plăcut.
+  - id: c
+    text: Am citit, cartea dar nu mi-a plăcut.
+    feedback: Virgula desparte predicatul de complement.
+  answer:
+    correct:
+    - b
+  on_correct: Propozițiile adversative se despart prin virgulă.
+  review_card: true
+serves:
+- XII.CS.3.2

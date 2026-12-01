@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-ix-epoci-muzicale-001
+title: Epocile muzicii în ordine
+concepts:
+- mus.d2-1
+misconceptions: []
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care dintre aceste epoci muzicale vine **prima**, în ordine cronologică?
+  options:
+  - id: a
+    text: Evul Mediu
+  - id: b
+    text: Baroc
+    feedback: Barocul vine după Renaștere.
+  - id: c
+    text: Romantism
+    feedback: Romantismul este printre ultimele epoci din listă.
+  answer:
+    correct:
+    - a
+  on_correct: Evul Mediu precede Renașterea, Barocul și Romantismul.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: 'Ordonează cronologic epocile:'
+  items:
+  - id: e1
+    text: Antichitate
+  - id: e2
+    text: Evul Mediu
+  - id: e3
+    text: Renaștere
+  - id: e4
+    text: Baroc
+  - id: e5
+    text: Clasicism
+  - id: e6
+    text: Romantism
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+    - e6
+  on_correct: 'Ordinea cronologică: Antichitate, Evul Mediu, Renaștere, Baroc, Clasicism, Romantism.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: 'Epocile muzicii occidentale studiate la clasa a IX-a: **Antichitate**, **Evul Mediu**, **Renaștere**, **Baroc**, **Clasicism**, **Romantism**. Fiecare are trăsături stilistice proprii, legate de valorile culturii în care a apărut.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care epocă urmează imediat după **Baroc**?
+  options:
+  - id: a
+    text: Clasicism
+  - id: b
+    text: Renaștere
+    feedback: Renașterea precede Barocul.
+  - id: c
+    text: Evul Mediu
+    feedback: Evul Mediu este mult mai devreme.
+  answer:
+    correct:
+    - a
+  on_correct: Clasicismul urmează Barocului.
+  review_card: true
+serves:
+- IX.CS.2.1

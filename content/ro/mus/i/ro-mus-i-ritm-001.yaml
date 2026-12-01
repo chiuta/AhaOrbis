@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-primar-i
+grade: I
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-i-ritm-001
+title: Ritmul cu percuție corporală
+misconceptions:
+- id: ritm-melodie
+  description: Elevul confundă ritmul cu melodia.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - I.CS.1.1
+  difficulty: 1
+  prompt: Când bați din palme pe ritmul cântecului, redai...
+  options:
+  - id: a
+    text: melodia
+    feedback: Melodia are sunete înalte și joase; palmele redau ritmul.
+    misconception: ritm-melodie
+  - id: b
+    text: ritmul
+  - id: c
+    text: cuvintele cântecului
+    feedback: Palmele nu spun cuvinte; ele redau succesiunea de sunete lungi și scurte.
+  answer:
+    correct:
+    - b
+  on_correct: Corect. Palmele redau succesiunea de sunete lungi și scurte, adică ritmul.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - I.CS.1.2
+  difficulty: 1
+  prompt: Din ce sunt făcute **jucăriile muzicale** simple?
+  options:
+  - id: a
+    text: doar din instrumente scumpe
+    feedback: Se pot face și din materiale simple.
+  - id: b
+    text: din materiale refolosibile, ca sticle cu pietricele
+  - id: c
+    text: numai din obiecte cumpărate din magazin
+    feedback: Jucăriile muzicale simple se pot face și acasă, din lucruri la îndemână.
+  answer:
+    correct:
+    - b
+  on_correct: Corect. Sticlele, cutiile sau pietricelele pot deveni jucării muzicale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - I.CS.1.1
+  prompt: '**Ritmul** este succesiunea de sunete lungi și scurte; îl putem reda cu palmele sau cu **jucării muzicale** făcute din materiale simple, de exemplu o sticlă cu pietricele. Le recunoaștem ascultând atent.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - I.CS.1.2
+  difficulty: 2
+  prompt: Care dintre aceste obiecte poate deveni o **jucărie muzicală**?
+  options:
+  - id: a
+    text: un caiet de desen
+    feedback: Un caiet de desen nu produce sunete muzicale când îl scuturi sau îl lovești.
+  - id: b
+    text: o sticlă cu pietricele
+  - id: c
+    text: o pernă moale
+    feedback: O pernă moale nu produce sunete muzicale când o scuturi sau o lovești.
+  answer:
+    correct:
+    - b
+  on_correct: Corect. Sticla cu pietricele sună când o scuturi, deci poate fi jucărie muzicală.
+  review_card: true
+concepts:
+- mus.i-instrumente
+- mus.i-sunete
+serves:
+- I.CS.1.1
+- I.CS.1.2

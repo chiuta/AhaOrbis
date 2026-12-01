@@ -1,0 +1,286 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-vioara-250-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Vioară (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Vioară (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 250 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 250
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 250) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-verification 2026-12-01 against the text of annex 250, class XI (7 CS): the three content domains are split into the four source bullets each (4+4+4 items) and the earlier 14 repertoire domains, which were fragments of the source categories by composer group, are merged back into the seven source categories (Exerciții tehnice, Studii tehnico-melodice, Sonate și sonatine, Concerte, Piese din literatura muzicală românească, Piese din literatura muzicală universală, Alte lucrări din repertoriul românesc) = 10 domains, 19 items, 19 concepts; concept ids renumbered to the new domains (d1-1, d2-1 and d2-2 kept as before). Concept serves lists now name the CS that each item supports."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate propriu artei muzicale
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Interpretarea coerentă și expresivă a lucrărilor din diferite epoci muzicale, cu înțelegerea contextului stilistic
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Diversificarea mijloacelor de expresie (accentuare, vibrato, gradarea dinamicii etc.) în vederea obținerii unei imagini muzicale clare și convingătoare
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Recunoașterea și aplicarea în interpretare a elementelor de sintaxă muzicală corespunzătoare repertoriului abordat
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Aplicarea corectă a pozițiilor IV–VII și realizarea fluentă a schimbărilor de poziție în interpretare
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Obținerea unui grad de velocitate adecvat repertoriului abordat
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Stăpânirea tehnicilor avansate de arcuș și aplicarea acestora în lucrări de dificultate ridicată
+- id: XI.CS.2.4
+  cg: CG.2
+  text: Ridicarea calității emisiei și intonației pe duble-coarde.
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - pozițiilor a VI-a – a VII-a
+  - 'arcuș: stăpânirea tehnicilor mixte (legato–staccato, spiccato–portato etc.)'
+  - 'pasaje de virtuozitate: schimbări rapide de poziție, string-crossing'
+  - vibrato controlat – expresivitate, adaptare stilistică
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - dinamica și agogica în fraze muzicale extinse
+  - tehnici de articulare și frazare adaptate contextului stilistic
+  - adaptarea sunetului și a arcușului în funcție de indicațiile de stil
+  - intervale armonice și melodice în diverse contexte interpretative
+- id: D3
+  area: Arte
+  title: Elemente de interpretare muzicală
+  items:
+  - 'construirea unei interpretări personale: intenție artistică, coerență, mesaj'
+  - stiluri interpretative specifice (baroc, clasic, romantic, modern) și interpretarea lucrărilor în context stilistic fidel
+  - dezvoltarea prezenței scenice și a capacității de comunicare prin muzică
+  - reflecție critică asupra propriei evoluții interpretative
+- id: D4
+  area: Arte
+  title: Exerciții tehnice
+  items:
+  - Anton Adrian Sarvaș – „Studiul dublelor coarde” - op. 3, „Cinci studii în terțe” - op. 4, Studiul acordurilor - op. 5; Carl Flesch – Game și arpegii, Studii de bază pentru vioară (Urstudien fur violine); Demetrius Constantine Dounis – Exerciții pentru absoluta independență a degetelor - op. 15, Exerciții zilnice - op. 20; Emil Cobilovici – Sunetele armonice la vioară; Elisabeth Gilels – Exerciții zilnice pentru vioară - 24 Game și arpegii; Eugène Ysaye – 10 Preludii - op. 35, Preludii - op. 11; Giuseppe Tartini – Arta arcușului (L’arte dell’arco); Henry Schradieck – „Școala tehnicii viorii”, caietele I, II; Ivan Galamian – Game și arpegii; Lucien Capet – La technique supérieure de l'archet; Modest Iftinchi – Schimburile de poziții în duble coarde; O. Savițchi – Schimburi de poziție; Otakar Ševčik – Caietele III și IV (Tehnica viorii) - op. 1, Caietele IV, V, VI (Tehnica arcușului) - op. 2, Caietele I, II (Trilul) - op. 7, „Schimburile de poziție” - op. 8, „Duble coarde” - op. 9; Robert Klenck – Studiul gamelor
+- id: D5
+  area: Arte
+  title: Studii tehnico-melodice
+  items:
+  - Jean – Delphin Alard – 24 Studii-Capricii (24 Études-Caprices), op. 41; Ernesto Camillo Sivori – 12 Capricii op. 25; Hans Sitt – Studii, op. 69; Henri Vieuxtemps – 6 Studii de concert, op. 16; Henryk Wieniawski – Capricii, op. 10, Studii-Capricii (Études Caprices), op. 18; Jakob Dont – Studii și capricii, op. 35; Jacques Féréol Mazas – Caietul III („Studii artistice”), op. 36; Joseph Mayseder – 6 studii, op. 29; Pierre Gaviniès – 24 Studii (Matinées); Rodolphe Kreutzer – 42 Studii sau Capricii; Wilhelm Heinrich Ernst – 6 studii polifonice (1865)
+- id: D6
+  area: Arte
+  title: Sonate și sonatine
+  items:
+  - Alfred Mendelsohn – Sonata nr. 2; Dinu Lipatti – Sonatina; George Enescu – Sonata I, op 2; Giuseppe Tartini – Sonata în do minor; Heinrich Ignaz Franz von Biber – Sonate din ciclul Rosenkranz (cu scordatura), Sonata în do minor; Johann Sebastian Bach – Allemanda și Courante din Partita a II-a în re minor, BWV 1004, Partita a III-a în Mi major, BWV 1006, Sarabanda și Giga din Partita a II-a în re minor, BWV 1004, Sonate pentru vioară și clavecin, Sonate pentru vioară și pian; Nicola Porpora – Sonata în La major; Paul Constantinescu – Sonatina; Sabin Drăgoi – Sonata; Tiberiu Olah – Sonatina; Wolfgang Amadeus Mozart – Sonate, Sonate KV378, 380, 402
+- id: D7
+  area: Arte
+  title: Concerte
+  items:
+  - Édouard Lalo – Concert rus, op. 29, Concert nr. 1 în Fa major, op. 20; Felix Mendelssohn-Bartholdi – Concert în re minor; Henri Vieuxtemps – Concert nr. 1 în Mi major, op. 10, Concert nr. 4 în re minor, op. 31; Karol Józef Lipiński – Concert militar în Re major, op. 21; Max Bruch – Concert nr. 1 sol minor, op. 26, Concert nr. 2 în re minor, op. 44, Fantezia scoțiană op. 46; Wolfgang Amadeus Mozart – Concert nr. 3, KV. 216, Concert nr. 4, KV. 218
+- id: D8
+  area: Arte
+  title: Piese din literatura muzicală românească
+  items:
+  - Dumitru Capoianu – Havaneza, Moto perpetuo; Dinu Lipatti – Sonatina; Doru Popovici – Sonatina; Emanuel Elenescu – Rapsodia română; Filip Lazăr – Trei dansuri („Trois danses”); George Enescu – Impromptu concertant; Hilda Jerea – Dansuri românești; Paul Constantinescu – Sonatina; Vasile Herman – Trei piese
+- id: D9
+  area: Arte
+  title: Piese din literatura muzicală universală
+  items:
+  - Antonio Bazzini – „Dansul spiridușilor” („La ronde des lutins”), op. 25; Antonin Dvořák – Sonatina, op. 100; Aram Haciaturian – Poem; Alfred Mendelsohn – Preludiu (din Partita solo); Anton Webern – 4 piese op. 7; Béla Bartók – 6 Dansuri românești (transcripția de Z. Székely), Dansuri românești, Rapsodia nr. 1; Camille Saint-Saëns – Havaneza, op. 83, Introducere și Rondo capriccioso, op. 28; Christian Sinding – Suita în la minor, op. 10; Dmitri Șostakovici – Preludii; Fritz Kreisler – La Gitana, Liebesfreud („Bucuria dragostei”), Recitativ și Scherzo-Caprice, op. 6; Ferdinand Laub – Poloneza în Sol major, op. 8; Ferdinand Ries – La Capricciosa, Perpetuum mobile în Sol major, op. 34; Franz Schubert – Introducere și Rondo, Sonatine; Henri Vieuxtemps – Fantezia appassionata, op. 35, Fantezie-Capriciu în La major, op. 11; Henryk Wieniawski – Adagio elegiac, op. 5, Capriciu-Vals în Mi major, op. 7, Poloneza în La major, op. 21 („Poloneza brillante”), Poloneza în Re major, op. 4 („Poloneza de concert”), Scherzo-Tarantella, op. 16; Johannes Brahms – Dansuri ungare (ed. Joachim), Scherzo; Konstantin Mostras – Preludii, Recitativ și Toccata pentru vioară solo; Karol Szymanowski – Nocturna și Tarantella, op. 28; Léon de Saint-Lubin – op. 46 Fantezie, op. 49 Duo Concertant; Louis Feldman – Patru contraste; Louis-Gabriel Guillemain – Amusement op. 18; Ludwig van Beethoven – Romanța op. 40; Nicolo Paganini – Fantezia Moise (Variațiuni pe o temă din opera „Moise în Egipt” de G. Rossini), Fantezia MS. 23 (cu scordatură), Moto perpetuo, op., Variațiuni pe o temă de Weigl; Ottokar Nováček – Perpetuum mobile; Pablo de Sarasate – Introducere și Tarantella, op. 43, Melodii lăutărești, op. 20, Zapateado, op. 23; Robert Schumann – Fantasie stücke, op. 73; Rimski-Korsakov-Kreisler – „Imnul soarelui” (din opera „Cocoșul de aur”); Serghei Prokofiev – 3 Piese din baletul „Romeo și Julieta”, 5 Melodii, op. 35; Tomaso Antonio Vitali – Ciaccona; Thomas Baltzar – Variațiuni pe tema John come kiss me now
+- id: D10
+  area: Arte
+  title: Alte lucrări din repertoriul românesc
+  items:
+  - Alte lucrări din repertoriul românesc de același nivel din Catalogul Uniunii Compozitorilor
+concepte:
+- id: ins.vioara-250-xi-d1-1
+  domain: D1
+  title: pozițiilor a VI-a – a VII-a
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.1
+- id: ins.vioara-250-xi-d1-2
+  domain: D1
+  title: 'arcuș: stăpânirea tehnicilor mixte (legato–staccato, spiccato–portato etc.)'
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.vioara-250-xi-d1-1
+- id: ins.vioara-250-xi-d1-3
+  domain: D1
+  title: 'pasaje de virtuozitate: schimbări rapide de poziție, string-crossing'
+  serves:
+  - XI.CS.2.2
+  - XI.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.vioara-250-xi-d1-2
+- id: ins.vioara-250-xi-d1-4
+  domain: D1
+  title: vibrato controlat – expresivitate, adaptare stilistică
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.vioara-250-xi-d1-3
+- id: ins.vioara-250-xi-d2-1
+  domain: D2
+  title: dinamica și agogica în fraze muzicale extinse
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.3
+  covers:
+  - D2.1
+- id: ins.vioara-250-xi-d2-2
+  domain: D2
+  title: tehnici de articulare și frazare adaptate contextului stilistic
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - ins.vioara-250-xi-d2-1
+- id: ins.vioara-250-xi-d2-3
+  domain: D2
+  title: adaptarea sunetului și a arcușului în funcție de indicațiile de stil
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.vioara-250-xi-d2-2
+- id: ins.vioara-250-xi-d2-4
+  domain: D2
+  title: intervale armonice și melodice în diverse contexte interpretative
+  serves:
+  - XI.CS.2.4
+  covers:
+  - D2.4
+  prerequisites:
+  - ins.vioara-250-xi-d2-3
+- id: ins.vioara-250-xi-d3-1
+  domain: D3
+  title: 'construirea unei interpretări personale: intenție artistică, coerență, mesaj'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.1
+  covers:
+  - D3.1
+- id: ins.vioara-250-xi-d3-2
+  domain: D3
+  title: stiluri interpretative specifice (baroc, clasic, romantic, modern) și interpretarea lucrărilor în context stilistic fidel
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.3
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.vioara-250-xi-d3-1
+- id: ins.vioara-250-xi-d3-3
+  domain: D3
+  title: dezvoltarea prezenței scenice și a capacității de comunicare prin muzică
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ins.vioara-250-xi-d3-2
+- id: ins.vioara-250-xi-d3-4
+  domain: D3
+  title: reflecție critică asupra propriei evoluții interpretative
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.vioara-250-xi-d3-3
+- id: ins.vioara-250-xi-d4-1
+  domain: D4
+  title: Exerciții tehnice
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  - XI.CS.2.4
+  covers:
+  - D4.1
+- id: ins.vioara-250-xi-d5-1
+  domain: D5
+  title: Studii tehnico-melodice
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  covers:
+  - D5.1
+- id: ins.vioara-250-xi-d6-1
+  domain: D6
+  title: Sonate și sonatine
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  - XI.CS.2.3
+  covers:
+  - D6.1
+- id: ins.vioara-250-xi-d7-1
+  domain: D7
+  title: Concerte
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  covers:
+  - D7.1
+- id: ins.vioara-250-xi-d8-1
+  domain: D8
+  title: Piese din literatura muzicală românească
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  covers:
+  - D8.1
+- id: ins.vioara-250-xi-d9-1
+  domain: D9
+  title: Piese din literatura muzicală universală
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  - XI.CS.2.4
+  covers:
+  - D9.1
+- id: ins.vioara-250-xi-d10-1
+  domain: D10
+  title: Alte lucrări din repertoriul românesc
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D10.1

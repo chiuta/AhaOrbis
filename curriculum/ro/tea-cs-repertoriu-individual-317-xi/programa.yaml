@@ -1,0 +1,131 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-repertoriu-individual-317-xi
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Repertoriu individual, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Repertoriu individual, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 317 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 317
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 8 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 317) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), as in the source; they were not compared line by line against the page. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+  hours_per_week:
+    XI: 1
+competente_generale:
+- id: CG.1
+  text: Cercetarea pentru selecția unor texte cu potențial scenic în vederea alcătuirii repertoriului individual
+- id: CG.2
+  text: Operarea cu instrumente specifice artei actorului în lucrul individual
+- id: CG.3
+  text: Utilizarea mijloacelor de expresie specifice artei actorului
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Desfășurarea colaborativă a procesului de lectură și cercetare-documentare
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Selecția textelor considerate adecvate pentru constituirea unui repertoriu individual și a unui moment scenic
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Structurarea repertoriului și a unui moment scenic individual
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Execuția adecvată a procesului de asumare a mecanismelor de gândire
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Identificarea conflictului și a mizei situațiilor din textele alese
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Aplicarea adecvată a procesualității în situația scenică
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Utilizarea mijloacelor de expresie vocală
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Utilizarea mijloacelor de expresie corporală
+domenii:
+- id: D1
+  area: Arte
+  title: Texte ce constituie repertoriul individual
+  items:
+  - povestire
+  - fabulă
+  - poezii (de diferite genuri)
+  - monolog contemporan (adecvat nivelului de înțelegere și dezvoltare psiho-cognitivă a elevilor).
+- id: D2
+  area: Arte
+  title: Momentul scenic original
+  items:
+  - moment scenic original (adaptare, colaj, text propriu), structurat după un concept unitar și având relevanță personală.
+  - 'durată: 10-15 min'
+concepte:
+- id: tea.repertoriu-individual-317-xi-d1-1
+  domain: D1
+  title: povestire
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  - XI.CS.2.3
+  - XI.CS.3.2
+  covers:
+  - D1.1
+- id: tea.repertoriu-individual-317-xi-d1-2
+  domain: D1
+  title: fabulă
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - tea.repertoriu-individual-317-xi-d1-1
+- id: tea.repertoriu-individual-317-xi-d1-3
+  domain: D1
+  title: poezii (de diferite genuri)
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - tea.repertoriu-individual-317-xi-d1-2
+- id: tea.repertoriu-individual-317-xi-d1-4
+  domain: D1
+  title: monolog contemporan (adecvat nivelului de înțelegere și dezvoltare psiho-cognitivă a elevilor).
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - tea.repertoriu-individual-317-xi-d1-3
+- id: tea.repertoriu-individual-317-xi-d2-1
+  domain: D2
+  title: moment scenic original (adaptare, colaj, text propriu), structurat după un concept unitar și având relevanță personală.
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.3
+  - XI.CS.2.2
+  - XI.CS.3.1
+  covers:
+  - D2.1
+- id: tea.repertoriu-individual-317-xi-d2-2
+  domain: D2
+  title: 'durată: 10-15 min'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D2.2
+  prerequisites:
+  - tea.repertoriu-individual-317-xi-d2-1

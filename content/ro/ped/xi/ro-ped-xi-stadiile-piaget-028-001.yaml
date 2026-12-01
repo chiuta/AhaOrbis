@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-psihologia-dezvoltarii-028-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-stadiile-piaget-028-001
+title: Stadiile dezvoltării cognitive (Piaget)
+concepts:
+- ped.v2a028xi-d2-1
+misconceptions:
+- id: stadii-piaget
+  description: Elevul amestecă ordinea stadiilor sau vârstele orientative ale lor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Un copil de 5 ani spune că soarele îl urmărește când merge. În ce stadiu cognitiv al lui Piaget se află, de regulă?
+  options:
+  - id: a
+    text: Stadiul senzorio-motor
+    feedback: Acest stadiu corespunde aproximativ primilor doi ani de viață.
+    misconception: stadii-piaget
+  - id: b
+    text: Stadiul preoperațional
+  - id: c
+    text: Stadiul operațiilor formale
+    feedback: Acest stadiu apare de regulă după 11–12 ani și implică gândire abstractă.
+    misconception: stadii-piaget
+  answer:
+    correct:
+    - b
+  on_correct: Gândirea egocentrică și animistă este caracteristică stadiului preoperațional (aproximativ 2–7 ani).
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Potrivește stadiul cu vârsta aproximativă.
+  left:
+  - id: l1
+    text: Senzorio-motor
+  - id: l2
+    text: Preoperațional
+  - id: l3
+    text: Operațiilor concrete
+  - id: l4
+    text: Operațiilor formale
+  right:
+  - id: r1
+    text: aproximativ 0–2 ani
+  - id: r2
+    text: aproximativ 2–7 ani
+  - id: r3
+    text: aproximativ 7–11 ani
+  - id: r4
+    text: de la aproximativ 11–12 ani
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Vârstele sunt orientative și diferă de la copil la copil.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'Jean Piaget a descris patru stadii ale dezvoltării cognitive: **senzorio-motor** (0–2 ani), **preoperațional** (2–7), **al operațiilor concrete** (7–11) și **al operațiilor formale** (de la 11–12 ani). Vârstele sunt orientative.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Un elev de 9 ani înțelege conservarea cantității când lichidul este turnat într-un alt pahar. În ce stadiu se află, de regulă?
+  options:
+  - id: a
+    text: Preoperațional
+    feedback: Copiii preoperaționali nu înțeleg, de regulă, conservarea cantității.
+    misconception: stadii-piaget
+  - id: b
+    text: Operațiilor concrete
+  - id: c
+    text: Senzorio-motor
+    feedback: Stadiul senzorio-motor este specific primilor doi ani.
+    misconception: stadii-piaget
+  answer:
+    correct:
+    - b
+  on_correct: Înțelegerea conservării apare în stadiul operațiilor concrete.
+  review_card: true
+serves:
+- XI.CS.2.1

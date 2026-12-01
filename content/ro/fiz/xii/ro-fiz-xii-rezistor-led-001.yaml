@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-militar-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-xii-rezistor-led-001
+title: Rezistorul de limitare pentru un LED
+concepts:
+- fiz.csmilitarxii-d4-2
+- fiz.csmilitarxii-d4-1
+misconceptions:
+- id: led-fara-rezistor
+  description: Elevul nu înțelege rolul rezistorului de limitare (îl crede necesar pentru tensiune sau conducție, nu pentru limitarea curentului).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: De ce se leagă în serie cu un LED un rezistor de limitare?
+  options:
+  - id: a
+    text: pentru a mări tensiunea pe LED
+    feedback: Rezistorul preia o parte din tensiunea sursei; nu o mărește.
+    misconception: led-fara-rezistor
+  - id: b
+    text: pentru că LED-ul nu conduce curentul
+    feedback: LED-ul conduce în sens direct; fără limitare curentul ar crește excesiv.
+    misconception: led-fara-rezistor
+  - id: c
+    text: pentru a limita intensitatea curentului prin LED
+  answer:
+    correct:
+    - c
+  on_correct: Fără limitare, curentul prin LED ar crește peste valoarea admisă.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.3.3
+  difficulty: 1
+  prompt: Un LED cu tensiunea în conducție **2 V** trebuie alimentat de la **5 V** cu un curent de **20 mA**. Ce rezistență are rezistorul în serie, în Ω?
+  answer:
+    value: 150
+  verify:
+    sympy: (5-2)/0.02
+  hints:
+  - Pe rezistor cade $U_R=U_{sursă}-U_{LED}$.
+  - Apoi $R=U_R/I$ cu $I=0{,}02$ A.
+  on_correct: $R=(5-2)/0{,}02=150$ Ω.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.3
+  prompt: 'LED-ul este o diodă: conduce în sens direct, iar tensiunea pe el este aproape constantă. Intensitatea se fixează prin rezistorul în serie.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.3.4
+  difficulty: 2
+  prompt: Ce putere se disipă pe rezistorul de 150 Ω când trece curentul de 20 mA, în mW?
+  answer:
+    value: 60
+  verify:
+    sympy: 0.02**2*150*1000
+  hints:
+  - $P=I^2R$, apoi transformă în mW.
+  on_correct: $P=(0{,}02)^2\cdot150=0{,}06$ W $=60$ mW.
+  review_card: true
+serves:
+- XII.CS.2.2
+- XII.CS.3.3
+- XII.CS.2.3
+- XII.CS.3.4

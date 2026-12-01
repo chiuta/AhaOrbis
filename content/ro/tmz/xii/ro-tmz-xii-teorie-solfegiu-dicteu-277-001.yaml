@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tmz-cs-teorie-solfegiu-dicteu-277-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tmz-xii-teorie-solfegiu-dicteu-277-001
+title: 'Structura programei: Teorie – Solfegiu – Dicteu, clasa a XII-a'
+concepts:
+- tmz.teorie-solfegiu-dicteu-277-xii-d1-1
+- tmz.teorie-solfegiu-dicteu-277-xii-d2-1
+- tmz.teorie-solfegiu-dicteu-277-xii-d2-2
+misconceptions:
+- id: numar-confundat
+  description: Elevul numără greșit competențele specifice ale programei.
+- id: ore-confundate
+  description: Elevul confundă numărul de ore pe săptămână din programă cu alt număr.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Câte ore pe săptămână are disciplina Teorie – Solfegiu – Dicteu în clasa a XII-a, potrivit programei?
+  options:
+  - id: a
+    text: 1 oră
+    feedback: Programa clasei a XII-a prevede 3 ore pe săptămână, nu 1 oră.
+    misconception: ore-confundate
+  - id: b
+    text: 2 ore
+    feedback: 'Nu 2 ore: în programă apare 3 ore.'
+    misconception: ore-confundate
+  - id: c
+    text: 3 ore
+  answer:
+    correct:
+    - c
+  on_correct: Programa îi alocă 3 ore săptămânal.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Așază competențele specifice ale clasei a XII-a sub competența generală din care fac parte.
+  items:
+  - id: i1
+    text: 'XII.CS.2.1: Recunoașterea auditivă a elementelor de limbaj'
+  - id: i2
+    text: 'XII.CS.3.1: Recunoașterea în creații muzicale a elementelor de limbaj muzical'
+  - id: i3
+    text: 'XII.CS.1.2: Descifrarea exemplelor muzicale, asocierea semnului cu sunetul'
+  - id: i4
+    text: 'XII.CS.1.1: Sistematizarea unor elemente de limbaj muzical'
+  categories:
+  - id: c1
+    text: 'CG.1: Identificarea elementelor de limbaj muzical în creațiile abordate'
+  - id: c2
+    text: 'CG.2: Operarea cu elemente de limbaj muzical'
+  - id: c3
+    text: 'CG.3: Valorificarea creativă a elementelor de limbaj muzical'
+  answer:
+    assign:
+      i1: c2
+      i2: c3
+      i3: c1
+      i4: c1
+  on_correct: 'Fiecare competență specifică se leagă de o singură competență generală, indicată de a doua cifră a codului: XII.CS.2.1 la CG.2; XII.CS.3.1 la CG.3; XII.CS.1.2 la CG.1; XII.CS.1.1 la CG.1.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Reține structura clasei a XII-a la **Teorie – Solfegiu – Dicteu**: competențe generale, apoi competențe specifice (7 în total; pe grupuri: CG.1: 2, CG.2: 3, CG.3: 2), apoi domenii de conținut. Un exemplu de lectură a codului: XII.CS.1.2 = clasa XII, grupul 1 (CG.1). Orele: 3 ore/săptămână. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 3
+  prompt: Câte competențe specifice are programa disciplinei Teorie – Solfegiu – Dicteu pentru clasa a XII-a?
+  options:
+  - id: a
+    text: '6'
+    feedback: Recitiți lista competențelor specifice; totalul corect este 7.
+    misconception: numar-confundat
+  - id: b
+    text: '7'
+  - id: c
+    text: '8'
+    feedback: Sunt 7, nu 8.
+    misconception: numar-confundat
+  answer:
+    correct:
+    - b
+  on_correct: 'În total: 7.'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.2.1

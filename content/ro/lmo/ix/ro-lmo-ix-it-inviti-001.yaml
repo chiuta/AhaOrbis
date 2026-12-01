@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted. NEEDS NATIVE-SPEAKER REVIEW: the target-language text was written by an AI and not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-it-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-it-inviti-001
+title: 'Inviti: accettare e rifiutare con gentilezza (italiană)'
+concepts:
+- lmo.it-d3-4
+- lmo.it-d3-15
+misconceptions:
+- id: raspuns-gol
+  description: Elevul crede că orice replică în limba țintă este un răspuns la invitație.
+- id: refuz-sec
+  description: Elevul crede că un refuz politicos înseamnă doar negarea, fără motiv.
+- id: accept-refuz
+  description: Elevul confundă formula de acceptare cu cea de refuz.
+- id: registru
+  description: Elevul alege un registru nepotrivit pentru un mesaj scris.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: 'Un prieten te întreabă: *Vuoi andare al cinema stasera?* Care este un răspuns politicos?'
+  options:
+  - id: a
+    text: Volentieri, grazie!
+  - id: b
+    text: Il cinema è bello.
+    feedback: Răspunsul nu spune nici da, nici nu, deci nu rezolvă invitația.
+    misconception: raspuns-gol
+  - id: c
+    text: No, non voglio.
+    feedback: Este o refuzare fără motiv sau regret; sună brusc.
+    misconception: refuz-sec
+  answer:
+    correct:
+    - a
+  on_correct: Un răspuns clar, cu entuziasm și mulțumire, acceptă invitația politicos.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: Care replică refuză politicos invitația?
+  options:
+  - id: a
+    text: Certo, volentieri, ci vediamo stasera!
+    feedback: Este o acceptare, nu un refuz.
+    misconception: accept-refuz
+  - id: b
+    text: 'Mi dispiace, non posso: devo fare i compiti.'
+  - id: c
+    text: Adesso sono le otto e mezza di sera.
+    feedback: Nu răspunde invitației.
+    misconception: raspuns-gol
+  answer:
+    correct:
+    - b
+  on_correct: Refuzul politicos exprimă regret și adaugă un motiv.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.3
+  prompt: 'Un refuz politicos are trei elemente: mulțumire sau regret, refuzul propriu-zis și un motiv.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.1
+  difficulty: 1
+  prompt: Primești mesajul *Ci vediamo sabato?* Care răspuns scris acceptă și întreabă ora?
+  options:
+  - id: a
+    text: Sabato è un bel giorno.
+    feedback: Comentează ziua, fără să accepte invitația și fără să întrebe ora.
+    misconception: registru
+  - id: b
+    text: No, non mi va.
+    feedback: Lipsește formula de politețe.
+    misconception: refuz-sec
+  - id: c
+    text: Sì, volentieri! A che ora?
+  answer:
+    correct:
+    - c
+  on_correct: 'Mesajul scurt de răspuns spune clar decizia (aici, acceptarea), este politicos și întreabă ora.'
+serves:
+- IX.CS.2.3
+- IX.CS.4.1

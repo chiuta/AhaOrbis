@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-rom-x-figuri-stil-001
+title: 'Figuri de stil: metaforă, comparație, personificare'
+lang: ro
+programme: ro-rom-tc-x
+grade: X
+concepts:
+- rom.x-stilistica
+serves:
+- X.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: metafora-comparatie
+  description: Elevul confundă metafora cu comparația.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: 'În „Timpul trece ca vântul” avem:'
+  options:
+  - id: a
+    text: o comparație
+  - id: b
+    text: o metaforă
+    feedback: Metafora nu are cuvânt de legătură („ca”).
+    misconception: metafora-comparatie
+  - id: c
+    text: o personificare
+    feedback: Nu se atribuie trăsături omenești unui lucru.
+  answer:
+    correct:
+    - a
+  on_correct: Comparația are termen comparat, termen de comparație și cuvânt de legătură.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Potrivește exemplul cu figura de stil.
+  left:
+  - id: l1
+    text: Timpul este un hoț.
+  - id: l2
+    text: Soarele zâmbește.
+  - id: l3
+    text: Am așteptat o veșnicie.
+  - id: l4
+    text: Fața lui e ca ceara.
+  right:
+  - id: r1
+    text: metaforă
+  - id: r2
+    text: personificare
+  - id: r3
+    text: hiperbolă
+  - id: r4
+    text: comparație
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare figură de stil construiește sensul în alt fel.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: '**Metafora** identifică două realități fără cuvânt de legătură; **comparația** le apropie prin „ca”, „precum”; **personificarea** atribuie trăsături omenești unor lucruri; **hiperbola** exagerează.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Care enunț conține o personificare?
+  options:
+  - id: a
+    text: Vântul bate din nord.
+    feedback: Enunț fără figură de stil.
+  - id: b
+    text: Vântul șoptea prin frunze.
+  - id: c
+    text: Frunzele sunt ca niște stele.
+    feedback: Este o comparație.
+  answer:
+    correct:
+    - b
+  on_correct: Vântul „șoptește”, adică primește o trăsătură omenească.
+  review_card: true

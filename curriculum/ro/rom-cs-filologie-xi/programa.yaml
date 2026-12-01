@@ -1,0 +1,134 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (not an approved text), Anexa nr. 173, 21 May 2026. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rom-cs-filologie-xi
+  country: RO
+  lang: ro
+  discipline: rom
+  variant: cs
+  title: Limba și literatura română, clasa a XI-a, TC + CS, filologie
+  grades:
+  - XI
+  hours_per_week:
+    XI: 4
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 173: Programa școlară pentru disciplina Limba și literatura română, clasele a X-a – a XII-a, TC + CS, filiera teoretică, profil umanist, specializarea filologie (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_173_Limba_%C8%99i_literatura_rom%C3%A2n%C4%83_X_XII_TC_CS_Filologie.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as plain text (pdftotext -layout of the rocnee.eu consultation PDF, Anexa nr. 173, 21 May 2026; no order number in the document), not through a summarising reader. This is a consultation project, not an approved text: it was not compared with any approved edition and may change. Read for class XI: the three general competences, all CS (verbatim; extraction line breaks removed, cedilla letters normalised) and the content table (period or section titles, with forms and concepts condensed by the project and restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). Not extracted: the learning-activity examples and the methodological suggestions. Hours per week as stated in the presentation note: 2 ore TC + 2 ore CS. Hours: the TC hours plus the CS hours (3 TC + 2 CS = 5 in class X; 2 TC + 2 CS = 4 in XI and XII). Concept-to-CS links are the project's own layer. The lesson is an AI draft and has not been reviewed by a teacher."
+competente_generale:
+- id: CG.1
+  text: Interpretarea formelor literare în dinamica lor pentru dezvoltarea sensibilității și a exprimării culturale
+- id: CG.2
+  text: Integrarea fenomenelor literare românești în contexte socioculturale transnaționale pentru dezvoltarea reflexivității și a gândirii critice
+- id: CG.3
+  text: Valorificarea resurselor limbii și a variației formelor acesteia pentru receptarea, evaluarea și producerea mesajelor orale și scrise, prin raportare la intenția comunicativă, la contextul comunicării și la normă
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Analizarea opțiunilor tematice și stilistice, pentru a evidenția influența contextului ideologic
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Aplicarea unor modalități variate de înțelegere și de analiză, în vederea formulării sensului global și a evidențierii unor caracteristici textuale
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Utilizarea autonomă și reflexivă a unor modalități variate de interpretare pentru elaborarea unor puncte de vedere diverse asupra semnificației textelor literare
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Compararea textelor literare în funcție de contextul istoric pentru a evidenția modalitățile de subordonare a esteticului la ideologic
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Integrarea cunoștințelor despre fenomenele literare românești pentru a aborda critic raportarea formelor la contextul sociocultural
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Analiza formelor de variație lingvistică funcțională în relație cu intenția și cu situația de comunicare
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Decodarea sensurilor implicite în actele de comunicare, prin recunoașterea mărcilor lingvistice specifice și prin raportarea la context
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Crearea de mesaje orale și scrise adecvate situației de comunicare, cu respectarea stilurilor și a practicilor discursive specifice
+- id: XI.CS.3.4
+  cg: CG.3
+  text: Evaluarea efectelor de sens în relație cu intenția de comunicare și cu structurile lingvistice utilizate
+- id: XI.CS.3.5
+  cg: CG.3
+  text: Evaluarea conținutului digital și a textelor generate de inteligența artificială, identificând potențiale inexactități sau stereotipuri lingvistice
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Literatură
+  items:
+  - 'Secolul al XX-lea. Perioada interbelică (II): diversificarea publicului și literatura de consum; avangarda europeană și românească; romanul experimental, poemul avangardist'
+  - 'A doua jumătate a secolului al XX-lea (I): contextul postbelic; realismul socialist; Cercul Literar de la Sibiu; Generația ’60 și ’70; grupul oniric; balada cultă'
+- id: D2
+  area: Limbă și comunicare
+  title: Limba română
+  items:
+  - 'Variația funcțională a limbii: stiluri și practici discursive contemporane; structuri lingvistice specifice; limba de lemn; genuri discursive; variație în interiorul unui stil'
+  - 'Elemente de pragmatică și stilistică: acte de vorbire; umor, ironie, sarcasm, aluzie; marcatori discursivi; stilul direct, indirect și indirect liber; polisemia'
+  - 'Construcția frazei și a textului: funcții sintactice de bază; tipuri de propoziții subordonate; rolul structurilor sintactice în argumentare; coeziune textuală'
+  - 'Comunicare scrisă și orală: eseul liber și interpretativ, CV-ul, scrisoarea de intenție, prezentarea de carte, cronica de teatru sau de film; interviul și interviul de angajare'
+concepte:
+- id: rom.fxi-d1-1
+  domain: D1
+  title: 'Secolul al XX-lea. Perioada interbelică (II): diversificarea publicului și literatura de consum; avangarda europeană și românească; romanul experimental, poemul'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  - XI.CS.2.2
+  covers:
+  - D1.1
+- id: rom.fxi-d1-2
+  domain: D1
+  title: 'A doua jumătate a secolului al XX-lea (I): contextul postbelic; realismul socialist; Cercul Literar de la Sibiu; Generația ’60 și ’70; grupul oniric; balada cultă'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rom.fxi-d1-1
+- id: rom.fxi-d2-1
+  domain: D2
+  title: 'Variația funcțională a limbii: stiluri și practici discursive contemporane; structuri lingvistice specifice; limba de lemn; genuri discursive; variație în interiorul'
+  serves:
+  - XI.CS.3.1
+  - XI.CS.3.5
+  covers:
+  - D2.1
+- id: rom.fxi-d2-2
+  domain: D2
+  title: 'Elemente de pragmatică și stilistică: acte de vorbire; umor, ironie, sarcasm, aluzie; marcatori discursivi; stilul direct, indirect și indirect liber; polisemia'
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rom.fxi-d2-1
+- id: rom.fxi-d2-3
+  domain: D2
+  title: 'Construcția frazei și a textului: funcții sintactice de bază; tipuri de propoziții subordonate; rolul structurilor sintactice în argumentare; coeziune textuală'
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rom.fxi-d2-2
+- id: rom.fxi-d2-4
+  domain: D2
+  title: 'Comunicare scrisă și orală: eseul liber și interpretativ, CV-ul, scrisoarea de intenție, prezentarea de carte, cronica de teatru sau de film; interviul și interviul de'
+  serves:
+  - XI.CS.3.4
+  covers:
+  - D2.4
+  prerequisites:
+  - rom.fxi-d2-3

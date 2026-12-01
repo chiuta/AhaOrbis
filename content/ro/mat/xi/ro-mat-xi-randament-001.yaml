@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-resurse-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-randament-001
+title: 'Randament: cât din energie devine utilă?'
+concepts:
+- mat.res-xi-d1-1
+misconceptions:
+- id: randament-invers
+  description: Elevul împarte energia totală la cea utilă, în loc de energia utilă la cea totală.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Randamentul unui proces este raportul dintre:'
+  options:
+  - id: a
+    text: energia utilă și energia totală
+  - id: b
+    text: energia totală și energia utilă
+    feedback: 'Raportul se face invers: utilă / totală.'
+    misconception: randament-invers
+  - id: c
+    text: energia pierdută și energia utilă
+    feedback: Pierderile nu intră direct în definiția randamentului.
+  answer:
+    correct:
+    - a
+  on_correct: Randamentul este subunitar sau egal cu 1 (cel mult 100%).
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Un proces primește **1000 J** și produce **900 J** utili. Care este randamentul, în procente?
+  answer:
+    value: 90
+  verify:
+    sympy: 900/1000*100
+  hints:
+  - Împarte energia utilă la cea totală și înmulțește cu 100.
+  on_correct: $\frac{900}{1000}\cdot 100=90\%$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Randamentul se exprimă ca raport sau în procente: $\eta=\frac{E_{\text{utilă}}}{E_{\text{totală}}}\cdot 100\%$. Nu poate depăși 100%.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Un proces primește **600 kJ** și produce **450 kJ** utili. Care este randamentul, în procente?
+  answer:
+    value: 75
+  verify:
+    sympy: 450/600*100
+  hints:
+  - Același raport.
+  on_correct: $\frac{450}{600}\cdot 100=75\%$.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.2.1
+- XI.CS.3.1

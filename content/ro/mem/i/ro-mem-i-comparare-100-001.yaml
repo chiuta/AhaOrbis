@@ -1,0 +1,139 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-i
+grade: I
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-i-comparare-100-001
+title: Comparăm numerele până la 100
+concepts:
+- mem.numere-100
+misconceptions:
+- id: cifra-mare
+  description: Elevul crede că numărul cu cifra cea mai mare este mai mare (8 > 31).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - I.CS.1.2
+  difficulty: 1
+  prompt: 'Care număr este mai mare: 8 sau 31?'
+  options:
+  - id: a
+    text: '8'
+    feedback: 8 este o cifră mare, dar 31 are 3 zeci, iar 8 nu are nicio zece.
+    misconception: cifra-mare
+  - id: b
+    text: '31'
+  - id: c
+    text: Sunt egale
+    feedback: 'Numerele nu sunt egale: 31 are zeci, 8 nu.'
+  answer:
+    correct:
+    - b
+  on_correct: 31 are 3 zeci, deci este mai mare.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - I.CS.1.1
+  difficulty: 2
+  prompt: Scrie numărul format din 6 zeci și 5 unități.
+  answer:
+    value: 65
+  verify:
+    sympy: 6*10+5
+  hints:
+  - O zece are 10 unități.
+  - Câte unități sunt în 6 zeci?
+  on_correct: 6 zeci = 60, iar 60 + 5 = 65.
+  on_wrong:
+  - match: 56
+    feedback: 56 are 5 zeci și 6 unități. Tu ai 6 zeci și 5 unități.
+- id: s3
+  type: choice
+  phase: discover
+  serves:
+  - I.CS.1.2
+  difficulty: 2
+  prompt: 'Ce semn pui între 59 și 61: 59 ? 61'
+  options:
+  - id: a
+    text: <
+  - id: b
+    text: '>'
+    feedback: 'Cifra 9 este mare, dar zecile decid: 5 zeci sunt mai puține decât 6 zeci.'
+    misconception: cifra-mare
+  - id: c
+    text: '='
+    feedback: Zecile sunt diferite, deci numerele nu sunt egale.
+  answer:
+    correct:
+    - a
+  on_correct: 59 < 61, pentru că 5 zeci < 6 zeci.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - I.CS.1.2
+  - I.CS.1.3
+  prompt: Comparăm întâi zecile; dacă sunt egale, comparăm unitățile. Semnul < arată numărul mai mic, iar > numărul mai mare.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - I.CS.1.2
+  difficulty: 2
+  prompt: Câte numere naturale sunt mai mari decât 96 și mai mici decât 100?
+  answer:
+    value: 3
+  verify:
+    sympy: 99-97+1
+  hints:
+  - Scrie numerele după 96.
+  - Oprește-te înainte de 100.
+  on_correct: Sunt 97, 98 și 99.
+  on_wrong:
+  - match: 4
+    feedback: Ai numărat și 100, dar el nu este mai mic decât 100.
+- id: s6
+  type: reorder
+  phase: transfer
+  serves:
+  - I.CS.1.3
+  difficulty: 3
+  prompt: Așază numerele de la cel mai mic la cel mai mare.
+  items:
+  - id: e1
+    text: '38'
+  - id: e2
+    text: '45'
+  - id: e3
+    text: '67'
+  - id: e4
+    text: '72'
+  - id: e5
+    text: '90'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Ai ordonat corect după zeci.
+serves:
+- I.CS.1.1
+- I.CS.1.2
+- I.CS.1.3

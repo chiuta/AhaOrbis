@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-arhitectura-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-xii-flux-termic-perete-001
+title: Fluxul termic printr-un perete
+concepts:
+- fiz.csarhitecturaxii-d1-2
+misconceptions:
+- id: grosime-direct
+  description: Elevul crede că un perete mai gros transferă mai multă căldură.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: Cum se schimbă fluxul termic printr-un perete dacă se dublează grosimea (restul rămâne la fel)?
+  options:
+  - id: a
+    text: se înjumătățește
+  - id: b
+    text: se dublează
+    feedback: Un perete mai gros opune rezistență termică mai mare; fluxul scade.
+    misconception: grosime-direct
+  - id: c
+    text: rămâne neschimbat
+    feedback: Fluxul depinde invers proporțional de grosime.
+  answer:
+    correct:
+    - a
+  on_correct: $\Phi\propto 1/d$ pentru același material și aceeași diferență de temperatură.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.3.3
+  difficulty: 1
+  prompt: Un perete cu conductivitatea termică $\lambda=0{,}5$ W/(m·K), aria **10 m²** și grosimea **0,25 m** separă un interior de un exterior cu diferența de temperatură **20 K**. Care este fluxul termic, în W?
+  answer:
+    value: 400
+  verify:
+    sympy: 0.5*10*20/0.25
+  hints:
+  - $\Phi=\lambda A\,\Delta T/d$.
+  on_correct: $\Phi=0{,}5\cdot10\cdot20/0{,}25=400$ W.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.4.1
+  prompt: '**Rezistența termică** a unui strat este $R=d/(\lambda A)$; fluxul este $\Phi=\Delta T/R$. Punțile termice sunt zone cu $\lambda$ mare prin care fluxul crește local.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.3.4
+  difficulty: 2
+  prompt: Se adaugă izolație astfel încât grosimea echivalentă devine **0,5 m** (aceleași alte date). Care este noul flux, în W?
+  answer:
+    value: 200
+  verify:
+    sympy: 0.5*10*20/0.5
+  hints:
+  - Grosimea se dublează.
+  on_correct: $\Phi=0{,}5\cdot10\cdot20/0{,}5=200$ W.
+  review_card: true
+serves:
+- XII.CS.2.2
+- XII.CS.3.3
+- XII.CS.3.4
+- XII.CS.4.1

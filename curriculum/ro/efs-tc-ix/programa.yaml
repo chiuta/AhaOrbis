@@ -1,0 +1,143 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (not the approved text). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-efs-tc-ix
+  country: RO
+  lang: ro
+  discipline: efs
+  variant: tc
+  title: Educație fizică și sport, clasele IX–XII, trunchi comun (TC) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Educație fizică și sport, clasele IX–XII, trunchi comun (TC) – 2025, anexă fără număr
+    url: https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Educatie_fizica_si_sport_TC_IX_XII.pdf
+    edition_label: consultation-2025
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read from the consultation-stage document published on edu.ro (blank order and annex numbers). Competence wording is reported by a summarising reader and may be paraphrased; domain and item titles as reported. Concept-to-CS links are the project's own design layer. The approved edition may differ: compare and replace before any pilot. One reading, cut at 100000 of 204467 characters (during the football section); the sport-specific content lists (athletics, badminton, basketball, sport dance, football) were reported but are not modelled here, so the items are generic headings. Domains 4-6 titles only; their items were not read. Checked on 2026-11-30 against the full text of the Monitorul Oficial volumes of OMEC 6930/2025 (nr. 4 bis) and OMEC 3716/2026 (nr. 410 bis, annexes 1-321): no Educație fizică și sport programme for the common trunk appears in them, so the approved text was not found and this programme stays a consultation draft."
+competente_generale:
+- id: CG.1
+  text: Practicarea sportului în contexte autonome, independente, pentru optimizarea armoniei corporale și susținerea unui stil de viață sănătos (rezumat)
+- id: CG.2
+  text: Participarea la activități sportive competitive și necompetitive, curriculare și extracurriculare, cu fair-play și în siguranță, pentru integrare socială (rezumat)
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Realizarea unor programe de exerciții pentru optimizarea posturii și a dezvoltării fizice armonioase (rezumat)
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea mijloacelor de antrenament și aplicarea lor pentru dezvoltarea calităților motrice și a capacității de efort pentru sănătate (rezumat)
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Practicarea deprinderilor motrice sportive în activitate independentă, pentru interes față de mișcare și sănătate (rezumat)
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Executarea unor acțiuni motrice specifice sportului în contexte curriculare (rezumat)
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Aplicarea conținuturilor tehnice și tactice în contexte recreative, competitive și necompetitive (rezumat)
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Aplicarea deprinderilor sportive în activități de grup multiculturale și incluzive (rezumat)
+domenii:
+- id: D1
+  area: Educație fizică, sport și sănătate
+  title: Cunoștințe teoretice de specialitate
+  items:
+  - Noțiuni de regulament
+  - Metode și mijloace de antrenament
+  - Istoric și tradiție
+- id: D2
+  area: Educație fizică, sport și sănătate
+  title: Calități motrice specifice disciplinelor sportive
+  items:
+  - Viteză, forță, rezistență, coordonare, flexibilitate
+- id: D3
+  area: Educație fizică, sport și sănătate
+  title: Tehnică și tactică specifice disciplinelor sportive
+  items:
+  - Procedee tehnice și elemente tactice
+- id: D4
+  area: Educație fizică, sport și sănătate
+  title: Sănătate și armonie corporală
+  items:
+  - Sănătate și armonie corporală
+- id: D5
+  area: Educație fizică, sport și sănătate
+  title: Stil de viață sănătos
+  items:
+  - Stil de viață sănătos
+- id: D6
+  area: Educație fizică, sport și sănătate
+  title: Multiculturalitate, incluziune și integrare socială
+  items:
+  - Multiculturalitate, incluziune și integrare socială
+concepte:
+- id: efs.d1-1
+  domain: D1
+  title: Noțiuni de regulament
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D1.1
+- id: efs.d1-2
+  domain: D1
+  title: Metode și mijloace de antrenament
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - efs.d1-1
+- id: efs.d1-3
+  domain: D1
+  title: Istoric și tradiție
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D1.3
+  prerequisites:
+  - efs.d1-2
+- id: efs.d2-1
+  domain: D2
+  title: Viteză, forță, rezistență, coordonare, flexibilitate
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.1
+- id: efs.d3-1
+  domain: D3
+  title: Procedee tehnice și elemente tactice
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.1
+- id: efs.d4-1
+  domain: D4
+  title: Sănătate și armonie corporală
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.1
+- id: efs.d5-1
+  domain: D5
+  title: Stil de viață sănătos
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D5.1
+- id: efs.d6-1
+  domain: D6
+  title: Multiculturalitate, incluziune și integrare socială
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D6.1

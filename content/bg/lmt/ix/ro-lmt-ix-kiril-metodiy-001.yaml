@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: bg
+programme: ro-lmt-bg-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-kiril-metodiy-001
+title: Светите братя Кирил и Методий и славянската писменост
+concepts:
+- lmt.bg-d4-2
+misconceptions:
+- id: glagolica-kirilica
+  description: Ученикът смесва глаголицата с кирилицата.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.4.3
+  difficulty: 1
+  prompt: Коя е първата славянска азбука, създадена през IX век от св. Кирил (Константин-Философ)?
+  options:
+  - id: a
+    text: глаголицата
+  - id: b
+    text: кирилицата
+    feedback: Кирилицата е създадена малко по-късно от ученици на светите братя и носи името на Кирил.
+    misconception: glagolica-kirilica
+  - id: c
+    text: латиницата
+    feedback: Латиницата е друга азбука, не е славянска.
+  answer:
+    correct:
+    - a
+  on_correct: Първата славянска азбука е глаголицата.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - IX.CS.4.3
+  difficulty: 2
+  prompt: Свържи автора с неговото произведение.
+  left:
+  - id: l1
+    text: Черноризец Храбър
+  - id: l2
+    text: Паисий Хилендарски
+  - id: l3
+    text: Христо Ботев
+  - id: l4
+    text: Петко Славейков
+  right:
+  - id: r1
+    text: „За буквите“ („О писменехъ“)
+  - id: r2
+    text: „История славянобългарска“
+  - id: r3
+    text: „Хайдути“
+  - id: r4
+    text: „Изворът на Белоногата“
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Това са произведения от старата българска литература и от Възраждането.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.4.3
+  prompt: Светите братя **Кирил и Методий** създават през IX век първата славянска азбука – **глаголицата**. По-късно техни ученици в Преславската книжовна школа създават **кирилицата**, която носи името на Кирил. На 24 май се отбелязва Денят на българската просвета и култура и на славянската писменост.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.3
+  difficulty: 2
+  prompt: Кой е авторът на „История славянобългарска“?
+  options:
+  - id: a
+    text: Паисий Хилендарски
+  - id: b
+    text: Христо Ботев
+    feedback: Ботев е поет и революционер, не авторът на тази история.
+  - id: c
+    text: Климент Охридски
+    feedback: Климент Охридски е ученик на светите братя.
+  answer:
+    correct:
+    - a
+  on_correct: „История славянобългарска“ е на Паисий Хилендарски.
+  review_card: true
+serves:
+- IX.CS.4.3

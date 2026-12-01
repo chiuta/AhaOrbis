@@ -1,0 +1,120 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-x-aria-cu-sinus-001
+title: Aria triunghiului cu sinusul unghiului
+concepts:
+- mat.x-d1-4
+misconceptions:
+- id: fara-jumatate
+  description: Elevul uită factorul $\frac{1}{2}$ în formula $\mathcal{A} = \frac{1}{2} bc \sin A$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.4
+  difficulty: 1
+  prompt: Care este aria unui triunghi cu laturile b și c și unghiul A cuprins între ele?
+  options:
+  - id: a
+    text: $bc \sin A$
+    feedback: Aceasta este aria paralelogramului. Triunghiul este jumătate din ea.
+    misconception: fara-jumatate
+  - id: b
+    text: $\frac{1}{2} bc \sin A$
+  - id: c
+    text: $\frac{1}{2}(b + c)\sin A$
+    feedback: Nu se folosește suma laturilor.
+  answer:
+    correct:
+    - b
+  on_correct: $\mathcal{A} = \frac{1}{2} bc \sin A$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.4
+  difficulty: 2
+  prompt: b = 6, c = 8 și A = 30°. Cât este aria?
+  answer:
+    value: 12
+  verify:
+    sympy: 6*8*sin(pi/6)/2
+  hints:
+  - Folosește $\frac{1}{2} bc \sin A$.
+  - $\sin 30° = \frac{1}{2}$.
+  on_correct: $\frac{1}{2} · 6 · 8 · \frac{1}{2} = 12$.
+  on_wrong:
+  - match: 24
+    feedback: 24 = bc sin A. Lipsește factorul 1/2.
+    misconception: fara-jumatate
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.4
+  difficulty: 2
+  prompt: b = c = 10 și A = 90°. Cât este aria?
+  answer:
+    value: 50
+  verify:
+    sympy: 10*10/2
+  hints:
+  - Pentru 90°, $\sin A = 1$.
+  - Aria este jumătate din produsul laturilor.
+  on_correct: $\frac{1}{2} · 10 · 10 = 50$.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.4
+  prompt: 'Aria triunghiului este jumătate din produsul a două laturi și al sinusului unghiului dintre ele: $\frac{1}{2} bc \sin A$.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.1.4
+  - X.CS.6.1
+  difficulty: 2
+  prompt: Aria este 15, b = 5 și c = 12. Cât este sin A?
+  answer:
+    value: 0.5
+  verify:
+    sympy: 2*15/(5*12)
+  hints:
+  - Scrie $15 = \frac{1}{2} · 5 · 12 · \sin A$.
+  - Izolează sin A.
+  on_correct: $\sin A = \frac{30}{60} = \frac{1}{2}$.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.1.4
+  - X.CS.6.1
+  difficulty: 3
+  prompt: Un triunghi echilateral cu latura 4 are aria $k\sqrt{3}$. Cât este k?
+  answer:
+    value: 4
+  verify:
+    sympy: 4^2/4
+  hints:
+  - Toate unghiurile au 60°, iar $\sin 60° = \frac{\sqrt{3}}{2}$.
+  - Calculează jumătate din produsul laturilor, înmulțit cu sinusul unghiului.
+  on_correct: $\mathcal{A} = 4\sqrt{3}$.
+serves:
+- X.CS.1.4
+- X.CS.6.1

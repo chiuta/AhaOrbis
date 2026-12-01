@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-v-romulus-remus-001
+title: Legenda și istoria fondării Romei
+lang: ro
+programme: ro-ist-gimnaziu-v
+grade: V
+concepts:
+- ist.v-d5-1
+serves:
+- V.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: legenda-fapt
+  description: Elevul tratează legenda ca pe un document istoric.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: 'Povestea lui Romulus și Remus este în primul rând:'
+  options:
+  - id: a
+    text: un izvor arheologic
+    feedback: Nu este un obiect de excavare.
+    misconception: legenda-fapt
+  - id: b
+    text: o legendă
+  - id: c
+    text: un tratat de pace
+    feedback: Nu este document juridic.
+  answer:
+    correct:
+    - b
+  on_correct: Legenda explică originea Romei.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - V.CS.2.2
+  difficulty: 2
+  prompt: 'Data 753 î.Hr. pentru fondarea Romei provine din:'
+  options:
+  - id: a
+    text: o inscripție din ziua fondării
+    feedback: Nu există o astfel de inscripție.
+  - id: b
+    text: tradiția romană
+  - id: c
+    text: un calcul modern exact
+    feedback: Este o dată tradițională.
+  answer:
+    correct:
+    - b
+  on_correct: Data 753 î.Hr. este transmisă de tradiția romană; nu este dovedită de surse contemporane fondării.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.2
+  prompt: '**Legenda** este o poveste transmisă tradițional; ea poate conține informații despre mentalități, dar nu este dovadă istorică sigură. Arheologia și textele ajută la verificare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.2.2
+  difficulty: 2
+  prompt: Cum verifică istoricul o tradiție veche?
+  options:
+  - id: a
+    text: o consideră adevărată automat, fiindcă este veche
+    feedback: Vechimea nu garantează adevărul; tradiția trebuie verificată.
+    misconception: legenda-fapt
+  - id: b
+    text: o compară cu descoperiri arheologice și alte izvoare
+  - id: c
+    text: o ignoră complet, pentru că este legendă
+    feedback: Poate conține informații utile.
+  answer:
+    correct:
+    - b
+  on_correct: Istoricul compară tradiția cu descoperirile arheologice și cu alte izvoare.
+  review_card: true

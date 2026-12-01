@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mus-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mus-xi-agogica-dinamica-001
+title: 'Agogică și dinamică: tempo sau intensitate?'
+concepts:
+- mus.cs-xi-d1-2
+misconceptions:
+- id: tempo-intensitate
+  description: Elevul confundă termenii de tempo (agogică) cu cei de intensitate (dinamică).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Ce schimbă interpretul când execută un *accelerando*?
+  options:
+  - id: a
+    text: intensitatea sunetului
+    feedback: Intensitatea se schimbă prin *crescendo*/*diminuendo*, nu prin *accelerando*.
+    misconception: tempo-intensitate
+  - id: b
+    text: înălțimea sunetelor
+    feedback: Înălțimea nu este afectată de *accelerando*.
+  - id: c
+    text: viteza (tempo-ul)
+  answer:
+    correct:
+    - c
+  on_correct: '*Accelerando* = accelerarea tempo-ului (agogică).'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Sortează termenii.
+  items:
+  - id: i1
+    text: Allegro
+  - id: i2
+    text: Largo
+  - id: i3
+    text: piano
+  - id: i4
+    text: forte
+  - id: i5
+    text: crescendo
+  - id: i6
+    text: ritardando
+  categories:
+  - id: c1
+    text: agogică (tempo)
+  - id: c2
+    text: dinamică (intensitate)
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+      i5: c2
+      i6: c1
+  on_correct: Agogica privește viteza; dinamica, intensitatea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: '**Agogica** modifică tempo-ul (*accelerando*, *ritardando*), **dinamica** modifică intensitatea (*piano*, *forte*, *crescendo*). Împreună construiesc expresivitatea: tensiunea poate crește accelerând și intensificând.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Vrei să arăți tensiune crescândă în scenă. Ce combinați?
+  options:
+  - id: a
+    text: ritardando și diminuendo
+    feedback: Aceasta destinde scena, nu o încordează.
+    misconception: tempo-intensitate
+  - id: b
+    text: doar piano constant
+    feedback: Fără variație nu crește tensiunea.
+    misconception: tempo-intensitate
+  - id: c
+    text: accelerando și crescendo
+  answer:
+    correct:
+    - c
+  on_correct: Accelerarea și intensificarea cresc tensiunea.
+  review_card: true
+serves:
+- XI.CS.1.2

@@ -1,0 +1,132 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-vii-ecuatii-gradul-intai-001
+title: Ecuații de gradul întâi cu paranteze și fracții
+concepts:
+- mat.d2-2
+misconceptions:
+- id: distribuire-partiala
+  description: Elevul înmulțește doar primul termen din paranteză.
+- id: fractie-neamplificata
+  description: Elevul uită să amplifice toți termenii când elimină numitorii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.2.2
+  difficulty: 1
+  prompt: Cum desfaci paranteza din $2(x − 3) = x + 4$?
+  options:
+  - id: a
+    text: 2x − 3
+    feedback: '2 înmulțește fiecare termen din paranteză: 2 · x și 2 · 3.'
+    misconception: distribuire-partiala
+  - id: b
+    text: x − 6
+    feedback: 2 înmulțește și pe x, nu numai pe 3.
+  - id: c
+    text: 2x − 6
+  answer:
+    correct:
+    - c
+  on_correct: $2(x−3) = 2x − 6$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.2.2
+  difficulty: 2
+  prompt: 'Rezolvă: $2(x − 3) = x + 4$.'
+  answer:
+    value: 10
+  verify:
+    sympy: '(4+2*3)/(2-1)'
+  hints:
+  - 'Desfă paranteza: 2x − 6 = x + 4.'
+  - Grupează termenii cu x în stânga.
+  on_correct: 2x − 6 = x + 4 ⇒ x = 10.
+  on_wrong:
+  - match: 7
+    feedback: Ai desfăcut paranteza ca 2x − 3. Ambii termeni se înmulțesc cu 2.
+    misconception: distribuire-partiala
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.2.2
+  difficulty: 2
+  prompt: 'Rezolvă: $\frac{2x − 1}{3} = 5$.'
+  answer:
+    value: 8
+  verify:
+    sympy: (5*3+1)/2
+  hints:
+  - Înmulțește ambii membri cu 3.
+  - Rezolvă $2x − 1 = 15$.
+  on_correct: 2x − 1 = 15, deci x = 8.
+  on_wrong:
+  - match: 3
+    feedback: Ai folosit 2x − 1 = 5. Numitorul 3 se elimină înmulțind și membrul drept cu 3.
+    misconception: fractie-neamplificata
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.2.2
+  prompt: 'Pentru ecuațiile de forma ax + b = 0: desfacem parantezele, eliminăm numitorii înmulțind toți termenii cu c.m.m.m.c. al lor, grupăm termenii cu x și împărțim la coeficient.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.2.2
+  difficulty: 2
+  prompt: 'Rezolvă: $\frac{x}{2} + \frac{x}{3} = 10$.'
+  answer:
+    value: 12
+  verify:
+    sympy: 10/(1/2+1/3)
+  hints:
+  - Înmulțește toți termenii cu 6.
+  - 'Grupează: 3x + 2x = 60.'
+  on_correct: 5x = 60, deci x = 12.
+  on_wrong:
+  - match: 2
+    feedback: 'Ai amplificat doar membrul stâng cu 6 și ai uitat membrul drept: 5x = 10. Amplifică toți termenii, inclusiv 10, cu 6.'
+    misconception: fractie-neamplificata
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.2
+  difficulty: 3
+  prompt: Suma a trei numere naturale consecutive este 87. Care este cel mai mare?
+  answer:
+    value: 30
+  verify:
+    sympy: 87/3+1
+  hints:
+  - Notează numerele x, x + 1, x + 2.
+  - Rezolvă 3x + 3 = 87.
+  on_correct: x = 28, deci numerele sunt 28, 29, 30.
+  on_wrong:
+  - match: 29
+    feedback: 29 este numărul din mijloc.
+serves:
+- VII.CS.1.2
+- VII.CS.2.2

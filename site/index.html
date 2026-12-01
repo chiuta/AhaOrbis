@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-7m0weJjQl+SbuwXWiNe/4OtJgotW7vdeS7/6Zh6RnQ4='; script-src 'sha256-NWs+9iL1j9xvE0QCLo7OcnDHXfx1RuTSj0TL18tfvZs='; img-src data:; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heurion · Discover to understand</title>
+<meta name="description" content="An open-source, offline-first, trade-free learning app with courses built on the Romanian national curriculum, for every school discipline.">
+<link rel="alternate" hreflang="ro" href="ro.html">
+<link rel="alternate" hreflang="en" href="index.html">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121a22" media="(prefers-color-scheme: dark)">
+<style>
+:root{color-scheme:light dark;--paper:#f6f1e7;--paper2:#ece4d2;--ink:#1d2433;--mute:#4a5365;--teal:#0b5560;--amber:#e0a100;--line:#cfc4aa;--card:#fffaf0;--ok:#1d6b3a;--bad:#9a3412;--focus:#0b5560}
+@media (prefers-color-scheme:dark){:root{--paper:#121a22;--paper2:#1a242f;--ink:#f1ead9;--mute:#b4bccb;--teal:#7fd1d9;--amber:#f2bd2f;--line:#33414f;--card:#18222c;--ok:#7fd49a;--bad:#f2a07a;--focus:#f2bd2f}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.65 Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif}
+a{color:var(--teal)}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem;z-index:9}.skip:focus{left:0}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font:700 1.3rem/1 system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.brand svg{width:1.6rem;height:1.6rem}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;list-style:none;margin:0;padding:0;font:.95rem system-ui,sans-serif}
+nav a{color:var(--ink);text-decoration:none;display:inline-block;padding:.55rem 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--amber)}
+.lang{font:600 .9rem system-ui,sans-serif;border:1.5px solid var(--ink);border-radius:2rem;padding:.6rem .9rem;color:var(--ink);text-decoration:none;display:inline-block}
+.hero{padding:4.5rem 0 3.5rem;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+@media(max-width:52rem){.hero .wrap{grid-template-columns:1fr}.orb{max-width:16rem;margin:0 auto}}
+.badge{display:inline-block;font:600 .8rem system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--paper2);border:1px solid var(--line);padding:.3rem .7rem;border-radius:2rem;color:var(--mute)}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.04;margin:.9rem 0 1rem;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--teal);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--amber) 25%,transparent) 62%)}
+.lead{font-size:1.25rem;max-width:34rem;color:var(--ink)}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.6rem 0 .8rem}
+.btn{font:600 1rem system-ui,sans-serif;padding:.75rem 1.3rem;border-radius:.6rem;text-decoration:none;border:2px solid var(--ink);display:inline-block}
+.btn.p{background:var(--ink);color:var(--paper)}.btn.s{color:var(--ink)}
+.btn:hover{transform:translateY(-1px)}
+.small{font:.92rem system-ui,sans-serif;color:var(--mute)}
+.orb{width:100%;height:auto}.ring{fill:none;stroke:var(--teal);stroke-width:1.4;opacity:.55}
+.sp{transform-origin:200px 200px;animation:spin 5s ease-out 1 both}.sp2{animation-direction:reverse}.sp3{animation-duration:4s}
+@keyframes spin{to{transform:rotate(360deg)}}
+section{padding:3.2rem 0;border-top:1px solid var(--line)}.hero{border-top:0}.mt2{margin-top:2rem}.mb6{margin-bottom:.6rem}.mt1{margin-top:1rem}.mt12{margin-top:1.2rem}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin:0 0 .6rem;letter-spacing:-.01em}
+.sub{color:var(--mute);max-width:44rem;margin:0 0 1.6rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.2rem 1.25rem}
+.card h3{margin:.1rem 0 .4rem;font:700 1.08rem system-ui,sans-serif}.card p{margin:0;color:var(--mute);font-size:1rem}
+.lesson{background:var(--card);border:1.5px solid var(--ink);border-radius:1rem;padding:1.4rem;max-width:40rem}
+.lesson p.q{font-size:1.15rem;margin-top:0}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}
+label{display:block;font:600 .9rem system-ui,sans-serif;margin-bottom:.25rem}
+input[type=text]{font:1.15rem system-ui,sans-serif;padding:.6rem .8rem;border:2px solid var(--ink);border-radius:.5rem;width:9rem;background:var(--paper);color:var(--ink)}
+button{font:600 1rem system-ui,sans-serif;padding:.65rem 1.1rem;border-radius:.5rem;border:2px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+.fb{min-height:3.2rem;margin:.9rem 0 0;font:1rem/1.5 system-ui,sans-serif}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb b{font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.6rem 0 1.4rem;padding:0;list-style:none}
+.chip{font:.92rem system-ui,sans-serif;border:1px solid var(--line);background:var(--card);border-radius:2rem;padding:.3rem .8rem}
+.chip.seeded{border-color:var(--teal);border-width:2px}.chip small{color:var(--mute)}.chip.seeded small{color:var(--teal);font-weight:700}
+h3.area{font:700 .85rem system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:1.4rem 0 .2rem}
+ol.arc{counter-reset:p;list-style:none;margin:0;padding:0;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr))}
+ol.arc li{counter-increment:p;background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1rem}
+ol.arc li::before{content:counter(p);display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--amber);color:#1d2433;font:700 .95rem system-ui,sans-serif;margin-bottom:.5rem}
+ol.arc b{font-family:system-ui,sans-serif}ol.arc span{display:block;color:var(--mute);font-size:.98rem}
+code.t{font:.9rem ui-monospace,Menlo,Consolas,monospace;background:var(--paper2);border:1px solid var(--line);border-radius:.35rem;padding:.12rem .45rem}
+.two{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+ul.tick{padding-left:1.2rem;margin:.4rem 0}ul.tick li{margin:.35rem 0}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--mute);font:.95rem/1.6 system-ui,sans-serif}
+footer a{color:var(--mute)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top" id="top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="var(--teal)" stroke-width="2.4"/><circle cx="31" cy="12" r="4" fill="var(--amber)"/></svg>Heurion</a>
+<nav aria-label="Main"><ul><li><a href="#idea">The idea</a></li><li><a href="#try">Try a step</a></li><li><a href="#disc">Disciplines</a></li><li><a href="#how">How it works</a></li><li><a href="#status">Status</a></li><li><a href="#lang">Languages</a></li><li><a href="#join">Join</a></li></ul></nav>
+<a class="lang" href="ro.html" hreflang="ro" lang="ro">Română</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div><span class="badge">Specification v0.3 · working name</span>
+<h1>Discover to <em>understand</em>.</h1>
+<p class="lead">Heurion is a free, open-source learning app that works offline, without accounts or tracking. Its courses follow the Romanian national curriculum, for <strong>every</strong> school discipline.</p>
+<div class="cta"><a class="btn p" href="../spec/README.md">Read the specification</a><a class="btn s" href="../CONTRIBUTING.md">Help review a lesson</a></div>
+<p class="small">No app yet: today there is a specification, curriculum data, a content format and a working validator.</p></div>
+<svg class="orb" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+<circle class="ring" cx="200" cy="200" r="170"/><circle class="ring" cx="200" cy="200" r="120"/><circle class="ring" cx="200" cy="200" r="70"/>
+<g class="sp sp3"><circle cx="370" cy="200" r="9" fill="var(--teal)"/></g>
+<g class="sp sp2"><circle cx="80" cy="200" r="7" fill="var(--teal)" opacity=".8"/></g>
+<g class="sp"><circle cx="270" cy="200" r="10" fill="var(--amber)"/><g stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round"><path d="M270 178v-9M270 222v9M248 200h-9M292 200h9"/></g></g>
+<circle cx="200" cy="200" r="22" fill="var(--ink)"/><text x="200" y="208" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="22" fill="var(--paper)">H</text></svg>
+</div></section>
+
+<section id="idea"><div class="wrap"><h2>The courses matter more than the app</h2><div class="grid"><div class="card"><h3>Problem first</h3><p>A pupil tries before being told. The explanation arrives after the struggle, so it has something to attach to.</p></div><div class="card"><h3>Faithful to the programă</h3><p>Every step points to the competențe specifice it serves. A coverage gate shows what is covered and what is not, instead of claiming it.</p></div><div class="card"><h3>Trade-free</h3><p>No accounts, no telemetry, no ads, no paid tier. Progress stays on the device; moving it is an export you choose to make.</p></div><div class="card"><h3>Checked by people</h3><p>A teacher signs off every released lesson. AI may help draft; it never releases. Numeric answer keys are derived independently and recomputed.</p></div></div></div></section>
+
+<section id="try"><div class="wrap"><h2>Try one step</h2><p class="sub">This is the lesson format at work (a draft step, not the app). Try it before reading the hints.</p>
+<div class="lesson" id="lesson"><p class="q">In a theatre, the first row has 12 seats and every next row has 2 seats more than the one before. How many seats does <strong>row 5</strong> have?</p>
+<form class="row" id="f" autocomplete="off"><div><label for="a">Your answer</label><input id="a" type="text" inputmode="numeric" aria-describedby="fb"></div>
+<button type="submit">Check</button><button type="button" class="ghost" id="h">Show a hint</button></form>
+<p class="fb" id="fb" role="status" aria-live="polite"></p></div></div></section>
+
+<section id="disc"><div class="wrap"><h2>Every discipline, one by one</h2><p class="sub">All of the national curriculum is in the registry. A discipline moves forward only when a qualified teacher is ready to review it. Today the registry has 908 programmes and 1011 lesson drafts; none is reviewed, piloted or released.</p><h3 class="area">Language and communication</h3><ul class="chips"><li class="chip seeded">Romanian language and literature <small>· seed lesson (draft)</small></li><li class="chip seeded">Romanian language and literature for national-minority pupils <small>· seed lesson (draft)</small></li><li class="chip seeded">Mother-tongue language and literature (national-minority languages) <small>· seed lesson (draft)</small></li><li class="chip seeded">Modern foreign languages (L1/L2) <small>· seed lesson (draft)</small></li><li class="chip seeded">Classical languages (Latin, Ancient Greek) <small>· seed lesson (draft)</small></li></ul><h3 class="area">Mathematics and natural sciences</h3><ul class="chips"><li class="chip seeded">Mathematics <small>· seed lesson (draft)</small></li><li class="chip seeded">Mathematics and environment exploration (integrated) <small>· seed lesson (draft)</small></li><li class="chip seeded">Computer science and ICT <small>· seed lesson (draft)</small></li><li class="chip seeded">Physics <small>· seed lesson (draft)</small></li><li class="chip seeded">Chemistry <small>· seed lesson (draft)</small></li><li class="chip seeded">Biology <small>· seed lesson (draft)</small></li><li class="chip seeded">Natural sciences (integrated, primary) <small>· seed lesson (draft)</small></li></ul><h3 class="area">Humans and society</h3><ul class="chips"><li class="chip seeded">History <small>· seed lesson (draft)</small></li><li class="chip seeded">Geography <small>· seed lesson (draft)</small></li><li class="chip seeded">Social education (civics, intercultural, democratic citizenship) <small>· seed lesson (draft)</small></li><li class="chip seeded">Philosophy <small>· seed lesson (draft)</small></li><li class="chip seeded">Psychology <small>· seed lesson (draft)</small></li><li class="chip seeded">Logic, argumentation and communication <small>· seed lesson (draft)</small></li><li class="chip seeded">Economics and financial education <small>· seed lesson (draft)</small></li><li class="chip seeded">Sociology <small>· seed lesson (draft)</small></li><li class="chip seeded">Religion (denominational) <small>· seed lesson (draft)</small></li><li class="chip seeded">History and traditions of national minorities <small>· seed lesson (draft)</small></li><li class="chip seeded">Digital media education (optional discipline, national offer) <small>· seed lesson (draft)</small></li><li class="chip seeded">Specialist disciplines, pedagogic profile (vocational track) <small>· seed lesson (draft)</small></li><li class="chip seeded">ȘTIAM (specialist curriculum, upper secondary) <small>· seed lesson (draft)</small></li></ul><h3 class="area">Arts</h3><ul class="chips"><li class="chip seeded">Visual arts <small>· seed lesson (draft)</small></li><li class="chip seeded">Music <small>· seed lesson (draft)</small></li><li class="chip seeded">Instrument and voice (vocational music high school) <small>· seed lesson (draft)</small></li><li class="chip seeded">Music theory, history and composition (vocational high school) <small>· seed lesson (draft)</small></li><li class="chip seeded">Dance and choreography (vocational high school) <small>· seed lesson (draft)</small></li><li class="chip seeded">Acting and performing arts (vocational high school) <small>· seed lesson (draft)</small></li><li class="chip seeded">Conservation and restoration of cultural goods (vocational high school) <small>· seed lesson (draft)</small></li></ul><h3 class="area">Physical education, sport and health</h3><ul class="chips"><li class="chip seeded">Physical education and sport <small>· seed lesson (draft)</small></li><li class="chip seeded">Health education <small>· seed lesson (draft)</small></li></ul><h3 class="area">Technologies</h3><ul class="chips"><li class="chip seeded">Technology education <small>· seed lesson (draft)</small></li><li class="chip seeded">Entrepreneurship education <small>· seed lesson (draft)</small></li><li class="chip seeded">Specialist and vocational disciplines <small>· seed lesson (draft)</small></li></ul><h3 class="area">Counselling and guidance</h3><ul class="chips"><li class="chip seeded">Personal development and career counselling <small>· seed lesson (draft)</small></li><li class="chip seeded">Prepared for life: education for life and community (optional discipline) <small>· seed lesson (draft)</small></li></ul></div></section>
+
+<section id="how"><div class="wrap"><h2>How a lesson works</h2><p class="sub">Every lesson follows the same short arc, in any discipline.</p><ol class="arc"><li><b>Hook</b><span>A concrete problem to try, with nothing explained yet.</span></li><li><b>Discover</b><span>Guided exploration of a pattern, with hints and feedback aimed at the likely mistake.</span></li><li><b>Formalize</b><span>The idea gets its name and a short rule.</span></li><li><b>Transfer</b><span>A new context, rising difficulty.</span></li><li><b>Review</b><span>Spaced return of the key steps, never a punishing streak.</span></li></ol>
+<h3 class="area mt2">Fifteen kinds of step</h3><p class="sub mb6">From numbers and formulas to maps, sorting, cloze, code and open reflection that is never auto-graded.</p><p><code class="t">explain</code> <code class="t">numeric</code> <code class="t">expression</code> <code class="t">choice</code> <code class="t">reorder</code> <code class="t">match</code> <code class="t">categorize</code> <code class="t">fill</code> <code class="t">text</code> <code class="t">select-text</code> <code class="t">hotspot</code> <code class="t">manipulate</code> <code class="t">plot</code> <code class="t">code</code> <code class="t">reflect</code></p></div></section>
+
+<section id="status"><div class="wrap"><h2>Where it stands</h2><p class="sub">An honest list.</p>
+<div class="two"><div class="card"><h3>Done</h3><ul class="tick"><li>Specification: 12 sections, 13 recorded decisions</li><li>Licences decided: MPL-2.0 for code, CC BY-SA 4.0 for content, DCO sign-off, no CLA</li><li>Curriculum model with release gates R1–R6</li><li>908 programmes (651 official, 256 consultation drafts) across primary, lower secondary and upper secondary</li><li>Registry of 39 disciplines and 1011 AI-drafted, unreviewed seed lessons</li><li>Content format with 15 step types</li><li>Validator with 35 negative tests that must fail for their declared reason</li><li>Signed, reproducible lesson packs (Ed25519, k-of-n signatures)</li><li>Two adversarial reviews and their fixes</li></ul></div><div class="card"><h3>Still open</h3><ul class="tick"><li>Name clearance: official trademark search (TMview), handle and domain checks, native-speaker checks</li><li>Legal notes (official texts, DCO and GDPR) confirmed by counsel</li><li>Verbatim wording of the seed programă compared with the original</li><li>Reviewers and signing keys: real people, not yet recruited</li><li>The app itself: engine, player, shells</li></ul></div></div>
+<p class="small mt1">Programme facts checked on 2026-11-30 against the Monitorul Oficial, Partea I, nr. 4 bis / 8.I.2026; approving order OMEC 6.930/2025 per Ministry press releases.</p></div></section>
+
+<section id="lang"><div class="wrap"><h2>Many languages, five scripts</h2><p class="sub">Romanian first. Then the languages of Romania&#x27;s national minorities and more: 27 target languages, each offered only once a native-speaking teacher has reviewed it.</p><ul class="chips"><li class="chip">Romanian</li><li class="chip">English</li><li class="chip">French</li><li class="chip">Italian</li><li class="chip">Spanish</li><li class="chip">Portuguese</li><li class="chip">German</li><li class="chip">Hungarian</li><li class="chip">Albanian</li><li class="chip">Armenian</li><li class="chip">Bulgarian</li><li class="chip">Croatian</li><li class="chip">Czech</li><li class="chip">Greek</li><li class="chip">Hebrew / Yiddish</li><li class="chip">Macedonian</li><li class="chip">Polish</li><li class="chip">Romani</li><li class="chip">Lipovan Russian</li><li class="chip">Ruthenian</li><li class="chip">Serbian</li><li class="chip">Slovak</li><li class="chip">Tatar</li><li class="chip">Turkish</li><li class="chip">Ukrainian</li><li class="chip">Esperanto</li><li class="chip">Latin</li></ul><p class="small">Latin · Cyrillic · Greek · Armenian · Hebrew</p></div></section>
+
+<section id="join"><div class="wrap"><h2>Join in</h2><p class="sub">Teachers, translators, accessibility reviewers, designers and developers are welcome. Contributions are accepted under the licence of the file they change, signed off with the DCO.</p><div class="grid"><div class="card"><h3>Teachers</h3><p>Review or write lessons for your subject.</p></div><div class="card"><h3>Translators</h3><p>Native-speaking teachers for each language.</p></div><div class="card"><h3>Developers</h3><p>Engine, player, widgets: code is accepted under MPL-2.0 with a DCO sign-off.</p></div></div>
+<p class="small mt12">Code: MPL-2.0. Lessons, curriculum data, specification and these pages: CC BY-SA 4.0. The name and logo follow the trade-free trademark policy.</p></div></section>
+</main>
+<footer><div class="wrap"><p>Heurion is a working name and is not yet cleared as a trademark. Not affiliated with any company that uses a similar word.</p>
+<p>Repository files: <a href="../README.md">README</a> · <a href="../README.ro.md">README.ro</a> · <a href="../spec/README.md">spec</a> · <a href="../curriculum/disciplines.yaml">disciplines.yaml</a> · <a href="../spec/audit/">audit</a></p></div></footer>
+<script>
+(function(){
+var C={"ok": "Correct. You added 2 seats four times to the 12 in the first row.", "wrong": {"22": "22 would be row 6. Between row 1 and row 5 there are only 4 steps of 2 seats.", "10": "10 = 5 · 2 forgets the 12 seats you start from.", "_": "Not yet. Look at how the number changes from one row to the next."}, "hints": ["By how many seats does each row grow?", "Write the first rows under each other: 12, 14, …"], "empty": "Type a number first.", "nohints": "No more hints. Try writing out the first five rows.", "hint": "Show a hint", "again": "Try another answer", "check": "Check"},hi=0,f=document.getElementById('f'),a=document.getElementById('a'),fb=document.getElementById('fb');
+function say(m,c,tick){fb.className='fb '+(c||'');fb.textContent='';if(tick){var b=document.createElement('b');b.textContent='✓ ';fb.appendChild(b)}fb.appendChild(document.createTextNode(m))}
+f.addEventListener('submit',function(ev){ev.preventDefault();
+ var v=a.value.replace(/\s+/g,'').replace(',','.');
+ if(!v){say(C.empty);a.focus();return}
+ if(parseFloat(v)===20&&/^[0-9.]+$/.test(v)){say(C.ok,'ok',true)}
+ else{say(Object.prototype.hasOwnProperty.call(C.wrong,v)?C.wrong[v]:C.wrong._,'bad')}});
+document.getElementById('h').addEventListener('click',function(){
+ if(hi<C.hints.length){say(C.hints[hi++])}else{say(C.nohints)}});
+})();
+</script>
+</body></html>

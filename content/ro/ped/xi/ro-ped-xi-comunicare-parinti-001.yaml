@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-management-grup-familie-022-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-comunicare-parinti-001
+title: Comunicarea cu părinții
+concepts:
+- ped.v1a022xi-d4-2
+misconceptions:
+- id: confuzie-comunicare
+  description: Elevul alege un stil de comunicare cu părinții care compară, critică vag, câștigă discuția sau o evită, în loc de comunicare factuală și parteneriat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.5.2
+  difficulty: 1
+  prompt: Cum informezi un părinte despre progresul unui copil?
+  options:
+  - id: a
+    text: Compari copilul cu un coleg de grupă
+    feedback: Comparația deteriorează relația.
+    misconception: confuzie-comunicare
+  - id: b
+    text: Prezinți fapte observate și propui soluții comune
+  - id: c
+    text: Aduci critici generale, fără exemple
+    feedback: Nu oferă repere utile.
+    misconception: confuzie-comunicare
+  answer:
+    correct:
+    - b
+  on_correct: Comunicarea utilă este factuală și orientată spre soluții.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.5.2
+  difficulty: 2
+  prompt: Potrivește forma de colaborare cu familia cu un exemplu.
+  left:
+  - id: l1
+    text: Întâlnire individuală
+  - id: l2
+    text: Ședință cu părinții
+  - id: l3
+    text: Activitate comună
+  right:
+  - id: r1
+    text: discuție despre progresul unui copil
+  - id: r2
+    text: informații comune despre clasă
+  - id: r3
+    text: atelier la care participă familiile
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Există mai multe forme de colaborare școală–familie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.5.2
+  prompt: Relația cu familia se bazează pe **respect**, **comunicare clară** și **parteneriat**. Educatorul oferă informații factuale, ascultă părintele și stabilește împreună pași de sprijin.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.5.2
+  difficulty: 2
+  prompt: Un părinte este nemulțumit. Ce faci?
+  options:
+  - id: a
+    text: Îl ascult atent și caut o soluție împreună
+  - id: b
+    text: Încerc să câștig discuția cu argumente
+    feedback: Nu construiește parteneriat.
+    misconception: confuzie-comunicare
+  - id: c
+    text: Evit orice discuție cu părintele
+    feedback: Neînțelegerea persistă.
+    misconception: confuzie-comunicare
+  answer:
+    correct:
+    - a
+  on_correct: Ascultarea activă construiește parteneriatul.
+  review_card: true
+serves:
+- XI.CS.5.2

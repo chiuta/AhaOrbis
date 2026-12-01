@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-arta-regizorului-310-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-xii-arta-regizorului-310-001
+title: 'Structura programei: Arta regizorului, clasa a XII-a'
+concepts:
+- tea.arta-regizorului-310-xii-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Care dintre competențele specifice din programa de Arta regizorului, clasa a XII-a, se leagă de CG.1: «Analizează fenomenul teatral și actul regizoral ca forme de expresie artistică și comunicare culturală»?'
+  options:
+  - id: a
+    text: Dezvoltă gustul estetic și capacitatea critică de receptare a spectacolului contemporan
+    feedback: Această competență specifică se leagă de CG.3, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Analizează principalele școli și curente regizorale, cu accent pe tradițiile românești și internaționale
+  - id: c
+    text: Realizează un proiect regizoral complet, coordonând întreaga echipă artistică
+    feedback: Această competență specifică se leagă de CG.4, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: XII.CS.1.1 se leagă de CG.1.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: 'În programa de Arta regizorului, clasa a XII-a, competența specifică XII.CS.1.2 are enunțul: «Interpretează poetici regizorale și concepte de autor regizor». Din ce competență generală face parte?'
+  options:
+  - id: a
+    text: Dezvoltă spirit critic, sensibilitate estetică și capacitate de interpretare a limbajelor teatrale
+    feedback: 'Aceasta este CG.3; competența specifică XII.CS.1.2 se leagă de CG.1.'
+    misconception: cg-confundata
+  - id: b
+    text: Analizează fenomenul teatral și actul regizoral ca forme de expresie artistică și comunicare culturală
+  - id: c
+    text: Cultivă autonomia creativă, gândirea reflexivă și colaborarea artistică în contexte de creație regizorală
+    feedback: 'Aceasta este CG.4; competența specifică XII.CS.1.2 se leagă de CG.1.'
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'XII.CS.1.2 face parte din CG.1: «Analizează fenomenul teatral și actul regizoral ca forme de expresie artistică și comunicare culturală».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.3
+  prompt: 'Programa de **Arta regizorului** pentru clasa a XII-a are 12 competențe specifice (3 se leagă de CG.1, 3 se leagă de CG.2, 3 se leagă de CG.3, 3 se leagă de CG.4). Un exemplu din programă este XII.CS.1.3: «Corelează valorile estetice și etice în procesul regizoral», legată de CG.1. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui de conținut, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 3
+  prompt: 'Care dintre competențele specifice din programa de Arta regizorului, clasa a XII-a, se leagă de CG.1: «Analizează fenomenul teatral și actul regizoral ca forme de expresie artistică și comunicare culturală»?'
+  options:
+  - id: a
+    text: Corelează valorile estetice și etice în procesul regizoral
+  - id: b
+    text: Analizează critic propriul demers regizoral și proiectele colegilor
+    feedback: Această competență specifică se leagă de CG.3, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Integrează mijloacele expresive într-o compoziție scenică coerentă
+    feedback: Această competență specifică se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: XII.CS.1.3 se leagă de CG.1.'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.1.3

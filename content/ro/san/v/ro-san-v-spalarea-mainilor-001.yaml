@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Not releasable until reviewers are registered (spec 08, ADR 0013).
+schema: heurion/lesson@0.2
+id: ro-san-v-spalarea-mainilor-001
+title: Spălarea mâinilor, pas cu pas
+lang: ro
+programme: ro-san-gimnaziu-v
+grade: V
+concepts:
+- san.y3san5-d2-1
+serves:
+- V.CS.2.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: doar-apa
+  description: Elevul subestimează rolul săpunului și al momentelor de spălare (crede că apa este suficientă sau că mâinile se spală doar când sunt vizibil murdare).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.2.1
+  difficulty: 1
+  prompt: De ce folosim săpun la spălarea mâinilor?
+  options:
+  - id: a
+    text: doar pentru miros plăcut
+    feedback: Săpunul și frecarea îndepărtează murdăria și microbii.
+  - id: b
+    text: ajută la îndepărtarea murdăriei și a microbilor
+  - id: c
+    text: nu este nevoie de el, apa curată este de ajuns
+    feedback: Apa singură nu îndepărtează bine murdăria și microbii; săpunul și frecarea contează.
+    misconception: doar-apa
+  answer:
+    correct:
+    - b
+  on_correct: Săpunul și frecarea îndepărtează murdăria și microbii.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - V.CS.2.1
+  difficulty: 2
+  prompt: Ordonează pașii spălării mâinilor.
+  items:
+  - id: e1
+    text: udă mâinile
+  - id: e2
+    text: aplică săpun
+  - id: e3
+    text: frecă palmele, degetele și dosul mâinilor
+  - id: e4
+    text: clătește
+  - id: e5
+    text: usucă cu un prosop curat
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: 'Ordinea corectă: udare, săpun, frecare, clătire, uscare.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.1
+  prompt: Frecarea cu săpun timp de cel puțin 20 de secunde, urmată de clătire și uscare, scade riscul de îmbolnăvire.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.2.1
+  difficulty: 1
+  prompt: Când este cel mai important să te speli pe mâini?
+  options:
+  - id: a
+    text: doar când ai mâinile vizibil murdare
+    feedback: Microbii nu se văd, așa că mâinile se spală și când par curate.
+    misconception: doar-apa
+  - id: b
+    text: înainte de masă și după folosirea toaletei
+  - id: c
+    text: doar seara, înainte de culcare
+    feedback: Mâinile se spală de mai multe ori pe zi, mai ales înainte de masă și după toaletă.
+    misconception: doar-apa
+  answer:
+    correct:
+    - b
+  on_correct: Ne spălăm pe mâini mai ales înainte de masă și după toaletă, chiar dacă mâinile par curate.
+  review_card: true

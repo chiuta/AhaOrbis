@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lcl-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lcl-xi-numeral-001
+title: Cifrele romane
+concepts:
+- lcl.xi-d1-3
+misconceptions:
+- id: iv-ca-vi
+  description: Elevul citește $IV$ ca $6$ (sau $XIV$ ca $16$), adunând valorile în loc să scadă $I$ din $V$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.3
+  difficulty: 1
+  prompt: Pe o inscripție latină apare numărul $XIV$. Ce valoare are?
+  options:
+  - id: a
+    text: $16$
+    feedback: 'Ai citit $IV$ ca $VI$. Când $I$ stă înaintea lui $V$, se scade: $XIV=10+(5-1)$.'
+    misconception: iv-ca-vi
+  - id: b
+    text: $14$
+  - id: c
+    text: $9$
+    feedback: $XIV$ începe cu $X=10$, deci valoarea nu poate fi mai mică de $10$.
+  answer:
+    correct:
+    - b
+  on_correct: $XIV=10+(5-1)=14$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.1.3
+  difficulty: 1
+  prompt: Legiunea a XIII-a Gemina a avut garnizoana la Apulum (Alba Iulia). Pe pietrele ei scrie «LEG $XIII$ GEM». Ce număr arată $XIII$, în cifre arabe?
+  answer:
+    value: 13
+  verify:
+    sympy: 10+1+1+1
+  hints:
+  - $X$ valorează $10$, iar fiecare $I$ adaugă $1$.
+  on_correct: $XIII=10+3=13$ (în latină, *tredecim*).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.3
+  prompt: '**Cifrele romane**: $I=1$, $V=5$, $X=10$, $L=50$, $C=100$, $D=500$, $M=1000$. Aceeași cifră se repetă cel mult de trei ori la rând ($XXX=30$, dar $40=XL$). Doar $I$, $X$ și $C$ se scad, și doar înaintea uneia dintre cele două cifre următoare ($IX$, $XL$, $XC$). La lectura viva voce în latină: $IX$ = *novem*, $XIII$ = *tredecim*.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Un document poartă data $MCMXVIII$ (anul Marii Uniri). Ce an este?
+  answer:
+    value: 1918
+  verify:
+    sympy: 1000+(1000-100)+10+5+3
+  hints:
+  - 'Descompune în grupe: $M$, $CM$, $X$, $V$, $III$.'
+  on_correct: $MCMXVIII=1000+900+10+8=1918$.
+  review_card: true
+serves:
+- XI.CS.1.3

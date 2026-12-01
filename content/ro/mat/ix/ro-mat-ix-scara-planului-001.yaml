@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-arhitectura-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-ix-scara-planului-001
+title: Scara unui plan de arhitectură
+concepts:
+- mat.arh-ix-d1-1
+misconceptions:
+- id: scara-invers
+  description: Elevul confundă raportul scării (de exemplu 1:50) cu alt raport sau uită conversia centimetri–metri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: 'Pe un plan la **scara 1:50**, 1 cm de pe plan reprezintă în realitate:'
+  options:
+  - id: a
+    text: 5 cm
+    feedback: Scara 1:50 înseamnă că realitatea este de 50 de ori mai mare.
+    misconception: scara-invers
+  - id: b
+    text: 1 m
+    feedback: 1 m ar corespunde scării 1:100.
+    misconception: scara-invers
+  - id: c
+    text: 50 cm
+  answer:
+    correct:
+    - c
+  on_correct: La 1:50, lungimea reală este de 50 de ori lungimea de pe plan.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Pe un plan la scara **1:50**, un perete măsoară **12 cm**. Care este lungimea lui reală, în metri?
+  answer:
+    value: 6
+  verify:
+    sympy: 12*50/100
+  hints:
+  - 12 cm × 50 = 600 cm; transformă în metri.
+  on_correct: $12\cdot 50=600$ cm $=6$ m.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: 'Scara $1:n$ este un raport de proporționalitate: lungimea reală este $n$ ori lungimea de pe plan. Ariile se scalează cu $n^2$, iar volumele cu $n^3$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.3.3
+  difficulty: 1
+  prompt: Pe un plan la scara **1:200**, o fațadă măsoară **7 cm**. Care este lungimea ei reală, în metri?
+  answer:
+    value: 14
+  verify:
+    sympy: 7*200/100
+  hints:
+  - 7 cm × 200 = 1400 cm.
+  on_correct: $7\cdot 200=1400$ cm $=14$ m.
+  review_card: true
+serves:
+- IX.CS.1.2
+- IX.CS.2.1
+- IX.CS.2.2
+- IX.CS.3.3

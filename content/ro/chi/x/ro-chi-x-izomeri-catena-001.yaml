@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-x-izomeri-catena-001
+title: Izomeria de catenă
+lang: ro
+programme: ro-chi-tc-x
+grade: X
+concepts:
+- chi.x-d1-8
+serves:
+- X.CS.2.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: izomer-omolog
+  description: Elevul confundă izomerii cu omologii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.3
+  difficulty: 1
+  prompt: 'Doi compuși cu aceeași formulă moleculară, dar cu catene diferite, se numesc:'
+  options:
+  - id: a
+    text: omologi
+    feedback: Omologii diferă printr-un număr de grupe CH₂.
+    misconception: izomer-omolog
+  - id: b
+    text: izomeri
+  - id: c
+    text: izotopi
+    feedback: Izotopii sunt atomi ai aceluiași element cu număr diferit de neutroni, nu compuși.
+  answer:
+    correct:
+    - b
+  on_correct: Izomeria de catenă.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.3
+  difficulty: 1
+  prompt: Câți izomeri de catenă are alcanul cu formula C₄H₁₀?
+  answer:
+    value: 2
+  verify:
+    sympy: '2'
+  hints:
+  - Încearcă un lanț drept și unul ramificat.
+  on_correct: n-butan și 2-metilpropan (izobutan).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.3
+  prompt: '**Izomerii** au aceeași formulă moleculară, dar structuri diferite și deci proprietăți diferite. În **izomeria de catenă** diferă modul de ramificare a lanțului de carbon.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.3
+  difficulty: 3
+  prompt: Câți izomeri de catenă are alcanul cu formula C₅H₁₂?
+  answer:
+    value: 3
+  verify:
+    sympy: '3'
+  hints:
+  - Pornește de la lanțul de 5 atomi și apoi scurtează-l.
+  on_correct: n-pentan, 2-metilbutan, 2,2-dimetilpropan.
+  review_card: true

@@ -1,0 +1,292 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read in full as text. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ist-cs-stsoc-xi
+  country: RO
+  lang: ro
+  discipline: ist
+  variant: tc+cs
+  title: Istorie. Istoria românilor, clasa a XI-a, TC+CS, filiera teoretică, profilul umanist, specializarea științe sociale
+  grades:
+  - XI
+  hours_per_week:
+    XI: 3
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 81: Programa școlară pentru disciplina Istorie. Istoria românilor, clasa a XI-a, TC+CS, specializarea științe sociale (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_081_Ist_rom_%C8%98tiin%C8%9Be%20sociale_XI_TC%2BCS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 81 published on rocnee.eu for the public consultation of 21 May 2026 (175 high-school programmes; no order number: status stays draft-consultation, and the text may change before approval). Read: the 4 general competences, all 8 specific competences of class XI (wording as in the text, extraction spacing and cedilla letters normalised), the weekly hours from the presentation note (1 hour TC plus 2 hours CS = 3 hours per week for social sciences, class XI) and the content table (5 domains, 20 numbered content headings; bullet points and the case studies are not kept, items condensed by the project as heading plus bullet list, cut at about 170 characters). Not extracted: the learning-activity examples and the methodological suggestions. Not compared with the approved edition (when published) or the Monitorul Oficial. 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs a history teacher's review."
+competente_generale:
+- id: CG.1
+  text: Analizarea evenimentelor și proceselor istorice, folosind reperele de timp și spațiu, conceptele și limbajul specific istoriei, pentru a elabora explicații și interpretări argumentate
+- id: CG.2
+  text: Formularea de argumente și judecăți de valoare folosind informațiile din surse care prezintă perspective multiple asupra evenimentelor și proceselor istorice
+- id: CG.3
+  text: Valorificarea experienței istorice și a diversității culturale pentru argumentarea atitudinilor civice
+- id: CG.4
+  text: Utilizarea gândirii critice și a strategiilor de învățare autonomă, colaborativă și continuă folosind exemple din istorie
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Clasificarea evenimentelor și proceselor istorice după criterii sociale, economice, politice și culturale
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Argumentarea importanței evenimentelor și proceselor istorice prin raportare la contextul epocii
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Analizarea critică a surselor pentru a explica fapte și procese istorice
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Explicarea punctelor de vedere identificate în surse istorice
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Explicarea evoluției comunităților umane din perspective politice, sociale și economice
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Argumentarea contribuției diversității culturale la dezvoltarea societății
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Integrarea informațiilor din surse variate pentru realizarea unor eseuri argumentative
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Realizarea unui demers investigativ referitor la un proces istoric din Antichitate și Evul Mediu pentru a explica fapte din perioada contemporană
+domenii:
+- id: D1
+  area: Om și societate
+  title: Moștenirea timpurilor îndepărtate
+  items:
+  - Ocupații și mod de viață în paleolitic și neolitic (nomadism paleolitic; revoluție neolitică; sedentarizare; stratificare socială; sanctuar; artă rupestră)
+  - Civilizațiile epocii metalelor. Contacte și interferențe (metalurgia bronzului; influențele grecilor, celților și sciților asupra geto-dacilor; campania lui Lisymach împotriva lui Dromihete; incinerație)
+  - Geții și dacii de la Burebista la Decebal. Cucerirea romană (formarea și evoluția regatului dac; tarabostes, comati; politeism; războaiele daco-romane; Domițian, Traian; Apollodor din Damasc; Adamclisi, Columna lui Traian)
+- id: D2
+  area: Om și societate
+  title: De la cucerirea romană la etnogeneză
+  items:
+  - Constituirea Daciei romane. Civilizația materială și spirituală (organizarea provinciei; procesul de romanizare; structuri sociale; cultură și spiritualitate; căi de comunicație; Constitutio Antoniniana)
+  - Dacia post-aureliană între continuarea romanizării și migrațiile din secolele al III-lea - al IX-lea (retragerea aureliană; continuitate și romanizare; invaziile barbare; romanitate orientală; ruralizarea economiei; răspândirea creștinismului; Sava Gotul; Dobrogea)
+  - Etnogeneza românească (sinteza daco-romană; aportul slavilor; formarea limbii române; teoria continuității; teorie imigraționistă)
+- id: D3
+  area: Om și societate
+  title: Statele medievale românești
+  items:
+  - 'Contextul central și est-european al constituirii statelor medievale românești (prezența bizantină la Dunăre între secolele al X-lea - al XIV-lea; influențele lumii catolice: Ungaria și Polonia; Țaratul vlaho-bulgar; Ioan Asan al II-lea; Episcopia Cumaniei; invazia mongolă)'
+  - Transilvania medievală. Locul românilor în Regatul Ungariei (Cronica Notarului Anonim; voievodate, țări; sași, secui, cavaleri teutoni; statutul Transilvaniei în cadrul Regatului Ungariei; comite, vicevoievod; Congregația Generală a Stărilor; răscoala de la Bobâlna; „Unio Trium Fraternum”)
+  - 'Începuturile statalității medievale românești: Țara Românească și Moldova (Diploma Cavalerilor Ioaniți; descălecat, întemeiere; criza dinastică din Regatul Ungariei; raporturile cu regii angevini și Polonia; Negru-Vodă, Basarab I; Posada; Dragoș, Bogdan)'
+  - Instituții și viață de stat între Bizanț și lumea Occidentală (constituirea și atribuțiile instituțiilor politice; întemeierea Mitropoliei; organizare militară, administrativă și judecătorească)
+  - Omul medieval - viața cotidiană (sate, târguri, orașe; habitat, alimentație, vestimentație; obiceiuri și credințe; răspândirea bolilor și impactul lor)
+- id: D4
+  area: Om și societate
+  title: Țările Române între Europa creștină și Imperiul Otoman în secolele al XIV-lea - al XVI-lea
+  items:
+  - Diplomație, conflict și echilibrul puterii în relațiile internaționale (expansiunea otomană în Balcani; cruciada târzie; vasalitate, suzeranitate; strategii și tactici militare; Mircea cel Bătrân, Alexandru cel Bun, Iancu de Hunedoara, Vlad Țepeș, Ștefan cel Mare; Vladislav Jagello, Sigismund de Luxemburg, Mahomed al II-lea)
+  - Politica internă a domnilor români între legitimitate și contestare (relațiile domn-boieri; ctitorii și relația cu Biserica; susținerea orașelor; fiscalitate; Mircea cel Bătrân, Alexandru cel Bun, Ștefan cel Mare, Radu cel Mare, Neagoe Basarab, Petru Rareș)
+  - Societatea medievală. Elite și supuși (caracteristicile ordinii sociale; familii boierești/nobiliare, clerul, orășenii; moșneni/răzeși; iobagi/șerbi, rumâni/vecini; imunități, obligații; robi domnești/mănăstirești; bir, revoltă, fuga de pe moșie; Elena Rareș, Doamna Chiajna, Isabela Jagellon)
+  - 'Geneza principatului Transilvaniei: evoluție social-economică și politică (bătălia de la Mohàcs; dominație otomană; națiuni privilegiate; Reforma religioasă, toleranță, confesiuni recepte; Dietă; statutul românilor; Soliman Magnificul, Ioan Zapolya, Sigismund Zapolya)'
+  - Regimul politico-juridic și economic al dominației otomane (autonomie; firman; tribut; obligații economice și militare; integrarea statelor românești în sistemul otoman; levantini; Radu de la Afumați, Petru Rareș; Mihai Viteazul - Unirea Țărilor Române)
+- id: D5
+  area: Om și societate
+  title: Zorii Modernității 1601-1711/1716
+  items:
+  - 'Epoca lui Matei Basarab și Vasile Lupu. Viața politică la mijlocul secolului al XVII-lea (consolidarea puterii domnești; pravilă; reforme economice, administrative, juridice și culturale; seimeni, dorobanți; impactul conflictelor regionale: Polonia, Rusia și cazacii zaporojeni)'
+  - Transilvania de la dominația otomană la provincie habsburgică. Unirea cu Biserica Romei (asediul Vienei (1683) – implicarea domnilor români; Tratatul de la Blaj; Diploma leopoldină din 1691; organizarea Transilvaniei sub habsburgi; Cancelaria Aulică, Guberniul; confruntarea dintre filo-habsburgi și filo-otomani)
+  - Constantin Brâncoveanu și Dimitrie Cantemir. Opțiunile politice ale Țărilor Române la cumpăna secolelor al XVII-lea - al XVIII-lea
+  - Cultura în spațiul românesc (slavonism cultural; începuturile culturii în limba română; dezvoltarea învățământului; stiluri artistice; tiparul, Noul Testament de la Bălgrad, Pravila de la Govora, Biblia lui Șerban Cantacuzino; genuri literare și istoriografie)
+concepte:
+- id: ist.xi-d1-1
+  domain: D1
+  title: Ocupații și mod de viață în paleolitic și neolitic (nomadism paleolitic; revoluție neolitică; sedentarizare; stratificare socială; sanctuar; artă rupestră)
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.1
+  - XI.CS.3.2
+  - XI.CS.4.2
+  covers:
+  - D1.1
+- id: ist.xi-d1-2
+  domain: D1
+  title: Civilizațiile epocii metalelor. Contacte și interferențe (metalurgia bronzului; influențele grecilor, celților și sciților asupra geto-dacilor; campania lui Lisymach împotriva lui Dromihete; incinerație)
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ist.xi-d1-1
+- id: ist.xi-d1-3
+  domain: D1
+  title: Geții și dacii de la Burebista la Decebal. Cucerirea romană (formarea și evoluția regatului dac; tarabostes, comati; politeism; războaiele daco-romane; Domițian, Traian; Apollodor din Damasc; Adamclisi, Columna lui Traian)
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ist.xi-d1-2
+- id: ist.xi-d2-1
+  domain: D2
+  title: Constituirea Daciei romane. Civilizația materială și spirituală (organizarea provinciei; procesul de romanizare; structuri sociale; cultură și spiritualitate; căi de comunicație; Constitutio Antoniniana)
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D2.1
+- id: ist.xi-d2-2
+  domain: D2
+  title: Dacia post-aureliană între continuarea romanizării și migrațiile din secolele al III-lea - al IX-lea (retragerea aureliană; continuitate și romanizare; invaziile barbare; romanitate orientală; ruralizarea economiei; răspândirea creștinismului; Sava Gotul; Dobrogea)
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ist.xi-d2-1
+- id: ist.xi-d2-3
+  domain: D2
+  title: Etnogeneza românească (sinteza daco-romană; aportul slavilor; formarea limbii române; teoria continuității; teorie imigraționistă)
+  serves:
+  - XI.CS.3.1
+  - XI.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ist.xi-d2-2
+- id: ist.xi-d3-1
+  domain: D3
+  title: 'Contextul central și est-european al constituirii statelor medievale românești (prezența bizantină la Dunăre între secolele al X-lea - al XIV-lea; influențele lumii catolice: Ungaria și Polonia; Țaratul vlaho-bulgar; Ioan Asan al II-lea; Episcopia Cumaniei; invazia mongolă)'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  covers:
+  - D3.1
+- id: ist.xi-d3-2
+  domain: D3
+  title: Transilvania medievală. Locul românilor în Regatul Ungariei (Cronica Notarului Anonim; voievodate, țări; sași, secui, cavaleri teutoni; statutul Transilvaniei în cadrul Regatului Ungariei; comite, vicevoievod; Congregația Generală a Stărilor; răscoala de la Bobâlna; „Unio Trium Fraternum”)
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ist.xi-d3-1
+- id: ist.xi-d3-3
+  domain: D3
+  title: 'Începuturile statalității medievale românești: Țara Românească și Moldova (Diploma Cavalerilor Ioaniți; descălecat, întemeiere; criza dinastică din Regatul Ungariei; raporturile cu regii angevini și Polonia; Negru-Vodă, Basarab I; Posada; Dragoș, Bogdan)'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ist.xi-d3-2
+- id: ist.xi-d3-4
+  domain: D3
+  title: Instituții și viață de stat între Bizanț și lumea Occidentală (constituirea și atribuțiile instituțiilor politice; întemeierea Mitropoliei; organizare militară, administrativă și judecătorească)
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ist.xi-d3-3
+- id: ist.xi-d3-5
+  domain: D3
+  title: Omul medieval - viața cotidiană (sate, târguri, orașe; habitat, alimentație, vestimentație; obiceiuri și credințe; răspândirea bolilor și impactul lor)
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ist.xi-d3-4
+- id: ist.xi-d4-1
+  domain: D4
+  title: Diplomație, conflict și echilibrul puterii în relațiile internaționale (expansiunea otomană în Balcani; cruciada târzie; vasalitate, suzeranitate; strategii și tactici militare; Mircea cel Bătrân, Alexandru cel Bun, Iancu de Hunedoara, Vlad Țepeș, Ștefan cel Mare; Vladislav Jagello, Sigismund de Luxemburg, Mahomed al II-lea)
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.3.1
+  covers:
+  - D4.1
+- id: ist.xi-d4-2
+  domain: D4
+  title: Politica internă a domnilor români între legitimitate și contestare (relațiile domn-boieri; ctitorii și relația cu Biserica; susținerea orașelor; fiscalitate; Mircea cel Bătrân, Alexandru cel Bun, Ștefan cel Mare, Radu cel Mare, Neagoe Basarab, Petru Rareș)
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ist.xi-d4-1
+- id: ist.xi-d4-3
+  domain: D4
+  title: Societatea medievală. Elite și supuși (caracteristicile ordinii sociale; familii boierești/nobiliare, clerul, orășenii; moșneni/răzeși; iobagi/șerbi, rumâni/vecini; imunități, obligații; robi domnești/mănăstirești; bir, revoltă, fuga de pe moșie; Elena Rareș, Doamna Chiajna, Isabela Jagellon)
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ist.xi-d4-2
+- id: ist.xi-d4-4
+  domain: D4
+  title: 'Geneza principatului Transilvaniei: evoluție social-economică și politică (bătălia de la Mohàcs; dominație otomană; națiuni privilegiate; Reforma religioasă, toleranță, confesiuni recepte; Dietă; statutul românilor; Soliman Magnificul, Ioan Zapolya, Sigismund Zapolya)'
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D4.4
+  prerequisites:
+  - ist.xi-d4-3
+- id: ist.xi-d4-5
+  domain: D4
+  title: Regimul politico-juridic și economic al dominației otomane (autonomie; firman; tribut; obligații economice și militare; integrarea statelor românești în sistemul otoman; levantini; Radu de la Afumați, Petru Rareș; Mihai Viteazul - Unirea Țărilor Române)
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - ist.xi-d4-4
+- id: ist.xi-d5-1
+  domain: D5
+  title: 'Epoca lui Matei Basarab și Vasile Lupu. Viața politică la mijlocul secolului al XVII-lea (consolidarea puterii domnești; pravilă; reforme economice, administrative, juridice și culturale; seimeni, dorobanți; impactul conflictelor regionale: Polonia, Rusia și cazacii zaporojeni)'
+  serves:
+  - XI.CS.3.1
+  - XI.CS.3.2
+  - XI.CS.4.1
+  covers:
+  - D5.1
+- id: ist.xi-d5-2
+  domain: D5
+  title: Transilvania de la dominația otomană la provincie habsburgică. Unirea cu Biserica Romei (asediul Vienei (1683) – implicarea domnilor români; Tratatul de la Blaj; Diploma leopoldină din 1691; organizarea Transilvaniei sub habsburgi; Cancelaria Aulică, Guberniul; confruntarea dintre filo-habsburgi și filo-otomani)
+  serves:
+  - XI.CS.3.1
+  - XI.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ist.xi-d5-1
+- id: ist.xi-d5-3
+  domain: D5
+  title: Constantin Brâncoveanu și Dimitrie Cantemir. Opțiunile politice ale Țărilor Române la cumpăna secolelor al XVII-lea - al XVIII-lea
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D5.3
+  prerequisites:
+  - ist.xi-d5-2
+- id: ist.xi-d5-4
+  domain: D5
+  title: Cultura în spațiul românesc (slavonism cultural; începuturile culturii în limba română; dezvoltarea învățământului; stiluri artistice; tiparul, Noul Testament de la Bălgrad, Pravila de la Govora, Biblia lui Șerban Cantacuzino; genuri literare și istoriografie)
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ist.xi-d5-3

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: uk
+programme: ro-lmt-uk-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-shevchenko-001
+title: Тарас Шевченко і українська література
+concepts:
+- lmt.uk-d6-2
+misconceptions:
+- id: avtor-tvir
+  description: Учень плутає авторів відомих творів української літератури.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.4.4
+  difficulty: 1
+  prompt: Хто є автором «Заповіту»?
+  options:
+  - id: a
+    text: Тарас Шевченко
+  - id: b
+    text: Леся Українка
+    feedback: Леся Українка — авторка «Лісової пісні».
+    misconception: avtor-tvir
+  - id: c
+    text: Іван Франко
+    feedback: Іван Франко — автор «Захара Беркута».
+    misconception: avtor-tvir
+  answer:
+    correct:
+    - a
+  on_correct: «Заповіт» написав Тарас Шевченко.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.4.4
+  difficulty: 1
+  prompt: Тарас Шевченко народився 1814 року, а помер 1861 року. Скільки років він прожив?
+  answer:
+    value: 47
+  verify:
+    sympy: 1861-1814
+  hints:
+  - Відніми 1814 від 1861.
+  on_correct: $1861 - 1814 = 47$ років.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.4.4
+  prompt: '**Тарас Шевченко** (1814–1861) — поет і художник, автор збірки «Кобзар». Його творчість стала символом української літератури й національної пам’яті.'
+- id: s4
+  type: match
+  phase: transfer
+  serves:
+  - IX.CS.4.4
+  difficulty: 2
+  prompt: З’єднай письменника з його твором.
+  left:
+  - id: l1
+    text: Тарас Шевченко
+  - id: l2
+    text: Леся Українка
+  - id: l3
+    text: Іван Франко
+  - id: l4
+    text: Іван Котляревський
+  right:
+  - id: r1
+    text: «Кобзар»
+  - id: r2
+    text: «Лісова пісня»
+  - id: r3
+    text: «Захар Беркут»
+  - id: r4
+    text: «Наталка Полтавка»
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Це класичні твори української літератури.
+  review_card: true
+serves:
+- IX.CS.4.4

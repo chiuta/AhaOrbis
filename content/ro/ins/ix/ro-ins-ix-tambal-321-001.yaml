@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-tambal-321-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-tambal-321-001
+title: 'Structura programei: Țambal, clasa a IX-a'
+concepts:
+- ins.tambal-321-ix-d1-1
+- ins.tambal-321-ix-d2-1
+- ins.tambal-321-ix-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: În tabelul competențelor din programa de Țambal (clasa a IX-a), rândul IX.CS.2.3 — «Învață să își gestioneze emoțiile scenice prin pregătire mentală și emoțională» — este plasat sub care competență generală?
+  options:
+  - id: a
+    text: Valorifică potențialul creativ în interpretare, operând cu limbajul de specialitate
+  - id: b
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: c
+    text: Operează cu elemente de limbaj specific în abordarea creațiilor muzicale
+    feedback: Aceasta este CG.1; IX.CS.2.3 se leagă de CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'Rândul IX.CS.2.3 este sub CG.2: «Valorifică potențialul creativ în interpretare, operând cu limbajul de specialitate».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică IX.CS.1.1: «Descifrează la prima vedere o partitură muzicală»?'
+  options:
+  - id: a
+    text: Valorifică potențialul creativ în interpretare, operând cu limbajul de specialitate
+    feedback: Aceasta este CG.2; IX.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Operează cu elemente de limbaj specific în abordarea creațiilor muzicale
+  - id: c
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  answer:
+    correct:
+    - b
+  on_correct: 'În programa clasei a IX-a, IX.CS.1.1 se leagă de CG.1: «Operează cu elemente de limbaj specific în abordarea creațiilor muzicale».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: 'Pe scurt, despre programa de **Țambal** din clasa a IX-a (anexa nr. 321): 2 competențe generale, 6 competențe specifice, 3 domenii de conținut. Codul IX.CS.2.2 se descompune așa: IX = clasa, CS = competență specifică, 2 = grupul (CG.2), 2 = poziția în grup. Înainte de orice exercițiu, spune în ce domeniu stă tema, apoi care competență specifică o acoperă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 3
+  prompt: Câte competențe specifice din programa clasei a IX-a la Țambal se leagă de CG.2?
+  options:
+  - id: a
+    text: '3'
+  - id: b
+    text: '2'
+    feedback: 'Numără din nou în programă: sub CG.2 sunt 3 competențe specifice, nu 2.'
+  - id: c
+    text: '4'
+    feedback: 'Numără din nou în programă: sub CG.2 sunt 3 competențe specifice, nu 4.'
+  answer:
+    correct:
+    - a
+  on_correct: Sub CG.2 programa grupează 3 competențe specifice (din totalul de 6).
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.2.1
+- IX.CS.2.2
+- IX.CS.2.3

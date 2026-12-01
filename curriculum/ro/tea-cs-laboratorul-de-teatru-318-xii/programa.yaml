@@ -1,0 +1,201 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-laboratorul-de-teatru-318-xii
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Laboratorul de teatru, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Laboratorul de teatru, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 318 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 318
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 13 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 318) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared with the page layout. Weekly hours (2) read from the budget-of-time table of the annex. Reviewer needed: a specialty teacher of this discipline. Re-audited on 2026-12-01 against the page layout of the source: domains are the printed content-table rows and items their first-level bullets (3 domains, 11 items; page headers, specialisation-column text and the repertoire tables are not content); concept-to-CS links are assigned by theme (project layer), no longer a rotation."
+  hours_per_week:
+    XII: 2
+competente_generale:
+- id: CG.1
+  text: Recunoașterea și utilizarea adecvată a elementelor și mijloacelor de expresie scenică în contextul unui laborator teatral
+- id: CG.2
+  text: Înțelegerea și utilizarea adecvată a conceptelor și limbajelor specifice artei teatrale
+- id: CG.3
+  text: Exprimarea de opinii civice în crearea de scenarii dramatice
+- id: CG.4
+  text: Dezvoltarea abilităților de lucru într-o echipă teatrală
+- id: CG.5
+  text: Manifestarea responsabilității față de societate prin realizarea unui spectacol de teatru cu și pentru adolescenți
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Exersarea aplicativă a noțiunilor și principiilor analizate teoretic
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Analizarea procesului post-laborator
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Înțelegerea conflictului ca element esențial în dinamica scenică
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Înțelegerea situației scenice (conflict, personaj, situație, relație, dialog, subtext).
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Identificarea și analiza temelor civice actuale și integrarea lor în construcția unui scenariu dramatic
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Formularea de scenarii teatrale inspirate din situații reale de viață
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Elaborarea de texte dramatice care exprimă opinii civice argumentate, utilizând mijloace artistice adecvate.
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Aplicarea tehnicilor de comunicare și ascultare activă în cadrul exercițiilor și repetițiilor de grup
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Participarea responsabilă la procesul de creație colectivă, prin asumarea de roluri și sarcini în cadrul echipei teatrale
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Gestionarea diferențelor de opinie și situațiilor conflictuale prin comportamente constructive și orientate spre soluții
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Analizarea nevoilor, preocupărilor și specificului de vârstă ale publicului adolescent, pentru adaptarea conținutului artistic la realitățile acestuia.
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Participarea responsabilă la procesul de creație și producție a spectacolului, prin respectarea etapelor de lucru, rolurilor asumate și normelor etice ale colaborării artistice.
+- id: XII.CS.5.3
+  cg: CG.5
+  text: Evaluarea impactului social și educativ al spectacolului asupra publicului adolescent, prin reflecție critică asupra mesajului transmis și a reacțiilor primite.
+domenii:
+- id: D1
+  area: Arte
+  title: Intervenția teatrală și teatrul aplicativ
+  items:
+  - 'teatrul aplicat: definiții, scopuri și forme'
+  - tehnici și metode fundamentale ale teatrului aplicat
+  - teatru în comunitate și incluziune socială
+  - intervenție teatrală în contexte educaționale
+  - teatru ca instrument de reflecție socială
+- id: D2
+  area: Arte
+  title: Scriere dramatică bazată pe documentare socială
+  items:
+  - teme reale din comunitatea școlară
+  - structuri dramatice
+  - mini-scenariu bazat pe informația documentat
+- id: D3
+  area: Arte
+  title: Structură spectacol de teatru aplicativ
+  items:
+  - procesul de creație în teatrul aplicat
+  - observație – colectare – transformare scenică
+  - etica în activitățile artistice cu public vulnerabil
+concepte:
+- id: tea.laboratorul-de-teatru-318-xii-d1-1
+  domain: D1
+  title: 'teatrul aplicat: definiții, scopuri și forme'
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: tea.laboratorul-de-teatru-318-xii-d1-2
+  domain: D1
+  title: tehnici și metode fundamentale ale teatrului aplicat
+  serves:
+  - XII.CS.1.1
+  - XII.CS.4.1
+  covers:
+  - D1.2
+  prerequisites:
+  - tea.laboratorul-de-teatru-318-xii-d1-1
+- id: tea.laboratorul-de-teatru-318-xii-d1-3
+  domain: D1
+  title: teatru în comunitate și incluziune socială
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D1.3
+  prerequisites:
+  - tea.laboratorul-de-teatru-318-xii-d1-2
+- id: tea.laboratorul-de-teatru-318-xii-d1-4
+  domain: D1
+  title: intervenție teatrală în contexte educaționale
+  serves:
+  - XII.CS.5.1
+  covers:
+  - D1.4
+  prerequisites:
+  - tea.laboratorul-de-teatru-318-xii-d1-3
+- id: tea.laboratorul-de-teatru-318-xii-d1-5
+  domain: D1
+  title: teatru ca instrument de reflecție socială
+  serves:
+  - XII.CS.5.3
+  covers:
+  - D1.5
+  prerequisites:
+  - tea.laboratorul-de-teatru-318-xii-d1-4
+- id: tea.laboratorul-de-teatru-318-xii-d2-1
+  domain: D2
+  title: teme reale din comunitatea școlară
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.1
+- id: tea.laboratorul-de-teatru-318-xii-d2-2
+  domain: D2
+  title: structuri dramatice
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - tea.laboratorul-de-teatru-318-xii-d2-1
+- id: tea.laboratorul-de-teatru-318-xii-d2-3
+  domain: D2
+  title: mini-scenariu bazat pe informația documentat
+  serves:
+  - XII.CS.3.2
+  - XII.CS.3.3
+  covers:
+  - D2.3
+  prerequisites:
+  - tea.laboratorul-de-teatru-318-xii-d2-2
+- id: tea.laboratorul-de-teatru-318-xii-d3-1
+  domain: D3
+  title: procesul de creație în teatrul aplicat
+  serves:
+  - XII.CS.1.2
+  - XII.CS.5.2
+  covers:
+  - D3.1
+- id: tea.laboratorul-de-teatru-318-xii-d3-2
+  domain: D3
+  title: observație – colectare – transformare scenică
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - tea.laboratorul-de-teatru-318-xii-d3-1
+- id: tea.laboratorul-de-teatru-318-xii-d3-3
+  domain: D3
+  title: etica în activitățile artistice cu public vulnerabil
+  serves:
+  - XII.CS.4.3
+  - XII.CS.5.1
+  covers:
+  - D3.3
+  prerequisites:
+  - tea.laboratorul-de-teatru-318-xii-d3-2

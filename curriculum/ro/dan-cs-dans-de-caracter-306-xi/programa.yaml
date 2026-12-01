@@ -1,0 +1,143 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-dans-de-caracter-306-xi
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Dans de caracter, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Dans de caracter, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 306 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 306
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 9 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 306) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched and where the text layer garbled glyphs. Weekly hours read from the presentation table. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Re-verified 2026-12-01 against the rendered/layout text of the annex pages (content table: every bullet an item, domain titles as printed, glyph-garbled letters restored from the page image; merged items and column bleed removed)."
+competente_generale:
+- id: CG.1
+  text: Dobândește noțiuni despre originile, stilurile și ritmurile dansurilor de caracter
+- id: CG.2
+  text: Explorează expresivitatea și caracterul specific al diferitelor dansuri de caracter în combinații la bară și la centrul sălii
+- id: CG.3
+  text: Interpretează partituri coregrafice în care respectă stilul, ritmul și tradiția dansului de caracter
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Identifică particularitățile stilistice ale fiecărui dans de caracter
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Reproduce corect stilul dansurilor de caracter studiate
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Respectă tempoul, ritmul și accentele specifice diferitelor dansuri de caracter
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Execută fraze coregrafice inspirate din repertoriul tradițional
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Integrează în execuție elemente expresive (gest, privire, postură)
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Interpretează pașii studiați cu expresivitate și atitudine specifice fiecărui dans de caracter
+- id: XI.CS.3.1
+  cg: CG.3
+  text: "Participă la repetiții/montări colective pentru construirea unei secvențe coregrafice"
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Respectă sincronizarea și formațiile de grup
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Contribuie creativ la realizarea unei compoziții colective
+domenii:
+- id: D1
+  area: Arte
+  title: Expresivitate și stil
+  items:
+  - interpretarea pașilor la bară și la centrul sălii cu atitudine și în caracterul specific
+  - integrarea gesturilor și a privirii în execuție
+  - accent pe transmiterea emoției și a mesajului artistic
+- id: D2
+  area: Arte
+  title: Fraze coregrafice și repertoriu de caracter
+  items:
+  - reproducerea coregrafiilor din repertoriul clasic de caracter
+  - tempo-ul și accentele în secvențe complexe
+  - exersarea variațiilor de stil ale diferitelor dansuri
+- id: D3
+  area: Arte
+  title: Colaborare în grup
+  items:
+  - executarea de secvențe colective
+  - respectarea formațiilor și a sincronizării
+  - contribuții creative la compoziții de grup
+concepte:
+- id: dan.dans-de-caracter-306-xi-d1-1
+  domain: D1
+  title: Expresivitate și stil
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  - XI.CS.1.3
+  - XI.CS.2.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+- id: dan.dans-de-caracter-306-xi-d2-1
+  domain: D2
+  title: reproducerea coregrafiilor din repertoriul clasic de caracter
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  covers:
+  - D2.1
+  prerequisites:
+  - dan.dans-de-caracter-306-xi-d1-1
+- id: dan.dans-de-caracter-306-xi-d2-2
+  domain: D2
+  title: tempo-ul și accentele în secvențe complexe
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - dan.dans-de-caracter-306-xi-d2-1
+- id: dan.dans-de-caracter-306-xi-d2-3
+  domain: D2
+  title: exersarea variațiilor de stil ale diferitelor dansuri
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - dan.dans-de-caracter-306-xi-d2-2
+- id: dan.dans-de-caracter-306-xi-d3-1
+  domain: D3
+  title: Colaborare în grup
+  serves:
+  - XI.CS.3.1
+  - XI.CS.3.2
+  - XI.CS.3.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  prerequisites:
+  - dan.dans-de-caracter-306-xi-d2-3

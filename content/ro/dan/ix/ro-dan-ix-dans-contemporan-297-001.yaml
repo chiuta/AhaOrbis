@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-contemporan-297-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-ix-dans-contemporan-297-001
+title: 'Structura programei: Dans contemporan, clasa a IX-a'
+concepts:
+- dan.dans-contemporan-297-ix-d2-1
+- dan.dans-contemporan-297-ix-d3-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: La Dans contemporan, în clasa a IX-a, o competență specifică poartă codul IX.CS.1.2. Prin numărul din mijlocul codului, de ce competență generală ține ea?
+  options:
+  - id: a
+    text: CG.2
+    feedback: CG.2 nu este cea indicată de codul IX.CS.1.2; numărul din mijloc este 1.
+    misconception: cg-confundata
+  - id: b
+    text: CG.3
+    feedback: CG.3 nu este cea indicată de codul IX.CS.1.2; numărul din mijloc este 1.
+    misconception: cg-confundata
+  - id: c
+    text: CG.1
+  answer:
+    correct:
+    - c
+  on_correct: 'Codul IX.CS.1.2 înseamnă «Dobândirea capacității de cunoaștere a corpului și de gestionare a limitelor corporale în cadrul efortului fizic și intelectual specific» și se leagă de CG.1: «Operarea cu elemente de limbaj corporal specifice dansului contemporan, în abordarea modalităților de exprimare tehnică și artistică».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Câte competențe specifice are, în total, programa de Dans contemporan pentru clasa a IX-a?
+  options:
+  - id: a
+    text: '10'
+    feedback: Aduni 3 + 3 + 3 și obții 9, nu 10.
+  - id: b
+    text: '8'
+    feedback: Aduni 3 + 3 + 3 și obții 9, nu 8.
+  - id: c
+    text: '9'
+  answer:
+    correct:
+    - c
+  on_correct: Programa clasei a IX-a are 9 competențe specifice (3 + 3 + 3), repartizate pe 3 competențe generale cu competențe specifice.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: 'Programa de **Dans contemporan** pentru clasa a IX-a leagă fiecare competență specifică de o singură competență generală. În total sunt 3 competențe generale și 9 competențe specifice. Cheia este codul: în IX.CS.2.2, „2” arată CG.2, iar „2” este numărul de ordine în interiorul ei. Disciplina are 6 ore pe săptămână în clasa a IX-a.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 3
+  prompt: Programa clasei a IX-a (disciplina Dans contemporan) leagă CG.3, «Utilizarea variabilelor spațiale și temporale în limbajul specific dansului contemporan», de mai multe competențe specifice. Care dintre enunțurile de mai jos este una dintre ele?
+  options:
+  - id: a
+    text: Dobândirea capacității de cunoaștere a corpului și de gestionare a limitelor corporale în cadrul efortului fizic și intelectual specific
+    feedback: Această competență specifică este IX.CS.1.2, din CG.1, nu din CG.3.
+    misconception: cg-confundata
+  - id: b
+    text: Identificarea elementelor coregrafice care influențează adoptarea unui plasament corporal corect
+    feedback: Această competență specifică este IX.CS.1.1, din CG.1, nu din CG.3.
+    misconception: cg-confundata
+  - id: c
+    text: Identificarea mișcărilor care conțin conceptul de spațiu gol/ plin și aplicarea elementelor spațiale în structuri motrice
+  answer:
+    correct:
+    - c
+  on_correct: 'IX.CS.3.1 se află sub CG.3: «Identificarea mișcărilor care conțin conceptul de spațiu gol/ plin și aplicarea elementelor spațiale în structuri motrice».'
+  review_card: true
+serves:
+- IX.CS.1.2
+- IX.CS.2.2
+- IX.CS.3.1

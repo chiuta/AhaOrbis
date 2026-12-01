@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-cs-filologie-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-xi-cantemir-brancoveanu-001
+title: Cantemir, Brâncoveanu și cultura românească în secolul al XVII-lea – începutul secolului al XVIII-lea
+concepts:
+- ist.xi-d5-3
+- ist.xi-d5-4
+misconceptions:
+- id: cantemir-domn
+  description: Elevul îl confundă pe Dimitrie Cantemir, domn al Moldovei, cu Constantin Brâncoveanu, domn al Țării Românești.
+steps:
+- id: s1
+  type: match
+  phase: hook
+  serves:
+  - XI.CS.4.1
+  difficulty: 1
+  prompt: Potrivește personalitatea cu țara în care a domnit.
+  left:
+  - id: l1
+    text: Constantin Brâncoveanu
+  - id: l2
+    text: Dimitrie Cantemir
+  right:
+  - id: r1
+    text: Țara Românească
+  - id: r2
+    text: Moldova
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+  on_correct: Brâncoveanu a domnit în Țara Românească, iar Cantemir în Moldova.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Cine este autorul lucrării „Descriptio Moldaviae”?
+  options:
+  - id: a
+    text: Constantin Brâncoveanu
+    feedback: Brâncoveanu este cunoscut ca domn și ctitor de biserici, nu ca autor al acestei lucrări.
+    misconception: cantemir-domn
+  - id: b
+    text: Dimitrie Cantemir
+  - id: c
+    text: Miron Costin
+    feedback: Miron Costin a scris cronici în limba română.
+  answer:
+    correct:
+    - b
+  on_correct: Dimitrie Cantemir a scris Descriptio Moldaviae.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  - XI.CS.4.1
+  prompt: '**Constantin Brâncoveanu** (domn al Țării Românești între 1688 și 1714) a sprijinit cultura, tiparul și arta brâncovenească. **Dimitrie Cantemir** (1673–1723), domn al Moldovei și om de cultură, a scris lucrări în mai multe limbi, între care *Descriptio Moldaviae*. Ambele domnii au fost marcate de relația cu Imperiul Otoman.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.2
+  difficulty: 2
+  prompt: Ce poate arăta o operă culturală a epocii despre societatea în care a apărut?
+  options:
+  - id: a
+    text: Valorile și modul de gândire ale elitelor și ale epocii
+  - id: b
+    text: Doar date despre viața personală a autorului
+    feedback: O operă oferă informații și despre contextul social și cultural al epocii.
+  - id: c
+    text: Nimic, pentru că o operă literară nu este o sursă istorică
+    feedback: Operele culturale sunt surse istorice, cu limitele lor.
+  answer:
+    correct:
+    - a
+  on_correct: Operele culturale pot fi analizate ca surse istorice.
+  review_card: true
+serves:
+- XI.CS.2.1
+- XI.CS.2.2
+- XI.CS.4.1

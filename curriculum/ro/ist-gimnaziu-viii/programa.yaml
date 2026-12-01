@@ -1,0 +1,343 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ist-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: ist
+  variant: gimnaziu
+  title: Istorie, clasa a VIII-a, gimnaziu
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 2
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Istorie, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://edumedia-depot.gei.de/bitstream/handle/11163/4741/1012248798_2017_A.pdf?sequence=2
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VIII are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note (the copy states 2 per week). Domain titles and items (the first-level bullets of the 'Conținuturi clasa a VIII-a' table, studies of case not listed) were re-read from the text of the copy on 2026-12-01 and replaced the earlier condensed titles; concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 6/9. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea în contexte diverse a coordonatelor și reprezentărilor de timp și spațiu
+- id: CG.2
+  text: Utilizarea critică și reflexivă a limbajului de specialitate și a surselor istorice
+- id: CG.3
+  text: Manifestarea comportamentului civic prin valorificarea experienței istorice și a diversității socio-culturale
+- id: CG.4
+  text: Folosirea autonomă și responsabilă a instrumentelor necesare învățării permanente
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Utilizarea coordonatelor de timp și spațiu în rezolvarea unor situații-problemă
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Analizarea faptelor istorice utilizând coordonate spațio-temporale în contexte diferite
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Prezentarea unei teme istorice prin valorificarea informațiilor oferite de diverse surse
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Argumentarea unei opinii referitoare la un fapt istoric prin utilizarea informațiilor provenite din diferite surse
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Valorificarea experiențelor istorice oferite de acțiunea personalităților/grupurilor în contexte istorice variate
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Realizarea de proiecte care promovează diversitatea socio-culturală
+- id: VIII.CS.4.1
+  cg: CG.4
+  text: Realizarea unor investigații istorice prin utilizarea resurselor multimedia
+- id: VIII.CS.4.2
+  cg: CG.4
+  text: Inițierea, dezvoltarea și aplicarea de proiecte individuale și de grup valorificând diverse experiențe istorice
+- id: VIII.CS.4.3
+  cg: CG.4
+  text: Adaptarea perspectivelor transdisciplinare în abordarea unor probleme sensibile și controversate în istorie și în viața cotidiană
+domenii:
+- id: D1
+  area: Om și societate
+  title: Introducere
+  items:
+  - Spațiul geografic natural
+  - Periodizarea istoriei românilor
+- id: D2
+  area: Om și societate
+  title: Preistoria în spațiul românesc
+  items:
+  - Epoca pietrei
+  - Epoca metalelor
+- id: D3
+  area: Om și societate
+  title: Geto-dacii
+  items:
+  - 'Izvoare istorice despre geto-daci: Herodot, Strabon, Cassius Dio'
+  - Burebista. Decebal; cucerirea Daciei de către romani
+- id: D4
+  area: Om și societate
+  title: Etnogeneza românească
+  items:
+  - Dacia romană. Romanizare. Creștinism
+  - Așezarea slavilor la sudul Dunării. Romanitatea orientală.
+  - Poporul român – popor romanic.
+- id: D5
+  area: Om și societate
+  title: Evul Mediu românesc
+  items:
+  - Primele forme de organizare statală
+  - 'Statele medievale în spațiul românesc: Transilvania, Țara Românească, Moldova, Dobrogea'
+  - Spațiul românesc și politica de cruciadă târzie de la Mircea cel Bătrân la Mihai Viteazul
+- id: D6
+  area: Om și societate
+  title: Modernitatea timpurie
+  items:
+  - Constantin Brâncoveanu. Dimitrie Cantemir
+  - 'Iluminism și reformism: Transilvania sub Habsburgi'
+  - Secolul fanariot
+- id: D7
+  area: Om și societate
+  title: Lumea românească până la jumătatea secolului al XIX-lea
+  items:
+  - Românii între Orient și Occident. Conservatorism și modernizare
+- id: D8
+  area: Om și societate
+  title: România modernă
+  items:
+  - 'Formarea statului român modern: domnia lui Alexandru Ioan Cuza'
+  - Regatul României – Carol I
+- id: D9
+  area: Om și societate
+  title: România secolelor XX-XXI
+  items:
+  - România și Primul Război Mondial. Marea Unire din 1918
+  - România interbelică. Economie și societate – lumea urbană și lumea rurală
+  - România în Al Doilea Război Mondial
+  - România – stat comunist
+  - România în contextul Războiului Rece
+  - Regimul politic democratic din 1989 până azi
+  - Integrarea euro-atlantică a României
+concepte:
+- id: ist.d1-1
+  domain: D1
+  title: Spațiul geografic natural
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.1
+- id: ist.d1-2
+  domain: D1
+  title: Periodizarea istoriei românilor
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ist.d1-1
+- id: ist.d2-1
+  domain: D2
+  title: Epoca pietrei
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D2.1
+- id: ist.d2-2
+  domain: D2
+  title: Epoca metalelor
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ist.d2-1
+- id: ist.d3-1
+  domain: D3
+  title: 'Izvoare istorice despre geto-daci: Herodot, Strabon, Cassius Dio'
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D3.1
+- id: ist.d3-2
+  domain: D3
+  title: Burebista. Decebal; cucerirea Daciei de către romani
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ist.d3-1
+- id: ist.d4-1
+  domain: D4
+  title: Dacia romană. Romanizare. Creștinism
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D4.1
+- id: ist.d4-2
+  domain: D4
+  title: Așezarea slavilor la sudul Dunării. Romanitatea orientală.
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ist.d4-1
+- id: ist.d4-3
+  domain: D4
+  title: Poporul român – popor romanic.
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ist.d4-2
+- id: ist.d5-1
+  domain: D5
+  title: Primele forme de organizare statală
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D5.1
+- id: ist.d5-2
+  domain: D5
+  title: 'Statele medievale în spațiul românesc: Transilvania, Țara Românească, Moldova, Dobrogea'
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ist.d5-1
+- id: ist.d5-3
+  domain: D5
+  title: 'Spațiul românesc și politica de cruciadă târzie de la Mircea cel Bătrân la Mihai Viteazul'
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D5.3
+  prerequisites:
+  - ist.d5-2
+- id: ist.d6-1
+  domain: D6
+  title: Constantin Brâncoveanu. Dimitrie Cantemir
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D6.1
+- id: ist.d6-2
+  domain: D6
+  title: 'Iluminism și reformism: Transilvania sub Habsburgi'
+  serves:
+  - VIII.CS.4.3
+  covers:
+  - D6.2
+  prerequisites:
+  - ist.d6-1
+- id: ist.d6-3
+  domain: D6
+  title: Secolul fanariot
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D6.3
+  prerequisites:
+  - ist.d6-2
+- id: ist.d7-1
+  domain: D7
+  title: Românii între Orient și Occident. Conservatorism și modernizare
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D7.1
+- id: ist.d8-1
+  domain: D8
+  title: 'Formarea statului român modern: domnia lui Alexandru Ioan Cuza'
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D8.1
+- id: ist.d8-2
+  domain: D8
+  title: Regatul României – Carol I
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D8.2
+  prerequisites:
+  - ist.d8-1
+- id: ist.d9-1
+  domain: D9
+  title: România și Primul Război Mondial. Marea Unire din 1918
+  serves:
+  - VIII.CS.4.2
+  covers:
+  - D9.1
+- id: ist.d9-2
+  domain: D9
+  title: România interbelică. Economie și societate – lumea urbană și lumea rurală
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.1
+  covers:
+  - D9.2
+  prerequisites:
+  - ist.d9-1
+- id: ist.d9-3
+  domain: D9
+  title: România în Al Doilea Război Mondial
+  serves:
+  - VIII.CS.4.1
+  covers:
+  - D9.3
+  prerequisites:
+  - ist.d9-2
+- id: ist.d9-4
+  domain: D9
+  title: România – stat comunist
+  serves:
+  - VIII.CS.4.2
+  covers:
+  - D9.4
+  prerequisites:
+  - ist.d9-3
+- id: ist.d9-5
+  domain: D9
+  title: România în contextul Războiului Rece
+  serves:
+  - VIII.CS.4.2
+  covers:
+  - D9.5
+  prerequisites:
+  - ist.d9-4
+- id: ist.d9-6
+  domain: D9
+  title: Regimul politic democratic din 1989 până azi
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.3.1
+  covers:
+  - D9.6
+  prerequisites:
+  - ist.d9-5
+- id: ist.d9-7
+  domain: D9
+  title: Integrarea euro-atlantică a României
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D9.7
+  prerequisites:
+  - ist.d9-6
+- id: ist.d3-3
+  domain: D3
+  title: 'Izvoare istorice despre geto-daci: Herodot, Strabon, Cassius Dio'
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D3.1

@@ -1,0 +1,119 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-orv-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-orv-parabola-001
+title: 'Întruparea lui Hristos: relatare, nu parabolă, și praznicul ei'
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: hristos-doar-om
+  description: Elevul crede că Hristos este doar om sau doar Dumnezeu în aparență, nu Dumnezeu adevărat și Om adevărat.
+- id: praznic-confuz
+  description: Elevul confundă praznicele împărătești ale Domnului cu alte sărbători creștine sau cu pomenirea unor sfinți.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care Evanghelie povestește Buna Vestire a Fecioarei Maria?
+  options:
+  - id: a
+    text: Marcu
+    feedback: Evanghelia după Marcu începe cu predica lui Ioan Botezătorul, fără povestea nașterii.
+  - id: b
+    text: Ioan
+    feedback: Ioan vorbește despre Cuvântul care S-a făcut trup (1:14), dar nu povestește Buna Vestire.
+  - id: c
+    text: Luca
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Buna Vestire este în Luca 1:26-38.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce spune Ioan 1:14 despre întrupare?
+  options:
+  - id: a
+    text: Cuvântul S-a făcut trup și a locuit între noi
+  - id: b
+    text: Cuvântul a apărut doar în vis lui Iosif
+    feedback: Visul lui Iosif este în Matei 1:20; Ioan 1:14 vorbește despre Cuvântul făcut trup.
+  - id: c
+    text: Cuvântul a părut om, fără a fi cu adevărat om
+    feedback: Textul spune că S-a făcut trup, nu că a părut așa.
+    misconception: hristos-doar-om
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Ioan 1:14 vorbește despre Cuvântul făcut trup.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Spre deosebire de **parabole**, care folosesc povestiri-exemplu, Evangheliile relatează ca fapte din viața Mântuitorului evenimentele **Întrupării** Lui (Buna Vestire, Nașterea, Botezul și altele). În tradiția ortodoxă, Biserica a mărturisit la **Calcedon (451)** că Hristos este o singură persoană în două firi, dumnezeiască și omenească: **Dumnezeu adevărat și Om adevărat**. Aceste evenimente sunt sărbătorite ca **praznice împărătești**, iar Biserica ortodoxă de rit vechi le ține după calendarul iulian (stil vechi).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce înseamnă „Dumnezeu adevărat și Om adevărat”?
+  options:
+  - id: a
+    text: Hristos a fost doar om, ales de Dumnezeu pentru o misiune
+    feedback: 'Aceasta contrazice mărturisirea de la Calcedon: Hristos este și Dumnezeu.'
+    misconception: hristos-doar-om
+  - id: b
+    text: 'O singură persoană, cu două firi: divină și omenească'
+  - id: c
+    text: Hristos a părut om, dar nu a avut trup real
+    feedback: Mărturisirea Bisericii spune că S-a făcut cu adevărat om.
+    misconception: hristos-doar-om
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: o singură persoană, două firi.'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce eveniment este sărbătorit la praznicul Botezului Domnului?
+  options:
+  - id: a
+    text: Nașterea lui Ioan Botezătorul
+    feedback: Nașterea lui Ioan este sărbătorită altă dată; Botezul Domnului este despre Isus.
+    misconception: praznic-confuz
+  - id: b
+    text: Schimbarea la Față pe muntele Tabor
+    feedback: Schimbarea la Față are praznicul ei propriu.
+    misconception: praznic-confuz
+  - id: c
+    text: Botezul lui Isus în Iordan
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Botezul Domnului sărbătorește botezul lui Isus în Iordan.'
+  review_card: true
+serves:
+- X.CS.1.1

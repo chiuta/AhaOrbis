@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-viii
+grade: VIII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-viii-diferenta-de-patrate-001
+title: Formule de calcul prescurtat
+concepts:
+- mat.d2-2
+misconceptions:
+- id: patrat-diferenta-fara-dublu
+  description: Elevul scrie $(a − b)^2 = a^2 − b^2$ și uită dublul produsului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.3.2
+  difficulty: 1
+  prompt: Cât este $(x − 3)^2$?
+  options:
+  - id: a
+    text: $x^2 − 6x + 9$
+  - id: b
+    text: $x^2 − 9$
+    feedback: Lipsește dublul produsului −2 · x · 3. $(a−b)^2$ nu este $a^2 − b^2$.
+    misconception: patrat-diferenta-fara-dublu
+  - id: c
+    text: $x^2 + 9$
+    feedback: Lipsește termenul −6x (dublul produsului −2 · x · 3).
+  answer:
+    correct:
+    - a
+  on_correct: $(a − b)^2 = a^2 − 2ab + b^2$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.3.2
+  difficulty: 2
+  prompt: Calculează $101^2 − 99^2$.
+  answer:
+    value: 400
+  verify:
+    sympy: (101-99)*(101+99)
+  hints:
+  - Folosește $a^2 − b^2 = (a−b)(a+b)$.
+  - Calculează diferența și suma bazelor.
+  on_correct: $(101 − 99)(101 + 99) = 2 · 200 = 400$.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.3.2
+  difficulty: 2
+  prompt: Dacă $x - y = 3$ și $x + y = 7$, cât este $x^2 - y^2$?
+  answer:
+    value: 21
+  verify:
+    sympy: 3*7
+  hints:
+  - Scrie $x^2 − y^2 = (x − y)(x + y)$.
+  - Înlocuiește valorile date.
+  on_correct: 3 · 7 = 21.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.3.2
+  prompt: $(a ± b)^2 = a^2 ± 2ab + b^2$ și $a^2 − b^2 = (a − b)(a + b)$. Aceste formule simplifică calculele și descompunerile.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.3.2
+  difficulty: 2
+  prompt: Dacă $(x + y)^2 = 36$ și $xy = 8$, cât este $x^2 + y^2$?
+  answer:
+    value: 20
+  verify:
+    sympy: 36-2*8
+  hints:
+  - Dezvoltă $(x + y)^2$.
+  - Scade dublul produsului din 36.
+  on_correct: $x^2 + y^2 = 36 − 16 = 20$.
+  on_wrong:
+  - match: 28
+    feedback: Ai scăzut xy, nu 2xy. Dezvoltarea conține dublul produsului.
+    misconception: patrat-diferenta-fara-dublu
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.3.2
+  difficulty: 3
+  prompt: Calculează $2024 \cdot 2026 - 2025^2$.
+  answer:
+    value: -1
+  verify:
+    sympy: 2024*2026-2025^2
+  hints:
+  - Scrie 2024 = 2025 − 1 și 2026 = 2025 + 1.
+  - Folosește diferența de pătrate.
+  on_correct: $2025^2 − 1 − 2025^2 = −1$.
+serves:
+- VIII.CS.3.2

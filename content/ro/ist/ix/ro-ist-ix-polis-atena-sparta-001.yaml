@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-ix-polis-atena-sparta-001
+title: 'Atena și Sparta: două tipuri de polis'
+lang: ro
+programme: ro-ist-tc-ix
+grade: IX
+concepts:
+- ist.colonizare-polis
+serves:
+- IX.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: polis-identice
+  description: Elevul consideră că toate polisurile grecești aveau aceeași organizare.
+steps:
+- id: s1
+  type: match
+  phase: hook
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Potrivește polisul cu trăsătura.
+  left:
+  - id: l1
+    text: Atena
+  - id: l2
+    text: Sparta
+  right:
+  - id: r1
+    text: Adunarea poporului (Ecclesia)
+  - id: r2
+    text: Educație militară (agoge)
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+  on_correct: Cele două cetăți au avut organizări diferite.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Ce înseamnă „polis”?
+  options:
+  - id: a
+    text: imperiu
+    feedback: Polisul era o cetate-stat de dimensiuni mici, nu un imperiu.
+  - id: b
+    text: templu
+    feedback: Polisul include și teritoriul și cetățenii.
+  - id: c
+    text: cetate-stat grecească
+  answer:
+    correct:
+    - c
+  on_correct: Polisul era o comunitate politică autonomă, cu teritoriu, cetățeni și legi proprii.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: '**Polisul** era o cetate-stat cu legi proprii. În **Atena** s-a dezvoltat **democrația** (cetățenii bărbați participau la Adunare). **Sparta** era o cetate cu o societate militarizată.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 2
+  prompt: Care dintre aceste elemente a fost comun polisurilor grecești?
+  options:
+  - id: a
+    text: un singur rege care conducea toate cetățile grecești
+    feedback: Polisurile erau independente; nu exista un rege comun.
+    misconception: polis-identice
+  - id: b
+    text: limba și religia grecească
+  - id: c
+    text: aceeași constituție scrisă, valabilă pentru toate polisurile
+    feedback: Constituțiile diferau de la un polis la altul.
+    misconception: polis-identice
+  answer:
+    correct:
+    - b
+  on_correct: Grecii aveau o identitate culturală comună (limbă, religie), deși polisurile erau independente.
+  review_card: true

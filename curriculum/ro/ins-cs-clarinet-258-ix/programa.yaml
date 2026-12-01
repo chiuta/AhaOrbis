@@ -1,0 +1,232 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-clarinet-258-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Clarinet (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Clarinet (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 258 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 258
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 258) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (assigned by lexical overlap between each concept and each CS with its learning-activity examples, so that every CS is served; not an official link). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited 2026-12-01: domain, item and concept layer re-extracted from the page layout of the annex and compared with the rendered page; items are the bullets of the content table (repertoire suggestions as one domain per category, one item per work); concept-to-CS links are lexical, not official."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Aplică elementele fundamentale de tehnică instrumentală (emisie, articulație, respirație, poziție) în interpretarea lucrărilor simple pentru clarinet
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Utilizează indicațiile de expresie, agogica și dinamică cuprinse în partitură
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Interpretează lucrări scurte cu acuratețe intonațională și ritmică, în conformitate cu caracterul piesei
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Manifestă creativitate în interpretarea lucrărilor prin varierea intențiilor expresive (tempo, dinamica, articulație)
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Utilizează terminologia muzicală de specialitate pentru a exprima corect intențiile interpretative
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Dezvoltă interpretări personale, păstrând fidelitatea față de textul muzical și caracterul piesei
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - controlul respirației si formarea unui sunet bun, curat, omogen în toate registrele
+  - controlul atacul și al trecerilor între registre în succesiune rapidă
+  - menținerea poziției corecte și a stabilității instrumentului
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - semnele de expresie și frazare de baza
+  - ordonarea sonoră a lucrării conform stilului muzical interpretat
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - explorarea dimensiunilor sonore ale clarinetului bas, clarinetului mib, etc
+  - rolul clarinetului în formațiile orchestrale, de suflători și diferite combinații de instrumente în formații camerale mici sau extins
+  - conexiuni între sunet, respirație și expresivitate artistică
+- id: D4
+  area: Arte
+  title: Studii/Metode
+  items:
+  - Béla Kovács, volumul de game si arpegii
+  - 'Ionuț Cudalbu: Game, Studii pentru clarinet'
+  - 'Carl Baermann: Game, Studii vol. I'
+  - 'Fritz Kroepsch: Studii vol. I'
+  - 'Robert Kietzer: Studii vol. III'
+  - Hyacinthe Eléonore Klosé, volumul de 20 de studii caracteristice
+  - Hyacinthe Eléonore Klosé, volumul de 14 studii pentru clarinet
+  - Hyacinthe Eléonore Klosé, volumul 12 studii melodice
+  - 'Dumitru Ungureanu: Metoda de clarinet vol. I'
+  - Studii de orchestră
+- id: D5
+  area: Arte
+  title: Sonate
+  items:
+  - Wolfgang Amadeus Mozart, 2 Sonate
+  - Grazina Bacewicz, 5 Dansuri
+  - Gioachino Rossini, Sonata nr. 3
+  - Johann Baptist Wanhal, Sonata
+  - Johann Sebastian Bach, Sonata nr. 2
+  - Joseph Haydn, Sonata
+  - Franz Ignaz Danzi, Sonata pentru clarinet, p. I și II
+- id: D6
+  area: Arte
+  title: Piese
+  items:
+  - Henri Rabaud, Solo de concours
+  - Marțian Negrea, Suita pentru clarinet
+- id: D7
+  area: Arte
+  title: Concerte
+  items:
+  - Carl Philipp Stamitz, Concert Si bemol nr. 2 (Darmstadter Konzert)
+  - Domenico Cimarosa , Concert
+  - Anatoli Komarovski, Concert
+  - Giuseppe Saverio Raffaele Mercadante, Concert
+  - Giuseppe Tartini, Concertino
+  - 'Carl Maria von Weber: Concertino'
+  - Frantisek Vincenc Kramer, Concert op.36
+  - Yost. Michel, Concertul nr. 14
+  - Blasius Frédéric, Concertul nr. 2
+concepte:
+- id: ins.clarinet-258-ix-d1-1
+  domain: D1
+  title: controlul respirației si formarea unui sunet bun, curat, omogen în toate registrele
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: ins.clarinet-258-ix-d1-2
+  domain: D1
+  title: controlul atacul și al trecerilor între registre în succesiune rapidă
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.1
+  covers:
+  - D1.2
+- id: ins.clarinet-258-ix-d1-3
+  domain: D1
+  title: menținerea poziției corecte și a stabilității instrumentului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.2
+  covers:
+  - D1.3
+- id: ins.clarinet-258-ix-d2-1
+  domain: D2
+  title: semnele de expresie și frazare de baza
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: ins.clarinet-258-ix-d2-2
+  domain: D2
+  title: ordonarea sonoră a lucrării conform stilului muzical interpretat
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.2
+- id: ins.clarinet-258-ix-d3-1
+  domain: D3
+  title: explorarea dimensiunilor sonore ale clarinetului bas, clarinetului mib, etc
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.1
+- id: ins.clarinet-258-ix-d3-2
+  domain: D3
+  title: rolul clarinetului în formațiile orchestrale, de suflători și diferite combinații de instrumente în formații camerale mici sau extins
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.2
+- id: ins.clarinet-258-ix-d3-3
+  domain: D3
+  title: conexiuni între sunet, respirație și expresivitate artistică
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D3.3
+- id: ins.clarinet-258-ix-d4-1
+  domain: D4
+  title: Studii/Metode
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.3
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  - D4.5
+  - D4.6
+  - D4.7
+  - D4.8
+  - D4.9
+  - D4.10
+- id: ins.clarinet-258-ix-d5-1
+  domain: D5
+  title: Sonate
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4
+  - D5.5
+  - D5.6
+  - D5.7
+- id: ins.clarinet-258-ix-d6-1
+  domain: D6
+  title: Piese
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.3
+  covers:
+  - D6.1
+  - D6.2
+- id: ins.clarinet-258-ix-d7-1
+  domain: D7
+  title: Concerte
+  serves:
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D7.1
+  - D7.2
+  - D7.3
+  - D7.4
+  - D7.5
+  - D7.6
+  - D7.7
+  - D7.8
+  - D7.9

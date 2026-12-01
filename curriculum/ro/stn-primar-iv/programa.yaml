@@ -1,0 +1,223 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-stn-primar-iv
+  country: RO
+  lang: ro
+  discipline: stn
+  variant: primar
+  title: Științe ale naturii, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Științe ale naturii, clasele a III-a și a IV-a
+    url: https://www.edums.ro/invprimar/STIINTE%20ALE%20NATURII%20III%20IV%202014.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: x
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the mirror of annex 2 to OMEN 5003/02.12.2014 (school-inspectorate or ministry copy); diacritics normalised to comma-below. Hours per week as stated in the presentation note (IV: 1). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Explorarea caracteristicilor unor corpuri, fenomene și procese
+- id: CG.2
+  text: Investigarea mediului înconjurător folosind instrumente și procedee specifice
+- id: CG.3
+  text: Rezolvarea de probleme din viața cotidiană valorificând achizițiile despre propriul corp și despre mediul înconjurător
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Identificarea unor relații între corpuri în cadrul unor fenomene și procese
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Utilizarea unor criterii pentru ordonarea și clasificarea unor corpuri, fenomene și procese
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Elaborarea unui plan propriu pentru realizarea unei investigații a mediului înconjurător
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Aplicarea planului propriu propus pentru efectuarea unei investigații a mediului înconjurător
+- id: IV.CS.2.3
+  cg: CG.2
+  text: Reprezentarea grafică a rezultatelor unor observații realizate în cadrul investigației proprii, utilizând tabele, diagrame, formule simple
+- id: IV.CS.2.4
+  cg: CG.2
+  text: Formularea de concluzii pe baza rezultatelor investigației proprii
+- id: IV.CS.2.5
+  cg: CG.2
+  text: Prezentarea concluziilor investigației proprii
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Identificarea unor modalități obișnuite de menținere a sănătății
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Identificarea unor modalități de protejare a mediului înconjurător
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Științele vieții
+  items:
+  - Cicluri de viață; asemănări între părinți și pui
+  - Adaptări ale organismelor la habitat
+  - Relații de hrănire; lanțuri trofice
+  - 'Sănătatea: alimentație echilibrată și activitate fizică'
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Științele Pământului
+  items:
+  - Sistemul solar; mișcările Pământului; ziua și noaptea; anotimpurile
+  - Ritmuri zilnice și anuale ale ființelor vii
+  - Fosilele, dovezi ale vieții din trecut
+  - 'Impactul omului: declinul speciilor; protecția mediului'
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Științe fizice
+  items:
+  - Plutirea corpurilor
+  - Amestecuri și separarea lor; dizolvarea
+  - Ardere, ruginire, descompunere, gătire
+  - Mișcare și forțe
+  - Transferul căldurii; conductori și izolatori
+  - Circuite electrice simple
+  - Surse de lumină; umbra; curcubeul
+concepte:
+- id: stn.iv-cicluri-viata
+  domain: D1
+  title: Cicluri de viață; asemănări între părinți și pui
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.1
+- id: stn.iv-adaptari
+  domain: D1
+  title: Adaptări ale organismelor la habitat
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - stn.iv-cicluri-viata
+- id: stn.iv-relatii-hranire
+  domain: D1
+  title: Relații de hrănire; lanțuri trofice
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - stn.iv-adaptari
+- id: stn.iv-sanatate
+  domain: D1
+  title: 'Sănătatea: alimentație echilibrată și activitate fizică'
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - stn.iv-relatii-hranire
+- id: stn.iv-sistem-solar
+  domain: D2
+  title: Sistemul solar; mișcările Pământului; ziua și noaptea; anotimpurile
+  serves:
+  - IV.CS.1.1
+  - IV.CS.2.1
+  covers:
+  - D2.1
+- id: stn.iv-ritmuri
+  domain: D2
+  title: Ritmuri zilnice și anuale ale ființelor vii
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - stn.iv-sistem-solar
+- id: stn.iv-fosile
+  domain: D2
+  title: Fosilele, dovezi ale vieții din trecut
+  serves:
+  - IV.CS.2.4
+  covers:
+  - D2.3
+  prerequisites:
+  - stn.iv-ritmuri
+- id: stn.iv-impact-om
+  domain: D2
+  title: 'Impactul omului: declinul speciilor; protecția mediului'
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - stn.iv-fosile
+- id: stn.iv-plutire
+  domain: D3
+  title: Plutirea corpurilor
+  serves:
+  - IV.CS.2.1
+  - IV.CS.2.2
+  covers:
+  - D3.1
+- id: stn.iv-amestecuri
+  domain: D3
+  title: Amestecuri și separarea lor; dizolvarea
+  serves:
+  - IV.CS.2.3
+  - IV.CS.2.5
+  covers:
+  - D3.2
+  prerequisites:
+  - stn.iv-plutire
+- id: stn.iv-transformari
+  domain: D3
+  title: Ardere, ruginire, descompunere, gătire
+  serves:
+  - IV.CS.2.4
+  covers:
+  - D3.3
+  prerequisites:
+  - stn.iv-amestecuri
+- id: stn.iv-forte
+  domain: D3
+  title: Mișcare și forțe
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.4
+  prerequisites:
+  - stn.iv-transformari
+- id: stn.iv-caldura
+  domain: D3
+  title: Transferul căldurii; conductori și izolatori
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - stn.iv-forte
+- id: stn.iv-circuite
+  domain: D3
+  title: Circuite electrice simple
+  serves:
+  - IV.CS.2.3
+  covers:
+  - D3.6
+  prerequisites:
+  - stn.iv-caldura
+- id: stn.iv-lumina
+  domain: D3
+  title: Surse de lumină; umbra; curcubeul
+  serves:
+  - IV.CS.2.5
+  covers:
+  - D3.7
+  prerequisites:
+  - stn.iv-circuite

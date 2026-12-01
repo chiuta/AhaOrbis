@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-bilingv-es-l1-163-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-idee-bilingv-es-163-001
+title: Ideea principală și detaliile unui text
+concepts:
+- lmo.bilingv-es-l1-163-d1-1
+misconceptions:
+- id: detaliu-idee
+  description: Elevul reține un detaliu auzit (locul, vocea, limba anunțului) în locul informației esențiale a mesajului oral.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'La gară se anunță: «El tren con destino a Valencia lleva 20 minutos de retraso y sale de la vía 5, no de la vía 3.» Ce trebuie să rețină un călător?'
+  options:
+  - id: a
+    text: Anunțul s-a făcut în gară, prin difuzoare, cu voce clară.
+    feedback: Este contextul, nu informația care îl ajută pe călător.
+    misconception: detaliu-idee
+  - id: b
+    text: Trenul întârzie 20 min. și pleacă de pe linia 5.
+  - id: c
+    text: Valencia este un oraș important din Spania.
+    feedback: Este adevărat, dar nu este informația esențială a anunțului.
+    misconception: detaliu-idee
+  answer:
+    correct:
+    - b
+  on_correct: 'Esențiale sunt informațiile după care acționezi: întârzierea și linia nouă.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Sortează informațiile din anunțul de la gară după cât de importante sunt pentru călător.
+  items:
+  - id: i1
+    text: Trenul întârzie 20 de minute
+  - id: i2
+    text: Anunțul se aude prin difuzoarele gării
+  - id: i3
+    text: Trenul pleacă de pe linia 5
+  - id: i4
+    text: Vocea care anunță este de femeie
+  categories:
+  - id: c1
+    text: trebuie reținut
+  - id: c2
+    text: poate fi omis
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Reții ce schimbă ce faci (ora și linia); modul în care se spune anunțul nu schimbă nimic.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Când asculți o conversație sau o prezentare clară, în limbaj standard, ascultă selectiv: **înainte** ghicești tema, **în timpul** notezi cuvinte-cheie (numere, nume, locuri, ore), **după** verifici dacă ai răspuns la ce, cine, când, unde. Nu ai nevoie să înțelegi fiecare cuvânt ca să prinzi informația esențială.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Asculți de două ori o prezentare scurtă în limba spaniolă despre o excursie. După prima ascultare știi unde și când. Ce faci la a doua ascultare?
+  options:
+  - id: a
+    text: Mă opresc, pentru că am înțeles deja tot ce era de înțeles.
+    feedback: După prima ascultare ai doar ideea de ansamblu; lipsesc detaliile utile (ora, prețul, ce trebuie luat).
+  - id: b
+    text: Traduc în gând fiecare cuvânt, ca să nu pierd nimic.
+    feedback: Oprirea la fiecare cuvânt te face să pierzi firul mesajului.
+    misconception: detaliu-idee
+  - id: c
+    text: 'Caut detaliile care lipsesc: ora, prețul, ce trebuie luat.'
+  answer:
+    correct:
+    - c
+  on_correct: A doua ascultare completează detaliile pe baza ideii deja înțelese.
+  review_card: true
+serves:
+- IX.CS.1.1

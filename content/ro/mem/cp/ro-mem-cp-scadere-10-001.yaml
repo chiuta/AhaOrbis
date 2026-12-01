@@ -1,0 +1,130 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-cp-scadere-10-001
+title: Scăderea în concentrul 0–10
+concepts:
+- mem.cp-adunare-scadere-10
+misconceptions:
+- id: adunare-in-loc-de-scadere
+  description: Copilul adună numerele când ceva dispare sau este luat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.1.4
+  difficulty: 1
+  prompt: Sunt 8 baloane. 3 baloane zboară. Câte baloane rămân?
+  options:
+  - id: a
+    text: '11'
+    feedback: 11 este rezultatul unei adunări. Baloanele zboară, deci rămân mai puține.
+    misconception: adunare-in-loc-de-scadere
+  - id: b
+    text: '5'
+  - id: c
+    text: '3'
+    feedback: 3 este câte au zburat, nu câte au rămas.
+  answer:
+    correct:
+    - b
+  on_correct: 8 − 3 = 5.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - CS.1.4
+  difficulty: 2
+  prompt: Pe un raft sunt 10 cărți. Copiii iau 6 cărți. Câte cărți rămân pe raft?
+  answer:
+    value: 4
+  verify:
+    sympy: 10-6
+  hints:
+  - Începe de la 10 și numără înapoi.
+  - Numără înapoi de 6 ori.
+  on_correct: 10 − 6 = 4.
+  on_wrong:
+  - match: 16
+    feedback: 16 este suma. Când cărțile se iau, rămân mai puține, nu mai multe.
+    misconception: adunare-in-loc-de-scadere
+- id: s3
+  type: choice
+  phase: discover
+  serves:
+  - CS.1.4
+  difficulty: 2
+  prompt: Ioana are 7 abțibilduri și pierde 2. Care operație arată câte i-au rămas?
+  options:
+  - id: a
+    text: 7 − 2
+  - id: b
+    text: 7 + 2
+    feedback: Adunarea arată că se pun la un loc. Ioana pierde abțibilduri, deci scădem.
+    misconception: adunare-in-loc-de-scadere
+  - id: c
+    text: 2 − 7
+    feedback: Nu poți lua 7 abțibilduri din 2.
+  answer:
+    correct:
+    - a
+  on_correct: 'Scădem 2 din 7: 7 − 2.'
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - CS.1.4
+  - CS.1.5
+  prompt: Scăderea arată ce rămâne după ce luăm o parte. În 8 − 3 = 5, scădem 3 din 8 și rămân 5.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - CS.1.4
+  difficulty: 2
+  prompt: Dan are 6 lei. Mama îi mai dă 3 lei, apoi Dan cheltuiește 5 lei. Câți lei îi rămân?
+  answer:
+    value: 4
+  verify:
+    sympy: 6+3-5
+  hints:
+  - Mai întâi află câți lei are după ce primește bani.
+  - Din suma obținută scade cheltuiala.
+  on_correct: 6 + 3 = 9, apoi 9 − 5 = 4.
+  on_wrong:
+  - match: 14
+    feedback: 14 înseamnă că ai adunat și cei 5 lei cheltuiți.
+    misconception: adunare-in-loc-de-scadere
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - CS.1.4
+  - CS.1.5
+  difficulty: 3
+  prompt: 'Ce număr lipsește: 10 − ? = 7'
+  answer:
+    value: 3
+  verify:
+    sympy: 10-7
+  hints:
+  - Ce număr trebuie scăzut din 10 ca să rămână 7?
+  - Numără de la 7 până la 10.
+  on_correct: 10 − 3 = 7.
+serves:
+- CS.1.4
+- CS.1.5

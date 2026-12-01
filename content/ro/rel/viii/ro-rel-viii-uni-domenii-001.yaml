@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher; review authorised by the cult is needed.
+schema: heurion/lesson@0.2
+id: ro-rel-viii-uni-domenii-001
+title: 'Domeniile programei: Modalitățile de cunoaștere a lui Dumnezeu'
+lang: ro
+programme: ro-rel-uni-gimnaziu-viii
+grade: VIII
+concepts:
+- rel.viii-d1-3
+- rel.viii-d3-2
+serves:
+- VIII.CS.1.2
+- VIII.CS.2.2
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - VIII.CS.1.2
+  difficulty: 1
+  prompt: În programa unitariană de Religie pentru clasa a VIII-a, tema „Pilda tânărului bogat” face parte din domeniul...
+  options:
+  - id: a
+    text: Atitudinea omului creat față de Dumnezeu și față de semeni
+    feedback: 'Nu: tema nu face parte din domeniul „Atitudinea omului creat față de Dumnezeu și față de semeni”. Caut-o în „Modalitățile de cunoaștere a lui Dumnezeu”.'
+    misconception: domenii-confuzie
+  - id: b
+    text: Importanța Bibliei în cunoașterea lui Dumnezeu
+    feedback: 'Nu: tema nu face parte din domeniul „Importanța Bibliei în cunoașterea lui Dumnezeu”. Caut-o în „Modalitățile de cunoaștere a lui Dumnezeu”.'
+    misconception: domenii-confuzie
+  - id: c
+    text: Modalitățile de cunoaștere a lui Dumnezeu
+  answer:
+    correct:
+    - c
+  on_correct: Tema aparține domeniului „Modalitățile de cunoaștere a lui Dumnezeu”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves: &id002
+  - VIII.CS.2.2
+  difficulty: 2
+  prompt: Marchează domeniul în care se încadrează fiecare temă.
+  items:
+  - id: i1
+    text: Pilda tânărului bogat
+  - id: i2
+    text: Înaintașii ca idealuri
+  - id: i3
+    text: Pilda lucrătorilor viei
+  - id: i4
+    text: Starurile lumii moderne
+  categories:
+  - id: c1
+    text: Modalitățile de cunoaștere a lui Dumnezeu
+  - id: c2
+    text: Atitudinea omului creat față de Dumnezeu și față de semeni
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Două teme țin de „Modalitățile de cunoaștere a lui Dumnezeu”, iar celelalte două de „Atitudinea omului creat față de Dumnezeu și față de semeni”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: 'Fiecare temă din programa unitariană de clasa a VIII-a se încadrează într-un domeniu. Domeniul **Modalitățile de cunoaștere a lui Dumnezeu** reunește teme ca: Porunca divină din Geneză; Responsabilitățile omului față de Dumnezeu; Pilda tânărului bogat.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id002
+  difficulty: 1
+  prompt: Tema „Înaintașii ca idealuri” se studiază în cadrul domeniului...
+  options:
+  - id: a
+    text: Modalitățile de cunoaștere a lui Dumnezeu
+    feedback: 'Nu: tema nu face parte din domeniul „Modalitățile de cunoaștere a lui Dumnezeu”. Caut-o în „Atitudinea omului creat față de Dumnezeu și față de semeni”.'
+    misconception: domenii-confuzie
+  - id: b
+    text: Atitudinea omului creat față de Dumnezeu și față de semeni
+  - id: c
+    text: Importanța Bibliei în cunoașterea lui Dumnezeu
+    feedback: 'Nu: tema nu face parte din domeniul „Importanța Bibliei în cunoașterea lui Dumnezeu”. Caut-o în „Atitudinea omului creat față de Dumnezeu și față de semeni”.'
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Înaintașii ca idealuri” este în domeniul „Atitudinea omului creat față de Dumnezeu și față de semeni”.
+  review_card: true

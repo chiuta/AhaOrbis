@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-alimentatie-104-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-104-ecuatia-bilantului-001
+title: Ecuația bilanțului contabil
+concepts:
+- prf.104x-d1-4
+misconceptions:
+- id: bilant-semn
+  description: Elevul folosește semnul greșit în ecuația bilanțului (scade capitalurile proprii din datorii în loc să scadă datoriile din active).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care este ecuația fundamentală a bilanțului?
+  options:
+  - id: a
+    text: Active = Datorii − Capitaluri proprii
+    feedback: Capitalurile proprii se adună datoriilor pentru a finanța activele.
+    misconception: bilant-semn
+  - id: b
+    text: Active = Datorii + Capitaluri proprii
+  - id: c
+    text: Datorii = Active + Capitaluri proprii
+    feedback: Datoriile sunt o sursă de finanțare, nu rezultatul adunării activelor cu capitalurile.
+  answer:
+    correct:
+    - b
+  on_correct: Activele sunt finanțate din datorii și capitaluri proprii.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: O unitate are active de **500 lei** și datorii de **200 lei**. Cât este capitalul propriu, în **lei**?
+  answer:
+    value: 300
+  verify:
+    sympy: 500-200
+  hints:
+  - Capitaluri proprii = Active − Datorii.
+  on_correct: $500 - 200 = 300$ lei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Bilanțul** arată patrimoniul unei unități la un moment dat: **Active = Datorii + Capitaluri proprii**. De aici, $CP = A - D$.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce se întâmplă cu capitalul propriu dacă datoriile cresc, iar activele rămân la fel?
+  options:
+  - id: a
+    text: Scade
+  - id: b
+    text: Crește
+    feedback: Din $CP = A - D$ rezultă o scădere.
+  - id: c
+    text: Rămâne neschimbat
+    feedback: Datoriile intră direct în calcul.
+  answer:
+    correct:
+    - a
+  on_correct: Cu activele neschimbate, mai multe datorii înseamnă mai puține capitaluri proprii.
+  review_card: true
+serves:
+- X.CS.1.1

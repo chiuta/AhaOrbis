@@ -1,0 +1,203 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-nai-269-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Nai (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Nai (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 269 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 269
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 269) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; items follow the source bullets one per bullet (repertoire lists are kept as one item per list). Re-checked against the Monitorul Oficial text on 2026-12-01. Concept-to-CS links are the project's own layer (each concept serves the CS it topically supports; every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    X: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Citirea la prima vedere a unei partituri muzicale
+- id: X.CS.1.2
+  cg: CG.1
+  text: Executarea elementelor de limbaj din textul muzical, corelate cu tehnica instrumentală corespunzătoare
+- id: X.CS.1.3
+  cg: CG.1
+  text: Corelarea execuției agogice cu indicațiile din partitură
+- id: X.CS.2.1
+  cg: CG.2
+  text: Dezvoltarea expresivității artistice, prin diverse procedee de emisie, atac și frazare
+- id: X.CS.2.2
+  cg: CG.2
+  text: Dezvoltarea capacității interpretative muzicale coerente în diferite stiluri și perioade muzicale
+- id: X.CS.2.3
+  cg: CG.2
+  text: Dezvoltarea atitudinii și prezenței scenice
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - agilitatea și acuratețea tehnicii instrumentale
+  - lejeritatea emisiei sonore
+  - capacitatea de memorare și concentrare
+  - capabilitatea de a interpreta liber în caracter rubato
+- id: D2
+  area: Arte
+  title: Elemente de notație și cultură muzicală
+  items:
+  - utilizarea corectă a tehnicilor de articulație și emisie pentru dezvoltarea unei frazări corecte stilistic
+  - conștientizarea deprinderilor ineficiente în actul interpretării
+  - autoevaluarea ca parte esențială a procesului interpretativ
+- id: D3
+  area: Arte
+  title: Aspecte interpretative
+  items:
+  - timbralitate și dinamică în redarea caracterului zonei interpretate
+  - agilitatea ca parte a tehnicii instrumentale
+  - identificarea de elemente melodice comune în cadrul structurii lucrărilor
+  - diversitatea metro-ritmică specifică zonei repertoriului studiat
+- id: D4
+  area: Arte
+  title: Game, studii
+  items:
+  - Game majore și minore cu cinci alterații; Gh. Zamfir, Traite du nai, (nr. 146-155); J. Domide, Akademische Hoschulstudien, Band 1 (nr.20 - 40); D. Cernătescu - 24 de studii adaptate pentru nai (nr.7-12)
+- id: D5
+  area: Arte
+  title: Lucrări din repertoriul clasic universal
+  items:
+  - A. Vivaldi - Concertul pentru vioara în Sol major; A. Vivaldi - Sonata a III-a în Sol major; G. Ph. Teleman - Sonata în la minor; J.B. Loeillet - Sonata pentru flaut în la minor; V. Jirovec - Adagio din Simfonia pentru oboi și orchestră; J.S. Bach - Suita în si minor; H. Purcell - Suita pentru trompetă în Do major; W.A. Mozart - Concertul nr. 1 pentru corn în Re major; W.A. Mozart - Elvira Madrigan; A. Dvorak - Humoreska; Z. Fibich - Poema Op. 41, Nr.4; S. Rachmaninoff - Vocalise; G. Faure - Cântec de leagăn; P. Elinescu - Dansul vrăjioarelor; C-tin Arvinte - Elegie pentru nai și pian; Gh. Zamfir - Gloria; Gh. Zamfir - Souffle du temps; C. Porumbescu - Balada; P. Constantinescu - Cântec vechi
+- id: D6
+  area: Arte
+  title: Lucrări folclorice
+  items:
+  - Busuioc de la Plenița; Doina ciobanului; Doina în mi minor; Doina din Bocșa; Doina gorjenească; Munte, munte, brad frumos; Sus pe culmea dealului; Mândră floare de bujor; Hora bidinarilor; Hora de concert moldovenească; Hora de la Bacău; Hora de la Clejani; Hora de la Serdanu; Hora lui Daniel Iancu; Hora muntenească; Hora rudărenilor; Hora Cuciucov; Bârlădeanca; Șapte văi și-o vale-adâncă; Sârba de la Alunu'; Sârba de la Călărași; Sârba de la Cozmești; Sârba de la Rucăr; Sârba de la Oltina; Sârba lui Petre; Sârba lui Petrică Moțoi; Brâul bănățenilor; Brâul de la Făget; Breaza de la Cernavodă; Ca la breaza; Rustem oltenesc; Geamparalele de la Dăeni; Corăgheasca; Ostropăț; Țarina de la Găina; Joc din Drăcineț; Jocul fetelor; Someșanca; Învârtita de la Avrig; Învârtita de la Făgăraș; Învârtita din Mărginimea Sibiului; Pleacă oile la munte; Sorocul mare; Mărie, poale ciurate; Mi se-nsoară pretenii
+concepte:
+- id: ins.nai-269-x-d1-1
+  domain: D1
+  title: agilitatea și acuratețea tehnicii instrumentale
+  serves:
+  - X.CS.1.2
+  covers:
+  - D1.1
+- id: ins.nai-269-x-d1-2
+  domain: D1
+  title: lejeritatea emisiei sonore
+  serves:
+  - X.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.nai-269-x-d1-1
+- id: ins.nai-269-x-d1-3
+  domain: D1
+  title: capacitatea de memorare și concentrare
+  serves:
+  - X.CS.1.1
+  - X.CS.2.3
+  covers:
+  - D1.3
+- id: ins.nai-269-x-d1-4
+  domain: D1
+  title: capabilitatea de a interpreta liber în caracter rubato
+  serves:
+  - X.CS.1.3
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.nai-269-x-d1-1
+- id: ins.nai-269-x-d2-1
+  domain: D2
+  title: utilizarea corectă a tehnicilor de articulație și emisie pentru dezvoltarea unei frazări corecte stilistic
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+  prerequisites:
+  - ins.nai-269-x-d1-2
+- id: ins.nai-269-x-d2-2
+  domain: D2
+  title: conștientizarea deprinderilor ineficiente în actul interpretării
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.2
+- id: ins.nai-269-x-d2-3
+  domain: D2
+  title: autoevaluarea ca parte esențială a procesului interpretativ
+  serves:
+  - X.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ins.nai-269-x-d2-2
+- id: ins.nai-269-x-d3-1
+  domain: D3
+  title: timbralitate și dinamică în redarea caracterului zonei interpretate
+  serves:
+  - X.CS.2.2
+  covers:
+  - D3.1
+- id: ins.nai-269-x-d3-2
+  domain: D3
+  title: agilitatea ca parte a tehnicii instrumentale
+  serves:
+  - X.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ins.nai-269-x-d1-1
+- id: ins.nai-269-x-d3-3
+  domain: D3
+  title: identificarea de elemente melodice comune în cadrul structurii lucrărilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D3.3
+- id: ins.nai-269-x-d3-4
+  domain: D3
+  title: diversitatea metro-ritmică specifică zonei repertoriului studiat
+  serves:
+  - X.CS.1.3
+  covers:
+  - D3.4
+  prerequisites:
+  - ins.nai-269-x-d3-3
+- id: ins.nai-269-x-d4-1
+  domain: D4
+  title: Game majore și minore cu cinci alterații; Gh. Zamfir, Traite du nai, (nr. 146-155); J. Domide, Akademische Hoschulstudien, Band 1 (nr.20 - 40); D. Cernătescu - 24 de studii adaptate pentru nai (nr.7-12)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D4.1
+- id: ins.nai-269-x-d5-1
+  domain: D5
+  title: A. Vivaldi - Concertul pentru vioara în Sol major; A. Vivaldi - Sonata a III-a în Sol major; G. Ph. Teleman - Sonata în la minor; J.B. Loeillet - Sonata pentru flaut în la minor; V. Jirovec - Adagio din Simfonia pentru oboi și orchestră; J.S. Bach - Suita în si minor; H. Purcell - Suita pentru trompetă în Do major; W.A. Mozart - Concertul nr. 1 pentru corn în Re major; W.A. Mozart - Elvira Madrigan; A. Dvorak - Humoreska; Z. Fibich - Poema Op. 41, Nr.4; S. Rachmaninoff - Vocalise; G. Faure - Cântec de leagăn; P. Elinescu - Dansul vrăjioarelor; C-tin Arvinte - Elegie pentru nai și pian; Gh. Zamfir - Gloria; Gh. Zamfir - Souffle du temps; C. Porumbescu - Balada; P. Constantinescu - Cântec vechi
+  serves:
+  - X.CS.2.2
+  covers:
+  - D5.1
+- id: ins.nai-269-x-d6-1
+  domain: D6
+  title: Busuioc de la Plenița; Doina ciobanului; Doina în mi minor; Doina din Bocșa; Doina gorjenească; Munte, munte, brad frumos; Sus pe culmea dealului; Mândră floare de bujor; Hora bidinarilor; Hora de concert moldovenească; Hora de la Bacău; Hora de la Clejani; Hora de la Serdanu; Hora lui Daniel Iancu; Hora muntenească; Hora rudărenilor; Hora Cuciucov; Bârlădeanca; Șapte văi și-o vale-adâncă; Sârba de la Alunu'; Sârba de la Călărași; Sârba de la Cozmești; Sârba de la Rucăr; Sârba de la Oltina; Sârba lui Petre; Sârba lui Petrică Moțoi; Brâul bănățenilor; Brâul de la Făget; Breaza de la Cernavodă; Ca la breaza; Rustem oltenesc; Geamparalele de la Dăeni; Corăgheasca; Ostropăț; Țarina de la Găina; Joc din Drăcineț; Jocul fetelor; Someșanca; Învârtita de la Avrig; Învârtita de la Făgăraș; Învârtita din Mărginimea Sibiului; Pleacă oile la munte; Sorocul mare; Mărie, poale ciurate; Mi se-nsoară pretenii
+  serves:
+  - X.CS.1.3
+  - X.CS.2.2
+  covers:
+  - D6.1

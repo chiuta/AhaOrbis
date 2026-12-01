@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-ped-primar-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-argument-148-001
+title: 'Structura unui argument: teză, argument, exemplu (ucraineană)'
+concepts:
+- lmt.uk148-d2-1
+- lmt.uk148-d2-5
+misconceptions:
+- id: opinie-ca-argument
+  description: Elevul confundă părțile unui text argumentativ (teză, argument, exemplu, concluzie) sau consideră că orice enunț legat de temă, ori simpla opinie, este deja un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Care enunț ucrainean este o **teză** (ideea susținută)?
+  options:
+  - id: a
+    text: Наприклад, один учень читав по 20 хвилин щодня.
+    feedback: Este un exemplu care susține teza, nu teza.
+    misconception: opinie-ca-argument
+  - id: b
+    text: Щоденне читання покращує мовлення.
+  - id: c
+    text: Отже, читати варто.
+    feedback: Este o concluzie, nu teza de pornire.
+    misconception: opinie-ca-argument
+  answer:
+    correct:
+    - b
+  on_correct: Teza este ideea pe care o susții.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Ordonează părțile unui text argumentativ scurt, scris în ucraineană.
+  items:
+  - id: e1
+    text: 'Теза: Щоденне читання покращує мовлення.'
+  - id: e2
+    text: 'Аргумент: читання збагачує словниковий запас.'
+  - id: e3
+    text: 'Приклад: учні, які читають, вживають більше різних слів.'
+  - id: e4
+    text: 'Висновок: читати щодня варто.'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Un text argumentativ pornește de la teză, o susține cu argumente și exemple și se încheie cu o concluzie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: 'Un **argument** nu este o simplă opinie: leagă teza de un motiv și îl susține cu un **exemplu** sau o dovadă. Acest tipar (teză – argument – exemplu – concluzie) ajută la scris și la vorbit, inclusiv în limba maternă (ucraineană).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: 'Teza: «Телефон слід заборонити на перервах.» Care este un argument?'
+  options:
+  - id: a
+    text: Я так хочу, тому його треба заборонити на перервах.
+    feedback: Este o preferință, nu un motiv.
+    misconception: opinie-ca-argument
+  - id: b
+    text: Живе спілкування між учнями зменшується, коли всі дивляться в екран.
+  - id: c
+    text: Телефон дорогий і легко ламається.
+    feedback: Nu susține teza despre pauze.
+    misconception: opinie-ca-argument
+  answer:
+    correct:
+    - b
+  on_correct: Argumentul oferă un motiv legat de teză.
+  review_card: true
+serves:
+- XI.CS.2.1

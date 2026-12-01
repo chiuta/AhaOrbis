@@ -1,0 +1,187 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-arv-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: arv
+  variant: gimnaziu
+  title: Educație plastică, clasa a VIII-a, gimnaziu
+  grades:
+  - VIII
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Educație plastică, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://isj.vs.edu.ro/download/Educatie-plastica-V-VIII-27.II_.2017.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VIII are verbatim (spelling normalised to comma-below diacritics); Domain and item titles come from the content table of the copy (automatic extraction, light clean-up; sub-items omitted). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since. Weekly hours (1, trunchi comun) read on 2026-11-30 from the cadre plan for gimnaziu, OMENCS 3590/05.04.2016 (copy edums.ro/legi/OMENCS_3590_2016___planuri_cadru_gimnaziu.pdf), row Educație plastică, standard plan; not stated in the programme copy itself."
+  hours_per_week:
+    VIII: 1
+competente_generale:
+- id: CG.1
+  text: Receptarea cu sensibilitate și spirit critic a mesajelor artistic - vizuale în scopul formării culturii artistice de bază
+- id: CG.2
+  text: Utilizarea de instrumente și tehnici variate specifice artelor vizuale plastice și decorative
+- id: CG.3
+  text: Exprimarea ideilor, sentimentelor și a mesajelor, utilizând limbajul artistic
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: 'Contextualizarea unor mesaje artistice receptate în cazurile artelor cinetice: teatru, film, TV, computer, etc'
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Utilizarea criteriilor valorice proprii în analiza lucrărilor de artă
+- id: VIII.CS.1.3
+  cg: CG.1
+  text: Observarea unor direcții de manifestare în artele vizuale contemporane
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Punerea în valoare a caracteristicilor instrumentelor și a potențialului expresiv al tehnicilor aplicate, în contexte diferite
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Valorizarea, în contexte variate, a caracteristicilor expresive ale limbajului plastic și decorativ în compoziții și în mediul înconjurător
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Explorarea unor modalități alternative de exprimare a ideilor, sentimentelor și mesajelor în diferite domenii artistice
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Dezvoltarea de evenimente ce pun în evidență produse artistice creative bazate pe teme plastice
+domenii:
+- id: D1
+  area: Arte
+  title: Limbajul plastic
+  items:
+  - 'Elemente de perspectivă:'
+  - reprezentarea punctului, a dreptei, a figurilor și a corpurilor geometrice în perspectivă
+  - Noțiuni generale de design; design grafic, design de produs, design ambiental
+- id: D2
+  area: Arte
+  title: Noțiuni de cultură artistică
+  items:
+  - Privire de ansamblu asupra direcțiilor de manifestare în artele vizuale contemporane
+- id: D3
+  area: Arte
+  title: Tehnici specifice artelor plastice
+  items:
+  - Reprezentare grafică și cromatică, construcții tridimensionale, modelaj, modelare computerizată, fotografiere
+- id: D4
+  area: Arte
+  title: Compoziția plastică
+  items:
+  - 'Studiul după natură, creion și culoare: natură statică (continuare)'
+  - Modularea luminii pe volum
+  - Textură si materialitate
+  - Expresivitatea corpului și figurii umane (compoziții figurative cu personaje).
+  - Proporțiile corpului uman
+  - Compoziția decorativă pe baza modificării succesive a spațiului în cadrul unei liniaturi inițiale
+- id: D5
+  area: Arte
+  title: Proiecte și evenimente
+  items:
+  - Afiș de promovare
+concepte:
+- id: arv.viii-d1-1
+  domain: D1
+  title: 'Elemente de perspectivă:'
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.1
+- id: arv.viii-d1-2
+  domain: D1
+  title: reprezentarea punctului, a dreptei, a figurilor și a corpurilor geometrice în perspectivă
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - arv.viii-d1-1
+- id: arv.viii-d1-3
+  domain: D1
+  title: Noțiuni generale de design; design grafic, design de produs, design ambiental
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - arv.viii-d1-2
+- id: arv.viii-d2-1
+  domain: D2
+  title: Privire de ansamblu asupra direcțiilor de manifestare în artele vizuale contemporane
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D2.1
+- id: arv.viii-d3-1
+  domain: D3
+  title: Reprezentare grafică și cromatică, construcții tridimensionale, modelaj, modelare computerizată, fotografiere
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D3.1
+- id: arv.viii-d4-1
+  domain: D4
+  title: 'Studiul după natură, creion și culoare: natură statică (continuare)'
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D4.1
+- id: arv.viii-d4-2
+  domain: D4
+  title: Modularea luminii pe volum
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D4.2
+  prerequisites:
+  - arv.viii-d4-1
+- id: arv.viii-d4-3
+  domain: D4
+  title: Textură si materialitate
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - arv.viii-d4-2
+- id: arv.viii-d4-4
+  domain: D4
+  title: Expresivitatea corpului și figurii umane (compoziții figurative cu personaje).
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D4.4
+  prerequisites:
+  - arv.viii-d4-3
+- id: arv.viii-d4-5
+  domain: D4
+  title: Proporțiile corpului uman
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - arv.viii-d4-4
+- id: arv.viii-d4-6
+  domain: D4
+  title: Compoziția decorativă pe baza modificării succesive a spațiului în cadrul unei liniaturi inițiale
+  serves:
+  - VIII.CS.3.1
+  covers:
+  - D4.6
+  prerequisites:
+  - arv.viii-d4-5
+- id: arv.viii-d5-1
+  domain: D5
+  title: Afiș de promovare
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D5.1

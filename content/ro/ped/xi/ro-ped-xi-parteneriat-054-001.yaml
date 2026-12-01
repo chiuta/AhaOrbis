@@ -1,0 +1,115 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-parteneriate-proiecte-054-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-parteneriat-054-001
+title: Parteneriatul educațional
+concepts:
+- ped.v3a054xi-d4-1
+- ped.v3a054xi-d1-1
+- ped.v3a054xi-d3-4
+misconceptions:
+- id: conf-parteneriat
+  description: Elevul confundă parteneriatul educațional cu concurența dintre școli sau cu un regulament intern, ori amestecă etapele unui proiect (planificare, buget, diseminare).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce este un parteneriat educațional?
+  options:
+  - id: a
+    text: Concurență între școli pentru a atrage cât mai mulți elevi înscriși
+    feedback: 'Parteneriatul înseamnă colaborare, nu concurență.'
+    misconception: conf-parteneriat
+  - id: b
+    text: Colaborare între școală și alți actori (familie, comunitate, ONG) pentru obiective comune
+  - id: c
+    text: Un regulament intern al școlii privind disciplina și ținuta elevilor
+    feedback: 'Un regulament intern este un document al școlii, nu un parteneriat cu alți actori.'
+    misconception: conf-parteneriat
+  answer:
+    correct:
+    - b
+  on_correct: 'Parteneriatul educațional este colaborarea dintre școală și familie, comunitate sau ONG, pentru obiective comune.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Proiect educațional
+  - id: l2
+    text: Partener
+  - id: l3
+    text: Buget
+  - id: l4
+    text: Diseminare
+  right:
+  - id: r1
+    text: set de activități planificate, cu obiective, resurse și termen
+  - id: r2
+    text: persoană sau instituție implicată în realizarea proiectului
+  - id: r3
+    text: estimarea costurilor proiectului
+  - id: r4
+    text: prezentarea rezultatelor către public
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: Un **proiect educațional** are obiective, activități, resurse și termene. **Parteneriatele** cu familia, comunitatea sau ONG-urile aduc resurse și sprijin, iar **diseminarea** face rezultatele cunoscute.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Etapa în care rezultatele sunt prezentate comunității se numește:'
+  options:
+  - id: a
+    text: Diseminare
+  - id: b
+    text: Buget
+    feedback: 'Bugetul estimează costurile proiectului; nu înseamnă prezentarea rezultatelor.'
+    misconception: conf-parteneriat
+  - id: c
+    text: Planificare
+    feedback: 'Planificarea are loc înainte de desfășurare, nu la prezentarea rezultatelor.'
+    misconception: conf-parteneriat
+  answer:
+    correct:
+    - a
+  on_correct: 'Diseminarea face rezultatele proiectului cunoscute publicului.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

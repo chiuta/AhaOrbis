@@ -1,0 +1,89 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-canto-clasic-271-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Canto clasic (disciplină principală de studiu și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Canto clasic (disciplină principală de studiu și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 271 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 271
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 271) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared with the page layout. Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h and Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited on 2026-12-01 against the page layout of the source: domains are the printed content-table rows and items their first-level bullets (2 domains, 6 items; page headers, specialisation-column text and the repertoire tables are not content); concept-to-CS links are assigned by theme (project layer), no longer a rotation. The four items of Tehnica vocală are printed with the numerals 1.1.-1.4., dropped here."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elementele limbajului muzical în vederea interpretării unor lucrări specifice muzicii vocale
+- id: CG.2
+  text: Valorificarea capacităților tehnice și de interpretare vocală
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Controlul posturii și al respirației
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Fonația și articulația corectă
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Formarea deprinderilor de utilizare a elementelor de limbaj
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Corelarea elementelor de limbaj muzical cu tehnica vocală
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Interpretarea unui studiu de dificultate ușoară și a unui lied
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Familiarizarea cu termeni elementari de dinamică și agogică
+domenii:
+- id: D1
+  area: Arte
+  title: Tehnica vocală
+  items:
+  - Respirație diafragmatică și controlul fluxului de aer
+  - Postură corectă și controlarea musculaturii implicate în emiterea vocii
+  - Fonare și articulare clară pe intervale mici
+  - Descifrarea textului muzical și literar
+- id: D2
+  area: Arte
+  title: Interpretare vocală
+  items:
+  - interpretare individuală în cadrul producțiilor, recitalurilor
+  - citirea partiturii la prima vedere și exerciții de solfegiu
+concepte:
+- id: ins.canto-clasic-271-ix-d1-1
+  domain: D1
+  title: Tehnica vocală
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  - IX.CS.1.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+- id: ins.canto-clasic-271-ix-d2-1
+  domain: D2
+  title: Interpretare vocală
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D2.1
+  - D2.2

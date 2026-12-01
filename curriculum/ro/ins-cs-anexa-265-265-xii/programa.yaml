@@ -1,0 +1,138 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-anexa-265-265-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Anexa 265, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Anexa 265, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 265 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 265
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 10 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 265) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Audit 2026-12-01: the three domains of the class XII content table (Elemente de interpretare muzicală, Elemente de tehnică instrumentală, Elemente stilistice) are modelled with all their paragraphs as items, in full (earlier only the first, cut mid-sentence; the repertoire suggestions list, mis-parsed as a domain, was removed); source misprints are kept."
+  hours_per_week:
+    XII: 3
+competente_generale:
+- id: CG.1
+  text: Dezvoltarea simțului ritmic, a resurselor mișcării corporale și a expresivității dinamice, necesare interpretării la instrumentele de percuție
+- id: CG.2
+  text: Formarea capacității de a interpreta lucrări muzicale de dificultate medie și avansată, cu expresivitate și precizie ritmică
+- id: CG.3
+  text: Dezvoltarea abilității de a înțelege și interpreta partituri complexe, aplicând cunoștințele teoretice în practica instrumentală
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Identificarea și redarea structurilor ritmice complexe
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Aplicarea tehnicilor de mișcare corporală și gestică instrumentală
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Controlarea parametrilor de factură dinamică și agogică
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Integrarea mișcării, ritmului și a expresivității în interpretarea coerentă din punct de vedere artistic
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Aplicarea tehnicilor instrumentale avansate
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Interpretarea coerentă a lucrărilor solistice și de ansamblu
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Dezvoltarea expresivității și a frazării muzicale
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Analiza și înțelegerea structurii partiturii
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Corelarea cunoștințelor teoretice cu execuția instrumentală
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Dezvoltarea gândirii critice și reflexive în relația cu partitura
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de interpretare muzicală
+  items:
+  - 'Tempo și agogică: stabilitatea pulsului, folosirea subdivizării ca puls intern, consolidarea semnificației termenilor (Largo, Andante, Allegro etc.), tranziții coerente către alte tempouri prin elemente agogice (accelerando, ritardando, rubato etc.), relația dintre tempo și caracterul lucrării'
+  - 'Dinamica: aplicarea unei palete vaste de nuanțe (ppp-fff), controlul intensității și al echilibrul sonor în funcție de contextul stilistic și de spațiul acustic'
+  - 'Articulație și frazare: diferențierea mai multor tipuri de atac (legato, staccato, marcato), direcționarea frazelor, continuitatea și respirația muzicală în construcția discursului muzical'
+  - 'Expresivitate: corelarea gestului instrumental cu intenția sonoră, utilizarea timbrului, a dinamicii și a agogicii pentru redarea intențiilor muzicale și caracterului muzicale'
+  - 'Etosul lucrărilor: identificare și redarea caracterelor stilistic și afectiv ale a pieselor (dansant, meditativ, dramatic)'
+- id: D2
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - 'Postura și ergonomia în interpretare: poziția corectă a corpului în funcție de tipul instrumentului (tobă mică, marimbă, vibrafon, set-up, set de tobe, timpani), echilibrul corporal, realaxarea umerilor, stabilitatea trunchiului, poziționarea picioarelor și libertatea brațelor; alinierea gestului cu centrul de greutate și menținerea relaxării musculare în timpul interpretării. Implicarea graduală a corpului (degete, încheietură, antebraț, braț, umăr) în funcție de nuanța și de touche-ul dorite'
+  - 'Poziția mâinilor și grip-ul bețelor: tipuri de grip (matched grip – germană, franceză, americană și tradițională), ajustarea grip-ului în funcție de instrument și stil de interpretare, exerciții pentru dezvoltarea flexibilității degetelor și a controlului de rebound, constrolul presiunii și al unghiului bețelor pentru obținerea timbrului dorit'
+  - 'Articularea sunetului: modalități de atac diverse (lovitură simplă, dublă, controlată, din rebound), tipuri de articulații (legato, staccato, marcato, accentuat), preocuparea față de zona de contact cu suprafața instrumentului pentru obținerea unui timbru omogen sau diferit, în funcție de necesitate'
+  - 'Controlul dinamicii și al calității sunetului: exerciții pentru extinderea paletei dinamice (ppp-fff), tehnici de echilibrare a intensității între mâna stângă și dreaptă, controlul presiunii, rebound-ului și al distanței de atac pentru redarea unor variații dinamice fine'
+  - 'Tehnici specifice fiecărui instrument: Tobă mică: single stroke, double stroke, roll, flams, drags, accente, rebound, paradiddl. Marimbă și vibrafon: tehnica de 2 și 4 bețe, schimbări de intervale, tremolo independent, independența bețelor, control timbral. Timpani: acordaj, tehnici de atac, muffled stroke, rolls, tranziții dinamice. Set-up: acordarea tuturor instrumentelor cu membrane, asamblarea logică și corectă a instrumentelor în ansamblu respectând cerința compozitorului pentru poziționarea acestora și ajustând înălțimile și unghiurile ținând cont de trăsăturile fizice ale fiecărui elev (se va ține cont în special de înălțime și de lungime a brațelor)'
+- id: D3
+  area: Arte
+  title: Elemente stilistice
+  items:
+  - 'Trăsăturile stilistice ale diferitelor epoci muzicale: particularități ale interpretării muzicii baroce (claritate ritmică, articulație precisă, echilibru dinamic), caracteristici ale stilului clasic (fraze simetrice, echilibru formal, control al expresiei), elemente romantice (libertate agogică, contrast dinamic, expresivitate timbrală), elemente ale modernismului și avangardei (ritm liber, poliritmie, tehnici extinse, varietate timbrală), reper interpretativ: raportul dintre forma muzicală și mijloacele expresive specifice fiecărei epoci'
+  - 'Stilul componistic și limbajul muzical: identificarea trăsăturilor compozitorilor reprezentativi pentru percuție (Delécluse, Abe, Rosauro, Xenakis, Cage etc.), analiza stilului prin ritm, textură, timbru și formă, interpretarea intenției compozitorului în funcție de notația și indicațiile din partitură, adaptarea tehnicii instrumentale la cerințele stilului componistic (precizie, efecte sonore, gestică)'
+  - 'Genul muzical și contextul interpretativ: diferențierea între genurile muzicale: solo, muzică de cameră, muzică orchestrală, contemporană, de divertisment, identificarea cerințelor interpretative specifice fiecărui gen (ex. claritate și echilibru în orchestră, libertate în lucrările solo), relația dintre genul muzical și caracterul expresiv'
+  - 'Elemente care definesc stilul muzical: ritmul, tempoul, dinamica, frazarea și articularea ca factori de stil, importanța timbrului și a combinațiilor instrumentale în definirea identității stilistice, raportul dintre structură și expresie – cum influențează forma muzicală opțiunile interpretative, corelarea gestului și a expresivității corporale cu particularitățile de stil'
+  - 'Abordare comparativă și interdisciplinară: compararea fragmentelor similare din epoci diferite din perspectiva stilului și a limbajului expresiv, legături între stilurile muzicale și curentele artistice (ex. expresionism, impresionism, minimalism etc.), explorarea influențelor folclorice și culturale asupra stilului componistic'
+concepte:
+- id: ins.anexa-265-265-xii-d1-1
+  domain: D1
+  title: Elemente de interpretare muzicală
+  serves:
+  - XII.CS.1.3
+  - XII.CS.1.4
+  - XII.CS.2.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+- id: ins.anexa-265-265-xii-d2-1
+  domain: D2
+  title: Elemente de tehnică instrumentală
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  - XII.CS.2.1
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  prerequisites:
+  - ins.anexa-265-265-xii-d1-1
+- id: ins.anexa-265-265-xii-d3-1
+  domain: D3
+  title: Elemente stilistice
+  serves:
+  - XII.CS.2.2
+  - XII.CS.3.1
+  - XII.CS.3.2
+  - XII.CS.3.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  - D3.5
+  prerequisites:
+  - ins.anexa-265-265-xii-d2-1

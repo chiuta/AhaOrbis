@@ -1,0 +1,293 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-psi-cs-xi
+  country: RO
+  lang: ro
+  discipline: psi
+  variant: cs
+  title: Psihologie, clasa a XI-a (CS fix, Filologie)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 086: Programa școlară pentru disciplina Psihologie, clasa a X-a (TC), clasa a XI-a (CS fix, Filologie) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_086_Psihologie_TC_CS_X_XI.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 086 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table. 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. All sixteen competences are kept for the CS programme because the annex heads each block 'Clasa a XI-a - CS (fix)'; the marked ones (*) are the CS-fix additions. Only the CS column of the content table is used. Lessons are AI-drafted and unreviewed.
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice disciplinelor socio-umane pentru organizarea demersurilor de cunoaștere și explicare a unor fapte, evenimente, procese din viața personală și comunitară
+- id: CG.2
+  text: Raportarea critică la fapte, evenimente, idei, procese din viața personală și a diferitelor grupuri și comunități, prin utilizarea unor achiziții specifice domeniului social
+- id: CG.3
+  text: Aplicarea cunoștințelor specifice disciplinelor socio-umane în rezolvarea unor probleme teoretice și practice, atât în mod individual cât și prin cooperarea cu ceilalți
+- id: CG.4
+  text: Manifestarea unui comportament social, civic și economic activ și responsabil, adecvat unei lumi în schimbare
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Identificarea unor concepte specifice psihologiei în vederea descrierii comportamentelor individuale și colective în contexte variate
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Analizarea relațiilor dintre diferite procese psihice în vederea explicării modului în care acestea influențează viața cotidiană
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Utilizarea conceptelor specifice psihologiei în vederea adaptării propriei conduite la situații concrete din viața personală și comunitară
+- id: XI.CS.1.4
+  cg: CG.1
+  text: Analizarea factorilor bio-psiho-sociali care influențează comportamentul uman în contextul unor situații din viața personală și socială
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Recunoașterea principalelor dimensiuni ale personalității în scopul înțelegerii diferențelor individuale în contexte diverse
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Analizarea critică, din perspectivă psihologică, a validității și obiectivității diferitelor surse de informare referitoare la fapte și opinii
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Compararea diferitelor perspective psihologice în vederea înțelegerii complexității psihicului uman
+- id: XI.CS.2.4
+  cg: CG.2
+  text: Interpretarea informațiilor științifice și surselor online despre fenomene psihologice pentru a formula argumente critice în viața personală și comunitară
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Explicarea influenței fenomenelor sociale și/sau culturale în dezvoltarea personalității
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Utilizarea unor strategii, bazate pe principii psihologice, pentru optimizarea relațiilor interpersonale și a activității de învățare
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Aplicarea, prin cooperare cu ceilalți, a cunoștințelor de psihologie, în vederea propunerii de soluții pentru rezolvarea unor situații problematice sau conflictuale
+- id: XI.CS.3.4
+  cg: CG.3
+  text: Construirea unor puncte de vedere personale fundamentate pe concepte psihologice care contribuie la rezolvarea de probleme prin cooperare
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Exemplificarea unor comportamente empatice și asertive în contexte variate de viață
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Aplicarea unor strategii psihologice pentru adoptarea unui comportament responsabil și sănătos
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Dezvoltarea autonomiei personale și adaptarea comportamentului la provocările complexe ale societății contemporane
+- id: XI.CS.4.4
+  cg: CG.4
+  text: Identificarea unor soluții de intervenție psiho-socială pentru probleme sociale contemporane
+domenii:
+- id: D1
+  area: om-societate
+  title: Învățarea
+  items:
+  - 'Condiționarea clasică (învățarea prin asociere): concepte de bază, etape'
+  - 'Condiționarea operantă (învățarea prin consecințe): concepte de bază, planuri de întărire'
+  - 'Învățarea prin observație: etapele modelării, tipuri de modele'
+  - Strategii de învățare eficientă bazate pe principii cognitive
+- id: D2
+  area: om-societate
+  title: Fundamentele bio-psiho-sociale ale psihicului uman
+  items:
+  - Rolul creierului și al sistemului nervos central; rolul geneticii și eredității în comportament
+  - Legătura creier-emoții-comportament; circuitul emoțiilor și rolul neurotransmițătorilor
+  - Neuroplasticitatea în învățare și recuperare
+- id: D3
+  area: om-societate
+  title: Psihologie socială
+  items:
+  - 'Influența socială: conformism și obediență; leadership și dinamica grupurilor'
+  - Identitatea socială și apartenența la grupuri (in-group / out-group, apartenență și excludere)
+  - Atitudini, prejudecăți, stereotipuri, discriminare
+  - 'Fake news și manipulare în spațiul public: erori de judecată, bias-uri cognitive, rolul emoției, apărarea de manipulare'
+  - Agresivitate și violență, abuz și bullying
+- id: D4
+  area: om-societate
+  title: Comunicarea. Strategii de comunicare eficientă
+  items:
+  - Comunicarea verbală și non-verbală
+  - 'Strategii de comunicare: asertivă, empatică, feed-back constructiv, ascultarea activă; bariere în comunicare'
+- id: D5
+  area: om-societate
+  title: 'Studiu de caz: Psihologia în lumea contemporană digitală'
+  items:
+  - 'Impactul tehnologiei asupra proceselor psihice: multi-tasking, supraîncărcare informațională, timp de ecran, deconectare digitală'
+  - 'Impactul rețelelor sociale asupra personalității și a sinelui: comparare socială, identitate digitală, sănătate mentală, relațiile online'
+  - 'Inteligența artificială și psihologia: cum influențează IA procesele psihice'
+concepte:
+- id: psi.u5psixi-d1-1
+  domain: D1
+  title: 'Condiționarea clasică (învățarea prin asociere): concepte de bază, etape'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.1
+  covers:
+  - D1.1
+- id: psi.u5psixi-d1-2
+  domain: D1
+  title: 'Condiționarea operantă (învățarea prin consecințe): concepte de bază, planuri de întărire'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - psi.u5psixi-d1-1
+- id: psi.u5psixi-d1-3
+  domain: D1
+  title: 'Învățarea prin observație: etapele modelării, tipuri de modele'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.3.3
+  covers:
+  - D1.3
+  prerequisites:
+  - psi.u5psixi-d1-2
+- id: psi.u5psixi-d1-4
+  domain: D1
+  title: Strategii de învățare eficientă bazate pe principii cognitive
+  serves:
+  - XI.CS.1.4
+  - XI.CS.3.4
+  covers:
+  - D1.4
+  prerequisites:
+  - psi.u5psixi-d1-3
+- id: psi.u5psixi-d2-1
+  domain: D2
+  title: Rolul creierului și al sistemului nervos central; rolul geneticii și eredității în comportament
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.4
+  - XI.CS.2.3
+  covers:
+  - D2.1
+- id: psi.u5psixi-d2-2
+  domain: D2
+  title: Legătura creier-emoții-comportament; circuitul emoțiilor și rolul neurotransmițătorilor
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  - XI.CS.2.4
+  covers:
+  - D2.2
+  prerequisites:
+  - psi.u5psixi-d2-1
+- id: psi.u5psixi-d2-3
+  domain: D2
+  title: Neuroplasticitatea în învățare și recuperare
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - psi.u5psixi-d2-2
+- id: psi.u5psixi-d3-1
+  domain: D3
+  title: 'Influența socială: conformism și obediență; leadership și dinamica grupurilor'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.2
+  - XI.CS.4.3
+  covers:
+  - D3.1
+- id: psi.u5psixi-d3-2
+  domain: D3
+  title: Identitatea socială și apartenența la grupuri (in-group / out-group, apartenență și excludere)
+  serves:
+  - XI.CS.2.2
+  - XI.CS.3.3
+  - XI.CS.4.4
+  covers:
+  - D3.2
+  prerequisites:
+  - psi.u5psixi-d3-1
+- id: psi.u5psixi-d3-3
+  domain: D3
+  title: Atitudini, prejudecăți, stereotipuri, discriminare
+  serves:
+  - XI.CS.2.3
+  - XI.CS.3.4
+  covers:
+  - D3.3
+  prerequisites:
+  - psi.u5psixi-d3-2
+- id: psi.u5psixi-d3-4
+  domain: D3
+  title: 'Fake news și manipulare în spațiul public: erori de judecată, bias-uri cognitive, rolul emoției, apărarea de manipulare'
+  serves:
+  - XI.CS.2.4
+  - XI.CS.4.1
+  covers:
+  - D3.4
+  prerequisites:
+  - psi.u5psixi-d3-3
+- id: psi.u5psixi-d3-5
+  domain: D3
+  title: Agresivitate și violență, abuz și bullying
+  serves:
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D3.5
+  prerequisites:
+  - psi.u5psixi-d3-4
+- id: psi.u5psixi-d4-1
+  domain: D4
+  title: Comunicarea verbală și non-verbală
+  serves:
+  - XI.CS.3.1
+  - XI.CS.3.3
+  - XI.CS.4.1
+  - XI.CS.4.3
+  covers:
+  - D4.1
+- id: psi.u5psixi-d4-2
+  domain: D4
+  title: 'Strategii de comunicare: asertivă, empatică, feed-back constructiv, ascultarea activă; bariere în comunicare'
+  serves:
+  - XI.CS.3.2
+  - XI.CS.3.4
+  - XI.CS.4.2
+  - XI.CS.4.4
+  covers:
+  - D4.2
+  prerequisites:
+  - psi.u5psixi-d4-1
+- id: psi.u5psixi-d5-1
+  domain: D5
+  title: 'Impactul tehnologiei asupra proceselor psihice: multi-tasking, supraîncărcare informațională, timp de ecran, deconectare digitală'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.4
+  - XI.CS.4.3
+  covers:
+  - D5.1
+- id: psi.u5psixi-d5-2
+  domain: D5
+  title: 'Impactul rețelelor sociale asupra personalității și a sinelui: comparare socială, identitate digitală, sănătate mentală, relațiile online'
+  serves:
+  - XI.CS.2.2
+  - XI.CS.4.1
+  - XI.CS.4.4
+  covers:
+  - D5.2
+  prerequisites:
+  - psi.u5psixi-d5-1
+- id: psi.u5psixi-d5-3
+  domain: D5
+  title: 'Inteligența artificială și psihologia: cum influențează IA procesele psihice'
+  serves:
+  - XI.CS.2.3
+  - XI.CS.4.2
+  covers:
+  - D5.3
+  prerequisites:
+  - psi.u5psixi-d5-2

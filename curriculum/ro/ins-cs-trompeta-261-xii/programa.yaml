@@ -1,0 +1,267 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-trompeta-261-xii
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Trompetă (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Trompetă (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 261 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 261
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 261) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (assigned by lexical overlap between each concept and each CS with its learning-activity examples, so that every CS is served; not an official link). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours. Re-audited 2026-12-01: domain, item and concept layer re-extracted from the page layout of the annex and compared with the rendered page; items are the bullets of the content table (repertoire suggestions as one domain per category, one item per work); concept-to-CS links are lexical, not official."
+  hours_per_week:
+    XII: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Consolidarea tehnicii instrumentale (respirație, ambușură, emisie și agilitate a degetelor)
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Dezvoltarea tehnicii de staccato, dublu staccato și triplu staccato
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Dezvoltarea autonomiei în studiu și a disciplinei interpretative
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Dezvoltarea expresivității și interpretării muzicale
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Abordarea repertoriului clasic și modern pentru trompetă
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Formarea abilităților de citire la prima vedere și transpoziție
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Pregătirea pentru evoluția scenică
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - controlul respirației, cu menținerea unui flux de aer constant
+  - rezistența musculaturii buzelor
+  - asigurarea omogenității timbrale pe întregul ambitus al instrumentului
+  - precizia articulației
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical și teorie
+  items:
+  - transpozițiilor pentru trompetă
+  - citire la prima vedere a unor lucrări din repertoriul clasic și romantic
+- id: D3
+  area: Arte
+  title: Creativitate și identitate interpretativă
+  items:
+  - construirea identității artistice cu ajutorul tehnicii, imaginației și curajului interpretativ
+  - stimularea gândirii narative, controlul culorii sunetului
+  - libertate în frazare, respirația muzicală controlată
+  - rubato, tensiune și relaxare în linia melodică
+  - tehnici de concentrare, respirație, gestionarea emoțiilor
+  - colaborarea cu corepetitorul și/sau alți instrumentiști
+- id: D4
+  area: Arte
+  title: Game și Studii
+  items:
+  - Sam Pilafian și Patrick Sheridan-Gimnastica respirației
+  - Jean-Baptiste Arban-Exerciții în game majore și minore pag. 49-65
+  - James Stamp-Studii pentru încălzire-pag. 29-32
+  - Gheorghe Mușat-Exerciții zilnice pentru trompetă
+  - Carmine Caruso-Exerciții calistenice pentru instrumente de alamă
+  - Allen Vizzutti-Cartea I
+  - Max Schlossberg-Exerciții zilnice și studii tehnice
+  - Bai Lin-Flexibilitatrea buzelor
+  - Theo Charlier-36 de studii transcedentale pentru trompetă
+  - Harry James-Metoda pentru trompetă-15 studii melodice-nr.8-15-pag.85-92
+  - Jean-Baptiste Arban-studiile caracteristice nr. 8-14
+  - Vassily Brandt-Studiile de orchestră-11-20
+  - George Adamachi-Transpoziția specială pentru trompetă
+  - Ernest Sachse-100 de studii transpozitorii pentru trompetă
+- id: D5
+  area: Arte
+  title: Sonate
+  items:
+  - Paul Hindemith-Sonată
+  - Carlo Tessarinni-Sonată p. II-III
+  - Georg Philipp Telemann-Sonată
+- id: D6
+  area: Arte
+  title: Concerte
+  items:
+  - Joseph Haydn-Concert
+  - Oskar Bohme-Concert
+  - Alexander Goedike-Concert
+  - Antonio Vivaldi-Concert
+- id: D7
+  area: Arte
+  title: Piese
+  items:
+  - George Enescu – Legenda
+  - Eugene Bozza – Rustique
+  - Rimski-Korsakov – Zborul cărăbușului
+  - Grigoraș Dinicu – Hora Staccato
+  - Ignat Leonov – Concert partea I
+  - Frigyes Hidas – Fantezie pentru trompetă și pian
+concepte:
+- id: ins.trompeta-261-xii-d1-1
+  domain: D1
+  title: controlul respirației, cu menținerea unui flux de aer constant
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: ins.trompeta-261-xii-d1-2
+  domain: D1
+  title: rezistența musculaturii buzelor
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ins.trompeta-261-xii-d1-1
+- id: ins.trompeta-261-xii-d1-3
+  domain: D1
+  title: asigurarea omogenității timbrale pe întregul ambitus al instrumentului
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ins.trompeta-261-xii-d1-2
+- id: ins.trompeta-261-xii-d1-4
+  domain: D1
+  title: precizia articulației
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ins.trompeta-261-xii-d1-3
+- id: ins.trompeta-261-xii-d2-1
+  domain: D2
+  title: transpozițiilor pentru trompetă
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.1
+- id: ins.trompeta-261-xii-d2-2
+  domain: D2
+  title: citire la prima vedere a unor lucrări din repertoriul clasic și romantic
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.2
+- id: ins.trompeta-261-xii-d3-1
+  domain: D3
+  title: construirea identității artistice cu ajutorul tehnicii, imaginației și curajului interpretativ
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D3.1
+- id: ins.trompeta-261-xii-d3-2
+  domain: D3
+  title: stimularea gândirii narative, controlul culorii sunetului
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.2
+- id: ins.trompeta-261-xii-d3-3
+  domain: D3
+  title: libertate în frazare, respirația muzicală controlată
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.3
+- id: ins.trompeta-261-xii-d3-4
+  domain: D3
+  title: rubato, tensiune și relaxare în linia melodică
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D3.4
+- id: ins.trompeta-261-xii-d3-5
+  domain: D3
+  title: tehnici de concentrare, respirație, gestionarea emoțiilor
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.4
+  covers:
+  - D3.5
+- id: ins.trompeta-261-xii-d3-6
+  domain: D3
+  title: colaborarea cu corepetitorul și/sau alți instrumentiști
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D3.6
+- id: ins.trompeta-261-xii-d4-1
+  domain: D4
+  title: Game și Studii
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  - D4.5
+  - D4.6
+  - D4.7
+  - D4.8
+  - D4.9
+  - D4.10
+  - D4.11
+  - D4.12
+  - D4.13
+  - D4.14
+- id: ins.trompeta-261-xii-d5-1
+  domain: D5
+  title: Sonate
+  serves:
+  - XII.CS.2.1
+  - XII.CS.2.2
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+- id: ins.trompeta-261-xii-d6-1
+  domain: D6
+  title: Concerte
+  serves:
+  - XII.CS.2.2
+  - XII.CS.2.4
+  covers:
+  - D6.1
+  - D6.2
+  - D6.3
+  - D6.4
+- id: ins.trompeta-261-xii-d7-1
+  domain: D7
+  title: Piese
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D7.1
+  - D7.2
+  - D7.3
+  - D7.4
+  - D7.5
+  - D7.6

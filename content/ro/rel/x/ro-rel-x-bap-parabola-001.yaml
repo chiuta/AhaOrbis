@@ -1,0 +1,116 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-bap-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-bap-parabola-001
+title: Hristos, Capul Bisericii, și casa zidită pe stâncă
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: auzire-fara-ascultare
+  description: Elevul crede că a asculta predica lui Isus este de ajuns, chiar dacă cuvintele lui nu sunt împlinite.
+- id: hristos-doar-exemplu
+  description: Elevul crede că Hristos este doar un exemplu din trecut pentru Biserică, nu Capul ei care îi dă direcția.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care text numește pe Hristos „Capul trupului, al Bisericii”?
+  options:
+  - id: a
+    text: Psalmul 23:1-2
+    feedback: Psalmul 23 Îl descrie pe Domnul ca Păstor, nu ca Cap al Bisericii.
+  - id: b
+    text: Matei 7:24-27
+    feedback: Aceasta este parabola celor doi constructori, despre ascultarea cuvintelor lui Isus.
+  - id: c
+    text: Coloseni 1:18
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Coloseni 1:18 îl numește pe Hristos Capul trupului, al Bisericii.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: În parabola din Matei 7:24-27, ce deosebește casa care rămâne în picioare?
+  options:
+  - id: a
+    text: A fost zidită de cineva care a auzit cuvintele lui Isus, dar nu le-a împlinit
+    feedback: Isus îl compară pe acest om cu cel nechibzuit, a cărui casă se prăbușește (7:26).
+    misconception: auzire-fara-ascultare
+  - id: b
+    text: Nu a fost lovită de ploaie sau de râuri
+    feedback: Ploaia, râurile și vânturile lovesc ambele case; diferă temelia.
+  - id: c
+    text: A fost zidită pe stâncă de cel care împlinește cuvintele lui Isus
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: temelia solidă este ascultarea de cuvintele lui Isus.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'În tradiția baptistă, **Hristos este Capul Bisericii**: autoritatea ultimă și direcția vieții comunității vin de la El (Efeseni 1:22-23; Coloseni 1:18). Biserica este chemată să trăiască în **supunere și ascultare de Hristos**. Parabola constructorilor din **Matei 7:24-27** arată ce înseamnă aceasta în practică: nu este de ajuns să auzi cuvintele lui Isus, ci este nevoie să le împlinești, ca să îți zidești viața pe o temelie care rezistă furtunii.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce implică „datoria Bisericii de a trăi în supunere și ascultare de Hristos”?
+  options:
+  - id: a
+    text: Biserica își alege singură direcția, iar Hristos rămâne doar un exemplu din trecut
+    feedback: Dacă Hristos este Capul, direcția Bisericii vine de la El, nu doar un exemplu de urmat.
+    misconception: hristos-doar-exemplu
+  - id: b
+    text: Învățătura și viața Bisericii se raportează la cuvântul lui Hristos
+  - id: c
+    text: Doar conducătorii trebuie să îl asculte pe Hristos
+    feedback: Pilda constructorilor se adresează oricui aude cuvintele lui Isus (7:24).
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: ascultarea de Hristos privește întreaga comunitate.'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Cu ce imagine leagă Pavel ideea de „Cap” în Efeseni 1:22-23?
+  options:
+  - id: a
+    text: Cu trupul, format din mai multe mădulare
+  - id: b
+    text: Cu o turmă fără păstor
+    feedback: Imaginea turmei apare în alte texte și nu este cea din Efeseni 1.
+  - id: c
+    text: Cu un tribunal care judecă poporul
+    feedback: Efeseni 1:22-23 vorbește despre trup și plinătate, nu despre un tribunal.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Hristos este Capul, iar Biserica este trupul Lui.'
+  review_card: true
+serves:
+- X.CS.1.1

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ceha-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-surse-136-001
+title: Mesaj explicit și mesaj implicit într-un text nonliterar (cehă)
+concepts:
+- lmt.cehaxii-d3-5
+misconceptions:
+- id: doar-explicit
+  description: Elevul crede că un text nonliterar transmite doar ceea ce spune explicit și nu observă sensurile sugerate prin ton, selecție sau imagine.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.3.1
+  difficulty: 1
+  prompt: 'Reclama spune: „Doar 3 bucăți rămase! Ofertă până diseară.” Care este mesajul **implicit**?'
+  options:
+  - id: a
+    text: Trebuie să cumperi imediat, înainte să fie prea târziu.
+  - id: b
+    text: Produsul are trei bucăți în stoc.
+    feedback: Aceasta este informația spusă direct, deci explicită.
+    misconception: doar-explicit
+  - id: c
+    text: Oferta este valabilă până diseară.
+    feedback: Și aceasta este spusă direct în text.
+    misconception: doar-explicit
+  answer:
+    correct:
+    - a
+  on_correct: Mesajul implicit este sugerat, aici prin presiunea timpului.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Sortează enunțurile dintr-un anunț cehesc după tipul de mesaj.
+  items:
+  - id: i1
+    text: Koncert se koná v sobotu v 19:00. (Concertul are loc sâmbătă la 19:00.)
+  - id: i2
+    text: Nenechte si ujít jedinečný zážitek! (Nu pierdeți o experiență unică!)
+  - id: i3
+    text: Vstupenky stojí 200 Kč. (Biletele costă 200 de coroane.)
+  - id: i4
+    text: Kdo nepřijde, bude litovat. (Cine nu vine va regreta.)
+  categories:
+  - id: c1
+    text: explicit
+  - id: c2
+    text: implicit
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Mesajul explicit informează direct; cel implicit influențează prin sugestie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.1
+  prompt: Într-un text nonliterar, **mesajul explicit** este ce se spune direct (date, ore, prețuri), iar **mesajul implicit** este ce se sugerează prin alegerea cuvintelor, ton, imagini sau omisiuni. Analiza critică urmărește ambele niveluri și întreabă ce efect urmărește textul asupra cititorului.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.3.1
+  difficulty: 3
+  prompt: Un articol despre un oraș folosește doar cuvinte ca „dezastru” și „ruină”. Ce sugerează implicit?
+  options:
+  - id: a
+    text: articolul este un text literar despre cuvinte
+    feedback: Alegerea cuvintelor arată atitudinea, nu natura literară a textului.
+    misconception: doar-explicit
+  - id: b
+    text: autorul vrea să creeze o atitudine negativă față de oraș
+  - id: c
+    text: textul nu are nicio intenție, ci doar enumeră date
+    feedback: Vocabularul încărcat emoțional dezvăluie o intenție.
+    misconception: doar-explicit
+  answer:
+    correct:
+    - b
+  on_correct: Selecția lexicală încărcată emoțional transmite implicit o atitudine.
+  review_card: true
+serves:
+- XII.CS.3.1

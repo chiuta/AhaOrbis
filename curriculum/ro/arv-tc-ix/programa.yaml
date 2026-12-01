@@ -1,0 +1,230 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026, anexa 41). See verification_note.
+
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-arv-tc-ix
+  country: RO
+  lang: ro
+  discipline: arv
+  variant: tc
+  title: Educație vizuală, clasele IX–X, trunchi comun (TC) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 0.5
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Educație vizuală, clasele a IX-a și a X-a, trunchi comun (TC) – anexa nr. 41
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 41
+  status: official
+  verification_note: "CG, the 9 class IX CS, weekly hours and the content table were read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 41); this replaces the consultation-draft reading. Weekly hours 0.5 for the theoretical and technological tracks (1 for the artistic profile); the content table has five domains with three, three, three, three and two items. Concepts cover the items round-robin within each domain (coarse). Concept-to-CS links are the project's own layer. Concept layer re-checked 2026-12-01: every domain item is now covered by the concept carrying its title (arta video D4.2, design D4.3 and marketing cultural D5.2 each have their own concept)."
+competente_generale:
+- id: CG.1
+  text: Receptarea mesajului artistic prin explorarea limbajului vizual
+- id: CG.2
+  text: Construirea unei identități vizuale prin mijloace și tehnici artistice
+- id: CG.3
+  text: Analiza critică a mesajelor vizuale pentru înțelegerea contextului patrimoniului cultural
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Receptarea și interpretarea mesajului artistic prin explorarea și utilizarea limbajului plastic
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Decodificarea mesajelor transmise vizual prin înțelegerea rolului artei în diferite epoci și culturi
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Explorarea sensurilor și mesajelor unei opere de artă
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Exprimarea unor idei, sentimente, atitudini prin crearea de lucrări artistice vizuale, utilizând tehnici și materiale specifice
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Utilizarea limbajului vizual și plastic ca mijloc de comunicare a ideilor, emoțiilor și experiențelor personale, pentru dezvoltarea echilibrului interior și a exprimării de sine.
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Experimentarea tehnicilor tradiționale și moderne (desen, culori de apă, graffiti, colaj digital, instalație etc.)
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Recunoașterea valorii patrimoniului cultural mobil și imobil, universal, național, regional și local
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Promovarea respectului față de patrimoniul cultural mobil
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Analiza operelor proprii și ale altora, prin criterii de compoziție, expresivitate și mesaj.
+domenii:
+- id: D1
+  area: Arte
+  title: ARTĂ ȘI REPREZENTARE (Domenii clasice de manifestare ale imaginii bidimensionale)
+  items:
+  - sintaxa plastică a imaginii bidimensionale;
+  - semiologia și decodificarea imaginii plane;
+  - domenii tradiționale de manifestare a reprezentărilor bidimensionale.
+- id: D2
+  area: Arte
+  title: ARTĂ ȘI TEHNICĂ (Tehnici, materiale, instrumente)
+  items:
+  - fundamente tehnice ale imaginii bidimensionale;
+  - multiplicarea imaginii plane – tehnici de gravură și imprimare;
+  - 'tehnici bidimensionale aplicate: mural, mozaic și textile.'
+- id: D3
+  area: Arte
+  title: ARTĂ ȘI MENTALITATE (Istoria artelor – din preistorie până în sec. XX)
+  items:
+  - spațiul bidimensional din Preistorie la Baroc;
+  - 'spațiul bidimensional: „-ISME” (Neoclasicism, Romantism, Realism, Impresionism, Fauvism, Cubism, Futurism, Dadaism, Suprarealism, Expresionism, Abstracționism, Pop Art, Artă conceptuală etc.);'
+  - spațiul bidimensional modern și contemporan.
+- id: D4
+  area: Arte
+  title: ARTĂ ȘI INOVAȚIE (Domenii moderne de manifestare ale imaginii bidimensionale)
+  items:
+  - fotografia;
+  - 'arta video – divertisment digital: gaming, blogging, creare de conținut, design vizual și digital, marketing și social media'
+  - design – design grafic; design de produs; design ambiental etc.
+- id: D5
+  area: Arte
+  title: ARTĂ ȘI COMUNITATE (Patrimoniu cultural mobil și imobil universal și național)
+  items:
+  - 'patrimoniul cultural artistic mobil și imobil: patrimoniu universal; patrimoniu național; patrimoniu regional și local'
+  - marketing cultural
+concepte:
+- id: arv.d1-1
+  domain: D1
+  title: Sintaxa plastică a imaginii bidimensionale
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: arv.d1-2
+  domain: D1
+  title: Semiologia și decodificarea imaginii plane
+  serves:
+  - IX.CS.1.2
+  - IX.CS.3.3
+  covers:
+  - D1.2
+  prerequisites:
+  - arv.d1-1
+- id: arv.d1-3
+  domain: D1
+  title: Domenii tradiționale de manifestare a reprezentărilor bidimensionale
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D1.3
+  prerequisites:
+  - arv.d1-2
+- id: arv.d2-1
+  domain: D2
+  title: Fundamente tehnice ale imaginii bidimensionale
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: arv.d2-2
+  domain: D2
+  title: Multiplicarea imaginii plane – tehnici de gravură și imprimare
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - arv.d2-1
+- id: arv.d2-3
+  domain: D2
+  title: 'Tehnici bidimensionale aplicative: mural, mozaic și textile'
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - arv.d2-2
+- id: arv.d3-1
+  domain: D3
+  title: Spațiul bidimensional din Preistorie la Baroc
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D3.1
+- id: arv.d3-2
+  domain: D3
+  title: 'Spațiul bidimensional: „-ISME”'
+  serves:
+  - IX.CS.1.3
+  - IX.CS.3.3
+  covers:
+  - D3.2
+  prerequisites:
+  - arv.d3-1
+- id: arv.d3-3
+  domain: D3
+  title: Spațiul bidimensional modern și contemporan
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - arv.d3-2
+- id: arv.d4-1
+  domain: D4
+  title: Fotografia
+  serves:
+  - IX.CS.2.2
+  - IX.CS.3.3
+  covers:
+  - D4.1
+- id: arv.d4-2
+  domain: D4
+  title: 'Arta video – divertisment digital: gaming, blogging, creare de conținut, design vizual și digital, marketing și social media'
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D4.2
+  prerequisites:
+  - arv.d4-1
+- id: arv.d4-3
+  domain: D4
+  title: Design (grafic, de produs, ambiental)
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D4.3
+  prerequisites:
+  - arv.d4-2
+- id: arv.d5-1
+  domain: D5
+  title: Patrimoniul cultural artistic mobil și imobil
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D5.1
+- id: arv.d5-2
+  domain: D5
+  title: Clasificarea patrimoniului (universal, național, regional și local)
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D5.1
+  prerequisites:
+  - arv.d5-1
+- id: arv.d5-3
+  domain: D5
+  title: Marketing cultural
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D5.2
+  prerequisites:
+  - arv.d5-2

@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ref-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-canon-biblic-001
+title: Câte cărți are Biblia protestantă?
+concepts:
+- rel.ref-d1-1
+misconceptions:
+- id: biblia-o-carte
+  description: Elevul crede că Biblia este o singură carte, nu o colecție.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: 'Biblia este:'
+  options:
+  - id: a
+    text: o singură carte cu un singur autor
+    feedback: Biblia reunește mai multe cărți ale unor autori diferiți.
+    misconception: biblia-o-carte
+  - id: b
+    text: un tratat de matematică
+    feedback: Este o colecție de texte religioase.
+  - id: c
+    text: o colecție de cărți, scrise în timp
+  answer:
+    correct:
+    - c
+  on_correct: Biblia este o colecție de cărți.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: În canonul protestant, Vechiul Testament are **39** de cărți, iar Noul Testament **27**. Câte cărți sunt în total?
+  answer:
+    value: 66
+  verify:
+    sympy: 39+27
+  hints:
+  - Adună 39 și 27.
+  on_correct: $39 + 27 = 66$ de cărți.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: 'Biblia este o **colecție de cărți** grupate în **Vechiul Testament** și **Noul Testament**. Numărul cărților depinde de canonul fiecărei confesiuni: canonul protestant are 66 de cărți.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: Câte cărți are Noul Testament în canonul protestant, dacă toată Biblia are 66, iar Vechiul Testament 39?
+  answer:
+    value: 27
+  verify:
+    sympy: 66-39
+  hints:
+  - Scade 39 din 66.
+  on_correct: $66 - 39 = 27$.
+  review_card: true
+serves:
+- IX.CS.1.2

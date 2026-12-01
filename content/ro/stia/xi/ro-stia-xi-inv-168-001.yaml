@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stia-cs-nonformal-168-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stia-xi-inv-168-001
+title: Etapele unei investigații științifice
+concepts:
+- stia.cs-nonformal-168-d1-1
+misconceptions:
+- id: concluzie-prima
+  description: 'Elevul nu respectă logica investigației: declară concluzia înainte de date sau schimbă mai multe lucruri deodată, fără întrebare și fără control.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: La un atelier de vacanță, copiii construiesc poduri din hârtie. Vrei să afli dacă un pod pliat în acordeon ține mai multă greutate decât unul plat. Ce faci mai întâi?
+  options:
+  - id: a
+    text: Declar că podul pliat este mai bun și împart premiile.
+    feedback: Concluzia nu poate veni înaintea datelor.
+    misconception: concluzie-prima
+  - id: b
+    text: Încarc podurile cu cât se poate și abia apoi mă întreb de ce.
+    feedback: Fără întrebare și ipoteză, încercările nu au direcție.
+    misconception: concluzie-prima
+  - id: c
+    text: 'Formulez întrebarea și o ipoteză: podul pliat suportă mai multe monede.'
+  answer:
+    correct:
+    - c
+  on_correct: Investigația începe cu o întrebare și o ipoteză care se pot verifica.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele investigației de la atelier.
+  items:
+  - id: e4
+    text: Încărcarea cu monede și notarea numărului lor
+  - id: e1
+    text: 'Întrebarea: ce formă ține mai multă greutate?'
+  - id: e5
+    text: Concluzia
+  - id: e3
+    text: Construirea podurilor din aceeași hârtie
+  - id: e2
+    text: 'Ipoteza: podul pliat ține mai mult'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Concluzia vine după ce datele (numărul de monede) au fost colectate.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Într-un atelier STIAM modifici o singură **variabilă** (forma podului: plat sau pliat) și păstrezi constante hârtia, deschiderea și monedele. Repeți încercarea de mai multe ori și folosești **media**. Știința (rezistență), tehnologia, ingineria (pod), arta (design) și matematica (media) lucrează împreună.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Podul pliat a suportat $18$, $22$ și $20$ de monede în trei încercări. Care este numărul mediu de monede?
+  answer:
+    value: 20
+  verify:
+    sympy: (18+22+20)/3
+  hints:
+  - Adună cele trei valori și împarte la numărul încercărilor.
+  on_correct: Media este $\dfrac{18+22+20}{3}=\dfrac{60}{3}=20$ monede.
+  review_card: true
+serves:
+- XI.CS.1.1

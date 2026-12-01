@@ -1,0 +1,261 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-primar-iv
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: primar
+  title: Muzică și mișcare, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Muzică și mișcare, clasele a III-a și a IV-a (anexa nr. 2)
+    url: https://alba24.ro/wp-content/uploads/2014/10/clasele-iii-programa-muzica-miscare.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: omen-5003-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is taken from the full text of the programme, extracted as plain text from a mirror; diacritics normalised to comma-below. The class IV column was read by page layout; CS 3.3 occurs only in class IV. Hours per week (IV: 1) as in the presentation note. Domain and item titles are the lines of the class IV column of the content table (Conținuturi: Cântare vocală, Cântare instrumentală, Elemente de limbaj muzical, Mișcare pe muzică), kept as printed with sub-items on the same line split; lines of the class III column are not used; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Receptarea unor cântece pentru copii și a unor elemente simple de limbaj muzical
+- id: CG.2
+  text: Interpretarea de cântece pentru copii, cu mijloace specifice vârstei
+- id: CG.3
+  text: Exprimarea unor idei, sentimente și experiențe prin intermediul muzicii și mișcării, individual sau în grup
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Receptarea unor cântece din folclorul copiilor, colinde, a unor lucrări accesibile din patrimoniul cultural, cu sesizarea unor diferențe de natură muzicală și de mișcare corporală/scenică
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Corelarea înălțimilor și duratelor de note cu notația muzicală
+- id: IV.CS.1.3
+  cg: CG.1
+  text: Sesizarea în cadrul cântecelor, a unor elemente de formă (repetiție/ schimbare, alternanță strofă/refren)
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Cântarea individuală, în mici grupuri, în colectiv, însoțită de elemente de mișcare cu diferențieri expresive
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Utilizarea notației înălțimilor și duratelor sunetelor și pauzelor pentru însușirea unor cântece
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Manifestarea unor reacții, emoții, sentimente sugerate de fragmente muzicale însoțite de dans
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Diferențierea anumitor caracteristici (muzicale și de mișcare) în exprimarea prin dans
+- id: IV.CS.3.3
+  cg: CG.3
+  text: Improvizarea unor melodii, asociate cu mișcări corporale
+domenii:
+- id: D1
+  area: Arte
+  title: Cântare vocală
+  items:
+  - Cântare vocală, în colectiv, în grupuri, individual
+  - Poziție, emisie naturală, ascultarea și preluarea tonului, semnal de debut, dicție, sincronizare cu colegii și/sau acompaniamentul
+- id: D2
+  area: Arte
+  title: Cântare instrumentală
+  items:
+  - Percuție corporală diversă
+  - Utilizarea de jucării muzicale, instrumente muzicale simple până la nivel de ansamblu orchestral
+  - Cântare cu acompaniament realizat de cadrul didactic și/sau de copii (jucării, percuție corporală, instrumente muzicale)
+- id: D3
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - Melodia - diferențierea înălțimilor sunetelor, elemente de notație
+  - Portativ, cheie de sol, note de la sol (octava mică) la sol2, alterații (diez, bemol, becar)
+  - Legătura dintre text și melodie - strofa/refrenul
+  - Semnul de repetiție
+  - Ritmul - durate de note (notă întreagă, doime, pătrime, optime) și pauze (de pătrime și optime), măsurile de 2, 3 și 4 timpi
+  - Timbrul - sunete din mediul înconjurător, diferențierea tipurilor de voce umană (copil, femeie, bărbat), a anumitor instrumente muzicale
+  - Dinamica (nuanțe)
+  - 'Genuri muzicale: folclorul copiilor, colinde, dansuri, genuri clasice/de divertisment'
+  - Elemente de formă - strofă/refren, repetiție/schimbare
+- id: D4
+  area: Arte
+  title: Mișcare pe muzică
+  items:
+  - Dansuri populare
+  - Dansuri de societate și moderne
+  - Mișcări de tactare a măsurii
+  - Mișcări sugerate de ritm, melodie, expresivitate
+  - Mișcări libere
+concepte:
+- id: mus.iv-cantare
+  domain: D1
+  title: Cântare vocală, în colectiv, în grupuri, individual
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D1.1
+- id: mus.iv-d1-2
+  domain: D1
+  title: Poziție, emisie naturală, ascultarea și preluarea tonului, semnal de debut, dicție, sincronizare cu colegii și/sau acompaniamentul
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.iv-cantare
+- id: mus.iv-d2-1
+  domain: D2
+  title: Percuție corporală diversă
+  serves:
+  - IV.CS.2.1
+  - IV.CS.3.2
+  covers:
+  - D2.1
+- id: mus.iv-d2-2
+  domain: D2
+  title: Utilizarea de jucării muzicale, instrumente muzicale simple până la nivel de ansamblu orchestral
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.iv-d2-1
+- id: mus.iv-d2-3
+  domain: D2
+  title: Cântare cu acompaniament realizat de cadrul didactic și/sau de copii (jucării, percuție corporală, instrumente muzicale)
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - mus.iv-d2-2
+  - mus.iv-cantare
+- id: mus.iv-d3-1
+  domain: D3
+  title: Melodia - diferențierea înălțimilor sunetelor, elemente de notație
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.1
+- id: mus.iv-notatie
+  domain: D3
+  title: Portativ, cheie de sol, note de la sol (octava mică) la sol2, alterații (diez, bemol, becar)
+  serves:
+  - IV.CS.1.2
+  - IV.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.iv-d3-1
+- id: mus.iv-d3-3
+  domain: D3
+  title: Legătura dintre text și melodie - strofa/refrenul
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.3
+- id: mus.iv-d3-4
+  domain: D3
+  title: Semnul de repetiție
+  serves:
+  - IV.CS.1.3
+  - IV.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - mus.iv-notatie
+- id: mus.iv-d3-5
+  domain: D3
+  title: Ritmul - durate de note (notă întreagă, doime, pătrime, optime) și pauze (de pătrime și optime), măsurile de 2, 3 și 4 timpi
+  serves:
+  - IV.CS.1.2
+  - IV.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - mus.iv-notatie
+- id: mus.iv-d3-6
+  domain: D3
+  title: Timbrul - sunete din mediul înconjurător, diferențierea tipurilor de voce umană (copil, femeie, bărbat), a anumitor instrumente muzicale
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.6
+- id: mus.iv-d3-7
+  domain: D3
+  title: Dinamica (nuanțe)
+  serves:
+  - IV.CS.1.1
+  - IV.CS.2.1
+  covers:
+  - D3.7
+- id: mus.iv-receptare
+  domain: D3
+  title: 'Genuri muzicale: folclorul copiilor, colinde, dansuri, genuri clasice/de divertisment'
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.8
+  prerequisites:
+  - mus.iv-d3-6
+- id: mus.iv-forma
+  domain: D3
+  title: Elemente de formă - strofă/refren, repetiție/schimbare
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.9
+  prerequisites:
+  - mus.iv-d3-3
+- id: mus.iv-dans
+  domain: D4
+  title: Dansuri populare
+  serves:
+  - IV.CS.3.1
+  - IV.CS.3.2
+  covers:
+  - D4.1
+- id: mus.iv-d4-2
+  domain: D4
+  title: Dansuri de societate și moderne
+  serves:
+  - IV.CS.3.1
+  - IV.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - mus.iv-dans
+- id: mus.iv-d4-3
+  domain: D4
+  title: Mișcări de tactare a măsurii
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - mus.iv-d3-5
+- id: mus.iv-d4-4
+  domain: D4
+  title: Mișcări sugerate de ritm, melodie, expresivitate
+  serves:
+  - IV.CS.3.1
+  - IV.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - mus.iv-dans
+- id: mus.iv-improvizatie
+  domain: D4
+  title: Mișcări libere
+  serves:
+  - IV.CS.3.3
+  covers:
+  - D4.5
+  prerequisites:
+  - mus.iv-d4-4

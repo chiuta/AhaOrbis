@@ -1,0 +1,239 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (annex 76, rocnee.eu, 21.05.2026; no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-bio-cs-xii
+  country: RO
+  lang: ro
+  discipline: bio
+  variant: cs
+  title: Biologie, clasa a XII-a, curriculum de specialitate (CS) – filiera teoretică, tehnologică, vocațională
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 76: Programa școlară pentru disciplina Biologie, clasele a XI-a și a XII-a, curriculum de specialitate (CS) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_076_Biologie_XI_XII_CS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as text (pdftotext of the PDF downloaded from rocnee.eu, 21.05.2026 consultation set): presentation note, general competences, all specific competences (statement only, verbatim except extraction spacing repaired), and the content table. The programme is a consultation draft with no order number, so status stays draft-consultation and the text may change before approval. Content items are a condensation by the project of the 'Conținuturi' table (first-level topics; sub-bullets, the practical-work lists and the learning-activity examples are not itemised). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Hours: 1 per week CS (3 for the science-of-nature specialisation; the table has a '1 oră' and a '3 ore' column; the 1-hour column is itemised). The lesson is AI-drafted and needs review by a biology/history/social-studies teacher."
+competente_generale:
+- id: CG.1
+  text: Investighează sisteme și procese biologice, pentru a forma abilități de cercetare și a evidenția știința ca proces de cunoaștere
+- id: CG.2
+  text: Interpretează date, informații și concepte științifice despre lumea vie pentru a elabora explicații bazate pe dovezi și a valoriza știința ca produs al cunoașterii
+- id: CG.3
+  text: Integrează potențialul inovativ și creativ al cunoașterii științifice pentru a propune soluții la probleme reale din lumea vie și din viața cotidiană
+- id: CG.4
+  text: Corelează date, informații și concepte științifice despre lumea vie pentru a exersa comunicarea în știință și în situații reale
+- id: CG.5
+  text: Valorifică potențialul transformativ al educației în științele biologice prin comportamente responsabile pentru protecția mediului și menținerea unui stil de viață sănătos
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Proiectează etape ale demersului investigativ pentru a pune în evidență dovezile și mecanismele evoluției lumii vii, dinamica populațiilor și ecosistemelor, aplicațiile biotehnologice ale geneticii
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Aplică metoda științifică pentru a analiza dovezile și mecanismele evoluției lumii vii, dinamica populațiilor și ecosistemelor, aplicațiile biotehnologice ale geneticii
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Sistematizează date și informații din surse variate pentru a explica dovezile și mecanismele evoluției lumii vii, dinamica populațiilor și ecosistemelor, aplicațiile biotehnologice ale geneticii
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Evaluează critic date, informații și concepte științifice din surse variate pentru a formula explicații științifice privind dovezile și mecanismele evoluției lumii vii, dinamica populațiilor și ecosistemelor, aplicațiile biotehnologice ale geneticii
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Propune măsuri concrete de acțiune pentru menținerea stabilității și rezilienței ecosistemelor în contextul dezvoltării durabile
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Evaluează implicațiile etice și sociale ale utilizării cunoașterii mecanismelor evoluției, dinamicii ecosistemelor și aplicațiilor biotehnologice asupra sănătății, mediului și calității vieții
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Argumentează conținutul materialelor realizate, utilizând informații și concepte științifice despre evoluția lumii vii, stabilitatea și reziliența ecosistemelor, aplicații ale biotehnologiilor în domeniul sănătății umane, mediului și calității vieții
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Elaborează mesaje argumentate pentru combaterea dezinformării referitoare la evoluție, ecosisteme și aplicații ale biotehnologiilor, pe baza distincției între informațiile științifice și cele pseudoștiințifice
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Manifestă comportamente responsabile față de implicațiile etice și sociale ale utilizării cunoașterii biologice și ale biotehnologiilor asupra sănătății, mediului și calității vieții
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Integrează în conduita personală comportamente responsabile privind implicațiile cunoașterii științifice din biologie asupra sănătății, mediului și calității vieții
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Dovezi și mecanisme ale evoluției
+  items:
+  - Dovezi paleontologice, anatomice și embriologice ale evoluției
+  - Evoluția observabilă și sub influența activității umane; selecția artificială
+  - 'Evoluția omului: dovezi biologice și adaptări'
+  - 'Mecanismele evoluției: prezentare generală'
+  - Dovezi biochimice și moleculare; filogenie moleculară
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Dinamica populațiilor și ecosistemelor în contextul dezvoltării durabile
+  items:
+  - Structura, funcționarea și dinamica populațiilor în ecosisteme
+  - Stabilitatea și reziliența ecosistemelor; servicii ecosistemice
+  - 'Schimbări climatice: mecanisme și impact asupra sistemelor biologice'
+  - Obiectivele de dezvoltare durabilă
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Analiza materialului genetic și biotehnologii
+  items:
+  - Structura și organizarea genomului; proiectul genomului uman; noțiuni de epigenetică
+  - 'Ingineria genetică: clonarea de gene, organisme modificate genetic, vaccinuri recombinate'
+  - Editarea genomică și biotehnologii genice; riscuri și dileme etice
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Etica cercetării și rolul biologiei în societate
+  items:
+  - Principiile etice ale cercetării în biologie
+  - Știința, mass-media și informarea corectă; pseudoștiința
+  - Rolul biologiei în sănătatea populației și conservarea mediului
+concepte:
+- id: bio.xii-cs-d1-1
+  domain: D1
+  title: Dovezi paleontologice, anatomice și embriologice ale evoluției
+  serves:
+  - XII.CS.1.1
+  - XII.CS.4.2
+  covers:
+  - D1.1
+- id: bio.xii-cs-d1-2
+  domain: D1
+  title: Evoluția observabilă și sub influența activității umane; selecția artificială
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - bio.xii-cs-d1-1
+- id: bio.xii-cs-d1-3
+  domain: D1
+  title: 'Evoluția omului: dovezi biologice și adaptări'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - bio.xii-cs-d1-2
+- id: bio.xii-cs-d1-4
+  domain: D1
+  title: 'Mecanismele evoluției: prezentare generală'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - bio.xii-cs-d1-3
+- id: bio.xii-cs-d1-5
+  domain: D1
+  title: Dovezi biochimice și moleculare; filogenie moleculară
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D1.5
+  prerequisites:
+  - bio.xii-cs-d1-4
+- id: bio.xii-cs-d2-1
+  domain: D2
+  title: Structura, funcționarea și dinamica populațiilor în ecosisteme
+  serves:
+  - XII.CS.2.1
+  - XII.CS.5.1
+  covers:
+  - D2.1
+- id: bio.xii-cs-d2-2
+  domain: D2
+  title: Stabilitatea și reziliența ecosistemelor; servicii ecosistemice
+  serves:
+  - XII.CS.2.2
+  - XII.CS.5.2
+  covers:
+  - D2.2
+  prerequisites:
+  - bio.xii-cs-d2-1
+- id: bio.xii-cs-d2-3
+  domain: D2
+  title: 'Schimbări climatice: mecanisme și impact asupra sistemelor biologice'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - bio.xii-cs-d2-2
+- id: bio.xii-cs-d2-4
+  domain: D2
+  title: Obiectivele de dezvoltare durabilă
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - bio.xii-cs-d2-3
+- id: bio.xii-cs-d3-1
+  domain: D3
+  title: Structura și organizarea genomului; proiectul genomului uman; noțiuni de epigenetică
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.2
+  - XII.CS.5.1
+  covers:
+  - D3.1
+- id: bio.xii-cs-d3-2
+  domain: D3
+  title: 'Ingineria genetică: clonarea de gene, organisme modificate genetic, vaccinuri recombinate'
+  serves:
+  - XII.CS.1.2
+  - XII.CS.4.1
+  - XII.CS.5.2
+  covers:
+  - D3.2
+  prerequisites:
+  - bio.xii-cs-d3-1
+- id: bio.xii-cs-d3-3
+  domain: D3
+  title: Editarea genomică și biotehnologii genice; riscuri și dileme etice
+  serves:
+  - XII.CS.3.1
+  - XII.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - bio.xii-cs-d3-2
+- id: bio.xii-cs-d4-1
+  domain: D4
+  title: Principiile etice ale cercetării în biologie
+  serves:
+  - XII.CS.3.1
+  - XII.CS.4.2
+  covers:
+  - D4.1
+- id: bio.xii-cs-d4-2
+  domain: D4
+  title: Știința, mass-media și informarea corectă; pseudoștiința
+  serves:
+  - XII.CS.3.2
+  - XII.CS.5.1
+  covers:
+  - D4.2
+  prerequisites:
+  - bio.xii-cs-d4-1
+- id: bio.xii-cs-d4-3
+  domain: D4
+  title: Rolul biologiei în sănătatea populației și conservarea mediului
+  serves:
+  - XII.CS.4.1
+  - XII.CS.5.2
+  covers:
+  - D4.3
+  prerequisites:
+  - bio.xii-cs-d4-2

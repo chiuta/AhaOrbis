@@ -1,0 +1,130 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (approved annex), read in full as text from a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-bio-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: bio
+  variant: gimnaziu
+  title: Biologie, clasa a VI-a, gimnaziu
+  grades:
+  - VI
+  hours_per_week:
+    VI: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: 'Programa școlară pentru Biologie, clasele a V-a – a VIII-a (anexă la OMEN 3393/28.02.2017; antetul copiei de pe lego.rdsor.ro: „Anexa nr. 2 la ordinul … nr. 3393 / 28.02.2017”)'
+    url: http://www.lego.rdsor.ro/Programe_Gimnaziu/27-Biologie.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of the 2017 gimnaziu programme for Biologie hosted on lego.rdsor.ro (a third-party copy; the PDF header reads 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393 / 28.02.2017', the document itself carries no Monitorul Oficial reference). Read: the 4 general competences, all 9 specific competences of class VI (wording as in the text, extraction spacing and cedilla letters normalised), hours per week (VI: 2, from the presentation note) and the content table (1 domains, 6 content headings; bullet points kept inside the heading in brackets, items condensed by the project and cut at about 170 characters). Not extracted: the learning-activity examples, the list of practical work and the methodological suggestions. Not compared with the Monitorul Oficial; not checked whether a later order replaced this programme. 'x.CS.n.m' codes and concept-to-CS links are the project's own layer. The lesson(s) are AI drafts and need a teacher's review. Audit 2026-12-01: CG.4 re-read from the programme (the running page footer had been appended to it)."
+competente_generale:
+- id: CG.1
+  text: Explorarea sistemelor biologice, a proceselor și a fenomenelor, cu instrumente și metode științifice
+- id: CG.2
+  text: Comunicarea adecvată în diferite contexte științifice și sociale
+- id: CG.3
+  text: Rezolvarea unor situații problemă din lumea vie, pe baza gândirii logice și a creativității
+- id: CG.4
+  text: Manifestarea unui stil de viață sănătos într-un mediu natural propice vieții
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Selectarea unor texte, filme, tabele, desene, scheme, grafice, diagrame ca surse pentru extragerea unor informații referitoare la unele procese, fenomene și sisteme biologice
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Realizarea independentă a unor activități de investigare pe baza unor fișe de lucru date
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Colaborarea în echipă pentru îndeplinirea sarcinilor de explorare a sistemelor vii
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Organizarea informațiilor științifice după un plan propriu
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Realizarea de produse de prezentare a informațiilor sub formă de modele, forme grafice, texte, produse artistice, cu mijloace TIC, utilizând adecvat terminologia specifică biologiei
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Interpretarea diverselor modele ale unor sisteme biologice
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Aplicarea unor algoritmi selectați adecvat în investigarea lumii vii
+- id: VI.CS.4.1
+  cg: CG.4
+  text: Transferarea achizițiilor din domeniul biologiei în contexte noi
+- id: VI.CS.4.2
+  cg: CG.4
+  text: Identificarea relațiilor dintre propriul comportament și starea de sănătate
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Funcțiile fundamentale ale viețuitoarelor
+  items:
+  - Organismul – un tot unitar (Organismul unei plante superioare (organe, țesuturi, celule); Organismul unui mamifer și al omului (sisteme de organe, organe, țesuturi, celule))
+  - 'Funcțiile de nutriție în lumea vie Hrănirea (Fotosinteza, frunza – rolul cloroplastelor și al stomatelor, influența factorilor de mediu, importanța fotosintezei în natură; Sistemul digestiv și digestia la om; Adaptări ale digestiei și organelor digestive la diferite vertebrate în funcție de regimul de hrană (ierbivore, carnivore, omnivore – dentiție, stomac, intestin subțire); alte tipuri de hrănire în lumea vie: saprofită și parazită, plante carnivore)'
+  - Respirația (Respirația - proces prin care se obține energie (respirația aerobă și anaerobă - fermentația); Respirația la plante, frunza - rolul stomatelor în schimbul de gaze, influența factorilor externi și interni; Sistemul respirator și respirația la om; Respirația în medii de viață diferite (traheală - insecte, cutanată - amfibieni, branhială – pești, pulmonară - păsări))
+  - Circulația (Absorbția și circulația sevei brute și a sevei elaborate, rădăcina și tulpina - rolul perișorilor absorbanți și al vaselor conducătoare, influența factorilor de mediu; Mediul intern, sângele – componente și rolul lor, importanța vaccinării, grupe sangvine; Sistemul circulator și circulația la om; Particularități ale circulației la vertebrate (inima și tipuri de circulație), animale cu temperatura sângelui variabilă/constantă)
+  - Excreția (Transpirația la plante, frunza - rolul stomatelor, influența factorilor de mediu; Sistemul excretor și excreția la om; Adaptări ale excreției la medii de viață diferite (terestru, acvatic dulcicol, acvatic marin))
+  - Relații între funcțiile de nutriție Elemente de igienă și de prevenire a îmbolnăvirilor
+concepte:
+- id: bio.vi-d1-1
+  domain: D1
+  title: Organismul – un tot unitar (Organismul unei plante superioare (organe, țesuturi, celule); Organismul unui mamifer și al omului (sisteme de organe, organe, țesuturi…
+  serves:
+  - VI.CS.1.1
+  - VI.CS.3.2
+  covers:
+  - D1.1
+- id: bio.vi-d1-2
+  domain: D1
+  title: Funcțiile de nutriție în lumea vie Hrănirea (Fotosinteza, frunza – rolul cloroplastelor și al stomatelor, influența factorilor de mediu, importanța fotosintezei în…
+  serves:
+  - VI.CS.1.2
+  - VI.CS.4.1
+  covers:
+  - D1.2
+  prerequisites:
+  - bio.vi-d1-1
+- id: bio.vi-d1-3
+  domain: D1
+  title: Respirația (Respirația - proces prin care se obține energie (respirația aerobă și anaerobă - fermentația); Respirația la plante, frunza - rolul stomatelor în schimbul…
+  serves:
+  - VI.CS.1.3
+  - VI.CS.4.2
+  covers:
+  - D1.3
+  prerequisites:
+  - bio.vi-d1-2
+- id: bio.vi-d1-4
+  domain: D1
+  title: Circulația (Absorbția și circulația sevei brute și a sevei elaborate, rădăcina și tulpina - rolul perișorilor absorbanți și al vaselor conducătoare, influența…
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - bio.vi-d1-3
+- id: bio.vi-d1-5
+  domain: D1
+  title: Excreția (Transpirația la plante, frunza - rolul stomatelor, influența factorilor de mediu; Sistemul excretor și excreția la om; Adaptări ale excreției la medii de…
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - bio.vi-d1-4
+- id: bio.vi-d1-6
+  domain: D1
+  title: Relații între funcțiile de nutriție Elemente de igienă și de prevenire a îmbolnăvirilor
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D1.6
+  prerequisites:
+  - bio.vi-d1-5

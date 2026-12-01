@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-viii-rezistoare-grupare-001
+title: Gruparea rezistoarelor
+lang: ro
+programme: ro-fiz-gimnaziu-viii
+grade: VIII
+concepts:
+- fiz.d3-4
+serves:
+- VIII.CS.4.1
+- VIII.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: serie-paralel
+  description: Elevul adună rezistențele și în gruparea paralel.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - VIII.CS.4.1
+  difficulty: 1
+  prompt: Două rezistoare de **10 Ω** și **20 Ω** sunt legate în serie. Care este rezistența echivalentă, în Ω?
+  answer:
+    value: 30
+  verify:
+    sympy: 10+20
+  hints:
+  - În serie se adună.
+  on_correct: R = 10 + 20 = 30 Ω.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VIII.CS.4.2
+  difficulty: 2
+  prompt: Două rezistoare de **6 Ω** și **3 Ω** sunt legate în paralel. Care este rezistența echivalentă, în Ω?
+  answer:
+    value: 2
+  verify:
+    sympy: 1/(1/6+1/3)
+  hints:
+  - Folosește inversul sumei inverselor.
+  on_correct: 1/R = 1/6 + 1/3 = 1/2, deci R = 2 Ω.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.4.1
+  prompt: 'În **serie**: $R = R_1 + R_2$. În **paralel**: $\frac{1}{R}=\frac{1}{R_1}+\frac{1}{R_2}$; rezistența echivalentă este mai mică decât cea mai mică rezistență.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.4.2
+  difficulty: 2
+  prompt: 'Adaugi un rezistor în paralel cu unul existent. Rezistența echivalentă:'
+  options:
+  - id: a
+    text: crește
+    feedback: La grupare paralel scade.
+    misconception: serie-paralel
+  - id: b
+    text: rămâne aceeași
+    feedback: Un rezistor adăugat în paralel oferă încă o cale curentului, deci rezistența echivalentă scade.
+  - id: c
+    text: scade
+  answer:
+    correct:
+    - c
+  on_correct: Mai multe căi pentru curent.
+  review_card: true

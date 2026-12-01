@@ -1,0 +1,160 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-dans-de-caracter-306-ix
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Dans de caracter, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Dans de caracter, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 306 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 306
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 9 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 306) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours read from the presentation table. Concept-to-CS links are the project's own layer (assigned by lexical overlap between each concept and each CS with its learning-activity examples, so that every CS is served; not an official link). Reviewer needed: a specialty teacher of this discipline. Re-audited 2026-12-01: domain, item and concept layer re-extracted from the page layout of the annex and compared with the rendered page; items are the bullets of the content table (repertoire suggestions as one domain per category, one item per work); concept-to-CS links are lexical, not official."
+competente_generale:
+- id: CG.1
+  text: Dobândește noțiuni despre originile, stilurile și ritmurile dansurilor de caracter
+- id: CG.2
+  text: Explorează expresivitatea și caracterul specific al diferitelor dansuri de caracter în combinații la bară și la centrul sălii
+- id: CG.3
+  text: Interpretează partituri coregrafice în care respectă stilul, ritmul și tradiția dansului de caracter
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Identifică principalele zone geografice și tradiții care au inspirat dansul de caracter
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Descrie diferențele între dansul clasic și dansul de caracter
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Exemplifică prin imagini sau demonstrații simple specificul dansurilor de caracter
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Execută cu precizie pozițiile fundamentale ale corpului și brațelor specifice dansului de caracter
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Coordonează mișcările picioarelor și ale brațelor în exerciții simple la bară, adaptate diferitelor stiluri de dans de caracter
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Manifestă expresivitate și atitudine adecvată în execuția mișcărilor de caracter la bară
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Recunoaște ritmurile de bază asociate diferitelor dansuri de caracter
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Asociază pași simpli cu acompaniamente muzicale specifice
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Demonstrează corect câteva poziții și atitudini caracteristice dansurilor de caracter
+domenii:
+- id: D1
+  area: Arte
+  title: Originile și specificul dansului de caracter
+  items:
+  - tradițiile populare care au inspirat dansurile de caracter
+  - diferențierea dansului clasic de dansul de caracter
+  - rolul dansului de caracter în formarea dansatorului
+- id: D2
+  area: Arte
+  title: Elemente de bază executate la bară
+  items:
+  - executarea elementelor fundamentale de la bară
+  - exersarea pozițiilor și atitudinilor specifice dansului de caracter
+  - respectarea ritmului și tempo-ului muzical în execuție
+- id: D3
+  area: Arte
+  title: Expresivitate introductivă
+  items:
+  - privirea și gestul
+  - caracteristicile fiecărui stil
+  - expresivitate elementară
+concepte:
+- id: dan.dans-de-caracter-306-ix-d1-1
+  domain: D1
+  title: tradițiile populare care au inspirat dansurile de caracter
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: dan.dans-de-caracter-306-ix-d1-2
+  domain: D1
+  title: diferențierea dansului clasic de dansul de caracter
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - dan.dans-de-caracter-306-ix-d1-1
+- id: dan.dans-de-caracter-306-ix-d1-3
+  domain: D1
+  title: rolul dansului de caracter în formarea dansatorului
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - dan.dans-de-caracter-306-ix-d1-2
+- id: dan.dans-de-caracter-306-ix-d2-1
+  domain: D2
+  title: executarea elementelor fundamentale de la bară
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  covers:
+  - D2.1
+- id: dan.dans-de-caracter-306-ix-d2-2
+  domain: D2
+  title: exersarea pozițiilor și atitudinilor specifice dansului de caracter
+  serves:
+  - IX.CS.2.1
+  - IX.CS.3.3
+  covers:
+  - D2.2
+  prerequisites:
+  - dan.dans-de-caracter-306-ix-d2-1
+- id: dan.dans-de-caracter-306-ix-d2-3
+  domain: D2
+  title: respectarea ritmului și tempo-ului muzical în execuție
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - dan.dans-de-caracter-306-ix-d2-2
+- id: dan.dans-de-caracter-306-ix-d3-1
+  domain: D3
+  title: privirea și gestul
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D3.1
+- id: dan.dans-de-caracter-306-ix-d3-2
+  domain: D3
+  title: caracteristicile fiecărui stil
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.3
+  covers:
+  - D3.2
+- id: dan.dans-de-caracter-306-ix-d3-3
+  domain: D3
+  title: expresivitate elementară
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D3.3

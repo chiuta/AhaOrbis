@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-management-clasa-020-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-reguli-clasa-001
+title: Regulile clasei și managementul clasei
+concepts:
+- ped.v1a020xii-d1-1
+- ped.v1a020xii-d1-4
+misconceptions:
+- id: confuzie-reguli
+  description: Elevul crede că regulile clasei se impun fără explicații, se ignoră sau se impun prin umilire, în loc să fie stabilite împreună și aplicate prin dialog.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Care este o modalitate eficientă de a stabili regulile clasei?
+  options:
+  - id: a
+    text: Învățătorul le impune fără explicații
+    feedback: Regulile neînțelese sunt mai greu respectate.
+    misconception: confuzie-reguli
+  - id: b
+    text: Nu există reguli
+    feedback: Lipsa regulilor generează confuzie.
+    misconception: confuzie-reguli
+  - id: c
+    text: Elevii participă la stabilirea lor
+  answer:
+    correct:
+    - c
+  on_correct: Regulile stabilite împreună sunt mai ușor acceptate.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Potrivește dimensiunea managementului clasei cu un exemplu.
+  left:
+  - id: l1
+    text: Ergonomică
+  - id: l2
+    text: Psihologică
+  - id: l3
+    text: Normativă
+  right:
+  - id: r1
+    text: aranjarea băncilor și a materialelor
+  - id: r2
+    text: climat de siguranță și respect
+  - id: r3
+    text: reguli stabilite împreună
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Managementul clasei acoperă spațiul, relațiile și regulile.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: '**Managementul clasei** înseamnă organizarea spațiului, a timpului, a relațiilor și a regulilor, astfel încât clasa să fie un mediu sigur și productiv pentru învățare. Regulile stabilite împreună cu elevii sunt mai ușor acceptate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Un elev încalcă des o regulă. Ce faci mai întâi?
+  options:
+  - id: a
+    text: Discut calm cu el, aflu motivul și reamintesc regula
+  - id: b
+    text: Îl cert în fața întregii clase, ca să dea exemplu celorlalți
+    feedback: Certarea publică afectează relația cu elevul și climatul clasei.
+    misconception: confuzie-reguli
+  - id: c
+    text: Ignor total comportamentul lui, sperând că se corectează singur
+    feedback: Comportamentul poate persista.
+    misconception: confuzie-reguli
+  answer:
+    correct:
+    - a
+  on_correct: Dialogul calm este primul pas.
+  review_card: true
+serves:
+- XII.CS.1.1

@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-viii-indicatori-acid-baza-001
+title: Indicatori acido-bazici
+lang: ro
+programme: ro-chi-gimnaziu-viii
+grade: VIII
+concepts:
+- chi.viii-d1-5
+serves:
+- VIII.CS.2.2
+- VIII.CS.4.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: indicator-culoare
+  description: Elevul memorează culorile fără a le lega de tipul soluției.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VIII.CS.2.2
+  difficulty: 1
+  prompt: Sucul de lămâie este acid. Ce culoare ia turnesolul în contact cu el?
+  options:
+  - id: a
+    text: albastru
+    feedback: Albastrul apare în mediu bazic.
+    misconception: indicator-culoare
+  - id: b
+    text: roșu
+  - id: c
+    text: incolor
+    feedback: Turnesolul nu devine incolor; în mediu acid este roșu.
+  answer:
+    correct:
+    - b
+  on_correct: Turnesolul este roșu în acid.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VIII.CS.4.1
+  difficulty: 2
+  prompt: Potrivește indicatorul cu culoarea.
+  left:
+  - id: l1
+    text: turnesol în bază
+  - id: l2
+    text: turnesol în acid
+  - id: l3
+    text: fenolftaleină în bază
+  - id: l4
+    text: fenolftaleină în acid
+  right:
+  - id: r1
+    text: albastru
+  - id: r2
+    text: roșu
+  - id: r3
+    text: roz-violet
+  - id: r4
+    text: incolor
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Indicatorii își schimbă culoarea după pH.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.2.2
+  prompt: '**Indicatorii acido-bazici** (turnesol, fenolftaleină, metiloranj) își schimbă culoarea în funcție de caracterul acid sau bazic al soluției.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.4.1
+  difficulty: 2
+  prompt: 'O soluție colorează fenolftaleina în roz-violet. Ea este:'
+  options:
+  - id: a
+    text: acidă
+    feedback: În acid fenolftaleina este incoloră.
+  - id: b
+    text: bazică
+  - id: c
+    text: neutră
+    feedback: În mediu neutru este incoloră.
+  answer:
+    correct:
+    - b
+  on_correct: Fenolftaleina indică mediul bazic.
+  review_card: true

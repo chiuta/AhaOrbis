@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-romanesc-307-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-ix-dans-romanesc-307-001
+title: 'Dans românesc, clasa a IX-a: plasamentul corporal și coordonarea expresivă'
+concepts:
+- dan.dans-romanesc-307-ix-d1-1
+misconceptions:
+- id: domeniu-confundat
+  description: Elevul confundă conținuturile unui domeniu al programei (plasament, tehnică, coordonare expresivă) cu cele ale altui domeniu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Care poziție aparține plasamentului specific dansului popular românesc?
+  options:
+  - id: a
+    text: genunchii întinși complet, cu vârfurile în en dehors
+    feedback: Aceasta este o caracteristică a dansului clasic, nu a celui popular.
+    misconception: domeniu-confundat
+  - id: b
+    text: genunchii ușor flexați, cu greutatea centrală sau pe un picior
+  - id: c
+    text: trunchiul înclinat înapoi, cu greutatea pe călcâie
+    feedback: Dezechilibrează corpul și nu face parte din plasamentul tradițional.
+    misconception: domeniu-confundat
+  answer:
+    correct:
+    - b
+  on_correct: Plasamentul popular se sprijină pe genunchi ușor flexați și greutate controlată.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Sortează activitățile după domeniul programei în care intră.
+  items:
+  - id: i1
+    text: 'poziții de brațe: pe șold, la spate, întinse lateral'
+  - id: i2
+    text: aplecări ale trunchiului și scuturări ale piciorului activ
+  - id: i3
+    text: emoție scenică transmisă prin privire, gest și atitudine
+  - id: i4
+    text: mișcarea în raport cu acompaniamentul de fluier, vioară sau tobă
+  categories:
+  - id: c1
+    text: plasament corporal
+  - id: c2
+    text: coordonare plastic-expresivă și muzicalitate
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Plasamentul se ocupă de poziții și mobilitate; coordonarea expresivă, de comunicare scenică și muzicalitate.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: 'În clasa a IX-a, dansul românesc pornește de la **plasamentul corporal**: poziții ale picioarelor (închisă, ușor depărtată, paralele, încrucișate, pe vârfuri sau pe toată talpa), poziții de brațe (pe șold, la spate, întinse lateral) și mobilitate articulară. Pe această bază se construiește **coordonarea plastic-expresivă**: mișcarea se potrivește ritmului, tempoului și specificului zonal și transmite emoție scenică.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 3
+  prompt: Cum sistematizezi plasamentul înainte de a învăța o horă?
+  options:
+  - id: a
+    text: aliniez corpul, aleg poziția picioarelor și a brațelor, apoi verific genunchii flexați
+  - id: b
+    text: încep direct cu sărituri, apoi mă preocup de poziție
+    feedback: Fără plasament corect, săriturile devin nesigure.
+    misconception: domeniu-confundat
+  - id: c
+    text: reglez doar expresia feței, restul se aranjează singur
+    feedback: Expresia nu înlocuiește aliniamentul corporal.
+    misconception: domeniu-confundat
+  answer:
+    correct:
+    - a
+  on_correct: Sistematizarea pornește de la aliniament și poziții de bază.
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

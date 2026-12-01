@@ -1,0 +1,545 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie creștin după evanghelie, clasa I; OMEN 5001/2014, copy from rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-cde-primar-i
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul creștin după evanghelie, clasa I
+  grades:
+  - I
+  hours_per_week:
+    I: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul creștin după evanghelie, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 1 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 1
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file 'OMEN 5001_RELIGII.pdf' published on rocnee.eu (Programe școlare – Învățământ primar), received from the user. The file begins with the text of order 5001/02.12.2014, whose Art. 1 approves the programmes of annex 1 (cultul creștin după Evanghelie among them), hence status official; the copy was NOT compared with the Monitorul Oficial. 1 hour per week (stated in the presentation note). Read for clasa I: the three general competences, the seven specific competences of this class (own column of the three-column table) and the topic titles of the content table, transcribed by hand from the raw text (headings and main bullets; parentheses and sub-points cut; domain assignment of a row follows the table layout). Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în contexte de viață uzuale
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: I.CS.1.1
+  cg: CG.1
+  text: Descrierea unor aspecte de bază ale credinței creștine, prin apelul la experiența proprie
+- id: I.CS.1.2
+  cg: CG.1
+  text: Identificarea caracteristicilor comportamentale ale unui creștin, pe baza valorificării unor situații din viața cotidiană și a exemplelor unor persoane din Biblie
+- id: I.CS.1.3
+  cg: CG.1
+  text: Aplicarea unor reguli de comportament moral-creștin într-o serie de contexte de viață reale sau imaginare
+- id: I.CS.2.1
+  cg: CG.2
+  text: Manifestarea interesului pentru asumarea unor responsabilități în cadrul grupurilor din care face parte
+- id: I.CS.2.2
+  cg: CG.2
+  text: Observarea unor elemente de diversitate în cadrul diferitelor grupuri
+- id: I.CS.3.1
+  cg: CG.3
+  text: Explicarea semnificației unor evenimente religioase din viața comunității
+- id: I.CS.3.2
+  cg: CG.3
+  text: Prezentarea unor sărbători și evenimente cu conținuturi și semnificații religioase, cu incidență asupra vieții familiei și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Omul este ființa care are nevoie de Dumnezeu
+  - Îi pot aduce laudă lui Dumnezeu pentru creația Sa
+  - Dumnezeu a creat lumea
+  - Cum a intrat păcatul în lume
+  - Dumnezeu vorbește omului prin Biblie
+  - Omul vorbește lui Dumnezeu prin rugăciune
+  - Jertfa și iertarea
+  - Cain și Abel
+  - Păcatul trebuie pedepsit
+  - Potopul
+  - Știu că Dumnezeu își ține promisiunile
+  - Noe și curcubeul
+  - Tot ce faci fără Dumnezeu sfârșește în încurcătură
+  - Turnul Babel
+  - Omul înțelept și omul nebun
+  - Respectul
+  - Zacheu
+- id: D2
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Omul este ființa care crede în Dumnezeu
+  - Isus și copilașii
+  - Excelența
+  - Știu că Dumnezeu are un plan pentru viața mea
+  - Iosif și frații săi
+  - Pot urma căile lui Dumnezeu în orice situație
+  - Iosif în Egipt
+  - Pot avea încredere în planurile lui Dumnezeu
+  - Iacov și Esau
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Omul se roagă lui Dumnezeu pentru sine și pentru alții
+  - Să-nveți să te rogi tu însuți
+  - Domnul Isus în rugăciune
+  - Integritate
+  - Daniel se ruga de trei ori pe zi
+  - Rugăciuni pentru toți oamenii
+  - Două rugăciuni
+  - Rugăciuni stăruitoare
+  - Biblia și rugăciunea
+  - Psalmii – Rugăciuni și laude
+  - Fii mulțumit!
+  - Un dar pentru Isus
+  - Cinci pâini și doi pești
+  - Fii gata să ajuți!
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Nașterea Domnului, în vers și în cântec
+  - Îngerul Gavril și Fecioara Maria
+  - Îngerul și Iosif
+  - Nașterea Domnului Isus și vizita păstorilor
+  - Învierea Domnului, în vers și în cântec
+  - De ce a murit Domnul Isus?
+  - Hristos a înviat!
+  - Cântările Învierii
+concepte:
+- id: rel.z10cdei-d1-1
+  domain: D1
+  title: Omul este ființa care are nevoie de Dumnezeu
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10cdei-d1-2
+  domain: D1
+  title: Îi pot aduce laudă lui Dumnezeu pentru creația Sa
+  serves:
+  - I.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10cdei-d1-1
+- id: rel.z10cdei-d1-3
+  domain: D1
+  title: Dumnezeu a creat lumea
+  serves:
+  - I.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10cdei-d1-2
+- id: rel.z10cdei-d1-4
+  domain: D1
+  title: Cum a intrat păcatul în lume
+  serves:
+  - I.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10cdei-d1-3
+- id: rel.z10cdei-d1-5
+  domain: D1
+  title: Dumnezeu vorbește omului prin Biblie
+  serves:
+  - I.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10cdei-d1-4
+- id: rel.z10cdei-d1-6
+  domain: D1
+  title: Omul vorbește lui Dumnezeu prin rugăciune
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z10cdei-d1-5
+- id: rel.z10cdei-d1-7
+  domain: D1
+  title: Jertfa și iertarea
+  serves:
+  - I.CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.z10cdei-d1-6
+- id: rel.z10cdei-d1-8
+  domain: D1
+  title: Cain și Abel
+  serves:
+  - I.CS.1.3
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.z10cdei-d1-7
+- id: rel.z10cdei-d1-9
+  domain: D1
+  title: Păcatul trebuie pedepsit
+  serves:
+  - I.CS.3.1
+  covers:
+  - D1.9
+  prerequisites:
+  - rel.z10cdei-d1-8
+- id: rel.z10cdei-d1-10
+  domain: D1
+  title: Potopul
+  serves:
+  - I.CS.3.2
+  covers:
+  - D1.10
+  prerequisites:
+  - rel.z10cdei-d1-9
+- id: rel.z10cdei-d1-11
+  domain: D1
+  title: Știu că Dumnezeu își ține promisiunile
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.11
+  prerequisites:
+  - rel.z10cdei-d1-10
+- id: rel.z10cdei-d1-12
+  domain: D1
+  title: Noe și curcubeul
+  serves:
+  - I.CS.1.2
+  covers:
+  - D1.12
+  prerequisites:
+  - rel.z10cdei-d1-11
+- id: rel.z10cdei-d1-13
+  domain: D1
+  title: Tot ce faci fără Dumnezeu sfârșește în încurcătură
+  serves:
+  - I.CS.1.3
+  covers:
+  - D1.13
+  prerequisites:
+  - rel.z10cdei-d1-12
+- id: rel.z10cdei-d1-14
+  domain: D1
+  title: Turnul Babel
+  serves:
+  - I.CS.3.1
+  covers:
+  - D1.14
+  prerequisites:
+  - rel.z10cdei-d1-13
+- id: rel.z10cdei-d1-15
+  domain: D1
+  title: Omul înțelept și omul nebun
+  serves:
+  - I.CS.3.2
+  covers:
+  - D1.15
+  prerequisites:
+  - rel.z10cdei-d1-14
+- id: rel.z10cdei-d1-16
+  domain: D1
+  title: Respectul
+  serves:
+  - I.CS.1.1
+  covers:
+  - D1.16
+  prerequisites:
+  - rel.z10cdei-d1-15
+- id: rel.z10cdei-d1-17
+  domain: D1
+  title: Zacheu
+  serves:
+  - I.CS.1.2
+  covers:
+  - D1.17
+  prerequisites:
+  - rel.z10cdei-d1-16
+- id: rel.z10cdei-d2-1
+  domain: D2
+  title: Omul este ființa care crede în Dumnezeu
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10cdei-d2-2
+  domain: D2
+  title: Isus și copilașii
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10cdei-d2-1
+- id: rel.z10cdei-d2-3
+  domain: D2
+  title: Excelența
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10cdei-d2-2
+- id: rel.z10cdei-d2-4
+  domain: D2
+  title: Știu că Dumnezeu are un plan pentru viața mea
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10cdei-d2-3
+- id: rel.z10cdei-d2-5
+  domain: D2
+  title: Iosif și frații săi
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10cdei-d2-4
+- id: rel.z10cdei-d2-6
+  domain: D2
+  title: Pot urma căile lui Dumnezeu în orice situație
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z10cdei-d2-5
+- id: rel.z10cdei-d2-7
+  domain: D2
+  title: Iosif în Egipt
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.z10cdei-d2-6
+- id: rel.z10cdei-d2-8
+  domain: D2
+  title: Pot avea încredere în planurile lui Dumnezeu
+  serves:
+  - I.CS.3.2
+  covers:
+  - D2.8
+  prerequisites:
+  - rel.z10cdei-d2-7
+- id: rel.z10cdei-d2-9
+  domain: D2
+  title: Iacov și Esau
+  serves:
+  - I.CS.3.1
+  covers:
+  - D2.9
+  prerequisites:
+  - rel.z10cdei-d2-8
+- id: rel.z10cdei-d3-1
+  domain: D3
+  title: Omul se roagă lui Dumnezeu pentru sine și pentru alții
+  serves:
+  - I.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z10cdei-d3-2
+  domain: D3
+  title: Să-nveți să te rogi tu însuți
+  serves:
+  - I.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10cdei-d3-1
+- id: rel.z10cdei-d3-3
+  domain: D3
+  title: Domnul Isus în rugăciune
+  serves:
+  - I.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10cdei-d3-2
+- id: rel.z10cdei-d3-4
+  domain: D3
+  title: Integritate
+  serves:
+  - I.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10cdei-d3-3
+- id: rel.z10cdei-d3-5
+  domain: D3
+  title: Daniel se ruga de trei ori pe zi
+  serves:
+  - I.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10cdei-d3-4
+- id: rel.z10cdei-d3-6
+  domain: D3
+  title: Rugăciuni pentru toți oamenii
+  serves:
+  - I.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z10cdei-d3-5
+- id: rel.z10cdei-d3-7
+  domain: D3
+  title: Două rugăciuni
+  serves:
+  - I.CS.1.2
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.z10cdei-d3-6
+- id: rel.z10cdei-d3-8
+  domain: D3
+  title: Rugăciuni stăruitoare
+  serves:
+  - I.CS.1.3
+  covers:
+  - D3.8
+  prerequisites:
+  - rel.z10cdei-d3-7
+- id: rel.z10cdei-d3-9
+  domain: D3
+  title: Biblia și rugăciunea
+  serves:
+  - I.CS.2.1
+  covers:
+  - D3.9
+  prerequisites:
+  - rel.z10cdei-d3-8
+- id: rel.z10cdei-d3-10
+  domain: D3
+  title: Psalmii – Rugăciuni și laude
+  serves:
+  - I.CS.2.2
+  covers:
+  - D3.10
+  prerequisites:
+  - rel.z10cdei-d3-9
+- id: rel.z10cdei-d3-11
+  domain: D3
+  title: Fii mulțumit!
+  serves:
+  - I.CS.1.1
+  covers:
+  - D3.11
+  prerequisites:
+  - rel.z10cdei-d3-10
+- id: rel.z10cdei-d3-12
+  domain: D3
+  title: Un dar pentru Isus
+  serves:
+  - I.CS.1.2
+  covers:
+  - D3.12
+  prerequisites:
+  - rel.z10cdei-d3-11
+- id: rel.z10cdei-d3-13
+  domain: D3
+  title: Cinci pâini și doi pești
+  serves:
+  - I.CS.1.3
+  covers:
+  - D3.13
+  prerequisites:
+  - rel.z10cdei-d3-12
+- id: rel.z10cdei-d3-14
+  domain: D3
+  title: Fii gata să ajuți!
+  serves:
+  - I.CS.2.1
+  covers:
+  - D3.14
+  prerequisites:
+  - rel.z10cdei-d3-13
+- id: rel.z10cdei-d4-1
+  domain: D4
+  title: Nașterea Domnului, în vers și în cântec
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10cdei-d4-2
+  domain: D4
+  title: Îngerul Gavril și Fecioara Maria
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10cdei-d4-1
+- id: rel.z10cdei-d4-3
+  domain: D4
+  title: Îngerul și Iosif
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10cdei-d4-2
+- id: rel.z10cdei-d4-4
+  domain: D4
+  title: Nașterea Domnului Isus și vizita păstorilor
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10cdei-d4-3
+- id: rel.z10cdei-d4-5
+  domain: D4
+  title: Învierea Domnului, în vers și în cântec
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z10cdei-d4-4
+- id: rel.z10cdei-d4-6
+  domain: D4
+  title: De ce a murit Domnul Isus?
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.z10cdei-d4-5
+- id: rel.z10cdei-d4-7
+  domain: D4
+  title: Hristos a înviat!
+  serves:
+  - I.CS.3.1
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.z10cdei-d4-6
+- id: rel.z10cdei-d4-8
+  domain: D4
+  title: Cântările Învierii
+  serves:
+  - I.CS.3.2
+  covers:
+  - D4.8
+  prerequisites:
+  - rel.z10cdei-d4-7

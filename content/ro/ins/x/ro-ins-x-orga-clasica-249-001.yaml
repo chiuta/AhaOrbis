@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-orga-clasica-249-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-orga-clasica-249-001
+title: 'Orga: pedalier, coordonare și principiile registrației'
+concepts:
+- ins.orga-clasica-249-x-d1-1
+misconceptions:
+- id: pedala-privire
+  description: Elevul crede că la pedalier trebuie să privească mereu clapele și că poate studia cu toate vocile deodată.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Care este un principiu corect al tehnicii pedalierului?
+  options:
+  - id: a
+    text: alternarea vârfului și a călcâiului, fără a privi clapele
+  - id: b
+    text: privirea permanentă la clapele pedalierului
+    feedback: Privirea la picioare strică orientarea în partitură și echilibrul corpului.
+    misconception: pedala-privire
+  - id: c
+    text: folosirea numai a călcâielor, cu genunchii depărtați
+    feedback: Se combină vârful și călcâiul; genunchii rămân apropiați.
+    misconception: pedala-privire
+  answer:
+    correct:
+    - a
+  on_correct: La pedalier se folosește alternativ vârful și călcâiul, iar orientarea se face din simțul spațial.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.3
+  difficulty: 2
+  prompt: Asociază tipul de piesă cu registrația potrivită.
+  items:
+  - id: i1
+    text: preludiu de Bach cu pasaje pline și energice
+  - id: i2
+    text: coral cu melodie solistică pe alt manual
+  - id: i3
+    text: final strălucitor al unei toccate
+  - id: i4
+    text: coral meditativ cu melodie de flaut
+  categories:
+  - id: c1
+    text: plenum (principale și mixturi)
+  - id: c2
+    text: registre solo (flaute sau limbi)
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Pieselor pline li se potrivește plenum-ul; melodiile solistice se evidențiază cu registre solo pe un manual separat.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  - X.CS.1.3
+  prompt: '**Registrația** înseamnă alegerea registrelor în funcție de epocă și caracter. **Plenum-ul** reunește principalele de înălțimi diferite și mixturile, pentru preludii și toccate; registrele **solo** (flaute, limbi) scot în evidență o melodie. Tehnica pedalierului și **coordonarea mâinilor cu picioarele** se construiesc treptat: pedala singură, apoi pedala cu o mână, apoi toate vocile.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Cum studiezi coordonarea mâinilor cu picioarele într-un preludiu nou?
+  options:
+  - id: a
+    text: 'lent, pe etape: pedala, apoi cu o mână, apoi toate'
+  - id: b
+    text: direct în tempo, cu toate vocile, de la prima citire
+    feedback: Fără etape intermediare, greșelile se fixează.
+    misconception: pedala-privire
+  - id: c
+    text: doar mâinile, iar pedala se adaugă abia la final
+    feedback: Pedala trebuie integrată din primele etape de studiu.
+    misconception: pedala-privire
+  answer:
+    correct:
+    - a
+  on_correct: Studiul gradat evită automatizarea greșelilor.
+  review_card: true
+serves:
+- X.CS.1.2
+- X.CS.1.3

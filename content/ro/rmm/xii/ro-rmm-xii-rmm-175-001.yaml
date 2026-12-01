@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-cs-stsoc-175-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-xii-rmm-175-001
+title: Structura unui argument
+concepts:
+- rmm.tc-cs-stsoc-175-d1-1
+misconceptions:
+- id: parere-argument
+  description: Elevul crede că o părere repetată de mai multe ori este un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Într-un eseu despre libertate, autorul scrie: „Libertatea este responsabilitate, deoarece orice alegere are consecințe asupra celorlalți.” Ce rol are cuvântul „deoarece”?'
+  options:
+  - id: a
+    text: Introduce motivul care susține teza
+    misconception: parere-argument
+  - id: b
+    text: Repetă teza cu alte cuvinte
+    feedback: Repetarea nu aduce un motiv, iar „deoarece” anunță o justificare.
+    misconception: parere-argument
+  - id: c
+    text: Exprimă doar atitudinea sinceră a autorului
+    feedback: Atitudinea nu justifică teza; „deoarece” leagă teza de un motiv.
+  answer:
+    correct:
+    - a
+  on_correct: „Deoarece” leagă teza de motivul ei, adică de argument.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Pune în ordine părțile unui paragraf argumentativ dintr-un eseu despre tehnologie.
+  items:
+  - id: e1
+    text: 'Teza: tehnologia schimbă modul în care comunicăm'
+  - id: e2
+    text: 'Argumentul: mesajele instantanee scurtează distanțele'
+  - id: e3
+    text: 'Exemplul: elevii din orașe diferite lucrează împreună la un proiect'
+  - id: e4
+    text: 'Concluzia: comunicarea a devenit mai rapidă, dar și mai superficială'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Paragraful trece de la teză la argument și exemplu, apoi la concluzie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'În textele abstracte, teza poate fi formulată implicit, deci o recunoști după conectorii logici: *deoarece*, *întrucât* (motiv), *de exemplu* (ilustrare), *prin urmare* (concluzie), *însă* (obiecție). **Argumentul** este un motiv care justifică teza; o părere repetată sau o afirmație fără legătură cu teza nu este argument.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce susține cel mai bine teza „Lectura dezvoltă gândirea critică”?
+  options:
+  - id: a
+    text: repetarea tezei, cu aceleași cuvinte, într-o altă frază
+    feedback: Repetarea nu aduce un motiv nou.
+    misconception: parere-argument
+  - id: b
+    text: o comparație între două eseuri cu idei diferite, pe care cititorul le evaluează
+  - id: c
+    text: o glumă despre un autor, fără legătură cu teza
+    feedback: Gluma nu susține teza.
+    misconception: parere-argument
+  answer:
+    correct:
+    - b
+  on_correct: Exemplul concret arată cum lectura exersează evaluarea ideilor.
+  review_card: true
+serves:
+- XII.CS.1.1

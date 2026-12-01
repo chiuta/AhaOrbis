@@ -1,0 +1,373 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: gimnaziu
+  title: Matematică, clasa a VIII-a, gimnaziu
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 4
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Matematică, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://www.isj.sv.edu.ro/images/Docs/Discipline/mate/2017/programe_scolare_V-VIII.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VIII are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note (the copy states 4 per week). Domain and item titles are the project's condensation of the content tables, not re-checked item by item; concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 3/5. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Recunoașterea apartenenței unui număr real la o mulțime
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Identificarea componentelor unei expresii algebrice
+- id: VIII.CS.1.3
+  cg: CG.1
+  text: Identificarea unor dependențe funcționale în diferite situații date
+- id: VIII.CS.1.4
+  cg: CG.1
+  text: Identificarea unor figuri plane sau a unor elemente caracteristice acestora în configurații spațiale date
+- id: VIII.CS.1.5
+  cg: CG.1
+  text: Identificarea corpurilor geometrice și a elementelor metrice necesare pentru calcularea ariei sau a volumului acestora
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Efectuarea unor operații cu intervale numerice reprezentate pe axa numerelor sau cu mulțimi definite printr-o proprietate a elementelor ei
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Aplicarea unor reguli de calcul cu numere reale exprimate prin litere
+- id: VIII.CS.2.3
+  cg: CG.2
+  text: Descrierea unei dependențe funcționale într-o situație dată, folosind diagrame, tabele sau formule
+- id: VIII.CS.2.4
+  cg: CG.2
+  text: Reprezentarea, prin desen sau prin modele, a unor configurații spațiale date
+- id: VIII.CS.2.5
+  cg: CG.2
+  text: Prelucrarea unor date caracteristice ale corpurilor geometrice studiate în vederea calculării unor elemente ale acestora
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Utilizarea unor procedee matematice pentru operații cu intervale și rezolvarea inecuațiilor în ℝ
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Utilizarea formulelor de calcul prescurtat și a unor algoritmi pentru rezolvarea ecuațiilor și a inecuațiilor
+- id: VIII.CS.3.3
+  cg: CG.3
+  text: Reprezentarea în diverse moduri a unor funcții cu scopul caracterizării acestora
+- id: VIII.CS.3.4
+  cg: CG.3
+  text: Folosirea unor proprietăți de paralelism sau perpendicularitate pentru analizarea pozițiilor relative ale dreptelor și planelor
+- id: VIII.CS.3.5
+  cg: CG.3
+  text: Alegerea metodei adecvate pentru calcularea unor caracteristici numerice ale corpurilor geometrice
+- id: VIII.CS.4.1
+  cg: CG.4
+  text: Folosirea terminologiei aferente noțiunilor de mulțime, de interval numeric și de inecuații
+- id: VIII.CS.4.2
+  cg: CG.4
+  text: Exprimarea matematică a unor situații concrete prin calcul algebric
+- id: VIII.CS.4.3
+  cg: CG.4
+  text: Utilizarea unui limbaj specific pentru formularea unor opinii referitoare la diferite dependențe funcționale
+- id: VIII.CS.4.4
+  cg: CG.4
+  text: Descrierea în limbaj matematic a elementelor unei configurații geometrice
+- id: VIII.CS.4.5
+  cg: CG.4
+  text: Utilizarea unor termeni și expresii specifice pentru descrierea proprietăților figurilor și corpurilor geometrice
+- id: VIII.CS.5.1
+  cg: CG.5
+  text: Interpretarea unei situații date utilizând intervale și inecuații
+- id: VIII.CS.5.2
+  cg: CG.5
+  text: Interpretarea unei situații date utilizând calcul algebric 2
+- id: VIII.CS.5.3
+  cg: CG.5
+  text: Analizarea unor funcții în context intra și interdisciplinar
+- id: VIII.CS.5.4
+  cg: CG.5
+  text: Alegerea reprezentărilor geometrice adecvate în vederea descrierii unor configurații spațiale și a calculării unor elemente metrice
+- id: VIII.CS.5.5
+  cg: CG.5
+  text: Analizarea condițiilor necesare pentru ca o configurație geometrică spațială să verifice anumite cerințe date
+- id: VIII.CS.6.1
+  cg: CG.6
+  text: Rezolvarea unor situații date, utilizând intervale numerice sau inecuații
+- id: VIII.CS.6.2
+  cg: CG.6
+  text: Interpretarea matematică a unor probleme practice prin utilizarea ecuațiilor sau a formulelor de calcul prescurat
+- id: VIII.CS.6.3
+  cg: CG.6
+  text: Modelarea cu ajutorul funcțiilor a unor fenomene din viața reală
+- id: VIII.CS.6.4
+  cg: CG.6
+  text: Modelarea unor situații practice în limbaj geometric, utilizând configurații spațiale
+- id: VIII.CS.6.5
+  cg: CG.6
+  text: Interpretarea informațiilor referitoare la distanțe, arii și volume după modelarea printr-o configurație spațială a unei situații date din cotidian
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Intervale de numere reale; inecuații în ℝ
+  items:
+  - Mulțimi definite printr-o proprietate comună a elementelor
+  - Intervale numerice, reprezentarea pe axă, intersecție și reuniune
+  - Inecuații de forma ax + b ≥ 0 (≤, <, >) cu a, b reale
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Calcul algebric în ℝ
+  items:
+  - Operații cu numere reale reprezentate prin litere; reducerea termenilor asemenea
+  - Formule de calcul prescurtat
+  - Descompuneri în factori
+  - Fracții algebrice și operații cu ele
+  - Ecuații de gradul al doilea
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Funcții
+  items:
+  - 'Funcții pe mulțimi finite: diagrame, tabele, formule'
+  - Graficul unei funcții; reprezentarea geometrică
+  - Funcții de forma f(x) = ax + b; interpretare geometrică; lecturi grafice
+  - 'Elemente de statistică: frecvență, medie, mediană, mod, amplitudine'
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Elemente ale geometriei în spațiu
+  items:
+  - 'Puncte, drepte, plane: notații, reprezentări, determinarea dreptei și a planului'
+  - 'Corpuri geometrice: piramida, prisma dreaptă, paralelipipedul, cubul, cilindrul, conul'
+  - Paralelism în spațiu; secțiuni; trunchiul de piramidă și de con
+  - Perpendicularitate în spațiu
+  - Proiecții, unghiul dintre dreaptă și plan, unghi diedru
+  - Teorema celor trei perpendiculare; distanțe în spațiu
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Arii și volume ale corpurilor geometrice
+  items:
+  - Distanțe și măsuri de unghiuri pe fețele și în interiorul corpurilor
+  - 'Arii și volume: piramidă regulată, prismă dreaptă, paralelipiped, cub'
+  - 'Arii și volume: cilindru, con, trunchi de piramidă și de con'
+  - 'Sfera: arie și volum'
+concepte:
+- id: mat.d1-1
+  domain: D1
+  title: Mulțimi definite printr-o proprietate comună a elementelor
+  serves:
+  - VIII.CS.1.1
+  covers:
+  - D1.1
+- id: mat.d1-2
+  domain: D1
+  title: Intervale numerice, reprezentarea pe axă, intersecție și reuniune
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.4.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.d1-1
+- id: mat.d1-3
+  domain: D1
+  title: Inecuații de forma ax + b ≥ 0 (≤, <, >) cu a, b reale
+  serves:
+  - VIII.CS.3.1
+  - VIII.CS.5.1
+  - VIII.CS.6.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.d1-2
+- id: mat.d2-1
+  domain: D2
+  title: Operații cu numere reale reprezentate prin litere; reducerea termenilor asemenea
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.2.2
+  covers:
+  - D2.1
+- id: mat.d2-2
+  domain: D2
+  title: Formule de calcul prescurtat
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.d2-1
+- id: mat.d2-3
+  domain: D2
+  title: Descompuneri în factori
+  serves:
+  - VIII.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.d2-2
+- id: mat.d2-4
+  domain: D2
+  title: Fracții algebrice și operații cu ele
+  serves:
+  - VIII.CS.5.2
+  covers:
+  - D2.4
+  prerequisites:
+  - mat.d2-3
+- id: mat.d2-5
+  domain: D2
+  title: Ecuații de gradul al doilea
+  serves:
+  - VIII.CS.4.2
+  - VIII.CS.6.2
+  covers:
+  - D2.5
+  prerequisites:
+  - mat.d2-4
+- id: mat.d3-1
+  domain: D3
+  title: 'Funcții pe mulțimi finite: diagrame, tabele, formule'
+  serves:
+  - VIII.CS.1.3
+  covers:
+  - D3.1
+- id: mat.d3-2
+  domain: D3
+  title: Graficul unei funcții; reprezentarea geometrică
+  serves:
+  - VIII.CS.2.3
+  - VIII.CS.3.3
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.d3-1
+- id: mat.d3-3
+  domain: D3
+  title: Funcții de forma f(x) = ax + b; interpretare geometrică; lecturi grafice
+  serves:
+  - VIII.CS.4.3
+  - VIII.CS.5.3
+  - VIII.CS.6.3
+  covers:
+  - D3.3
+  prerequisites:
+  - mat.d3-2
+- id: mat.d3-4
+  domain: D3
+  title: 'Elemente de statistică: frecvență, medie, mediană, mod, amplitudine'
+  serves:
+  - VIII.CS.5.3
+  covers:
+  - D3.4
+  prerequisites:
+  - mat.d3-3
+- id: mat.d4-1
+  domain: D4
+  title: 'Puncte, drepte, plane: notații, reprezentări, determinarea dreptei și a planului'
+  serves:
+  - VIII.CS.1.4
+  covers:
+  - D4.1
+- id: mat.d4-2
+  domain: D4
+  title: 'Corpuri geometrice: piramida, prisma dreaptă, paralelipipedul, cubul, cilindrul, conul'
+  serves:
+  - VIII.CS.1.5
+  - VIII.CS.2.4
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.d4-1
+- id: mat.d4-3
+  domain: D4
+  title: Paralelism în spațiu; secțiuni; trunchiul de piramidă și de con
+  serves:
+  - VIII.CS.3.4
+  covers:
+  - D4.3
+  prerequisites:
+  - mat.d4-2
+- id: mat.d4-4
+  domain: D4
+  title: Perpendicularitate în spațiu
+  serves:
+  - VIII.CS.4.4
+  covers:
+  - D4.4
+  prerequisites:
+  - mat.d4-3
+- id: mat.d4-5
+  domain: D4
+  title: Proiecții, unghiul dintre dreaptă și plan, unghi diedru
+  serves:
+  - VIII.CS.5.4
+  covers:
+  - D4.5
+  prerequisites:
+  - mat.d4-4
+- id: mat.d4-6
+  domain: D4
+  title: Teorema celor trei perpendiculare; distanțe în spațiu
+  serves:
+  - VIII.CS.5.5
+  - VIII.CS.6.4
+  covers:
+  - D4.6
+  prerequisites:
+  - mat.d4-5
+- id: mat.d5-1
+  domain: D5
+  title: Distanțe și măsuri de unghiuri pe fețele și în interiorul corpurilor
+  serves:
+  - VIII.CS.2.5
+  covers:
+  - D5.1
+- id: mat.d5-2
+  domain: D5
+  title: 'Arii și volume: piramidă regulată, prismă dreaptă, paralelipiped, cub'
+  serves:
+  - VIII.CS.3.5
+  - VIII.CS.4.5
+  covers:
+  - D5.2
+  prerequisites:
+  - mat.d5-1
+- id: mat.d5-3
+  domain: D5
+  title: 'Arii și volume: cilindru, con, trunchi de piramidă și de con'
+  serves:
+  - VIII.CS.3.5
+  covers:
+  - D5.3
+  prerequisites:
+  - mat.d5-2
+- id: mat.d5-4
+  domain: D5
+  title: 'Sfera: arie și volum'
+  serves:
+  - VIII.CS.6.5
+  covers:
+  - D5.4
+  prerequisites:
+  - mat.d5-3

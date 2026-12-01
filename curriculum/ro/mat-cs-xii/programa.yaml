@@ -1,0 +1,324 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read verbatim from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-cs-xii
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: cs
+  title: Matematică, clasele IX–XII, profil real, științe ale naturii (TC+CS) – clasa a XII-a
+  grades:
+  - XII
+  hours_per_week:
+    XII: 3
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică, clasele a IX-a – a XII-a, trunchi comun și curriculum de specialitate (TC+CS), filiera teoretică, profilul real, specializarea științe ale naturii – anexa nr. 28
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 28
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All 6 CG, all 24 CS of class XII, the weekly hours (TC+CS 3 h) and the content table of class XII were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 28), replacing the consultation-draft reading. Domains are the numbered themes of the content table; items are its 'x' bullets with their sub-descriptions merged. Notes under the themes (practical applications, digital tools) are not turned into items. Class XI: the bullets continuing on the next page (bijective functions, l'Hôspital, related-domain applications) are placed under theme 4, which they follow. Mathematical symbols lost in the text layer (≤, ℝ, →) were restored by hand. Concept-to-CS links are the project's own layer. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Identificarea unor elemente caracteristice ale unui sistem de ecuații liniare
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Identificarea unor elemente fundamentale ale geometriei în spațiu în raport cu reperul cartezian tridimensional
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Identificarea noțiunii de primitivă prin raportare la noțiunea de derivată
+- id: XII.CS.1.4
+  cg: CG.1
+  text: Identificarea conceptului de integrală definită ca arie a unei suprafețe plane b
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Prelucrarea elementelor asociate unui sistem de ecuații liniare în vederea stabilirii tipului de compatibilitate și a rezolvării sistemului de ecuații
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Utilizarea unor formule specifice pentru analizarea unor cerințe cu caracter geometric
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Prelucrarea expresiilor algebrice ale unor funcții date cu scopul determinării primitivelor
+- id: XII.CS.2.4
+  cg: CG.2
+  text: Determinarea valorii integralei definite prin calcule directe
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Utilizarea unor concepte și algoritmi specifici pentru determinarea compatibilității și rezolvarea unor sisteme de ecuații liniare prin metode algoritmice
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Aplicarea unor algoritmi specifici geometriei analitice pentru determinarea unor distanțe și a unor relații între obiecte geometrice
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Utilizarea unor algoritmi cu caracter algebric în determinarea mulțimii primitivelor unei funcții sau a soluției unor ecuații diferențiale
+- id: XII.CS.3.4
+  cg: CG.3
+  text: Utilizarea unor strategii algebrice de tip algoritmic pentru calculul integralei definite
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Exprimarea în limbaj specific a concluziilor referitoare la compatibilitatea unui sistem de ecuații liniare
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Determinarea unor rezultate cantitative sau calitative, referitoare la configurații geometrice în spațiu, prin îmbinarea raționamentelor geometrice și algebrice
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Utilizarea unor raționamente algebrice complexe în determinarea unor primitive sau a soluțiilor unor ecuații diferențiale de grad cel mult doi
+- id: XII.CS.4.4
+  cg: CG.4
+  text: Utilizarea unor strategii algebrice combinate în estimarea și evaluarea integralelor definite
+- id: XII.CS.5.1
+  cg: CG.5
+  text: "Analizarea condițiilor de compatibilitate a unor sisteme de ecuații liniare"
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Interpretarea geometrică a unor situații algebrice
+- id: XII.CS.5.3
+  cg: CG.5
+  text: Analizarea unor primitive în contexte variate
+- id: XII.CS.5.4
+  cg: CG.5
+  text: Analizarea metodelor de integrare prin determinarea strategiei adecvate fiecărei funcții
+- id: XII.CS.6.1
+  cg: CG.6
+  text: Modelarea în limbajul sistemelor de ecuații liniare a unor contexte din geometrie sau din alte discipline
+- id: XII.CS.6.2
+  cg: CG.6
+  text: Modelarea matematică a unor situații practice în limbajul specific geometriei într-un reper cartezian tridimensional
+- id: XII.CS.6.3
+  cg: CG.6
+  text: Studiul integralei nedefinite și a ecuațiilor diferențiale în contexte practice
+- id: XII.CS.6.4
+  cg: CG.6
+  text: Modelarea unor situații practice prin intermediul integralei definite
+domenii:
+- id: D1
+  area: Matematică
+  title: Sisteme de ecuații liniare
+  items:
+  - 'Forma generală a unui sistem de ecuații liniare; clasificarea sistemelor de ecuații liniare în funcție de numărul de soluții; determinarea soluției unui sistem de ecuații liniare: metoda lui Cramer'
+  - Rangul unei matrice
+  - Studiul compatibilității unui sistem de ecuații liniare cu ajutorul noțiunii de rang
+  - Reducerea unui sistem de ecuații liniare la un sistem de tip Cramer
+- id: D2
+  area: Matematică
+  title: Elemente de geometrie analitică în spațiu
+  items:
+  - Reperul cartezian tridimensional Oxyz; coordonatele unui punct în spațiu, distanța dintre două puncte în spațiu
+  - Condiția de coplanaritate a 4 puncte
+  - Volumul tetraedrului
+  - 'Planul în reperul cartezian tridimensional Oxyz: ecuația generală a planului; ecuația planului determinat de trei puncte necoliniare'
+  - Pozițiile relative ale două sau trei plane; interpretări geometrice ale sistemelor de ecuații liniare
+- id: D3
+  area: Matematică
+  title: Primitivele unei funcții continue
+  items:
+  - Noțiunea de primitivă, mulțimea primitivelor unei funcții continue, integrala nedefinită a unei funcții continue
+  - Tabelul primitivelor uzuale
+  - 'Proprietăți ale integralei nedefinite: liniaritate'
+  - 'Ecuații diferențiale: ecuații cu variabile separabile; ecuații diferențiale de grad cel mult 2, cu coeficienți constanți'
+- id: D4
+  area: Matematică
+  title: Integrala definită
+  items:
+  - Originea noțiunii de integrală definită ca arie a subgraficului unei funcții continue și pozitive definite pe un interval compact
+  - Estimări ale integralelor definite ale unor funcții continue și pozitive pornind de la reprezentările grafice ale acestora
+  - 'Proprietăți ale integralei definite: liniaritate, monotonie, aditivitate în raport cu intervalul de integrare'
+  - Formula Leibniz-Newton
+  - 'Metode de calcul al integralelor definite: integrarea prin schimbare de variabilă, integrarea prin părți'
+  - 'Aplicații ale integralei definite: aria delimitată de graficul unei funcții continue și axa Ox; aria suprafeței delimitate de două curbe; lungimea unei curbe; volumul unui corp de rotație; aria laterală a unui corp de rotație'
+concepte:
+- id: mat.xii-d1-1
+  domain: D1
+  title: 'Forma generală a unui sistem de ecuații liniare; clasificarea sistemelor de ecuații liniare în funcție de numărul de soluții; determinarea soluției unui sistem de ecuații liniare: metoda lui Cramer'
+  serves:
+  - XII.CS.3.1
+  - XII.CS.5.4
+  covers:
+  - D1.1
+- id: mat.xii-d1-2
+  domain: D1
+  title: Rangul unei matrice
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.xii-d1-1
+- id: mat.xii-d1-3
+  domain: D1
+  title: Studiul compatibilității unui sistem de ecuații liniare cu ajutorul noțiunii de rang
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.1
+  - XII.CS.5.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.xii-d1-2
+- id: mat.xii-d1-4
+  domain: D1
+  title: Reducerea unui sistem de ecuații liniare la un sistem de tip Cramer
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - mat.xii-d1-3
+- id: mat.xii-d2-1
+  domain: D2
+  title: Reperul cartezian tridimensional Oxyz; coordonatele unui punct în spațiu, distanța dintre două puncte în spațiu
+  serves:
+  - XII.CS.1.2
+  - XII.CS.4.2
+  covers:
+  - D2.1
+- id: mat.xii-d2-2
+  domain: D2
+  title: Condiția de coplanaritate a 4 puncte
+  serves:
+  - XII.CS.5.1
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.xii-d2-1
+- id: mat.xii-d2-3
+  domain: D2
+  title: Volumul tetraedrului
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.xii-d2-2
+- id: mat.xii-d2-4
+  domain: D2
+  title: 'Planul în reperul cartezian tridimensional Oxyz: ecuația generală a planului; ecuația planului determinat de trei puncte necoliniare'
+  serves:
+  - XII.CS.1.2
+  - XII.CS.6.2
+  covers:
+  - D2.4
+  prerequisites:
+  - mat.xii-d2-3
+- id: mat.xii-d2-5
+  domain: D2
+  title: Pozițiile relative ale două sau trei plane; interpretări geometrice ale sistemelor de ecuații liniare
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.2
+  - XII.CS.5.2
+  - XII.CS.6.1
+  covers:
+  - D2.5
+  prerequisites:
+  - mat.xii-d2-4
+- id: mat.xii-d3-1
+  domain: D3
+  title: Noțiunea de primitivă, mulțimea primitivelor unei funcții continue, integrala nedefinită a unei funcții continue
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.3
+  - XII.CS.3.3
+  covers:
+  - D3.1
+- id: mat.xii-d3-2
+  domain: D3
+  title: Tabelul primitivelor uzuale
+  serves:
+  - XII.CS.5.3
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.xii-d3-1
+- id: mat.xii-d3-3
+  domain: D3
+  title: 'Proprietăți ale integralei nedefinite: liniaritate'
+  serves:
+  - XII.CS.6.3
+  covers:
+  - D3.3
+  prerequisites:
+  - mat.xii-d3-2
+- id: mat.xii-d3-4
+  domain: D3
+  title: 'Ecuații diferențiale: ecuații cu variabile separabile; ecuații diferențiale de grad cel mult 2, cu coeficienți constanți'
+  serves:
+  - XII.CS.4.3
+  covers:
+  - D3.4
+  prerequisites:
+  - mat.xii-d3-3
+- id: mat.xii-d4-1
+  domain: D4
+  title: Originea noțiunii de integrală definită ca arie a subgraficului unei funcții continue și pozitive definite pe un interval compact
+  serves:
+  - XII.CS.1.4
+  covers:
+  - D4.1
+- id: mat.xii-d4-2
+  domain: D4
+  title: Estimări ale integralelor definite ale unor funcții continue și pozitive pornind de la reprezentările grafice ale acestora
+  serves:
+  - XII.CS.4.4
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.xii-d4-1
+- id: mat.xii-d4-3
+  domain: D4
+  title: 'Proprietăți ale integralei definite: liniaritate, monotonie, aditivitate în raport cu intervalul de integrare'
+  serves:
+  - XII.CS.6.4
+  covers:
+  - D4.3
+  prerequisites:
+  - mat.xii-d4-2
+- id: mat.xii-d4-4
+  domain: D4
+  title: Formula Leibniz-Newton
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D4.4
+  prerequisites:
+  - mat.xii-d4-3
+- id: mat.xii-d4-5
+  domain: D4
+  title: 'Metode de calcul al integralelor definite: integrarea prin schimbare de variabilă, integrarea prin părți'
+  serves:
+  - XII.CS.2.4
+  - XII.CS.3.4
+  covers:
+  - D4.5
+  prerequisites:
+  - mat.xii-d4-4
+- id: mat.xii-d4-6
+  domain: D4
+  title: 'Aplicații ale integralei definite: aria delimitată de graficul unei funcții continue și axa Ox; aria suprafeței delimitate de două curbe; lungimea unei curbe; volumul unui corp de rotație; aria laterală a unui corp de rotație'
+  serves:
+  - XII.CS.1.4
+  covers:
+  - D4.6
+  prerequisites:
+  - mat.xii-d4-5

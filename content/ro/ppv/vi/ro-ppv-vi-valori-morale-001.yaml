@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ppv-other-vi
+grade: VI
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- ppv.z17vi-d1-4
+id: ro-ppv-vi-valori-morale-001
+title: Valori morale în relațiile cu ceilalți
+misconceptions:
+- id: valori
+  description: Elevul confundă valorile morale ale relaționării.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care dintre acestea este o valoare morală care fundamentează relaționarea cu ceilalți, după programa clasei a VI-a?
+  options:
+  - id: a
+    text: Concurența cu orice preț
+    feedback: Programa nu menționează concurența cu orice preț.
+    misconception: valori
+  - id: b
+    text: Sinceritatea
+  - id: c
+    text: Indiferența
+    feedback: Programa menționează valori pozitive, nu indiferența.
+  answer:
+    correct:
+    - b
+  on_correct: Fidelitatea, altruismul, sinceritatea și respectarea cuvântului dat sunt valorile menționate.
+  serves:
+  - VI.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Valoare morală a relaționării sau nu? Așază exemplele.
+  items:
+  - id: i1
+    text: fidelitate
+  - id: i2
+    text: altruism
+  - id: i3
+    text: respectarea cuvântului dat
+  - id: i4
+    text: ironia
+  categories:
+  - id: c1
+    text: Valoare morală
+  - id: c2
+    text: Nu este valoare morală
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c1
+      i4: c2
+  on_correct: Fidelitatea, altruismul și respectarea cuvântului dat sunt valori morale; ironia nu este o valoare morală.
+  serves:
+  - VI.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La clasa a VI-a, **valorile morale** care fundamentează relaționarea cu ceilalți sunt **fidelitatea, altruismul, sinceritatea și respectarea cuvântului dat**. Programa vorbește și despre **relațiile cu co-vârstnicii**, unde fidelitatea este fundamentul prieteniei.
+  serves:
+  - VI.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Ce este fundamentul oricărei prietenii, după programa clasei a VI-a?
+  options:
+  - id: c
+    text: Averea materială
+    misconception: valori
+    feedback: Averea nu este fundamentul prieteniei; aceasta se bazează pe valori precum fidelitatea.
+  - id: a
+    text: Popularitatea
+    feedback: Popularitatea nu este fundamentul prieteniei; aceasta se bazează pe valori precum fidelitatea.
+  - id: b
+    text: Fidelitatea
+  answer:
+    correct:
+    - b
+  on_correct: Fidelitatea este fundamentul oricărei prietenii.
+  serves:
+  - VI.CS.2.1
+serves:
+- VI.CS.1.2
+- VI.CS.2.1

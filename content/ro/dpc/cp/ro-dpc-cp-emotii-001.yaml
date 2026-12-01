@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dpc-cp-emotii-001
+title: Cum ne simțim? Emoțiile de bază
+misconceptions:
+- id: emotie-gresita
+  description: Copilul asociază o emoție cu o situație care nu o provoacă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.2.1
+  difficulty: 1
+  prompt: Ana a primit o jucărie nouă și zâmbește larg. Cum se simte?
+  options:
+  - id: a
+    text: bucurie
+  - id: b
+    text: tristețe
+    feedback: Tristețea apare când se întâmplă ceva neplăcut.
+    misconception: emotie-gresita
+  - id: c
+    text: frică
+    feedback: Frica apare când ne temem de ceva.
+    misconception: emotie-gresita
+  answer:
+    correct:
+    - a
+  on_correct: Zâmbetul și jucăria nouă arată bucurie.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - CS.2.1
+  difficulty: 1
+  prompt: Mihai a pierdut mingea preferată și plânge. Cum se simte?
+  options:
+  - id: a
+    text: furie
+    feedback: Furia apare când ne supărăm tare, dar aici Mihai plânge după ce a pierdut ceva drag.
+    misconception: emotie-gresita
+  - id: b
+    text: tristețe
+  - id: c
+    text: bucurie
+    feedback: Bucuria apare când se întâmplă ceva plăcut.
+    misconception: emotie-gresita
+  answer:
+    correct:
+    - b
+  on_correct: Când pierdem ceva drag, ne simțim triști.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - CS.2.1
+  prompt: Emoțiile de bază sunt **bucuria**, **tristețea**, **frica** și **furia**. Le recunoaștem după ce se întâmplă și după fața celui care le trăiește.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - CS.2.1
+  difficulty: 2
+  prompt: Un câine mare latră tare lângă Ioana și ea se dă înapoi. Cum se simte?
+  options:
+  - id: a
+    text: frică
+  - id: b
+    text: bucurie
+    feedback: Ioana se dă înapoi, deci nu se bucură.
+    misconception: emotie-gresita
+  - id: c
+    text: tristețe
+    feedback: Tristețea apare când pierdem ceva; aici Ioana se teme.
+    misconception: emotie-gresita
+  answer:
+    correct:
+    - a
+  on_correct: Ioana se teme de câine.
+  review_card: true
+concepts:
+- dpc.cp-emotii
+serves:
+- CS.2.1

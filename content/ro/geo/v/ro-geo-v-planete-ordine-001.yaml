@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-v-planete-ordine-001
+title: Ordinea planetelor interioare
+lang: ro
+programme: ro-geo-gimnaziu-v
+grade: V
+concepts:
+- geo.v-d1-1
+serves:
+- V.CS.1.1
+- V.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: planete-ordine
+  description: Elevul inversează ordinea Venus–Pământ.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - V.CS.4.2
+  difficulty: 2
+  prompt: Ordonează planetele după distanța față de Soare.
+  items:
+  - id: e1
+    text: Mercur
+  - id: e2
+    text: Venus
+  - id: e3
+    text: Pământ
+  - id: e4
+    text: Marte
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Mercur este cea mai apropiată de Soare.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Care este a treia planetă de la Soare?
+  options:
+  - id: a
+    text: Venus
+    feedback: Venus este a doua.
+    misconception: planete-ordine
+  - id: b
+    text: Marte
+    feedback: Marte este a patra.
+  - id: c
+    text: Pământ
+  answer:
+    correct:
+    - c
+  on_correct: Pământul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.1
+  prompt: Sistemul Solar are **opt planete**. Planetele interioare sunt **Mercur, Venus, Pământ, Marte**; cele exterioare sunt Jupiter, Saturn, Uranus, Neptun.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Câte planete are Sistemul Solar?
+  options:
+  - id: a
+    text: nouă
+    feedback: Pluto a fost reclasificat drept planetă pitică în 2006.
+  - id: b
+    text: șapte
+    feedback: Sunt opt.
+  - id: c
+    text: opt
+  answer:
+    correct:
+    - c
+  on_correct: Opt planete.
+  review_card: true

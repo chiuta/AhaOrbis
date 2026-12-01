@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-vi-greutate-masa-001
+title: Greutatea și masa
+lang: ro
+programme: ro-fiz-gimnaziu-vi
+grade: VI
+concepts:
+- fiz.d2-6
+serves:
+- VI.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: greutate-masa
+  description: Elevul confundă greutatea cu masa.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.4.2
+  difficulty: 1
+  prompt: Care mărime se măsoară în newtoni?
+  options:
+  - id: a
+    text: greutatea
+  - id: b
+    text: masa
+    feedback: Masa se măsoară în kilograme.
+    misconception: greutate-masa
+  - id: c
+    text: volumul
+    feedback: Volumul se măsoară în m³.
+  answer:
+    correct:
+    - a
+  on_correct: Greutatea este o forță.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.4.2
+  difficulty: 1
+  prompt: Care este greutatea unui corp cu masa de **3 kg**, în N? Folosește **g = 10 N/kg**.
+  answer:
+    value: 30
+  verify:
+    sympy: 3*10
+  hints:
+  - Înmulțește masa cu g.
+  on_correct: G = m·g = 30 N.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.4.2
+  prompt: '**Greutatea** este forța cu care Pământul atrage un corp: $G = m\cdot g$. Masa nu depinde de locul în care se află corpul, dar greutatea da.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.4.2
+  difficulty: 2
+  prompt: Un astronaut ajunge pe Lună, unde g este mai mic. Ce se întâmplă cu masa lui?
+  options:
+  - id: a
+    text: rămâne aceeași
+  - id: b
+    text: scade
+    feedback: Masa nu se schimbă.
+  - id: c
+    text: devine zero
+    feedback: Masa nu devine zero.
+  answer:
+    correct:
+    - a
+  on_correct: Masa este cantitatea de substanță.
+  review_card: true

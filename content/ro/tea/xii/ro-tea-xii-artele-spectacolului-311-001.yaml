@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-tea-cs-artele-spectacolului-311-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-tea-xii-artele-spectacolului-311-001
+title: 'Structura programei: Artele spectacolului, clasa a XII-a'
+concepts:
+- tea.artele-spectacolului-311-xii-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'Programa disciplinei Artele spectacolului din clasa a XII-a definește XII.CS.1.1: «Adaptarea mijloacelor expresive la contexte scenice diverse (teatru, dans, performance)». Cărei competențe generale îi aparține?'
+  options:
+  - id: a
+    text: Înțelegerea adecvată a conceptelor și limbajelor specifice artelor spectacolului
+    feedback: Aceasta este formularea lui CG.2, dar XII.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Formarea abilităților digitale prin aplicarea acestora în practica artelor spectacolului
+    feedback: Aceasta este formularea lui CG.5, dar XII.CS.1.1 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: în programa de Artele spectacolului, XII.CS.1.1 aparține CG.1, adică «Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Programa de Artele spectacolului pentru clasa a XII-a grupează competențele specifice pe competențe generale. Care dintre ele se află sub CG.1 («Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate»)?
+  options:
+  - id: a
+    text: Utilizarea tehnologiei pentru a crea și adapta momente improvizate
+    feedback: Aceasta este XII.CS.4.3, care se leagă de CG.4, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Crearea unei producții performative originală cu mijloace audio-vizuale integrate
+    feedback: Aceasta este XII.CS.5.2, care se leagă de CG.5, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Evaluarea critică a expresivității și a procesului artistic realizat
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: XII.CS.1.2 se leagă de CG.1. Împreună cu XII.CS.1.2, aceeași competență generală mai cuprinde: XII.CS.1.1, XII.CS.1.3.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.3
+  prompt: 'Programa disciplinei **Artele spectacolului**, clasa a XII-a, are cinci competențe generale și paisprezece competențe specifice. Disciplina are 1 oră pe săptămână în această clasă. Competențele specifice se grupează astfel: CG.1 (3 competențe specifice: XII.CS.1.1–XII.CS.1.3); CG.2 (2 competențe specifice: XII.CS.2.1–XII.CS.2.2); CG.3 (3 competențe specifice: XII.CS.3.1–XII.CS.3.3); CG.4 (3 competențe specifice: XII.CS.4.1–XII.CS.4.3); CG.5 (3 competențe specifice: XII.CS.5.1–XII.CS.5.3). Conținutul este organizat în patru domenii: **Introducere în semiotica spectacolului**; **Artele spectacolului și multimedia**; **Tehnologia digitală în documentarea procesului artistic**; **Antreprenoriatul artistic, animatorii culturali și critica**. Când pregătești o temă, încadreaz-o mai întâi în domeniul ei, apoi alege competența specifică exersată și leag-o de competența generală corespunzătoare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 3
+  prompt: În programa de Artele spectacolului pentru clasa a XII-a, XII.CS.1.3 se leagă de CG.1. Câte competențe specifice se leagă în total de CG.1?
+  options:
+  - id: a
+    text: patru
+    feedback: Programa are trei competențe specifice sub CG.1, nu patru.
+  - id: b
+    text: două
+    feedback: Programa are trei competențe specifice sub CG.1, nu două.
+  - id: c
+    text: trei
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: CG.1 cuprinde trei competențe specifice, printre care XII.CS.1.3.'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.1.3

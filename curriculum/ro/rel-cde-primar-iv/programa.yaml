@@ -1,0 +1,458 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie creștin după evanghelie, clasa a IV-a; OMEN 5001/2014, copy from rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-cde-primar-iv
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul creștin după evanghelie, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul creștin după evanghelie, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file 'OMEN 5001_RELIGII.pdf' published on rocnee.eu (Programe școlare – Învățământ primar), received from the user. The file begins with the text of order 5001/02.12.2014, whose Art. 3 approves the III–IV programmes of annex 3, hence status official; the copy was NOT compared with the Monitorul Oficial. 1 hour per week (stated in the presentation note). Read for clasa a IV-a: the three general competences, the seven specific competences of this class (own column of the two-column table) and the topic titles of the content table (headings and main bullets; Biblical references, parentheses and sub-points cut; domain assignment of a row follows the table layout). Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Compararea unor opinii cu semnificație religioasă, exprimate în raport cu diferite situații de viață
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Sintetizarea principalelor îndatoriri ale unui creștin, pe baza valorificării unor situații din viața cotidiană, a exemplelor unor persoane din Biblie
+- id: IV.CS.1.3
+  cg: CG.1
+  text: Analizarea modului în care sunt aplicate reguli de comportament moral-creștin, în diferite contexte de viață
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Descrierea comportamentelor relaționale din cadrul grupurilor de apartenență
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Analizarea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Analizarea semnificației unor evenimente religioase din viața comunității și a societății
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu conținuturi și semnificații religioase, din viața creștinilor
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Cu Dumnezeu pe calea vieții
+  - Isus și copiii
+- id: D2
+  area: om-societate
+  title: Dumnezeu se face cunoscut omului
+  items:
+  - Sfințirea prin Isus Hristos
+  - Cine ne îndrumă în viață?
+  - Personaje din Vechiul Testament
+  - Sfinții proroci din Vechiul Testament
+  - Cuvântul lui Dumnezeu este veșnic
+  - Dumnezeu Își ține promisiunile întotdeauna
+  - Dumnezeu ne ajută când ne este greu
+  - Personaje din Noul Testament
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Respectul
+  - Respectul față de persoane cu convingeri religioase diferite
+  - Isus și samariteanca
+  - Isus și femeia păcătoasă
+  - Fetița roabă și Naaman sirianul
+  - Integritatea
+  - Regula de aur a Scripturii
+  - Iubește-ți aproapele ca pe tine însuți
+  - Consideră-l de valoare și cel puțin egal cu tine
+  - Iacov și Esau
+  - Ai curajul să-l lauzi când este mai bun decât tine
+  - Ioan Botezătorul – Isus Hristos este vrednic să primească toată slava
+  - Nu te grăbi să „etichetezi”!
+  - Nu răni, vorbind despre defectele semenului tău!
+  - Ajută-ți semenul!
+  - Temnicerul din Filipi
+  - Onisim și Filimon
+  - Excelența – Imită marele Model al Domnului Isus Hristos
+  - Respectă!
+  - Ajută!
+  - Jertfește-te! Dăruiește-te pe tine însuți!
+  - Cum vorbim despre Dumnezeu; Iona
+  - Cum vorbim despre semenii noștri
+  - Nu pârî!
+  - Vorbește de bine pe cei de lângă tine
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Nașterea și botezul Domnului Isus
+  - Patimile și moartea Domnului Isus
+  - Învierea și Înălțarea Domnului Isus
+  - Cincizecimea – Rusalii
+concepte:
+- id: rel.z10cdeiv-d1-1
+  domain: D1
+  title: Cu Dumnezeu pe calea vieții
+  serves:
+  - IV.CS.1.1
+  - IV.CS.1.3
+  - IV.CS.3.2
+  covers:
+  - D1.1
+- id: rel.z10cdeiv-d1-2
+  domain: D1
+  title: Isus și copiii
+  serves:
+  - IV.CS.1.2
+  - IV.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10cdeiv-d1-1
+- id: rel.z10cdeiv-d2-1
+  domain: D2
+  title: Sfințirea prin Isus Hristos
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10cdeiv-d2-2
+  domain: D2
+  title: Cine ne îndrumă în viață?
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10cdeiv-d2-1
+- id: rel.z10cdeiv-d2-3
+  domain: D2
+  title: Personaje din Vechiul Testament
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10cdeiv-d2-2
+- id: rel.z10cdeiv-d2-4
+  domain: D2
+  title: Sfinții proroci din Vechiul Testament
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10cdeiv-d2-3
+- id: rel.z10cdeiv-d2-5
+  domain: D2
+  title: Cuvântul lui Dumnezeu este veșnic
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10cdeiv-d2-4
+- id: rel.z10cdeiv-d2-6
+  domain: D2
+  title: Dumnezeu Își ține promisiunile întotdeauna
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z10cdeiv-d2-5
+- id: rel.z10cdeiv-d2-7
+  domain: D2
+  title: Dumnezeu ne ajută când ne este greu
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.z10cdeiv-d2-6
+- id: rel.z10cdeiv-d2-8
+  domain: D2
+  title: Personaje din Noul Testament
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.8
+  prerequisites:
+  - rel.z10cdeiv-d2-7
+- id: rel.z10cdeiv-d3-1
+  domain: D3
+  title: Respectul
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z10cdeiv-d3-2
+  domain: D3
+  title: Respectul față de persoane cu convingeri religioase diferite
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10cdeiv-d3-1
+- id: rel.z10cdeiv-d3-3
+  domain: D3
+  title: Isus și samariteanca
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10cdeiv-d3-2
+- id: rel.z10cdeiv-d3-4
+  domain: D3
+  title: Isus și femeia păcătoasă
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10cdeiv-d3-3
+- id: rel.z10cdeiv-d3-5
+  domain: D3
+  title: Fetița roabă și Naaman sirianul
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10cdeiv-d3-4
+- id: rel.z10cdeiv-d3-6
+  domain: D3
+  title: Integritatea
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z10cdeiv-d3-5
+- id: rel.z10cdeiv-d3-7
+  domain: D3
+  title: Regula de aur a Scripturii
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.7
+  prerequisites:
+  - rel.z10cdeiv-d3-6
+- id: rel.z10cdeiv-d3-8
+  domain: D3
+  title: Iubește-ți aproapele ca pe tine însuți
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.8
+  prerequisites:
+  - rel.z10cdeiv-d3-7
+- id: rel.z10cdeiv-d3-9
+  domain: D3
+  title: Consideră-l de valoare și cel puțin egal cu tine
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.9
+  prerequisites:
+  - rel.z10cdeiv-d3-8
+- id: rel.z10cdeiv-d3-10
+  domain: D3
+  title: Iacov și Esau
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.10
+  prerequisites:
+  - rel.z10cdeiv-d3-9
+- id: rel.z10cdeiv-d3-11
+  domain: D3
+  title: Ai curajul să-l lauzi când este mai bun decât tine
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.11
+  prerequisites:
+  - rel.z10cdeiv-d3-10
+- id: rel.z10cdeiv-d3-12
+  domain: D3
+  title: Ioan Botezătorul – Isus Hristos este vrednic să primească toată slava
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.12
+  prerequisites:
+  - rel.z10cdeiv-d3-11
+- id: rel.z10cdeiv-d3-13
+  domain: D3
+  title: Nu te grăbi să „etichetezi”!
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.13
+  prerequisites:
+  - rel.z10cdeiv-d3-12
+- id: rel.z10cdeiv-d3-14
+  domain: D3
+  title: Nu răni, vorbind despre defectele semenului tău!
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.14
+  prerequisites:
+  - rel.z10cdeiv-d3-13
+- id: rel.z10cdeiv-d3-15
+  domain: D3
+  title: Ajută-ți semenul!
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.15
+  prerequisites:
+  - rel.z10cdeiv-d3-14
+- id: rel.z10cdeiv-d3-16
+  domain: D3
+  title: Temnicerul din Filipi
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.16
+  prerequisites:
+  - rel.z10cdeiv-d3-15
+- id: rel.z10cdeiv-d3-17
+  domain: D3
+  title: Onisim și Filimon
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.17
+  prerequisites:
+  - rel.z10cdeiv-d3-16
+- id: rel.z10cdeiv-d3-18
+  domain: D3
+  title: Excelența – Imită marele Model al Domnului Isus Hristos
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.18
+  prerequisites:
+  - rel.z10cdeiv-d3-17
+- id: rel.z10cdeiv-d3-19
+  domain: D3
+  title: Respectă!
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.19
+  prerequisites:
+  - rel.z10cdeiv-d3-18
+- id: rel.z10cdeiv-d3-20
+  domain: D3
+  title: Ajută!
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.20
+  prerequisites:
+  - rel.z10cdeiv-d3-19
+- id: rel.z10cdeiv-d3-21
+  domain: D3
+  title: Jertfește-te! Dăruiește-te pe tine însuți!
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.21
+  prerequisites:
+  - rel.z10cdeiv-d3-20
+- id: rel.z10cdeiv-d3-22
+  domain: D3
+  title: Cum vorbim despre Dumnezeu; Iona
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.22
+  prerequisites:
+  - rel.z10cdeiv-d3-21
+- id: rel.z10cdeiv-d3-23
+  domain: D3
+  title: Cum vorbim despre semenii noștri
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.23
+  prerequisites:
+  - rel.z10cdeiv-d3-22
+- id: rel.z10cdeiv-d3-24
+  domain: D3
+  title: Nu pârî!
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.24
+  prerequisites:
+  - rel.z10cdeiv-d3-23
+- id: rel.z10cdeiv-d3-25
+  domain: D3
+  title: Vorbește de bine pe cei de lângă tine
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.25
+  prerequisites:
+  - rel.z10cdeiv-d3-24
+- id: rel.z10cdeiv-d4-1
+  domain: D4
+  title: Nașterea și botezul Domnului Isus
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10cdeiv-d4-2
+  domain: D4
+  title: Patimile și moartea Domnului Isus
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10cdeiv-d4-1
+- id: rel.z10cdeiv-d4-3
+  domain: D4
+  title: Învierea și Înălțarea Domnului Isus
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10cdeiv-d4-2
+- id: rel.z10cdeiv-d4-4
+  domain: D4
+  title: Cincizecimea – Rusalii
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10cdeiv-d4-3

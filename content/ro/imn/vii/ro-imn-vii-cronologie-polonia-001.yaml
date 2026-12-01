@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-imn-pl-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-imn-vii-cronologie-polonia-001
+title: Momente din istoria Poloniei, în ordine
+concepts:
+- imn.pl7-d1-2
+- imn.pl7-d1-4
+- imn.pl7-d1-5
+- imn.pl7-d2-2
+misconceptions:
+- id: ordine-evenimente
+  description: Elevul amestecă ordinea evenimentelor din istoria Poloniei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.1.2
+  difficulty: 1
+  prompt: Care eveniment a avut loc primul?
+  options:
+  - id: a
+    text: Constituția de la 3 mai 1791
+    feedback: Acest eveniment este din secolul al XVIII-lea.
+    misconception: ordine-evenimente
+  - id: b
+    text: Al Doilea Război Mondial
+    feedback: Este din secolul al XX-lea.
+    misconception: ordine-evenimente
+  - id: c
+    text: Războiul cu Cavalerii Teutoni (1410)
+  answer:
+    correct:
+    - c
+  on_correct: 1410 este cel mai vechi.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - VII.CS.1.2
+  difficulty: 2
+  prompt: Ordonează evenimentele cronologic.
+  items:
+  - id: e1
+    text: Războiul cu Cavalerii Teutoni (1410)
+  - id: e2
+    text: Constituția de la 3 mai 1791
+  - id: e3
+    text: Invazia asupra Poloniei (1939)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Axa timpului arată succesiunea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.2.1
+  prompt: '**1410**: războaiele cu Cavalerii Teutoni; **1772–1795**: împărțirile Poloniei, care duc la dispariția statului; **1791**: Constituția de la 3 mai; **1939**: invazia asupra Poloniei, începutul celui de-al Doilea Război Mondial pentru Polonia.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.2.2
+  difficulty: 1
+  prompt: 'Constituția de la 3 mai a fost adoptată înainte de:'
+  options:
+  - id: a
+    text: Războiul cu Cavalerii Teutoni
+    feedback: Acesta a avut loc în 1410, cu mult înainte.
+    misconception: ordine-evenimente
+  - id: b
+    text: dezmembrarea definitivă a Poloniei (1795)
+  - id: c
+    text: Botezul Poloniei, în anul 966
+    feedback: Botezul Poloniei a avut loc în anul 966, cu opt secole înainte.
+    misconception: ordine-evenimente
+  answer:
+    correct:
+    - b
+  on_correct: 1791 precede 1795.
+  review_card: true
+serves:
+- VII.CS.1.2
+- VII.CS.2.1
+- VII.CS.2.2

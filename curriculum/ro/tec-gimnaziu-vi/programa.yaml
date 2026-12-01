@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tec-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: tec
+  variant: gimnaziu
+  title: Educație tehnologică, clasa a VI-a (schiță)
+  grades:
+  - VI
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Educație tehnologică și aplicații practice, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://isj.vs.edu.ro/download/Programa-Educatie-tehnologica-si-aplicatii-practice-programe-pt-cls-V-VII.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or forum, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VI are verbatim (spelling normalised to comma-below diacritics); hours per week: 1 (as stated in the presentation note). Domain and item titles are the project's condensation of the content table, not re-checked item by item. Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+  hours_per_week:
+    VI: 1
+competente_generale:
+- id: CG.1
+  text: Realizarea practică de produse utile și/sau de lucrări creative pentru activități curente și valorificarea acestora
+- id: CG.2
+  text: Promovarea unui mediu tehnologic favorabil dezvoltării durabile
+- id: CG.3
+  text: Explorarea intereselor și aptitudinilor pentru ocupații/profesii, domenii profesionale și antreprenoriat în vederea alegerii parcursului școlar și profesional
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Executarea unor produse simple/machete pornind de la o fișă tehnologică realizată cu sprijin din partea profesorului
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Utilizarea achizițiilor de bază din matematică și științe pentru realizarea unui produs, în condiții de eficiență
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Aprecierea calității produselor realizate din perspectiva reinvestirii beneficiilor obținute
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Selectarea măsurilor de securitate în muncă, de prevenire și stingere a incendiilor aplicabile în diverse contexte de activitate
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Identificarea de modalități pentru economisirea resurselor și pentru reutilizarea deșeurilor
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Argumentarea preferințelor personale pentru activități/meserii/profesii explorate prin experiența directă
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Realizarea unor activități/produse inovative pe baza descompunerii/recompunerii/reutilizării creative a elementelor unor produse inițiale date
+domenii:
+- id: D1
+  area: Tehnologii
+  title: Materiale
+  items:
+  - Proprietățile materialelor
+  - Alegerea materialului
+- id: D2
+  area: Tehnologii
+  title: Proiectare
+  items:
+  - Desenul tehnic
+  - Siguranța în atelier
+concepte:
+- id: tec.proprietati-materiale
+  domain: D1
+  title: Proprietățile materialelor
+  serves:
+  - VI.CS.1.1
+  - VI.CS.2.1
+  covers:
+  - D1.1
+- id: tec.alegere-material
+  domain: D1
+  title: Alegerea materialului
+  serves:
+  - VI.CS.2.1
+  - VI.CS.2.2
+  covers:
+  - D1.2
+  prerequisites:
+  - tec.proprietati-materiale
+- id: tec.desen-tehnic
+  domain: D2
+  title: Desenul tehnic
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D2.1
+- id: tec.siguranta
+  domain: D2
+  title: Siguranța în atelier
+  serves:
+  - VI.CS.1.1
+  - VI.CS.3.1
+  - VI.CS.1.2
+  - VI.CS.1.3
+  - VI.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - tec.desen-tehnic

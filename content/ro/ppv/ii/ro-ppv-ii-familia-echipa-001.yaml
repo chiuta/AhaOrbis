@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ppv-other-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- ppv.z17ii-d3-2
+id: ro-ppv-ii-familia-echipa-001
+title: Familia, școala, comunitatea ca echipe
+misconceptions:
+- id: echipe
+  description: Elevul nu face legătura între familie, clasă și comunitate ca echipe.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Cum este numită familia în programa clasei a II-a?
+  options:
+  - id: a
+    text: O clasă de elevi dintr-o școală
+    feedback: Clasa de elevi este numită „echipă” într-un alt punct al programei.
+    misconception: echipe
+  - id: b
+    text: Un joc distractiv pentru copii
+    feedback: Programa vorbește despre echipă, nu despre joc.
+  - id: c
+    text: Cea mai importantă echipă
+  answer:
+    correct:
+    - c
+  on_correct: Familia este „cea mai importantă echipă”, cu roluri în familie.
+  serves:
+  - II.CS.2.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Familie, școală sau comunitate? Așază exemplele.
+  items:
+  - id: i1
+    text: părinții și frații
+  - id: i2
+    text: colegii de clasă
+  - id: i3
+    text: poliția
+  - id: i4
+    text: primăria
+  categories:
+  - id: c1
+    text: Familia
+  - id: c2
+    text: Școala
+  - id: c3
+    text: Comunitatea
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c3
+  on_correct: Părinții și frații sunt familia, colegii de clasă școala, iar poliția și primăria sunt factori din comunitate.
+  serves:
+  - II.CS.2.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La clasa a II-a privim **familia, școala și comunitatea ca echipe**. În familie există **roluri**; clasa de elevi aduce **avantaje și responsabilități**; comunitatea înseamnă interacțiunea cu factori precum **primăria, biserica, poliția, biblioteca**.
+  serves:
+  - II.CS.2.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Care este un factor din comunitate, după programă?
+  options:
+  - id: a
+    text: Caietul de teme
+    feedback: Caietul de teme nu este un factor din comunitate menționat în programă.
+  - id: b
+    text: Masa din bucătărie
+    feedback: Este un obiect din casă, nu un factor din comunitate.
+  - id: c
+    text: Biblioteca
+  answer:
+    correct:
+    - c
+  on_correct: Biblioteca este unul dintre factorii din comunitate menționați.
+  serves:
+  - II.CS.2.2
+serves:
+- II.CS.2.2

@@ -1,0 +1,119 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-bio-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-bio-vii-organe-de-simt-001
+title: Organele de simț și simțurile lor
+concepts:
+- bio.vii-d1-1
+misconceptions:
+- id: piele-doar-protectie
+  description: Elevul consideră pielea doar un înveliș de protecție, nu și un organ de simț.
+steps:
+- id: s1
+  type: match
+  phase: hook
+  serves:
+  - VII.CS.1.1
+  difficulty: 1
+  prompt: Potrivește fiecare organ de simț cu simțul pe care îl asigură.
+  left:
+  - id: l1
+    text: Ochiul
+  - id: l2
+    text: Urechea
+  - id: l3
+    text: Nasul
+  - id: l4
+    text: Limba
+  - id: l5
+    text: Pielea
+  right:
+  - id: r1
+    text: Văzul
+  - id: r2
+    text: Auzul
+  - id: r3
+    text: Mirosul
+  - id: r4
+    text: Gustul
+  - id: r5
+    text: Simțul tactil
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+    - left: l5
+      right: r5
+  on_correct: Fiecare organ de simț conține receptori specializați pentru un anumit tip de stimul.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.2.1
+  difficulty: 2
+  prompt: Ce rol are pielea, pe lângă protecția corpului?
+  options:
+  - id: a
+    text: 'Este organ de simț: conține receptori pentru atingere, temperatură și durere'
+  - id: b
+    text: Nu are niciun rol în sensibilitate, doar protejează corpul
+    feedback: Pielea conține receptori tactili, termici și dureroși, deci participă la sensibilitate.
+    misconception: piele-doar-protectie
+  - id: c
+    text: Percepe sunetele și mirosurile
+    feedback: Sunetele sunt percepute de ureche, iar mirosurile de nas.
+  answer:
+    correct:
+    - a
+  on_correct: Pielea este organ al simțului tactil.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.1.1
+  - VII.CS.3.1
+  prompt: Organele de simț conțin **receptori** care transformă stimulii (lumina, sunetul, substanțele chimice, atingerea) în **impulsuri nervoase**. Acestea sunt transmise prin **nervi** spre sistemul nervos central, unde informația este interpretată.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.2.1
+  - VII.CS.3.1
+  difficulty: 2
+  prompt: Cine transmite informația de la receptori spre sistemul nervos central?
+  options:
+  - id: a
+    text: Oasele
+    feedback: Oasele formează scheletul și nu transmit impulsuri nervoase.
+  - id: b
+    text: Nervii
+  - id: c
+    text: Glandele endocrine
+    feedback: Glandele endocrine secretă hormoni, care circulă prin sânge, nu impulsuri prin nervi.
+  answer:
+    correct:
+    - b
+  on_correct: Nervii conduc impulsurile nervoase de la organele de simț spre centrii nervoși.
+  review_card: true
+serves:
+- VII.CS.1.1
+- VII.CS.2.1
+- VII.CS.3.1

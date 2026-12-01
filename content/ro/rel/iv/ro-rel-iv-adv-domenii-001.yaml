@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-adv-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10adviv-d2-1
+id: ro-rel-iv-adv-domenii-001
+title: 'Domeniile programei, clasa a IV-a: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care este domeniul numerotat D2 în programa de Religie (cultul adventist de ziua a șaptea) pentru clasa a IV-a?
+  options:
+  - id: a
+    text: Domnul Isus Hristos – învățător și vindecător
+    feedback: Acesta este D3, nu D2.
+    misconception: domeniu-confuz
+  - id: b
+    text: Dumnezeu revelat – Creator și Salvator
+    feedback: Acesta este D1, nu D2.
+    misconception: domeniu-confuz
+  - id: c
+    text: Experiențe din viața poporului lui Dumnezeu
+  answer:
+    correct:
+    - c
+  on_correct: D2 este „Experiențe din viața poporului lui Dumnezeu”, în programa de Religie (cultul adventist de ziua a șaptea) pentru clasa a IV-a.
+  serves:
+  - IV.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Programa de Religie (cultul adventist de ziua a șaptea) pentru clasa a IV-a își împarte temele pe domenii. Împerechează fiecare temă cu domeniul ei.
+  items:
+  - id: i1
+    text: Dumnezeu revelat prin Sfintele Scripturi
+  - id: i3
+    text: Învățături din viața profeților din vechime
+  - id: i2
+    text: Dumnezeul meu personal
+  - id: i4
+    text: Învățături din perioada regilor
+  categories:
+  - id: c1
+    text: Dumnezeu revelat – Creator și Salvator
+  - id: c2
+    text: Experiențe din viața poporului lui Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: În clasa a IV-a, „Dumnezeu revelat – Creator și Salvator” este domeniul temelor „Dumnezeu revelat prin Sfintele Scripturi” și „Dumnezeul meu personal”, iar „Experiențe din viața poporului lui Dumnezeu” al temelor „Învățături din viața profeților din vechime” și „Învățături din perioada regilor”.
+  serves:
+  - IV.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Programa pentru clasa a IV-a, la Religie (cultul adventist de ziua a șaptea), are patru domenii de conținut: primul **Dumnezeu revelat – Creator și Salvator** (de exemplu „Dumnezeu revelat prin Sfintele Scripturi”); al doilea **Experiențe din viața poporului lui Dumnezeu** (de exemplu „Învățături din viața profeților din vechime”); al treilea **Domnul Isus Hristos – învățător și vindecător** (de exemplu „Domnul Isus Hristos și alegerea ucenicilor”); al patrulea **Viața de creștin – o experiență a evlaviei practice** (de exemplu „Principii pentru viața socială și religioasă”). Pentru fiecare temă, întreabă-te din ce domeniu face parte.'
+  serves:
+  - IV.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Unde așezi tema „Domnul Isus Hristos și alegerea ucenicilor” în structura programei de Religie, clasa a IV-a?
+  options:
+  - id: a
+    text: Experiențe din viața poporului lui Dumnezeu
+    feedback: 'Nu: „Experiențe din viața poporului lui Dumnezeu” este al doilea domeniu și cuprinde alte teme, de exemplu „Învățături din viața profeților din vechime”; tema „Domnul Isus Hristos și alegerea ucenicilor” se află în al treilea domeniu.'
+    misconception: domeniu-confuz
+  - id: b
+    text: Viața de creștin – o experiență a evlaviei practice
+    feedback: 'Nu: „Viața de creștin – o experiență a evlaviei practice” este al patrulea domeniu și cuprinde alte teme, de exemplu „Principii pentru viața socială și religioasă”; tema „Domnul Isus Hristos și alegerea ucenicilor” se află în al treilea domeniu.'
+    misconception: domeniu-confuz
+  - id: c
+    text: Domnul Isus Hristos – învățător și vindecător
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Domnul Isus Hristos și alegerea ucenicilor” este în domeniul „Domnul Isus Hristos – învățător și vindecător”, al treilea domeniu al programei pentru clasa a IV-a.
+  serves:
+  - IV.CS.3.1
+serves:
+- IV.CS.3.1

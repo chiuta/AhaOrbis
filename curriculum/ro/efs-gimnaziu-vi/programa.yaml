@@ -1,0 +1,279 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-efs-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: efs
+  variant: gimnaziu
+  title: Educație fizică și sport, clasa a VI-a, gimnaziu
+  grades:
+  - VI
+  hours_per_week:
+    VI: 2
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Educație fizică și sport, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-SI-SPORT-clasele-a-V-a-a-VIII-a.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. The competence table has one column per class; CG and the CS of class VI were separated by column position and are verbatim (spelling normalised); hours per week: 2 (presentation note). The six content domains are those listed in the presentation note; the sport-by-sport content tables are not modelled (one concept per domain). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea efectelor favorabile ale educației fizice și sportului în practicarea constantă a exercițiilor fizice, pentru optimizarea stării de sănătate
+- id: CG.2
+  text: Utilizarea achizițiilor specifice educației fizice și sportului în vederea propriei dezvoltări fizice armonioase și a capacității motrice
+- id: CG.3
+  text: Demonstrarea unui comportament adecvat regulilor specifice, pe parcursul organizării, practicării și participării ca spectator la activitățile de educație fizică și sport
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Operarea cu indicatorii fiziologici de bază ai stării de sănătate specifici vârstei și genului
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Aplicarea, pe parcursul activităților de educație fizică, a măsurilor de prevenire a influențelor nocive ale factorilor de mediu
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Utilizarea termenilor specifici dezvoltării fizice armonioase
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Caracterizarea generală a propriei dezvoltări fizice
+- id: VI.CS.2.3
+  cg: CG.2
+  text: Efectuarea exercițiilor simple pentru dezvoltarea calităților motrice de bază
+- id: VI.CS.2.4
+  cg: CG.2
+  text: Executarea de procedee tehnice în structuri motrice specifice disciplinelor sportive studiate
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Îndeplinirea de sarcini de organizare în efectuarea unor elemente de gimnastică
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Aplicarea pe parcursul activităților a prevederilor regulamentare, în condițiile adaptării acestora
+- id: VI.CS.3.3
+  cg: CG.3
+  text: Evaluarea propriului randament în activitățile sportive
+domenii:
+- id: D1
+  area: Educație fizică, sport și sănătate
+  title: Organizarea activităților motrice
+  items:
+  - Formații de adunare în linie și în coloană
+  - Întoarceri și treceri de la o formație la alta
+- id: D2
+  area: Educație fizică, sport și sănătate
+  title: Dezvoltare fizică armonioasă
+  items:
+  - Poziții fundamentale și derivate
+  - Exerciții libere și cu obiecte pentru influențarea selectivă a aparatului locomotor
+  - Exerciții corective și complexe de dezvoltare fizică armonioasă
+  - Exerciții de respirație
+  - Evidența indicilor morfologici și funcționali într-un jurnal personal
+- id: D3
+  area: Educație fizică, sport și sănătate
+  title: Capacitate motrică
+  items:
+  - Deprinderi locomotorii de bază și combinate
+  - Deprinderi de manipulare
+  - Deprinderi de stabilitate
+  - 'Calități motrice: viteză, îndemânare, forță, rezistență'
+- id: D4
+  area: Educație fizică, sport și sănătate
+  title: Ramuri sportive
+  items:
+  - Atletism
+  - Gimnastică
+  - Jocuri sportive
+  - Sporturi alternative
+- id: D5
+  area: Educație fizică, sport și sănătate
+  title: Igienă și protecție individuală
+  items:
+  - Echipament adecvat și pregătirea organismului pentru efort
+  - Efort, pauze de refacere, respirație și autoprotecție
+- id: D6
+  area: Educație fizică, sport și sănătate
+  title: Comportamente și atitudini
+  items:
+  - Responsabilități în lecție și comportamente specifice competițiilor
+  - Fair-play și relații în echipă
+  - Prevenirea conflictelor, conducere și colaborare
+concepte:
+- id: efs.d1-1
+  domain: D1
+  title: Formații de adunare în linie și în coloană
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D1.1
+- id: efs.d1-2
+  domain: D1
+  title: Întoarceri și treceri de la o formație la alta
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - efs.d1-1
+- id: efs.d2-1
+  domain: D2
+  title: Poziții fundamentale și derivate
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.1
+- id: efs.d2-2
+  domain: D2
+  title: Exerciții libere și cu obiecte pentru influențarea selectivă a aparatului locomotor
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - efs.d2-1
+- id: efs.d2-3
+  domain: D2
+  title: Exerciții corective și complexe de dezvoltare fizică armonioasă
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - efs.d2-2
+- id: efs.d2-4
+  domain: D2
+  title: Exerciții de respirație
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - efs.d2-3
+- id: efs.d2-5
+  domain: D2
+  title: Evidența indicilor morfologici și funcționali într-un jurnal personal
+  serves:
+  - VI.CS.1.1
+  - VI.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - efs.d2-4
+- id: efs.d3-1
+  domain: D3
+  title: Deprinderi locomotorii de bază și combinate
+  serves:
+  - VI.CS.2.3
+  covers:
+  - D3.1
+- id: efs.d3-2
+  domain: D3
+  title: Deprinderi de manipulare
+  serves:
+  - VI.CS.2.3
+  covers:
+  - D3.2
+  prerequisites:
+  - efs.d3-1
+- id: efs.d3-3
+  domain: D3
+  title: Deprinderi de stabilitate
+  serves:
+  - VI.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - efs.d3-2
+- id: efs.d3-4
+  domain: D3
+  title: 'Calități motrice: viteză, îndemânare, forță, rezistență'
+  serves:
+  - VI.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - efs.d3-3
+- id: efs.d4-1
+  domain: D4
+  title: Atletism
+  serves:
+  - VI.CS.2.4
+  covers:
+  - D4.1
+- id: efs.d4-2
+  domain: D4
+  title: Gimnastică
+  serves:
+  - VI.CS.2.4
+  - VI.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - efs.d4-1
+- id: efs.d4-3
+  domain: D4
+  title: Jocuri sportive
+  serves:
+  - VI.CS.2.4
+  - VI.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - efs.d4-2
+- id: efs.d4-4
+  domain: D4
+  title: Sporturi alternative
+  serves:
+  - VI.CS.2.4
+  covers:
+  - D4.4
+  prerequisites:
+  - efs.d4-3
+- id: efs.d5-1
+  domain: D5
+  title: Echipament adecvat și pregătirea organismului pentru efort
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D5.1
+- id: efs.d5-2
+  domain: D5
+  title: Efort, pauze de refacere, respirație și autoprotecție
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D5.2
+  prerequisites:
+  - efs.d5-1
+- id: efs.d6-1
+  domain: D6
+  title: Responsabilități în lecție și comportamente specifice competițiilor
+  serves:
+  - VI.CS.3.3
+  covers:
+  - D6.1
+- id: efs.d6-2
+  domain: D6
+  title: Fair-play și relații în echipă
+  serves:
+  - VI.CS.3.2
+  - VI.CS.3.3
+  covers:
+  - D6.2
+  prerequisites:
+  - efs.d6-1
+- id: efs.d6-3
+  domain: D6
+  title: Prevenirea conflictelor, conducere și colaborare
+  serves:
+  - VI.CS.3.3
+  covers:
+  - D6.3
+  prerequisites:
+  - efs.d6-2

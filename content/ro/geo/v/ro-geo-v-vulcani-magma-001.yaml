@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-v-vulcani-magma-001
+title: 'Vulcani: magmă și lavă'
+lang: ro
+programme: ro-geo-gimnaziu-v
+grade: V
+concepts:
+- geo.v-d3-1
+serves:
+- V.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: magma-lava
+  description: Elevul confundă magma și lava cu materialele solide eliminate de vulcan (cenușa).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.2
+  difficulty: 1
+  prompt: 'Magma care ajunge la suprafață se numește:'
+  options:
+  - id: a
+    text: cenușă
+    feedback: Cenușa este materie solidă fină.
+    misconception: magma-lava
+  - id: b
+    text: gheizer
+    feedback: Gheizerul este un izvor care aruncă apă fierbinte și aburi, nu magmă.
+  - id: c
+    text: lavă
+  answer:
+    correct:
+    - c
+  on_correct: Magma care ajunge la suprafață, prin crater, se numește lavă.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - V.CS.1.2
+  difficulty: 1
+  prompt: Unde se află magma înainte de erupție?
+  options:
+  - id: a
+    text: în straturile atmosferei
+    feedback: Atmosfera este învelișul gazos al Pământului; magma este roca topită din interior.
+  - id: b
+    text: în interiorul Pământului
+  - id: c
+    text: în apa oceanelor
+    feedback: Oceanele conțin apă; magma se formează în interiorul Pământului, nu în oceane.
+  answer:
+    correct:
+    - b
+  on_correct: Magma se acumulează în interiorul Pământului, în camera magmatică, înainte de erupție.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.2
+  prompt: '**Magma** este roca topită din interiorul Pământului; când iese la suprafață se numește **lavă**. Un vulcan are craterul, coșul și conul vulcanic.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.2
+  difficulty: 2
+  prompt: Ce se poate elimina în timpul unei erupții?
+  options:
+  - id: a
+    text: numai apă și abur
+    feedback: Se elimină și lavă și gaze.
+  - id: b
+    text: numai roci solide
+    feedback: Se elimină și lavă și gaze.
+  - id: c
+    text: lavă, cenușă și gaze
+  answer:
+    correct:
+    - c
+  on_correct: În timpul unei erupții se elimină lavă, cenușă și gaze vulcanice.
+  review_card: true

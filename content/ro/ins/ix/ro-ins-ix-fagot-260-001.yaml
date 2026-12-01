@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-fagot-260-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-fagot-260-001
+title: 'Structura programei: Fagot, clasa a IX-a'
+concepts:
+- ins.fagot-260-ix-d1-1
+- ins.fagot-260-ix-d2-2
+- ins.fagot-260-ix-d2-3
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Pregătești o fișă de lucru la Fagot și vrei s-o legi de competența specifică «Manifestă creativitate în interpretarea lucrărilor prin varierea intențiilor expresive (tempo, dinamica, articulație)». Pe care competență generală din programa clasei a IX-a se sprijină ea (IX.CS.2.1)?
+  options:
+  - id: a
+    text: Competența specifică stă singură în programă, fără legătură cu vreo competență generală
+    feedback: Fiecare competență specifică din programă se leagă de o competență generală.
+  - id: b
+    text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+    feedback: Aceasta este CG.1; IX.CS.2.1 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+  answer:
+    correct:
+    - c
+  on_correct: Da, programa așază IX.CS.2.1 la CG.2 — «Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate».
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: 'Care dintre aceste competențe specifice din programa clasei a IX-a se leagă de CG.1: «Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale»?'
+  options:
+  - id: a
+    text: Dezvoltă interpretări personale, păstrând fidelitatea față de textul muzical și caracterul piesei
+    feedback: IX.CS.2.3 se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Utilizează terminologia muzicală de specialitate pentru a exprima corect intențiile interpretative
+    feedback: IX.CS.2.2 se leagă de CG.2, nu de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Interpretează lucrări scurte cu acuratețe intonațională și ritmică, în conformitate cu caracterul piesei
+  answer:
+    correct:
+    - c
+  on_correct: IX.CS.1.3 («Interpretează lucrări scurte cu acuratețe intonațională și ritmică, în conformitate cu caracterul piesei») se leagă de CG.1 în programa de Fagot.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: 'Ca să te orientezi în programa de **Fagot**, clasa a IX-a (anexa nr. 260), ține minte două lucruri. Primul: cele 6 competențe specifice sunt împărțite între 2 competențe generale, iar cifra din mijlocul codului arată grupul (de pildă IX.CS.2.2 aparține de CG.2). Al doilea: conținutul are 4 domenii, între care «Tehnică instrumentală», «Elemente de limbaj muzical», «Aspecte culturale muzicale și interdisciplinare», în care îți încadrezi fiecare temă înainte să alegi competența pe care o exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 3
+  prompt: Câte competențe specifice din programa clasei a IX-a la Fagot se leagă de CG.1?
+  options:
+  - id: a
+    text: '2'
+    feedback: 'Numără din nou în programă: sub CG.1 sunt 3 competențe specifice, nu 2.'
+  - id: b
+    text: '3'
+  - id: c
+    text: '4'
+    feedback: 'Numără din nou în programă: sub CG.1 sunt 3 competențe specifice, nu 4.'
+  answer:
+    correct:
+    - b
+  on_correct: Sub CG.1 programa grupează 3 competențe specifice (din totalul de 6).
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.3
+- IX.CS.2.1
+- IX.CS.2.2

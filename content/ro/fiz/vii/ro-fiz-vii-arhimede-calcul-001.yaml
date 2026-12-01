@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-fiz-vii-arhimede-calcul-001
+title: Forța arhimedică
+lang: ro
+programme: ro-fiz-gimnaziu-vii
+grade: VII
+concepts:
+- fiz.d6-3
+serves:
+- VII.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: arhimede-greutate
+  description: Elevul crede că forța arhimedică depinde de greutatea corpului scufundat.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.4.2
+  difficulty: 1
+  prompt: 'Forța arhimedică depinde de:'
+  options:
+  - id: a
+    text: greutatea corpului scufundat
+    feedback: Forța arhimedică depinde de fluid (densitate) și de volumul scufundat, nu de greutatea corpului.
+    misconception: arhimede-greutate
+  - id: b
+    text: culoarea lichidului în care este scufundat
+    feedback: Nu are legătură.
+  - id: c
+    text: densitatea lichidului și volumul scufundat
+  answer:
+    correct:
+    - c
+  on_correct: F = ρ g V.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.4.2
+  difficulty: 1
+  prompt: Un corp de **0,002 m³** este scufundat complet în apă (**ρ = 1000 kg/m³**). Care este forța arhimedică, în N? Folosește **g = 10 N/kg**.
+  answer:
+    value: 20
+  verify:
+    sympy: 1000*10*0.002
+  hints:
+  - Folosește $F_A = \rho g V$.
+  on_correct: $F_A = 1000\cdot 10\cdot 0{,}002 = 20$ N.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.4.2
+  prompt: '**Legea lui Arhimede**: un corp scufundat într-un fluid este împins de jos în sus cu o forță egală cu greutatea fluidului dezlocuit: $F_A = \rho_{fluid} g V_{scufundat}$.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.4.2
+  difficulty: 2
+  prompt: Un corp plutește la suprafața apei. Cum este forța arhimedică în comparație cu greutatea lui?
+  options:
+  - id: a
+    text: egală
+  - id: b
+    text: mai mare
+    feedback: Dacă ar fi mai mare, corpul ar urca.
+  - id: c
+    text: mai mică
+    feedback: Corpul s-ar scufunda.
+  answer:
+    correct:
+    - a
+  on_correct: La plutire, echilibru.
+  review_card: true

@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-v-criteriul-3-001
+title: 'Divizibilitatea cu 3: ce cifră lipsește?'
+concepts:
+- mat.d2-2
+misconceptions:
+- id: ultima-cifra
+  description: Elevul aplică și pentru divizibilitatea cu 3 sau 9 regula ultimei cifre, valabilă doar pentru 2, 5 și 10.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.3.1
+  difficulty: 1
+  prompt: 'Un număr natural se împarte exact la **3** dacă:'
+  options:
+  - id: a
+    text: suma cifrelor lui se împarte exact la 3
+  - id: b
+    text: ultima lui cifră se împarte exact la 3
+    feedback: Ultima cifră decide doar la divizibilitatea cu 2, 5 și 10. De exemplu 13 are ultima cifră 3, dar nu se împarte la 3.
+    misconception: ultima-cifra
+  - id: c
+    text: are cel puțin trei cifre
+    feedback: Numărul de cifre nu decide divizibilitatea.
+  answer:
+    correct:
+    - a
+  on_correct: 'Criteriul: suma cifrelor este multiplu de 3.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.3.1
+  difficulty: 2
+  prompt: Care este cea mai mică cifră **c** pentru care numărul $\overline{4c7}$ se împarte exact la 3?
+  answer:
+    value: 1
+  verify:
+    sympy: 12-11
+  hints:
+  - Suma cifrelor este $4+c+7=11+c$. Care este primul multiplu de 3 de la 11 în sus?
+  on_correct: Pentru $c=1$, suma cifrelor este $12$, multiplu de 3.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.3.1
+  prompt: '**Criteriul de divizibilitate cu 3 și cu 9:** un număr se împarte exact la 3 (respectiv 9) dacă suma cifrelor lui se împarte exact la 3 (respectiv 9).'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.3.1
+  difficulty: 2
+  prompt: Care este cifra **a** pentru care numărul $\overline{2a5}$ se împarte exact la 9?
+  answer:
+    value: 2
+  verify:
+    sympy: 9-7
+  hints:
+  - Suma cifrelor este $7+a$. Ce valoare o face egală cu 9?
+  on_correct: $7+a=9$, deci $a=2$, iar numărul 225 este $9\cdot 25$.
+  review_card: true
+serves:
+- V.CS.3.1

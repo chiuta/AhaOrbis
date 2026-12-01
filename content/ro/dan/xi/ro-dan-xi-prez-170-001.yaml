@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-clasic-repertoriu-individual-170-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xi-prez-170-001
+title: Pașii pregătirii unei prezentări artistice
+concepts:
+- dan.cs-dans-clasic-repertoriu-individual-170-d1-1
+misconceptions:
+- id: fraza-fara-muzica
+  description: Elevul crede că fraza coregrafică se învață separat de muzică, iar frazarea muzicală nu contează la pregătirea prezentării.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Ordonează pașii pregătirii unei fraze coregrafice pentru prezentare.
+  items:
+  - id: e4
+    text: Adăugarea intenției expresive
+  - id: e1
+    text: Ascultarea muzicii și identificarea frazelor muzicale
+  - id: e5
+    text: Prezentarea frazei
+  - id: e3
+    text: Legarea fragmentelor pe muzică
+  - id: e2
+    text: Învățarea frazei pe fragmente, cu profesorul
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Se pornește de la muzică, se învață fragmentele, se leagă pe muzică, se adaugă intenția și se prezintă.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Sortează activitățile după tipul de pregătire.
+  items:
+  - id: i1
+    text: Încălzirea înainte de repetiție
+  - id: i2
+    text: Alegerea unei intenții expresive pentru frază
+  - id: i3
+    text: Corectarea execuției unui fragment cu profesorul
+  - id: i4
+    text: Ascultarea atentă a frazării muzicale
+  categories:
+  - id: c1
+    text: pregătire fizică și tehnică
+  - id: c2
+    text: pregătire artistică
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Încălzirea și corectarea execuției țin de pregătirea fizică și tehnică; intenția expresivă și ascultarea muzicii țin de cea artistică.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Această lecție este o **schiță structurală**: nu predă tehnică de dans, ci organizarea pregătirii. Încălzirea se face înaintea fiecărei repetiții, iar la durere sau oboseală se oprește exercițiul; tehnica se lucrează doar cu un profesor de specialitate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: De ce se leagă fraza coregrafică de muzică încă din timpul repetițiilor?
+  options:
+  - id: a
+    text: Fraza urmărește frazarea muzicii, iar legarea o ajută să fie în timp și expresivă
+  - id: b
+    text: Muzica se adaugă abia pe scenă, deci repetițiile fără ea sunt suficiente
+    feedback: Fără muzică nu se exersează momentul și frazarea; surprizele de pe scenă pot strica execuția.
+    misconception: fraza-fara-muzica
+  - id: c
+    text: Muzica ascunde greșelile de execuție
+    feedback: Muzica nu corectează execuția; ea fixează ritmul și frazarea.
+  answer:
+    correct:
+    - a
+  on_correct: Legarea de muzică asigură sincronul și expresivitatea frazei.
+  review_card: true
+serves:
+- XI.CS.1.1

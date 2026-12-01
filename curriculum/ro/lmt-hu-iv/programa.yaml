@@ -1,0 +1,353 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (OMEN 5003/2014, annex 2), classes III-IV. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-hu-iv
+  country: RO
+  lang: hu
+  discipline: lmt
+  variant: minoritati
+  title: Magyar nyelv és irodalom (anyanyelv), IV. osztály (primar, clasa a IV-a)
+  grades:
+  - IV
+  hours_per_week:
+    IV: 5
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Magyar nyelv és irodalom, tanterv az anyanyelv oktatásához, III. és IV. osztály (Programa școlară pentru disciplina Limba și literatura maternă maghiară, clasele a III-a – a IV-a), anexa nr. 2 la OMEN 5003/02.12.2014
+    url: https://www.edums.ro/invprimar/LB.MAGHIARA%20III%20IV%202014.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014
+    edition_label: omen-5003-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full from the text of annex 2 to OMEN 5003/02.12.2014 (primary classes III-IV), as published on edums.ro; the copy was not compared with the Monitorul Oficial or the paper edition, and later orders may have replaced it. Competence wording is verbatim except: extraction spacing repaired, cedilla letters normalised, and obvious typos corrected where noted. Hours per week as stated in the presentation note. Content items are a condensation by the project of the 'Conținuturi' table. 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Lessons need review by a native speaker and a teacher of this programme. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Beszédértés különböző kommunikációs helyzetekben
+- id: CG.2
+  text: Szóbeli szövegalkotás különböző kommunikációs helyzetekben
+- id: CG.3
+  text: Az írott szöveg megértése különböző szövegkörnyezetben
+- id: CG.4
+  text: Írásbeli szövegalkotás különböző kommunikációs helyzetekben
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: A mindennapi beszédhelyzetekben elhangzó ismeretterjesztő és irodalmi szövegek globális értése
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Kifejezések, állandó szókapcsolatok (közmondások, szólások, szállóigék) megértése a hallott szövegben
+- id: IV.CS.1.3
+  cg: CG.1
+  text: A szövegek nyelvi megformálására való érzékenység
+- id: IV.CS.1.4
+  cg: CG.1
+  text: Az érthető és kifejező beszéd tudatosítása
+- id: IV.CS.1.5
+  cg: CG.1
+  text: Nyitott magatartás tanúsítása a kommunikáció iránt függetlenül a zavart kommunikációs csatornáktól
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Rövid leírás alkotása tárgyakról, élőlényekről, szereplőkről
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Rövid elbeszélő szöveg alkotása
+- id: IV.CS.2.3
+  cg: CG.2
+  text: A szövegek nyelvi megformálására való érzékenység kommunikációs helyzetek által
+- id: IV.CS.2.4
+  cg: CG.2
+  text: Kifejező, érthető és tudatos beszéd
+- id: IV.CS.2.5
+  cg: CG.2
+  text: Aktív részvétel a kommunikációban
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Egyszerű következtetések levonása olvasott szövegek alapján
+- id: IV.CS.3.2
+  cg: CG.3
+  text: A különböző típusú, műfajú és formájú szövegek elhatárolása
+- id: IV.CS.3.3
+  cg: CG.3
+  text: Különböző műfajú irodalmi szövegek sajátosságainak érzékelése
+- id: IV.CS.3.4
+  cg: CG.3
+  text: Az irodalmi és ismeretterjesztő szöveg iránti érdeklődés tanúsítása
+- id: IV.CS.4.1
+  cg: CG.4
+  text: Egyszerű funkcionális szövegek alkotása
+- id: IV.CS.4.2
+  cg: CG.4
+  text: Rövid leírás alkotása személyekről, állatokról, tárgyakról
+- id: IV.CS.4.3
+  cg: CG.4
+  text: Rövid elbeszélő szöveg alkotása
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Szóbeli kommunikáció
+  items:
+  - 'Formális és informális kommunikációs beszédhelyzetek: tudakozódás, információkérés és -adás, tanácsadás, érzelmek kifejezése, telefonálás'
+  - Véleménynyilvánítás, érvelés, cáfolás
+  - Mesék, történetek felidézése emlékezetből és saját szavakkal való elmesélése
+  - Nyelvtörők, találós kérdések, szólások, közmondások különböző kontextusokban való használata
+  - 'Szóbeli szövegalkotás: reprodukálás, mesélés, eseménybeszámoló, élménybeszámoló, véleménynyilvánítás, indoklás'
+  - Tárgyak, növények, állatok, személyek bemutatása különböző rendező elv érvényesítésével
+  - Események mesélése az időrendi és logikai sorrend betartásával
+- id: D2
+  area: Limbă și comunicare
+  title: Olvasás, szövegértés
+  items:
+  - A könyv mint kulturális termék
+  - 'Különböző típusú szövegek (minimum 800 szó): élményszerző, tudományos-ismeretterjesztő és dokumentum típusú szövegek'
+  - Folyamatos és nem folyamatos szövegek (ábrák, térképek, grafikus megjelenítések)
+  - 'Szövegek olvasása, értése és értelmezése: jegyzetelés, rövid tartalom írása, szereplők jellemzése'
+  - Verses szövegek képi jellemzői (költői képek, hasonlat, megszemélyesítés) és a lírai szöveg jelentése
+  - 'A szöveg nyelvi jellemzői: hangutánzó és hangulatfestő szavak, jelentésátvitel, a szavak stílusértéke'
+- id: D3
+  area: Limbă și comunicare
+  title: Írás, szövegalkotás
+  items:
+  - Az írásjelek helyes használata (kettőspont, idézőjel)
+  - Vázlatkészítés a követelmények betartásával
+  - Lényeges és lényegtelen információk megkülönböztetése
+  - 'Hosszabb terjedelmű szövegek alkotása: elbeszélő és leíró szöveg'
+  - 'Az elbeszélő fogalmazás tagolása: bevezetés, tárgyalás, befejezés; események leírása párbeszédes formában'
+  - 'Funkcionális szövegek alkotása: üdvözlet, magán jellegű levél, boríték címzése, hirdetés, jegyzet, olvasónapló'
+- id: D4
+  area: Limbă și comunicare
+  title: Nyelvi és helyesírási tartalmak
+  items:
+  - 'A szavak szerkesztettségének felismerése: tőszavak és szerkesztett szavak'
+  - Az oksági viszony kifejezésének nyelvi eszközei
+  - Kijelentő, kérdő, felkiáltó, felszólító mondatok és a velük végrehajtott beszédcselekvés
+  - Az állítás és tagadás komplexebb nyelvi lehetőségei; a „nem tényszerű” (feltételesség, lehetségesség) kifejezése
+  - 'Nyelvi illemtan: a szavak stílusértéke, a nyelvváltozatok használati színterei'
+  - 'Helyesírás: írásjelek, tulajdonnevek, számok, keltezés, egybeírás–különírás, igekötős igék, fokjel'
+concepte:
+- id: lmt.huiv-d1-1
+  domain: D1
+  title: 'Formális és informális kommunikációs beszédhelyzetek: tudakozódás, információkérés és -adás, tanácsadás, érzelmek kifejezése, telefonálás'
+  serves:
+  - IV.CS.1.4
+  - IV.CS.1.5
+  - IV.CS.2.4
+  - IV.CS.2.5
+  covers:
+  - D1.1
+- id: lmt.huiv-d1-2
+  domain: D1
+  title: Véleménynyilvánítás, érvelés, cáfolás
+  serves:
+  - IV.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.huiv-d1-1
+- id: lmt.huiv-d1-3
+  domain: D1
+  title: Mesék, történetek felidézése emlékezetből és saját szavakkal való elmesélése
+  serves:
+  - IV.CS.3.3
+  covers:
+  - D1.3
+  prerequisites:
+  - lmt.huiv-d1-2
+- id: lmt.huiv-d1-4
+  domain: D1
+  title: Nyelvtörők, találós kérdések, szólások, közmondások különböző kontextusokban való használata
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - lmt.huiv-d1-3
+- id: lmt.huiv-d1-5
+  domain: D1
+  title: 'Szóbeli szövegalkotás: reprodukálás, mesélés, eseménybeszámoló, élménybeszámoló, véleménynyilvánítás, indoklás'
+  serves:
+  - IV.CS.2.3
+  covers:
+  - D1.5
+  prerequisites:
+  - lmt.huiv-d1-4
+- id: lmt.huiv-d1-6
+  domain: D1
+  title: Tárgyak, növények, állatok, személyek bemutatása különböző rendező elv érvényesítésével
+  serves:
+  - IV.CS.4.2
+  covers:
+  - D1.6
+  prerequisites:
+  - lmt.huiv-d1-5
+- id: lmt.huiv-d1-7
+  domain: D1
+  title: Események mesélése az időrendi és logikai sorrend betartásával
+  serves:
+  - IV.CS.4.2
+  covers:
+  - D1.7
+  prerequisites:
+  - lmt.huiv-d1-6
+- id: lmt.huiv-d2-1
+  domain: D2
+  title: A könyv mint kulturális termék
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.1
+- id: lmt.huiv-d2-2
+  domain: D2
+  title: 'Különböző típusú szövegek (minimum 800 szó): élményszerző, tudományos-ismeretterjesztő és dokumentum típusú szövegek'
+  serves:
+  - IV.CS.3.2
+  - IV.CS.3.4
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.huiv-d2-1
+- id: lmt.huiv-d2-3
+  domain: D2
+  title: Folyamatos és nem folyamatos szövegek (ábrák, térképek, grafikus megjelenítések)
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.huiv-d2-2
+- id: lmt.huiv-d2-4
+  domain: D2
+  title: 'Szövegek olvasása, értése és értelmezése: jegyzetelés, rövid tartalom írása, szereplők jellemzése'
+  serves:
+  - IV.CS.1.1
+  - IV.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - lmt.huiv-d2-3
+- id: lmt.huiv-d2-5
+  domain: D2
+  title: Verses szövegek képi jellemzői (költői képek, hasonlat, megszemélyesítés) és a lírai szöveg jelentése
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - lmt.huiv-d2-4
+- id: lmt.huiv-d2-6
+  domain: D2
+  title: 'A szöveg nyelvi jellemzői: hangutánzó és hangulatfestő szavak, jelentésátvitel, a szavak stílusértéke'
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D2.6
+  prerequisites:
+  - lmt.huiv-d2-5
+- id: lmt.huiv-d3-1
+  domain: D3
+  title: Az írásjelek helyes használata (kettőspont, idézőjel)
+  serves:
+  - IV.CS.4.1
+  covers:
+  - D3.1
+- id: lmt.huiv-d3-2
+  domain: D3
+  title: Vázlatkészítés a követelmények betartásával
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.huiv-d3-1
+- id: lmt.huiv-d3-3
+  domain: D3
+  title: Lényeges és lényegtelen információk megkülönböztetése
+  serves:
+  - IV.CS.4.1
+  covers:
+  - D3.3
+  prerequisites:
+  - lmt.huiv-d3-2
+- id: lmt.huiv-d3-4
+  domain: D3
+  title: 'Hosszabb terjedelmű szövegek alkotása: elbeszélő és leíró szöveg'
+  serves:
+  - IV.CS.2.2
+  - IV.CS.4.3
+  covers:
+  - D3.4
+  prerequisites:
+  - lmt.huiv-d3-3
+- id: lmt.huiv-d3-5
+  domain: D3
+  title: 'Az elbeszélő fogalmazás tagolása: bevezetés, tárgyalás, befejezés; események leírása párbeszédes formában'
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - lmt.huiv-d3-4
+- id: lmt.huiv-d3-6
+  domain: D3
+  title: 'Funkcionális szövegek alkotása: üdvözlet, magán jellegű levél, boríték címzése, hirdetés, jegyzet, olvasónapló'
+  serves:
+  - IV.CS.4.1
+  covers:
+  - D3.6
+  prerequisites:
+  - lmt.huiv-d3-5
+- id: lmt.huiv-d4-1
+  domain: D4
+  title: 'A szavak szerkesztettségének felismerése: tőszavak és szerkesztett szavak'
+  serves:
+  - IV.CS.1.4
+  covers:
+  - D4.1
+- id: lmt.huiv-d4-2
+  domain: D4
+  title: Az oksági viszony kifejezésének nyelvi eszközei
+  serves:
+  - IV.CS.1.4
+  covers:
+  - D4.2
+  prerequisites:
+  - lmt.huiv-d4-1
+- id: lmt.huiv-d4-3
+  domain: D4
+  title: Kijelentő, kérdő, felkiáltó, felszólító mondatok és a velük végrehajtott beszédcselekvés
+  serves:
+  - IV.CS.1.4
+  covers:
+  - D4.3
+  prerequisites:
+  - lmt.huiv-d4-2
+- id: lmt.huiv-d4-4
+  domain: D4
+  title: Az állítás és tagadás komplexebb nyelvi lehetőségei; a „nem tényszerű” (feltételesség, lehetségesség) kifejezése
+  serves:
+  - IV.CS.1.4
+  covers:
+  - D4.4
+  prerequisites:
+  - lmt.huiv-d4-3
+- id: lmt.huiv-d4-5
+  domain: D4
+  title: 'Nyelvi illemtan: a szavak stílusértéke, a nyelvváltozatok használati színterei'
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D4.5
+  prerequisites:
+  - lmt.huiv-d4-4
+- id: lmt.huiv-d4-6
+  domain: D4
+  title: 'Helyesírás: írásjelek, tulajdonnevek, számok, keltezés, egybeírás–különírás, igekötős igék, fokjel'
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - lmt.huiv-d4-5

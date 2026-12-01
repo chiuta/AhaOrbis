@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-l2d-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-x-saluturi-001
+title: 'Saluturi: formal sau informal? (engleză, începători)'
+concepts:
+- lmo.l2dx-d1-1
+- lmo.l2dx-d3-2
+misconceptions:
+- id: un-salut
+  description: Elevul nu adaptează formula de salut sau de mulțumire la interlocutor și la situație.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Dimineața, o saluți pe profesoară. Ce spui?
+  options:
+  - id: a
+    text: Good morning, Ms Brown.
+  - id: b
+    text: Hiya, how's it going?
+    feedback: Foarte informal; îl folosești între prieteni.
+    misconception: un-salut
+  - id: c
+    text: Goodbye, Ms Brown!
+    feedback: Aceasta e o formulă de rămas-bun, nu de salut.
+    misconception: un-salut
+  answer:
+    correct:
+    - a
+  on_correct: '*Good morning* este un salut politicos potrivit într-un context școlar.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează formulele.
+  items:
+  - id: i1
+    text: Hi!
+  - id: i2
+    text: Hey, how's it going?
+  - id: i3
+    text: Good afternoon.
+  - id: i4
+    text: Nice to meet you.
+  categories:
+  - id: c1
+    text: informal
+  - id: c2
+    text: semi-formal
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Formulele diferă după relația dintre interlocutori.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Salutul se alege după **situație**: *Hi!* / *Hey!* între prieteni, *Good morning / afternoon / evening* când te adresezi unui adult sau într-un context formal; *Nice to meet you* când cunoști pe cineva. Pentru mulțumiri: *Thanks* (informal) și *Thank you very much* (semi-formal).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Cum îi mulțumești politicos unui profesor?
+  options:
+  - id: a
+    text: Thanks, mate!
+    feedback: Prea informal pentru profesor.
+    misconception: un-salut
+  - id: b
+    text: See you later, mate!
+    feedback: Este un rămas-bun, nu o mulțumire.
+    misconception: un-salut
+  - id: c
+    text: Thank you very much.
+  answer:
+    correct:
+    - c
+  on_correct: '*Thank you very much* este formula politicoasă.'
+  review_card: true
+serves:
+- X.CS.1.1

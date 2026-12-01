@@ -1,0 +1,157 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-improvizatie-313-xi
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Improvizație, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Improvizație, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 313 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 313
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 5 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 313) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched and where the text layer garbled glyphs. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Re-verified 2026-12-01 against the rendered pages 7123-7124: the content table has 4 domains (Scene de improvizație; Seria de jocuri/exerciții pentru scrierea creativă și construirea unei povești; Personajul în jocul/exercițiul de improvizație; Proiect de teatru de improvizație), every dash bullet an item; the earlier extraction had merged rows and column bleed."
+  hours_per_week:
+    XI: 1
+competente_generale:
+- id: CG.1
+  text: Utilizarea instrumentelor specifice Improvizației în situații scenice diverse dezvoltând imaginația și creativitatea
+- id: CG.2
+  text: Realizarea unor proiecte de teatru de improvizație exersând abilitățile de relaționare și comunicarea
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Utilizarea conștientă a mijloacelor de expresie corporală și vocală, generând dezvoltarea spontaneității
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Exersarea mijloacelor de expresie specifice artei actorului prin tehnici de improvizație
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Dezvoltarea comunicării și a gândirii critice utilizând mijloacele specifice improvizației
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Cooperarea eficientă cu partenerii de scenă, folosind ascultarea activă, acceptarea propunerilor și adaptarea la grup
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Realizarea unor proiecte de improvizație teatrală (scene, momente dramatice, secvențe colective), în care sunt valorificate abilitățile de relaționare cu partenerii de scenă
+domenii:
+- id: D1
+  area: Arte
+  title: Scene de improvizație
+  items:
+  - 'Jocul intelectual (intellectual game), propunere de elaborare a unui set de jocuri/exerciții: (Cuvinte rimate, Dă și preia-citind, New York, Proverbe, Rime/Mă gândesc la un cuvânt, Transformarea cuvintelor și alte jocuri/exerciții similare)'
+  - Vorbire neinteligibilă (Gibberish), propunere de elaborare a unui set de jocuri/exerciții
+  - Vorbire neinteligibilă/Introducere
+  - Vorbire neinteligibilă/Predare
+  - Vorbire neinteligibilă / Demonstrație
+  - Traducătorul de vorbire neinteligibilă
+  - Vorbire neinteligibilă/Joc de localizare și alte jocuri/exerciții similare)
+  - Improvizație non-verbală
+  - 'Improvizație verbală: construirea prin teme și rezolvarea lor a unui material dramaturgic nou, care poate fi organizat pe unități/situații în interiorul cărora se poate improviza la fiecare reluare'
+  - exerciții de exprimare, prin comunicare, a conținuturilor unor experiențe raționale și emoționale diverse – evenimente de zi cu zi, aventuri, întâmplări, povești de familie, sărbători ș.a.
+  - exerciții de improvizație, menite să permită manifestarea spiritului critic,
+  - tolerant, deschis și creativ în cadrul dialogului
+  - exerciții de stimulare a imaginației creatoare, corelată cu analiza critică a semnificațiilor unor întâmplări
+- id: D2
+  area: Arte
+  title: Seria de jocuri/exerciții pentru scrierea creativă și construirea unei povești
+  items:
+  - elaborarea unui set de jocuri/exerciții pentru construirea unei povești/scenariu- Improvizație pentru teatru-Viola Spolin (Poveste, Rime, Cântec, Crearea poeziei, Construirea unei povești și alte jocuri/exerciții similare)
+  - lumea înconjurătoare ca inspirație pentru scenariul dramatic, alți oameni, alte spații, alte universuri
+  - autori clasici în viziunea adolescentului de azi
+- id: D3
+  area: Arte
+  title: Personajul în jocul/exercițiul de improvizație
+  items:
+  - tipologii de oameni și personaje dramatice feminine și masculine ( figuri legendare, eroul-eroina, noneroul) pozitive și negative
+  - scenariul dramatic ca formă de conștientizare a problemelor sociale
+  - raport între gând, intenție și acțiune scenică
+  - explorarea resurselor personale (ritm interior, energie, sensibilitate)
+- id: D4
+  area: Arte
+  title: Proiect de teatru de improvizație
+  items:
+  - 'Organizarea unui proiect de teatru de improvizație: scenarii obținute în urma sesiunilor colective, propuneri de scenarii ce conțin colaje de exerciții de improvizație structurate în funcție de teme; scenarii obținute prin scriere creativă sau dramatizări'
+  - construcția proiectelor de improvizație
+  - stabilirea temei, scopului și structurii unui moment improvizat
+  - 'etape de lucru: brainstorming, selecție, repetiție, prezentare'
+  - construirea scenelor improvizate cu fir logic
+  - integrarea comunicării verbale și nonverbale în proiect
+  - folosirea spațiului scenic și a obiectelor
+  - prezentarea se va face cu public, iar scenariul va fi structurat pe unități/situații
+concepte:
+- id: tea.improvizatie-313-xi-d1-1
+  domain: D1
+  title: Scene de improvizație
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  - XI.CS.1.3
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+  - D1.7
+  - D1.8
+  - D1.9
+  - D1.10
+  - D1.11
+  - D1.12
+  - D1.13
+- id: tea.improvizatie-313-xi-d2-1
+  domain: D2
+  title: Seria de jocuri/exerciții pentru scrierea creativă și construirea unei povești
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.1
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  prerequisites:
+  - tea.improvizatie-313-xi-d1-1
+- id: tea.improvizatie-313-xi-d3-1
+  domain: D3
+  title: Personajul în jocul/exercițiul de improvizație
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  prerequisites:
+  - tea.improvizatie-313-xi-d2-1
+- id: tea.improvizatie-313-xi-d4-1
+  domain: D4
+  title: Proiect de teatru de improvizație
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.2
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  - D4.5
+  - D4.6
+  - D4.7
+  - D4.8
+  prerequisites:
+  - tea.improvizatie-313-xi-d3-1

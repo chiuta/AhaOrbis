@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-cs-stsoc-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-xi-primele-state-001
+title: Primele state românești medievale
+concepts:
+- ist.xi-d3-3
+misconceptions:
+- id: posada-an
+  description: Elevul atribuie bătălia de la Posada altui secol sau altui conducător.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Ordonează cronologic evenimentele.
+  items:
+  - id: e1
+    text: Bătălia de la Posada (1330)
+  - id: e2
+    text: Bătălia de la Nicopole (1396)
+  - id: e3
+    text: Căderea Constantinopolului (1453)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Posada (1330), Nicopole (1396) și căderea Constantinopolului (1453) apar în această ordine.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Care voievod muntean este asociat cu victoria de la Posada (1330) împotriva regelui Carol Robert de Anjou?
+  options:
+  - id: a
+    text: Basarab I
+  - id: b
+    text: Mihai Viteazul
+    feedback: Mihai Viteazul a domnit la sfârșitul secolului al XVI-lea.
+    misconception: posada-an
+  - id: c
+    text: Ștefan cel Mare
+    feedback: Ștefan cel Mare a fost domn al Moldovei în a doua jumătate a secolului al XV-lea.
+  answer:
+    correct:
+    - a
+  on_correct: Basarab I a învins armata maghiară a lui Carol Robert la Posada.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  prompt: 'În secolul al XIV-lea s-au constituit statele medievale românești extracarpatice: **Țara Românească**, în jurul lui **Basarab I**, și **Moldova**, în jurul lui **Bogdan I**. Ele s-au aflat între Regatul Ungariei, Polonia și, ulterior, Imperiul Otoman, iar diplomația și războiul le-au asigurat autonomia.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: De ce sunt importante sursele diplomatice și cronicile pentru studiul statelor medievale românești?
+  options:
+  - id: a
+    text: Pentru că arată doar ce au făcut domnitorii, fără context extern
+    feedback: Sursele diplomatice arată tocmai relațiile cu statele vecine.
+  - id: b
+    text: Pentru că permit compararea informațiilor din surse diferite
+  - id: c
+    text: Pentru că sunt singurele surse care există
+    feedback: Există și surse arheologice, iconografice și numismatice.
+  answer:
+    correct:
+    - b
+  on_correct: Compararea surselor ajută la formularea unor concluzii argumentate.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.2.1

@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-om-societate-040-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-jocul-de-rol-040-001
+title: Metode pentru educația prosocială
+concepts:
+- ped.v2a040xi-d2-3
+- ped.v2a040xi-d1-2
+misconceptions:
+- id: metode-prosociale
+  description: Elevul crede că educația prosocială se realizează prin memorare și reproducere, nu prin acțiune și exersare în roluri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Ce metodă îi ajută pe preșcolari să exerseze empatia, intrând în rolul unor personaje?
+  options:
+  - id: a
+    text: Jocul de rol
+  - id: b
+    text: Dictarea
+    feedback: Dictarea nu este o metodă specifică acestui nivel și scop.
+    misconception: metode-prosociale
+  - id: c
+    text: Recitarea poeziilor
+    feedback: Recitarea nu implică exersarea empatiei prin rol.
+    misconception: metode-prosociale
+  answer:
+    correct:
+    - a
+  on_correct: Jocul de rol permite exersarea comportamentelor prosociale.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește metoda cu exemplul din educația timpurie.
+  left:
+  - id: l1
+    text: Jocul de rol
+  - id: l2
+    text: Dramatizarea
+  - id: l3
+    text: Convorbirea după ilustrații
+  - id: l4
+    text: Jocul de creație
+  right:
+  - id: r1
+    text: copiii se prefac că sunt la cabinetul medical
+  - id: r2
+    text: copiii joacă o poveste cu marionete
+  - id: r3
+    text: discuție ghidată pornind de la imagini
+  - id: r4
+    text: copiii inventează o scenă după reguli proprii
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Metodele se aleg după vârstă și scop.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: 'În educația pentru societate se folosesc metode active: **jocul de rol**, **jocul de creație**, **dramatizarea**, **convorbirea după ilustrații**. Ele permit copiilor să exerseze **comportamente prosociale** (empatie, ajutor, toleranță) într-un cadru sigur.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Educatoarea propune copiilor o scenă în care un personaj ajută un coleg. Ce urmărește?
+  options:
+  - id: a
+    text: Memorarea unui text lung despre prietenie
+    feedback: Scopul nu este memorarea.
+    misconception: metode-prosociale
+  - id: b
+    text: Exersarea comportamentului prosocial
+  - id: c
+    text: Evaluarea cu note a fiecărui copil
+    feedback: La acest nivel nu se evaluează cu note în acest scop.
+    misconception: metode-prosociale
+  answer:
+    correct:
+    - b
+  on_correct: Scena exersează ajutorul și empatia.
+  review_card: true
+serves:
+- XI.CS.1.2

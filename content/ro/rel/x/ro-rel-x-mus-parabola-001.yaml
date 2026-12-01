@@ -1,0 +1,119 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-mus-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-mus-parabola-001
+title: Principiile credinței și pildele din Coran
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: iman-cinci-stalpi
+  description: Elevul confundă cele șase principii ale credinței (iman) cu cei cinci stâlpi ai practicii islamice.
+- id: apoi-fara-legatura
+  description: Elevul crede că a crede în viața de apoi nu are legătură cu comportamentul din viața de zi cu zi.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Câte sunt principiile credinței (iman) în tradiția sunnită?
+  options:
+  - id: a
+    text: Cinci
+    feedback: Cinci sunt stâlpii practicii (mărturisirea, rugăciunea, postul, zekatul, pelerinajul), nu principiile credinței.
+    misconception: iman-cinci-stalpi
+  - id: b
+    text: Șase
+  - id: c
+    text: Trei
+    feedback: Tradiția sunnită enumeră șase principii ale credinței.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: sunt șase principii ale credinței.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care dintre acestea este un principiu al credinței (iman)?
+  options:
+  - id: a
+    text: Postul în luna Ramadan
+    feedback: Postul este unul dintre cei cinci stâlpi ai practicii, nu un principiu al credinței.
+    misconception: iman-cinci-stalpi
+  - id: b
+    text: Pelerinajul la Mecca
+    feedback: Pelerinajul este un stâlp al practicii, nu un principiu al credinței.
+    misconception: iman-cinci-stalpi
+  - id: c
+    text: Credința în cărțile revelate
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: credința în cărțile revelate este unul dintre cele șase principii.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'În tradiția sunnită, **principiile credinței (iman)** sunt șase: credința în Allah, în îngeri, în cărțile revelate, în trimiși (profeți), în Ziua de Apoi și în destin (qadar). Ele se deosebesc de cei **cinci stâlpi** ai practicii. Coranul explică multe învățături prin **pilde (emsal)**, adică comparații. În **Surat al-Baqara 2:261**, cel care dăruiește pe calea lui Allah este comparat cu un bob care face șapte spice, iar în fiecare spic se află o sută de boabe.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce învățătură transmite pilda boabelor din Coran, 2:261?
+  options:
+  - id: a
+    text: Că agricultura este singura ocupație permisă
+    feedback: Pilda folosește agricultura ca imagine, nu ca regulă de viață.
+  - id: b
+    text: Că averea nu trebuie folosită niciodată
+    feedback: Pilda vorbește despre dăruirea averii, nu despre a o evita.
+  - id: c
+    text: Că dăruirea pe calea lui Allah este răsplătită
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: pilda arată cât de mult poate crește binele făcut.'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Cum se leagă credința în viața de apoi de comportamentul nostru?
+  options:
+  - id: a
+    text: Știm că răspundem pentru fapte și suntem îndemnați la bine
+  - id: b
+    text: Nu are nicio legătură cu faptele de zi cu zi
+    feedback: Programa leagă credința în viața de apoi de modul în care ne comportăm.
+    misconception: apoi-fara-legatura
+  - id: c
+    text: Ne face indiferenți față de viața de aici
+    feedback: Credința în viața de apoi îndeamnă la faptă bună aici.
+    misconception: apoi-fara-legatura
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: credința în viața de apoi influențează comportamentul.'
+  review_card: true
+serves:
+- X.CS.1.1

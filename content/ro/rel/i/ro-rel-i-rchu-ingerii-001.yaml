@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-hu-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z6rchui-d1-2
+id: ro-rel-i-rchu-ingerii-001
+title: Îngerii – Îngerul meu păzitor
+misconceptions:
+- id: ingeri-biserica
+  description: Elevul amestecă temele domeniului întâi.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care temă din domeniul „Să cunoaștem lumea creată de Dumnezeu” al clasei I vorbește despre îngeri?
+  options:
+  - id: a
+    text: Biserica – casa lui Dumnezeu
+    feedback: Aceasta e altă temă a domeniului.
+    misconception: ingeri-biserica
+  - id: b
+    text: Îngerii – Îngerul meu păzitor
+  - id: c
+    text: Isus – învățătorul nostru
+    misconception: ingeri-biserica
+    feedback: Aceasta este o altă temă a aceluiași domeniu, nu tema despre îngeri.
+  answer:
+    correct:
+    - b
+  on_correct: Tema este „Îngerii – Îngerul meu păzitor”.
+  serves:
+  - I.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele clasei I în domeniul lor.
+  items:
+  - id: i1
+    text: Cei care au grijă de mine
+  - id: i2
+    text: Isus iubește copiii
+  - id: i3
+    text: Biserica – casa lui Dumnezeu
+  - id: i4
+    text: Copilăria lui Isus
+  categories:
+  - id: c1
+    text: Să cunoaștem lumea creată de Dumnezeu
+  - id: c2
+    text: Suntem fii ai lui Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Primul domeniu cuprinde temele „Cei care au grijă de mine” și „Biserica – casa lui Dumnezeu”; al doilea, temele „Isus iubește copiii” și „Copilăria lui Isus”.
+  serves:
+  - I.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În clasa I, domeniul **Să cunoaștem lumea creată de Dumnezeu** are temele: Cei care au grijă de mine, Îngerii – Îngerul meu păzitor, Biserica – casa lui Dumnezeu și Isus – învățătorul nostru.'
+  serves:
+  - I.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Câte teme are acest domeniu în clasa I?
+  options:
+  - id: a
+    text: Patru
+  - id: b
+    text: Două
+    feedback: Programa numește patru teme.
+  - id: c
+    text: Șase
+    feedback: Programa numește patru teme.
+  answer:
+    correct:
+    - a
+  on_correct: Domeniul are patru teme.
+  serves:
+  - I.CS.3.2
+serves:
+- I.CS.3.2

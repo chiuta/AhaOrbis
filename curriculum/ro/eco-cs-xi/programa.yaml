@@ -1,0 +1,157 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-eco-cs-xi
+  country: RO
+  lang: ro
+  discipline: eco
+  variant: cs
+  title: Economie și educație antreprenorială, clasa a XI-a (CS fix, filiera tehnologică, profilul servicii)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 090: Programa școlară pentru disciplina Economie și educație antreprenorială, clasa a XI-a (CS fix, filiera tehnologică, profilul servicii); clasa a X-a CDEOȘ (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_090_Economie_Ed_antreprenoriala_CS_XI.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 090 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table. 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The annex also covers a class-X optional (CDEOȘ) from the național offer, which is not modelled. Lessons are AI-drafted and unreviewed.
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice disciplinelor socio-umane pentru organizarea demersurilor de cunoaștere și explicare a unor fapte, evenimente, procese din viața personală și comunitară
+- id: CG.2
+  text: Raportarea critică la fapte, evenimente, idei, procese din viața personală și a diferitelor grupuri și comunități, prin utilizarea unor achiziții specifice domeniului social
+- id: CG.3
+  text: Aplicarea cunoștințelor specifice disciplinelor socio-umane în rezolvarea unor probleme teoretice și practice, atât în mod individual cât și prin cooperarea cu ceilalți
+- id: CG.4
+  text: Manifestarea unui comportament social, civic și economic activ și responsabil, adecvat unei lumi în schimbare
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Caracterizarea menajurilor ca agenți economici, prin analiza nevoilor și resurselor specifice*
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Explicarea formelor de proprietate și a implicațiilor acestora în activitatea economică și în deciziile financiare personale*
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Analizarea surselor de venituri și a structurii cheltuielilor, în vederea fundamentării deciziilor financiare responsabile*
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Evaluarea critică a necesității și oportunității contractării de credite, analizând condițiile de creditare și implicațiile financiare*
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Aplicarea principiilor de gestionare a riscurilor prin utilizarea adecvată a instrumentelor de asigurare*
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Proiectarea unui plan de economisire și investiție personală, utilizând instrumente de planificare financiară*
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Dezvoltarea calităților și competențelor antreprenoriale necesare pentru succesul în afaceri și în viața personală*
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Evaluarea oportunităților și riscurilor legate de inițierea și gestionarea unei afaceri*
+domenii:
+- id: D1
+  area: om-societate
+  title: Menajurile
+  items:
+  - Caracteristici ale menajurilor; nevoi și resurse specifice
+  - Proprietatea și tipurile de proprietate
+  - Surse de venituri și obiective de cheltuieli
+  - Economiile
+  - Credite pentru persoane fizice; condiții de creditare
+  - Riscuri și asigurarea persoanelor contra riscurilor; tipuri de asigurări
+- id: D2
+  area: om-societate
+  title: Întreprinzătorul
+  items:
+  - Calități și competențe ale întreprinzătorului de succes
+  - Oportunități și riscuri la înființarea și gestionarea unei firme; analiza SWOT
+  - Condițiile înființării unei firme (aspecte economice, juridice, fiscale)
+concepte:
+- id: eco.u5ecoxi-d1-1
+  domain: D1
+  title: Caracteristici ale menajurilor; nevoi și resurse specifice
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: eco.u5ecoxi-d1-2
+  domain: D1
+  title: Proprietatea și tipurile de proprietate
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - eco.u5ecoxi-d1-1
+- id: eco.u5ecoxi-d1-3
+  domain: D1
+  title: Surse de venituri și obiective de cheltuieli
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - eco.u5ecoxi-d1-2
+- id: eco.u5ecoxi-d1-4
+  domain: D1
+  title: Economiile
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - eco.u5ecoxi-d1-3
+- id: eco.u5ecoxi-d1-5
+  domain: D1
+  title: Credite pentru persoane fizice; condiții de creditare
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - eco.u5ecoxi-d1-4
+- id: eco.u5ecoxi-d1-6
+  domain: D1
+  title: Riscuri și asigurarea persoanelor contra riscurilor; tipuri de asigurări
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - eco.u5ecoxi-d1-5
+- id: eco.u5ecoxi-d2-1
+  domain: D2
+  title: Calități și competențe ale întreprinzătorului de succes
+  serves:
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D2.1
+- id: eco.u5ecoxi-d2-2
+  domain: D2
+  title: Oportunități și riscuri la înființarea și gestionarea unei firme; analiza SWOT
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - eco.u5ecoxi-d2-1
+- id: eco.u5ecoxi-d2-3
+  domain: D2
+  title: Condițiile înființării unei firme (aspecte economice, juridice, fiscale)
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D2.3
+  prerequisites:
+  - eco.u5ecoxi-d2-2

@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-matinfo-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-x-matinfo-001
+title: 'Numere complexe: modulul unui număr'
+concepts:
+- mat.x-d3-1
+misconceptions:
+- id: modul-suma
+  description: Elevul calculează $|a+bi|$ ca $a+b$, în loc de $\sqrt{a^2+b^2}$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.3
+  difficulty: 1
+  prompt: Care este modulul numărului complex $z=3+4i$?
+  options:
+  - id: a
+    text: $7$
+    feedback: 'Modulul nu este suma $a+b$: $|z|=\sqrt{a^2+b^2}$.'
+    misconception: modul-suma
+  - id: b
+    text: $25$
+    feedback: $25$ este $a^2+b^2$; mai trebuie extrasă rădăcina pătrată.
+  - id: c
+    text: $5$
+  answer:
+    correct:
+    - c
+  on_correct: $|z|=\sqrt{9+16}=5$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.3
+  difficulty: 2
+  prompt: Care este modulul numărului $z=5+12i$?
+  answer:
+    value: 13
+  verify:
+    sympy: (5**2+12**2)**0.5
+  hints:
+  - Aplică $|z|=\sqrt{a^2+b^2}$.
+  on_correct: $|z|=\sqrt{25+144}=\sqrt{169}=13$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: Modulul numărului complex $z=a+bi$, cu $a,b\in\mathbb{R}$, este $|z|=\sqrt{a^2+b^2}$, adică distanța de la origine la punctul de coordonate $(a,b)$.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.3
+  difficulty: 2
+  prompt: Care este modulul numărului $z=6+8i$?
+  answer:
+    value: 10
+  verify:
+    sympy: (6**2+8**2)**0.5
+  hints:
+  - Calculează $6^2+8^2$ și extrage rădăcina pătrată.
+  on_correct: $|z|=\sqrt{36+64}=10$.
+  review_card: true
+serves:
+- X.CS.1.3
+- X.CS.2.3

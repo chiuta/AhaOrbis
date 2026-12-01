@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-viii-delta-dunarii-brate-001
+title: Brațele Deltei Dunării
+lang: ro
+programme: ro-geo-gimnaziu-viii
+grade: VIII
+concepts:
+- geo.viii-d3-2
+serves:
+- VIII.CS.1.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: delta-brate
+  description: Elevul nu știe unde se varsă Dunărea și alege altă mare.
+steps:
+- id: s1
+  type: match
+  phase: hook
+  serves:
+  - VIII.CS.1.2
+  difficulty: 2
+  prompt: Potrivește brațul cu caracteristica.
+  left:
+  - id: l1
+    text: Chilia
+  - id: l2
+    text: Sulina
+  - id: l3
+    text: Sfântu Gheorghe
+  right:
+  - id: r1
+    text: brațul nordic, cu cel mai mare debit
+  - id: r2
+    text: brațul mijlociu, canalizat
+  - id: r3
+    text: brațul sudic
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Cele trei brațe principale sunt Chilia (nord), Sulina (mijloc) și Sfântu Gheorghe (sud).
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.1.2
+  difficulty: 1
+  prompt: Unde se varsă Dunărea?
+  options:
+  - id: a
+    text: în Marea Neagră
+  - id: b
+    text: în Marea Mediterană
+    feedback: Dunărea se varsă în Marea Neagră, nu în Mediterană.
+    misconception: delta-brate
+  - id: c
+    text: în Marea Adriatică
+    feedback: Dunărea se varsă în Marea Neagră, nu în Adriatica.
+  answer:
+    correct:
+    - a
+  on_correct: Dunărea se varsă în Marea Neagră, unde formează Delta Dunării.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.1.2
+  prompt: Delta Dunării este formată din **trei brațe principale** — Chilia, Sulina și Sfântu Gheorghe — și este rezervație a biosferei.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VIII.CS.1.2
+  difficulty: 2
+  prompt: Care este statutul Deltei Dunării?
+  options:
+  - id: a
+    text: zonă industrială cu port și șantiere navale
+    feedback: Delta este o zonă naturală protejată, nu o zonă industrială.
+  - id: b
+    text: câmpie agricolă destinată culturilor de cereale
+    feedback: Delta este o zonă umedă protejată, nu o câmpie agricolă.
+  - id: c
+    text: rezervație a biosferei
+  answer:
+    correct:
+    - c
+  on_correct: Delta Dunării este rezervație a biosferei, deci o zonă protejată.
+  review_card: true

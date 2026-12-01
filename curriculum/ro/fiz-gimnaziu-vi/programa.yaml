@@ -1,0 +1,363 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-fiz-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: fiz
+  variant: gimnaziu
+  title: Fizică, clasa a VI-a, gimnaziu
+  grades:
+  - VI
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Fizică, clasele a VI-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: http://www.isjbacau.ro/compartiment-curriculum/fizica/arhiva/an-scolar-2018-2019/programa-scolara-pentru-disciplina-fizica-clasa-a-vi-a/programa-scolara-pentru-disciplina-fizica-clasele-a-vi-a-a-vii-a-si-a-viii-a/at_download/file
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VI are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note (the copy states 2 per week). Domain and item titles are the project's condensation of the content tables, not re-checked item by item; concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 4/5. The 2017 text may have been superseded since. Re-verified 2026-12-01 against the source text (class VI content table): every content line (5+17+7+9+4) now carries the official wording (previously condensed titles); domain 2 is headed Fenomene mecanice as in the table; concepts keep their ids and cover the lines that teach them."
+  hours_per_week:
+    VI: 2
+competente_generale:
+- id: CG.1
+  text: Investigarea științifică structurată, în principal experimentală, a unor fenomene fizice simple, perceptibile
+- id: CG.2
+  text: Explicarea științifică a unor fenomene fizice simple și a unor aplicații tehnice ale acestora
+- id: CG.3
+  text: Interpretarea unor date și informații, obținute experimental sau din alte surse, privind fenomene fizice simple și aplicații tehnice ale acestora
+- id: CG.4
+  text: Rezolvarea de probleme/situații problemă prin metode specifice fizicii
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Explorarea proprietăților și fenomenelor fizice în cadrul unor investigații simple
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Folosirea unor metode de înregistrare și reprezentare a datelor experimentale
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Formularea unor concluzii simple pe baza datelor experimentale obținute în cadrul investigațiilor științifice
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Identificarea în natură și în aplicații tehnice uzuale a fenomenelor fizice studiate
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Descrierea calitativă a unor fenomene fizice simple identificate în natură și în aplicații tehnice uzuale
+- id: VI.CS.2.3
+  cg: CG.2
+  text: Respectarea regulilor stabilite pentru protecția propriei persoane, a celorlalți și a mediului în timpul utilizării diferitelor instrumente, aparate, dispozitive
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Extragerea de date și informații științifice relevante din observații proprii
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Organizarea datelor experimentale în diferite forme simple de prezentare
+- id: VI.CS.3.3
+  cg: CG.3
+  text: Formularea unor concluzii simple cu privire la datele obținute și la evoluția propriei experiențe de învățare
+- id: VI.CS.4.1
+  cg: CG.4
+  text: Utilizarea unor mărimi fizice și a unor principii, teoreme, legi, modele fizice pentru a răspunde la întrebări/probleme care necesită cunoaștere factuală
+- id: VI.CS.4.2
+  cg: CG.4
+  text: Folosirea unor modele simple în rezolvarea de probleme simple / situații problemă experimentale
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Concepte de bază în fizică
+  items:
+  - Ce este fizica?
+  - Fenomen fizic. Mărimi fizice, unități de măsură, multiplii și submultiplii unităților de măsură
+  - Măsurarea directă a lungimii, ariei, volumului și a intervalului de timp
+  - Erori de măsurare, surse de erori, înregistrarea datelor într-un tabel, calcularea valorii medii și a erorii absolute medii, scrierea rezultatului măsurării unei mărimi fizice
+  - Determinarea indirectă a ariei și a volumului
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Fenomene mecanice
+  items:
+  - Corp. Mobil. Reper. Sistem de referință
+  - Mișcare și repaus. Traiectorie
+  - Distanța parcursă. Durata mișcării
+  - Viteza medie. Unități de măsură. Caracteristicile vitezei (direcție, sens)
+  - Mișcarea rectilinie uniformă. Reprezentarea grafică a mișcării
+  - Punerea în mișcare și oprirea unui corp. Accelerația medie; unitate de măsură.
+  - 'Extindere: Mișcarea rectilinie uniform variată (descriere calitativă)'
+  - Inerția, proprietate generală a corpurilor
+  - Masa, măsură a inerției. Unități de măsură
+  - Măsurarea directă a masei corpurilor, cântărirea
+  - Densitatea corpurilor, unitate de măsură. Determinarea densității
+  - Interacțiunea, efectele interacțiunii
+  - Forța, măsură a interacțiunii
+  - Exemple de forțe (greutatea, forța de frecare, forța elastică)
+  - Unitate de măsură
+  - Măsurarea forțelor, dinamometrul
+  - Relația dintre masă și greutate
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Fenomene termice
+  items:
+  - Stare termică, echilibru termic, temperatura. Contact termic
+  - Măsurarea temperaturii. Scări de temperatură
+  - Modificarea stării termice.
+  - Încălzire, răcire (transmiterea căldurii)
+  - Dilatare/ contracție.
+  - Transformări de stare de agregare
+  - Aplicații (anomalia termică a apei, circuitul apei în natură)
+- id: D4
+  area: Matematică și științe ale naturii
+  title: Fenomene electrice și magnetice
+  items:
+  - Magneți, interacțiuni între magneți, poli magnetici
+  - Magnetismul terestru. Busola
+  - Structura atomică a substanței. Fenomenul de electrizare (experimental), sarcină electrică
+  - Fulgerul. Curent electric
+  - Generatoare, consumatori, circuite electrice
+  - Conductoare și izolatoare electrice
+  - Circuitul electric simplu. Elemente de circuit, simboluri
+  - Gruparea becurilor în serie și paralel
+  - Norme de protecție împotriva electrocutării (din cauze naturale - fulgerul, trăsnetul; din cauze artificiale - surse de tensiune)
+- id: D5
+  area: Matematică și științe ale naturii
+  title: Fenomene optice
+  items:
+  - 'Lumina: surse de lumină, corpuri transparente, translucide, opace'
+  - Propagarea rectilinie a luminii. Viteza luminii
+  - 'Umbra. Extindere: Producerea eclipselor'
+  - 'Devierea fasciculelor de lumină: reflexia și refracția (experimental, descriere calitativă)'
+concepte:
+- id: fiz.d1-1
+  domain: D1
+  title: Introducere în studiul fizicii
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.1
+- id: fiz.d1-2
+  domain: D1
+  title: Mărimi fizice, unități de măsură, multipli și submultipli
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - fiz.d1-1
+- id: fiz.d1-3
+  domain: D1
+  title: Măsurarea directă a lungimii, ariei, volumului și a intervalelor de timp
+  serves:
+  - VI.CS.1.2
+  - VI.CS.3.2
+  covers:
+  - D1.3
+  prerequisites:
+  - fiz.d1-2
+- id: fiz.d1-4
+  domain: D1
+  title: Erori de măsurare și surse de erori
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D1.4
+  prerequisites:
+  - fiz.d1-3
+- id: fiz.d1-5
+  domain: D1
+  title: Determinarea indirectă a ariei și a volumului
+  serves:
+  - VI.CS.4.1
+  covers:
+  - D1.5
+  prerequisites:
+  - fiz.d1-4
+- id: fiz.d2-1
+  domain: D2
+  title: Mișcare și repaus; reper, sistem de referință, traiectorie
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.1
+  - D2.2
+- id: fiz.d2-2
+  domain: D2
+  title: Viteza medie; mișcarea rectilinie uniformă
+  serves:
+  - VI.CS.4.1
+  - VI.CS.4.2
+  covers:
+  - D2.3
+  - D2.4
+  - D2.5
+  - D2.6
+  - D2.7
+  prerequisites:
+  - fiz.d2-1
+- id: fiz.d2-3
+  domain: D2
+  title: Inerția și masa; măsurarea masei
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.8
+  - D2.9
+  - D2.10
+  prerequisites:
+  - fiz.d2-2
+- id: fiz.d2-4
+  domain: D2
+  title: Densitatea
+  serves:
+  - VI.CS.4.1
+  covers:
+  - D2.11
+  prerequisites:
+  - fiz.d2-3
+- id: fiz.d2-5
+  domain: D2
+  title: Interacțiunea și forța; măsurarea forțelor cu dinamometrul
+  serves:
+  - VI.CS.1.2
+  - VI.CS.2.3
+  covers:
+  - D2.12
+  - D2.13
+  - D2.15
+  - D2.16
+  prerequisites:
+  - fiz.d2-4
+- id: fiz.d2-6
+  domain: D2
+  title: Greutatea, frecarea, forța elastică; relația dintre masă și greutate
+  serves:
+  - VI.CS.4.2
+  covers:
+  - D2.14
+  - D2.17
+  prerequisites:
+  - fiz.d2-5
+- id: fiz.d3-1
+  domain: D3
+  title: Stare termică și temperatură; scări de temperatură
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D3.1
+  - D3.2
+- id: fiz.d3-2
+  domain: D3
+  title: Încălzirea și răcirea; transferul de căldură
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D3.3
+  - D3.4
+  prerequisites:
+  - fiz.d3-1
+- id: fiz.d3-3
+  domain: D3
+  title: Dilatarea și contracția
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - fiz.d3-2
+- id: fiz.d3-4
+  domain: D3
+  title: Schimbări ale stării de agregare
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D3.6
+  - D3.7
+  prerequisites:
+  - fiz.d3-3
+- id: fiz.d4-1
+  domain: D4
+  title: Magneți și interacțiunea lor; busola
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D4.1
+  - D4.2
+- id: fiz.d4-2
+  domain: D4
+  title: Electrizarea; sarcina electrică; fulgerul
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D4.3
+  - D4.4
+  prerequisites:
+  - fiz.d4-1
+- id: fiz.d4-3
+  domain: D4
+  title: Curentul electric; generatoare, consumatori, circuite
+  serves:
+  - VI.CS.2.2
+  - VI.CS.2.1
+  covers:
+  - D4.4
+  - D4.5
+  prerequisites:
+  - fiz.d4-2
+- id: fiz.d4-4
+  domain: D4
+  title: Conductoare și izolatoare
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D4.6
+  prerequisites:
+  - fiz.d4-3
+- id: fiz.d4-5
+  domain: D4
+  title: Circuitul electric simplu; gruparea becurilor în serie și în paralel
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D4.7
+  - D4.8
+  prerequisites:
+  - fiz.d4-4
+- id: fiz.d4-6
+  domain: D4
+  title: Norme de protecție împotriva electrocutării
+  serves:
+  - VI.CS.3.3
+  covers:
+  - D4.9
+  prerequisites:
+  - fiz.d4-5
+- id: fiz.d5-1
+  domain: D5
+  title: Surse de lumină; corpuri transparente, translucide și opace
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D5.1
+- id: fiz.d5-2
+  domain: D5
+  title: Propagarea rectilinie a luminii; umbre și eclipse
+  serves:
+  - VI.CS.2.3
+  - VI.CS.4.2
+  covers:
+  - D5.2
+  - D5.3
+  prerequisites:
+  - fiz.d5-1
+- id: fiz.d5-3
+  domain: D5
+  title: Reflexia și refracția luminii (calitativ)
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D5.4
+  prerequisites:
+  - fiz.d5-2

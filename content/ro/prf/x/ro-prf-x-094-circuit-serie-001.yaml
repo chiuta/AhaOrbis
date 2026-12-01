@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-electromecanica-feroviar-94-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-094-circuit-serie-001
+title: Rezistoare în serie și curentul din circuit
+concepts:
+- prf.094x-d1-5
+misconceptions:
+- id: serie-paralel
+  description: Elevul nu reține că în serie rezistențele se adună și folosește altă operație (produs, medie) sau amestecă mărimile.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Cum se calculează rezistența echivalentă a două rezistoare legate în serie?
+  options:
+  - id: a
+    text: Se înmulțește fiecare cu tensiunea
+    feedback: Tensiunea nu intră în calculul rezistenței echivalente.
+    misconception: serie-paralel
+  - id: b
+    text: Se adună rezistențele
+  - id: c
+    text: Se face media rezistențelor
+    feedback: Media nu are sens fizic aici; în serie rezistențele se adună.
+    misconception: serie-paralel
+  answer:
+    correct:
+    - b
+  on_correct: 'În serie: $R_e = R_1 + R_2$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Două rezistoare de **10 Ω** și **20 Ω** sunt legate în serie la **60 V**. Câți **A** circulă prin circuit?
+  answer:
+    value: 2
+  verify:
+    sympy: 60/(10+20)
+  hints:
+  - Mai întâi calculează rezistența echivalentă.
+  on_correct: $R_e = 30$ Ω, deci $I = 60/30 = 2$ A.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: În **serie**, curentul este **același** prin toate elementele, iar tensiunile se **adună**; $R_e = R_1 + R_2$.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce se păstrează constant într-un circuit cu rezistoare în serie?
+  options:
+  - id: a
+    text: Intensitatea curentului
+  - id: b
+    text: Tensiunea pe fiecare rezistor
+    feedback: Tensiunile se repartizează în funcție de rezistențe.
+  - id: c
+    text: Rezistența fiecărui rezistor, dar curentul diferă
+    feedback: Curentul este același în serie.
+  answer:
+    correct:
+    - a
+  on_correct: În serie, curentul este același.
+  review_card: true
+serves:
+- X.CS.1.1

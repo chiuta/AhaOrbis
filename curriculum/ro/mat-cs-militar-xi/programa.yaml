@@ -1,0 +1,440 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-cs-militar-xi
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: cs
+  title: Matematică, clasele IX–XII, filiera vocațională, profilul militar, specializarea matematică-informatică militară (TC+CS) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 4
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică, clasele a IX-a – a XII-a, trunchi comun și curriculum de specialitate (TC+CS), filiera vocațională, profilul militar, specializarea matematică-informatică militară – anexa nr. 29
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 29
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All 6 CG, all 36 CS of class XI, the weekly hours (TC+CS 4 h, from the presentation note) and the content table of class XI were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 29). Domains are the numbered themes of the content table; items are its 'x' bullets, cut where the text layer garbled formulas (mathematical symbols) and with footnote markers removed; the notes under the themes are not modelled. A theme without bullets is modelled as one item carrying its title. Concept-to-CS links are the project's own layer (assigned by topic: the last number of a CS code is the content theme, so a concept serves the CS of its own theme; no longer a rotation). Re-audited on 2026-12-01 against the page images (Monitorul Oficial p. 1147-1148): the formula bullets of themes 1, 4 and 5 were restored in linear notation (theme 5 has 5 bullets: the two fragments of the garbled limit formulas were removed and the formulas folded into the item 'Limite fundamentale'); 6 domains, 26 items."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar
+- id: CG.2
+  text: Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice
+- id: CG.4
+  text: Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Identificarea tipurilor de matrice și a proprietăților care le definesc, din diferite forme de scriere a acestora, în contexte matematice și aplicative
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Recunoașterea elementelor specifice unui sistem de ecuații liniare în diferite contexte
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Identificarea elementelor și relațiilor caracteristice dreptelor în planul cartezian (punct, pantă, ecuație, poziții relative), din enunțuri, reprezentări grafice sau seturi de date numerice
+- id: XI.CS.1.4
+  cg: CG.1
+  text: Identificarea proprietăților unor șiruri de numere reale (mărginire, monotonie, convergență) utilizând diferite moduri de descriere a acestora (tabele, grafice sau text)
+- id: XI.CS.1.5
+  cg: CG.1
+  text: Identificarea comportamentelor limită și a proprietăților de continuitate ale funcțiilor, din reprezentări grafice, tabele de valori sau expresii simbolice date
+- id: XI.CS.1.6
+  cg: CG.1
+  text: Identificarea relațiilor dintre derivată și proprietăți ale funcțiilor (monotonie, extreme, concavitate/convexitate, puncte de inflexiune), din reprezentări grafice, simbolice sau numerice
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Prelucrarea datelor organizate sub formă matriceală, prin operații de adunare, scădere și înmulțire sau prin determinanți, în diverse contexte
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Prelucrarea datelor numerice și a relațiilor dintre coeficienți pentru a determina condițiile de compatibilitate și structura soluțiilor unui sistem de ecuații liniare
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Prelucrarea datelor numerice și geometrice pentru a obține ecuația unei drepte, evidențiind relațiile dintre coeficienți, puncte și pante, din descrieri verbale, grafice sau algebrice
+- id: XI.CS.2.4
+  cg: CG.2
+  text: Prelucrarea datelor numerice sau simbolice asociate șirurilor de numere reale pentru a evidenția relații de variație, mărginire și comportament limită
+- id: XI.CS.2.5
+  cg: CG.2
+  text: Prelucrarea datelor numerice, grafice și simbolice pentru a evidenția comportamentul limită și proprietățile de continuitate ale funcțiilor reale
+- id: XI.CS.2.6
+  cg: CG.2
+  text: Prelucrarea unor informații numerice, simbolice și grafice pentru a evidenția rolul derivatei întâi și al derivatei a doua în descrierea comportamentului unei funcții (monotonie, puncte de extrem, concavitate/convexitate, puncte de inflexiune)
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Utilizarea regulilor de calcul pentru efectuarea operațiilor cu matrice și determinanți
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Aplicarea algoritmilor și metodelor de calcul în rezolvarea unui sistem de ecuații liniare
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Utilizarea unor rezultate specifice geometriei analitice în calcularea ariilor unor suprafețe plane în contexte variate
+- id: XI.CS.3.4
+  cg: CG.3
+  text: Utilizarea rezultatelor specifice limitelor de șiruri și a tehnicilor de prelucrare a termenilor generali pentru calcularea limitelor de șiruri
+- id: XI.CS.3.5
+  cg: CG.3
+  text: Utilizarea criteriilor cu șiruri și a limitelor fundamentale în calcularea limitelor de funcții
+- id: XI.CS.3.6
+  cg: CG.3
+  text: Utilizarea regulilor de derivare și a concluziilor teoremelor studiate în analizarea variației funcțiilor
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Exprimarea în limbaj simbolic a unui determinant utilizând definiția sau dezvoltarea acestuia în funcție de elementele unei linii/coloane
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Exprimarea în limbaj specific matematicii a etapelor de rezolvare a unui sistem de ecuații liniare dat
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Exprimarea în limbaj matematic a relațiilor geometrice și a proprietăților caracterizate prin ecuații ale dreptelor în planul cartezian
+- id: XI.CS.4.4
+  cg: CG.4
+  text: Exprimarea proprietăților numerice și a relațiilor de variație ale șirurilor de numere reale în limbaj specific analizei matematice
+- id: XI.CS.4.5
+  cg: CG.4
+  text: Exprimarea în limbaj matematic a proprietăților unei funcții continue pentru stabilirea semnului funcției și/sau a imaginii acesteia
+- id: XI.CS.4.6
+  cg: CG.4
+  text: Exprimarea, în limbaj matematic standardizat, a proprietăților funcțiilor derivabile și a concluziilor privind comportamentul acestora
+- id: XI.CS.5.1
+  cg: CG.5
+  text: Analizarea condițiilor de inversabilitate a unei matrice pătratice
+- id: XI.CS.5.2
+  cg: CG.5
+  text: Analizarea compatibilității unui sistem de ecuații liniare (rang, Kronecker–Capelli sau Rouché)
+- id: XI.CS.5.3
+  cg: CG.5
+  text: Analizarea pozițiilor relative a două drepte în plan (paralele, concurente) în diferite configurații
+- id: XI.CS.5.4
+  cg: CG.5
+  text: Analizarea unui șir folosind proprietățile de monotonie și mărginire pentru studiul convergenței acestuia
+- id: XI.CS.5.5
+  cg: CG.5
+  text: Analizarea comportamentului unei funcții în vecinătatea unui punct prin calcularea limitelor laterale
+- id: XI.CS.5.6
+  cg: CG.5
+  text: Interpretarea datelor din tabelul de variație a unei funcții reale și evidențierea celor mai importante rezultate (valori minime, valori maxime, intervale de monotonie și de convexitate/ concavitate, puncte de inflexiune)
+- id: XI.CS.6.1
+  cg: CG.6
+  text: Modelarea situațiilor de compatibilitate a unor ecuații matriceale folosind determinanți și matrice inversabile
+- id: XI.CS.6.2
+  cg: CG.6
+  text: Modelarea situațiilor practice (de exemplu, probleme de resurse, amestecuri, echilibru chimic) folosind sisteme de ecuații liniare
+- id: XI.CS.6.3
+  cg: CG.6
+  text: Modelarea situațiilor practice cu ajutorul conceptelor de geometrie analitică (distanțe, arii, coliniaritate)
+- id: XI.CS.6.4
+  cg: CG.6
+  text: Modelarea unor procese de creștere sau descreștere (de exemplu, amortizare, dobânzi, populație) prin șiruri numerice
+- id: XI.CS.6.5
+  cg: CG.6
+  text: Modelarea fenomenelor continue sau discontinue prin limite și funcții continue
+- id: XI.CS.6.6
+  cg: CG.6
+  text: Modelarea unor fenomene de variație continuă prin funcții (costuri, productivitate, optimizare)
+domenii:
+- id: D1
+  area: Matematică
+  title: Matrice. Determinanți
+  items:
+  - 'Matrice; mulțimi de matrice. Operații cu matrice: adunarea, înmulțirea, înmulțirea unei matrice cu un număr complex, ridicarea la putere a unei matrice pătratice; proprietăți'
+  - Noțiunea de permutare, compunerea permutărilor, proprietăți. Inversiuni, semnul unei permutări
+  - "Determinant de ordin n, n ∈ ℕ*, proprietăți"
+  - Matrice inversabilă. Ecuații matriceale
+- id: D2
+  area: Matematică
+  title: Sisteme de ecuații liniare
+  items:
+  - Sisteme de ecuații liniare, sisteme de tip Cramer
+  - 'Rangul unei matrice; studiul compatibilității și rezolvarea sistemelor de ecuații liniare: teorema Kronecker-Capelli, teorema lui Rouché'
+  - Metoda lui Gauss pentru rezolvarea sistemelor de ecuații liniare și a ecuațiilor matriceale
+- id: D3
+  area: Matematică
+  title: Elemente de geometrie analitică - drepte în planul cartezian
+  items:
+  - Panta unei drepte; unghiul a două drepte; condiții de paralelism și de perpendicularitate
+  - Ecuația unei drepte care trece printr-un punct dat și are panta dată; ecuația explicită a dreptei; ecuația unei drepte care trece prin două puncte date; ecuația generală a dreptei; condiția de coliniaritate a trei puncte în plan
+  - Distanța de la un punct la o dreaptă; aria unui triunghi
+- id: D4
+  area: Matematică
+  title: Mulțimea numerelor reale. Limite de șiruri
+  items:
+  - Mulțimea numerelor reale, mulțimi mărginite/nemărginite; dreapta reală încheiată; vecinătăți
+  - 'Limita unui șir: proprietăți, subșiruri, șiruri convergente/divergente, limitele șirurilor (n^α), n ≥ 1 și (q^n), n ≥ 1; trecerea la limită în inegalități'
+  - Operații cu șiruri convergente
+  - Criterii de existență a limitei unui șir (criteriul majorării – consecințe; criteriul cleștelui)
+  - Monotonie, mărginire, convergență; teorema lui Weierstrass (fără demonstrație); șirul cu termen general (1 + 1/n)^n, n ∈ ℕ*, numărul e; lim_{n→∞} (1 + x_n)^(1/x_n) = e, unde x_n → 0 și x_n ≠ 0, pentru orice n ∈ ℕ
+  - Operații cu șiruri care au limită; cazuri de nedeterminare
+- id: D5
+  area: Matematică
+  title: Limite de funcții. Continuitate
+  items:
+  - Punct de acumulare; punct izolat; limita unei funcții într-un punct (definiția cu șiruri); limite laterale
+  - "Operații cu limite de funcții, proprietăți; limitele funcțiilor uzuale, lecturi grafice"
+  - "Limite fundamentale: lim_{x→0} sin x / x = 1, lim_{x→0} (1 + x)^(1/x) = e, lim_{x→0} (a^x − 1) / x = ln a, a > 0, lim_{x→0} ln(1 + x) / x = 1, lim_{x→0} ((1 + x)^r − 1) / x = r, r ∈ ℝ"
+  - 'Continuitatea unei funcții într-un punct: criteriul cu șiruri, continuitate laterală, puncte de discontinuitate; continuitatea unei funcții pe o mulțime; operații cu funcții continue'
+  - Proprietatea valorilor intermediare; semnul unei funcții continue pe un interval de numere reale, studiul existenței soluțiilor unor ecuații în ℝ. Continuitatea inversei unei funcții bijective și continue (fără demonstrație)
+- id: D6
+  area: Matematică
+  title: Funcții derivabile
+  items:
+  - 'Derivata unei funcții într-un punct, derivate laterale, legătura dintre derivabilitate și continuitate, interpretare geometrică: tangenta la o curbă, puncte unghiulare, puncte de întoarcere'
+  - Funcții derivabile, derivatele funcțiilor uzuale studiate, operații cu funcții derivabile, reguli de derivare, derivate de ordin al II-lea
+  - Puncte de extrem ale unei funcții, teorema lui Fermat, teorema lui Rolle (fără demonstrație); șirul lui Rolle, teorema lui Lagrange, consecințe ale teoremei lui Lagrange, teoremele lui L’Hôpital (fără demonstrație)
+  - Studiul variației funcțiilor cu ajutorul derivatelor I și a II-a
+  - Aplicații ale derivatelor în contexte date de alte domenii
+concepte:
+- id: mat.xi-d1-1
+  domain: D1
+  title: 'Matrice; mulțimi de matrice. Operații cu matrice: adunarea, înmulțirea, înmulțirea unei matrice cu un număr complex, ridicarea la putere a unei matrice pătratice; proprietăți'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  - XI.CS.3.1
+  - XI.CS.5.1
+  covers:
+  - D1.1
+- id: mat.xi-d1-2
+  domain: D1
+  title: Noțiunea de permutare, compunerea permutărilor, proprietăți. Inversiuni, semnul unei permutări
+  serves:
+  - XI.CS.5.1
+  covers:
+  - D1.2
+  prerequisites:
+  - mat.xi-d1-1
+- id: mat.xi-d1-3
+  domain: D1
+  title: "Determinant de ordin n, n ∈ ℕ*, proprietăți"
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D1.3
+  prerequisites:
+  - mat.xi-d1-2
+- id: mat.xi-d1-4
+  domain: D1
+  title: Matrice inversabilă. Ecuații matriceale
+  serves:
+  - XI.CS.6.1
+  covers:
+  - D1.4
+  prerequisites:
+  - mat.xi-d1-3
+- id: mat.xi-d2-1
+  domain: D2
+  title: Sisteme de ecuații liniare, sisteme de tip Cramer
+  serves:
+  - XI.CS.1.2
+  - XI.CS.6.2
+  covers:
+  - D2.1
+- id: mat.xi-d2-2
+  domain: D2
+  title: 'Rangul unei matrice; studiul compatibilității și rezolvarea sistemelor de ecuații liniare: teorema Kronecker-Capelli, teorema lui Rouché'
+  serves:
+  - XI.CS.2.2
+  - XI.CS.4.2
+  - XI.CS.5.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mat.xi-d2-1
+- id: mat.xi-d2-3
+  domain: D2
+  title: Metoda lui Gauss pentru rezolvarea sistemelor de ecuații liniare și a ecuațiilor matriceale
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - mat.xi-d2-2
+- id: mat.xi-d3-1
+  domain: D3
+  title: Panta unei drepte; unghiul a două drepte; condiții de paralelism și de perpendicularitate
+  serves:
+  - XI.CS.3.3
+  - XI.CS.5.3
+  covers:
+  - D3.1
+- id: mat.xi-d3-2
+  domain: D3
+  title: Ecuația unei drepte care trece printr-un punct dat și are panta dată; ecuația explicită a dreptei; ecuația unei drepte care trece prin două puncte date; ecuația generală a dreptei; condiția de coliniaritate a trei puncte în plan
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.3
+  - XI.CS.4.3
+  covers:
+  - D3.2
+  prerequisites:
+  - mat.xi-d3-1
+- id: mat.xi-d3-3
+  domain: D3
+  title: Distanța de la un punct la o dreaptă; aria unui triunghi
+  serves:
+  - XI.CS.6.3
+  covers:
+  - D3.3
+  prerequisites:
+  - mat.xi-d3-2
+- id: mat.xi-d4-1
+  domain: D4
+  title: Mulțimea numerelor reale, mulțimi mărginite/nemărginite; dreapta reală încheiată; vecinătăți
+  serves:
+  - XI.CS.2.4
+  - XI.CS.4.4
+  covers:
+  - D4.1
+- id: mat.xi-d4-2
+  domain: D4
+  title: 'Limita unui șir: proprietăți, subșiruri, șiruri convergente/divergente, limitele șirurilor (n^α), n ≥ 1 și (q^n), n ≥ 1; trecerea la limită în inegalități'
+  serves:
+  - XI.CS.6.4
+  covers:
+  - D4.2
+  prerequisites:
+  - mat.xi-d4-1
+- id: mat.xi-d4-3
+  domain: D4
+  title: Operații cu șiruri convergente
+  serves:
+  - XI.CS.1.4
+  covers:
+  - D4.3
+  prerequisites:
+  - mat.xi-d4-2
+- id: mat.xi-d4-4
+  domain: D4
+  title: Criterii de existență a limitei unui șir (criteriul majorării – consecințe; criteriul cleștelui)
+  serves:
+  - XI.CS.3.4
+  covers:
+  - D4.4
+  prerequisites:
+  - mat.xi-d4-3
+- id: mat.xi-d4-5
+  domain: D4
+  title: Monotonie, mărginire, convergență; teorema lui Weierstrass (fără demonstrație); șirul cu termen general (1 + 1/n)^n, n ∈ ℕ*, numărul e; lim_{n→∞} (1 + x_n)^(1/x_n) = e, unde x_n → 0 și x_n ≠ 0, pentru orice n ∈ ℕ
+  serves:
+  - XI.CS.1.4
+  - XI.CS.3.4
+  - XI.CS.5.4
+  covers:
+  - D4.5
+  prerequisites:
+  - mat.xi-d4-4
+- id: mat.xi-d4-6
+  domain: D4
+  title: Operații cu șiruri care au limită; cazuri de nedeterminare
+  serves:
+  - XI.CS.3.4
+  covers:
+  - D4.6
+  prerequisites:
+  - mat.xi-d4-5
+- id: mat.xi-d5-1
+  domain: D5
+  title: Punct de acumulare; punct izolat; limita unei funcții într-un punct (definiția cu șiruri); limite laterale
+  serves:
+  - XI.CS.5.5
+  covers:
+  - D5.1
+- id: mat.xi-d5-2
+  domain: D5
+  title: "Operații cu limite de funcții, proprietăți; limitele funcțiilor uzuale, lecturi grafice"
+  serves:
+  - XI.CS.1.5
+  covers:
+  - D5.2
+  prerequisites:
+  - mat.xi-d5-1
+- id: mat.xi-d5-3
+  domain: D5
+  title: "Limite fundamentale: lim_{x→0} sin x / x = 1, lim_{x→0} (1 + x)^(1/x) = e, lim_{x→0} (a^x − 1) / x = ln a, a > 0, lim_{x→0} ln(1 + x) / x = 1, lim_{x→0} ((1 + x)^r − 1) / x = r, r ∈ ℝ"
+  serves:
+  - XI.CS.3.5
+  covers:
+  - D5.3
+  prerequisites:
+  - mat.xi-d5-2
+- id: mat.xi-d5-6
+  domain: D5
+  title: 'Continuitatea unei funcții într-un punct: criteriul cu șiruri, continuitate laterală, puncte de discontinuitate; continuitatea unei funcții pe o mulțime; operații cu funcții continue'
+  serves:
+  - XI.CS.3.5
+  - XI.CS.6.5
+  covers:
+  - D5.4
+  prerequisites:
+  - mat.xi-d5-3
+- id: mat.xi-d5-7
+  domain: D5
+  title: Proprietatea valorilor intermediare; semnul unei funcții continue pe un interval de numere reale, studiul existenței soluțiilor unor ecuații în ℝ. Continuitatea inversei unei funcții bijective și continue (fără demonstrație)
+  serves:
+  - XI.CS.1.5
+  - XI.CS.2.5
+  - XI.CS.4.5
+  covers:
+  - D5.5
+  prerequisites:
+  - mat.xi-d5-6
+- id: mat.xi-d6-1
+  domain: D6
+  title: 'Derivata unei funcții într-un punct, derivate laterale, legătura dintre derivabilitate și continuitate, interpretare geometrică: tangenta la o curbă, puncte unghiulare, puncte de întoarcere'
+  serves:
+  - XI.CS.1.6
+  - XI.CS.5.6
+  covers:
+  - D6.1
+- id: mat.xi-d6-2
+  domain: D6
+  title: Funcții derivabile, derivatele funcțiilor uzuale studiate, operații cu funcții derivabile, reguli de derivare, derivate de ordin al II-lea
+  serves:
+  - XI.CS.3.6
+  covers:
+  - D6.2
+  prerequisites:
+  - mat.xi-d6-1
+- id: mat.xi-d6-3
+  domain: D6
+  title: Puncte de extrem ale unei funcții, teorema lui Fermat, teorema lui Rolle (fără demonstrație); șirul lui Rolle, teorema lui Lagrange, consecințe ale teoremei lui Lagrange, teoremele lui L’Hôpital (fără demonstrație)
+  serves:
+  - XI.CS.2.6
+  covers:
+  - D6.3
+  prerequisites:
+  - mat.xi-d6-2
+- id: mat.xi-d6-4
+  domain: D6
+  title: Studiul variației funcțiilor cu ajutorul derivatelor I și a II-a
+  serves:
+  - XI.CS.4.6
+  - XI.CS.6.6
+  covers:
+  - D6.4
+  prerequisites:
+  - mat.xi-d6-3
+- id: mat.xi-d6-5
+  domain: D6
+  title: Aplicații ale derivatelor în contexte date de alte domenii
+  serves:
+  - XI.CS.3.6
+  covers:
+  - D6.5
+  prerequisites:
+  - mat.xi-d6-4

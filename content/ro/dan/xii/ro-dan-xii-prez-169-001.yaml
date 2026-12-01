@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-istoria-baletului-169-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-xii-prez-169-001
+title: Pașii pregătirii unei prezentări artistice
+concepts:
+- dan.cs-istoria-baletului-169-d1-1
+misconceptions:
+- id: comparatie-fara-criterii
+  description: Elevul compară două creații coregrafice doar după preferințe personale, fără criterii stabilite în prealabil.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele unei prezentări comparative despre două balete.
+  items:
+  - id: e5
+    text: Formularea concluziei
+  - id: e2
+    text: Alegerea a două creații care se pot compara
+  - id: e4
+    text: Compararea creațiilor după fiecare criteriu
+  - id: e1
+    text: Formularea întrebării de investigație
+  - id: e3
+    text: 'Stabilirea criteriilor: muzică, temă, coregrafie, context cultural'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Investigația pornește de la întrebare și creații, apoi criterii, comparație și concluzie.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Asociază fiecare trăsătură cu baletul căruia îi aparține.
+  items:
+  - id: i1
+    text: Willis, spirite ale fetelor moarte înainte de nuntă
+  - id: i2
+    text: Muzică de Piotr Ilici Ceaikovski
+  - id: i3
+    text: Premieră la Paris, în 1841
+  - id: i4
+    text: Coregrafie de Marius Petipa, premieră în 1890
+  categories:
+  - id: c1
+    text: Giselle
+  - id: c2
+    text: Frumoasa din pădurea adormită
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Giselle (1841, Paris) are willis ca personaje; Frumoasa din pădurea adormită (1890) este coregrafiată de Petipa pe muzica lui Ceaikovski.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: 'Această lecție este o **schiță structurală**: nu predă tehnică de dans, ci organizarea pregătirii. O comparație se face după **criterii** fixate înainte: muzică, temă, structura actelor, stilul coregrafic, contextul cultural și estetic (romantism, balet academic). Astfel concluzia se sprijină pe observații, nu pe impresii.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Care este un criteriu potrivit pentru compararea a două balete?
+  options:
+  - id: a
+    text: Care dintre cele două mi-a plăcut mai mult personal
+    feedback: Preferința personală nu este un criteriu verificabil; ea poate completa concluzia, nu o poate înlocui.
+    misconception: comparatie-fara-criterii
+  - id: b
+    text: Cât de lung este programul de sală al spectacolului
+    feedback: Lungimea programului nu spune nimic despre creația coregrafică.
+  - id: c
+    text: Contextul cultural și estetic în care a apărut creația
+  answer:
+    correct:
+    - c
+  on_correct: Contextul cultural și estetic poate fi observat și comparat pentru ambele creații.
+  review_card: true
+serves:
+- XII.CS.1.1

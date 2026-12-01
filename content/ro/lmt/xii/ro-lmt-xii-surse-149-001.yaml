@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ucraineana-ped-primar-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-surse-149-001
+title: 'Scrierea ca act civic: registru instituțional și registru media (ucraineană)'
+concepts:
+- lmt.uk149-d2-1
+- lmt.uk149-d2-5
+misconceptions:
+- id: acelasi-text-pentru-toti
+  description: Elevul crede că același text poate fi trimis fără schimbări atât unei instituții, cât și publicat pe rețelele sociale.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: Vrei să ceri primăriei un teren de joacă pentru școală. Cum scrii?
+  options:
+  - id: a
+    text: o cerere formală, politicoasă, cu motivul și solicitarea clară
+  - id: b
+    text: un mesaj scurt, cu emoticoane, ca între prieteni
+    feedback: Registrul informal nu este potrivit unei instituții.
+    misconception: acelasi-text-pentru-toti
+  - id: c
+    text: un text lung, fără solicitare precisă
+    feedback: Lipsa solicitării face cererea ineficientă.
+    misconception: acelasi-text-pentru-toti
+  answer:
+    correct:
+    - a
+  on_correct: Scrierea civică respectă registrul instituțional și are un scop clar.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Sortează formulările după contextul în care se potrivesc.
+  items:
+  - id: i1
+    text: Звертаюся до Вас із проханням... (Vă adresez rugămintea...)
+  - id: i2
+    text: Шановний пане мер, прошу розглянути... (Stimate domnule primar, vă rog să examinați...)
+  - id: i3
+    text: Друзі, підтримайте нашу ідею! (Prieteni, susțineți-ne ideea!)
+  - id: i4
+    text: Поділіться цим дописом! (Distribuiți această postare!)
+  categories:
+  - id: c1
+    text: scrisoare către instituție
+  - id: c2
+    text: postare pe rețele sociale
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Același mesaj civic se adaptează registrului și publicului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: '**Scrierea ca act civic** înseamnă să folosești limba autonom și responsabil pentru a cere, propune sau sprijini ceva. Adaptezi **stilul și registrul** la public, scop și context: pentru o instituție, ton formal, structură clară (adresare, motiv, cerere, mulțumire); pentru media, ton mai direct, dar corect, fără informații neverificate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Ai redactat o petiție pentru instituție. Pentru postarea pe rețea, ce modifici?
+  options:
+  - id: a
+    text: copiez petiția identic, cu toate formulele oficiale
+    feedback: Registrul oficial nu atrage publicul unei postări scurte.
+    misconception: acelasi-text-pentru-toti
+  - id: b
+    text: adaug zvonuri ca să atrag atenția
+    feedback: Informațiile neverificate încalcă responsabilitatea civică.
+    misconception: acelasi-text-pentru-toti
+  - id: c
+    text: scurtez, folosesc un ton mobilizator și păstrez doar informațiile verificate
+  answer:
+    correct:
+    - c
+  on_correct: Registrul se schimbă, dar corectitudinea informației rămâne.
+  review_card: true
+serves:
+- XII.CS.2.1

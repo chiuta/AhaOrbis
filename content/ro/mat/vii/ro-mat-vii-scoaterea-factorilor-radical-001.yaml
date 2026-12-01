@@ -1,0 +1,129 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-vii
+grade: VII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-vii-scoaterea-factorilor-radical-001
+title: Scoaterea factorilor de sub radical
+concepts:
+- mat.d1-2
+misconceptions:
+- id: factor-nescos-din-radical
+  description: Elevul scoate factorul de sub radical fără să îi extragă rădăcina.
+- id: suma-radicalilor
+  description: 'Elevul tratează radicalii ca termeni independenți: scrie √a + √b = √(a+b) sau (√a + √b)² = a + b.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.3.1
+  difficulty: 1
+  prompt: Cum se scrie $\sqrt{50}$ cu un factor scos de sub radical?
+  options:
+  - id: a
+    text: $5\sqrt{2}$
+  - id: b
+    text: $25\sqrt{2}$
+    feedback: Din $\sqrt{25}$ scoți 5, nu 25. Factorul se extrage prin rădăcină pătrată.
+    misconception: factor-nescos-din-radical
+  - id: c
+    text: $10\sqrt{5}$
+    feedback: $10^2 · 5 = 500$, nu 50.
+  answer:
+    correct:
+    - a
+  on_correct: $\sqrt{50} = \sqrt{25 · 2} = 5\sqrt{2}$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.3.1
+  difficulty: 2
+  prompt: Scrie $\sqrt{72} = a\sqrt{2}$. Cât este a?
+  answer:
+    value: 6
+  verify:
+    sympy: sqrt(36)
+  hints:
+  - Descompune 72 = 36 · 2.
+  - Extrage rădăcina pătrată din 36.
+  on_correct: $\sqrt{72} = \sqrt{36 · 2} = 6\sqrt{2}$.
+  on_wrong:
+  - match: 36
+    feedback: 36 este factorul de sub radical, nu rădăcina lui. Scoți $\sqrt{36}$.
+    misconception: factor-nescos-din-radical
+- id: s3
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.3.1
+  difficulty: 2
+  prompt: Cât este $\sqrt{9} + \sqrt{16}$?
+  options:
+  - id: a
+    text: '5'
+    feedback: '$\sqrt{9+16} = 5$, dar suma radicalilor nu este radicalul sumei: 3 + 4.'
+    misconception: suma-radicalilor
+  - id: b
+    text: '25'
+    feedback: 25 este 9 + 16, nu suma rădăcinilor.
+  - id: c
+    text: '7'
+  answer:
+    correct:
+    - c
+  on_correct: $\sqrt{9} + \sqrt{16} = 3 + 4 = 7$.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.3.1
+  prompt: 'Pentru a scoate factori de sub radical: descompunem numărul într-un pătrat perfect și un rest. Radicalii se adună doar dacă sunt asemenea: $a\sqrt{c} + b\sqrt{c} = (a+b)\sqrt{c}$.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.3.1
+  difficulty: 2
+  prompt: Scrie $\sqrt{12} + \sqrt{27} = b\sqrt{3}$. Cât este b?
+  answer:
+    value: 5
+  verify:
+    sympy: 2+3
+  hints:
+  - 'Scoate factori: $\sqrt{12} = 2\sqrt{3}$.'
+  - Fă la fel pentru $\sqrt{27}$ și adună coeficienții.
+  on_correct: $2\sqrt{3} + 3\sqrt{3} = 5\sqrt{3}$.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.3.1
+  difficulty: 3
+  prompt: Calculează $(\sqrt{8} + \sqrt{2})^2$.
+  answer:
+    value: 18
+  verify:
+    sympy: (sqrt(8)+sqrt(2))**2
+  hints:
+  - Scrie $\sqrt{8} = 2\sqrt{2}$.
+  - Adună radicalii asemenea și ridică la pătrat.
+  on_correct: $(3\sqrt{2})^2 = 9 · 2 = 18$.
+  on_wrong:
+  - match: 10
+    feedback: 10 = 8 + 2. Nu poți ridica la pătrat termen cu termen.
+    misconception: suma-radicalilor
+serves:
+- VII.CS.3.1

@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-arv-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-arv-ix-patrimoniu-001
+title: 'Patrimoniu: universal, național, regional sau local?'
+concepts:
+- arv.d5-2
+- arv.d5-1
+misconceptions:
+- id: nivel-patrimoniu-confundat
+  description: Elevul confundă nivelul patrimoniului (universal, local) cu mărimea sau faima bunului, nu cu recunoașterea lui.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Centrul istoric al Sighișoarei este înscris în Lista patrimoniului mondial UNESCO. Ce nivel de patrimoniu este?
+  options:
+  - id: a
+    text: universal
+  - id: b
+    text: local
+    feedback: Înscrierea UNESCO îl face patrimoniu universal.
+    misconception: nivel-patrimoniu-confundat
+  - id: c
+    text: regional
+    feedback: Înscrierea în Lista patrimoniului mondial indică nivelul universal, nu pe cel regional.
+    misconception: nivel-patrimoniu-confundat
+  answer:
+    correct:
+    - a
+  on_correct: Înscrierea pe lista UNESCO indică valoare universală.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: 'Un muzeu comunal cu obiecte de port popular din comuna ta păstrează patrimoniu de nivel:'
+  options:
+  - id: a
+    text: local
+  - id: b
+    text: universal
+    feedback: Nivelul universal este pentru bunuri înscrise la nivel mondial.
+    misconception: nivel-patrimoniu-confundat
+  - id: c
+    text: național
+    feedback: Colecția ține de comunitatea ta, nu de întreaga țară.
+    misconception: nivel-patrimoniu-confundat
+  answer:
+    correct:
+    - a
+  on_correct: Colecțiile legate de o comunitate sunt patrimoniu local.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: 'Patrimoniul cultural poate fi **mobil** (obiecte, picturi, manuscrise) sau **imobil** (clădiri, situri) și se clasifică după importanță: **universal, național, regional, local**. Și bunurile mici, locale, sunt patrimoniu și merită protejate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.2
+  difficulty: 1
+  prompt: 'O pictură pe pânză dintr-un muzeu este patrimoniu:'
+  options:
+  - id: a
+    text: mobil
+  - id: b
+    text: imobil
+    feedback: O clădire sau un sit este imobil; pânza se poate muta.
+  - id: c
+    text: natural
+    feedback: Pictura este creată de om, deci este patrimoniu cultural, nu natural.
+  answer:
+    correct:
+    - a
+  on_correct: Obiectele care pot fi mutate sunt patrimoniu mobil.
+  review_card: true
+serves:
+- IX.CS.3.1
+- IX.CS.3.2

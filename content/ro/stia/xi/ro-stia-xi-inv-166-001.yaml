@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stia-cs-filologie-166-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stia-xi-inv-166-001
+title: Etapele unei investigații științifice
+concepts:
+- stia.cs-filologie-166-d1-1
+misconceptions:
+- id: concluzie-prima
+  description: 'Elevul nu respectă logica investigației: trage concluzii înainte de date sau observă și modifică variabile fără întrebare și fără control.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Vrei să afli dacă gheața se topește mai repede în apă caldă decât în apă rece. Ce faci mai întâi?
+  options:
+  - id: a
+    text: Formulez întrebarea și o ipoteză
+  - id: b
+    text: Scriu concluzia experimentului
+    feedback: Concluzia vine după date.
+    misconception: concluzie-prima
+  - id: c
+    text: Măsor temperatura apei de mai multe ori
+    feedback: Fără o întrebare și o ipoteză, măsurătorile nu au direcție.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - a
+  on_correct: Investigația începe cu întrebarea și ipoteza.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Așază în ordine etapele investigației despre topirea gheții în apă caldă și apă rece.
+  items:
+  - id: e1
+    text: 'Întrebarea: în ce apă se topește gheața mai repede?'
+  - id: e2
+    text: 'Ipoteza: în apă caldă gheața se topește mai repede'
+  - id: e3
+    text: Punerea cuburilor de gheață în două pahare cu apă la temperaturi diferite
+  - id: e4
+    text: Notarea timpului de topire din fiecare pahar
+  - id: e5
+    text: 'Concluzia: datele susțin sau infirmă ipoteza'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Concluzia apare ultima, după ce timpii de topire au fost notați.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Într-o investigație pornești de la o **întrebare**, formulezi o **ipoteză** (o presupunere care poate fi verificată, de exemplu: „Gheața se topește mai repede în apă caldă”), apoi o testezi. În test schimbi doar o **variabilă** (temperatura apei); cantitatea de gheață și volumul de apă rămân **constante**. **Concluzia** compară datele cu ipoteza.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: De ce pui în ambele pahare aceeași cantitate de gheață și de apă, schimbând doar temperatura apei?
+  options:
+  - id: a
+    text: ca să termini mai repede
+    feedback: Scopul nu este viteza, ci izolarea cauzei unui efect.
+    misconception: concluzie-prima
+  - id: b
+    text: ca să știi ce a produs efectul
+  - id: c
+    text: ca să obții rezultatul dorit
+    feedback: Un experiment verifică ipoteza, nu confirmă ceea ce ne dorim.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - b
+  on_correct: Doar așa poți lega topirea mai rapidă de temperatura apei.
+  review_card: true
+serves:
+- XI.CS.1.1

@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-ansamblu-orchestral-286-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-ix-ansamblu-orchestral-286-001
+title: 'Ansamblu orchestral, clasa a IX-a: ascultarea partenerului și sincronizarea'
+concepts:
+- ins.ansamblu-orchestral-286-ix-d1-1
+- ins.ansamblu-orchestral-286-ix-d1-2
+- ins.ansamblu-orchestral-286-ix-d1-3
+misconceptions:
+- id: ansamblu-solo
+  description: Elevul crede că într-un ansamblu orchestral contează doar corectitudinea propriei partide, nu și raportarea la ceilalți instrumentiști.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Ce înseamnă să cânți într-un ansamblu orchestral, nu solo?
+  options:
+  - id: a
+    text: îmi adaptez execuția după colegi, ascultându-i permanent
+  - id: b
+    text: cânt cât mai tare, ca să fiu auzit
+    feedback: Volumul exagerat strică echilibrul ansamblului.
+    misconception: ansamblu-solo
+  - id: c
+    text: urmăresc doar propria partidă, fără să ridic privirea
+    feedback: Fără ascultarea partenerilor, sincronizarea se pierde.
+    misconception: ansamblu-solo
+  answer:
+    correct:
+    - a
+  on_correct: Spiritul de ansamblu începe cu ascultarea partenerului.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: Sortează aspectele de limbaj muzical pe care le exersezi în orchestră.
+  items:
+  - id: i1
+    text: intrarea simultană după gestul dirijorului
+  - id: i2
+    text: pulsul comun în tempo constant
+  - id: i3
+    text: acordarea unei terțe între două instrumente
+  - id: i4
+    text: dozarea volumului în raport cu melodia
+  categories:
+  - id: c1
+    text: sincronizare (tempo, ritm)
+  - id: c2
+    text: intonație și echilibru
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Ansamblul combină sincronizarea tempo-ului cu echilibrul intonațional.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: 'În clasa a IX-a, ansamblul orchestral se bazează pe **sincronizarea tempo-ului și a ritmului**, pe **echilibrul intervalelor în intonație** și pe **ascultarea partenerului**. Aceste deprinderi se aplică unui repertoriu din epoci diferite: de exemplu, concerto grosso în **baroc** (grup restrâns de soliști, tutti și continuo) și simfonia în **clasicism**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: Care formă orchestrală este specifică epocii baroce?
+  options:
+  - id: a
+    text: poemul simfonic cu program
+    feedback: Aparține în principal epocii romantice.
+    misconception: ansamblu-solo
+  - id: b
+    text: concerto grosso (soliști și tutti, cu bas continuu)
+  - id: c
+    text: opera de cameră contemporană fără partitură
+    feedback: Nu este o formă orchestrală barocă.
+    misconception: ansamblu-solo
+  answer:
+    correct:
+    - b
+  on_correct: Concerto grosso este o formă barocă reprezentativă.
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.1.2
+- IX.CS.1.3

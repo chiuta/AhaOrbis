@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-eco-tc-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-eco-xii-cerere-oferta-001
+title: Cerere, ofertă și echilibrul pieței
+concepts:
+- eco.u5ecoxiitc-d3-1
+- eco.u5ecoxiitc-d3-2
+misconceptions:
+- id: pret-cerere
+  description: Elevul crede că la creșterea prețului cererea crește mereu.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: Prețul unui produs crește, iar celelalte condiții rămân neschimbate. Ce se întâmplă, de regulă, cu cantitatea cerută?
+  options:
+  - id: a
+    text: Crește
+    feedback: În condiții obișnuite, un preț mai mare descurajează cumpărătorii.
+    misconception: pret-cerere
+  - id: b
+    text: Rămâne neschimbată
+    feedback: Reacția la preț există; mărimea ei diferă de la un produs la altul.
+  - id: c
+    text: Scade
+  answer:
+    correct:
+    - c
+  on_correct: La preț mai mare, cantitatea cerută scade în mod obișnuit.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Potrivește situația de piață cu descrierea ei.
+  left:
+  - id: l1
+    text: Echilibru
+  - id: l2
+    text: Exces de ofertă
+  - id: l3
+    text: Exces de cerere
+  right:
+  - id: r1
+    text: cantitatea cerută este egală cu cantitatea oferită
+  - id: r2
+    text: cantitatea oferită depășește cantitatea cerută
+  - id: r3
+    text: cantitatea cerută depășește cantitatea oferită
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Prețul de echilibru egalizează cererea cu oferta.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  prompt: '**Cererea** arată cât vor să cumpere consumatorii la diferite prețuri, **oferta** cât vor să vândă producătorii. La **echilibru** cantitatea cerută este egală cu cea oferită; în caz de dezechilibru, prețul tinde să se ajusteze.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.2
+  difficulty: 1
+  prompt: La un preț prea mic, cantitatea cerută depășește cantitatea oferită. Cum se numește situația?
+  options:
+  - id: a
+    text: Exces de ofertă
+    feedback: Excesul de ofertă apare la un preț prea mare.
+  - id: b
+    text: Echilibru
+    feedback: Echilibrul înseamnă egalitatea celor două cantități.
+  - id: c
+    text: Exces de cerere
+  answer:
+    correct:
+    - c
+  on_correct: Preț prea mic duce la exces de cerere.
+  review_card: true
+serves:
+- XII.CS.1.2

@@ -1,0 +1,91 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or by the competent church authority.
+schema: heurion/lesson@0.2
+lang: ro
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-marea-schisma-rchu-001
+title: Marea Schismă din 1054
+concepts:
+- rel.rchu-d2-5
+misconceptions:
+- id: schisma-data
+  description: Elevul plasează Marea Schismă în Antichitatea târzie sau în secolul XVI.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - X.CS.2.1
+  difficulty: 1
+  prompt: În ce an este datată, de obicei, Marea Schismă dintre Biserica din Răsărit și cea din Apus?
+  options:
+  - id: a
+    text: '1517'
+    feedback: 1517 este anul începutului Reformei protestante.
+    misconception: schisma-data
+  - id: b
+    text: '1054'
+  - id: c
+    text: '313'
+    feedback: 313 este anul Edictului de la Milano.
+    misconception: schisma-data
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Marea Schismă este datată în 1054.'
+- id: s2
+  type: choice
+  phase: discover
+  serves: *id001
+  difficulty: 1
+  prompt: Care oraș era sediul patriarhului Mihail Cerulariu?
+  options:
+  - id: a
+    text: Roma
+    feedback: Roma era sediul papei.
+  - id: b
+    text: Alexandria
+    feedback: Alexandria era alt patriarhat, nu cel al lui Cerulariu.
+  - id: c
+    text: Constantinopol
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: Mihail Cerulariu era patriarhul Constantinopolului.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: În **1054**, legații papali conduși de cardinalul Humbert l-au excomunicat pe patriarhul Mihail Cerulariu al Constantinopolului, iar acesta i-a excomunicat, la rândul lui, pe legați. Evenimentul este numit **Marea Schismă** și marchează separarea Bisericii din Răsărit de cea din Apus.
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: 'Marea Schismă a separat:'
+  options:
+  - id: a
+    text: Biserica din Răsărit de Biserica din Apus
+  - id: b
+    text: Catolicii de protestanți, în Occident
+    feedback: Aceasta este Reforma, în secolul XVI.
+    misconception: schisma-data
+  - id: c
+    text: Iudaismul de creștinism, în Antichitate
+    feedback: Este altă separare, mult mai veche.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Marea Schismă a separat Biserica din Răsărit de cea din Apus.'
+programme: ro-rel-rc-hu-x
+grade: X
+serves:
+- X.CS.2.1

@@ -1,0 +1,363 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-chi-cs-matinfo-xi
+  country: RO
+  lang: ro
+  discipline: chi
+  variant: tc+cs
+  title: Chimie, clasele IX–XII, profilul real, specializarea matematică-informatică (TC+CS) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Chimie, clasele a IX-a – a XII-a, filiera teoretică, profilul real, specializarea matematică-informatică – anexa nr. 31
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 31
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All 6 CG, all 18 CS of class XI, the weekly hours (from the table in the presentation note: 1 h in total for the class) and the content table of class XI were read from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 31). The CG headlines are as listed above the CS; CS texts stop before the learning-activity examples. Content items are the rows of the 'Conținuturi' column, wrapped lines re-joined and sub-bullets appended to their item. The text layer has no cell borders, so the assignment of items to domains follows the vertical layout (domain titles are centred in their cells) and may be off by an item at a boundary; the item list itself is complete. The final 'NOTĂ' of the table is not modelled. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Source is the edupedu.ro copy of the Monitorul Oficial. Second-pass re-verification (2026-12-01): CG, all 18 CS and the 23 content rows were compared against the Monitorul Oficial text (no change to the items); concept-to-CS links were re-assigned by topic and the prerequisite chains re-wired by subject matter (concept ids unchanged). Counts after the 2026-12-01 re-verification: 3 domains, 23 content items, 23 concepts, 18 specific competences."
+competente_generale:
+- id: CG.1
+  text: Identificarea unor substanțe, fenomene chimice, procese întâlnite în viața de zi cu zi
+- id: CG.2
+  text: Explicarea comportării unor substanțe chimice sau sisteme chimice în funcție de structura lor
+- id: CG.3
+  text: Utilizarea conceptelor și a algoritmilor specifici în formularea explicațiilor, în rezolvarea de probleme, în conducerea investigațiilor și în raportarea de rezultate
+- id: CG.4
+  text: Exprimarea informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată, în limbajul specific chimiei
+- id: CG.5
+  text: Rezolvarea de probleme în scopul stabilirii unor corelații relevante, demonstrând raționamente deductive și inductive
+- id: CG.6
+  text: Propunerea unor măsuri de prevenire a consecințelor proceselor și acțiunii produselor chimice asupra propriei persoane și asupra mediului, pentru dezvoltare durabilă și sustenabilă
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Recunoașterea compușilor organici pe baza caracteristicilor structurale și a tipurilor de izomerie
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Identificarea tipurilor de reacții la care pot participa compușii organici cu funcțiuni simple
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Recunoașterea particularităților structurale ale principalelor clase de compuși cu importanță biologică
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Explicarea unor proprietăți fizice ale izomerilor unui compus în funcție de particularitățile de structură
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Descrierea comportamentului chimic al compușilor organici având în vedere natura grupei funcționale
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Descrierea comportamentului chimic al unor compuși organici cu importanță biologică în funcție de diferiți factori
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Aplicarea regulilor de denumire științifică IUPAC a compușilor organici
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Aplicarea algoritmilor pentru rezolvarea unor probleme teoretice/ experimentale în care sunt implicați compuși organici cu funcțiuni simple
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Utilizarea unor reacții specifice pentru identificarea/ evidențierea proprietăților unor compuși cu importanță biologică, în activități experimentale
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Caracterizarea în limbajul specific chimiei a structurii unui compus organic
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Formularea, în limbaj specific, a unor explicații/ concluzii obținute în diferite activități experimentale referitoare la proprietățile fizice/ chimice ale compușilor organici cu funcțiuni simple
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Organizarea concluziilor/ rezultatelor obținute prin investigație experimentală/ cercetare documentară, a relației structură - importanță biologică a unor compuși organici
+- id: XI.CS.5.1
+  cg: CG.5
+  text: Rezolvarea de situații-problemă referitoare la corelația structură-izomerie pentru un compus organic
+- id: XI.CS.5.2
+  cg: CG.5
+  text: Rezolvarea de probleme pentru explicarea/ interpretarea fenomenelor/ proceselor chimice în care sunt implicați compuși organici cu funcțiuni simple
+- id: XI.CS.5.3
+  cg: CG.5
+  text: Rezolvarea de probleme pentru explicarea/ interpretarea fenomenelor/ proceselor chimice în care sunt implicați compuși organici cu importanță biologică
+- id: XI.CS.6.1
+  cg: CG.6
+  text: Crearea unor postere/ pliante cu informații legate de efectele pe care le pot avea unii izomeri asupra organismului uman
+- id: XI.CS.6.2
+  cg: CG.6
+  text: Propunerea unor soluții sustenabile pentru diminuarea impactului substanțelor organice cu funcțiuni simple asupra mediului
+- id: XI.CS.6.3
+  cg: CG.6
+  text: Elaborarea unui studiu despre rolul compușilor organici în nutriție/ sănătate pentru fundamentarea unor opțiuni alimentare responsabile
+domenii:
+- id: D1
+  area: Științe
+  title: Denumirea, clasificarea și izomeria compușilor organici
+  items:
+  - Clasificarea și nomenclatura IUPAC a compușilor organici
+  - 'Izomeria compușilor organici: izomerie de constituție'
+  - 'Stereoizomerie, chiralitate, izomeri optici: atom de carbon asimetric, enantiomeri, amestec racemic'
+  - Importanța și acțiunea unor compuși chirali asupra organismelor
+- id: D2
+  area: Științe
+  title: Compuși organici cu funcțiuni simple
+  items:
+  - 'Compuși halogenați - clasificare: după natura halogenului, după numărul atomilor de halogen și după natura radicalului hidrocarbonat, denumire, izomerie, reacția de hidroliză cu formare de alcooli, compuși carbonilici și acizi carboxilici'
+  - 'Reprezentanți: clorometanul, triclorometanul, tetraclorura de carbon, tetrafluoroetena și freonul; utilizări'
+  - 'Alcooli - clasificare: după natura atomului de carbon, după numărul grupelor hidroxil, denumire, izomeria alcoolilor cu catenă aciclică saturată (C2-C4), deshidratarea intramoleculară a 2-butanolului, reacția de ardere a alcoolilor, oxidarea blândă a alcoolilor, oxidarea energică a alcoolilor primari'
+  - Nitrarea glicerinei; importanță
+  - 'Reprezentanți: metanolul, etanolul, izopropanolul, glicerina, mentolul; utilizări'
+  - 'Amine - clasificare: după numărul radicalilor hidrocarbonați legați de atomul de azot, denumire, amine alifatice saturate (C1-C4), amine aromatice: anilina, bazicitatea aminelor alifatice primare și secundare, bazicitatea anilinei; reacții datorate bazicității aminelor: reacția cu acidul clorhidric; acilarea aminelor cu cloruri acide'
+  - 'Reprezentanți: metilamina, trimetilamina, anilina, nicotina și histamina; utilizări; acțiunea biologică a nicotinei și histaminei'
+  - 'Compuși carbonilici - clasificare: după natura grupei carbonil, după natura radicalului hidrocarbonat, denumire, reducerea compușilor carbonilici; oxidarea aldehidelor cu reactivul Tollens și cu reactivul Fehling'
+  - 'Reprezentanți: metanalul, etanalul, aldehida benzoică și acetona; utilizări; acțiunea biologică a metanalului'
+  - 'Compuși carboxilici - clasificare: după natura radicalului hidrocarbonat și după numărul grupelor carboxil din moleculă, denumire; aciditatea compușilor monocarboxilici, ionizarea acizilor monocarboxilici (C1-C3) în soluție apoasă, constanta de aciditate; reacții datorate acidității: reacția acizilor monocarboxilici saturați (C1-C4): cu metalele active (sodiu, calciu, zinc), cu oxizii metalici, cu bazele, cu carbonații neutri și acizi; reacția de esterificare'
+  - Reacția de echilibru, Kc
+  - Principiul lui Le Chatélier
+  - 'Reprezentanți: acidul metanoic, acidul etanoic, acidul butanoic, acidul benzoic, acidul oxalic; utilizări'
+- id: D3
+  area: Științe
+  title: Compuși organici cu importanță biologică
+  items:
+  - 'Aminoacizi – clasificare; reprezentanți: glicina, α-alanina, valina, serina, cisteina, acidul asparagic, lisina, leucina și tirozina, denumire IUPAC și denumire biochimică, formule de structură; izomerie; reacția de ionizare, reacția cu acidul clorhidric, reacția cu hidroxidul de sodiu; caracter amfoter; condensarea aminoacizilor cu obținerea de peptide'
+  - Structura peptidelor; clasificarea peptidelor; hidroliza peptidelor
+  - 'Proteine: clasificare, denaturarea proteinelor, importanță biologică'
+  - 'Zaharide – clasificare: monozaharide: glucoză, fructoză, formula de structură aciclică; reacția de oxidare a glucozei cu reactivul Tollens și reactivul Fehling'
+  - 'Oligozaharide: zaharoza - formulă de structură, proprietăți fizice, acțiune biologică'
+  - 'Polizaharide: amidon, celuloză - stare naturală, proprietăți fizice, importanță; identificarea amidonului'
+concepte:
+- id: chi.xi-d1-1
+  domain: D1
+  title: Clasificarea și nomenclatura IUPAC a compușilor organici
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.1
+  - XI.CS.4.1
+  covers:
+  - D1.1
+- id: chi.xi-d1-2
+  domain: D1
+  title: 'Izomeria compușilor organici: izomerie de constituție'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.5.1
+  covers:
+  - D1.2
+  prerequisites:
+  - chi.xi-d1-1
+- id: chi.xi-d1-3
+  domain: D1
+  title: 'Stereoizomerie, chiralitate, izomeri optici: atom de carbon asimetric, enantiomeri, amestec racemic'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  - XI.CS.5.1
+  covers:
+  - D1.3
+  prerequisites:
+  - chi.xi-d1-2
+- id: chi.xi-d1-4
+  domain: D1
+  title: Importanța și acțiunea unor compuși chirali asupra organismelor
+  serves:
+  - XI.CS.2.1
+  - XI.CS.6.1
+  covers:
+  - D1.4
+  prerequisites:
+  - chi.xi-d1-3
+- id: chi.xi-d1-5
+  domain: D2
+  title: 'Compuși halogenați: clasificare, denumire, izomerie, hidroliză'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D2.1
+  prerequisites:
+  - chi.xi-d1-1
+- id: chi.xi-d1-6
+  domain: D2
+  title: 'Reprezentanți: clorometanul, triclorometanul, tetraclorura de carbon, tetrafluoroetena și freonul; utilizări'
+  serves:
+  - XI.CS.6.2
+  covers:
+  - D2.2
+  prerequisites:
+  - chi.xi-d1-5
+- id: chi.xi-d1-7
+  domain: D2
+  title: 'Alcooli: clasificare, denumire, izomerie, deshidratare, ardere și oxidare'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  - XI.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - chi.xi-d1-1
+- id: chi.xi-d2-1
+  domain: D2
+  title: Nitrarea glicerinei; importanță
+  serves:
+  - XI.CS.5.2
+  covers:
+  - D2.4
+  prerequisites:
+  - chi.xi-d1-7
+- id: chi.xi-d2-2
+  domain: D2
+  title: 'Reprezentanți: metanolul, etanolul, izopropanolul, glicerina, mentolul; utilizări'
+  serves:
+  - XI.CS.6.2
+  covers:
+  - D2.5
+  prerequisites:
+  - chi.xi-d1-7
+- id: chi.xi-d2-3
+  domain: D2
+  title: 'Amine: clasificare, denumire, bazicitate, reacția cu HCl și acilarea'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D2.6
+  prerequisites:
+  - chi.xi-d1-1
+- id: chi.xi-d2-4
+  domain: D2
+  title: 'Reprezentanți: metilamina, trimetilamina, anilina, nicotina și histamina; utilizări; acțiunea biologică a nicotinei și histaminei'
+  serves:
+  - XI.CS.4.2
+  - XI.CS.6.2
+  covers:
+  - D2.7
+  prerequisites:
+  - chi.xi-d2-3
+- id: chi.xi-d2-5
+  domain: D2
+  title: 'Compuși carbonilici: clasificare, denumire, reducere și oxidare (Tollens, Fehling)'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  covers:
+  - D2.8
+  prerequisites:
+  - chi.xi-d1-1
+- id: chi.xi-d2-7
+  domain: D2
+  title: 'Reprezentanți: metanalul, etanalul, aldehida benzoică și acetona; utilizări; acțiunea biologică a metanalului'
+  serves:
+  - XI.CS.5.2
+  covers:
+  - D2.9
+  prerequisites:
+  - chi.xi-d2-5
+- id: chi.xi-d2-8
+  domain: D2
+  title: 'Compuși carboxilici: clasificare, denumire, aciditate, reacții și esterificare'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  - XI.CS.3.2
+  - XI.CS.4.2
+  covers:
+  - D2.10
+  prerequisites:
+  - chi.xi-d1-1
+- id: chi.xi-d3-1
+  domain: D2
+  title: Reacția de echilibru, Kc
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D2.11
+  prerequisites:
+  - chi.xi-d2-8
+- id: chi.xi-d3-2
+  domain: D2
+  title: Principiul lui Le Chatélier
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.12
+  prerequisites:
+  - chi.xi-d3-1
+- id: chi.xi-d3-3
+  domain: D2
+  title: 'Reprezentanți: acidul metanoic, acidul etanoic, acidul butanoic, acidul benzoic, acidul oxalic; utilizări'
+  serves:
+  - XI.CS.4.2
+  - XI.CS.6.2
+  covers:
+  - D2.13
+  prerequisites:
+  - chi.xi-d2-8
+- id: chi.xi-d3-4
+  domain: D3
+  title: 'Aminoacizi: clasificare, reprezentanți, reacții, caracter amfoter și peptide'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.3
+  - XI.CS.4.3
+  covers:
+  - D3.1
+  prerequisites:
+  - chi.xi-d2-8
+  - chi.xi-d2-3
+- id: chi.xi-d3-6
+  domain: D3
+  title: Structura peptidelor; clasificarea peptidelor; hidroliza peptidelor
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D3.2
+  prerequisites:
+  - chi.xi-d3-4
+- id: chi.xi-d3-7
+  domain: D3
+  title: 'Proteine: clasificare, denaturarea proteinelor, importanță biologică'
+  serves:
+  - XI.CS.2.3
+  - XI.CS.5.3
+  - XI.CS.6.3
+  covers:
+  - D3.3
+  prerequisites:
+  - chi.xi-d3-6
+- id: chi.xi-d4-2
+  domain: D3
+  title: 'Zaharide: clasificare, monozaharide și oxidarea glucozei (Tollens, Fehling)'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.3.3
+  covers:
+  - D3.4
+  prerequisites:
+  - chi.xi-d1-7
+  - chi.xi-d2-5
+- id: chi.xi-d4-3
+  domain: D3
+  title: 'Oligozaharide: zaharoza - formulă de structură, proprietăți fizice, acțiune biologică'
+  serves:
+  - XI.CS.4.3
+  - XI.CS.5.3
+  - XI.CS.6.3
+  covers:
+  - D3.5
+  prerequisites:
+  - chi.xi-d4-2
+- id: chi.xi-d4-4
+  domain: D3
+  title: 'Polizaharide: amidon, celuloză - stare naturală, proprietăți fizice, importanță; identificarea amidonului'
+  serves:
+  - XI.CS.3.3
+  - XI.CS.6.3
+  covers:
+  - D3.6
+  prerequisites:
+  - chi.xi-d4-3

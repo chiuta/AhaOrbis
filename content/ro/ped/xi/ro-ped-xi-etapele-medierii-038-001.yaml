@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-mediere-scolara-038-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-etapele-medierii-038-001
+title: Etapele medierii școlare
+concepts:
+- ped.v2a038xi-d1-1
+misconceptions:
+- id: mediere
+  description: Elevul crede că mediatorul decide cine are dreptate.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care este rolul mediatorului într-un conflict între doi elevi?
+  options:
+  - id: a
+    text: Facilitează dialogul, fără să impună soluția
+  - id: b
+    text: Hotărăște singur cine are dreptate
+    feedback: Mediatorul nu judecă și nu impune soluții.
+    misconception: mediere
+  - id: c
+    text: Pedepsește vinovatul din conflict
+    feedback: Pedepsirea nu face parte din rolul mediatorului.
+    misconception: mediere
+  answer:
+    correct:
+    - a
+  on_correct: Mediatorul ajută părțile să găsească ele însele o soluție.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele unei medieri.
+  items:
+  - id: e1
+    text: Prezentarea regulilor medierii
+  - id: e2
+    text: Fiecare parte își expune punctul de vedere
+  - id: e3
+    text: Identificarea intereselor și a nevoilor
+  - id: e4
+    text: Generarea soluțiilor posibile
+  - id: e5
+    text: Alegerea soluției și încheierea acordului
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Etapele pot fi denumite diferit, dar logica este aceeași.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: '**Medierea** este un proces voluntar în care o persoană neutră ajută părțile să dialogheze. Etape tipice: reguli, expunerea punctelor de vedere, identificarea **intereselor**, **generarea soluțiilor** și acordul. Soluția aparține părților.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Doi elevi se ceartă pentru un loc în bancă. Mediatorul îi invită, pe rând, să spună ce s-a întâmplat. Ce etapă este?
+  options:
+  - id: a
+    text: Alegerea soluției
+    feedback: Soluția se alege după ce părțile și-au exprimat interesele.
+  - id: b
+    text: Expunerea punctelor de vedere
+  - id: c
+    text: Încheierea acordului
+    feedback: Acordul se încheie la final.
+  answer:
+    correct:
+    - b
+  on_correct: Fiecare parte își spune povestea înainte de căutarea soluțiilor.
+  review_card: true
+serves:
+- XI.CS.1.1

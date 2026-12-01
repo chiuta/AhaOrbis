@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-arhitectura-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-xi-echilibru-rotatie-001
+title: Echilibrul de rotație al unei grinzi
+concepts:
+- fiz.csarhitecturaxi-d1-1
+- fiz.csarhitecturaxi-d1-2
+misconceptions:
+- id: forta-fara-brat
+  description: Elevul ignoră brațul forței și compară doar mărimea forțelor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care este condiția de echilibru de rotație a unei grinzi sprijinite într-un punct?
+  options:
+  - id: a
+    text: forțele au aceeași mărime pe ambele brațe
+    feedback: Contează momentul $F\cdot d$, nu doar mărimea forței.
+    misconception: forta-fara-brat
+  - id: b
+    text: forțele acționează la aceeași distanță de punct
+    feedback: Distanțele pot diferi; trebuie să compensăm cu mărimea forței.
+  - id: c
+    text: suma momentelor forțelor față de punct este zero
+  answer:
+    correct:
+    - c
+  on_correct: $\sum M=0$ față de punctul de sprijin.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.3
+  difficulty: 1
+  prompt: O grindă este sprijinită pe un reazem intermediar. Pe un braț de **2 m** acționează **300 N**. Ce forță trebuie aplicată pe brațul de **1,5 m** de cealaltă parte pentru echilibru, în N?
+  answer:
+    value: 400
+  verify:
+    sympy: 300*2/1.5
+  hints:
+  - $F_1d_1=F_2d_2$.
+  on_correct: $F_2=300\cdot2/1{,}5=400$ N.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.2
+  prompt: '**Momentul forței** față de un punct este $M=F\cdot d$, cu $d$ brațul forței. Un solid rigid este în echilibru când rezultanta forțelor și suma momentelor sunt nule (condițiile de echilibru ale solidului rigid).'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.3
+  difficulty: 2
+  prompt: Pentru grinda de mai sus (300 N pe brațul de 2 m și 400 N pe brațul de 1,5 m), care este reacțiunea din reazem, în N, dacă grinda este fără greutate proprie?
+  answer:
+    value: 700
+  verify:
+    sympy: 300+400
+  hints:
+  - 'Echilibru de translație: forțele se compun.'
+  on_correct: $R=300+400=700$ N.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.3.3
+- XI.CS.3.2

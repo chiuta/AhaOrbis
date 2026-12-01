@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-lmo-viii-meniu-cantitati-001
+title: 'Meniul zilei: cât costă în total? (exemple în engleză)'
+lang: ro
+programme: ro-lmo-lm2-gimnaziu-viii
+grade: VIII
+concepts:
+- lmo.viii-d3-1
+serves:
+- VIII.CS.3.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: recipient
+  description: Elevul confundă bottle cu glass.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - VIII.CS.3.1
+  difficulty: 1
+  prompt: 'Meniu: *soup – 12 lei, pizza – 25 lei, juice – 8 lei.* Cât costă o supă, o pizza și un suc, în lei?'
+  answer:
+    value: 45
+  verify:
+    sympy: 12+25+8
+  hints:
+  - Adună prețurile celor trei produse.
+  on_correct: $12+25+8=45$ lei.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.3.1
+  difficulty: 1
+  prompt: Ce înseamnă *a bottle of water* pe un meniu?
+  options:
+  - id: a
+    text: un pahar cu apă
+    feedback: „Glass” ar fi pahar.
+    misconception: recipient
+  - id: b
+    text: apă la gheață
+    feedback: Cuvântul *bottle* nu are legătură cu gheața; el denumește recipientul.
+  - id: c
+    text: o sticlă cu apă
+  answer:
+    correct:
+    - c
+  on_correct: bottle = sticlă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.3.1
+  prompt: Cantitățile se exprimă cu numere și cu *a bottle of, a glass of, a piece of*. Pe meniu, prețul stă lângă produs.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.3.1
+  difficulty: 1
+  prompt: Comanzi 2 pizza a câte 25 de lei și un suc de 8 lei. Cât plătești, în lei?
+  answer:
+    value: 58
+  verify:
+    sympy: 2*25+8
+  hints:
+  - Înmulțește întâi, apoi adună.
+  on_correct: $2\cdot 25+8=58$ lei.
+  review_card: true

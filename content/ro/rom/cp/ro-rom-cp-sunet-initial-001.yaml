@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-cp-sunet-initial-001
+title: Cu ce sunet începe cuvântul?
+misconceptions:
+- id: sunet-silaba
+  description: Elevul confundă sunetul cu silaba.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - CS.1.3
+  difficulty: 1
+  prompt: Cu ce **sunet** începe cuvântul **mama**?
+  options:
+  - id: a
+    text: ma
+    feedback: „ma” este o silabă, nu un sunet.
+    misconception: sunet-silaba
+  - id: b
+    text: a
+    feedback: „a” este al doilea sunet din cuvânt.
+  - id: c
+    text: m
+  answer:
+    correct:
+    - c
+  on_correct: Cuvântul mama începe cu sunetul **m**.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - CS.1.3
+  difficulty: 1
+  prompt: Pune silabele în ordine, ca să formezi cuvântul **pisică**.
+  items:
+  - id: e1
+    text: pi
+  - id: e2
+    text: si
+  - id: e3
+    text: că
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: 'pi-si-că: cuvântul se aude în trei părți.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - CS.1.3
+  prompt: 'Cuvintele sunt făcute din **sunete**. Un grup de sunete rostit dintr-o suflare este o **silabă**: **ma-ma**, **pi-si-că**.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - CS.1.3
+  difficulty: 1
+  prompt: 'Bate din palme: câte silabe are cuvântul **pisică**?'
+  answer:
+    value: 3
+  verify:
+    sympy: '3'
+  hints:
+  - 'Rostește rar: pi... si... că.'
+  on_correct: pi-si-că are 3 silabe.
+  review_card: true
+concepts:
+- rom.cp-sunete-silabe
+serves:
+- CS.1.3

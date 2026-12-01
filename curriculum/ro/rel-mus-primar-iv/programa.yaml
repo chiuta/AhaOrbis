@@ -1,0 +1,295 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie musulman, clasa a IV-a, OMEN 5676/2017 annex 3, printout from Monitorul Oficial 51 bis). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-mus-primar-iv
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul musulman, clasa a IV-a
+  grades:
+  - IV
+  hours_per_week:
+    IV: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul musulman, clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5676/19.12.2017, publicată în Monitorul Oficial al României, Partea I, nr. 51 bis din 18 ianuarie 2018 (tipăritură de pe legislatie.just.ro)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/5676_religie%20cult_musulman.pdf
+    order: Ordinul ministrului educației naționale nr. 5676/19.12.2017, anexa nr. 3
+    edition_label: omen-5676-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the printout of the annexes to OMEN 5676/19.12.2017 (published in Monitorul Oficial al României, Partea I, nr. 51 bis din 18 ianuarie 2018) as downloaded from the CNPEE site rocnee.eu, hence status official; the copy was NOT compared with the paper Monitorul Oficial. Annex 3 exists only in the printout, where a few letters were dropped; the affected competence wordings were corrected by hand. Read for clasa a IV-a: the three general competences, the seven specific competences of this class (own column of the table, spelling normalised to comma-below diacritics) and the topic titles of the content table in its four domains (transcribed by hand from the dash bullets, bracketed explanations omitted; the major theme of the class is 'Allah este Calea, Coranul este cartea sfântă'). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the lists of prayers, suras, songs and carols, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: IV.CS.1.1
+  cg: CG.1
+  text: Compararea unor opinii cu semnificație religioasă, exprimate în raport cu diferite situații de viață
+- id: IV.CS.1.2
+  cg: CG.1
+  text: Sintetizarea principalelor îndatoriri ale unui musulman, pe baza valorificării unor situații din viața cotidiană și a exemplelor din Coran
+- id: IV.CS.1.3
+  cg: CG.1
+  text: Analizarea modului în care sunt aplicate reguli de comportament moral-religios, în diferite contexte de viață familiare
+- id: IV.CS.2.1
+  cg: CG.2
+  text: Descrierea comportamentelor relaționale din cadrul grupurilor de apartenență
+- id: IV.CS.2.2
+  cg: CG.2
+  text: Analizarea unor tipuri de relații și atitudini sociale, din perspectiva moralei religioase, pornind de la situații concrete
+- id: IV.CS.3.1
+  cg: CG.3
+  text: Analizarea semnificației unor evenimente religioase din viața comunității și a societății
+- id: IV.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu conținuturi și semnificații religioase, din viața musulmanilor
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Allah și răspunsul omului
+  items:
+  - Omul, ființă superioară
+  - Fiecare om își caută propria cale în viață
+  - Coranul cel Sublim arată oamenilor calea cea dreaptă
+  - Coranul cel Sublim a fost trimis Preasfântului Mohammed
+  - Profeții sunt robii și mesagerii lui Allah
+  - Sura Fatiha și sensul acesteia
+- id: D2
+  area: om-societate
+  title: Allah se face cunoscut omului
+  items:
+  - Ritualurile de cult se învață de la Profetul Mohammed
+  - Prosternarea în fața lui Allah (Namaz)
+  - Postul (Oruc)
+  - Dania (Zekat)
+  - Pelerinajul la Mecca (Hac)
+  - Sura Kevser și sensul acesteia
+- id: D3
+  area: om-societate
+  title: Viața musulmanului împreună cu semenii
+  items:
+  - 'Coranul ne învață: să iubim, să avem o bună conduită, să acordăm importanță vieții de familie'
+  - Viața în armonie cu ceilalți, îndemn al lui Allah
+  - Rolul normelor în diferite contexte de viață
+  - Importanța exemplului personal de iubire și de sprijin al semenilor
+  - Rugăciunea Rabbena și sensul acesteia
+- id: D4
+  area: om-societate
+  title: Mari sărbători islamice
+  items:
+  - Nașterea Preasfântului Mohammed
+  - Noaptea de Kadir
+  - Mesgitul, Geamia
+  - Chemarea la rugăciune (Ezanul)
+  - Comportamentul exemplar al figurilor de seamă din Islam
+  - Sura Felak și sensul acesteia
+concepte:
+- id: rel.z10div-d1-1
+  domain: D1
+  title: Omul, ființă superioară
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10div-d1-2
+  domain: D1
+  title: Fiecare om își caută propria cale în viață
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10div-d1-1
+- id: rel.z10div-d1-3
+  domain: D1
+  title: Coranul cel Sublim arată oamenilor calea cea dreaptă
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10div-d1-2
+- id: rel.z10div-d1-4
+  domain: D1
+  title: Coranul cel Sublim a fost trimis Preasfântului Mohammed
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10div-d1-3
+- id: rel.z10div-d1-5
+  domain: D1
+  title: Profeții sunt robii și mesagerii lui Allah
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10div-d1-4
+- id: rel.z10div-d1-6
+  domain: D1
+  title: Sura Fatiha și sensul acesteia
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z10div-d1-5
+- id: rel.z10div-d2-1
+  domain: D2
+  title: Ritualurile de cult se învață de la Profetul Mohammed
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D2.1
+- id: rel.z10div-d2-2
+  domain: D2
+  title: Prosternarea în fața lui Allah (Namaz)
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10div-d2-1
+- id: rel.z10div-d2-3
+  domain: D2
+  title: Postul (Oruc)
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10div-d2-2
+- id: rel.z10div-d2-4
+  domain: D2
+  title: Dania (Zekat)
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10div-d2-3
+- id: rel.z10div-d2-5
+  domain: D2
+  title: Pelerinajul la Mecca (Hac)
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z10div-d2-4
+- id: rel.z10div-d2-6
+  domain: D2
+  title: Sura Kevser și sensul acesteia
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z10div-d2-5
+- id: rel.z10div-d3-1
+  domain: D3
+  title: 'Coranul ne învață: să iubim, să avem o bună conduită, să acordăm importanță vieții de familie'
+  serves:
+  - IV.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z10div-d3-2
+  domain: D3
+  title: Viața în armonie cu ceilalți, îndemn al lui Allah
+  serves:
+  - IV.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10div-d3-1
+- id: rel.z10div-d3-3
+  domain: D3
+  title: Rolul normelor în diferite contexte de viață
+  serves:
+  - IV.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10div-d3-2
+- id: rel.z10div-d3-4
+  domain: D3
+  title: Importanța exemplului personal de iubire și de sprijin al semenilor
+  serves:
+  - IV.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10div-d3-3
+- id: rel.z10div-d3-5
+  domain: D3
+  title: Rugăciunea Rabbena și sensul acesteia
+  serves:
+  - IV.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10div-d3-4
+- id: rel.z10div-d4-1
+  domain: D4
+  title: Nașterea Preasfântului Mohammed
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10div-d4-2
+  domain: D4
+  title: Noaptea de Kadir
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10div-d4-1
+- id: rel.z10div-d4-3
+  domain: D4
+  title: Mesgitul, Geamia
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10div-d4-2
+- id: rel.z10div-d4-4
+  domain: D4
+  title: Chemarea la rugăciune (Ezanul)
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10div-d4-3
+- id: rel.z10div-d4-5
+  domain: D4
+  title: Comportamentul exemplar al figurilor de seamă din Islam
+  serves:
+  - IV.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z10div-d4-4
+- id: rel.z10div-d4-6
+  domain: D4
+  title: Sura Felak și sensul acesteia
+  serves:
+  - IV.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.z10div-d4-5

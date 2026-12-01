@@ -1,0 +1,439 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official optional programme (OMEC 4496/2004), read through a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-san-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: san
+  variant: gimnaziu
+  title: Educație pentru sănătate, clasa a VII-a (modulul VII–VIII)
+  grades:
+  - VII
+  source:
+    publisher: Ministerul Educației și Cercetării (CNC)
+    document: Programe școlare revizuite pentru disciplina opțională Educație pentru sănătate, clasele I – a XII-a (variantă modulară), București, 2004
+    url: https://old.isj-db.ro/static/files/curriculum/BIOLOGIE/sem._II_2016/Programa_educatie_pentru_sanatate.pdf
+    order: Ordinul ministrului educației și cercetării nr. 4496/11.08.2004
+    edition_label: omec-4496-2004
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme hosted by an inspectorate (old.isj-db.ro); its cover states 'Programe școlare revizuite pentru disciplina opțională Educație pentru sănătate, clasele I–a XII-a (variantă modulară)', approved by 'Ordin al Ministrului Nr. 4496 / 11.08.2004'. The copy was not compared with the Monitorul Oficial, and whether this 2004 programme is still the current național offer for this optional was not checked. It is built on objectives, not competences: the 'obiective cadru' are modelled as CG and the 10 'obiective de referință' of the VII–VIII module as CS (wording from the module table, 'elevul va fi capabil' prefix added by the project, spelling normalised). The module is shared by two classes; this programme carries the first of them. The content domains and their listed topics are modelled as domains and items (source numbering of some lists is inconsistent and was replaced). Concept-to-CS links are the project's own layer. The presentation note of the module says nine obiective de referință; the table lists ten. Health content needs review by a school-health practitioner. Weekly hours (VII: 1) are an assumption, not a source value: the programme copy leaves the number of hours to the teacher ('Numărul de ore … va fi decis de profesor') because this is an optional (CDȘ) discipline; 1 hour per week is the usual allocation of a one-year optional and is used here so that every programme carries a figure. A school may allocate differently."
+  hours_per_week:
+    VII: 1
+competente_generale:
+- id: CG.1
+  text: Utilizarea unor noțiuni, norme și principii specifice educației pentru sănătate
+- id: CG.2
+  text: Formarea unor atitudini și comportamente responsabile privind starea de sănătate
+- id: CG.3
+  text: Dezvoltarea capacității de a rezolva situații problemă privind sănătatea și mediul
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Elevul va fi capabil să-și susțină propriile idei conforme cu principiile educației pentru sănătate
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Elevul va fi capabil să-și identifice punctele tari și punctele slabe ale propriei stări de sănătate
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Elevul va fi capabil să evalueze pericolul reprezentat de consumul de substanțe toxice și droguri pentru starea de sănătate
+- id: VII.CS.2.3
+  cg: CG.2
+  text: Elevul va fi capabil să analizeze efectele unor comportamente neadecvate stării de sănătate, pe grupe de vârstă
+- id: VII.CS.2.4
+  cg: CG.2
+  text: 'Elevul va fi capabil să manifeste inițiativă în combaterea comportamentelor neadecvate observate la cei din jur: violența intragrupală, violența mass-media, traficul de ființe umane'
+- id: VII.CS.2.5
+  cg: CG.2
+  text: Elevul va fi capabil să utilizeze instrumentele necesare susținerii unui comportament alimentar sănătos
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Elevul va fi capabil să identifice oportunitățile pentru sănătatea mediului și factorii de risc la adresa acestuia
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Elevul va fi capabil să analizeze consecințele consumului de substanțe toxice asupra sănătății fizice și mentale
+- id: VII.CS.3.3
+  cg: CG.3
+  text: Elevul va fi capabil să cunoască consecințele debutului vieții sexuale
+- id: VII.CS.3.4
+  cg: CG.3
+  text: Elevul va fi capabil să intervină eficient în situațiile problemă din domeniul sănătății
+domenii:
+- id: D1
+  area: ed-fizica-sanatate
+  title: Igiena personală
+  items:
+  - Influența modei asupra dezvoltării personale a elevului
+  - Produsele și serviciile cosmetice, riscurile folosirii lor
+  - HIV/SIDA și TBC
+- id: D2
+  area: ed-fizica-sanatate
+  title: Activitate și odihnă
+  items:
+  - Dozarea efortului intelectual pentru examene și concursuri
+  - Modalități și abilități de organizare a timpului
+- id: D3
+  area: ed-fizica-sanatate
+  title: Sănătatea mediului
+  items:
+  - 'Resursele naturale: importanța lor pentru un organism sănătos'
+  - Factorii de mediu care influențează starea de sănătate
+- id: D4
+  area: ed-fizica-sanatate
+  title: Sănătate mintală
+  items:
+  - Stres, supraîncărcare, adaptabilitate
+  - Controlul emoțiilor negative
+  - Exprimarea stărilor emoționale ale fetelor și băieților
+  - Vocație și împlinire
+- id: D5
+  area: ed-fizica-sanatate
+  title: Sănătatea alimentației
+  items:
+  - Calitățile organoleptice ale alimentelor; ponderea alimentelor în rația zilnică
+  - Sarea iodată în alimentație
+  - Declanșarea obezității prin alimentație nesănătoasă
+  - Raportul calitate-preț în alegerea alimentelor
+  - Imaginea corporală și comportamentul alimentar
+- id: D6
+  area: ed-fizica-sanatate
+  title: Sănătatea reproducerii și a familiei
+  items:
+  - Ceasul organismului feminin și al celui masculin
+  - Comportament sexual responsabil
+  - Mituri legate de sexualitate
+  - Infecții cu transmitere sexuală
+  - 'Planuri de viață: familie, relații sociale'
+  - 'Concepția și sarcina: riscurile sarcinii în pubertate și adolescență'
+  - 'Sarcina nedorită și avortul: planificare familială, consiliere'
+  - Violența în sexualitate, abuzul sexual
+- id: D7
+  area: ed-fizica-sanatate
+  title: Consumul și abuzul de substanțe toxice
+  items:
+  - Trecerea de la consumul accidental la abuzul de droguri
+  - 'Dependența de alte substanțe: alcoolism, tabagism'
+  - Mituri, prejudecăți, stereotipuri privind consumul de substanțe toxice
+  - Consecințele toxicomaniei în plan individual și social
+  - Legislația privind comercializarea, traficul și consumul de substanțe toxice
+- id: D8
+  area: ed-fizica-sanatate
+  title: Accidente, violență, abuz, valori umanitare
+  items:
+  - Forme ale violenței în familie
+  - Violența în mass-media; consumatorul de mesaj
+  - Modalități de prevenire a violenței
+  - Traficul de ființe umane
+  - Solidaritatea umană în situații de cataclisme, război, zone de conflict
+concepte:
+- id: san.vii-d1-1
+  domain: D1
+  title: Influența modei asupra dezvoltării personale a elevului
+  serves:
+  - VII.CS.2.3
+  - VII.CS.3.4
+  covers:
+  - D1.1
+- id: san.vii-d1-2
+  domain: D1
+  title: Produsele și serviciile cosmetice, riscurile folosirii lor
+  serves:
+  - VII.CS.2.3
+  - VII.CS.3.4
+  covers:
+  - D1.2
+  prerequisites:
+  - san.vii-d1-1
+- id: san.vii-d1-3
+  domain: D1
+  title: HIV/SIDA și TBC
+  serves:
+  - VII.CS.2.3
+  - VII.CS.3.4
+  covers:
+  - D1.3
+  prerequisites:
+  - san.vii-d1-2
+- id: san.vii-d2-1
+  domain: D2
+  title: Dozarea efortului intelectual pentru examene și concursuri
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.1
+- id: san.vii-d2-2
+  domain: D2
+  title: Modalități și abilități de organizare a timpului
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - san.vii-d2-1
+- id: san.vii-d3-1
+  domain: D3
+  title: 'Resursele naturale: importanța lor pentru un organism sănătos'
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.1
+- id: san.vii-d3-2
+  domain: D3
+  title: Factorii de mediu care influențează starea de sănătate
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - san.vii-d3-1
+- id: san.vii-d4-1
+  domain: D4
+  title: Stres, supraîncărcare, adaptabilitate
+  serves:
+  - VII.CS.1.1
+  - VII.CS.3.4
+  covers:
+  - D4.1
+- id: san.vii-d4-2
+  domain: D4
+  title: Controlul emoțiilor negative
+  serves:
+  - VII.CS.1.1
+  - VII.CS.3.4
+  covers:
+  - D4.2
+  prerequisites:
+  - san.vii-d4-1
+- id: san.vii-d4-3
+  domain: D4
+  title: Exprimarea stărilor emoționale ale fetelor și băieților
+  serves:
+  - VII.CS.1.1
+  - VII.CS.3.4
+  covers:
+  - D4.3
+  prerequisites:
+  - san.vii-d4-2
+- id: san.vii-d4-4
+  domain: D4
+  title: Vocație și împlinire
+  serves:
+  - VII.CS.1.1
+  - VII.CS.3.4
+  covers:
+  - D4.4
+  prerequisites:
+  - san.vii-d4-3
+- id: san.vii-d5-1
+  domain: D5
+  title: Calitățile organoleptice ale alimentelor; ponderea alimentelor în rația zilnică
+  serves:
+  - VII.CS.2.5
+  - VII.CS.2.3
+  covers:
+  - D5.1
+- id: san.vii-d5-2
+  domain: D5
+  title: Sarea iodată în alimentație
+  serves:
+  - VII.CS.2.5
+  - VII.CS.2.3
+  covers:
+  - D5.2
+  prerequisites:
+  - san.vii-d5-1
+- id: san.vii-d5-3
+  domain: D5
+  title: Declanșarea obezității prin alimentație nesănătoasă
+  serves:
+  - VII.CS.2.5
+  - VII.CS.2.3
+  covers:
+  - D5.3
+  prerequisites:
+  - san.vii-d5-2
+- id: san.vii-d5-4
+  domain: D5
+  title: Raportul calitate-preț în alegerea alimentelor
+  serves:
+  - VII.CS.2.5
+  - VII.CS.2.3
+  covers:
+  - D5.4
+  prerequisites:
+  - san.vii-d5-3
+- id: san.vii-d5-5
+  domain: D5
+  title: Imaginea corporală și comportamentul alimentar
+  serves:
+  - VII.CS.2.5
+  - VII.CS.2.3
+  covers:
+  - D5.5
+  prerequisites:
+  - san.vii-d5-4
+- id: san.vii-d6-1
+  domain: D6
+  title: Ceasul organismului feminin și al celui masculin
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D6.1
+- id: san.vii-d6-2
+  domain: D6
+  title: Comportament sexual responsabil
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D6.2
+  prerequisites:
+  - san.vii-d6-1
+- id: san.vii-d6-3
+  domain: D6
+  title: Mituri legate de sexualitate
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D6.3
+  prerequisites:
+  - san.vii-d6-2
+- id: san.vii-d6-4
+  domain: D6
+  title: Infecții cu transmitere sexuală
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D6.4
+  prerequisites:
+  - san.vii-d6-3
+- id: san.vii-d6-5
+  domain: D6
+  title: 'Planuri de viață: familie, relații sociale'
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D6.5
+  prerequisites:
+  - san.vii-d6-4
+- id: san.vii-d6-6
+  domain: D6
+  title: 'Concepția și sarcina: riscurile sarcinii în pubertate și adolescență'
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D6.6
+  prerequisites:
+  - san.vii-d6-5
+- id: san.vii-d6-7
+  domain: D6
+  title: 'Sarcina nedorită și avortul: planificare familială, consiliere'
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D6.7
+  prerequisites:
+  - san.vii-d6-6
+- id: san.vii-d6-8
+  domain: D6
+  title: Violența în sexualitate, abuzul sexual
+  serves:
+  - VII.CS.3.3
+  covers:
+  - D6.8
+  prerequisites:
+  - san.vii-d6-7
+- id: san.vii-d7-1
+  domain: D7
+  title: Trecerea de la consumul accidental la abuzul de droguri
+  serves:
+  - VII.CS.2.2
+  - VII.CS.3.2
+  covers:
+  - D7.1
+- id: san.vii-d7-2
+  domain: D7
+  title: 'Dependența de alte substanțe: alcoolism, tabagism'
+  serves:
+  - VII.CS.2.2
+  - VII.CS.3.2
+  covers:
+  - D7.2
+  prerequisites:
+  - san.vii-d7-1
+- id: san.vii-d7-3
+  domain: D7
+  title: Mituri, prejudecăți, stereotipuri privind consumul de substanțe toxice
+  serves:
+  - VII.CS.2.2
+  - VII.CS.3.2
+  covers:
+  - D7.3
+  prerequisites:
+  - san.vii-d7-2
+- id: san.vii-d7-4
+  domain: D7
+  title: Consecințele toxicomaniei în plan individual și social
+  serves:
+  - VII.CS.2.2
+  - VII.CS.3.2
+  covers:
+  - D7.4
+  prerequisites:
+  - san.vii-d7-3
+- id: san.vii-d7-5
+  domain: D7
+  title: Legislația privind comercializarea, traficul și consumul de substanțe toxice
+  serves:
+  - VII.CS.2.2
+  - VII.CS.3.2
+  covers:
+  - D7.5
+  prerequisites:
+  - san.vii-d7-4
+- id: san.vii-d8-1
+  domain: D8
+  title: Forme ale violenței în familie
+  serves:
+  - VII.CS.2.4
+  covers:
+  - D8.1
+- id: san.vii-d8-2
+  domain: D8
+  title: Violența în mass-media; consumatorul de mesaj
+  serves:
+  - VII.CS.2.4
+  covers:
+  - D8.2
+  prerequisites:
+  - san.vii-d8-1
+- id: san.vii-d8-3
+  domain: D8
+  title: Modalități de prevenire a violenței
+  serves:
+  - VII.CS.2.4
+  covers:
+  - D8.3
+  prerequisites:
+  - san.vii-d8-2
+- id: san.vii-d8-4
+  domain: D8
+  title: Traficul de ființe umane
+  serves:
+  - VII.CS.2.4
+  covers:
+  - D8.4
+  prerequisites:
+  - san.vii-d8-3
+- id: san.vii-d8-5
+  domain: D8
+  title: Solidaritatea umană în situații de cataclisme, război, zone de conflict
+  serves:
+  - VII.CS.2.4
+  covers:
+  - D8.5
+  prerequisites:
+  - san.vii-d8-4

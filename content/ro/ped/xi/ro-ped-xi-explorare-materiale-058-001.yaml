@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-activitatilor-artistice-058-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-explorare-materiale-058-001
+title: Explorarea materialelor la preșcolari
+concepts:
+- ped.v3a058xi-d1-1
+misconceptions:
+- id: conf-explorare-materiale
+  description: Elevul crede că la preșcolari contează copierea unui model, perfecțiunea sau viteza lucrării, nu explorarea și progresul copilului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce se urmărește în activitățile artistico-plastice cu preșcolarii?
+  options:
+  - id: a
+    text: Copierea exactă a unui model dat de educator
+    feedback: 'La preșcolari contează explorarea și exprimarea liberă, nu copierea unui model.'
+    misconception: conf-explorare-materiale
+  - id: b
+    text: Explorarea materialelor și exprimarea liberă, nu perfecțiunea lucrării
+  - id: c
+    text: Notarea strictă a lucrării, cu puncte pe criterii
+    feedback: 'Notarea strictă pe criterii nu este adecvată vârstei preșcolare.'
+    misconception: conf-explorare-materiale
+  answer:
+    correct:
+    - b
+  on_correct: 'La preșcolari se urmărește explorarea materialelor și exprimarea liberă, nu perfecțiunea lucrării.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Dactilopictură
+  - id: l2
+    text: Colaj
+  - id: l3
+    text: Modelaj
+  - id: l4
+    text: Ștampilare
+  right:
+  - id: r1
+    text: pictură cu degetele
+  - id: r2
+    text: lucrare din elemente decupate și lipite
+  - id: r3
+    text: realizarea de forme din materiale moi, de exemplu plastilină
+  - id: r4
+    text: imprimarea pe hârtie a unor obiecte înmuiate în vopsea
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: 'La vârste mici se pun accentul pe **explorare**: pictură cu degetele, colaj, modelaj, cu materiale non-toxice. Evaluarea urmărește **progresul fiecărui copil**, nu conformitatea cu un model.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce urmărește evaluarea produselor artistice la preșcolari?
+  options:
+  - id: a
+    text: Asemănarea cu un model dat
+    feedback: 'La preșcolari nu se urmărește conformitatea cu un model, ci progresul copilului.'
+    misconception: conf-explorare-materiale
+  - id: b
+    text: Viteza de execuție
+    feedback: 'Viteza de execuție nu arată dezvoltarea copilului.'
+    misconception: conf-explorare-materiale
+  - id: c
+    text: Progresul fiecărui copil
+  answer:
+    correct:
+    - c
+  on_correct: 'Evaluarea urmărește progresul fiecărui copil, nu comparația cu un model sau cu ceilalți.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

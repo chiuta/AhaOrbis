@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-invatamant-primar-036-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-obiective-operationale-036-001
+title: Obiective operaționale
+concepts:
+- ped.v2a036xii-d3-3
+misconceptions:
+- id: obiective
+  description: Elevul crede că verbele „a înțelege” sau „a cunoaște” formulează obiective măsurabile.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.3.1
+  difficulty: 1
+  prompt: Care formulare este un obiectiv operațional (observabil și măsurabil)?
+  options:
+  - id: a
+    text: Elevii vor enumera patru surse de energie regenerabilă
+  - id: b
+    text: Elevii vor înțelege importanța energiei
+    feedback: „A înțelege” nu poate fi observat direct.
+    misconception: obiective
+  - id: c
+    text: Elevii vor ști multe despre energie
+    feedback: Formularea este vagă și nu poate fi evaluată.
+    misconception: obiective
+  answer:
+    correct:
+    - a
+  on_correct: Verbele observabile (a enumera, a calcula, a descrie) permit evaluarea.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Așază fiecare formulare în categoria potrivită.
+  items:
+  - id: i1
+    text: Elevii vor calcula perimetrul unui dreptunghi
+  - id: i2
+    text: Elevii vor ști geometrie
+  - id: i3
+    text: Elevii vor numi trei figuri geometrice
+  - id: i4
+    text: Elevii vor aprecia matematica
+  categories:
+  - id: c1
+    text: Obiectiv operațional
+  - id: c2
+    text: Obiectiv vag
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Obiectivul operațional descrie o performanță observabilă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.1
+  prompt: Un **obiectiv operațional** descrie ce va putea face elevul, cu un **verb observabil** (a numi, a calcula, a explica), într-un context precizat și cu un criteriu de reușită. Formulările vagi nu pot fi verificate.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Care verb este potrivit pentru un obiectiv operațional?
+  options:
+  - id: a
+    text: a aprecia în general
+    feedback: Nu indică o performanță precisă și observabilă.
+    misconception: obiective
+  - id: b
+    text: a ști
+    feedback: Verbul nu se poate observa direct.
+    misconception: obiective
+  - id: c
+    text: a identifica
+  answer:
+    correct:
+    - c
+  on_correct: „A identifica” indică o performanță observabilă.
+  review_card: true
+serves:
+- XII.CS.3.1

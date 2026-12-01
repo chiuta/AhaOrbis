@@ -1,0 +1,92 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-elemente-de-analiza-coregrafica-303-xii
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Elemente de analiză coregrafică, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Elemente de analiză coregrafică, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 303 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 303
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 303) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Concepte operaționale de analiză descriptiv‑critică
+- id: CG.2
+  text: Dobândirea capacității de analiză a proceselor de învățare și interpretare a materialului coregrafic
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Identificarea structurii secvențiale a unui fragment coregrafic
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Vizionare dirijată a unor fragmente coregrafice cu scopul de a extrage anumite observații
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Prognozarea ca aspect structural, de limbaj și semnificație
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Compararea versiunilor între două fragmente de spectacol, din punct de vedere al limbajului coregrafic (densitate, utilizare a spațiului, elemente de stil)
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Analiza critică a propriei interpretări artistice în raport cu intenția coregrafului sau contextul istoric/stilistic
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Manifestarea propriilor reflecții asupra procesului de cercetare comun
+domenii:
+- id: D1
+  area: Arte
+  title: Definiția și importanța limbajului dansului
+  items:
+  - "Dansul ca formă de comunicare nonverbală și expresie artistică"
+- id: D2
+  area: Arte
+  title: Estetică, formă și intenție coregrafică
+  items:
+  - Rolul dansului în transmiterea emoțiilor, ideilor și valorilor culturale
+- id: D3
+  area: Arte
+  title: Analiză expresivă interdisciplinară
+  items:
+  - 'Principii de compoziție coregrafică'
+concepte:
+- id: dan.elemente-de-analiza-coregrafica-303-xii-d1-1
+  domain: D1
+  title: "Dansul ca formă de comunicare nonverbală și expresie artistică"
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.3
+  covers:
+  - D1.1
+- id: dan.elemente-de-analiza-coregrafica-303-xii-d2-1
+  domain: D2
+  title: Rolul dansului în transmiterea emoțiilor, ideilor și valorilor culturale
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.2
+  covers:
+  - D2.1
+- id: dan.elemente-de-analiza-coregrafica-303-xii-d3-1
+  domain: D3
+  title: 'Principii de compoziție coregrafică'
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.1
+  covers:
+  - D3.1

@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-arta-dramatica-hu-118-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-improvizatie-da-si-118-001
+title: Improvizația „Da, și…”
+concepts:
+- ped.a118-d1-1
+misconceptions:
+- id: improvizatie-blocaj
+  description: În improvizație e bine să respingi ideea partenerului dacă ai una mai bună.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'În improvizație partenerul spune: „Hai să mergem la munte!”. Care răspuns susține scena?'
+  options:
+  - id: a
+    text: „Da, și hai să luăm corturile!”
+  - id: b
+    text: „Nu, nu vreau la munte.”
+    feedback: Respingerea propunerii oprește scena.
+    misconception: improvizatie-blocaj
+  - id: c
+    text: „Hai mai bine să stăm acasă.”
+    feedback: Schimbarea ideii partenerului blochează colaborarea.
+    misconception: improvizatie-blocaj
+  answer:
+    correct:
+    - a
+  on_correct: Acceptarea propunerii și adăugarea unui element nou dezvoltă scena.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează replicile.
+  items:
+  - id: i1
+    text: „Da, și eu aduc lanterna!”
+  - id: i2
+    text: „Sigur, și hai să urcăm pe creastă.”
+  - id: i3
+    text: „Nu, asta nu se poate.”
+  - id: i4
+    text: „Nu mă interesează.”
+  categories:
+  - id: c1
+    text: acceptă și dezvoltă propunerea
+  - id: c2
+    text: blochează propunerea
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Replicile care acceptă și adaugă ceva țin scena în mișcare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: Printre conținuturile programei de Artă dramatică se numără **acceptarea și integrarea propunerilor partenerului** („Da, și…”). Accepți ideea partenerului (**da**) și o dezvolți cu o idee a ta (**și**), astfel încât scena să evolueze, iar încrederea în grup să crească.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: De ce este util principiul „Da, și…” într-un exercițiu de grup?
+  options:
+  - id: a
+    text: Pentru că menține colaborarea și permite scenei să evolueze.
+  - id: b
+    text: Pentru că arată cine are ideile cele mai bune.
+    feedback: Exercițiul nu urmărește competiția între idei.
+    misconception: improvizatie-blocaj
+  - id: c
+    text: Pentru că interzice orice idee nouă.
+    feedback: Tocmai adaugă idei noi peste cele ale partenerului.
+    misconception: improvizatie-blocaj
+  answer:
+    correct:
+    - a
+  on_correct: Acceptarea și completarea ideilor construiește încredere și spontaneitate.
+  review_card: true
+serves:
+- X.CS.1.1

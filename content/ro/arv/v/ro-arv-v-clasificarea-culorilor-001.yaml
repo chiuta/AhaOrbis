@@ -1,0 +1,118 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-arv-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-arv-v-clasificarea-culorilor-001
+title: Culori primare, binare și complementare
+concepts:
+- arv.d1-3
+misconceptions:
+- id: verde-primara
+  description: Elevul consideră verdele culoare primară, deși se obține prin amestecul galbenului cu albastrul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.2
+  difficulty: 1
+  prompt: Care dintre culori este **primară** (în pigmenți)?
+  options:
+  - id: a
+    text: Galbenul
+  - id: b
+    text: Verdele
+    feedback: Verdele se obține din galben și albastru; este culoare binară.
+    misconception: verde-primara
+  - id: c
+    text: Portocaliul
+    feedback: Portocaliul se obține din roșu și galben; este culoare binară.
+  answer:
+    correct:
+    - a
+  on_correct: Culorile primare sunt roșu, galben și albastru.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: 'Încadrează fiecare culoare:'
+  items:
+  - id: i1
+    text: Roșu
+  - id: i2
+    text: Galben
+  - id: i3
+    text: Albastru
+  - id: i4
+    text: Verde
+  - id: i5
+    text: Portocaliu
+  - id: i6
+    text: Violet
+  categories:
+  - id: c1
+    text: Culori primare
+  - id: c2
+    text: Culori binare
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c1
+      i4: c2
+      i5: c2
+      i6: c2
+  on_correct: Binarele se obțin amestecând două primare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.2
+  prompt: '**Culori pigment:** primare (roșu, galben, albastru), binare (portocaliu, verde, violet), obținute din amestecul a două primare. Culoarea complementară a unei primare este binara obținută din celelalte două.'
+- id: s4
+  type: match
+  phase: transfer
+  serves:
+  - V.CS.1.2
+  difficulty: 2
+  prompt: 'Potrivește fiecare culoare cu complementara ei:'
+  left:
+  - id: l1
+    text: Roșu
+  - id: l2
+    text: Albastru
+  - id: l3
+    text: Galben
+  right:
+  - id: r1
+    text: Verde
+  - id: r2
+    text: Portocaliu
+  - id: r3
+    text: Violet
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Complementarele alăturate dau contrast maxim.
+  review_card: true
+serves:
+- V.CS.1.2
+- V.CS.2.2

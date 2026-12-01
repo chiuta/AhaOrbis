@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-bio-v-relatii-vietuitoare-001
+title: Relațiile dintre viețuitoare
+lang: ro
+programme: ro-bio-gimnaziu-v
+grade: V
+concepts:
+- bio.v-d1-2
+serves:
+- V.CS.2.1
+- V.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: relatie-parazit
+  description: Elevul confundă parazitismul cu simbioza.
+steps:
+- id: s1
+  type: match
+  phase: hook
+  serves:
+  - V.CS.2.1
+  difficulty: 2
+  prompt: Potrivește relația cu exemplul.
+  left:
+  - id: l1
+    text: prădătorism
+  - id: l2
+    text: parazitism
+  - id: l3
+    text: simbioză
+  right:
+  - id: r1
+    text: pisica și șoarecele
+  - id: r2
+    text: căpușa și mamiferul
+  - id: r3
+    text: lichenul (ciupercă și algă)
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Fiecare relație are efecte diferite asupra partenerilor.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - V.CS.2.2
+  difficulty: 1
+  prompt: 'În parazitism:'
+  options:
+  - id: a
+    text: ambii parteneri beneficiază în mod egal
+    feedback: Aceasta este simbioza.
+    misconception: relatie-parazit
+  - id: b
+    text: parazitul beneficiază, iar gazda este afectată
+  - id: c
+    text: niciunul dintre parteneri nu este afectat
+    feedback: Parazitul are efect asupra gazdei.
+  answer:
+    correct:
+    - b
+  on_correct: Parazitul trăiește pe seama gazdei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.2.1
+  prompt: Relațiile dintre viețuitoare includ **prădătorismul**, **parazitismul** și **simbioza**. În simbioză ambii parteneri au beneficii.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.2.2
+  difficulty: 2
+  prompt: 'Lichenul este format din:'
+  options:
+  - id: a
+    text: două plante superioare
+    feedback: Lichenul este asociere ciupercă–algă.
+  - id: b
+    text: o bacterie și un animal
+    feedback: Nu aceasta este structura lichenului.
+  - id: c
+    text: o ciupercă și o algă
+  answer:
+    correct:
+    - c
+  on_correct: Lichenul este o simbioză între o ciupercă și o algă.
+  review_card: true

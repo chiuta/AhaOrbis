@@ -1,0 +1,145 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-educatie-nonformala-053-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Elemente de educație nonformală, clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 053: Programa școlară pentru disciplina Elemente de educație nonformală, clasa a XI-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_053_Elemente_%20de_%20educa%C8%9Bie%20_nonformal%C4%83_%20cl-XI%20-XII_CS_Pedagogic_Pedagogie_general%C4%83%20.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 053 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them.
+competente_generale:
+- id: CG.1
+  text: Analizează concepte, teorii și modele pedagogice pentru a interpreta rolul educației, în dezvoltarea umană
+- id: CG.2
+  text: Desfășoară activități educaționale în funcție de specializare, adaptate nevoilor de învățare ale beneficiarilor, pe baza documentelor de proiectare
+- id: CG.3
+  text: Evaluează activități educaționale derulate, pentru diferite categorii de educabili
+- id: CG.4
+  text: Utilizează critic și responsabil resurse educaționale variate, pentru învățare și dezvoltare
+- id: CG.5
+  text: Comunică eficient cu beneficiarii, părinții și alți factori interesați, pentru construirea unui mediu de învățare sigur și incluziv
+- id: CG.6
+  text: Analizează critic cariera în domeniul educației, din perspectiva eticii profesionale
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Identifică particularitățile educației nonformale în contextul complementarității cu educația formală și educația informală
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Analizează modele teoretice ale învățării pentru a explica rolul educației nonformale în dezvoltarea personalității
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Diferențiază specificul educației nonformale în funcție de categoriile principale de furnizori de educație nonformală
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Analizează documente de proiectare a activităților nonformale stabilind corelații între componentele acestora
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Identifică nevoile de învățare ale diferitelor categorii de educabili implicați în activități de educație nonformală
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Propune activități educative nonformale adaptate nevoilor elevilor/copiilor, adolescenților sau comunității
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Utilizează instrumente și criterii simple pentru a evalua impactul unei activități de educație nonformală
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Analizează eficiența activităților educaționale desfășurate în contexte formale și nonformale, în raport cu nevoile și caracteristicile educabililor
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Adaptează designul activităților nonformale pe baza analizei rezultatelor evaluării și a feedback-ului educabililor, integrând soluții inovative în vederea creșterii impactului educațional
+domenii:
+- id: D1
+  area: om-societate
+  title: Contexte instituționale de realizare a educației
+  items:
+  - Categorii de beneficiari ai educației nonformale. Nevoile de învățare, metode și instrumente de identificare
+  - Instituții de educație nonformală
+  - Tipuri de activități de educație nonformală
+- id: D2
+  area: om-societate
+  title: Evaluarea activităților de educație nonformală
+  items:
+  - Forme de evaluare a activitățílor nonformale
+  - Metode și instrumente de evaluare a activitățílor nonformale
+  - Analiza și valorificarea rezultatelor evaluării
+concepte:
+- id: ped.v3a053xi-d1-1
+  domain: D1
+  title: Categorii de beneficiari ai educației nonformale. Nevoile de învățare, metode și instrumente de identificare
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  - XI.CS.3.1
+  covers:
+  - D1.1
+- id: ped.v3a053xi-d1-2
+  domain: D1
+  title: Instituții de educație nonformală
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  - XI.CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a053xi-d1-1
+- id: ped.v3a053xi-d1-3
+  domain: D1
+  title: Tipuri de activități de educație nonformală
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.3
+  - XI.CS.3.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a053xi-d1-2
+- id: ped.v3a053xi-d2-1
+  domain: D2
+  title: Forme de evaluare a activitățílor nonformale
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  - XI.CS.3.1
+  covers:
+  - D2.1
+- id: ped.v3a053xi-d2-2
+  domain: D2
+  title: Metode și instrumente de evaluare a activitățílor nonformale
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  - XI.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a053xi-d2-1
+- id: ped.v3a053xi-d2-3
+  domain: D2
+  title: Analiza și valorificarea rezultatelor evaluării
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.3
+  - XI.CS.3.3
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v3a053xi-d2-2

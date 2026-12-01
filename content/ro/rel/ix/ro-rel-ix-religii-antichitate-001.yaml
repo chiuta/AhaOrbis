@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-religii-antichitate-001
+title: Relația omului cu divinitatea în religiile Antichității
+concepts:
+- rel.d4-2
+misconceptions:
+- id: relatie-doar-credinta
+  description: Elevul crede că în religiile antice relația cu divinitatea era doar credință interioară, fără ritualuri publice.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Cum își exprimau grecii relația cu zeii în cetate?
+  options:
+  - id: a
+    text: prin sacrificii, rugăciuni și sărbători publice în temple
+  - id: b
+    text: prin meditație solitară, fără ritualuri
+    feedback: Cultul grec era în mare parte public, cu ritualuri comune.
+    misconception: relatie-doar-credinta
+  - id: c
+    text: prin negarea existenței zeilor
+    feedback: Negarea zeilor nu era practica religiei cetății.
+    misconception: relatie-doar-credinta
+  answer:
+    correct:
+    - a
+  on_correct: Relația cu zeii se exprima prin cult și ritual.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Sortează practicile după forma de relație cu divinitatea.
+  items:
+  - id: i1
+    text: sacrificiul adus într-un templu
+  - id: i2
+    text: procesiunea în sărbătoarea zeului
+  - id: i3
+    text: consultarea oracolului de la Delfi
+  - id: i4
+    text: interpretarea semnelor, de exemplu zborul păsărilor
+  categories:
+  - id: c1
+    text: cult public
+  - id: c2
+    text: consultare a voinței zeilor
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Omul căuta și să cinstească zeii, și să le cunoască voința.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: 'În religiile Antichității, relația omului cu divinitatea se baza pe **cult**: sacrificii, rugăciuni, procesiuni și sărbători, prin care comunitatea căuta protecția zeilor. Se foloseau și mijloace de a afla voința lor, precum **oracolele** (Delfi) și **augurii**. Religia era legată de viața cetății.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 2
+  prompt: Pentru ce mergeau grecii la oracolul de la Delfi?
+  options:
+  - id: a
+    text: pentru a studia medicina
+    feedback: Delfi era loc de consultare religioasă, nu școală de medicină.
+    misconception: relatie-doar-credinta
+  - id: b
+    text: pentru a alege un nou conducător prin vot
+    feedback: Oracolul oferea răspunsuri, nu organiza alegeri.
+    misconception: relatie-doar-credinta
+  - id: c
+    text: pentru a cere sfatul zeului Apolo în decizii importante
+  answer:
+    correct:
+    - c
+  on_correct: Oracolul era un mijloc de a afla voința lui Apolo.
+  review_card: true
+serves:
+- IX.CS.2.1

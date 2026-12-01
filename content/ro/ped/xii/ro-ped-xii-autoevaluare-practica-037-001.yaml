@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-pedagogie-generala-037-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-autoevaluare-practica-037-001
+title: Autoevaluarea activității didactice
+concepts:
+- ped.v2a037xii-d4-3
+misconceptions:
+- id: autoevaluare
+  description: Elevul crede că autoevaluarea înseamnă doar să își enumere greșelile.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.4.1
+  difficulty: 1
+  prompt: Care este scopul principal al autoevaluării după o activitate de practică?
+  options:
+  - id: a
+    text: Să mă critic fără a propune soluții
+    feedback: Autoevaluarea utilă include și soluții.
+    misconception: autoevaluare
+  - id: b
+    text: Să compar rezultatele cu ale colegilor
+    feedback: Autoevaluarea vizează propria activitate.
+    misconception: autoevaluare
+  - id: c
+    text: Să identific puncte tari și direcții de îmbunătățire
+  answer:
+    correct:
+    - c
+  on_correct: Autoevaluarea vizează punctele tari și ce se poate îmbunătăți.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.4.1
+  difficulty: 2
+  prompt: Așază fiecare enunț în categoria potrivită.
+  items:
+  - id: i1
+    text: Am formulat clar obiectivele
+  - id: i2
+    text: Nu am lăsat suficient timp pentru răspunsurile elevilor
+  - id: i3
+    text: Am adaptat sarcina pentru elevii care aveau nevoie
+  - id: i4
+    text: Am depășit timpul planificat
+  categories:
+  - id: c1
+    text: Punct tare
+  - id: c2
+    text: De îmbunătățit
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Autoevaluarea separă ce a mers bine de ce poate fi îmbunătățit.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.4.1
+  prompt: '**Autoevaluarea** implică analiza propriei activități: ce a mers bine, ce poate fi îmbunătățit și cum. Ea se sprijină pe observații concrete și pe **feedbackul** primit și se încheie cu un **plan de îmbunătățire**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.4.1
+  difficulty: 2
+  prompt: 'După o activitate, practicantul scrie: „Data viitoare voi lăsa 5 minute pentru întrebările elevilor”. Ce arată acest enunț?'
+  options:
+  - id: a
+    text: O scuză pentru o activitate nereușită
+    feedback: Enunțul propune o acțiune concretă.
+    misconception: autoevaluare
+  - id: b
+    text: Un pas de îmbunătățire pornit din autoevaluare
+  - id: c
+    text: O observație despre alți colegi
+    feedback: Enunțul privește propria practică.
+    misconception: autoevaluare
+  answer:
+    correct:
+    - b
+  on_correct: Propunerea unei acțiuni concrete încheie ciclul de autoevaluare.
+  review_card: true
+serves:
+- XII.CS.4.1

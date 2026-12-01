@@ -1,0 +1,87 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-mecanica-106-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-106-toleranta-cote-001
+title: Cota nominală, abateri și toleranța
+concepts:
+- prf.106x-d2-1
+misconceptions:
+- id: toleranta-abatere
+  description: Elevul confundă toleranța (diferența dintre limite) cu dimensiunea nominală sau cu una dintre abateri.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Ce reprezintă toleranța unei dimensiuni?
+  options:
+  - id: a
+    text: Dimensiunea nominală a piesei din desenul tehnic
+    feedback: Cota nominală este dimensiunea de referință, nu toleranța.
+    misconception: toleranta-abatere
+  - id: b
+    text: Eroarea aparatului de măsură folosit la control
+    feedback: Eroarea aparatului este o altă mărime.
+  - id: c
+    text: Diferența dintre dimensiunea maximă și cea minimă admisă
+  answer:
+    correct:
+    - c
+  on_correct: Toleranța este intervalul de variație admis al dimensiunii.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: O cotă are abaterea superioară **+50 µm** și abaterea inferioară **−50 µm**. Care este toleranța, în **µm**?
+  answer:
+    value: 100
+  verify:
+    sympy: 50-(-50)
+  hints:
+  - Toleranța este diferența dintre abaterea superioară și cea inferioară.
+  on_correct: $50 - (-50) = 100$ µm.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: '**Toleranța** $T = D_{max} - D_{min}$ = abaterea superioară − abaterea inferioară. Piesa este **bună** dacă dimensiunea măsurată se află între cele două limite.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: O piesă are dimensiunea măsurată în afara limitelor admise. Cum este piesa?
+  options:
+  - id: a
+    text: Corespunzătoare, dacă diferența este mică
+    feedback: Limitele sunt stabilite de toleranță, nu de aprecierea executantului.
+  - id: b
+    text: Necorespunzătoare (rebut sau de reprelucrat)
+  - id: c
+    text: Corespunzătoare numai după răcire
+    feedback: Verificarea se face la limitele cotei, în condiții standardizate.
+  answer:
+    correct:
+    - b
+  on_correct: În afara limitelor, piesa este necorespunzătoare.
+  review_card: true
+serves:
+- X.CS.2.1

@@ -1,0 +1,431 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-productie-media-97-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Producție media, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 97: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Producție media (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_097_Productie%20media_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 97 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (38 content headings in 3 module domains, extracted automatically from the text layer, sub-items, resource lists and methodological suggestions dropped, items cut at about 170 characters; the assignment of headings to modules follows the order of the tables and may be imperfect). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 2: Manevrarea echipamentelor de filmare'
+- id: CG.2
+  text: 'URÎ 4: Captarea și redarea sunetului la paramerti optimi'
+- id: CG.3
+  text: 'URÎ 6: Selectarea informațiilor audiovizuale pentru diferite aplicații media'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Echipamente de filmare (130 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Captarea și redarea sunetului (52 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Materiale și produse multimedia (78 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Echipamente de filmare'
+  items:
+  - Aparatul de filmat
+  - Sisteme optice ale aparatelor de înregistrare video-film
+  - Mișcări simple și complexe de aparat
+  - Mecanisme de transport intermitent/continuu a filmului
+  - 'Echipa de filmare: componență, roluri, responsabilități'
+  - Clasa a X a
+  - 'Manevrarea echipamentelor necesare filmării: transportarea, manipularea, depozitarea aparaturii'
+  - Utilaje auxiliare
+  - Participarea la repetiții și filmare
+  - Operații de pregătire a echipamentelor de filmare
+  - Norme de protecție și securitate în muncă și PSI privind deservirea echipamentelor de filmare
+  - Norme de protecția mediului
+  - Pregătirea locului de muncă corespunzător cerințelor specifice
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Captarea și redarea sunetului'
+  items:
+  - Unda sonoră
+  - Fenomene acustice
+  - Domeniul de audibilitate
+  - Norme de securitate și sănătate în muncă specifice
+  - interconectarea echipamentelor de înregistrare – redare audio respectând normele de SSM specifice și scheme de cablare
+  - Fazele tehnologice de sonorizare
+  - Posibilități de creștere a calității
+  - Probe tehnice
+  - Parametri ectroacustici de performanță
+  - Suporturi de stocare audio
+  - 'Surse de semnal preînregistrat: cititoare de disc optic (CD), cititoare de disc magneto–optic (MiniDisc sau MO), stație de lucru digitală, etc'
+  - 'Surse de semnal audio captat: microfoane; stație de lucru digitală, pupitru de mixaj'
+  - 'Aparatură de măsură și control: generator de semnal audio, voltmetru electronic, osciloscop'
+  - 'Tipuri de suport audio: disc optic (compact disc), disc magneto–optic (MiniDisc sau MO) hard disc, etc'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Materiale și produse multimedia'
+  items:
+  - Imaginea fotografică
+  - Tipuri de imagini obținute prin fotografiere
+  - Imaginea cine-Tv
+  - Clasa a X a
+  - Sunetul în producțiile cine-Tv
+  - Metode de înregistrare – redare a sunetului
+  - Informații audiovizuale în format digital
+  - Materiale audio-video
+  - Seturi de fotografii
+  - Imprimanta
+  - Camere foto-video digitale
+concepte:
+- id: prf.097x-d1-1
+  domain: D1
+  title: Aparatul de filmat
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.097x-d1-2
+  domain: D1
+  title: Sisteme optice ale aparatelor de înregistrare video-film
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.097x-d1-1
+- id: prf.097x-d1-3
+  domain: D1
+  title: Mișcări simple și complexe de aparat
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.097x-d1-2
+- id: prf.097x-d1-4
+  domain: D1
+  title: Mecanisme de transport intermitent/continuu a filmului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.097x-d1-3
+- id: prf.097x-d1-5
+  domain: D1
+  title: 'Echipa de filmare: componență, roluri, responsabilități'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.097x-d1-4
+- id: prf.097x-d1-6
+  domain: D1
+  title: Clasa a X a
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.097x-d1-5
+- id: prf.097x-d1-7
+  domain: D1
+  title: 'Manevrarea echipamentelor necesare filmării: transportarea, manipularea, depozitarea aparaturii'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.097x-d1-6
+- id: prf.097x-d1-8
+  domain: D1
+  title: Utilaje auxiliare
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.097x-d1-7
+- id: prf.097x-d1-9
+  domain: D1
+  title: Participarea la repetiții și filmare
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.097x-d1-8
+- id: prf.097x-d1-10
+  domain: D1
+  title: Operații de pregătire a echipamentelor de filmare
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - prf.097x-d1-9
+- id: prf.097x-d1-11
+  domain: D1
+  title: Norme de protecție și securitate în muncă și PSI privind deservirea echipamentelor de filmare
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.11
+  prerequisites:
+  - prf.097x-d1-10
+- id: prf.097x-d1-12
+  domain: D1
+  title: Norme de protecția mediului
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.12
+  prerequisites:
+  - prf.097x-d1-11
+- id: prf.097x-d1-13
+  domain: D1
+  title: Pregătirea locului de muncă corespunzător cerințelor specifice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.13
+  prerequisites:
+  - prf.097x-d1-12
+- id: prf.097x-d2-1
+  domain: D2
+  title: Unda sonoră
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.097x-d2-2
+  domain: D2
+  title: Fenomene acustice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.097x-d2-1
+- id: prf.097x-d2-3
+  domain: D2
+  title: Domeniul de audibilitate
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.097x-d2-2
+- id: prf.097x-d2-4
+  domain: D2
+  title: Norme de securitate și sănătate în muncă specifice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.097x-d2-3
+- id: prf.097x-d2-5
+  domain: D2
+  title: Clasa a X a interconectarea echipamentelor de înregistrare – redare audio respectând normele de SSM specifice și scheme de cablare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.097x-d2-4
+- id: prf.097x-d2-6
+  domain: D2
+  title: Fazele tehnologice de sonorizare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.097x-d2-5
+- id: prf.097x-d2-7
+  domain: D2
+  title: Posibilități de creștere a calității
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.097x-d2-6
+- id: prf.097x-d2-8
+  domain: D2
+  title: Probe tehnice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.8
+  prerequisites:
+  - prf.097x-d2-7
+- id: prf.097x-d2-9
+  domain: D2
+  title: Parametri ectroacustici de performanță
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.9
+  prerequisites:
+  - prf.097x-d2-8
+- id: prf.097x-d2-10
+  domain: D2
+  title: Suporturi de stocare audio
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.10
+  prerequisites:
+  - prf.097x-d2-9
+- id: prf.097x-d2-11
+  domain: D2
+  title: 'Surse de semnal preînregistrat: cititoare de disc optic (CD), cititoare de disc magneto–optic (MiniDisc sau MO), stație de lucru digitală, etc'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.11
+  prerequisites:
+  - prf.097x-d2-10
+- id: prf.097x-d2-12
+  domain: D2
+  title: 'Surse de semnal audio captat: microfoane; stație de lucru digitală, pupitru de mixaj'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.12
+  prerequisites:
+  - prf.097x-d2-11
+- id: prf.097x-d2-13
+  domain: D2
+  title: 'Aparatură de măsură și control: generator de semnal audio, voltmetru electronic, osciloscop'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.13
+  prerequisites:
+  - prf.097x-d2-12
+- id: prf.097x-d2-14
+  domain: D2
+  title: 'Tipuri de suport audio: disc optic (compact disc), disc magneto–optic (MiniDisc sau MO) hard disc, etc'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.14
+  prerequisites:
+  - prf.097x-d2-13
+- id: prf.097x-d3-1
+  domain: D3
+  title: Imaginea fotografică
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.097x-d3-2
+  domain: D3
+  title: Tipuri de imagini obținute prin fotografiere
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.097x-d3-1
+- id: prf.097x-d3-3
+  domain: D3
+  title: Imaginea cine-Tv
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.097x-d3-2
+- id: prf.097x-d3-4
+  domain: D3
+  title: Clasa a X a (2)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.097x-d3-3
+- id: prf.097x-d3-5
+  domain: D3
+  title: Sunetul în producțiile cine-Tv
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.097x-d3-4
+- id: prf.097x-d3-6
+  domain: D3
+  title: Metode de înregistrare – redare a sunetului
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.097x-d3-5
+- id: prf.097x-d3-7
+  domain: D3
+  title: Informații audiovizuale în format digital
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.097x-d3-6
+- id: prf.097x-d3-8
+  domain: D3
+  title: Materiale audio-video
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.097x-d3-7
+- id: prf.097x-d3-9
+  domain: D3
+  title: Seturi de fotografii
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.097x-d3-8
+- id: prf.097x-d3-10
+  domain: D3
+  title: Imprimanta
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.097x-d3-9
+- id: prf.097x-d3-11
+  domain: D3
+  title: Camere foto-video digitale
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.11
+  prerequisites:
+  - prf.097x-d3-10

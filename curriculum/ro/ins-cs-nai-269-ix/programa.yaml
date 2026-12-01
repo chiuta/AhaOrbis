@@ -1,0 +1,301 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-nai-269-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Nai (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Nai (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 269 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 269
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Re-verified on 2026-12-01 against the Monitorul Oficial text of annex 269 (class IX, instrument principal): the 2 CG, the 6 CS and the content table of class IX. 6 domains, 84 items: D1–D3 are the three domains of the 'Conținuturi' table with one item per source bullet (5 + 5 + 4); D4–D6 are the three rows of the class IX 'Repertoriu (sugestii)' table (game și studii; lucrări din repertoriul clasic universal; lucrări folclorice), one item per listed work (5 + 22 + 43; source spelling kept). Domains of classes X–XII and the separate 'instrument la alegere' track (own CS and tables) that an earlier extraction had added are removed. 6 concepts, linked to the CS by content (the project's own layer). Weekly hours resolved on 2026-11-30: the annex's own time-budget table and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII); hours_per_week records the Instrument principal value (3 h). Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Descifrarea la prima vedere a unei partituri muzicale
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea elementelor de limbaj din textul muzical, corelate cu tehnica instrumentală corespunzătoare
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Corelarea execuției tehnice cu indicațiile din partitură
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Identificarea elementelor artistice, prin diverse procedee de emisie, atac și frazare
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Formarea capacității interpretative muzicale coerente în diferite stiluri și perioade muzicale
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Gestionarea emoțiilor scenice, prin pregătire mentală și emoțională
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - tehnici de emisie sonoră
+  - 'intonația funcțională: game, intervale și cromatizare'
+  - egalizarea tonurilor și a semitonurilor în intonație ascendentă și descendentă
+  - ritm, metru, tempo
+  - corelarea emisiei și a presiunii coloanei de aer în toate registrele instrumentului
+- id: D2
+  area: Arte
+  title: Elemente de notație și cultură muzicală
+  items:
+  - 'elemente de structură a melodiei: motiv, frază, temă, perioadă, secțiune'
+  - 'forme muzicale: lied, sonata, tema cu variațiuni, rondo, menuet, etc'
+  - 'tehnici de emisie: vibrato, non-vibrato, nuanțe'
+  - 'tehnici de articulație: articulație simplă, dublă, triplă, staccato, legato, etc'
+  - 'elemente de dinamică muzicală: p, mf, f, cresc. decresc. etc'
+- id: D3
+  area: Arte
+  title: Aspecte interpretative
+  items:
+  - 'elemente stilistice specifice folclorului românesc: trill, legato, ornamente, apogiaturi, mordente, grupete, glissando, frullato etc'
+  - 'genuri muzicale reprezentative zonelor etnofolclorice: doină, horă lentă, horă mișcată, sârbă, brâu, brează, învârtită, de doi, jiană hațegană, geampara, corăghească, rustem, etc'
+  - 'modurile populare utilizate în repertoriul folcloric: ionic, doric, frigic, lidic, mixolidic, locric, eolic'
+  - 'elemente ritmice reprezentative: metru, formule ritmice, accente'
+- id: D4
+  area: Arte
+  title: 'Repertoriu (sugestii): game, studii'
+  items:
+  - Game majore și minore cu patru alterații
+  - Vasile Iovu, Metodă de nai, (pp. 96-101)
+  - Gh. Zamfir, Traite du nai, (nr. 136-145)
+  - J. Domide, Akademische Hoschulstudien, Band 1 (nr.1-19)
+  - D. Cernătescu - 24 de studii adaptate pentru nai (nr.1-6)
+- id: D5
+  area: Arte
+  title: 'Repertoriu (sugestii): lucrări din repertoriul clasic universal'
+  items:
+  - F.M. Veracini - Sonata prima
+  - G.Ph. Telemann - Concertul pentru oboi în mi minor
+  - D. Cimarosa - Siciliana
+  - G.Fr. Handel - Sonata penru flaut în Sol major
+  - J.B. Loeillet - Sonata pentru trompetă în Do major
+  - J.B. Loeillet - Cocertul pentru trompetă în Do major
+  - W.A. Mozart - Rondo alla turca
+  - R. Schumann - Visuri
+  - J. Brahms - Dans ungar nr. 5
+  - P.I. Ceaikovski - Vals Sentimental
+  - O. Rieding - Concertul pentru vioară în Sol major
+  - B. Bartok - Seara-n poartă
+  - D. Schostakovich - Cântec trist
+  - M. Negrea - Sara-n poartă
+  - L. Comes - Două dansuri din Apuseni
+  - D. Chiriac - Silvia
+  - P. Elinescu - Scena Pastorală
+  - Gh. Zamfir - Dansul pădurii
+  - Gh. Zamfir - Dansul râurilor sacre
+  - C-tin Arvinte - Chindia
+  - C-tin Arvinte - Slănicul ca-n Prahova
+  - P. Constantinescu - Cântec de adormit Mițura
+- id: D6
+  area: Arte
+  title: 'Repertoriu (sugestii): lucrări folclorice'
+  items:
+  - Balada haiducului
+  - De-ar fi dorul ca și-o floare
+  - Doina lui Petre Unc
+  - Doina din Rucăr
+  - Lăsai pușca ruginită
+  - Mult mă-ntreabă inima
+  - Sus la crasma-n dealu' mare
+  - Toată lumea-mi zice Lotru
+  - Lina
+  - Cât îi cerul plin de stele
+  - Picături de untdelemn
+  - Hora de la Focșani
+  - Hora din Petrești
+  - Hora din Vlașca
+  - Hora lăutărească
+  - Hora lui Kiazim
+  - Hora ploii
+  - Hora de la Smârdan
+  - Cine-a pus cârciuma-n drum
+  - Breaza din Argeș
+  - Breaza din Prahova
+  - Brâul din Făgăraș
+  - Brâu pe bătăi
+  - Brâu pe șase
+  - Sârba de la Topoloveni
+  - Sârba dobrogeană
+  - Sârba lui Budală
+  - Sârba lui Damian
+  - Sârba lui Damian Luca
+  - Sârba lui Matei
+  - Sârba rudărenilor
+  - Spoitoreasa
+  - Repezită
+  - Rustemul de la Lișteava
+  - Țarina de la Abrud
+  - Dodă, dodă
+  - Joc dobrogean
+  - Învârtita din Beclean
+  - Învârtita din Simeria
+  - Badea cu căciula sură
+  - Jieneasca de la Vaideeni
+  - Vino iute dorule
+  - Joc de doi - Ca-n Banat
+concepte:
+- id: ins.nai-269-ix-d1-1
+  domain: D1
+  title: 'Tehnică instrumentală: emisie sonoră, intonație funcțională, ritm și registre'
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+- id: ins.nai-269-ix-d2-1
+  domain: D2
+  title: 'Notație și cultură muzicală: structura melodiei, forme, emisie, articulație și dinamică'
+  serves:
+  - IX.CS.1.2
+  - IX.CS.1.3
+  - IX.CS.2.1
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  - D2.5
+  prerequisites:
+  - ins.nai-269-ix-d1-1
+- id: ins.nai-269-ix-d3-1
+  domain: D3
+  title: 'Aspecte interpretative: stilul folclorului românesc, genuri, moduri populare și elemente ritmice'
+  serves:
+  - IX.CS.1.1
+  - IX.CS.2.2
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  prerequisites:
+  - ins.nai-269-ix-d2-1
+- id: ins.nai-269-ix-d4-1
+  domain: D4
+  title: 'Repertoriu: game și studii'
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  - D4.5
+  prerequisites:
+  - ins.nai-269-ix-d1-1
+- id: ins.nai-269-ix-d5-1
+  domain: D5
+  title: 'Repertoriu: lucrări din repertoriul clasic universal'
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4
+  - D5.5
+  - D5.6
+  - D5.7
+  - D5.8
+  - D5.9
+  - D5.10
+  - D5.11
+  - D5.12
+  - D5.13
+  - D5.14
+  - D5.15
+  - D5.16
+  - D5.17
+  - D5.18
+  - D5.19
+  - D5.20
+  - D5.21
+  - D5.22
+  prerequisites:
+  - ins.nai-269-ix-d3-1
+  - ins.nai-269-ix-d4-1
+- id: ins.nai-269-ix-d6-1
+  domain: D6
+  title: 'Repertoriu: lucrări folclorice românești'
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D6.1
+  - D6.2
+  - D6.3
+  - D6.4
+  - D6.5
+  - D6.6
+  - D6.7
+  - D6.8
+  - D6.9
+  - D6.10
+  - D6.11
+  - D6.12
+  - D6.13
+  - D6.14
+  - D6.15
+  - D6.16
+  - D6.17
+  - D6.18
+  - D6.19
+  - D6.20
+  - D6.21
+  - D6.22
+  - D6.23
+  - D6.24
+  - D6.25
+  - D6.26
+  - D6.27
+  - D6.28
+  - D6.29
+  - D6.30
+  - D6.31
+  - D6.32
+  - D6.33
+  - D6.34
+  - D6.35
+  - D6.36
+  - D6.37
+  - D6.38
+  - D6.39
+  - D6.40
+  - D6.41
+  - D6.42
+  - D6.43
+  prerequisites:
+  - ins.nai-269-ix-d3-1
+  - ins.nai-269-ix-d4-1

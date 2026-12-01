@@ -1,0 +1,285 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-artele-spectacolului-311-xi
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Artele spectacolului, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Artele spectacolului, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 311 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 311
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 12 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 311) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours read from the presentation table. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline."
+competente_generale:
+- id: CG.1
+  text: Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate
+- id: CG.2
+  text: Înțelegerea adecvată a conceptelor și limbajelor specifice artelor spectacolului
+- id: CG.3
+  text: Dezvoltarea capacității de analiză și interpretarea diferitelor forme de spectacol
+- id: CG.4
+  text: Stimularea exprimării creative și a inițiativei artistice
+- id: CG.5
+  text: Formarea abilităților digitale prin aplicarea acestora în practica artelor spectacolului
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Aplicarea elementelor de expresie scenică în exerciții individuale și de grup
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Dezvoltarea unor momente performative scurte
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Aplicarea cunoștințelor despre regie, scenografie și interpretare în activități performative
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Analizarea critică a relației dintre conceptul regizoral și expresia actoricească
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Analizarea unui proces scenic complex
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Interpretează critic un spectacol, utilizând conceptele estetice și dramatice adecvate
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Înțelegerea valorii estetice, educative și formative a artei spectacolului pentru sine și pentru societate
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Dezvoltarea încrederii în sine prin activități performative
+- id: XI.CS.5.1
+  cg: CG.5
+  text: Utilizarea tehnologiilor contemporane în artele spectacolului
+- id: XI.CS.5.2
+  cg: CG.5
+  text: Elaborarea de lucrări/ activități practice cu utilizarea principiilor și metodelor specifice multimedia în domeniul artelor spectacolului
+- id: XI.CS.5.3
+  cg: CG.5
+  text: Realizarea unui proiect artistic care integrează elemente multimedia
+- id: XI.CS.5.4
+  cg: CG.5
+  text: Analizarea impactului vizual și emoțional al tehnologiei în artele spectacolului
+domenii:
+- id: D1
+  area: Arte
+  title: Etapele procesului de creație artistică
+  items:
+  - Ideea – alegerea temei, intenția artistică, motivația personală
+  - Cercetarea – documentarea artistică și contextuală, surse de inspirație (text, imagine, muzică, eveniment)
+  - Repetiția – procesul de explorare scenică, improvizația și experimentul
+  - Performarea – relația cu publicul, expresivitatea scenică, momentul spectacolului
+  - Reflecția – analiza critică a procesului de creație, autoevaluarea artistică
+- id: D2
+  area: Arte
+  title: 'Rolurile echipei artistice: actor, regizor, scenograf, coregraf, compozitor'
+  items:
+  - Actorul și rolul său în angrenajul scenic
+  - Conceptul de regie și rolul regizorului în construcția spectacolului
+  - Scenografia și funcțiile sale (practică, estetică, metaforică)
+  - Coregrafia și limbajul corpului
+  - Spațiul sonor (diegetic și non diegetic în arta spectacolului)
+- id: D3
+  area: Arte
+  title: Analiza textului dramatic
+  items:
+  - Relația dintre text – actor – public
+  - Tipuri de analiză
+  - 'Transformarea textului în partitură scenică: ritm, subtext, acțiune, conflict'
+  - Lectura scenică și interpretarea colectivă
+  - Viziunea regizorală și materialul dramatic
+- id: D4
+  area: Arte
+  title: Etapele unui proiect artistic colaborativ
+  items:
+  - Temă și concept
+  - Distribuție și repetiții
+  - Dezvoltarea conceptului de spectacol
+  - Reprezentație publică
+  - Actul reflexiv asupra procesului de lucru
+concepte:
+- id: tea.artele-spectacolului-311-xi-d1-1
+  domain: D1
+  title: Ideea – alegerea temei, intenția artistică, motivația personală
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: tea.artele-spectacolului-311-xi-d1-2
+  domain: D1
+  title: Cercetarea – documentarea artistică și contextuală, surse de inspirație (text, imagine, muzică, eveniment)
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d1-1
+- id: tea.artele-spectacolului-311-xi-d1-3
+  domain: D1
+  title: Repetiția – procesul de explorare scenică, improvizația și experimentul
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d1-2
+- id: tea.artele-spectacolului-311-xi-d1-4
+  domain: D1
+  title: Performarea – relația cu publicul, expresivitatea scenică, momentul spectacolului
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d1-3
+- id: tea.artele-spectacolului-311-xi-d1-5
+  domain: D1
+  title: Reflecția – analiza critică a procesului de creație, autoevaluarea artistică
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D1.5
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d1-4
+- id: tea.artele-spectacolului-311-xi-d2-1
+  domain: D2
+  title: Actorul și rolul său în angrenajul scenic
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D2.1
+- id: tea.artele-spectacolului-311-xi-d2-2
+  domain: D2
+  title: Conceptul de regie și rolul regizorului în construcția spectacolului
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D2.2
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d2-1
+- id: tea.artele-spectacolului-311-xi-d2-3
+  domain: D2
+  title: Scenografia și funcțiile sale (practică, estetică, metaforică)
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D2.3
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d2-2
+- id: tea.artele-spectacolului-311-xi-d2-4
+  domain: D2
+  title: Coregrafia și limbajul corpului
+  serves:
+  - XI.CS.5.1
+  covers:
+  - D2.4
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d2-3
+- id: tea.artele-spectacolului-311-xi-d2-5
+  domain: D2
+  title: Spațiul sonor (diegetic și non diegetic în arta spectacolului)
+  serves:
+  - XI.CS.5.2
+  covers:
+  - D2.5
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d2-4
+- id: tea.artele-spectacolului-311-xi-d3-1
+  domain: D3
+  title: Relația dintre text – actor – public
+  serves:
+  - XI.CS.5.3
+  covers:
+  - D3.1
+- id: tea.artele-spectacolului-311-xi-d3-2
+  domain: D3
+  title: Tipuri de analiză
+  serves:
+  - XI.CS.5.4
+  covers:
+  - D3.2
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d3-1
+- id: tea.artele-spectacolului-311-xi-d3-3
+  domain: D3
+  title: 'Transformarea textului în partitură scenică: ritm, subtext, acțiune, conflict'
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D3.3
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d3-2
+- id: tea.artele-spectacolului-311-xi-d3-4
+  domain: D3
+  title: Lectura scenică și interpretarea colectivă
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.4
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d3-3
+- id: tea.artele-spectacolului-311-xi-d3-5
+  domain: D3
+  title: Viziunea regizorală și materialul dramatic
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d3-4
+- id: tea.artele-spectacolului-311-xi-d4-1
+  domain: D4
+  title: Temă și concept
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D4.1
+- id: tea.artele-spectacolului-311-xi-d4-2
+  domain: D4
+  title: Distribuție și repetiții
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d4-1
+- id: tea.artele-spectacolului-311-xi-d4-3
+  domain: D4
+  title: Dezvoltarea conceptului de spectacol
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d4-2
+- id: tea.artele-spectacolului-311-xi-d4-4
+  domain: D4
+  title: Reprezentație publică
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D4.4
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d4-3
+- id: tea.artele-spectacolului-311-xi-d4-5
+  domain: D4
+  title: Actul reflexiv asupra procesului de lucru; profilul artistic, specializarea arta actorului
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D4.5
+  prerequisites:
+  - tea.artele-spectacolului-311-xi-d4-4

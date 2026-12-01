@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-educatie-nonformala-053-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-forme-educatie-053-001
+title: Formele educației
+concepts:
+- ped.v3a053xi-d1-1
+misconceptions:
+- id: conf-forme-educatie
+  description: Confuzie frecventă între noțiunile de bază ale disciplinei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Care formă de educație este organizată, dar desfășurată în afara programei școlare formale?
+  options:
+  - id: a
+    text: Educația informală
+    feedback: 'Educația informală nu este organizată; apare spontan, în viața de zi cu zi.'
+    misconception: conf-forme-educatie
+  - id: b
+    text: Educația formală
+    feedback: 'Educația formală se desfășoară în sistemul școlar, cu curriculum și certificare.'
+    misconception: conf-forme-educatie
+  - id: c
+    text: Educația nonformală
+  answer:
+    correct:
+    - c
+  on_correct: 'Educația nonformală este organizată, dar se desfășoară în afara sistemului școlar formal.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Educație formală
+  - id: l2
+    text: Educație nonformală
+  - id: l3
+    text: Educație informală
+  - id: l4
+    text: Voluntariat
+  right:
+  - id: r1
+    text: sistem organizat, cu curriculum și certificare (școala)
+  - id: r2
+    text: activități organizate în afara școlii, cu obiective educative (cluburi, tabere)
+  - id: r3
+    text: învățare spontană, din viața de zi cu zi
+  - id: r4
+    text: activitate desfășurată de bunăvoie în folosul comunității
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: Educația **formală** are curriculum și certificare; cea **nonformală** este organizată, dar flexibilă (cluburi, tabere, ONG-uri); cea **informală** apare spontan, din experiența zilnică.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Un club de robotică după ore este, în general, exemplu de educație:'
+  options:
+  - id: a
+    text: Nonformală
+  - id: b
+    text: Informală
+    feedback: 'Educația informală este spontană; clubul de robotică are program și facilitator.'
+    misconception: conf-forme-educatie
+  - id: c
+    text: Formală
+    feedback: 'Educația formală ține de sistemul școlar, cu curriculum și certificare; clubul funcționează după ore.'
+    misconception: conf-forme-educatie
+  answer:
+    correct:
+    - a
+  on_correct: 'Clubul de robotică este organizat, dar în afara curriculumului școlar: educație nonformală.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

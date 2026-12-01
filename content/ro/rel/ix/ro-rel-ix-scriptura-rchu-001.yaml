@@ -1,0 +1,91 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or by the competent church authority.
+schema: heurion/lesson@0.2
+lang: ro
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-scriptura-rchu-001
+title: 'Sfânta Scriptură: câte cărți are Biblia catolică?'
+concepts:
+- rel.rchu-d1-1
+misconceptions:
+- id: biblia-nt
+  description: Elevul crede că Biblia conține doar Noul Testament.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves: &id001
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: Biblia catolică are două mari părți. Care sunt ele?
+  options:
+  - id: a
+    text: Doar Noul Testament
+    feedback: Noul Testament este doar a doua parte.
+    misconception: biblia-nt
+  - id: b
+    text: Evangheliile și Psalmii
+    feedback: Acestea sunt doar părți din cărțile biblice.
+  - id: c
+    text: Vechiul și Noul Testament
+  answer:
+    correct:
+    - c
+  on_correct: Biblia catolică are două mari părți, Vechiul și Noul Testament.
+- id: s2
+  type: choice
+  phase: discover
+  serves: *id001
+  difficulty: 1
+  prompt: Câte cărți are canonul Bibliei catolice?
+  options:
+  - id: a
+    text: '27'
+    feedback: 27 este numărul cărților Noului Testament.
+    misconception: biblia-nt
+  - id: b
+    text: '66'
+    feedback: 66 este canonul Bibliei protestante.
+  - id: c
+    text: '73'
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: 73 de cărți (46 în Vechiul Testament și 27 în Noul).'
+- id: s3
+  type: explain
+  phase: formalize
+  serves: *id001
+  prompt: '**Sfânta Scriptură** (Biblia) cuprinde **Vechiul Testament** (46 de cărți în canonul catolic) și **Noul Testament** (27 de cărți), în total 73. Biserica o consideră inspirată de Dumnezeu.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves: *id001
+  difficulty: 1
+  prompt: 'Evangheliile aparțin:'
+  options:
+  - id: a
+    text: Vechiului Testament
+    feedback: Evangheliile vorbesc despre Isus și sunt în Noul Testament.
+    misconception: biblia-nt
+  - id: b
+    text: Noului Testament
+  - id: c
+    text: Niciuneia dintre părți
+    feedback: Fac parte din canonul biblic.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: cele patru Evanghelii sunt în Noul Testament.'
+programme: ro-rel-rc-hu-ix
+grade: IX
+serves:
+- IX.CS.1.1

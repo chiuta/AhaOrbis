@@ -1,0 +1,89 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-bilingv-it-l1-162-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-idee-bilingv-it-162-001
+title: Informațiile esențiale dintr-o prezentare, pentru un scop concret
+concepts:
+- lmo.bilingv-it-l1-162-d1-1
+misconceptions:
+- id: informatie-scop
+  description: Elevul reține informațiile care îl impresionează, nu pe cele cerute de scopul ascultării.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'La școală auzi: „Oggi vi presento lo scambio con il liceo di Torino. Si parte il 12 marzo e si torna il 19. Gli studenti dormono dalle famiglie. Per iscriversi bisogna consegnare il modulo entro il 20 febbraio.” Vrei să te înscrii. Ce informație este esențială pentru scopul tău?'
+  options:
+  - id: a
+    text: Formularul trebuie predat până pe 20 februarie
+  - id: b
+    text: Elevii sunt cazați la familii
+    feedback: Este un detaliu de organizare, util mai târziu, nu pentru a te înscrie.
+    misconception: informatie-scop
+  - id: c
+    text: Schimbul este cu liceul din Torino
+    feedback: Este tema prezentării, nu ce trebuie să faci tu acum.
+    misconception: informatie-scop
+  answer:
+    correct:
+    - a
+  on_correct: 'Pentru a te înscrie ai nevoie de acțiune și termen: *consegnare il modulo entro il 20 febbraio*.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: 'Din aceeași prezentare: plecarea este pe 12 martie, iar întoarcerea pe 19 martie. Câte nopți petrec elevii în afara casei?'
+  answer:
+    value: 7
+  verify:
+    sympy: 19-12
+  hints:
+  - Numără zilele dintre cele două date.
+  on_correct: Din 12 în 19 martie sunt $19-12=7$ nopți.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Într-o prezentare în italiană, formulată într-un limbaj standard, caută întâi cuvintele care răspund scopului tău: *quando* (când), *dove* (unde), *entro* (până la), *bisogna* (trebuie). Cifrele și datele sunt informații esențiale; le notezi pe loc, nu din memorie. Restul înțelegerii poate rămâne aproximativ.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Ce faci înainte să asculți un anunț în italiană, când ai un scop concret?
+  options:
+  - id: a
+    text: Îmi fixez ce trebuie să aflu și îl urmăresc pe parcurs
+  - id: b
+    text: Traduc în gând fiecare propoziție imediat ce o aud
+    feedback: Pierzi ritmul și cele mai importante cifre sau date.
+    misconception: informatie-scop
+  - id: c
+    text: Notez tot ce aud, fără să aleg
+    feedback: Nu reții ce contează pentru scop și rămâi cu notițe prea lungi.
+  answer:
+    correct:
+    - a
+  on_correct: Un scop clar îți orientează atenția spre informațiile utile.
+  review_card: true
+serves:
+- IX.CS.1.1

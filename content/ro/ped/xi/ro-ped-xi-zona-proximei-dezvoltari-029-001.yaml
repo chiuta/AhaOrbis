@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-psihologia-dezvoltarii-029-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-zona-proximei-dezvoltari-029-001
+title: Zona proximei dezvoltări (Vygotsky)
+concepts:
+- ped.v2a029xi-d2-1
+misconceptions:
+- id: zpd
+  description: Elevul crede că zona proximei dezvoltări înseamnă tot ce poate face copilul singur.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Un copil rezolvă singur o sarcină ușoară, dar rezolvă una mai grea doar cu ajutorul învățătorului. Cum se numește distanța dintre cele două niveluri?
+  options:
+  - id: a
+    text: Zona proximei dezvoltări
+  - id: b
+    text: Nivelul actual de dezvoltare
+    feedback: Nivelul actual este ceea ce copilul face singur.
+    misconception: zpd
+  - id: c
+    text: Stadiul preoperațional
+    feedback: Acesta este un stadiu din teoria lui Piaget, nu conceptul lui Vygotsky.
+  answer:
+    correct:
+    - a
+  on_correct: Zona proximei dezvoltări este distanța dintre ce poate face singur și ce poate face cu ajutor.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Potrivește conceptul cu descrierea.
+  left:
+  - id: l1
+    text: Nivelul actual de dezvoltare
+  - id: l2
+    text: Zona proximei dezvoltări
+  - id: l3
+    text: Sprijin temporar (scaffolding)
+  right:
+  - id: r1
+    text: ce poate face copilul singur
+  - id: r2
+    text: ce poate face cu ajutor adecvat
+  - id: r3
+    text: ajutor care se retrage pe măsură ce copilul progresează
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Învățarea eficientă vizează zona în care copilul progresează cu sprijin.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: Pentru **Vygotsky**, învățarea sprijină dezvoltarea. **Zona proximei dezvoltări** este diferența dintre ce poate face copilul singur și ce poate face cu ajutorul unui adult sau al unui coleg mai capabil; sprijinul (**scaffolding**) se retrage treptat.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Cum acționează cadrul didactic pentru a lucra în zona proximei dezvoltări?
+  options:
+  - id: a
+    text: Dă sarcini pe care copilul le rezolvă deja singur
+    feedback: Aceste sarcini sunt sub nivelul de dezvoltare și nu stimulează progresul.
+    misconception: zpd
+  - id: b
+    text: Rezolvă el sarcinile în locul copilului
+    feedback: Rezolvarea în locul copilului nu îi dezvoltă autonomia.
+  - id: c
+    text: Oferă sprijin potrivit și îl retrage treptat
+  answer:
+    correct:
+    - c
+  on_correct: Sprijinul treptat și temporar este esența lucrului în zona proximei dezvoltări.
+  review_card: true
+serves:
+- XI.CS.2.1

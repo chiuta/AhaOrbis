@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (Monitorul Oficial 410 bis/2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mat-cs-sociale-xii
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: cs
+  title: Matematică aplicată în științe sociale, clasa a XII-a, curriculum de specialitate (CS), profil umanist, științe sociale
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Matematică aplicată în științe sociale, clasele a XI-a și a XII-a, curriculum de specialitate (CS), filiera teoretică, profilul umanist, specializarea științe sociale – Anexa nr. 34 la OMEC nr. 3.716/2026, Monitorul Oficial al României, Partea I, nr. 410 bis/14.V.2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026 (data semnării neconfirmată)
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 34
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Machine-extracted in full from the text of an Edupedu copy of Monitorul Oficial Partea I nr. 410 bis/14.V.2026 (annex 34, 21 pages of the copy, read as plain text, not summarised): CG and CS wording, hours per week and domain titles are verbatim from that text (line breaks joined, hyphenation removed); the copy was not compared with the paper edition or the Monitorul Oficial front page. Content items are the domain headings only; the bulleted content lists were not modelled. Concept-to-CS links are the project's own design layer. Application starts in 2028-2029 according to the programme's own presentation note."
+competente_generale:
+- id: CG.1
+  text: Identificarea relațiilor dintre conceptele matematice în diverse contexte practice
+- id: CG.2
+  text: Prelucrarea unor date de tip cantitativ, calitativ, structural sau contextual, cuprinse în enunțuri matematice
+- id: CG.3
+  text: Utilizarea conceptelor matematice și algoritmilor specifici pentru caracterizarea locală sau globală a unei situații
+- id: CG.4
+  text: Exprimarea caracteristicilor matematice cantitative sau calitative ale unei situații-problemă
+- id: CG.5
+  text: Analizarea caracteristicilor matematice ale unei situații date
+- id: CG.6
+  text: Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Identificarea relațiilor și a unor proprietăți ale funcțiilor, inclusiv în diferite tipuri de reprezentări
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Recunoașterea, în diferite contexte, a tipurilor de date și a formulelor de bază cu aplicabilitate practică din statistică și probabilități
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Utilizarea intuitivă a ratelor de variație și a noțiunii de derivată pentru a caracteriza comportamentul local și/sau global al unei funcții, în diverse aplicații practice
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Organizarea datelor folosind tabele, grafice și diagrame, în probleme tipice elementare din științele sociale
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Reprezentarea grafică a unor funcții cu semnificație în științele sociale, folosind relația dintre variabile, tabele de valori și proprietățile de variație ale funcției
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Utilizarea parametrilor statistici (medie, mediană, mod, dispersie, abatere standard) pentru caracterizarea cantitativă a distribuțiilor de date, aplicând algoritmii specifici
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Lectura unor reprezentări grafice, predefinite sau construite, pe baza interpretării proprietăților, recurgând, ori de câte ori este posibil, la tehnologie
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Prezentarea clară și eficientă a rezultatelor analizelor statistice în contexte sociale folosind tabele, grafice, rapoarte și tehnologie adecvată
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Analizarea semnificației punctelor de echilibru, a extremelor și a mărimilor acumulate, referitoare la reprezentarea unor funcții în contexte specifice științelor sociale și economice
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Analizarea rezultatelor obținute prin prelucrarea datelor statistice în scopul interpretării acestora în funcție de contextul social studiat, evidențiind tendințele, corelațiile și gradul de dispersie al datelor
+- id: XII.CS.6.1
+  cg: CG.6
+  text: Modelarea unor probleme practice folosind elemente intuitive de calcul diferențial și integral, în scopul interpretării și validării rezultatelor obținute
+- id: XII.CS.6.2
+  cg: CG.6
+  text: Modelarea unor fenomene sociale în vederea analizei impactului unor măsuri și realizării unor predicții, folosind metode statistice și probabilistice în contexte accesibile
+domenii:
+- id: D1
+  area: Matematică
+  title: Funcții. Studiul comportamentului acestora
+  items:
+  - Funcții. Studiul comportamentului acestora
+- id: D2
+  area: Matematică
+  title: Statistică și probabilități în științele sociale
+  items:
+  - Statistică și probabilități în științele sociale
+concepte:
+- id: mat.soc-xii-d1-1
+  domain: D1
+  title: Funcții. Studiul comportamentului acestora
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  - XII.CS.3.1
+  - XII.CS.4.1
+  - XII.CS.5.1
+  - XII.CS.6.1
+  covers:
+  - D1.1
+- id: mat.soc-xii-d2-1
+  domain: D2
+  title: Statistică și probabilități în științele sociale
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.2
+  - XII.CS.3.2
+  - XII.CS.4.2
+  - XII.CS.5.2
+  - XII.CS.6.2
+  covers:
+  - D2.1

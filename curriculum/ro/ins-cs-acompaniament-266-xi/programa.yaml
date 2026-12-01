@@ -1,0 +1,196 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-acompaniament-266-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Acompaniament, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Acompaniament, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 266 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 266
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 4 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 266) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Acompaniament = 1 in every grade (section I.2). Concept-to-CS links are the project's own layer (assigned by lexical overlap between each concept and each CS with its learning-activity examples, so that every CS is served; not an official link). Reviewer needed: a specialty teacher of this discipline. Re-audited 2026-12-01: domain, item and concept layer re-extracted from the page layout of the annex and compared with the rendered page; items are the bullets of the content table (repertoire suggestions as one domain per category, one item per work); concept-to-CS links are lexical, not official."
+  hours_per_week:
+    XI: 1
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Recapitularea principiilor de citire la prima vedere
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Asimilarea principiilor de acompaniament vocal
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Asimilarea principiilor de acompaniament în miniatura instrumentală
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Stabilirea elementelor stilistice definitorii pentru clasicism și romantismul timpuriu
+domenii:
+- id: D1
+  area: Arte
+  title: Citirea la prima vedere
+  items:
+  - citirea la prima vedere a liedurilor din perioada clasicismului vienez și a romantismului timpuriu
+  - audiții comparate cu lieduri și cicluri de lieduri
+  - abordarea miniaturilor pentru pian și instrument din repertoriul clasic și romantic timpuriu-valsuri, scherzo, poloneze, dansuri spaniole etc.
+- id: D2
+  area: Arte
+  title: Frazare, articulație, pedalizare
+  items:
+  - termeni muzicali din limbile străine specifice liedului german
+  - pedalizare în funcție de stil și de instrumentul partener
+  - 'coroborarea respirațiilor/articulațiilor cu linia melodică a vocii/ instrumentului:'
+- id: D3
+  area: Arte
+  title: Elemente de bază ale formelor și genurilor muzicale vocale și instrumentale specifice școlii vieneze și romantismului timpuriu
+  items:
+  - forma de lied, forma tripartită, balada, rapsodia etc
+  - perfecționarea capacității de urmărire a întregii partituri fie prin parcurgerea împreună cu profesorul a lucrării studiate fie prin acompanierea colegilor, când este posibil
+- id: D4
+  area: Arte
+  title: Repertoriu (sugestii)
+  items:
+  - B. Bartok – Microcosmos
+  - E. Granados - Cântece de tinerețe op 1
+  - E. Lecuona - Șase dansuri afro – cubaneze
+  - B. Martinu – Fabule
+  - F. Mendelssohn - Cântece fară cuvinte, Cântece pentru copii nr 126, Cântece populare nr 132, Cântece de primăvară op 62
+  - I. Moscheles - Studii op 70
+  - E. Satie - Gnosienne, Gymnopedies
+  - "C. Debussy - piese usoare (ex: Pièce pour l'oeuvre du \"Vêtement du blessé\", Elegie)"
+  - R. Schumann - Kinderszenen op 15
+  - D. Voiculescu - Carte fără de sfârșit
+  - P.I. Ceaikovski - Șase piese pentru pian
+- id: D5
+  area: Arte
+  title: Miniaturi instrumentale
+  items:
+  - P. de Sarasate - Dansuri spaniole
+  - P. de Sarasate – Zigeunerweisen
+  - F. Kreisler - piese pentru vioară și pian (Liebesleid, Liebesfreud, Capriciu vienez)
+  - D. Popper- Piese pentru cello și pian- Poloneza, Mazurci, Barcarolla, Nocturne
+- id: D6
+  area: Arte
+  title: Miniaturi vocale
+  items:
+  - J. Haydn – Liedurile pe versuri de Anne Hunter (engleză)
+  - W.A. Mozart – Lieduri
+  - L. van Beethoven – Lieduri inclusiv ciclul ” An die ferne Geliebte”
+  - F. Schubert - Ciclul ” Frumoasa morăriță”
+  - R. Schumann – Ciclul ”Dichterliebe”
+concepte:
+- id: ins.acompaniament-266-xi-d1-1
+  domain: D1
+  title: citirea la prima vedere a liedurilor din perioada clasicismului vienez și a romantismului timpuriu
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  covers:
+  - D1.1
+- id: ins.acompaniament-266-xi-d1-2
+  domain: D1
+  title: audiții comparate cu lieduri și cicluri de lieduri
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.2
+- id: ins.acompaniament-266-xi-d1-3
+  domain: D1
+  title: abordarea miniaturilor pentru pian și instrument din repertoriul clasic și romantic timpuriu-valsuri, scherzo, poloneze, dansuri spaniole etc.
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.3
+- id: ins.acompaniament-266-xi-d2-1
+  domain: D2
+  title: termeni muzicali din limbile străine specifice liedului german
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.1
+- id: ins.acompaniament-266-xi-d2-2
+  domain: D2
+  title: pedalizare în funcție de stil și de instrumentul partener
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.2
+- id: ins.acompaniament-266-xi-d2-3
+  domain: D2
+  title: 'coroborarea respirațiilor/articulațiilor cu linia melodică a vocii/ instrumentului:'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.3
+- id: ins.acompaniament-266-xi-d3-1
+  domain: D3
+  title: forma de lied, forma tripartită, balada, rapsodia etc
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.1
+  covers:
+  - D3.1
+- id: ins.acompaniament-266-xi-d3-2
+  domain: D3
+  title: perfecționarea capacității de urmărire a întregii partituri fie prin parcurgerea împreună cu profesorul a lucrării studiate fie prin acompanierea colegilor, când este posibil
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.2
+- id: ins.acompaniament-266-xi-d4-1
+  domain: D4
+  title: Repertoriu (sugestii)
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  - D4.4
+  - D4.5
+  - D4.6
+  - D4.7
+  - D4.8
+  - D4.9
+  - D4.10
+  - D4.11
+- id: ins.acompaniament-266-xi-d5-1
+  domain: D5
+  title: Miniaturi instrumentale
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D5.1
+  - D5.2
+  - D5.3
+  - D5.4
+- id: ins.acompaniament-266-xi-d6-1
+  domain: D6
+  title: Miniaturi vocale
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.3
+  covers:
+  - D6.1
+  - D6.2
+  - D6.3
+  - D6.4
+  - D6.5

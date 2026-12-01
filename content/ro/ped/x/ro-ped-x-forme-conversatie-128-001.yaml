@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-limba-germana-de-128-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-forme-conversatie-128-001
+title: Forme de conversație în lecție
+concepts:
+- ped.a128-d1-2
+- ped.a128-d1-5
+misconceptions:
+- id: conversatie-doar-plen
+  description: Conversația în lecție se face doar cu toată clasa.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Doi elevi își pun pe rând întrebări despre textul citit. Ce formă de conversație este?
+  options:
+  - id: a
+    text: Conversație cu toată clasa
+    feedback: Aici lucrează doar doi elevi.
+    misconception: conversatie-doar-plen
+  - id: b
+    text: Conversație în perechi
+  - id: c
+    text: Monolog al învățătorului
+    feedback: Vorbesc elevii, nu învățătorul.
+    misconception: conversatie-doar-plen
+  answer:
+    correct:
+    - b
+  on_correct: Lucrul între doi elevi este conversație în perechi.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Sortează după forma de conversație.
+  items:
+  - id: i1
+    text: doi elevi își povestesc weekendul
+  - id: i2
+    text: doi elevi își pun întrebări despre text
+  - id: i3
+    text: învățătorul conduce discuția despre o poveste citită
+  - id: i4
+    text: elevii își spun părerea în fața clasei
+  categories:
+  - id: c1
+    text: în perechi
+  - id: c2
+    text: cu toată clasa
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Perechea implică doi elevi; plenul implică întreaga clasă.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: 'Programa menționează trei forme de conversație în lecție: **cercul povestirii**, **conversația în perechi** și **conversația în clasă**. Fiecare dezvoltă ascultarea și exprimarea orală, iar învățătorul le alege după scop și vârsta elevilor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Când este potrivită conversația în perechi?
+  options:
+  - id: a
+    text: Când vrei ca un singur elev să vorbească în fața clasei.
+    feedback: Perechile permit participarea tuturor.
+    misconception: conversatie-doar-plen
+  - id: b
+    text: Când vrei ca toți elevii să vorbească în același timp, fiecare cu un coleg.
+  - id: c
+    text: Niciodată în învățământul primar, nici în grupe mici.
+    feedback: Este o formă recomandată în programă.
+    misconception: conversatie-doar-plen
+  answer:
+    correct:
+    - b
+  on_correct: Perechile cresc timpul de vorbire al fiecărui elev.
+  review_card: true
+serves:
+- X.CS.1.2

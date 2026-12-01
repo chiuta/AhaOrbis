@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-orv-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z1orvii-d4-2
+id: ro-rel-ii-traditii-craciun-001
+title: Tradiții religioase și tradiții populare de Crăciun
+misconceptions:
+- id: traditii-amestecate
+  description: Elevul nu face diferența între tradițiile religioase și cele populare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Care dintre acestea este o tradiție religioasă de Crăciun?
+  options:
+  - id: a
+    text: Oferirea de cadouri sub brad
+    feedback: Oferirea de cadouri este o tradiție populară, nu una religioasă.
+    misconception: traditii-amestecate
+  - id: b
+    text: Participarea la slujba de Crăciun
+  - id: c
+    text: Împodobirea bradului
+    feedback: Împodobirea bradului este o tradiție populară, nu una religioasă.
+    misconception: traditii-amestecate
+  answer:
+    correct:
+    - b
+  on_correct: Participarea la slujba de Crăciun este o tradiție religioasă.
+  serves:
+  - II.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Tradiție religioasă sau populară de Crăciun și de Anul Nou?
+  items:
+  - id: i1
+    text: participarea la slujba de Crăciun
+  - id: i2
+    text: colindul care vestește Nașterea Domnului
+  - id: i3
+    text: împodobirea bradului
+  - id: i4
+    text: oferirea de cadouri
+  categories:
+  - id: c1
+    text: religioasă
+  - id: c2
+    text: populară
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Slujba de Crăciun și colindul care vestește Nașterea Domnului sunt tradiții religioase; împodobirea bradului și oferirea de cadouri sunt tradiții populare.
+  serves:
+  - II.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: Se deosebesc **tradițiile religioase de Crăciun** (participarea la slujba de Crăciun, colindul care vestește Nașterea Domnului) de **tradițiile populare de Crăciun și de Anul Nou** (împodobirea bradului, oferirea de cadouri, tradiții locale).
+  serves:
+  - II.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Împodobirea bradului de Crăciun este un exemplu de tradiție...
+  options:
+  - id: a
+    text: nici religioasă, nici populară, pentru că nu ține de Crăciun
+    feedback: Bradul este legat de sărbătorile de iarnă, deci este o tradiție de Crăciun și de Anul Nou.
+  - id: b
+    text: religioasă
+    feedback: Împodobirea bradului este o tradiție populară; tradițiile religioase țin de slujbă și de colinde despre Nașterea Domnului.
+  - id: c
+    text: populară
+  answer:
+    correct:
+    - c
+  on_correct: Împodobirea bradului este o tradiție populară de Crăciun și de Anul Nou.
+  serves:
+  - II.CS.3.2
+serves:
+- II.CS.3.2

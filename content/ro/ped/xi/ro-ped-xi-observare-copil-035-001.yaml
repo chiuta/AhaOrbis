@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-educatie-timpurie-035-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-observare-copil-035-001
+title: Observarea obiectivă a copilului
+concepts:
+- ped.v2a035xi-d2-1
+- ped.v2a035xi-d3-4
+- ped.v2a035xi-d1-2
+misconceptions:
+- id: observatie
+  description: Elevul amestecă descrierea faptelor cu interpretarea lor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Care notare descrie obiectiv comportamentul unui copil?
+  options:
+  - id: a
+    text: Andrei este leneș și neatent la orice activitate
+    feedback: Aceasta este o interpretare, nu o descriere a faptelor observate.
+    misconception: observatie
+  - id: b
+    text: Andrei a pus patru cuburi unul peste altul și le-a răsturnat
+  - id: c
+    text: Andrei nu are deloc talent la construcții și la joc
+    feedback: Este o apreciere generală, fără fapte observabile.
+    misconception: observatie
+  answer:
+    correct:
+    - b
+  on_correct: Observația obiectivă notează ce se vede și se aude, fără etichete.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Așază fiecare notare în categoria potrivită.
+  items:
+  - id: i1
+    text: Maria a spus „vreau eu” și a luat cubul
+  - id: i2
+    text: Maria este egoistă
+  - id: i3
+    text: Dan a stat 5 minute lângă colegi fără să se joace
+  - id: i4
+    text: Dan este timid
+  categories:
+  - id: c1
+    text: Descriere a faptelor
+  - id: c2
+    text: Interpretare / etichetă
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Faptele observate se descriu; etichetele și judecățile sunt interpretări.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: '**Observația** în educația timpurie notează **fapte** observabile (ce face și ce spune copilul, în ce context), separat de **interpretări**. Etichetele pripite pot influența greșit relația cu copilul; interpretarea vine după, pe baza mai multor observații.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: 'Educatoarea notează: „Ioana a plâns la intrarea în grupă și s-a liniștit după 10 minute în brațele educatoarei”. Ce tip de notare este?'
+  options:
+  - id: a
+    text: Notare de fapte
+  - id: b
+    text: Interpretare
+    feedback: Notarea nu atribuie trăsături sau intenții copilului.
+    misconception: observatie
+  - id: c
+    text: Diagnostic
+    feedback: Educatorul nu pune diagnostice; descrie ce observă.
+    misconception: observatie
+  answer:
+    correct:
+    - a
+  on_correct: Notarea consemnează fapte și context, fără etichetare.
+  review_card: true
+serves:
+- XI.CS.1.2

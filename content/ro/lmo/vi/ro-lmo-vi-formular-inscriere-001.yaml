@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Modern-language lesson: needs review by a native speaker or authorised teacher of the language.
+schema: heurion/lesson@0.2
+id: ro-lmo-vi-formular-inscriere-001
+title: Formular de înscriere la un club (exemple în engleză)
+lang: ro
+programme: ro-lmo-gimnaziu-vi
+grade: VI
+concepts:
+- lmo.l1-vi-d1-2
+serves:
+- VI.CS.4.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: camp-gresit
+  description: Elevul scrie informația la câmpul greșit al formularului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.4.1
+  difficulty: 1
+  prompt: Formularul are câmpurile *Name, Age, Hobby, Phone.* Ce scrii la **Hobby**?
+  options:
+  - id: a
+    text: swimming
+  - id: b
+    text: Maria Ionescu
+    feedback: Numele se scrie la „Name”, nu la „Hobby”.
+    misconception: camp-gresit
+  - id: c
+    text: 0712 345 678
+    feedback: Numărul de telefon se scrie la „Phone”.
+    misconception: camp-gresit
+  answer:
+    correct:
+    - a
+  on_correct: 'Hobby = pasiune: *swimming*.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VI.CS.4.1
+  difficulty: 2
+  prompt: Potrivește câmpul din formular cu informația potrivită.
+  left:
+  - id: l1
+    text: Name
+  - id: l2
+    text: Age
+  - id: l3
+    text: Hobby
+  - id: l4
+    text: Grade
+  right:
+  - id: r1
+    text: Ana Popescu
+  - id: r2
+    text: '12'
+  - id: r3
+    text: drawing
+  - id: r4
+    text: 6th
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare câmp cere un singur fel de informație.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.4.1
+  prompt: 'Formularele cer date scurte: **Name** (nume), **Age** (vârstă), **Address** (adresă), **Hobbies** (pasiuni), **Skills** (abilități). Răspundem cu cuvinte sau expresii scurte, nu cu propoziții lungi; numele proprii se scriu cu literă mare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.4.1
+  difficulty: 1
+  prompt: Ce răspuns se potrivește la întrebarea *What are your interests?*
+  options:
+  - id: a
+    text: I am twelve years old.
+    feedback: Vârsta se scrie la „Age”, nu la „Interests”.
+    misconception: camp-gresit
+  - id: b
+    text: I like music and football.
+  - id: c
+    text: My name is Ana Popescu.
+    feedback: Numele se scrie la „Name”.
+    misconception: camp-gresit
+  answer:
+    correct:
+    - b
+  on_correct: Interesele sunt activitățile care îți plac.
+  review_card: true

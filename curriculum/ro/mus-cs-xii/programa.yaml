@@ -1,0 +1,121 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme, music education, specialised curriculum (CS), artistic profile (approved text, OMEC 3716/2026, MO 410 bis/14.V.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-cs-xii
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: cs
+  title: 'Educație muzicală, clasa a XII-a, curriculum de specialitate (profil artistic: coregrafie, arta actorului)'
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Educație muzicală, clasele a XI-a și a XII-a, CS, filiera vocațională, profil artistic – anexa nr. 290 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.V.2026, anexa nr. 290
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read from the approved text (OMEC 3716/2026, Monitorul Oficial 410 bis/14.V.2026), annex 290, class XII: presentation note, CG, CS, content table read in the full extract of the seven volumes published by edupedu.ro (the repertoire suggestions and bibliography are not modelled). CG, CS and content items are verbatim; learning-activity examples are not modelled. Repairs: wrapped lines joined, 'C.S.' label normalised, final ';' of content items stripped. Domain titles are the left column of the content table, joined across its two lines. Hours: 1 h/week in classes XI and XII (budget table). Annex 290 serves both specialisations (choreography and acting). 'XII.CS.x.y' codes and the concept-to-CS links (item n of domain d serves the n-th CS of CG d) are the project's own layer. The order's signing date was not found. Compare with the Monitorul Oficial front page before relying on it."
+competente_generale:
+- id: CG.1
+  text: Exprimarea ideilor și emoțiilor prin interpretarea muzicală
+- id: CG.2
+  text: Explorarea muzicii în relație cu dimensiunile sale istorice și culturale
+- id: CG.3
+  text: Aprecierea critică a muzicii prin audiție activă și exprimare creativă
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Adaptarea expresiei muzicale la contextul scenic și la intenția regizorală, prin utilizarea conștientă a mijloacelor de expresivitate sonoră
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Crearea unor interpretări personale care valorifică improvizația, colajul sonor sau dialogul dintre voce, mișcare și spațiu scenic
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Evaluarea influențelor interculturale în muzica contemporană și modul în care acestea modelează noile forme de expresie artistică
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Integrarea elementelor muzicale din diverse perioade și culturi în proiecte scenice proprii, pentru exprimarea unei viziuni artistice personale
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Analizarea critică a modului în care muzica actuală susține temele sociale, identitare sau existențiale în artele spectacolului
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Elaborarea unui produs artistic reflexiv (eseu vizual, vlog, prezentare multimedia) care exprimă o perspectivă personală asupra relației dintre muzică, emoție și sens scenic
+domenii:
+- id: D1
+  area: Arte
+  title: Limbaj muzical și interpretare expresivă
+  items:
+  - corelarea interpretării muzicale cu conceptul scenic și intenția artistică
+  - tehnici de improvizație și integrare sonoră în interpretarea scenică
+- id: D2
+  area: Arte
+  title: Muzica și contextul cultural-istoric
+  items:
+  - interculturalitate și fuziune stilistică în muzica contemporană
+  - sincretism artistic și reinterpretarea tradițiilor muzicale în creații scenice
+- id: D3
+  area: Arte
+  title: Audiție muzicală, reflecție critică și creație artistică
+  items:
+  - funcțiile tematice și sociale ale muzicii contemporane în expresia scenică
+  - reflecția artistică și sinteza interdisciplinară între muzică și scenă
+concepte:
+- id: mus.cs-xii-d1-1
+  domain: D1
+  title: corelarea interpretării muzicale cu conceptul scenic și intenția artistică
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: mus.cs-xii-d1-2
+  domain: D1
+  title: tehnici de improvizație și integrare sonoră în interpretarea scenică
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.cs-xii-d1-1
+- id: mus.cs-xii-d2-1
+  domain: D2
+  title: interculturalitate și fuziune stilistică în muzica contemporană
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.1
+- id: mus.cs-xii-d2-2
+  domain: D2
+  title: sincretism artistic și reinterpretarea tradițiilor muzicale în creații scenice
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.cs-xii-d2-1
+- id: mus.cs-xii-d3-1
+  domain: D3
+  title: funcțiile tematice și sociale ale muzicii contemporane în expresia scenică
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D3.1
+- id: mus.cs-xii-d3-2
+  domain: D3
+  title: reflecția artistică și sinteza interdisciplinară între muzică și scenă
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.cs-xii-d3-1

@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-viii-formule-foaie-001
+title: Formule în foaia de calcul
+lang: ro
+programme: ro-inf-gimnaziu-viii
+grade: VIII
+concepts:
+- inf.viii-d1-10
+serves:
+- VIII.CS.2.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: referinta-valoare
+  description: Elevul crede că rezultatul formulei rămâne fix, ca și cum ar fi scrise valori, nu referințe la celule.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - VIII.CS.2.2
+  difficulty: 1
+  prompt: A1 = 6 și B1 = 4. Ce valoare afișează formula `=A1*B1+2`?
+  answer:
+    value: 26
+  verify:
+    sympy: 6*4+2
+  hints:
+  - Respectă ordinea operațiilor.
+  on_correct: A1*B1 = 6·4 = 24, apoi 24 + 2 = 26 (înmulțirea se face înaintea adunării).
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VIII.CS.2.2
+  difficulty: 1
+  prompt: Ce se întâmplă cu rezultatul dacă schimbi valoarea din A1?
+  options:
+  - id: a
+    text: se recalculează automat
+  - id: b
+    text: rămâne același
+    feedback: Formula conține referința A1, nu o valoare fixă, deci rezultatul se actualizează când A1 se schimbă.
+    misconception: referinta-valoare
+  - id: c
+    text: apare eroare
+    feedback: Schimbarea unei valori nu produce eroare; formula doar se recalculează.
+  answer:
+    correct:
+    - a
+  on_correct: 'Formula folosește referințe la celule, nu valori scrise: când se schimbă A1, rezultatul se recalculează automat.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VIII.CS.2.2
+  prompt: 'Formulele încep cu **=** și folosesc referințe la celule. Operatorii: + − * / și paranteze; ordinea operațiilor este cea matematică.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VIII.CS.2.2
+  difficulty: 2
+  prompt: A1 = 10, B1 = 5. Ce valoare afișează `=(A1+B1)/5`?
+  answer:
+    value: 3
+  verify:
+    sympy: (10+5)/5
+  hints:
+  - Calculează parantezele întâi.
+  on_correct: 'Mai întâi se calculează paranteza: (10+5) = 15, apoi 15/5 = 3.'
+  review_card: true

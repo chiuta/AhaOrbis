@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-primar-i
+grade: I
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dpc-i-prietenia-001
+title: Ce înseamnă să fii un bun prieten?
+misconceptions:
+- id: prieten-fals
+  description: Copilul confundă comportamente nepotrivite (a râde de ceilalți, a avea multe jucării, a nu ajuta) cu cele ale unui bun prieten.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - I.CS.2.3
+  difficulty: 1
+  prompt: Care copil se poartă ca un bun prieten?
+  options:
+  - id: a
+    text: Radu, care râde de colegul care a greșit
+    feedback: Un bun prieten nu râde de greșelile altora.
+    misconception: prieten-fals
+  - id: b
+    text: Elena, care are cele mai multe jucării
+    feedback: Numărul de jucării nu face un bun prieten.
+    misconception: prieten-fals
+  - id: c
+    text: Dan, care împarte creioanele cu colegul de bancă
+  answer:
+    correct:
+    - c
+  on_correct: Împărțim și ajutăm.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - I.CS.2.3
+  difficulty: 1
+  prompt: Colegul tău a căzut în pauză. Ce faci ca un bun prieten?
+  options:
+  - id: a
+    text: Plec la joacă fără să mă mai interesez
+    feedback: Un prieten ajută atunci când celălalt are nevoie.
+    misconception: prieten-fals
+  - id: b
+    text: Îl strig în fața clasei, ca să râdă toți
+    feedback: Dacă îl strig în fața clasei, el se poate simți rușinat; un bun prieten nu face asta.
+    misconception: prieten-fals
+  - id: c
+    text: Îl ajut să se ridice și îl întreb dacă îl doare
+  answer:
+    correct:
+    - c
+  on_correct: Ajutorul arată prietenie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - I.CS.2.3
+  prompt: Un **bun prieten** ajută, ascultă, împarte, spune adevărul frumos și nu râde de greșelile celorlalți.
+- id: s4
+  type: categorize
+  phase: transfer
+  serves:
+  - I.CS.2.3
+  difficulty: 2
+  prompt: Sortează comportamentele.
+  items:
+  - id: i1
+    text: Îți spune „Mulțumesc”
+  - id: i2
+    text: Îți ia caietul fără să ceară voie
+  - id: i3
+    text: Te ajută la temă
+  - id: i4
+    text: Te strigă cu nume urâte
+  categories:
+  - id: c1
+    text: Se poartă ca un bun prieten
+  - id: c2
+    text: Nu se poartă ca un bun prieten
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Prietenia înseamnă respect și ajutor.
+  review_card: true
+concepts:
+- dpc.i-prietenia
+serves:
+- I.CS.2.3

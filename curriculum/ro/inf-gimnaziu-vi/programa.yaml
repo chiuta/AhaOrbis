@@ -1,0 +1,264 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-inf-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: inf
+  variant: gimnaziu
+  title: Informatică și TIC, clasa a VI-a, gimnaziu
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Informatică și TIC, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://www.isj.tm.edu.ro/public/data_files/specializari/fisier-554.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VI are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note (the copy states 1 per week). Domain and item titles are the project's condensation of the content tables, not re-checked item by item; concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 4/4. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea responsabilă și eficientă a tehnologiei informației și comunicațiilor
+- id: CG.2
+  text: Rezolvarea unor probleme elementare prin metode intuitive de prelucrare a informației
+- id: CG.3
+  text: Elaborarea creativă de mini proiecte care vizează aspecte sociale, culturale și personale, respectând creditarea informației și drepturile de autor
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Utilizarea eficientă a instrumentelor specializate în scopul realizării unei prezentări
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Utilizarea eficientă a instrumentelor specializate în scopul realizării unei animații grafice
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Aplicarea operațiilor specifice pentru comunicarea prin Internet
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Utilizarea unui mediu grafic-interactiv pentru exersarea algoritmilor
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Aplicarea etapelor de rezolvare pentru cerințe simple, corespunzătoare unor situații familiare
+- id: VI.CS.2.3
+  cg: CG.2
+  text: Reprezentarea algoritmilor de prelucrare a informației pentru rezolvarea unor situații problemă
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Elaborarea de prezentări folosind operații specifice, pentru a ilustra diverse teme
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Elaborarea de animații grafice și modele 3D folosind operații specifice pentru a ilustra dinamic diverse teme
+- id: VI.CS.3.3
+  cg: CG.3
+  text: Utilizarea unor instrumente specializate pentru obținerea unor materiale digitale
+domenii:
+- id: D1
+  area: Tehnologii
+  title: Prezentări
+  items:
+  - Interfața unei aplicații de prezentare; gestionarea prezentărilor
+  - 'Structura unei prezentări: diapozitive și obiecte'
+  - Editarea și formatarea
+  - Efecte de animație și tranziție; modalități de expunere
+  - Reguli de estetică, ergonomie și susținere a unei prezentări
+- id: D2
+  area: Tehnologii
+  title: Animații grafice
+  items:
+  - Interfața unei aplicații de animație; gestionarea animațiilor
+  - 'Scenariul unei animații: compoziție, cadre, obiecte'
+  - Editarea obiectelor
+  - Efecte de mișcare, temporizare și sunet
+  - Controlul animației prin structuri de control sau de la tastatură
+- id: D3
+  area: Tehnologii
+  title: Algoritmi
+  items:
+  - Interfața unei aplicații de exersare a algoritmilor
+  - Etapele unui exercițiu algoritmic
+  - Structurile repetitive condiționate anterior, posterior și cu contor
+  - Reprezentarea algoritmilor prin schemă logică și pseudocod
+  - Reguli de notare a variabilelor și de indentare în pseudocod
+- id: D4
+  area: Tehnologii
+  title: Comunicare prin Internet
+  items:
+  - Măsuri de siguranță și protecția datelor personale
+  - Poșta electronică
+  - Reguli de comunicare online (netichetă)
+concepte:
+- id: inf.d1-1
+  domain: D1
+  title: Interfața unei aplicații de prezentare; gestionarea prezentărilor
+  serves:
+  - VI.CS.1.1
+  - VI.CS.3.1
+  covers:
+  - D1.1
+- id: inf.d1-2
+  domain: D1
+  title: 'Structura unei prezentări: diapozitive și obiecte'
+  serves:
+  - VI.CS.1.1
+  - VI.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - inf.d1-1
+- id: inf.d1-3
+  domain: D1
+  title: Editarea și formatarea
+  serves:
+  - VI.CS.1.1
+  - VI.CS.3.3
+  covers:
+  - D1.3
+  prerequisites:
+  - inf.d1-2
+- id: inf.d1-4
+  domain: D1
+  title: Efecte de animație și tranziție; modalități de expunere
+  serves:
+  - VI.CS.1.1
+  - VI.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - inf.d1-3
+- id: inf.d1-5
+  domain: D1
+  title: Reguli de estetică, ergonomie și susținere a unei prezentări
+  serves:
+  - VI.CS.1.1
+  - VI.CS.3.1
+  covers:
+  - D1.5
+  prerequisites:
+  - inf.d1-4
+- id: inf.d2-1
+  domain: D2
+  title: Interfața unei aplicații de animație; gestionarea animațiilor
+  serves:
+  - VI.CS.1.2
+  - VI.CS.3.2
+  covers:
+  - D2.1
+- id: inf.d2-2
+  domain: D2
+  title: 'Scenariul unei animații: compoziție, cadre, obiecte'
+  serves:
+  - VI.CS.1.2
+  - VI.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - inf.d2-1
+- id: inf.d2-3
+  domain: D2
+  title: Editarea obiectelor
+  serves:
+  - VI.CS.1.2
+  - VI.CS.3.3
+  covers:
+  - D2.3
+  prerequisites:
+  - inf.d2-2
+- id: inf.d2-4
+  domain: D2
+  title: Efecte de mișcare, temporizare și sunet
+  serves:
+  - VI.CS.1.2
+  - VI.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - inf.d2-3
+- id: inf.d2-5
+  domain: D2
+  title: Controlul animației prin structuri de control sau de la tastatură
+  serves:
+  - VI.CS.1.2
+  - VI.CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - inf.d2-4
+- id: inf.d3-1
+  domain: D3
+  title: Interfața unei aplicații de exersare a algoritmilor
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D3.1
+- id: inf.d3-2
+  domain: D3
+  title: Etapele unui exercițiu algoritmic
+  serves:
+  - VI.CS.2.1
+  - VI.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - inf.d3-1
+- id: inf.d3-3
+  domain: D3
+  title: Structurile repetitive condiționate anterior, posterior și cu contor
+  serves:
+  - VI.CS.2.1
+  - VI.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - inf.d3-2
+- id: inf.d3-4
+  domain: D3
+  title: Reprezentarea algoritmilor prin schemă logică și pseudocod
+  serves:
+  - VI.CS.2.3
+  covers:
+  - D3.4
+  prerequisites:
+  - inf.d3-3
+- id: inf.d3-5
+  domain: D3
+  title: Reguli de notare a variabilelor și de indentare în pseudocod
+  serves:
+  - VI.CS.2.2
+  - VI.CS.2.3
+  covers:
+  - D3.5
+  prerequisites:
+  - inf.d3-4
+- id: inf.d4-1
+  domain: D4
+  title: Măsuri de siguranță și protecția datelor personale
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D4.1
+- id: inf.d4-2
+  domain: D4
+  title: Poșta electronică
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D4.2
+  prerequisites:
+  - inf.d4-1
+- id: inf.d4-3
+  domain: D4
+  title: Reguli de comunicare online (netichetă)
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D4.3
+  prerequisites:
+  - inf.d4-2

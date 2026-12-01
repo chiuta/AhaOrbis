@@ -1,0 +1,283 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Consultation draft (annex 89, rocnee.eu, 21.05.2026; no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-soc-cs-xi
+  country: RO
+  lang: ro
+  discipline: soc
+  variant: cs
+  title: Studii sociale, clasa a XI-a, curriculum de specialitate (CS) – filiera teoretică, profilul umanist, științe sociale
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 89: Programa școlară pentru disciplina Studii sociale, clasa a XI-a, curriculum de specialitate (CS) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_089_Studii_sociale_CS_XI.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full as text (pdftotext of the PDF downloaded from rocnee.eu, 21.05.2026 consultation set): presentation note, general competences, all specific competences (statement only, verbatim except extraction spacing repaired), and the content table. The programme is a consultation draft with no order number, so status stays draft-consultation and the text may change before approval. Content items are a condensation by the project of the 'Conținuturi' table (first-level topics; sub-bullets, the practical-work lists and the learning-activity examples are not itemised). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Hours: 1 per week CS (stated in the presentation note). The registry code 'soc' (Educație socială) is used for Studii sociale; the CS codes are 1.1–4.3 as in the annex. The lesson is AI-drafted and needs review by a biology/history/social-studies teacher. Content items re-read against the source text on 2026-12-01 (items at the level of the source's own bullets or numbered entries; repertoire-suggestion tables, footnotes, page headers/footers and neighbouring-column text excluded; formulas checked on the page image where the text layer was garbled)."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice disciplinelor socio-umane pentru organizarea demersurilor de cunoaștere și explicare a unor fapte, evenimente, procese din viața personală și comunitară
+- id: CG.2
+  text: Raportarea critică la fapte, evenimente, idei, procese din viața personală și a diferitelor grupuri și comunități, prin utilizarea unor achiziții specifice domeniului social
+- id: CG.3
+  text: Aplicarea cunoștințelor specifice disciplinelor socio-umane în rezolvarea unor probleme teoretice și practice, atât în mod individual cât și prin cooperarea cu ceilalți
+- id: CG.4
+  text: Manifestarea unui comportament social, civic și economic activ și responsabil, adecvat unei lumi în schimbare
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Folosirea adecvată a conceptelor specifice studiilor sociale în explicarea raporturilor dintre stat și cetățean în societatea contemporană
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Analizarea unor strategii funcționale pentru rezolvarea unor probleme social-politice din comunitate
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Dezvoltarea capacității de analiză critică prin evaluarea unor multiple perspective social-politice în luarea deciziilor privind participarea la procesul democratic
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Caracterizarea cetățeniei, în societatea contemporană, din perspectiva dimensiunilor acesteia în vederea exercitării drepturilor cetățenești și a responsabilităților sociale
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Analizarea mecanismelor de influențare a agendei publice în vederea promovării intereselor comunităților și a creșterii calității vieții
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Formularea unor opinii argumentate cu privire la situații problematice apărute în societatea contemporană, în vederea asigurării respectării principiilor democratice și ale statului de drept
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Explicarea interdependenței dintre libertatea individuală și respectarea normelor statului de drept, pentru a susține valorile și principiile democrației
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Analizarea drepturilor și obligațiilor specifice cetățeniei naționale și europene în diverse contexte sociale și politice în vederea asumării unui comportament civic responsabil
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Evaluarea, în echipă, a unor comportamente politice în vederea exercitării, în mod responsabil, a drepturilor cetățenești
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Dezvoltarea unor comportamente sociale și civice proactive, responsabile, bazate pe empatie, respect pentru diversitate și principii etice
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Identificarea și prevenirea abuzurilor de putere care pot interveni în funcționarea statului de drept
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Propunerea, prin dezbatere, a unor modalități de promovare a principiilor ce susțin egalitatea de șanse
+domenii:
+- id: D1
+  area: Om și societate
+  title: Democrația și statul de drept în societatea contemporană
+  items:
+  - Sisteme social-politice contemporane
+  - Teorii contemporane privind democrația. Valorile democrației
+  - Statul de drept
+  - Principiul separației și echilibrului puterilor în stat
+  - Dezvoltare umană și bunăstare socială
+- id: D2
+  area: Om și societate
+  title: Cetățenia și societatea democratică
+  items:
+  - Dimensiuni ale cetățeniei în societatea contemporană
+  - 'Cetățenia europeană: drepturi și obligații ale cetățeanului'
+  - Identitate și cetățenie digitală, globalizare și glocalizare
+- id: D3
+  area: Om și societate
+  title: Comunicare publică și politică
+  items:
+  - Libertatea de exprimare și reglementarea discursului public
+  - Tipuri de discursuri în spațiul public
+  - Formarea opiniei publice și impactul tehnologiei informațiilor
+  - Elemente de etică în comunicarea publică și responsabilitatea mass-mediei
+  - 'Studiu de caz: alegerea reprezentanților; campanie electorală; managementul imaginii publice, publicitate politică, persuasiune, manipulare'
+- id: D4
+  area: Om și societate
+  title: Participarea civică în democrație
+  items:
+  - Societatea civilă și rolul ei în democrație
+  - Agenda publică și forme de participare civică
+  - Organizațiile neguvernamentale - misiunea lor într-o societate democratică
+  - Disfuncționalități în societatea democratică
+  - 'Studiu de caz: Tinerii și participarea civică'
+concepte:
+- id: soc.xi-cs-d1-1
+  domain: D1
+  title: Sisteme social-politice contemporane
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.3
+  covers:
+  - D1.1
+- id: soc.xi-cs-d1-2
+  domain: D1
+  title: Teorii contemporane privind democrația. Valorile democrației
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - soc.xi-cs-d1-1
+- id: soc.xi-cs-d1-3
+  domain: D1
+  title: Statul de drept
+  serves:
+  - XI.CS.1.3
+  - XI.CS.3.2
+  covers:
+  - D1.3
+  prerequisites:
+  - soc.xi-cs-d1-2
+- id: soc.xi-cs-d1-4
+  domain: D1
+  title: Principiul separației și echilibrului puterilor în stat
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.3
+  covers:
+  - D1.4
+  prerequisites:
+  - soc.xi-cs-d1-3
+- id: soc.xi-cs-d1-5
+  domain: D1
+  title: Dezvoltare umană și bunăstare socială
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - soc.xi-cs-d1-4
+- id: soc.xi-cs-d2-1
+  domain: D2
+  title: Dimensiuni ale cetățeniei în societatea contemporană
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  - XI.CS.3.1
+  - XI.CS.4.1
+  covers:
+  - D2.1
+- id: soc.xi-cs-d2-2
+  domain: D2
+  title: 'Cetățenia europeană: drepturi și obligații ale cetățeanului'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.2
+  - XI.CS.3.2
+  - XI.CS.4.2
+  covers:
+  - D2.2
+  prerequisites:
+  - soc.xi-cs-d2-1
+- id: soc.xi-cs-d2-3
+  domain: D2
+  title: Identitate și cetățenie digitală, globalizare și glocalizare
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.3
+  - XI.CS.3.3
+  - XI.CS.4.3
+  covers:
+  - D2.3
+  prerequisites:
+  - soc.xi-cs-d2-2
+- id: soc.xi-cs-d3-1
+  domain: D3
+  title: Libertatea de exprimare și reglementarea discursului public
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.3
+  covers:
+  - D3.1
+- id: soc.xi-cs-d3-2
+  domain: D3
+  title: Tipuri de discursuri în spațiul public
+  serves:
+  - XI.CS.2.2
+  - XI.CS.4.1
+  covers:
+  - D3.2
+  prerequisites:
+  - soc.xi-cs-d3-1
+- id: soc.xi-cs-d3-3
+  domain: D3
+  title: Formarea opiniei publice și impactul tehnologiei informațiilor
+  serves:
+  - XI.CS.2.3
+  - XI.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - soc.xi-cs-d3-2
+- id: soc.xi-cs-d3-4
+  domain: D3
+  title: Elemente de etică în comunicarea publică și responsabilitatea mass-mediei
+  serves:
+  - XI.CS.3.1
+  - XI.CS.4.3
+  covers:
+  - D3.4
+  prerequisites:
+  - soc.xi-cs-d3-3
+- id: soc.xi-cs-d3-5
+  domain: D3
+  title: 'Studiu de caz: alegerea reprezentanților; campanie electorală; managementul imaginii publice, publicitate politică, persuasiune, manipulare'
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.5
+  prerequisites:
+  - soc.xi-cs-d3-4
+- id: soc.xi-cs-d4-1
+  domain: D4
+  title: Societatea civilă și rolul ei în democrație
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.3
+  covers:
+  - D4.1
+- id: soc.xi-cs-d4-2
+  domain: D4
+  title: Agenda publică și forme de participare civică
+  serves:
+  - XI.CS.1.2
+  - XI.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - soc.xi-cs-d4-1
+- id: soc.xi-cs-d4-3
+  domain: D4
+  title: Organizațiile neguvernamentale - misiunea lor într-o societate democratică
+  serves:
+  - XI.CS.1.3
+  - XI.CS.4.2
+  covers:
+  - D4.3
+  prerequisites:
+  - soc.xi-cs-d4-2
+- id: soc.xi-cs-d4-4
+  domain: D4
+  title: Disfuncționalități în societatea democratică
+  serves:
+  - XI.CS.3.1
+  - XI.CS.4.3
+  covers:
+  - D4.4
+  prerequisites:
+  - soc.xi-cs-d4-3
+- id: soc.xi-cs-d4-5
+  domain: D4
+  title: 'Studiu de caz: Tinerii și participarea civică'
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D4.5
+  prerequisites:
+  - soc.xi-cs-d4-4

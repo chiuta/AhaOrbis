@@ -1,0 +1,194 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-adv-xi
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: tc
+  title: Religie – cultul adventist de ziua a șaptea, clasele IX–XII, trunchi comun (TC) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Religie, Cultul Adventist de Ziua a Șaptea, clasele a IX-a – a XII-a, trunchi comun (TC)
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf
+    edition_label: mo-2026-01-08
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 6
+    retrieved: '2026-11-30'
+    verified: structure
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG (4) and all 12 CS of class XI were taken verbatim from the text layer of the Monitorul Oficial reproduction (nr. 4 bis/8.I.2026, annex 6); weekly hours (TC 1 h) from the presentation note. The 11 content items were reconstructed from the table layout (page coordinates), with footnote markers removed and long items cut at ~170 characters; domain-to-item assignment may deviate where domain labels are vertically centred. XI.CS.3.2 printed twice; the first occurrence (listed before the second) is recorded as XI.CS.3.1. The whole class text was not proof-read line by line, hence verified: structure. One neutral draft lesson (genre of the parable, no doctrinal claim) must be reviewed by a person authorised by the cult. Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea identității religioase, la nivel individual și al comunității, în diferite contexte de viață
+- id: CG.2
+  text: Analizarea formelor de exprimare religioasă și a modurilor de viață în religiile lumii
+- id: CG.3
+  text: Adoptarea unor decizii responsabile privind viața personală și comunitară, în concordanță cu valorile religios-morale
+- id: CG.4
+  text: Colaborarea cu ceilalți pentru promovarea comuniunii în societate, prin respectarea valorilor religioase ale fiecărei personae
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Descrierea componentelor identității religioase, la nivel individual și al comunității, în diferite contexte de viață (11)
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Identificarea unor elemente de natură religioasă în creațiile culturale (literatură, artă, pictură, cinematografie)
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Compararea unor elemente interdisciplinare care contribuie la exprimarea identității religioase
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Identificarea valorilor universale din religiile lumii și a modalităților specifice de exprimare a acestora
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Aplicarea principiilor eticii din religiile lumii în abordarea unor probleme actuale și universale
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Elaborarea unor proiecte sau materiale originale care integrează valorile și practicile religioase din diverse religii ale lumii
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Evidențierea necesității virtuților în relațiile interpersonale și comunitare ale tinerilor
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Argumentarea învățăturilor desprinse din viețile persoanelor biblice, ca modele și repere demne de urmat (11)
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Evaluarea consecințelor deciziilor proprii și colective în raport cu principiile religios-morale
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Dezvoltarea contextelor de coeziune socială prin perspectiva promovării unor modele creștine (11)
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Analizarea modului în care diversitatea religioasă contribuie la comuniunea și solidaritatea în societate
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Evaluarea modurilor în care provocările actuale influențează viața religioasă a persoanei și a comunității (sociale, ecologice, digitale)
+domenii:
+- id: D1
+  area: Religie
+  title: '1. Biblia: Demnă de încredere și durabilă'
+  items:
+  - Cuvântul Profetic (Afirmațiile, conținutul și consecvența Bibliei; Rolul profeției)
+  - Cuvântul și Biruința Sa în Istorie (Biblia în istorie și în special Reforma; Persecuția)
+  - Puterea Cuvântului (Rolul Bibliei în viața noastră de astăzi)
+- id: D2
+  area: Religie
+  title: '2. Dumnezeu: Rege Suveran - Daniel'
+  items:
+  - Dumnezeul Atotputernic (Suveranitatea lui Dumnezeu, Conflictul dintre bine și rău, Biruința lui Isus)
+  - Alegerea suveranului (Ierusalim și Babilon, reabilitare, a sta de partea lui Dumnezeu)
+  - Biruința din Sanctuar (Judecata, Sanctuarul, eliberare, speranță).
+- id: D3
+  area: Religie
+  title: '3. Isus: Cuceritor Demn - Apocalipsa'
+  items:
+  - Gloria Mielului (Demnitatea lui Isus de a primi închinare, biruința asupra păcatului)
+  - Sfârșitul care aduce viață (Evenimentele sfârșitului lumii, Sabatul, moartea, a doua venire, mileniul).
+- id: D4
+  area: Religie
+  title: '4. Duhul Sfânt: Călăuză Principală - Moștenirea Adventistă'
+  items:
+  - Călăuza profetică (Profeții și prorocii, Rolul Duhului Sfânt, Marele conflict)
+  - Lumina Adevărului (Sabatul, Pionierii adventiști, Redeșteptarea, Mesajul celor trei îngeri, Sola Scriptura)
+  - Speranța Întoarcerii (Sanctuarul, A doua venire, Viețuirea creștină).
+concepte:
+- id: rel.xi-d1-1
+  domain: D1
+  title: Cuvântul Profetic (Afirmațiile, conținutul și consecvența Bibliei; Rolul profeției)
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: rel.xi-d1-2
+  domain: D1
+  title: Cuvântul și Biruința Sa în Istorie (Biblia în istorie și în special Reforma; Persecuția)
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.xi-d1-1
+- id: rel.xi-d1-3
+  domain: D1
+  title: Puterea Cuvântului (Rolul Bibliei în viața noastră de astăzi)
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.xi-d1-2
+- id: rel.xi-d2-1
+  domain: D2
+  title: Dumnezeul Atotputernic (Suveranitatea lui Dumnezeu, Conflictul dintre bine și rău, Biruința lui Isus)
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.1
+- id: rel.xi-d2-2
+  domain: D2
+  title: Alegerea suveranului (Ierusalim și Babilon, reabilitare, a sta de partea lui Dumnezeu)
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.xi-d2-1
+- id: rel.xi-d2-3
+  domain: D2
+  title: Biruința din Sanctuar (Judecata, Sanctuarul, eliberare, speranță).
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.xi-d2-2
+- id: rel.xi-d3-1
+  domain: D3
+  title: Gloria Mielului (Demnitatea lui Isus de a primi închinare, biruința asupra păcatului)
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.1
+- id: rel.xi-d3-2
+  domain: D3
+  title: Sfârșitul care aduce viață (Evenimentele sfârșitului lumii, Sabatul, moartea, a doua venire, mileniul).
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.xi-d3-1
+- id: rel.xi-d4-1
+  domain: D4
+  title: Călăuza profetică (Profeții și prorocii, Rolul Duhului Sfânt, Marele conflict)
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D4.1
+- id: rel.xi-d4-2
+  domain: D4
+  title: Lumina Adevărului (Sabatul, Pionierii adventiști, Redeșteptarea, Mesajul celor trei îngeri, Sola Scriptura)
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.xi-d4-1
+- id: rel.xi-d4-3
+  domain: D4
+  title: Speranța Întoarcerii (Sanctuarul, A doua venire, Viețuirea creștină).
+  serves:
+  - XI.CS.4.2
+  - XI.CS.4.3
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.xi-d4-2

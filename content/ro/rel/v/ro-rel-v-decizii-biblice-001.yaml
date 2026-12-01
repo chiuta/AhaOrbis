@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-rel-v-decizii-biblice-001
+title: Decizii și consecințe în povestirile biblice
+lang: ro
+programme: ro-rel-ref-gimnaziu-v
+grade: V
+concepts:
+- rel.v-d1-1
+serves:
+- V.CS.1.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: indiferent
+  description: Elevul crede că alegerile nu au urmări.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Într-o povestire din Vechiul Testament, Daniel este aruncat în groapa cu lei pentru că a rămas credincios. Ce arată povestirea despre decizii?
+  options:
+  - id: a
+    text: Deciziile au consecințe
+  - id: b
+    text: Deciziile nu contează
+    feedback: 'Povestirea arată contrariul: alegerile lui Daniel au urmări.'
+    misconception: indiferent
+  - id: c
+    text: Daniel nu a făcut nicio alegere
+    feedback: Daniel a ales să rămână credincios, iar alegerea a avut urmări.
+    misconception: indiferent
+  answer:
+    correct:
+    - a
+  on_correct: Povestirile din această secțiune vorbesc despre decizii și urmările lor.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - V.CS.1.1
+  difficulty: 2
+  prompt: Potrivește personajul biblic cu povestirea.
+  left:
+  - id: l1
+    text: Daniel
+  - id: l2
+    text: Iona
+  - id: l3
+    text: Ilie
+  right:
+  - id: r1
+    text: groapa cu lei
+  - id: r2
+    text: peștele cel mare
+  - id: r3
+    text: jertfa de pe muntele Carmel
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Poți recunoaște personajele după povestirile lor.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.1
+  prompt: 'Povestirile biblice pot fi citite punând întrebarea: **ce a hotărât personajul și ce s-a întâmplat după aceea?**'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.1
+  difficulty: 1
+  prompt: Care întrebare te ajută să înțelegi decizia unui personaj?
+  options:
+  - id: a
+    text: Cât de înalt a fost?
+    feedback: Înălțimea unui personaj nu spune nimic despre alegerile lui și despre urmările lor.
+  - id: b
+    text: Ce a ales și ce a urmat?
+  - id: c
+    text: Ce culoare avea haina lui?
+    feedback: Culoarea hainei nu spune nimic despre alegerile personajului.
+  answer:
+    correct:
+    - b
+  on_correct: Întrebarea despre alegere și urmări duce la mesajul povestirii.
+  review_card: true

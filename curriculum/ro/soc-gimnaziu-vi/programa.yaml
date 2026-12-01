@@ -1,0 +1,146 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-soc-gimnaziu-vi
+  country: RO
+  lang: ro
+  discipline: soc
+  variant: gimnaziu
+  title: Educație socială, clasa a VI-a, gimnaziu
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Educație socială, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://www.isj.sv.edu.ro/images/Docs/Discipline/socio_umane/2017/programa_Educatie_sociala.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VI are verbatim (spelling normalised to comma-below diacritics); hours per week: 1 per week. The content table could not be parsed reliably, so the domains follow the general competences and the items are the CS texts (project structure). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Raportarea critică la fapte, evenimente, idei, procese din viața personală și a diferitelor grupuri și comunități, prin utilizarea unor achiziții specifice domeniului social
+- id: CG.2
+  text: Cooperarea pentru realizarea unor activități și pentru investigarea unor probleme specifice diferitelor grupuri și comunități, prin asumarea unor valori și norme sociale și civice
+- id: CG.3
+  text: Participarea responsabilă la luarea deciziilor, prin exercitarea spiritului de inițiativă și întreprinzător, respectiv prin manifestarea unui comportament social, civic și economic activ
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Utilizarea corectă a termenilor specifici educației interculturale cu referire la fapte / evenimente / procese din societatea contemporană
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Identificarea propriilor repere de identitate culturală, prin raportare la sisteme de referință culturale variate
+- id: VI.CS.1.3
+  cg: CG.1
+  text: Analizarea unor situații în acord/dezacord cu valorile și principiile societății interculturale
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Elaborarea, în echipă, a unui proiect intercultural pentru rezolvarea unor probleme cu caracter intercultural
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Participarea, prin derularea unui proiect intercultural, la rezolvarea problemelor comunității și la promovarea dialogului intercultural
+- id: VI.CS.2.3
+  cg: CG.2
+  text: Rezolvarea în perechi/echipă a unor sarcini de lucru referitoare la viața într-o societate interculturală
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Manifestarea unei atitudini pozitive față de sine și față de ceilalți, față de identitatea culturală proprie și față de identitatea celor care aparțin unor culturi diferite
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Participarea la rezolvarea problemelor comunității, manifestând empatie culturală în relațiile cu persoane aparținând unor culturi diferite
+domenii:
+- id: D1
+  area: Om și societate
+  title: Raportarea critică la fapte, evenimente, idei, procese din viața personală și a diferitelo
+  items:
+  - Utilizarea corectă a termenilor specifici educației interculturale cu referire la fapte / evenimente / procese din societatea contemporană
+  - Identificarea propriilor repere de identitate culturală, prin raportare la sisteme de referință culturale variate
+  - Analizarea unor situații în acord/dezacord cu valorile și principiile societății interculturale
+- id: D2
+  area: Om și societate
+  title: Cooperarea pentru realizarea unor activități și pentru investigarea unor probleme specific
+  items:
+  - Elaborarea, în echipă, a unui proiect intercultural pentru rezolvarea unor probleme cu caracter intercultural
+  - Participarea, prin derularea unui proiect intercultural, la rezolvarea problemelor comunității și la promovarea dialogului intercultural
+  - Rezolvarea în perechi/echipă a unor sarcini de lucru referitoare la viața într-o societate interculturală
+- id: D3
+  area: Om și societate
+  title: 'Participarea responsabilă la luarea deciziilor, prin exercitarea spiritului de inițiativă'
+  items:
+  - Manifestarea unei atitudini pozitive față de sine și față de ceilalți, față de identitatea culturală proprie și față de identitatea celor care aparțin unor culturi diferite
+  - Participarea la rezolvarea problemelor comunității, manifestând empatie culturală în relațiile cu persoane aparținând unor culturi diferite
+concepte:
+- id: soc.vi-d1-1
+  domain: D1
+  title: Utilizarea corectă a termenilor specifici educației interculturale cu referire la fapte / evenimente / procese din societatea contemporană
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.1
+- id: soc.vi-d1-2
+  domain: D1
+  title: Identificarea propriilor repere de identitate culturală, prin raportare la sisteme de referință culturale variate
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - soc.vi-d1-1
+- id: soc.vi-d1-3
+  domain: D1
+  title: Analizarea unor situații în acord/dezacord cu valorile și principiile societății interculturale
+  serves:
+  - VI.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - soc.vi-d1-2
+- id: soc.vi-d2-1
+  domain: D2
+  title: Elaborarea, în echipă, a unui proiect intercultural pentru rezolvarea unor probleme cu caracter intercultural
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D2.1
+- id: soc.vi-d2-2
+  domain: D2
+  title: Participarea, prin derularea unui proiect intercultural, la rezolvarea problemelor comunității și la promovarea dialogului intercultural
+  serves:
+  - VI.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - soc.vi-d2-1
+- id: soc.vi-d2-3
+  domain: D2
+  title: Rezolvarea în perechi/echipă a unor sarcini de lucru referitoare la viața într-o societate interculturală
+  serves:
+  - VI.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - soc.vi-d2-2
+- id: soc.vi-d3-1
+  domain: D3
+  title: Manifestarea unei atitudini pozitive față de sine și față de ceilalți, față de identitatea culturală proprie și față de identitatea celor care aparțin unor culturi diferi
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D3.1
+- id: soc.vi-d3-2
+  domain: D3
+  title: Participarea la rezolvarea problemelor comunității, manifestând empatie culturală în relațiile cu persoane aparținând unor culturi diferite
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - soc.vi-d3-1

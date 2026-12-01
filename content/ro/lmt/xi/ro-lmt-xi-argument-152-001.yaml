@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-rromani-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xi-argument-152-001
+title: 'Discursul narativ: fir narativ, personaj, conflict (rromani)'
+concepts:
+- lmt.rromxi-d1-1
+misconceptions:
+- id: narativ-ca-argument
+  description: Elevul confundă textul narativ cu cel argumentativ și caută teze sau argumente acolo unde textul spune o întâmplare cu personaje și conflict.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.5
+  difficulty: 1
+  prompt: Într-o poveste, ce se numește **conflict**?
+  options:
+  - id: a
+    text: opoziția dintre personaje sau dintre un personaj și o greutate
+  - id: b
+    text: prezentarea locului și a timpului acțiunii
+    feedback: Acestea sunt indici spațio-temporali, nu conflictul.
+    misconception: narativ-ca-argument
+  - id: c
+    text: ideea susținută de autor, urmată de dovezi
+    feedback: Aceasta ar fi o teză într-un text argumentativ.
+    misconception: narativ-ca-argument
+  answer:
+    correct:
+    - a
+  on_correct: Conflictul pune în mișcare firul narativ.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XI.CS.1.5
+  difficulty: 2
+  prompt: Ordonează momentele firului narativ al unei povești despre un lăutar care își pierde vioara.
+  items:
+  - id: e1
+    text: 'Expozițiunea: lăutarul cântă la nunți în satul său.'
+  - id: e2
+    text: 'Intriga: vioara îi este furată.'
+  - id: e3
+    text: 'Desfășurarea: lăutarul pornește s-o caute.'
+  - id: e4
+    text: 'Punctul culminant: își recunoaște vioara la un târg.'
+  - id: e5
+    text: 'Deznodământul: o recapătă și revine acasă.'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Firul narativ urmărește evoluția conflictului de la expozițiune la deznodământ.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.5
+  prompt: '**Discursul narativ** relatează o întâmplare cu **fir narativ** (succesiunea momentelor), **personaje**, **conflict**, **indici spațio-temporali** (unde și când) și o **perspectivă narativă** (cine povestește). La lectura independentă a unui text abstract sau literar, identifică mai întâi aceste elemente.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.5
+  difficulty: 2
+  prompt: În fragmentul „Am urcat dealul și am văzut satul de sus”, care este perspectiva narativă?
+  options:
+  - id: a
+    text: narator din afara întâmplării, la persoana a III-a
+    feedback: Verbele la persoana I arată că povestește un participant.
+    misconception: narativ-ca-argument
+  - id: b
+    text: autor care își argumentează opinia
+    feedback: Fragmentul relatează o acțiune, nu susține o teză.
+    misconception: narativ-ca-argument
+  - id: c
+    text: narator-personaj, la persoana I
+  answer:
+    correct:
+    - c
+  on_correct: Persoana I indică un narator implicat în acțiune.
+  review_card: true
+serves:
+- XI.CS.1.5

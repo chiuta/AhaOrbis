@@ -1,0 +1,435 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (consultation set of 21.05.2026, annex 72), class XI. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-fiz-cs-militar-xi
+  country: RO
+  lang: ro
+  discipline: fiz
+  variant: tc+cs
+  title: Fizică, clasa a XI-a, TC+CS, filiera vocațională, profilul militar, specializarea matematică-informatică militară
+  grades:
+  - XI
+  hours_per_week:
+    XI: 2
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 72: Programa școlară pentru disciplina Fizică, clasele a X-a – a XII-a, TC+CS, filiera vocațională, profilul militar, specializarea matematică-informatică militară (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_072_Fizica_vocat_mate-info_militar_X-XII_TC_CS%20.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 from the text layer of annex 72 of the 21 May 2026 public-consultation set for the new high-school programmes (rocnee.eu PDF, copy supplied by the user; pdftotext -layout and word coordinates), so the status stays draft-consultation: not an approved text, no order number, and later versions may differ. Read for class XI: the five general competences (headline sentence only), all 18 specific competences (verbatim; extraction line-break hyphens repaired, the learning-activity examples are not modelled) and the content table (domain names and leaf item titles; sub-numbering dropped, '*' optional marks dropped, key concepts not modelled; in the source some item numbers repeat or skip, which is kept as is). Weekly hours = TC + CS from Tabel 1 of the annex (2 h). The five/four mandatory laboratory works are not modelled. Concept-to-CS links are the project's own layer. The lesson is an AI draft and needs a physics teacher's review."
+competente_generale:
+- id: CG.1
+  text: Investighează științific structuri, stări și fenomene fizice pentru a formula concluzii bazate pe dovezi, în contexte variate
+- id: CG.2
+  text: Explică științific fenomene fizice și aplicații ale acestora pentru a transfera cunoașterea în contexte reale
+- id: CG.3
+  text: Rezolvă probleme și situații-problemă pentru a fundamenta soluții eficiente, sigure și sustenabile
+- id: CG.4
+  text: Comunică eficient informații, raționamente și concluzii științifice, utilizând limbajul specific fizicii, pentru a susține decizii argumentate
+- id: CG.5
+  text: Evaluează impactul științei și tehnologiei asupra individului, societății și mediului pentru a adopta comportamente etice și responsabile
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Explorează proprietăți și fenomene fizice, în contexte noi, pentru a formula ipoteze argumentate.
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Proiectează investigații experimentale și teoretice pentru a testa ipoteze cu privire la proprietăți și fenomene fizice.
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Realizează experimente și documentări, utilizând instrumente și aplicații digitale, pentru a colecta și organiza date experimentale și teoretice.
+- id: XI.CS.1.4
+  cg: CG.1
+  text: Prelucrează seturi de date obținute din investigații experimentale și teoretice complexe pentru a formula concluzii argumentate științific.
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Identifică aspecte similare între fenomene studiate și fenomene observate pentru a le explica.
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Corelează date și observații experimentale cu legi și principii fizice pentru a susține explicații argumentate științific.
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Analizează reprezentări calitative/cantitative pentru a argumenta relații între mărimi fizice.
+- id: XI.CS.2.4
+  cg: CG.2
+  text: Construiește raționamente bazate pe modele teoretice și date experimentale pentru a explica funcționarea unor sisteme sau dispozitive.
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Structurează informații complexe din probleme definite și situații problemă în contexte variate pentru a elabora un plan de rezolvare.
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Argumentează demersul rezolvării, prin modele matematice, reprezentări grafice sau simulări digitale, pentru a justifica soluțiile.
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Aplică principii, legi și modele teoretice ale fizicii pentru a construi soluții la probleme definite și situații problemă în contexte variate.
+- id: XI.CS.3.4
+  cg: CG.3
+  text: Analizează rezultatele obținute în urma rezolvării problemelor sau situațiilor problemă pentru a evalua relevanța și limitele soluțiilor propuse.
+- id: XI.CS.4.1
+  cg: CG.4
+  text: Utilizează limbajul specific fizicii și convențiile internaționale pentru a comunica explicații și raționamente științifice complexe.
+- id: XI.CS.4.2
+  cg: CG.4
+  text: Reprezintă grafic date și rezultate obținute din experimente reale sau virtuale pentru a susține comunicarea eficientă a concluziilor.
+- id: XI.CS.4.3
+  cg: CG.4
+  text: Redactează rapoarte de laborator și proiecte științifice structurate pentru a argumenta conexiuni între modele teoretice și rezultate experimentale.
+- id: XI.CS.4.4
+  cg: CG.4
+  text: Prezintă oral sau în scris raționamente și soluții la situații-problemă pentru a argumenta decizii corecte și informate.
+- id: XI.CS.5.1
+  cg: CG.5
+  text: Analizează impactul progresului științific și tehnologic asupra individului, societății și mediului pentru a identifica riscuri etice și sociale.
+- id: XI.CS.5.2
+  cg: CG.5
+  text: Evaluează aplicații științifice pentru a susține decizii bazate pe principii etice.
+domenii:
+- id: D1
+  area: Științe
+  title: Oscilații și unde mecanice
+  items:
+  - Mișcări periodice
+  - Modelul oscilator armonic
+  - Pendulul elastic
+  - Pendulul gravitațional
+  - Energia mecanică a oscilatorului armonic
+  - Compunerea oscilațiilor paralele de frecvențe egale
+  - Transferul energiei de la un oscilator la altul. Rezonanța mecanică
+  - Producerea și caracteristicile undelor mecanice
+  - Reflexia și refracția undelor mecanice
+  - Interferența undelor mecanice
+  - Unde staționare
+  - Unde sonore
+- id: D2
+  area: Științe
+  title: Elemente de fizica Pământului
+  items:
+  - Producerea undelor seismice
+  - 'Măsuri de comportare și protecție în caz de cutremur: pregătire, reacție, revenire'
+- id: D3
+  area: Științe
+  title: Oscilații și unde electromagnetice
+  items:
+  - Elemente reactive de circuit. Energia acumulată în condensator și în bobină
+  - Oscilații electromagnetice libere. Circuitul oscilant
+  - Generarea tensiunii electromotoare alternative. Valorile efective ale intensității și tensiunii alternative
+  - Elemente de circuit în curent alternativ
+  - Circuitul RLC serie în curent alternativ
+  - Rezonanța într-un circuit de curent alternativ
+  - Puterea în circuite de curent alternativ
+  - Câmpul electromagnetic și unda electromagnetică
+  - Emisia și recepția undelor electromagnetice
+  - Clasificarea undelor electromagnetice
+- id: D4
+  area: Științe
+  title: Elemente de optică ondulatorie
+  items:
+  - Reflexia și refracția luminii
+  - Interferența luminii. Dispozitivul Young
+  - Difracția luminii. Rețeaua de difracție
+  - Polarizarea luminii. Aplicații
+  - Dispersia luminii. Spectroscopie
+concepte:
+- id: fiz.csmilitarxi-d1-1
+  domain: D1
+  title: Mișcări periodice
+  serves:
+  - XI.CS.1.1
+  - XI.CS.4.1
+  covers:
+  - D1.1
+- id: fiz.csmilitarxi-d1-2
+  domain: D1
+  title: Modelul oscilator armonic
+  serves:
+  - XI.CS.1.2
+  - XI.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - fiz.csmilitarxi-d1-1
+- id: fiz.csmilitarxi-d1-3
+  domain: D1
+  title: Pendulul elastic
+  serves:
+  - XI.CS.1.3
+  - XI.CS.4.3
+  covers:
+  - D1.3
+  prerequisites:
+  - fiz.csmilitarxi-d1-2
+- id: fiz.csmilitarxi-d1-4
+  domain: D1
+  title: Pendulul gravitațional
+  serves:
+  - XI.CS.1.4
+  - XI.CS.4.4
+  covers:
+  - D1.4
+  prerequisites:
+  - fiz.csmilitarxi-d1-3
+- id: fiz.csmilitarxi-d1-5
+  domain: D1
+  title: Energia mecanică a oscilatorului armonic
+  serves:
+  - XI.CS.2.1
+  - XI.CS.5.1
+  covers:
+  - D1.5
+  prerequisites:
+  - fiz.csmilitarxi-d1-4
+- id: fiz.csmilitarxi-d1-6
+  domain: D1
+  title: Compunerea oscilațiilor paralele de frecvențe egale
+  serves:
+  - XI.CS.2.2
+  - XI.CS.5.2
+  covers:
+  - D1.6
+  prerequisites:
+  - fiz.csmilitarxi-d1-5
+- id: fiz.csmilitarxi-d1-7
+  domain: D1
+  title: Transferul energiei de la un oscilator la altul. Rezonanța mecanică
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D1.7
+  prerequisites:
+  - fiz.csmilitarxi-d1-6
+- id: fiz.csmilitarxi-d1-8
+  domain: D1
+  title: Producerea și caracteristicile undelor mecanice
+  serves:
+  - XI.CS.2.4
+  covers:
+  - D1.8
+  prerequisites:
+  - fiz.csmilitarxi-d1-7
+- id: fiz.csmilitarxi-d1-9
+  domain: D1
+  title: Reflexia și refracția undelor mecanice
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D1.9
+  prerequisites:
+  - fiz.csmilitarxi-d1-8
+- id: fiz.csmilitarxi-d1-10
+  domain: D1
+  title: Interferența undelor mecanice
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D1.10
+  prerequisites:
+  - fiz.csmilitarxi-d1-9
+- id: fiz.csmilitarxi-d1-11
+  domain: D1
+  title: Unde staționare
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D1.11
+  prerequisites:
+  - fiz.csmilitarxi-d1-10
+- id: fiz.csmilitarxi-d1-12
+  domain: D1
+  title: Unde sonore
+  serves:
+  - XI.CS.3.4
+  covers:
+  - D1.12
+  prerequisites:
+  - fiz.csmilitarxi-d1-11
+- id: fiz.csmilitarxi-d2-1
+  domain: D2
+  title: Producerea undelor seismice
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  - XI.CS.2.1
+  - XI.CS.2.3
+  - XI.CS.3.1
+  - XI.CS.3.3
+  - XI.CS.4.1
+  - XI.CS.4.3
+  - XI.CS.5.1
+  covers:
+  - D2.1
+- id: fiz.csmilitarxi-d2-2
+  domain: D2
+  title: 'Măsuri de comportare și protecție în caz de cutremur: pregătire, reacție, revenire'
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.4
+  - XI.CS.2.2
+  - XI.CS.2.4
+  - XI.CS.3.2
+  - XI.CS.3.4
+  - XI.CS.4.2
+  - XI.CS.4.4
+  - XI.CS.5.2
+  covers:
+  - D2.2
+  prerequisites:
+  - fiz.csmilitarxi-d2-1
+- id: fiz.csmilitarxi-d3-1
+  domain: D3
+  title: Elemente reactive de circuit. Energia acumulată în condensator și în bobină
+  serves:
+  - XI.CS.1.1
+  - XI.CS.3.3
+  covers:
+  - D3.1
+- id: fiz.csmilitarxi-d3-2
+  domain: D3
+  title: Oscilații electromagnetice libere. Circuitul oscilant
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.4
+  covers:
+  - D3.2
+  prerequisites:
+  - fiz.csmilitarxi-d3-1
+- id: fiz.csmilitarxi-d3-3
+  domain: D3
+  title: Generarea tensiunii electromotoare alternative. Valorile efective ale intensității și tensiunii alternative
+  serves:
+  - XI.CS.1.3
+  - XI.CS.4.1
+  covers:
+  - D3.3
+  prerequisites:
+  - fiz.csmilitarxi-d3-2
+- id: fiz.csmilitarxi-d3-4
+  domain: D3
+  title: Elemente de circuit în curent alternativ
+  serves:
+  - XI.CS.1.4
+  - XI.CS.4.2
+  covers:
+  - D3.4
+  prerequisites:
+  - fiz.csmilitarxi-d3-3
+- id: fiz.csmilitarxi-d3-5
+  domain: D3
+  title: Circuitul RLC serie în curent alternativ
+  serves:
+  - XI.CS.2.1
+  - XI.CS.4.3
+  covers:
+  - D3.5
+  prerequisites:
+  - fiz.csmilitarxi-d3-4
+- id: fiz.csmilitarxi-d3-6
+  domain: D3
+  title: Rezonanța într-un circuit de curent alternativ
+  serves:
+  - XI.CS.2.2
+  - XI.CS.4.4
+  covers:
+  - D3.6
+  prerequisites:
+  - fiz.csmilitarxi-d3-5
+- id: fiz.csmilitarxi-d3-7
+  domain: D3
+  title: Puterea în circuite de curent alternativ
+  serves:
+  - XI.CS.2.3
+  - XI.CS.5.1
+  covers:
+  - D3.7
+  prerequisites:
+  - fiz.csmilitarxi-d3-6
+- id: fiz.csmilitarxi-d3-8
+  domain: D3
+  title: Câmpul electromagnetic și unda electromagnetică
+  serves:
+  - XI.CS.2.4
+  - XI.CS.5.2
+  covers:
+  - D3.8
+  prerequisites:
+  - fiz.csmilitarxi-d3-7
+- id: fiz.csmilitarxi-d3-9
+  domain: D3
+  title: Emisia și recepția undelor electromagnetice
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - fiz.csmilitarxi-d3-8
+- id: fiz.csmilitarxi-d3-10
+  domain: D3
+  title: Clasificarea undelor electromagnetice
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D3.10
+  prerequisites:
+  - fiz.csmilitarxi-d3-9
+- id: fiz.csmilitarxi-d4-1
+  domain: D4
+  title: Reflexia și refracția luminii
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  - XI.CS.3.3
+  - XI.CS.4.4
+  covers:
+  - D4.1
+- id: fiz.csmilitarxi-d4-2
+  domain: D4
+  title: Interferența luminii. Dispozitivul Young
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.3
+  - XI.CS.3.4
+  - XI.CS.5.1
+  covers:
+  - D4.2
+  prerequisites:
+  - fiz.csmilitarxi-d4-1
+- id: fiz.csmilitarxi-d4-3
+  domain: D4
+  title: Difracția luminii. Rețeaua de difracție
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.4
+  - XI.CS.4.1
+  - XI.CS.5.2
+  covers:
+  - D4.3
+  prerequisites:
+  - fiz.csmilitarxi-d4-2
+- id: fiz.csmilitarxi-d4-4
+  domain: D4
+  title: Polarizarea luminii. Aplicații
+  serves:
+  - XI.CS.1.4
+  - XI.CS.3.1
+  - XI.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - fiz.csmilitarxi-d4-3
+- id: fiz.csmilitarxi-d4-5
+  domain: D4
+  title: Dispersia luminii. Spectroscopie
+  serves:
+  - XI.CS.2.1
+  - XI.CS.3.2
+  - XI.CS.4.3
+  covers:
+  - D4.5
+  prerequisites:
+  - fiz.csmilitarxi-d4-4

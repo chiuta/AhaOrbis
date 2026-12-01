@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-teatru-nonformal-062-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-improvizatie-062-001
+title: Improvizația teatrală
+concepts:
+- ped.v3a062xii-d2-1
+- ped.v3a062xii-d2-2
+- ped.v3a062xii-d1-2
+misconceptions:
+- id: conf-improvizatie
+  description: Elevul confundă improvizația teatrală cu recitarea unui text memorat sau cu citirea unui scenariu scris dinainte.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce este improvizația teatrală?
+  options:
+  - id: a
+    text: Joc scenic creat pe loc, fără text învățat dinainte
+  - id: b
+    text: Recitarea unui text memorat pe scenă
+    feedback: 'Improvizația se creează pe loc; recitarea unui text memorat presupune un text învățat dinainte.'
+    misconception: conf-improvizatie
+  - id: c
+    text: Citirea unui scenariu fără mișcare, așezat la masă
+    feedback: 'Citirea unui scenariu presupune un text scris dinainte; improvizația se creează pe loc.'
+    misconception: conf-improvizatie
+  answer:
+    correct:
+    - a
+  on_correct: 'Improvizația este un joc scenic creat pe loc, fără text învățat dinainte.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Improvizație
+  - id: l2
+    text: Acceptarea propunerii
+  - id: l3
+    text: Joc de rol
+  - id: l4
+    text: Dramatizare
+  right:
+  - id: r1
+    text: joc scenic creat pe loc, fără text învățat dinainte
+  - id: r2
+    text: preluarea ideii partenerului și dezvoltarea ei
+  - id: r3
+    text: interpretarea unui personaj într-o situație dată
+  - id: r4
+    text: transformarea unei povești într-o scenă jucată
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Atelierele de teatru pornesc de la **încredere** și ascultare activă. **Improvizația** și **jocul de rol** dezvoltă exprimarea, iar dramatizarea transformă o poveste într-o scenă jucată.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce ajută cel mai mult la construirea încrederii într-un grup de teatru?
+  options:
+  - id: a
+    text: Critica publică a greșelilor
+    feedback: 'Critica publică a greșelilor îi face pe participanți să se teamă de a greși și scade încrederea.'
+  - id: b
+    text: Competiția între participanți
+    feedback: 'Competiția între participanți scade cooperarea, esențială într-un grup de teatru.'
+  - id: c
+    text: Reguli de respect și ascultare activă
+  answer:
+    correct:
+    - c
+  on_correct: 'Regulile de respect și ascultarea activă construiesc încrederea necesară în grup.'
+  review_card: true
+serves:
+- XII.CS.1.1

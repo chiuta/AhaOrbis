@@ -1,0 +1,122 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-dans-clasic-291-xi
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Dans clasic, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  hours_per_week:
+    XI: 10
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Dans clasic, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 291 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 291
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 9 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 291) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours read from the presentation table. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline."
+competente_generale:
+- id: CG.1
+  text: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu
+- id: CG.2
+  text: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu
+- id: CG.3
+  text: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Execută corect și conștient exercițiile de la bară și la mijloc, demonstrând stabilitate, echilibru, coordonare și control corporal în toate segmentele mișcării
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Integrează elemente de tehnică avansată piruete multiple, adagio complex, sărituri compuse, toate formele de entrechat în studiile și variațiile proprii nivelului clasei
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Analizează critic propria evoluție, identificând punctele forte și aspectele care necesită îmbunătățire, pe baza observațiilor profesorului și autoevaluării continue
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Exerciții pentru control postural la centru, cu accent pe alinierea corectă a axei corpului și distribuția greutății pe ambele picioare
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Exersarea echilibrului static și dinamic prin menținerea pozițiilor arabesque, attitude, relevé, développés la centru
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Formarea și consolidarea forței musculare și a impulsului corect pentru grand allegro, prin aplicarea principiilor de plié și propulsie controlată
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Integrarea elementelor tehnice de dans clasic în exerciții și combinații care valorifică frazarea muzicală și expresivitatea corporală
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Dezvoltarea capacității de interpretare artistică și scenică, prin integrarea expresivității, a privirii și a gestului în execuțiile tehnice
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Aplică noțiuni de estetică și de interpretare scenică pentru a crea o prezență artistică autentică, armonizând tehnica cu expresia corporală și emoțională
+domenii:
+- id: D1
+  area: Arte
+  title: Tehnica la bară
+  items:
+  - 'exerciții fundamentale pentru dezvoltarea forței, stabilității și echilibrului; corectitudinea posturii, coordonarea segmentelor corpului; perfecționarea mișcărilor de bază: plié, tendu, jeté, rond de jambe, fondu, frappé, développé, grand battement; controlul respirației și al centrului de greutate; fluiditatea tranzițiilor și calitatea execuției; analiza mișcării prin autoobservare și corectare ghidată de profesor; aplicarea principiilor de respirație și susținere a centrului corporal (core strength)'
+- id: D2
+  area: Arte
+  title: Tehnica la centrul sălii
+  items:
+  - combinațiile executate la centrul sălii vor fi cât mai aproape de forma scenică, utilizându-se toți pașii de legătură ce fac parte din tehnica dansului clasic; trei sau mai multe tours sur le cou de pied din pozițiile a II, a IV și a V-a en dehors și en dedans; Grand fouetté suivi en dehors și en dedans separat și în combinații de adagio; Renversé écarté en dedans; Renversé din grand rond de jambe développé; Grandes pirouettes à la seconde en dehors cu petit temps sauté (16 clasa de băieți); Grandes pirouettes în toate pozele și în combinații cu fouetté en tournant
+- id: D3
+  area: Arte
+  title: Tehnica de diagonale și sărituri
+  items:
+  - Grandes sissonnes soubresaut față, spate, lateral, suivi; Rond de jambe sauté en tournant en dehors și en dedans cu un sfert de întoarcere, spre sfârșitul anului cu jumătate de întoarcere; Grande assemblé en tournant entrechat-six cu simplă și dublă întoarcere (clasa de băieți); Grande sissonne ouverte battu în toate pozele și direcțiile; Grand jeté fouetté față și spate; Grand jeté en tournant cu diferite preparații și în combinație cu alte mișcări; Blinchiki pe diagonală (16 suivi); Brisé volé suivi („Pasărea albastră”); Grand saut de basque en tournant; Grand pas de basque en tournant
+- id: D4
+  area: Arte
+  title: Tehnica pe pointes
+  items:
+  - Simple și double fouetté en tournant en dehors în combinații; Grand fouetté en dehors separat apoi 4-8 suivi; Grand fouetté en tournant en dedans (italian - 16 suivi); Zdup simplu și dublu în combinație en face și pe diagonală pe loc și cu înaintare (16 - 24 suivi clasa d fete); Tour dégagé terminat în pozele effacé, écarté și croisé; Ballonné pe diagonală cu săritură și deplasare; Rond de jambe en l'air sauté cu deplasare pe diagonală; Sissonne fondue penchée; Sissonne ouverte penchée; Jeté fondu penchée; Grand fouetté à la seconde en dedans terminat în arabesque I
+concepte:
+- id: dan.dans-clasic-291-xi-d1-1
+  domain: D1
+  title: echilibrului; fondu, frappé, développé, grand battement; (core strength)
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  covers:
+  - D1.1
+- id: dan.dans-clasic-291-xi-d2-1
+  domain: D2
+  title: forma scenică, utilizându-se toți pașii de legătură ce fac parte din tehnica dansului clasic; a V-a en dehors și en dedans; de adagio; clasa de băieți); tournant
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.1
+  - XI.CS.2.2
+  covers:
+  - D2.1
+- id: dan.dans-clasic-291-xi-d3-1
+  domain: D3
+  title: de întoarcere, spre sfârșitul anului cu jumătate de întoarcere; întoarcere (clasa de băieți); mișcări; de băieți); mișcări și diferiți pași de legătură; și en dedans
+  serves:
+  - XI.CS.1.2
+  - XI.CS.3.1
+  covers:
+  - D3.1
+- id: dan.dans-clasic-291-xi-d4-1
+  domain: D4
+  title: și cu înaintare (16 - 24 suivi clasa d fete); pe diagonală
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.3
+  - XI.CS.3.1
+  - XI.CS.3.2
+  - XI.CS.3.3
+  covers:
+  - D4.1

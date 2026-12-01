@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-sarba-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-registre-135-001
+title: 'Registre în limba sârbă: adresarea cu „Ви” și cu „ти”'
+concepts:
+- lmt.sarbx-d1-6
+misconceptions:
+- id: un-singur-registru
+  description: Elevul crede că limba maternă se folosește la fel în orice situație de comunicare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Îi ceri profesorului de sârbă să îți explice o temă. Care formulare se potrivește?
+  options:
+  - id: a
+    text: Можете ли, молим вас, да ми објасните задатак?
+  - id: b
+    text: Можеш ли да ми објасниш задатак?
+    feedback: Forma cu „ти” (persoana a II-a singular) este informală și nu se potrivește unui profesor.
+    misconception: un-singur-registru
+  - id: c
+    text: Објасни ми задатак, брзо!
+    feedback: Imperativul brusc nu respectă registrul formal.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: Registrul formal folosește „Ви”, verbul la plural (Можете) și formula de politețe „молим вас”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Sortează formulele sârbești de adresare și încheiere după registru.
+  items:
+  - id: i1
+    text: Поштовани господине директоре,
+  - id: i2
+    text: Ћао, Мики!
+  - id: i3
+    text: Срдачан поздрав,
+  - id: i4
+    text: Видимо се!
+  categories:
+  - id: c1
+    text: formal
+  - id: c2
+    text: informal
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: „Поштовани…” și „Срдачан поздрав” aparțin corespondenței formale; „Ћао” și „Видимо се!” sunt informale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: 'În sârbă, adresarea unei persoane respectate folosește pronumele de politețe **Ви** (cu majusculă în scrisori) și verbul la persoana a II-a plural: *Можете*, *Желите*. Între prieteni se folosește **ти** și persoana a II-a singular: *Можеш*, *Желиш*. Limba standard se poate scrie în chirilică sau latinică, iar alegerea registrului rămâne aceeași în ambele scrieri.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Cu care dintre interlocutori poți folosi forma „ти”?
+  options:
+  - id: a
+    text: cu un coleg de clasă, în pauză
+  - id: b
+    text: cu directorul școlii, la birou
+    feedback: Un director se adresează cu „Ви”, indiferent de loc.
+    misconception: un-singur-registru
+  - id: c
+    text: cu un adult necunoscut din autobuz
+    feedback: Un adult necunoscut se abordează cu „Ви”.
+    misconception: un-singur-registru
+  answer:
+    correct:
+    - a
+  on_correct: „Ти” se folosește între egali apropiați; față de adulți și autorități se folosește „Ви”.
+  review_card: true
+serves:
+- X.CS.1.2

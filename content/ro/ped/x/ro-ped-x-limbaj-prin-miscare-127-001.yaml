@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-didactica-comunicare-ed-timpurie-de-127-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-limbaj-prin-miscare-127-001
+title: Limbaj prin mișcare și ritm
+concepts:
+- ped.a127-d1-1
+- ped.a127-d1-4
+misconceptions:
+- id: limbaj-doar-ascultare
+  description: Copiii mici învață limbajul doar ascultând liniștiți.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Educatoarea spune o rimă și o însoțește de gesturi, iar copiii o repetă mișcându-se. Ce urmărește?
+  options:
+  - id: a
+    text: Să lege cuvintele de mișcare și de ritm.
+  - id: b
+    text: Să-i obosească pe copii înainte de somn.
+    feedback: Scopul este stimularea limbajului.
+    misconception: limbaj-doar-ascultare
+  - id: c
+    text: Să-i țină nemișcați și tăcuți în bănci.
+    feedback: Activitatea cere mișcare.
+    misconception: limbaj-doar-ascultare
+  answer:
+    correct:
+    - a
+  on_correct: Mișcarea și ritmul sprijină învățarea cuvintelor.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează activitățile.
+  items:
+  - id: i1
+    text: un joc cu degetele și o rimă
+  - id: i2
+    text: un cântec cu gesturi
+  - id: i3
+    text: repetarea mecanică a unei liste de cuvinte, fără suport intuitiv
+  - id: i4
+    text: ascultarea pasivă a unui text lung
+  categories:
+  - id: c1
+    text: stimulează limbajul prin mișcare sau ritm
+  - id: c2
+    text: nu leagă limbajul de mișcare
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Rima, ritmul și gestul leagă cuvântul de experiența senzorio-motorie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'La 3–6 ani limbajul se dezvoltă prin experiențe: **mișcare**, **ritm**, **simțuri**. O metodă cunoscută este TPR (Total Physical Response), în care cuvântul este asociat cu o acțiune. Cadrul didactic este model lingvistic pentru copii.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care dintre acestea sprijină învățarea cuvintelor de către un copil de 4 ani?
+  options:
+  - id: a
+    text: Un joc cu rimă și gesturi.
+  - id: b
+    text: O listă de cuvinte de copiat.
+    feedback: Copiatul nu este potrivit vârstei.
+    misconception: limbaj-doar-ascultare
+  - id: c
+    text: O prelegere despre gramatică.
+    feedback: Nu este adaptată vârstei.
+    misconception: limbaj-doar-ascultare
+  answer:
+    correct:
+    - a
+  on_correct: Jocul cu rimă și gest este adaptat vârstei.
+  review_card: true
+serves:
+- X.CS.1.1

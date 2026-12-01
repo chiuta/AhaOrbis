@@ -1,0 +1,84 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-derivata-001
+title: Derivata și panta tangentei
+concepts:
+- mat.xi-d3-1
+misconceptions:
+- id: derivata-putere
+  description: Elevul derivează $x^n$ ca $x^{n-1}$, uitând factorul $n$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.3
+  difficulty: 1
+  prompt: Care este derivata funcției $f(x)=x^4$?
+  options:
+  - id: a
+    text: $x^3$
+    feedback: "Ai uitat factorul 4: $(x^n)'=n\\,x^{n-1}$."
+    misconception: derivata-putere
+  - id: b
+    text: $x^4/4$
+    feedback: "Derivata nu împarte la exponent: exponentul trece ca factor, $(x^n)'=n\\,x^{n-1}$."
+  - id: c
+    text: $4x^3$
+  answer:
+    correct:
+    - c
+  on_correct: $(x^4)'=4x^3$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.2.3
+  difficulty: 2
+  prompt: Cât este panta tangentei la graficul lui $f(x)=x^2$ în punctul de abscisă $x=3$?
+  answer:
+    value: 6
+  verify:
+    sympy: 2*3
+  hints:
+  - Panta tangentei este $f'(3)$.
+  - $f'(x)=2x$.
+  on_correct: $f'(3)=2\cdot3=6$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.3
+  prompt: "**Derivata** lui $f$ în $x_0$ este panta tangentei la grafic în punctul de abscisă $x_0$. Tangenta are ecuația $y-f(x_0)=f'(x_0)(x-x_0)$, iar normala, perpendiculară pe ea, are panta $-1/f'(x_0)$. Pentru puteri, $(x^n)'=n\\,x^{n-1}$."
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.3
+  difficulty: 3
+  prompt: Tangenta la graficul lui $f(x)=x^2$ în punctul de abscisă $x=3$ are ecuația $y=mx+n$. Cât este $n$, ordonata la origine?
+  answer:
+    value: -9
+  verify:
+    sympy: 9-6*3
+  hints:
+  - Panta este $m=f'(3)=6$ și tangenta trece prin punctul $(3,\,f(3))=(3,\,9)$.
+  - Din $9=6\cdot3+n$ afli $n$.
+  on_correct: $n=f(3)-f'(3)\cdot3=9-18=-9$, deci tangenta este $y=6x-9$.
+  review_card: true
+serves:
+- XI.CS.2.3
+- XI.CS.3.3

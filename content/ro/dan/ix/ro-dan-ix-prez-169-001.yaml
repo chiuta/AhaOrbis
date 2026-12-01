@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-istoria-baletului-169-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-ix-prez-169-001
+title: 'Premise istorice ale dansului: de la Preistorie la Renaștere'
+concepts:
+- dan.cs-istoria-baletului-169-d1-1
+misconceptions:
+- id: dans-recent
+  description: Elevul crede că dansul a apărut abia în Renaștere sau odată cu baletul și uită funcțiile lui mai vechi, ritualice și sociale.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Ordonează perioadele istorice studiate la Istoria baletului, de la cea mai veche la cea mai recentă.
+  items:
+  - id: e1
+    text: Preistoria
+  - id: e2
+    text: Antichitatea
+  - id: e3
+    text: Evul Mediu
+  - id: e4
+    text: Renașterea
+  - id: e5
+    text: Secolele al XVII-lea și al XVIII-lea
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Ordinea cronologică este Preistorie, Antichitate, Evul Mediu, Renaștere, apoi secolele al XVII-lea și al XVIII-lea.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Cărei perioade îi aparține fiecare idee, după programa disciplinei?
+  items:
+  - id: i1
+    text: dansul are funcții ritualice și religioase în viața comunității
+  - id: i2
+    text: apar primele dovezi scrise care teoretizează pașii și pozițiile
+  - id: i3
+    text: dansul are funcții sociale și culturale, alături de cele ritualice
+  - id: i4
+    text: pașii, gesturile și pozițiile sunt descrise în scris, ca să poată fi învățate
+  categories:
+  - id: c1
+    text: Preistorie
+  - id: c2
+    text: Renaștere
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Funcțiile ritualice, religioase și sociale țin de Preistorie, iar descrierea scrisă a pașilor și pozițiilor, de Renaștere.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Istoria baletului urmărește legătura dintre dans și contextul istoric. În **Preistorie**, dansul avea funcții sociale, ritualice, religioase sau culturale. În **Renaștere** apar primele dovezi scrise care teoretizează pașii, gesturile și pozițiile. Când studiezi o perioadă, întreabă-te ce evenimente și ce idei au influențat dansul din acea vreme.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: De ce sunt importante primele texte despre dans din Renaștere?
+  options:
+  - id: a
+    text: Arată că dansul a apărut pentru prima dată abia în Renaștere, nu mai devreme
+    feedback: Dansul exista încă din Preistorie, cu funcții ritualice, religioase și sociale.
+    misconception: dans-recent
+  - id: b
+    text: Descriu pașii, pozițiile și gesturile, deci dansul poate fi învățat și din text
+  - id: c
+    text: Dovedesc că în Renaștere dansul se învăța doar prin imitare, fără nicio descriere
+    feedback: Textele descriu tocmai pașii și pozițiile, deci dansul se putea învăța și din scris.
+    misconception: dans-recent
+  answer:
+    correct:
+    - b
+  on_correct: Primele texte scrise despre pași și poziții permit studiul și predarea dansului pe baza descrierii.
+  review_card: true
+serves:
+- IX.CS.1.1

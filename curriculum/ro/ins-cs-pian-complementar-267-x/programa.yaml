@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-pian-complementar-267-x
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Pian complementar, filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Pian complementar, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 267 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 267
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 267) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Pian complementar = 1 wherever it appears. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    X: 1
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific, în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Realizarea corectă a combinațiilor structurale melodico-ritmico-armonice, de dificultate medie
+- id: X.CS.1.2
+  cg: CG.1
+  text: Coordonarea atenției distributive
+- id: X.CS.1.3
+  cg: CG.1
+  text: Urmărirea corectitudinii indicațiilor de frazare, dinamică și agogică identificate în repertoriu
+- id: X.CS.2.1
+  cg: CG.2
+  text: Redarea pertinentă a componentelor stilistice din repertoriul abordat, la nivel micro și macrostructural
+- id: X.CS.2.2
+  cg: CG.2
+  text: Clasificarea stilistică a produsului artistic purtător de sensuri expresive
+- id: X.CS.2.3
+  cg: CG.2
+  text: Implicarea creativă în procesul interpretativ
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - degetelor, poignet-ului și brațuluide
+- id: D2
+  area: Arte
+  title: Stimularea creativității în interpretare
+  items:
+  - audierea mai multor versiuni interpretative ale repertoriului propus, însoțită de comentarii asupra caracterul pieselor și asupra diferitelor maniere interpretative
+- id: D3
+  area: Arte
+  title: Studii Hanon - Pia Carl Czerny Friedrich B Repertoriul baroc / Claude Daqu preclasic Johann Seba franceze Carl Philip Georg Fried Johann Pach
+  items:
+  - Johann Sebastian Bach - Invențiuni la 2 și 3 voci, Preludii și fughete; Suite franceze
+concepte:
+- id: ins.pian-complementar-267-x-d1-1
+  domain: D1
+  title: degetelor, poignet-ului și brațuluide
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  - X.CS.1.3
+  covers:
+  - D1.1
+- id: ins.pian-complementar-267-x-d2-1
+  domain: D2
+  title: lucrări și încadrarea ei adecvată într-un gen muzical propus, însoțită de comentarii asupra caracterul pieselor și asupra diferitelor maniere interpretative pianistic
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  - X.CS.2.3
+  covers:
+  - D2.1
+- id: ins.pian-complementar-267-x-d3-1
+  domain: D3
+  title: nistul virtuoz urgmuller - Studii op. 100, op. 105 in - Cucul stian Bach - Invențiuni la 2 și 3 voci, Preludii și fughete; Suite p Emanuel Bach - Solo per il Cembalo BWV
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  - X.CS.1.3
+  - X.CS.2.1
+  - X.CS.2.2
+  - X.CS.2.3
+  covers:
+  - D3.1

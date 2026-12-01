@@ -1,0 +1,86 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-vi-regula-de-trei-001
+title: 'Regula de trei simplă: direct sau invers proporțional?'
+concepts:
+- mat.d2-3
+misconceptions:
+- id: directa-mereu
+  description: Elevul tratează orice două mărimi ca direct proporționale, chiar când una crește și cealaltă scade.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.3.2
+  difficulty: 1
+  prompt: 'Cu cât sunt mai mulți muncitori, cu atât lucrarea se termină în mai **puține** zile. Mărimile sunt:'
+  options:
+  - id: a
+    text: direct proporționale
+    feedback: Direct proporționale înseamnă că ambele cresc împreună. Aici, când numărul muncitorilor crește, timpul scade.
+    misconception: directa-mereu
+  - id: b
+    text: invers proporționale
+  - id: c
+    text: fără nicio legătură
+    feedback: 'Există o legătură clară: produsul muncitori · zile rămâne constant.'
+  answer:
+    correct:
+    - b
+  on_correct: Produsul numărului de muncitori cu numărul de zile este constant.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VI.CS.3.2
+  difficulty: 2
+  prompt: Un robinet umple **12 litri** în **3 minute**. În câte minute umple **20 de litri**, la același debit?
+  answer:
+    value: 5
+  verify:
+    sympy: 20*3/12
+  hints:
+  - 'Mărimile sunt direct proporționale: litri / minute este constant.'
+  on_correct: $\frac{20\cdot 3}{12}=5$ minute.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.3.2
+  prompt: '**Direct proporționale:** raportul este constant (dublul uneia dă dublul celeilalte). **Invers proporționale:** produsul este constant (dublul uneia dă jumătatea celeilalte). Regula de trei simplă folosește această constantă.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VI.CS.6.2
+  difficulty: 3
+  prompt: '**4 muncitori** termină o lucrare în **6 zile**. În câte zile o termină **8 muncitori**, la același ritm?'
+  answer:
+    value: 3
+  verify:
+    sympy: 4*6/8
+  hints:
+  - 'Produsul muncitori · zile este constant: $4\cdot 6$.'
+  on_correct: $\frac{4\cdot 6}{8}=3$ zile.
+  on_wrong:
+  - match: 12
+    feedback: Ai folosit proporționalitatea directă. Aici mărimile sunt invers proporționale.
+    misconception: directa-mereu
+  review_card: true
+serves:
+- VI.CS.3.2
+- VI.CS.6.2

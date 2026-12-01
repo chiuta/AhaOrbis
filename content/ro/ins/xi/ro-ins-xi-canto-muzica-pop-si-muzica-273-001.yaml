@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-canto-muzica-pop-si-muzica-273-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-canto-muzica-pop-si-muzica-273-001
+title: 'Organizarea acustică a sunetului: octava și cvinta'
+concepts:
+- ins.canto-muzica-pop-si-muzica-273-xi-d1-1
+misconceptions:
+- id: hertz-adunare
+  description: Elevul crede că o octavă adaugă același număr de herți, nu că dublează frecvența.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Un acordor dă La3 = 220 Hz. Ce frecvență are La4, cu o octavă mai sus?
+  options:
+  - id: a
+    text: 440 Hz
+  - id: b
+    text: 330 Hz
+    feedback: Octava dublează frecvența; 330 Hz corespunde unei cvinte (raport 3:2).
+    misconception: hertz-adunare
+  - id: c
+    text: 240 Hz
+    feedback: Octava nu adaugă o valoare fixă; frecvența se înmulțește cu 2.
+    misconception: hertz-adunare
+  answer:
+    correct:
+    - a
+  on_correct: Octava are raportul de frecvențe 2:1, deci $220\cdot2=440$ Hz.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Cvinta perfectă are raportul de frecvențe 3:2. Ce frecvență are cvinta de deasupra lui La4 = 440 Hz (Mi5), în Hz?
+  answer:
+    value: 660
+  verify:
+    sympy: 440*3/2
+  hints:
+  - Înmulțește 440 cu $3/2$.
+  on_correct: $440\cdot\dfrac{3}{2}=660$ Hz.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.3
+  prompt: '**Organizarea acustico-matematică** a sunetului leagă înălțimea de frecvență: octava are raportul 2:1, cvinta perfectă 3:2, cvarta perfectă 4:3. În jazz și muzica ușoară, cântărețul aplică aceste relații la intonație și la învățarea intervalelor, iar cântarea în **contexte muzicale diverse** cere adaptarea emisiei la registru și la stil, fără ca intonația să se destabilizeze.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: Un acompaniament are La3 = 220 Hz. Ce frecvență are La2, o octavă mai jos, în Hz?
+  answer:
+    value: 110
+  verify:
+    sympy: 220/2
+  hints:
+  - O octavă mai jos înseamnă frecvența împărțită la 2.
+  on_correct: $220:2=110$ Hz.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

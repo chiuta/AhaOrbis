@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-tc-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dpc-xi-matricea-eisenhower-001
+title: Urgent sau important? Prioritizarea sarcinilor
+concepts:
+- dpc.xi-d2-3
+misconceptions:
+- id: urgent-important
+  description: Elevul confundă „urgent” cu „important” și amână sarcinile importante, dar neurgente.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: Pregătirea pentru un examen peste trei luni este **importantă**, dar încă nu este **urgentă**. Ce faci cu ea, după matricea Eisenhower?
+  options:
+  - id: a
+    text: O amâni până se apropie examenul
+    feedback: Amânarea transformă o sarcină importantă într-una urgentă.
+    misconception: urgent-important
+  - id: b
+    text: O planifici, cu pași și termene
+  - id: c
+    text: O delegi altcuiva
+    feedback: Delegi sarcinile urgente, dar neimportante; pregătirea ta rămâne a ta.
+  answer:
+    correct:
+    - b
+  on_correct: Sarcinile importante și neurgente se **planifică**.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.2.1
+  difficulty: 2
+  prompt: Care sarcină este **urgentă și importantă**?
+  options:
+  - id: a
+    text: Răsfoirea fără scop a rețelelor sociale
+    feedback: Nu este importantă; se poate reduce sau elimina.
+  - id: b
+    text: Răspunsul la un mesaj fără termen
+    feedback: De obicei nu este nici urgent, nici important.
+  - id: c
+    text: Mersul la medic pentru o durere puternică apărută azi
+  answer:
+    correct:
+    - c
+  on_correct: Sarcinile urgente și importante se fac imediat.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: '**Matricea Eisenhower** împarte sarcinile în patru grupe, după două criterii: *urgent* și *important*. Urgent și important: faci acum. Important, neurgent: planifici. Urgent, neimportant: delegi sau reduci. Nici urgent, nici important: elimini.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.1
+  difficulty: 3
+  prompt: Un coleg îți cere un răspuns imediat la o chestiune pe care o poate rezolva și singur. În matrice, ce este?
+  options:
+  - id: a
+    text: Important, dar neurgent pentru tine
+    feedback: Dacă nu contribuie la obiectivele tale, nu este important pentru tine.
+    misconception: urgent-important
+  - id: b
+    text: Urgent, dar neimportant pentru tine
+  - id: c
+    text: Urgent și important pentru obiectivele tale
+    feedback: Urgența altcuiva nu face sarcina importantă pentru tine.
+  answer:
+    correct:
+    - b
+  on_correct: O urgență a altcuiva poate fi pentru tine urgentă, dar neimportantă.
+  review_card: true
+serves:
+- XI.CS.2.1

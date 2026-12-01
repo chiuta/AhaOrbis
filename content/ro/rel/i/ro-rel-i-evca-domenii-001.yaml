@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-evca-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10evcai-d2-1
+id: ro-rel-i-evca-domenii-001
+title: 'Domeniile programei, clasa I: unde se așază temele'
+misconceptions:
+- id: domeniu-confuz
+  description: Elevul așază o temă a programei în alt domeniu decât cel în care apare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Programa de Religie (cultul evanghelic C.A., clasa I) are patru domenii de conținut. Care dintre ele este primul?
+  options:
+  - id: a
+    text: Relația omului cu Dumnezeu
+    feedback: Acesta este al treilea domeniu al programei, nu primul.
+    misconception: domeniu-confuz
+  - id: b
+    text: Mari sărbători creștine
+    feedback: Acesta este al patrulea domeniu al programei, nu primul.
+    misconception: domeniu-confuz
+  - id: c
+    text: Omul, copilul lui Dumnezeu
+  answer:
+    correct:
+    - c
+  on_correct: Primul domeniu al programei pentru clasa I este „Omul, copilul lui Dumnezeu”.
+  serves:
+  - I.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte în programa de Religie (cultul evanghelic C.A., clasa I).
+  items:
+  - id: i1
+    text: Obligațiile omului față de lumea creată
+  - id: i3
+    text: Omul este ființa care se roagă lui Dumnezeu
+  - id: i2
+    text: A fi copilul lui Dumnezeu
+  - id: i4
+    text: Omul vorbește cu Dumnezeu prin rugăciune
+  categories:
+  - id: c1
+    text: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  - id: c2
+    text: Relația omului cu Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Temele „Obligațiile omului față de lumea creată” și „A fi copilul lui Dumnezeu” țin de „Obligațiile omului față de sine, față de semeni și față de lumea creată”, iar „Omul este ființa care se roagă lui Dumnezeu” și „Omul vorbește cu Dumnezeu prin rugăciune” de „Relația omului cu Dumnezeu”.
+  serves:
+  - I.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Programa de Religie (cultul evanghelic C.A.) pentru clasa I grupează temele în patru domenii, în această ordine: primul **Omul, copilul lui Dumnezeu** (de exemplu „Omul este ființa creată de Dumnezeu”); al doilea **Obligațiile omului față de sine, față de semeni și față de lumea creată** (de exemplu „Obligațiile omului față de lumea creată”); al treilea **Relația omului cu Dumnezeu** (de exemplu „Omul este ființa care se roagă lui Dumnezeu”); al patrulea **Mari sărbători creștine** (de exemplu „Nașterea lui Iisus, în vers și în cântec”). Când vezi o temă nouă, caută-o mai întâi în domeniul ei.'
+  serves:
+  - I.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: La care domeniu se află tema „Nașterea lui Iisus, în vers și în cântec”?
+  options:
+  - id: a
+    text: Omul, copilul lui Dumnezeu
+    feedback: 'Nu: „Omul, copilul lui Dumnezeu” este primul domeniu și cuprinde alte teme, de exemplu „Omul este ființa creată de Dumnezeu”; tema „Nașterea lui Iisus, în vers și în cântec” se află în al patrulea domeniu.'
+    misconception: domeniu-confuz
+  - id: b
+    text: Relația omului cu Dumnezeu
+    feedback: 'Nu: „Relația omului cu Dumnezeu” este al treilea domeniu și cuprinde alte teme, de exemplu „Omul este ființa care se roagă lui Dumnezeu”; tema „Nașterea lui Iisus, în vers și în cântec” se află în al patrulea domeniu.'
+    misconception: domeniu-confuz
+  - id: c
+    text: Mari sărbători creștine
+  answer:
+    correct:
+    - c
+  on_correct: Tema „Nașterea lui Iisus, în vers și în cântec” este în domeniul „Mari sărbători creștine”, al patrulea domeniu al programei pentru clasa I.
+  serves:
+  - I.CS.3.1
+serves:
+- I.CS.3.1

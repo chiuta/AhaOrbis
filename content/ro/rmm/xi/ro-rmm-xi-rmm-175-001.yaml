@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rmm-tc-cs-stsoc-175-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rmm-xi-rmm-175-001
+title: Ideea globală a unui text despre o temă abstractă
+concepts:
+- rmm.tc-cs-stsoc-175-d1-1
+misconceptions:
+- id: exemplu-teza
+  description: Elevul ia un exemplu ilustrativ drept ideea globală a textului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: 'Citești: „Digitalizarea transformă profund piața muncii: unele meserii dispar, altele apar, iar cine învață continuu se adaptează mai ușor. De pildă, contabilii folosesc acum programe care fac singure calculele.” Care este ideea globală?'
+  options:
+  - id: a
+    text: Digitalizarea schimbă piața muncii și cere învățare continuă
+  - id: b
+    text: Contabilii folosesc acum programe de calcul automat
+    feedback: Este un exemplu ilustrativ, introdus prin „de pildă”, nu ideea globală.
+    misconception: exemplu-teza
+  - id: c
+    text: Unele meserii dispar, iar altele nu mai apar deloc
+    feedback: Este o consecință parțială; textul spune și că apar altele.
+    misconception: exemplu-teza
+  answer:
+    correct:
+    - a
+  on_correct: 'Ideea globală este cea care cuprinde tot textul: transformarea pieței muncii și nevoia de adaptare.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Sortează enunțurile unui text despre digitalizare.
+  items:
+  - id: i1
+    text: Digitalizarea transformă profund piața muncii
+  - id: i2
+    text: Contabilii folosesc programe care fac calculele singure
+  - id: i3
+    text: Șoferii vor folosi tot mai des vehicule autonome
+  categories:
+  - id: c1
+    text: idee globală
+  - id: c2
+    text: exemplu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+  on_correct: Ideea globală este generală și abstractă; exemplele (contabilii, șoferii) o ilustrează cu cazuri concrete.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: 'Pe subiecte abstracte și complexe (digitalizare, globalizare, identitate), înțelegerea globală înseamnă să identifici **teza** și direcția argumentării, nu să rețineți fiecare exemplu. Marcatorii discursivi te orientează: *de pildă* introduce exemple, *în schimb* un contrast, *prin urmare* o concluzie.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Care dintre marcatori introduce un exemplu care ilustrează teza?
+  options:
+  - id: a
+    text: de pildă
+  - id: b
+    text: prin urmare
+    feedback: Introduce o concluzie, nu un exemplu.
+    misconception: exemplu-teza
+  - id: c
+    text: în schimb
+    feedback: Introduce un contrast.
+    misconception: exemplu-teza
+  answer:
+    correct:
+    - a
+  on_correct: „De pildă” anunță un caz concret care sprijină ideea generală.
+  review_card: true
+serves:
+- XI.CS.1.1

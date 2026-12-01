@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-int1-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-anunt-gara-001
+title: 'Anunțul de la gară: ce informații contează?'
+concepts:
+- lmo.int1-d3-1
+misconceptions:
+- id: ora-initiala
+  description: Elevul reține ora din anunț și ignoră întârzierea anunțată, deci ora efectivă a plecării.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.3
+  difficulty: 1
+  prompt: 'Anunț: *The 14:35 train to Cluj-Napoca is delayed by ten minutes.* La ce oră pleacă trenul?'
+  options:
+  - id: a
+    text: 14:45
+  - id: b
+    text: 14:35
+    feedback: Aceasta este ora programată, nu ora efectivă.
+    misconception: ora-initiala
+  - id: c
+    text: 14:25
+    feedback: Întârzierea mută plecarea mai târziu, nu mai devreme.
+  answer:
+    correct:
+    - a
+  on_correct: 14:35 + 10 minute = 14:45.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: Încadrează informațiile din anunț după tipul lor.
+  items:
+  - id: i1
+    text: at 14:35
+  - id: i2
+    text: on platform 3
+  - id: i3
+    text: to Cluj-Napoca
+  - id: i4
+    text: in ten minutes
+  categories:
+  - id: c1
+    text: timp
+  - id: c2
+    text: loc
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c1
+  on_correct: Într-un anunț cauți mai întâi *când* și *unde*.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.3
+  prompt: 'Într-un anunț audiat prinde mai întâi informațiile specifice: **ora**, **locul**, **destinația**, **schimbarea** (întârziere, anulare). Dacă anunțul precizează o întârziere, ora efectivă se calculează din ora programată plus întârzierea.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: 'Anunț: *The film starts at 19:30 and ends at 21:45.* Cât durează filmul?'
+  options:
+  - id: a
+    text: 2 ore și 15 minute
+  - id: b
+    text: 2 ore și 45 minute
+    feedback: 2 ore și 45 de minute ar însemna că filmul se termină la 22:15, dar anunțul spune 21:45.
+  - id: c
+    text: 1 oră și 45 minute
+    feedback: De la 19:30 la 21:45 trece mai mult de o oră și 45 de minute.
+  answer:
+    correct:
+    - a
+  on_correct: De la 19:30 la 21:45 sunt 2 ore și 15 minute.
+  review_card: true
+serves:
+- IX.CS.1.3

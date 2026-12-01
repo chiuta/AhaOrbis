@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-hr-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-alfabet-croat-001
+title: Alfabetul croat și Bašćanska ploča
+concepts:
+- lmt.hr-d2-5
+misconceptions:
+- id: croata-litere
+  description: Elevul nu distinge literele comune cu alfabetul românesc de cele cu semne diacritice proprii croatei (č, ć, đ, š, ž).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Ce este Bašćanska ploča?
+  options:
+  - id: a
+    text: o carte tipărită în Zagreb, în secolul al XIX-lea
+    feedback: Placa este mult mai veche.
+  - id: b
+    text: o inscripție în piatră, din jurul anului 1100
+  - id: c
+    text: o hartă a coastei Adriatice din secolul al XX-lea
+    feedback: Nu este o hartă, ci o inscripție medievală.
+  answer:
+    correct:
+    - b
+  on_correct: Bašćanska ploča este un monument medieval al limbii croate.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Alfabetul croat standard are 30 de litere, dintre care 3 sunt digrafe (dž, lj, nj). Câte litere sunt formate dintr-un singur semn?
+  answer:
+    value: 27
+  verify:
+    sympy: 30-3
+  hints:
+  - Scade cele 3 digrafe.
+  on_correct: $30 - 3 = 27$ de litere cu un singur semn.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.1
+  prompt: Alfabetul croat standard are **30 de litere**, inclusiv digrafele **dž, lj, nj**. Printre literele cu semne diacritice sunt **č, ć, đ, š, ž**. **Bašćanska ploča**, din jurul anului 1100, este unul dintre cele mai vechi monumente scrise în limba croată, în scriere glagolitică.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 1
+  prompt: Care dintre aceste litere NU există în alfabetul românesc?
+  options:
+  - id: a
+    text: m
+    feedback: Litera m există în alfabetul românesc.
+    misconception: croata-litere
+  - id: b
+    text: b
+    feedback: Litera b există în alfabetul românesc.
+    misconception: croata-litere
+  - id: c
+    text: č
+  answer:
+    correct:
+    - c
+  on_correct: Litera č nu există în alfabetul românesc.
+  review_card: true
+serves:
+- IX.CS.3.1

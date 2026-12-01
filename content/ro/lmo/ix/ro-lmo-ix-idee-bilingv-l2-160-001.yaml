@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-bilingv-l2-160-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-idee-bilingv-l2-160-001
+title: Semnificația unui mesaj scurt pe o temă familiară
+concepts:
+- lmo.bilingv-l2-160-d1-1
+misconceptions:
+- id: cuvant-cu-cuvant
+  description: Elevul crede că poate înțelege mesajul doar dacă știe fiecare cuvânt.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Un coleg îți scrie: „Hi! Practice is moved to 6 p.m. today. Bring your sports shoes and a bottle of water. See you at the gym!” Ce înseamnă mesajul?'
+  options:
+  - id: a
+    text: Antrenamentul are loc la ora 18 și trebuie să aduci echipament
+  - id: b
+    text: Antrenamentul a fost anulat complet pentru azi
+    feedback: Mesajul vorbește despre mutarea orei, nu despre anulare.
+    misconception: cuvant-cu-cuvant
+  - id: c
+    text: Colegul te invită la un concert organizat la sală
+    feedback: Nu apare nimic despre concert; „gym” și „sports shoes” indică sportul.
+    misconception: cuvant-cu-cuvant
+  answer:
+    correct:
+    - a
+  on_correct: Mesajul anunță o schimbare de oră (6 p.m.) și ce trebuie să aduci.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Sortează părțile mesajului după funcția lor.
+  items:
+  - id: i1
+    text: Practice is moved to 6 p.m.
+  - id: i2
+    text: Bring your sports shoes
+  - id: i3
+    text: Hi!
+  - id: i4
+    text: See you at the gym!
+  categories:
+  - id: c1
+    text: informație sau cerere de reținut
+  - id: c2
+    text: formulă de salut/încheiere
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Anunțul orei și cererea de a aduce echipament sunt miezul mesajului; salutul și încheierea sunt formule sociale.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Un mesaj pe o temă familiară are de obicei patru părți: salut, **informația nouă**, o rugăminte sau instrucțiune și încheiere. Poți înțelege semnificația fără a cunoaște fiecare cuvânt: folosește contextul, cifrele (ora), cuvintele transparente (*sports*, *practice*) și structura mesajului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Nu cunoști cuvântul „moved” din mesaj, dar vezi „6 p.m. today”. Ce faci?
+  options:
+  - id: a
+    text: Deduc din context că ora s-a schimbat și merg mai departe
+  - id: b
+    text: Opresc lectura până găsesc toate cuvintele în dicționar
+    feedback: Pierzi sensul de ansamblu, care se poate deduce din context.
+    misconception: cuvant-cu-cuvant
+  - id: c
+    text: Ignor mesajul, pentru că nu înțeleg tot
+    feedback: Un singur cuvânt necunoscut nu face mesajul de neînțeles.
+    misconception: cuvant-cu-cuvant
+  answer:
+    correct:
+    - a
+  on_correct: Contextul (o oră nouă, „today”) arată că antrenamentul a fost mutat.
+  review_card: true
+serves:
+- IX.CS.1.1

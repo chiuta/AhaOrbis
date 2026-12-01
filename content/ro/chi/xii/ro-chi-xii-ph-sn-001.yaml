@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-sn-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-xii-ph-sn-001
+title: pH-ul soluțiilor de acizi tari
+concepts:
+- chi.xii-d4-4
+misconceptions:
+- id: ph-concentratie
+  description: Elevul confundă pH-ul cu concentrația ionilor de hidroniu și tratează diferența de pH ca diferență de concentrație.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.3.4
+  difficulty: 1
+  prompt: Într-un experiment, pH-ul unei soluții de acid tare scade de la $3$ la $2$. Ce se întâmplă cu concentrația ionilor $\mathrm{H_3O^+}$?
+  options:
+  - id: a
+    text: Crește de $10$ ori
+  - id: b
+    text: Scade de $10$ ori
+    feedback: Un pH mai mic înseamnă soluție mai acidă, deci concentrație mai mare de $\mathrm{H_3O^+}$.
+  - id: c
+    text: Crește cu $1\ \text{mol/L}$
+    feedback: 'Scala pH este logaritmică: o unitate de pH înseamnă un factor $10$, nu o diferență de $1\ \text{mol/L}$.'
+    misconception: ph-concentratie
+  answer:
+    correct:
+    - a
+  on_correct: 'De la $10^{-3}$ la $10^{-2}\ \text{mol/L}$: concentrația crește de $10$ ori.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XII.CS.5.4
+  difficulty: 2
+  prompt: Se diluează $10\ \text{mL}$ de acid clorhidric $0{,}1\ \text{mol/L}$ cu apă până la $1\ \text{L}$ de soluție. Care este pH-ul soluției obținute?
+  answer:
+    value: 3
+  verify:
+    sympy: -log(Rational(1,1000),10)
+  hints:
+  - 'Calculează întâi cantitatea de HCl: $n=c\cdot V$ cu volumul în litri; apoi împarte la $1\ \text{L}$.'
+  on_correct: $n=0{,}1\cdot0{,}01=10^{-3}\ \text{mol}$, deci $c=10^{-3}\ \text{mol/L}$ și $\mathrm{pH}=3$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.3.4
+  prompt: 'Pentru un acid tare monoprotic, ionizat total, $[\mathrm{H_3O^+}]=c$ și $\mathrm{pH}=-\lg c$. La diluare cantitatea de acid rămâne constantă: $n=c\cdot V$, deci $c_{\text{final}}=n/V_{\text{final}}$. Fiecare diluare de $10$ ori mărește pH-ul cu o unitate (la $25\ ^\circ\mathrm{C}$).'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XII.CS.5.4
+  difficulty: 2
+  prompt: Se diluează $50\ \text{mL}$ de acid clorhidric $0{,}2\ \text{mol/L}$ până la $1\ \text{L}$. Care este pH-ul?
+  answer:
+    value: 2
+  verify:
+    sympy: -log(Rational(1,100),10)
+  hints:
+  - Calculează cantitatea de HCl cu $n=c\cdot V$, volumul fiind în litri.
+  on_correct: $n=0{,}01\ \text{mol}$ în $1\ \text{L}$, deci $c=10^{-2}\ \text{mol/L}$ și $\mathrm{pH}=2$.
+serves:
+- XII.CS.3.4
+- XII.CS.5.4

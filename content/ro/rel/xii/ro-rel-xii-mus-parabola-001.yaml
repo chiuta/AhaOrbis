@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-mus-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xii-mus-parabola-001
+title: Credința și știința în civilizația islamică
+concepts:
+- rel.xii-d1-1
+misconceptions:
+- id: religie-contra-stiinta
+  description: Elevul crede că în civilizația islamică religia și știința au fost în opoziție.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Potrivit tradiției islamice, care este primul cuvânt al revelației din Coran (Sura 96, Al-Alaq, versetul 1)?
+  options:
+  - id: a
+    text: „Citește!” (Iqra)
+  - id: b
+    text: „Postește în luna Ramadan!”
+    feedback: Postul este prescris în alt loc, în Sura Al-Baqara.
+  - id: c
+    text: „Luptă împotriva dușmanilor!”
+    feedback: Potrivit tradiției, prima revelație este o chemare la citit și la cunoaștere.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: în tradiția islamică, prima revelație este porunca „Citește!”, deseori citată în legătură cu importanța cunoașterii.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ce a fost Casa Înțelepciunii (Bayt al-Hikma) din Bagdad?
+  options:
+  - id: a
+    text: o piață comercială pentru mirodenii și țesături din Orient
+    feedback: Nu a fost piață, ci loc de studiu.
+  - id: b
+    text: un centru de traduceri și cercetare din epoca abbasidă
+  - id: c
+    text: o școală doar pentru recitarea Coranului, fără alte științe
+    feedback: A fost un centru de traduceri și de știință, nu doar de recitare.
+    misconception: religie-contra-stiinta
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: Casa Înțelepciunii este un simbol al științei în perioada abbasidă.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: În tradiția islamică, **cunoașterea** (*ilm*) este prețuită, iar știința nu este văzută ca opusă credinței. În secolele IX-XII, în orașe precum **Bagdad**, savanții au tradus, cercetat și scris în matematică, astronomie și medicină. **Al-Khwarizmi**, de exemplu, a scris o lucrare de algebră, iar cuvântul „algebră” vine din titlul ei (*al-jabr*).
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Cărui domeniu i s-a legat numele lui Al-Khwarizmi?
+  options:
+  - id: a
+    text: algebrei și aritmeticii
+  - id: b
+    text: arhitecturii gotice
+    feedback: Arhitectura gotică este europeană și nu are legătură cu el.
+  - id: c
+    text: tipăriturii cu litere mobile
+    feedback: Tiparul cu litere mobile apare în Europa secolului XV.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: Al-Khwarizmi este asociat cu algebra.'
+  review_card: true
+serves:
+- XII.CS.1.1

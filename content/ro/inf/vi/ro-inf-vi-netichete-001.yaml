@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-inf-vi-netichete-001
+title: Comunicarea online responsabilă
+lang: ro
+programme: ro-inf-gimnaziu-vi
+grade: VI
+concepts:
+- inf.d4-3
+serves:
+- VI.CS.1.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: raspuns-cu-razbunare
+  description: Elevul crede că a răspunde cu aceeași răutate este o reacție potrivită.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.3
+  difficulty: 1
+  prompt: Primești un mesaj răutăcios de la un coleg. Ce faci?
+  options:
+  - id: a
+    text: nu răspunzi cu răutate și informezi un adult
+  - id: b
+    text: răspunzi cu insulte la fel de dure
+    feedback: Escaladezi conflictul.
+    misconception: raspuns-cu-razbunare
+  - id: c
+    text: îl distribui altora ca să râdă și ei
+    feedback: Poate agrava situația.
+  answer:
+    correct:
+    - a
+  on_correct: 'Nu răspunzi cu răutate și ceri ajutorul unui adult: așa respecți regulile de comunicare online.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VI.CS.1.3
+  difficulty: 2
+  prompt: Sortează.
+  items:
+  - id: i1
+    text: salut la începutul mesajului
+  - id: i2
+    text: cuvinte respectuoase
+  - id: i3
+    text: scris cu MAJUSCULE, ca strigat
+  - id: i4
+    text: insulte
+  categories:
+  - id: c1
+    text: comportament politicos
+  - id: c2
+    text: comportament nepotrivit
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Respectul se vede și online.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.3
+  prompt: '**Netiqueta** reunește regulile de politețe online: respect, claritate, protejarea datelor, acuratețea informațiilor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.3
+  difficulty: 2
+  prompt: Poți redistribui fotografia unui coleg fără permisiune?
+  options:
+  - id: a
+    text: da, dacă fotografia este amuzantă
+    feedback: Este nevoie de acordul persoanei din fotografie, chiar dacă imaginea pare amuzantă.
+  - id: b
+    text: nu, trebuie să ai acordul colegului
+  - id: c
+    text: doar dacă o trimiți ca glumă
+    feedback: Și în glumă ai nevoie de acordul persoanei din fotografie.
+  answer:
+    correct:
+    - b
+  on_correct: Redistribuirea fotografiei unei persoane cere acordul acesteia.
+  review_card: true

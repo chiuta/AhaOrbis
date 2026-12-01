@@ -1,0 +1,267 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie musulman, clasa pregătitoare, OMEN 5676/2017 annex 2, printout from Monitorul Oficial 51 bis). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-mus-primar-cp
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul musulman, clasa pregătitoare
+  grades:
+  - CP
+  hours_per_week:
+    CP: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul musulman, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 5676/19.12.2017, publicată în Monitorul Oficial al României, Partea I, nr. 51 bis din 18 ianuarie 2018 (tipăritură de pe legislatie.just.ro, verificată cu fișierul ministerului)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/5676_religie%20cult_musulman.pdf
+    order: Ordinul ministrului educației naționale nr. 5676/19.12.2017, anexa nr. 2
+    edition_label: omen-5676-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the printout of the annexes to OMEN 5676/19.12.2017 (published in Monitorul Oficial al României, Partea I, nr. 51 bis din 18 ianuarie 2018) as downloaded from the CNPEE site rocnee.eu, hence status official; the copy was NOT compared with the paper Monitorul Oficial. Annex 2 was also read in the ministry's own file (5676_Religie_Cult musulman_Anexa_2.pdf) to correct letters dropped in the printout. Read for clasa pregătitoare: the three general competences, the seven specific competences of this class (own column of the table, spelling normalised to comma-below diacritics) and the topic titles of the content table in its four domains (transcribed by hand from the dash bullets, bracketed explanations omitted; the major theme of the class is 'Allah ne iubește pe noi și noi îl iubim pe Allah'). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the lists of prayers, suras, songs and carols, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: CS.1.1
+  cg: CG.1
+  text: Recunoașterea unor elemente de bază ale credinței religioase
+- id: CS.1.2
+  cg: CG.1
+  text: Observarea caracteristicilor comportamentale ale unui musulman, pe baza valorificării unor situații din viața de zi cu zi
+- id: CS.1.3
+  cg: CG.1
+  text: Aplicarea unor reguli de comportament moral-religios în contexte de viață familiare
+- id: CS.2.1
+  cg: CG.2
+  text: Asumarea unor responsabilități în cadrul grupurilor din care face parte, la propunerea adultului
+- id: CS.2.2
+  cg: CG.2
+  text: Identificarea unor elemente comune și de diferențiere între oameni
+- id: CS.3.1
+  cg: CG.3
+  text: Explicarea semnificației unor evenimente religioase cunoscute
+- id: CS.3.2
+  cg: CG.3
+  text: Identificarea unor sărbători și evenimente cu semnificații religioase, cu incidență asupra vieții familiei
+domenii:
+- id: D1
+  area: om-societate
+  title: Iubirea lui Allah și răspunsul omului
+  items:
+  - Omul, ființă creată de către Allah
+  - Sunt copilul lui Allah și al părinților mei
+  - Ce înseamnă să fiu musulman, cum devin musulman
+  - Cum vorbesc cu cei din jur
+  - Ce simt față de ceilalți
+  - Cum mă comport ca un musulman
+  - O zi din viața mea de musulman
+  - Rugăciuni de mulțumire către Allah
+- id: D2
+  area: om-societate
+  title: Allah se face cunoscut omului
+  items:
+  - Allah ne-a dăruit o lume frumoasă
+  - Religia noastră acordă atenție curățeniei, ordinii și sănătății
+  - Despre cumpătare în viața de zi cu zi
+  - Despre responsabilitate, exemple din viața de zi cu zi
+- id: D3
+  area: om-societate
+  title: Viața musulmanului împreună cu semenii
+  items:
+  - Familia mea
+  - Primii mei prieteni
+  - Cum ne ajutăm unii pe alții
+  - Oamenii din lumea întreagă
+- id: D4
+  area: om-societate
+  title: Mari sărbători islamice
+  items:
+  - Cum sărbătoresc Kurban Bayram
+  - Cum sărbătoresc Ramazan Bayram
+  - Colinde în luna Ramazan; colindul în ziua de Bayram
+  - Noaptea sfântă – Noaptea Kadir în luna Ramazan
+concepte:
+- id: rel.z10dcp-d1-1
+  domain: D1
+  title: Omul, ființă creată de către Allah
+  serves:
+  - CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10dcp-d1-2
+  domain: D1
+  title: Sunt copilul lui Allah și al părinților mei
+  serves:
+  - CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10dcp-d1-1
+- id: rel.z10dcp-d1-3
+  domain: D1
+  title: Ce înseamnă să fiu musulman, cum devin musulman
+  serves:
+  - CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10dcp-d1-2
+- id: rel.z10dcp-d1-4
+  domain: D1
+  title: Cum vorbesc cu cei din jur
+  serves:
+  - CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10dcp-d1-3
+- id: rel.z10dcp-d1-5
+  domain: D1
+  title: Ce simt față de ceilalți
+  serves:
+  - CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10dcp-d1-4
+- id: rel.z10dcp-d1-6
+  domain: D1
+  title: Cum mă comport ca un musulman
+  serves:
+  - CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z10dcp-d1-5
+- id: rel.z10dcp-d1-7
+  domain: D1
+  title: O zi din viața mea de musulman
+  serves:
+  - CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.z10dcp-d1-6
+- id: rel.z10dcp-d1-8
+  domain: D1
+  title: Rugăciuni de mulțumire către Allah
+  serves:
+  - CS.1.3
+  covers:
+  - D1.8
+  prerequisites:
+  - rel.z10dcp-d1-7
+- id: rel.z10dcp-d2-1
+  domain: D2
+  title: Allah ne-a dăruit o lume frumoasă
+  serves:
+  - CS.1.1
+  - CS.3.2
+  covers:
+  - D2.1
+- id: rel.z10dcp-d2-2
+  domain: D2
+  title: Religia noastră acordă atenție curățeniei, ordinii și sănătății
+  serves:
+  - CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10dcp-d2-1
+- id: rel.z10dcp-d2-3
+  domain: D2
+  title: Despre cumpătare în viața de zi cu zi
+  serves:
+  - CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10dcp-d2-2
+- id: rel.z10dcp-d2-4
+  domain: D2
+  title: Despre responsabilitate, exemple din viața de zi cu zi
+  serves:
+  - CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10dcp-d2-3
+- id: rel.z10dcp-d3-1
+  domain: D3
+  title: Familia mea
+  serves:
+  - CS.1.1
+  - CS.2.2
+  covers:
+  - D3.1
+- id: rel.z10dcp-d3-2
+  domain: D3
+  title: Primii mei prieteni
+  serves:
+  - CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10dcp-d3-1
+- id: rel.z10dcp-d3-3
+  domain: D3
+  title: Cum ne ajutăm unii pe alții
+  serves:
+  - CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10dcp-d3-2
+- id: rel.z10dcp-d3-4
+  domain: D3
+  title: Oamenii din lumea întreagă
+  serves:
+  - CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10dcp-d3-3
+- id: rel.z10dcp-d4-1
+  domain: D4
+  title: Cum sărbătoresc Kurban Bayram
+  serves:
+  - CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10dcp-d4-2
+  domain: D4
+  title: Cum sărbătoresc Ramazan Bayram
+  serves:
+  - CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10dcp-d4-1
+- id: rel.z10dcp-d4-3
+  domain: D4
+  title: Colinde în luna Ramazan; colindul în ziua de Bayram
+  serves:
+  - CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10dcp-d4-2
+- id: rel.z10dcp-d4-4
+  domain: D4
+  title: Noaptea sfântă – Noaptea Kadir în luna Ramazan
+  serves:
+  - CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10dcp-d4-3

@@ -1,0 +1,391 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme, class IX (approved text, OMEC 3716/2026, MO 410 bis/14.V.2026). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-lmt-ru-ix
+  country: RO
+  lang: ro
+  discipline: lmt
+  variant: minoritati
+  title: Limba și literatura rusă maternă, clasa a IX-a, trunchi comun și curriculum de specialitate (TC+CS)
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Limba și literatura rusă maternă, clasele a IX-a – a XII-a, TC+CS, toate filierele, profilurile, specializările – anexa nr. 28 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.V.2026, anexa nr. 28
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read from the approved text (OMEC 3716/2026, Monitorul Oficial 410 bis/14.V.2026) in the full 1053-page extract published by edupedu.ro and downloaded in full, not through a summarising reader. Competence wording is verbatim except: cedilla letters normalised to comma-below, extraction spacing repaired, table-column labels removed. Hours per week are given only where the text states them. 'IX.CS.x.y' codes and the concept-to-CS links are the project's own layer. The order's signing date was not found. Compare with the Monitorul Oficial front page before relying on it. Class IX CG, CS and content table read in full; the source text has the typo 'orografice' in CS 2.4, kept verbatim. Higher classes and methodology not modelled. Weekly hours (IX: 5) set on 2026-11-30 by interpretation: TC 3 + CS 2 of the filologie profile (plan 1.4 of OMEC 6932/2025 (Monitorul Oficial 5 bis/8.I.2026), Anexa 1, cadre plans 1.1–1.23 for liceu teaching in minority languages; TC 3/3/2/2, CS 2/2/2/2). Profiles without CS take the TC part only (3); the plan gives CS rows only to filologie, științe sociale and the pedagogic profiles. This matches the sums recorded for the Romanian programmes `rom-cs-filologie-*` and `rom-cs-stsoc-*`. Not checked against the Monitorul Oficial page images. Audit 2026-12-01: the five items 'Texte recomandate: ...' of domain D2 were project labels; replaced by the five sub-lists of the source (Literatura populară rusă, Literatura veche rusă, Secolul XIX, Secolul XX, Literatura contemporană) with their recommended texts as printed; the concept layer was rebuilt accordingly."
+  hours_per_week:
+    IX: 5
+competente_generale:
+- id: CG.1
+  text: Receptarea mesajului oral și scris în diferite situații de comunicare
+- id: CG.2
+  text: Producerea mesajului oral și scris în diferite situații de comunicare
+- id: CG.3
+  text: Interacțiunea orală și scrisă
+- id: CG.4
+  text: Medierea culturală în context plurilingv și pluricultural
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Înțelegerea globală a mesajului oral sau scris, formulat în limba rusă maternă, pe teme familiare și de interes general
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea informațiilor de detaliu dintr-un mesaj oral sau scris, formulat în limba rusă maternă
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Sesizarea atitudinii și a opiniei vorbitorului față de mesajul oral sau scris, în limba rusă maternă
+- id: IX.CS.2.1
+  cg: CG.2
+  text: 'Susținerea unui monolog în limba rusă maternă: descrierea experiențelor, oferirea de informații, argumentarea unui punct de vedere'
+- id: IX.CS.2.2
+  cg: CG.2
+  text: 'Producerea unui text scris în limba rusă maternă: scriere creativă și redactarea de eseuri'
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Utilizarea strategiilor de producere orală și scrisă în limba rusă maternă
+- id: IX.CS.2.4
+  cg: CG.2
+  text: Utilizarea corectă a normelor gramaticale și orografice
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Participarea la interacțiuni orale în situații cotidiene de viață sau pornind de la textele citite
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Participarea la interacțiuni scrise în situații cotidiene de viață sau pornind de la textele citite
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Utilizarea strategiilor de interacțiune orală și scrisă
+- id: IX.CS.4.1
+  cg: CG.4
+  text: Facilitarea înțelegerii mesajului global și a unor informații cu caracter general în limba rusă maternă
+- id: IX.CS.4.2
+  cg: CG.4
+  text: Stabilirea legăturilor între experiența de lectură și experiența de viață, pentru clarificarea propriilor principii și valori
+- id: IX.CS.4.3
+  cg: CG.4
+  text: Valorificarea valențelor cultural-identitare ale limbii în diverse contexte
+- id: IX.CS.4.4
+  cg: CG.4
+  text: Manifestarea sensibilității, a toleranței și a respectului față de diversitatea culturală
+domenii:
+- id: D1
+  area: Limbă și comunicare
+  title: Comunicare orală
+  items:
+  - Modalități de exprimare a opiniei, acordului și dezacordului
+  - Participarea la conversații tematice (școală, familie, tradiții, mass-media, viață culturală)
+  - Argumentarea punctului de vedere în dialoguri
+  - Exprimarea emoțiilor, a atitudinilor și a intențiilor comunicative
+  - Forme de salut, adresare, cerere, mulțumire, felicitare, scuză
+  - Inițierea și încheierea unui schimb verbal
+  - Descrierea evenimentelor, a acțiunilor și a persoanelor
+  - Utilizarea registrelor de limbă (formal/neformal)
+- id: D2
+  area: Limbă și comunicare
+  title: Receptarea și producerea textului scris
+  items:
+  - Identificarea și redarea ideilor principale și secundare
+  - Analiza structurii compoziționale a textului
+  - Redactarea textelor narative, descriptive și argumentative
+  - Comentarea fragmentelor literare și nonliterare
+  - Completarea și transformarea textelor (rezumat, parafrazare)
+  - Crearea de texte proprii pe teme culturale sau personale
+  - Aplicarea conștientă a regulilor gramaticale, ortografice și de punctuație
+  - 'Literatura populară rusă: cântece populare („Песни”, „Частушки”), proverbe și zicători („Пословицы и поговорки”), legende („Предания”), basme („Сказки”)'
+  - 'Literatura veche rusă: fragmente din Повесть временных лет; Житие протопопа Аввакума'
+  - 'Secolul XIX: И. А. Крылов – Басни; А. П. Чехов – povestiri scurte (Толстый и тонкий, Хамелеон) (на выбор); Л.Н.Толстой – (Три старца)'
+  - 'Secolul XX: C. Есенин – избранные стихотворения; М. Булгаков – fragmente din Собачье сердце; Записки юного врача; poeți – М. Цветаева, Б. Ахмадулина, Н. Рубцов (на выбор)'
+  - 'Literatura contemporană: povestiri moderne despre viața școlară și alegerea valorilor; texte tematice despre identitate, diversitate, toleranță'
+- id: D3
+  area: Limbă și comunicare
+  title: Elemente de construcție a comunicării
+  items:
+  - Fonetică, ortografie, punctuație
+  - Lexic, frazeologie, morfologie, derivare
+  - 'Sintaxă: propoziții simple și complexe, coeziune și coerență'
+  - 'Structura textului: temă, motiv, personaje, compoziție'
+- id: D4
+  area: Limbă și comunicare
+  title: Elemente de interculturalitate
+  items:
+  - Tradiții, obiceiuri și sărbători ale comunității rușilor lipoveni
+  - Simboluri, personalități și valori ale culturii ruse
+  - Elemente de cultură și civilizație rusă (viață cotidiană, educație, artă, gastronomie)
+  - Activități de promovare a diversității culturale prin proiecte școlare, campanii sau expoziții tematice
+  - Compararea valorilor culturale rusești și românești
+  - 'Analiza textelor multimodale: articole, afișe, materiale video, reclame'
+concepte:
+- id: lmt.ru-d1-1
+  domain: D1
+  title: Modalități de exprimare a opiniei, acordului și dezacordului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.3.2
+  covers:
+  - D1.1
+- id: lmt.ru-d1-2
+  domain: D1
+  title: Participarea la conversații tematice (școală, familie, tradiții, mass-media, viață culturală)
+  serves:
+  - IX.CS.1.2
+  - IX.CS.3.3
+  covers:
+  - D1.2
+  prerequisites:
+  - lmt.ru-d1-1
+- id: lmt.ru-d1-3
+  domain: D1
+  title: Argumentarea punctului de vedere în dialoguri
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - lmt.ru-d1-2
+- id: lmt.ru-d1-4
+  domain: D1
+  title: Exprimarea emoțiilor, a atitudinilor și a intențiilor comunicative
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - lmt.ru-d1-3
+- id: lmt.ru-d1-5
+  domain: D1
+  title: Forme de salut, adresare, cerere, mulțumire, felicitare, scuză
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - lmt.ru-d1-4
+- id: lmt.ru-d1-6
+  domain: D1
+  title: Inițierea și încheierea unui schimb verbal
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D1.6
+  prerequisites:
+  - lmt.ru-d1-5
+- id: lmt.ru-d1-7
+  domain: D1
+  title: Descrierea evenimentelor, a acțiunilor și a persoanelor
+  serves:
+  - IX.CS.2.4
+  covers:
+  - D1.7
+  prerequisites:
+  - lmt.ru-d1-6
+- id: lmt.ru-d1-8
+  domain: D1
+  title: Utilizarea registrelor de limbă (formal/neformal)
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D1.8
+  prerequisites:
+  - lmt.ru-d1-7
+- id: lmt.ru-d2-1
+  domain: D2
+  title: Identificarea și redarea ideilor principale și secundare
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.1
+- id: lmt.ru-d2-2
+  domain: D2
+  title: Analiza structurii compoziționale a textului
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - lmt.ru-d2-1
+- id: lmt.ru-d2-3
+  domain: D2
+  title: Redactarea textelor narative, descriptive și argumentative
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - lmt.ru-d2-2
+- id: lmt.ru-d2-4
+  domain: D2
+  title: Comentarea fragmentelor literare și nonliterare
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - lmt.ru-d2-3
+- id: lmt.ru-d2-5
+  domain: D2
+  title: Completarea și transformarea textelor (rezumat, parafrazare)
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - lmt.ru-d2-4
+- id: lmt.ru-d2-6
+  domain: D2
+  title: Crearea de texte proprii pe teme culturale sau personale
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D2.6
+  prerequisites:
+  - lmt.ru-d2-5
+- id: lmt.ru-d2-7
+  domain: D2
+  title: Aplicarea conștientă a regulilor gramaticale, ortografice și de punctuație
+  serves:
+  - IX.CS.2.4
+  covers:
+  - D2.7
+  prerequisites:
+  - lmt.ru-d2-6
+- id: lmt.ru-d2-8
+  domain: D2
+  title: 'Literatura populară rusă: cântece populare („Песни”, „Частушки”), proverbe și zicători („Пословицы и поговорки”), legende („Предания”), basme („Сказки”)'
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D2.8
+  prerequisites:
+  - lmt.ru-d2-7
+- id: lmt.ru-d2-9
+  domain: D2
+  title: 'Literatura veche rusă: fragmente din Повесть временных лет; Житие протопопа Аввакума'
+  serves:
+  - IX.CS.1.2
+  covers:
+  - D2.9
+  prerequisites:
+  - lmt.ru-d2-8
+- id: lmt.ru-d2-10
+  domain: D2
+  title: 'Secolul XIX: И. А. Крылов – Басни; А. П. Чехов – povestiri scurte (Толстый и тонкий, Хамелеон) (на выбор); Л.Н.Толстой – (Три старца)'
+  serves:
+  - IX.CS.1.3
+  covers:
+  - D2.10
+  prerequisites:
+  - lmt.ru-d2-9
+- id: lmt.ru-d2-11
+  domain: D2
+  title: 'Secolul XX: C. Есенин – избранные стихотворения; М. Булгаков – fragmente din Собачье сердце; Записки юного врача; poeți – М. Цветаева, Б. Ахмадулина, Н. Рубцов (на выбор)'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.11
+  prerequisites:
+  - lmt.ru-d2-10
+- id: lmt.ru-d2-12
+  domain: D2
+  title: 'Literatura contemporană: povestiri moderne despre viața școlară și alegerea valorilor; texte tematice despre identitate, diversitate, toleranță'
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.12
+  prerequisites:
+  - lmt.ru-d2-11
+- id: lmt.ru-d3-1
+  domain: D3
+  title: Fonetică, ortografie, punctuație
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.1
+- id: lmt.ru-d3-2
+  domain: D3
+  title: Lexic, frazeologie, morfologie, derivare
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - lmt.ru-d3-1
+- id: lmt.ru-d3-3
+  domain: D3
+  title: 'Sintaxă: propoziții simple și complexe, coeziune și coerență'
+  serves:
+  - IX.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - lmt.ru-d3-2
+- id: lmt.ru-d3-4
+  domain: D3
+  title: 'Structura textului: temă, motiv, personaje, compoziție'
+  serves:
+  - IX.CS.2.4
+  covers:
+  - D3.4
+  prerequisites:
+  - lmt.ru-d3-3
+- id: lmt.ru-d4-1
+  domain: D4
+  title: Tradiții, obiceiuri și sărbători ale comunității rușilor lipoveni
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D4.1
+- id: lmt.ru-d4-2
+  domain: D4
+  title: Simboluri, personalități și valori ale culturii ruse
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - lmt.ru-d4-1
+- id: lmt.ru-d4-3
+  domain: D4
+  title: Elemente de cultură și civilizație rusă (viață cotidiană, educație, artă, gastronomie)
+  serves:
+  - IX.CS.4.3
+  covers:
+  - D4.3
+  prerequisites:
+  - lmt.ru-d4-2
+- id: lmt.ru-d4-4
+  domain: D4
+  title: Activități de promovare a diversității culturale prin proiecte școlare, campanii sau expoziții tematice
+  serves:
+  - IX.CS.4.4
+  covers:
+  - D4.4
+  prerequisites:
+  - lmt.ru-d4-3
+- id: lmt.ru-d4-5
+  domain: D4
+  title: Compararea valorilor culturale rusești și românești
+  serves:
+  - IX.CS.4.1
+  covers:
+  - D4.5
+  prerequisites:
+  - lmt.ru-d4-4
+- id: lmt.ru-d4-6
+  domain: D4
+  title: 'Analiza textelor multimodale: articole, afișe, materiale video, reclame'
+  serves:
+  - IX.CS.4.2
+  covers:
+  - D4.6
+  prerequisites:
+  - lmt.ru-d4-5

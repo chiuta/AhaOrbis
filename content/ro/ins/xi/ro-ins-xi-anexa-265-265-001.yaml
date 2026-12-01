@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-anexa-265-265-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-xi-anexa-265-265-001
+title: 'Structura programei: Anexa 265, clasa a XI-a'
+concepts:
+- ins.anexa-265-265-xi-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.2: «Perfecționarea capacității de combinare a timbrelor diferitelor tipuri de instrumente de percuție»?'
+  options:
+  - id: a
+    text: Dezvoltarea abilității de a înțelege și interpreta partituri complexe, aplicând cunoștințele teoretice în practica instrumentală
+    feedback: Aceasta este formularea lui CG.3, dar XI.CS.1.2 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Formarea capacității de a interpreta lucrări muzicale de dificultate medie și avansată, cu expresivitate și precizie ritmică
+    feedback: Aceasta este formularea lui CG.2, dar XI.CS.1.2 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea simțului ritmic, a resurselor mișcării corporale și a expresivității dinamice, necesare interpretării la instrumentele de percuție
+  answer:
+    correct:
+    - c
+  on_correct: 'În programă, XI.CS.1.2 se leagă de CG.1: «Dezvoltarea simțului ritmic, a resurselor mișcării corporale și a expresivității dinamice, necesare interpretării la instrumentele de percuție».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.1.3: «Dezvoltarea rezistenței fizice și a mobilității: menținerea unui efort tehnic susținut pentru perioade îndelungate, esențial pentru interpretarea repertoriului caracteristic»?'
+  options:
+  - id: a
+    text: Dezvoltarea abilității de a înțelege și interpreta partituri complexe, aplicând cunoștințele teoretice în practica instrumentală
+    feedback: Aceasta este formularea lui CG.3, dar XI.CS.1.3 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Formarea capacității de a interpreta lucrări muzicale de dificultate medie și avansată, cu expresivitate și precizie ritmică
+    feedback: Aceasta este formularea lui CG.2, dar XI.CS.1.3 se leagă de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea simțului ritmic, a resurselor mișcării corporale și a expresivității dinamice, necesare interpretării la instrumentele de percuție
+  answer:
+    correct:
+    - c
+  on_correct: 'În programă, XI.CS.1.3 se leagă de CG.1: «Dezvoltarea simțului ritmic, a resurselor mișcării corporale și a expresivității dinamice, necesare interpretării la instrumentele de percuție».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  prompt: 'Programa de **Anexa 265** pentru clasa a XI-a are 7 competențe specifice (2 se leagă de CG.1, 2 se leagă de CG.2, 3 se leagă de CG.3). Un exemplu din programă este XI.CS.2.2: «Dezvoltarea expresivității artistice în interpretare, integrând toate mijloacele de expresivitate muzicală», legată de CG.2. Când pregătești o temă, încadrează mai întâi elementul în domeniul lui de conținut, apoi alege competențele pe care le exersezi.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.2.2
+  difficulty: 3
+  prompt: 'Cărei competențe generale din programă îi corespunde competența specifică XI.CS.2.2: «Dezvoltarea expresivității artistice în interpretare, integrând toate mijloacele de expresivitate muzicală»?'
+  options:
+  - id: a
+    text: Formarea capacității de a interpreta lucrări muzicale de dificultate medie și avansată, cu expresivitate și precizie ritmică
+  - id: b
+    text: Dezvoltarea simțului ritmic, a resurselor mișcării corporale și a expresivității dinamice, necesare interpretării la instrumentele de percuție
+    feedback: Aceasta este formularea lui CG.1, dar XI.CS.2.2 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea abilității de a înțelege și interpreta partituri complexe, aplicând cunoștințele teoretice în practica instrumentală
+    feedback: Aceasta este formularea lui CG.3, dar XI.CS.2.2 se leagă de CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'În programă, XI.CS.2.2 se leagă de CG.2: «Formarea capacității de a interpreta lucrări muzicale de dificultate medie și avansată, cu expresivitate și precizie ritmică».'
+  review_card: true
+serves:
+- XI.CS.1.2
+- XI.CS.1.3
+- XI.CS.2.2

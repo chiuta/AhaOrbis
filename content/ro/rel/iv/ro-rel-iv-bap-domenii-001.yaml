@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-bap-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10bapiv-d4-1
+- rel.z10bapiv-d4-2
+- rel.z10bapiv-d2-1
+- rel.z10bapiv-d1-3
+id: ro-rel-iv-bap-domenii-001
+title: 'Domeniile programei de Religie (baptist), clasa a IV-a: unde se așază temele'
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei de Religie și le așază în alt domeniu decât cel din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IV.CS.3.1
+  difficulty: 1
+  prompt: 'Cultul baptist, clasa a IV-a: în ce domeniu de conținut al programei se studiază tema „Spre pruncul Isus, cu bucurie, stăruință și răbdare”?'
+  options:
+  - id: a
+    text: Învățături despre Dumnezeu
+    feedback: Domeniul „Învățături despre Dumnezeu” (primul din programă) cuprinde alte teme, de exemplu „Isus Hristos, singura Cale spre Dumnezeu”.
+    misconception: amestec-domenii
+  - id: b
+    text: Învățături despre om
+    feedback: Domeniul „Învățături despre om” (al doilea din programă) cuprinde alte teme, de exemplu „Sfințenia, umblarea pe cale cu Isus Hristos”.
+    misconception: amestec-domenii
+  - id: c
+    text: Mari sărbători creștine
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: în programă, „Spre pruncul Isus, cu bucurie, stăruință și răbdare” se află sub „Mari sărbători creștine”, alături de alte 5 teme.'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IV.CS.3.2
+  difficulty: 2
+  prompt: Împarte cele patru teme între domeniile „Mari sărbători creștine” și „Învățături despre Dumnezeu”, după programa de Religie (cultul baptist, clasa a IV-a).
+  items:
+  - id: i1
+    text: Închinarea păstorilor din Betleem
+  - id: i2
+    text: Isus Hristos, singura Cale spre Dumnezeu
+  - id: i3
+    text: Închinarea magilor înaintea pruncului
+  - id: i4
+    text: Lumea în care trăim
+  categories:
+  - id: c1
+    text: Mari sărbători creștine
+  - id: c2
+    text: Învățături despre Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Două teme („Închinarea păstorilor din Betleem”; „Închinarea magilor înaintea pruncului”) țin de „Mari sărbători creștine”, iar celelalte două („Isus Hristos, singura Cale spre Dumnezeu”; „Lumea în care trăim”) de „Învățături despre Dumnezeu”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IV.CS.3.1
+  prompt: 'În programa clasei (cultul baptist, clasa a IV-a) conținutul este împărțit în 4 domenii, cu 23 teme în total: „Învățături despre Dumnezeu” (6 teme); „Învățături despre om” (5 teme); „Trăirea omului cu Dumnezeu” (6 teme); „Mari sărbători creștine” (6 teme). Exemplu: „Sfințenia, umblarea pe cale cu Isus Hristos” deschide domeniul „Învățături despre om”, iar „Cunoașterea lui Dumnezeu în împrejurările concrete ale vieții” îl încheie.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IV.CS.1.3
+  difficulty: 2
+  prompt: Care dintre aceste teme NU face parte din domeniul „Învățături despre om” (programa clasei, cultul baptist)?
+  options:
+  - id: a
+    text: Calea spre sfințenie, deschisă tuturor oamenilor prin Isus Hristos
+    feedback: Această temă face parte din domeniul „Învățături despre om”, iar întrebarea cere tema care nu face parte din el.
+    misconception: amestec-domenii
+  - id: b
+    text: Cine ne îndrumă în viață
+  - id: c
+    text: Sfințenia, umblarea pe cale cu Isus Hristos
+    feedback: Această temă face parte din domeniul „Învățături despre om”, iar întrebarea cere tema care nu face parte din el.
+    misconception: amestec-domenii
+  answer:
+    correct:
+    - b
+  on_correct: „Cine ne îndrumă în viață” este în domeniul „Învățături despre Dumnezeu”, nu în „Învățături despre om”.
+serves:
+- IV.CS.1.3
+- IV.CS.3.1
+- IV.CS.3.2

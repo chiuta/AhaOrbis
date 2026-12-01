@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-economic-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-dobanda-simpla-001
+title: Dobânda simplă
+concepts:
+- mat.eco-xi-d1-1
+misconceptions:
+- id: dobanda-compusa
+  description: Elevul calculează dobânda simplă la un capital care include dobânzile anterioare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.1
+  difficulty: 1
+  prompt: 'La **dobânda simplă**, dobânda anuală se calculează la:'
+  options:
+  - id: a
+    text: capitalul inițial, în fiecare an
+  - id: b
+    text: capitalul din anul precedent, cu dobânzi cu tot
+    feedback: Aceea este dobânda compusă.
+    misconception: dobanda-compusa
+  - id: c
+    text: jumătate din capital
+    feedback: Dobânda simplă folosește întreg capitalul inițial.
+  answer:
+    correct:
+    - a
+  on_correct: Dobânda simplă este proporțională cu capitalul inițial și cu timpul.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Un capital de **1000 de lei** are o dobândă simplă de **5% pe an**. Ce dobândă totală se obține în **3 ani**, în lei?
+  answer:
+    value: 150
+  verify:
+    sympy: 1000*5/100*3
+  hints:
+  - Dobânda pe un an este 5% din 1000.
+  on_correct: $1000\cdot\frac{5}{100}\cdot 3=150$ lei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.1
+  prompt: Dobânda simplă este $D=C\cdot\frac{p}{100}\cdot n$, unde $C$ este capitalul, $p$ procentul anual și $n$ numărul de ani.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Un capital de **2000 de lei** are dobândă simplă de **4% pe an**. Ce dobândă totală se obține în **2 ani**, în lei?
+  answer:
+    value: 160
+  verify:
+    sympy: 2000*4/100*2
+  hints:
+  - Aceeași formulă.
+  on_correct: $2000\cdot\frac{4}{100}\cdot 2=160$ lei.
+  review_card: true
+serves:
+- XI.CS.2.1
+- XI.CS.3.1

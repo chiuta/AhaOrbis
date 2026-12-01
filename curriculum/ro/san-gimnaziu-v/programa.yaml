@@ -1,0 +1,407 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (optional discipline, OMEC 4496/2004), module V-VI. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-san-gimnaziu-v
+  country: RO
+  lang: ro
+  discipline: san
+  variant: gimnaziu
+  title: Educație pentru sănătate, clasa a V-a (modulul V–VI)
+  grades:
+  - V
+  source:
+    publisher: Ministerul Educației și Cercetării (CNC)
+    document: Programe școlare revizuite pentru disciplina opțională Educație pentru sănătate, clasele I – a XII-a (variantă modulară), București, 2004
+    url: https://old.isj-db.ro/static/files/curriculum/BIOLOGIE/sem._II_2016/Programa_educatie_pentru_sanatate.pdf
+    order: Ordinul ministrului educației și cercetării nr. 4496/11.08.2004
+    edition_label: omec-4496-2004
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme hosted by an inspectorate (old.isj-db.ro); its cover states 'Programe școlare revizuite pentru disciplina opțională Educație pentru sănătate, clasele I–a XII-a (variantă modulară)', approved by 'Ordin al Ministrului Nr. 4496 / 11.08.2004'. The copy was not compared with the Monitorul Oficial, and whether this 2004 programme is still the current național offer for this optional was not checked. It is built on objectives, not competences: the three 'obiective cadru' are modelled as CG and the twelve 'obiective de referință' of the V–VI module (1.1–1.3, 2.1–2.5, 3.1–3.4; the presentation note says 10) as CS, spelling normalised, prefixed in the text. The module is shared by classes V and VI; this programme carries class V. The nine content domains with their item titles (some cut) are modelled as domains. Concept-to-CS links are the project's own layer. The replaced outline's seed lesson was re-linked and remains an unreviewed AI draft; health content needs review by a school-health practitioner. Weekly hours (V: 1) are an assumption, not a source value: the programme copy leaves the number of hours to the teacher ('Numărul de ore … va fi decis de profesor') because this is an optional (CDȘ) discipline; 1 hour per week is the usual allocation of a one-year optional and is used here so that every programme carries a figure. A school may allocate differently."
+  hours_per_week:
+    V: 1
+competente_generale:
+- id: CG.1
+  text: Utilizarea unor noțiuni, norme și principii specifice educației pentru sănătate
+- id: CG.2
+  text: Formarea unor atitudini și comportamente responsabile privind starea de sănătate
+- id: CG.3
+  text: Dezvoltarea capacității de a rezolva situații problemă privind sănătatea și mediul
+competente_specifice:
+- id: V.CS.1.1
+  cg: CG.1
+  text: 'Obiectiv de referință: elevul va fi capabil să identifice modificările organismului la pubertate, folosind un limbaj adecvat'
+- id: V.CS.1.2
+  cg: CG.1
+  text: 'Obiectiv de referință: elevul va fi capabil să explice diferențele dintre stările de sănătate/disconfort fizic/boală'
+- id: V.CS.1.3
+  cg: CG.1
+  text: 'Obiectiv de referință: elevul va fi capabil să identifice sursele de informație corectă în probleme de sănătate'
+- id: V.CS.2.1
+  cg: CG.2
+  text: 'Obiectiv de referință: elevul va fi capabil să aplice regulile de igienă personală și'
+- id: V.CS.2.2
+  cg: CG.2
+  text: 'Obiectiv de referință: elevul va fi capabil să ia decizii responsabile / corecte în situații de amenințare a stării de sănătate'
+- id: V.CS.2.3
+  cg: CG.2
+  text: 'Obiectiv de referință: elevul va fi capabil să dezvolte relații sănătoase interpersonale și cu mediul'
+- id: V.CS.2.4
+  cg: CG.2
+  text: 'Obiectiv de referință: elevul va fi capabil să se implice în activități de prevenire și combatere a factorilor de risc asupra'
+- id: V.CS.2.5
+  cg: CG.2
+  text: 'Obiectiv de referință: elevul va fi capabil să manifeste un comportament responsabil referitor la igiena sexuală'
+- id: V.CS.3.1
+  cg: CG.3
+  text: 'Obiectiv de referință: elevul va fi capabil să identifice nevoia de ajutor și să acorde primul ajutor în cazul unor urgențe medicale simple'
+- id: V.CS.3.2
+  cg: CG.3
+  text: 'Obiectiv de referință: elevul va fi capabil să aprecieze efectele pe termen scurt și lung ale factorilor de risc pentru sănătate'
+- id: V.CS.3.3
+  cg: CG.3
+  text: 'Obiectiv de referință: elevul va fi capabil să se implice în tratarea diferențială a deșeurilor menajere'
+- id: V.CS.3.4
+  cg: CG.3
+  text: 'Obiectiv de referință: elevul va fi capabil să evalueze factorii favorizanți și consecințele abuzurilor și violenței domestice'
+domenii:
+- id: D1
+  area: ed-fizica-sanatate
+  title: Noțiuni elementare de anatomie și fiziologie
+  items:
+  - Creșterea și dezvoltarea organismului la pubertate
+  - Noțiuni de bază despre sistemul reproducător
+- id: D2
+  area: ed-fizica-sanatate
+  title: Igienă personală
+  items:
+  - Modalități de prevenire a bolilor (inclusiv HIV/SIDA, TBC)
+  - Atitudinea față de bolnavi
+  - Igiena și anotimpurile
+- id: D3
+  area: ed-fizica-sanatate
+  title: Activitate și odihnă
+  items:
+  - Regimul de muncă și odihnă al elevului de gimnaziu
+  - 'Parametrii efortului: volum, intensitate și complexitate'
+  - 'Curba capacității de efort: zi, săptămână, an'
+  - Atitudini pozitive ale fetelor și băieților față de exercițiul fizic
+- id: D4
+  area: ed-fizica-sanatate
+  title: Sănătatea mediului
+  items:
+  - Principalele tipuri de poluare, măsuri de prevenire și de combatere a acestora
+  - Efectele poluării asupra sănătății
+  - 'O comunitate mai curată: colectarea diferențiată a deșeurilor'
+- id: D5
+  area: ed-fizica-sanatate
+  title: Sănătate mintală
+  items:
+  - Eu în familie
+  - Locul meu în grup. Nu sunt singur, sunt cu prietenii mei (solidaritatea cu copiii bolnavi de HIV/SIDA, TBC și cu disabilități)
+  - Timiditatea/încrederea în sine
+  - 'Disconfortul psihic: cauze, efecte'
+- id: D6
+  area: ed-fizica-sanatate
+  title: Sănătatea alimentației
+  items:
+  - Piramida alimentelor.
+  - Eticheta – cartea de vizită a alimentelor
+  - Drepturile consumatorilor
+  - Ghidul alimentației sănătoase
+- id: D7
+  area: ed-fizica-sanatate
+  title: Sănătatea reproducerii și a familiei
+  items:
+  - Sentimentului de iubire față de cei apropiați și a atașamentului față de familie
+  - 'Prietenia și iubirea: factorii care influențează deciziile de implicare/neimplicare în relații interpersonale'
+- id: D8
+  area: ed-fizica-sanatate
+  title: Consumul și abuzul de substanțe toxice
+  items:
+  - 'Libertate sau dependență: să știi să spui NU! drogurilor'
+  - Efectele consumurilor de droguri asupra organismului
+  - Drogul în preajma mea
+- id: D9
+  area: ed-fizica-sanatate
+  title: Accidente, violente, abuz, valori umanitare
+  items:
+  - Primul ajutor în caz de accidente (fracturi, hemoragii, lipotimii, luxații, entorse etc.)
+  - Strada-loc de joacă?
+  - Reacții în situații critice
+  - 'Ce este violența în familie? Efecte asupra copiilor: primele atitudini'
+concepte:
+- id: san.y3san5-d1-1
+  domain: D1
+  title: Creșterea și dezvoltarea organismului la pubertate
+  serves:
+  - V.CS.1.1
+  - V.CS.1.3
+  covers:
+  - D1.1
+- id: san.y3san5-d1-2
+  domain: D1
+  title: Noțiuni de bază despre sistemul reproducător
+  serves:
+  - V.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - san.y3san5-d1-1
+- id: san.y3san5-d2-1
+  domain: D2
+  title: Modalități de prevenire a bolilor (inclusiv HIV/SIDA, TBC)
+  serves:
+  - V.CS.1.1
+  - V.CS.2.1
+  - V.CS.2.4
+  covers:
+  - D2.1
+- id: san.y3san5-d2-2
+  domain: D2
+  title: Atitudinea față de bolnavi
+  serves:
+  - V.CS.1.2
+  - V.CS.2.2
+  - V.CS.2.5
+  covers:
+  - D2.2
+  prerequisites:
+  - san.y3san5-d2-1
+- id: san.y3san5-d2-3
+  domain: D2
+  title: Igiena și anotimpurile
+  serves:
+  - V.CS.1.3
+  - V.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - san.y3san5-d2-2
+- id: san.y3san5-d3-1
+  domain: D3
+  title: Regimul de muncă și odihnă al elevului de gimnaziu
+  serves:
+  - V.CS.2.1
+  - V.CS.2.5
+  covers:
+  - D3.1
+- id: san.y3san5-d3-2
+  domain: D3
+  title: 'Parametrii efortului: volum, intensitate și complexitate'
+  serves:
+  - V.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - san.y3san5-d3-1
+- id: san.y3san5-d3-3
+  domain: D3
+  title: 'Curba capacității de efort: zi, săptămână, an'
+  serves:
+  - V.CS.2.3
+  covers:
+  - D3.3
+  prerequisites:
+  - san.y3san5-d3-2
+- id: san.y3san5-d3-4
+  domain: D3
+  title: Atitudini pozitive ale fetelor și băieților față de exercițiul fizic
+  serves:
+  - V.CS.2.4
+  covers:
+  - D3.4
+  prerequisites:
+  - san.y3san5-d3-3
+- id: san.y3san5-d4-1
+  domain: D4
+  title: Principalele tipuri de poluare, măsuri de prevenire și de combatere a acestora
+  serves:
+  - V.CS.2.1
+  - V.CS.2.4
+  - V.CS.3.2
+  covers:
+  - D4.1
+- id: san.y3san5-d4-2
+  domain: D4
+  title: Efectele poluării asupra sănătății
+  serves:
+  - V.CS.2.2
+  - V.CS.2.5
+  - V.CS.3.3
+  covers:
+  - D4.2
+  prerequisites:
+  - san.y3san5-d4-1
+- id: san.y3san5-d4-3
+  domain: D4
+  title: 'O comunitate mai curată: colectarea diferențiată a deșeurilor'
+  serves:
+  - V.CS.2.3
+  - V.CS.3.1
+  - V.CS.3.4
+  covers:
+  - D4.3
+  prerequisites:
+  - san.y3san5-d4-2
+- id: san.y3san5-d5-1
+  domain: D5
+  title: Eu în familie
+  serves:
+  - V.CS.2.1
+  - V.CS.2.5
+  covers:
+  - D5.1
+- id: san.y3san5-d5-2
+  domain: D5
+  title: Locul meu în grup. Nu sunt singur, sunt cu prietenii mei (solidaritatea cu copiii bolnavi de HIV/SIDA, TBC și cu disabilități)
+  serves:
+  - V.CS.2.2
+  covers:
+  - D5.2
+  prerequisites:
+  - san.y3san5-d5-1
+- id: san.y3san5-d5-3
+  domain: D5
+  title: Timiditatea/încrederea în sine
+  serves:
+  - V.CS.2.3
+  covers:
+  - D5.3
+  prerequisites:
+  - san.y3san5-d5-2
+- id: san.y3san5-d5-4
+  domain: D5
+  title: 'Disconfortul psihic: cauze, efecte'
+  serves:
+  - V.CS.2.4
+  covers:
+  - D5.4
+  prerequisites:
+  - san.y3san5-d5-3
+- id: san.y3san5-d6-1
+  domain: D6
+  title: Piramida alimentelor.
+  serves:
+  - V.CS.1.1
+  - V.CS.2.2
+  covers:
+  - D6.1
+- id: san.y3san5-d6-2
+  domain: D6
+  title: Eticheta – cartea de vizită a alimentelor
+  serves:
+  - V.CS.1.2
+  - V.CS.2.3
+  covers:
+  - D6.2
+  prerequisites:
+  - san.y3san5-d6-1
+- id: san.y3san5-d6-3
+  domain: D6
+  title: Drepturile consumatorilor
+  serves:
+  - V.CS.1.3
+  - V.CS.2.4
+  covers:
+  - D6.3
+  prerequisites:
+  - san.y3san5-d6-2
+- id: san.y3san5-d6-4
+  domain: D6
+  title: Ghidul alimentației sănătoase
+  serves:
+  - V.CS.2.1
+  - V.CS.2.5
+  covers:
+  - D6.4
+  prerequisites:
+  - san.y3san5-d6-3
+- id: san.y3san5-d7-1
+  domain: D7
+  title: Sentimentului de iubire față de cei apropiați și a atașamentului față de familie
+  serves:
+  - V.CS.2.1
+  - V.CS.2.3
+  - V.CS.2.5
+  covers:
+  - D7.1
+- id: san.y3san5-d7-2
+  domain: D7
+  title: 'Prietenia și iubirea: factorii care influențează deciziile de implicare/neimplicare în relații interpersonale'
+  serves:
+  - V.CS.2.2
+  - V.CS.2.4
+  covers:
+  - D7.2
+  prerequisites:
+  - san.y3san5-d7-1
+- id: san.y3san5-d8-1
+  domain: D8
+  title: 'Libertate sau dependență: să știi să spui NU! drogurilor'
+  serves:
+  - V.CS.2.1
+  - V.CS.2.4
+  - V.CS.3.2
+  covers:
+  - D8.1
+- id: san.y3san5-d8-2
+  domain: D8
+  title: Efectele consumurilor de droguri asupra organismului
+  serves:
+  - V.CS.2.2
+  - V.CS.2.5
+  - V.CS.3.3
+  covers:
+  - D8.2
+  prerequisites:
+  - san.y3san5-d8-1
+- id: san.y3san5-d8-3
+  domain: D8
+  title: Drogul în preajma mea
+  serves:
+  - V.CS.2.3
+  - V.CS.3.1
+  - V.CS.3.4
+  covers:
+  - D8.3
+  prerequisites:
+  - san.y3san5-d8-2
+- id: san.y3san5-d9-1
+  domain: D9
+  title: Primul ajutor în caz de accidente (fracturi, hemoragii, lipotimii, luxații, entorse etc.)
+  serves:
+  - V.CS.3.1
+  covers:
+  - D9.1
+- id: san.y3san5-d9-2
+  domain: D9
+  title: Strada-loc de joacă?
+  serves:
+  - V.CS.3.2
+  covers:
+  - D9.2
+  prerequisites:
+  - san.y3san5-d9-1
+- id: san.y3san5-d9-3
+  domain: D9
+  title: Reacții în situații critice
+  serves:
+  - V.CS.3.3
+  covers:
+  - D9.3
+  prerequisites:
+  - san.y3san5-d9-2
+- id: san.y3san5-d9-4
+  domain: D9
+  title: 'Ce este violența în familie? Efecte asupra copiilor: primele atitudini'
+  serves:
+  - V.CS.3.4
+  covers:
+  - D9.4
+  prerequisites:
+  - san.y3san5-d9-3

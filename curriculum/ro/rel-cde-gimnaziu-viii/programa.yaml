@@ -1,0 +1,294 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie creștin după evanghelie, OMEN 3393/2017) read through the ministry-site copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-cde-gimnaziu-viii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul creștin după evanghelie, clasa a VIII-a
+  grades:
+  - VIII
+  hours_per_week:
+    VIII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele a V-a – a VIII-a, cultul creștin după evanghelie, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/07.03.2017); copie de pe site-ul Centrului Național de Politici și Evaluare în Educație (rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/gimnazial/21102024/3393_RELIGII%20MINORIT%C4%82%C8%9AI.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the ministry-site copy of Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017 (file '3393_RELIGII MINORITĂȚI.pdf', rocnee.eu, supplied by the user from his browser); the section of cultul creștin după evanghelie was read; not compared with the Monitorul Oficial page itself. Read for this class: the three general competences, all specific competences (verbatim, spelling normalised to comma-below diacritics) and the content table of this cult (domain titles and the main item titles; bracketed sub-themes are cut from titles longer than 120 characters, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). The examples of learning activities and the methodological suggestions were not extracted. 1 hour per week (stated in the presentation note). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale faptului religios
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VIII.CS.1.1
+  cg: CG.1
+  text: Argumentarea importanței asumării modelului de iubire și de unitate evidențiat în contextul relațiilor dintre persoanele Sfintei Treimi
+- id: VIII.CS.1.2
+  cg: CG.1
+  text: Formularea de argumente pentru susținerea modalităților de manifestare a Sfintei Treimi, în viața individului și în lume
+- id: VIII.CS.1.3
+  cg: CG.1
+  text: Compararea modurilor în care un mesaj religios poate fi exprimat prin forme de comunicare diferite (muzică, literatură, artă)
+- id: VIII.CS.2.1
+  cg: CG.2
+  text: Evidențierea implicațiilor moral-religioase pe care modelele urmate le pot avea în viața personală și socială
+- id: VIII.CS.2.2
+  cg: CG.2
+  text: Asumarea de responsabilități specifice în contexte școlare și extrașcolare de colaborare cu ceilalți, respectând diversitatea grupului, inclusiv cea religioasă
+- id: VIII.CS.3.1
+  cg: CG.3
+  text: Susținerea rolului valorilor spirituale comune ale oamenilor, ca factor de promovare a comuniunii și ca sursă de rezolvare a problemelor ce apar în viața cotidiană
+- id: VIII.CS.3.2
+  cg: CG.3
+  text: Analizarea calităților personale care susțin etapele propriei deveniri, în relație cu valorile moral-religioase
+domenii:
+- id: D1
+  area: om-societate
+  title: Revelația de Sine a lui Dumnezeu
+  items:
+  - Descoperirea Sfintei Treimi la Botezul Domnului Isus Hristos
+  - Sfânta Treime în Mărturisirea de credință
+  - Învățături despre Persoanele Sfintei Treimi (Tatăl, Fiul și Duhul Sfânt)
+  - 'Lucrarea Tatălui Ceresc: lege, iubește lumea, dă daruri (lucrări de sus)'
+  - 'Lucrarea Fiului Divin: se jertfește, mântuiește, domnește peste toate lucrurile (lucrarea de pe pământ)'
+  - 'Lucrarea Duhului Sfânt: regenerează, energizează, sfințește (lucrarea interioară)'
+- id: D2
+  area: om-societate
+  title: Iubirea lui Dumnezeu și răspunsul omului
+  items:
+  - Inițiativa Sfintei Treimi în Mântuirea omului
+  - Domnul Isus Hristos – Unsul Domnului
+  - Modelul Sfintei Treimi – Virtuți (Credincioșia, Bunătatea, Mângâierea, Iertarea)
+  - Manifestarea Sfintei Treimi la vindecarea ologului de la Poarta Frumoasă
+  - Manifestarea credinței și a dragostei ca răspuns la ceea ce face Dumnezeu pentru om (Credința și Dragostea)
+  - Smerenia și altruismul
+- id: D3
+  area: om-societate
+  title: Viața creștinului împreună cu semenii
+  items:
+  - Principii, valori morale și reguli de viață
+  - Pasiunea pentru relații armonioase
+  - Provocarea la consacrare (devotamentul pentru Dumnezeu)
+  - Bunătatea în relațiile cu semenii
+  - Respectul față de autorități
+  - Niciodată nu ești singur
+- id: D4
+  area: om-societate
+  title: Viața comunității și Sărbătorile creștine
+  items:
+  - Celebrarea sfințirii Templului lui Solomon (Focalizarea pe Bucuria în prezența Domnului, 1 Cronici 29:27)
+  - Celebrarea Nașterii Domnului Isus
+  - Celebrarea Învierii Domnului Isus
+concepte:
+- id: rel.viii-d1-1
+  domain: D1
+  title: Descoperirea Sfintei Treimi la Botezul Domnului Isus Hristos
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  covers:
+  - D1.1
+- id: rel.viii-d1-2
+  domain: D1
+  title: Sfânta Treime în Mărturisirea de credință
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.viii-d1-1
+- id: rel.viii-d1-3
+  domain: D1
+  title: Învățături despre Persoanele Sfintei Treimi (Tatăl, Fiul și Duhul Sfânt)
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.viii-d1-2
+- id: rel.viii-d1-4
+  domain: D1
+  title: 'Lucrarea Tatălui Ceresc: lege, iubește lumea, dă daruri (lucrări de sus)'
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.viii-d1-3
+- id: rel.viii-d1-5
+  domain: D1
+  title: 'Lucrarea Fiului Divin: se jertfește, mântuiește, domnește peste toate lucrurile (lucrarea de pe pământ)'
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.1.3
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.viii-d1-4
+- id: rel.viii-d1-6
+  domain: D1
+  title: 'Lucrarea Duhului Sfânt: regenerează, energizează, sfințește (lucrarea interioară)'
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.viii-d1-5
+- id: rel.viii-d2-1
+  domain: D2
+  title: Inițiativa Sfintei Treimi în Mântuirea omului
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  - VIII.CS.2.2
+  covers:
+  - D2.1
+- id: rel.viii-d2-2
+  domain: D2
+  title: Domnul Isus Hristos – Unsul Domnului
+  serves:
+  - VIII.CS.1.2
+  - VIII.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.viii-d2-1
+- id: rel.viii-d2-3
+  domain: D2
+  title: Modelul Sfintei Treimi – Virtuți (Credincioșia, Bunătatea, Mângâierea, Iertarea)
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  - VIII.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.viii-d2-2
+- id: rel.viii-d2-4
+  domain: D2
+  title: Manifestarea Sfintei Treimi la vindecarea ologului de la Poarta Frumoasă
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.viii-d2-3
+- id: rel.viii-d2-5
+  domain: D2
+  title: Manifestarea credinței și a dragostei ca răspuns la ceea ce face Dumnezeu pentru om (Credința și Dragostea)
+  serves:
+  - VIII.CS.1.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.viii-d2-4
+- id: rel.viii-d2-6
+  domain: D2
+  title: Smerenia și altruismul
+  serves:
+  - VIII.CS.1.1
+  - VIII.CS.1.2
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.viii-d2-5
+- id: rel.viii-d3-1
+  domain: D3
+  title: Principii, valori morale și reguli de viață
+  serves:
+  - VIII.CS.2.1
+  covers:
+  - D3.1
+- id: rel.viii-d3-2
+  domain: D3
+  title: Pasiunea pentru relații armonioase
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.viii-d3-1
+- id: rel.viii-d3-3
+  domain: D3
+  title: Provocarea la consacrare (devotamentul pentru Dumnezeu)
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.viii-d3-2
+- id: rel.viii-d3-4
+  domain: D3
+  title: Bunătatea în relațiile cu semenii
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.viii-d3-3
+- id: rel.viii-d3-5
+  domain: D3
+  title: Respectul față de autorități
+  serves:
+  - VIII.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.viii-d3-4
+- id: rel.viii-d3-6
+  domain: D3
+  title: Niciodată nu ești singur
+  serves:
+  - VIII.CS.2.1
+  - VIII.CS.2.2
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.viii-d3-5
+- id: rel.viii-d4-1
+  domain: D4
+  title: Celebrarea sfințirii Templului lui Solomon (Focalizarea pe Bucuria în prezența Domnului, 1 Cronici 29:27)
+  serves:
+  - VIII.CS.3.1
+  - VIII.CS.3.2
+  covers:
+  - D4.1
+- id: rel.viii-d4-2
+  domain: D4
+  title: Celebrarea Nașterii Domnului Isus
+  serves:
+  - VIII.CS.3.1
+  - VIII.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.viii-d4-1
+- id: rel.viii-d4-3
+  domain: D4
+  title: Celebrarea Învierii Domnului Isus
+  serves:
+  - VIII.CS.3.1
+  - VIII.CS.3.2
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.viii-d4-2

@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted. NEEDS NATIVE-SPEAKER REVIEW: the target-language text was written by an AI and not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmo-fr-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmo-ix-fr-invitations-001
+title: 'Invitations: accepter et refuser poliment (franceză)'
+concepts:
+- lmo.fr-d3-4
+misconceptions:
+- id: raspuns-gol
+  description: Elevul crede că orice replică în limba țintă este un răspuns la invitație.
+- id: refuz-sec
+  description: Elevul crede că un refuz politicos înseamnă doar negarea, fără motiv.
+- id: accept-refuz
+  description: Elevul confundă formula de acceptare cu cea de refuz.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: 'Un prieten te întreabă: *Tu veux aller au cinéma ce soir ?* Care este un răspuns politicos?'
+  options:
+  - id: a
+    text: Cinéma.
+    feedback: Răspunsul nu spune nici da, nici nu, deci nu rezolvă invitația.
+    misconception: raspuns-gol
+  - id: b
+    text: Avec plaisir, merci !
+  - id: c
+    text: Non.
+    feedback: Este o refuzare fără motiv sau regret; sună brusc.
+    misconception: refuz-sec
+  answer:
+    correct:
+    - b
+  on_correct: Un răspuns clar, cu entuziasm și mulțumire, acceptă invitația politicos.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.4
+  difficulty: 1
+  prompt: Care replică refuză politicos invitația?
+  options:
+  - id: a
+    text: Avec grand plaisir, à ce soir à huit heures !
+    feedback: Este o acceptare, nu un refuz.
+    misconception: accept-refuz
+  - id: b
+    text: Il est huit heures et demie du soir.
+    feedback: Nu răspunde invitației.
+    misconception: raspuns-gol
+  - id: c
+    text: Désolé(e), je ne peux pas, j'ai un devoir à finir.
+  answer:
+    correct:
+    - c
+  on_correct: Refuzul politicos exprimă regret și adaugă un motiv.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.3
+  prompt: 'Un refuz politicos are trei elemente: mulțumire sau regret, refuzul propriu-zis și un motiv.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.4
+  difficulty: 1
+  prompt: Primești mesajul *On se retrouve samedi ?* Care răspuns scris acceptă și întreabă ora?
+  options:
+  - id: a
+    text: Samedi matin, ou samedi soir.
+    feedback: Propune un moment, dar nu acceptă invitația și nu întreabă ora.
+  - id: b
+    text: Non ! Je ne veux pas venir samedi.
+    feedback: Lipsește formula de politețe.
+    misconception: refuz-sec
+  - id: c
+    text: Oui, avec plaisir ! À quelle heure ?
+  answer:
+    correct:
+    - c
+  on_correct: 'Mesajul scurt de răspuns spune clar decizia (aici, acceptarea), este politicos și întreabă ora.'
+serves:
+- IX.CS.2.4
+- IX.CS.2.3
+- IX.CS.4.4

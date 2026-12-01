@@ -1,0 +1,116 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-soz-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-soz-x-agenti-socializare-001
+title: Agenții socializării
+concepts:
+- soz.u5sozx-d3-2
+- soz.u5sozx-d2-2
+- soz.u5sozx-d3-1
+misconceptions:
+- id: agenti-confuzi
+  description: Elevul nu recunoaște diversitatea agenților socializării și le atribuie greșit rolurile sau neagă că ar exista socializare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: Care este, de regulă, primul agent al socializării unui copil?
+  options:
+  - id: a
+    text: Grupul de prieteni
+    feedback: Grupul de prieteni devine important mai târziu, mai ales în adolescență.
+    misconception: agenti-confuzi
+  - id: b
+    text: Familia
+  - id: c
+    text: Mass-media
+    feedback: Mass-media influențează copilul, dar de regulă după primele experiențe din familie.
+    misconception: agenti-confuzi
+  answer:
+    correct:
+    - b
+  on_correct: Familia oferă primele norme, limbajul și primele modele de comportament.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.2.2
+  difficulty: 2
+  prompt: Potrivește agentul socializării cu influența lui tipică.
+  left:
+  - id: l1
+    text: Familia
+  - id: l2
+    text: Școala
+  - id: l3
+    text: Grupul de prieteni
+  - id: l4
+    text: Mass-media și mediul online
+  right:
+  - id: r1
+    text: primele norme, limbajul, valorile de bază
+  - id: r2
+    text: reguli comune și cunoștințe sistematice
+  - id: r3
+    text: atitudini și stil între egali
+  - id: r4
+    text: modele și informații venite de la distanță
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare agent contribuie diferit la socializare.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.2
+  prompt: '**Socializarea** este procesul prin care învățăm normele, valorile și rolurile societății. Ea se petrece prin mai mulți **agenți**: familia, școala, grupul de egali, mass-media și mediul online, fiecare cu influență proprie.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Un adolescent începe să se îmbrace ca membrii grupului său de prieteni. Ce agent al socializării acționează?
+  options:
+  - id: a
+    text: Grupul de prieteni
+  - id: b
+    text: Familia
+    feedback: Familia poate fi implicată, dar exemplul descrie imitarea grupului de egali.
+    misconception: agenti-confuzi
+  - id: c
+    text: Nu există socializare aici
+    feedback: Orice învățare de norme și stiluri într-un grup este socializare.
+    misconception: agenti-confuzi
+  answer:
+    correct:
+    - a
+  on_correct: Grupul de egali este un agent important în adolescență.
+  review_card: true
+serves:
+- X.CS.1.2
+- X.CS.2.1
+- X.CS.2.2

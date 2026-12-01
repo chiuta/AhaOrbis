@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-cs-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-diacritice-ceha-001
+title: Semnele diacritice ale limbii cehe
+concepts:
+- lmt.cs-d2-1
+misconceptions:
+- id: diacritice-ceha
+  description: Elevul confundă semnele diacritice cehe între ele sau cu cele din alte limbi (de exemplu cu ogonek-ul polonez).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care sunt cele trei semne diacritice din scrierea cehă?
+  options:
+  - id: a
+    text: háček, čárka, ogonek
+    feedback: Ogonek este semnul diacritic polonez (ą, ę).
+    misconception: diacritice-ceha
+  - id: b
+    text: háček, čárka, umlaut
+    feedback: Umlaut-ul (ä, ö, ü) este un semn german, nu ceh.
+    misconception: diacritice-ceha
+  - id: c
+    text: háček, čárka, kroužek
+  answer:
+    correct:
+    - c
+  on_correct: 'Semnele diacritice cehe sunt háček, čárka și kroužek.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Pe ce literă apare semnul **kroužek** (cercul mic)?
+  options:
+  - id: a
+    text: ů
+  - id: b
+    text: ř
+    feedback: ř poartă háček (semnul în formă de „v”).
+    misconception: diacritice-ceha
+  - id: c
+    text: é
+    feedback: é poartă čárka (accentul ascuțit).
+    misconception: diacritice-ceha
+  answer:
+    correct:
+    - a
+  on_correct: Kroužek apare în ů.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: '**Háček** (ˇ) apare în č, š, ž, ř, ě, ď, ť, ň; **čárka** (´) marchează vocalele lungi á, é, í, ó, ú, ý; **kroužek** (˚) apare în ů, tot o vocală lungă.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 1
+  prompt: Care dintre aceste litere poartă háček?
+  options:
+  - id: a
+    text: á
+    feedback: á poartă čárka.
+    misconception: diacritice-ceha
+  - id: b
+    text: č
+  - id: c
+    text: ů
+    feedback: ů poartă kroužek.
+    misconception: diacritice-ceha
+  answer:
+    correct:
+    - b
+  on_correct: č poartă háček.
+  review_card: true
+serves:
+- IX.CS.2.1

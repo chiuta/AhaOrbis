@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-mus-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10div-d2-2
+id: ro-rel-iv-mus-ritualuri-001
+title: Ritualurile de cult
+misconceptions:
+- id: ritualuri-nume
+  description: Elevul nu asociază numele ritualurilor cu denumirile din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Cum se numește în programa clasei a IV-a pelerinajul la Mecca?
+  options:
+  - id: a
+    text: Zekat
+    feedback: Zekat este dania.
+    misconception: ritualuri-nume
+  - id: b
+    text: Hac
+  - id: c
+    text: Oruc
+    feedback: Oruc este postul.
+    misconception: ritualuri-nume
+  answer:
+    correct:
+    - b
+  on_correct: Pelerinajul la Mecca se numește Hac.
+  serves:
+  - IV.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Potrivește fiecare ritual cu denumirea lui.
+  items:
+  - id: i1
+    text: Namaz
+  - id: i2
+    text: Oruc
+  - id: i3
+    text: Zekat
+  - id: i4
+    text: Hac
+  categories:
+  - id: c1
+    text: Prosternarea în fața lui Allah
+  - id: c2
+    text: Postul
+  - id: c3
+    text: Dania
+  - id: c4
+    text: Pelerinajul la Mecca
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: Programa asociază Namaz cu prosternarea, Oruc cu postul, Zekat cu dania și Hac cu pelerinajul la Mecca.
+  serves:
+  - IV.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Allah se face cunoscut omului**, clasa a IV-a are tema „Ritualurile de cult se învață de la Profetul Mohammed” și apoi patru ritualuri: Prosternarea în fața lui Allah (Namaz), Postul (Oruc), Dania (Zekat) și Pelerinajul la Mecca (Hac).'
+  serves:
+  - IV.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Cum se numește postul în programă?
+  options:
+  - id: a
+    text: Namaz
+    feedback: Namaz este prosternarea în fața lui Allah.
+  - id: b
+    text: Oruc
+  - id: c
+    text: Zekat
+    feedback: Zekat este dania.
+    misconception: ritualuri-nume
+  answer:
+    correct:
+    - b
+  on_correct: Postul se numește Oruc.
+  serves:
+  - IV.CS.1.2
+serves:
+- IV.CS.1.2

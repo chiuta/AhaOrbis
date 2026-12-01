@@ -1,0 +1,102 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-x-registre-001
+title: Formal sau informal? Alegerea registrului
+concepts:
+- rom.x-variatie-sociala
+misconceptions:
+- id: registru-unic
+  description: Elevul crede că există un singur mod «corect» de a vorbi și că registrul informal este o greșeală, nu o alegere potrivită altei situații.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Scrii o cerere către directorul liceului. Care formulare se potrivește situației?
+  options:
+  - id: a
+    text: „Vă rog să aprobați cererea mea de învoire.”
+  - id: b
+    text: „Hai, dă-mi și mie o învoire, te rog!”
+    feedback: 'Formularea este familiară: potrivită între prieteni, nu într-o cerere oficială.'
+    misconception: registru-unic
+  - id: c
+    text: „Băi, directore, aprobă-mi odată cererea!”
+    feedback: Adresarea este nepotrivită într-un context oficial.
+  answer:
+    correct:
+    - a
+  on_correct: Într-un context oficial se folosește registrul formal.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Împarte enunțurile după registrul în care sunt formulate.
+  items:
+  - id: i1
+    text: „Vă mulțumesc pentru atenția acordată.”
+  - id: i2
+    text: „Mersi mult, ne vedem mâine!”
+  - id: i3
+    text: „Solicit reprogramarea examenului.”
+  - id: i4
+    text: „Hai că mă grăbesc, pa!”
+  categories:
+  - id: c1
+    text: Registru formal
+  - id: c2
+    text: Registru informal
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Registrul formal se folosește în limbajul oficial, iar cel informal în conversația familiară.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.1
+  prompt: '**Registrul limbii** este alegerea modului de exprimare în funcție de situația de comunicare. **Registrul formal** apare în limbajul academic și în discursul public; **registrul informal** apare în conversația familiară și colocvială. Niciunul nu este greșit în sine: contează potrivirea cu **scopul, interlocutorul și contextul**.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Îi scrii un mesaj unui prieten apropiat și începi cu „Vă informez că am ajuns acasă.” Ce observi?
+  options:
+  - id: a
+    text: Registrul formal nu se potrivește situației
+  - id: b
+    text: Mesajul este mai corect, deci mai bun
+    feedback: 'Corectitudinea nu înseamnă potrivire: registrul trebuie adaptat interlocutorului.'
+    misconception: registru-unic
+  - id: c
+    text: Nu contează registrul într-un mesaj scris
+    feedback: Registrul contează în orice mesaj, scris sau oral.
+  answer:
+    correct:
+    - a
+  on_correct: Registrul se alege după situație și interlocutor.
+  review_card: true
+serves:
+- X.CS.3.1

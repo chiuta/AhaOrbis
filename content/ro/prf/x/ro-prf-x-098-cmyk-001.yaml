@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-prf-cs-poligrafie-98-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-prf-x-098-cmyk-001
+title: 'Culorile primare în tipar: C, M, Y, K'
+concepts:
+- prf.098x-d1-1
+misconceptions:
+- id: rgb-cmyk
+  description: Elevul confundă modelul aditiv (RGB, ecran) cu cel subtractiv (CMYK, tipar).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Ce culori de bază folosește tiparul în policromie (CMYK)?
+  options:
+  - id: a
+    text: Cian, magenta, galben și negru
+  - id: b
+    text: Roșu, verde și albastru
+    feedback: Acestea sunt culorile modelului aditiv, folosit pe ecrane.
+    misconception: rgb-cmyk
+  - id: c
+    text: Alb, gri și negru
+    feedback: Acestea nu sunt culorile de bază ale policromiei.
+  answer:
+    correct:
+    - a
+  on_correct: 'CMYK: cian, magenta, galben (yellow) și negru (key).'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Potrivește modelul de culoare cu utilizarea lui.
+  left:
+  - id: l1
+    text: RGB
+  - id: l2
+    text: CMYK
+  - id: l3
+    text: Pantone (culori speciale)
+  right:
+  - id: r1
+    text: ecrane
+  - id: r2
+    text: tipar
+  - id: r3
+    text: tipar cu cerneluri pre-amestecate, pentru culori exacte
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: RGB este modelul aditiv (ecrane); CMYK este modelul subtractiv (tipar).
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Sinteza subtractivă** (CMYK) amestecă pigmenți: cian, magenta, galben și negru pentru contrast. **Sinteza aditivă** (RGB) combină lumini colorate pe ecran.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: De ce se adaugă negrul (K) la cian, magenta și galben?
+  options:
+  - id: a
+    text: Pentru un negru curat și contrast
+  - id: b
+    text: Pentru a mări luminozitatea
+    feedback: Negrul închide tonurile.
+  - id: c
+    text: Pentru că cele trei culori nu se pot amesteca
+    feedback: Se pot amesteca, dar negrul rezultat nu este suficient de intens.
+  answer:
+    correct:
+    - a
+  on_correct: Negrul (K) îmbunătățește contrastul.
+  review_card: true
+serves:
+- X.CS.1.1

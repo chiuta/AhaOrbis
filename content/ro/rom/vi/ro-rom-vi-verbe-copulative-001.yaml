@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rom-gimnaziu-vi
+grade: VI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rom-vi-verbe-copulative-001
+title: 'Verbe copulative: când „a ajunge” nu înseamnă „a sosi”'
+concepts:
+- rom.d4-3
+misconceptions:
+- id: copulativ-sens
+  description: Elevul consideră copulativ orice verb urmat de un adjectiv sau confundă „a ajunge” (a deveni) cu „a ajunge” (a sosi).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.4.1
+  difficulty: 1
+  prompt: În care enunț apare un verb **copulativ**?
+  options:
+  - id: a
+    text: Maria a cântat frumos.
+    feedback: '„A cânta” are sens de sine stătător: este verb predicativ.'
+    misconception: copulativ-sens
+  - id: b
+    text: Maria a devenit doctoriță.
+  - id: c
+    text: Maria a plecat devreme.
+    feedback: „A pleca” este verb predicativ.
+  answer:
+    correct:
+    - b
+  on_correct: „A deveni” are nevoie de un nume predicativ („doctoriță”).
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.4.1
+  difficulty: 2
+  prompt: În care enunț este „a ajunge” verb **copulativ**?
+  options:
+  - id: a
+    text: Fratele meu a ajuns acasă.
+    feedback: 'Aici „a ajunge” înseamnă „a sosi”: verb predicativ.'
+    misconception: copulativ-sens
+  - id: b
+    text: Fratele meu a ajuns inginer.
+  - id: c
+    text: Fratele meu a ajuns la timp.
+    feedback: 'Tot „a sosi”: verb predicativ.'
+  answer:
+    correct:
+    - b
+  on_correct: „A ajunge” înseamnă „a deveni” doar în „a ajuns inginer”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.4.1
+  prompt: '**Verbele copulative** (a fi, a deveni, a ajunge, a ieși, a se face, a părea, a rămâne, a însemna) nu au sens complet: formează predicatul împreună cu un nume predicativ.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.4.1
+  difficulty: 2
+  prompt: Care enunț conține un verb copulativ?
+  options:
+  - id: a
+    text: Cartea pare interesantă.
+  - id: b
+    text: Cartea stă pe masă.
+    feedback: „A sta” este verb predicativ.
+  - id: c
+    text: Cartea a căzut.
+    feedback: „A cădea” este verb predicativ.
+  answer:
+    correct:
+    - a
+  on_correct: '„Pare” cere un nume predicativ: „interesantă”.'
+  review_card: true
+serves:
+- VI.CS.4.1

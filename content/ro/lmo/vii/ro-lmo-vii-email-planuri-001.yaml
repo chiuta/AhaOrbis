@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Modern-language lesson: needs review by a native speaker or authorised teacher of the language.
+schema: heurion/lesson@0.2
+id: ro-lmo-vii-email-planuri-001
+title: Răspunde la un e-mail cu planuri (exemple în engleză)
+lang: ro
+programme: ro-lmo-gimnaziu-vii
+grade: VII
+concepts:
+- lmo.l1-vii-d3-1
+serves:
+- VII.CS.3.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu urmărește ordinea activităților din mesaj sau combină „be going to” cu un adverb de timp trecut.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.3.3
+  difficulty: 1
+  prompt: 'E-mail: *On Saturday we are going to visit the zoo. Then we are going to eat pizza. Do you want to come? Tom.* Ce fac prietenii întâi?'
+  options:
+  - id: a
+    text: Vizitează zoo
+  - id: b
+    text: Mănâncă pizza
+    feedback: „Then” arată că pizza vine după zoo.
+    misconception: ordine
+  - id: c
+    text: Rămân acasă
+    feedback: Textul nu spune asta.
+  answer:
+    correct:
+    - a
+  on_correct: Întâi zoo, apoi pizza.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - VII.CS.3.3
+  difficulty: 2
+  prompt: Potrivește expresiile din e-mail cu sensul lor.
+  left:
+  - id: l1
+    text: We are going to visit
+  - id: l2
+    text: Then
+  - id: l3
+    text: Do you want to come?
+  - id: l4
+    text: See you on Saturday
+  right:
+  - id: r1
+    text: Avem de gând să vizităm
+  - id: r2
+    text: Apoi
+  - id: r3
+    text: Vrei să vii?
+  - id: r4
+    text: Ne vedem sâmbătă
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Aceste expresii apar des în e-mailuri despre planuri.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.3.3
+  prompt: 'Planurile se exprimă cu **be going to + verb**: *We are going to visit the zoo.* Cuvintele *first, then, after that* arată ordinea activităților. Înainte de răspuns, află ce întrebare ți s-a pus.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.3.3
+  difficulty: 1
+  prompt: Care răspuns este potrivit pentru invitația lui Tom?
+  options:
+  - id: a
+    text: Yes, I would love to come! See you on Saturday.
+  - id: b
+    text: I am going to the zoo yesterday.
+    feedback: „Yesterday” este trecut; nu se potrivește cu „going to”.
+    misconception: ordine
+  - id: c
+    text: Saturday is a day.
+    feedback: Nu răspunde la invitație.
+  answer:
+    correct:
+    - a
+  on_correct: Răspunsul acceptă invitația și confirmă ziua.
+  review_card: true

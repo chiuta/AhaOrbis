@@ -1,0 +1,210 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-didactica-artelor-nonformal-063-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Didactica din domeniul arte (educație nonformală), clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 063: Programa școlară pentru disciplina Didactica din domeniul arte (educație nonformală), clasa a XI-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_063_Didactica_din_domeniul_arte_ClXI_CS_Pedagogic_Pedagogia_educa%C8%9Biei_nonformale.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full (pdftotext, 2026-11-30) from annex 063 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them. Hours per week added from the annex presentation note: time budget of 1 hour/week."
+competente_generale:
+- id: CG.1
+  text: Proiectează activități artistice pentru diferite categorii de educabili din domeniul activităților nonformale, adaptate nevoilor de învățare ale acestora
+- id: CG.2
+  text: Evaluează activități artistice, derulate pentru diferite categorii de educabili participanți în activități nonformale
+- id: CG.3
+  text: Utilizează critic și responsabil resurse educaționale variate, pentru învățarea și dezvoltarea beneficiarilor educației nonformale
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Elaborează activități nonformale adaptate caracteristicilor diferitelor categorii de educabili, prin arte
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Selectează strategii specifice artelor pentru proiectarea activităților nonformale în funcție de nevoile de învățare
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Argumentează structura activităților nonformale proiectate în raport cu obiectivele educaționale vizate în domeniul artelor
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Analizează activitățile nonformale elaborate, în raport cu caracteristicile educabililor și adecvarea strategiilor utilizate specifice artelor
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Apreciază eficiența activităților nonformale proiectate pentru activitățile artistice, în funcție de atingerea obiectivelor educaționale și de nevoile de învățare ale grupului țintă.
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Justifică calitatea activităților nonformale realizate, prin raportare la criterii pedagogice și la coerența dintre obiective, conținuturi și metode, în cadrul domeniului arte
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Selectează resurse educaționale variate în funcție de obiectivele învățării pentru beneficiarii activităților nonformale, în concordanță cu particularitățile acestora.
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Analizează critic resursele educaționale utilizate, din perspectiva relevanței, accesibilității și corectitudinii informațiilor pentru beneficiari
+domenii:
+- id: D1
+  area: om-societate
+  title: Proiectarea activităților artistice nonformale
+  items:
+  - Conceperea și adaptarea atelierelor și micro-proiectelor pentru diferite grupe de vârstă
+  - Elaborarea fișelor de activitate și a scenariilor pedagogice
+- id: D2
+  area: om-societate
+  title: Strategii și metode didactice în activitățile artistice
+  items:
+  - Alegerea strategiilor pentru activități vizual-plastice, muzicale, teatrale
+  - Integrarea jocului, cooperării și explorării
+- id: D3
+  area: om-societate
+  title: Evaluarea activităților artistice nonformale
+  items:
+  - Metode alternative de evaluare
+  - Rubrici, fișe de observație, portofolii, jurnale reflexive
+- id: D4
+  area: om-societate
+  title: Resurse educaționale în activitățile artistice nonformale
+  items:
+  - Selectarea responsabilă a materialelor și instrumentelor artistice
+  - Norme etice și drepturi de autor
+- id: D5
+  area: om-societate
+  title: Planificarea activităților artistice nonformale
+  items:
+  - Organizarea atelierelor și micro-proiectelor pe etape
+- id: D6
+  area: om-societate
+  title: Evaluarea progresului și implicării în activitățile artistice
+  items:
+  - Observație, portofoliu, feedback, autoevaluare și interevaluare
+concepte:
+- id: ped.v3a063xi-d1-1
+  domain: D1
+  title: Conceperea și adaptarea atelierelor și micro-proiectelor pentru diferite grupe de vârstă
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  - XI.CS.2.2
+  - XI.CS.3.1
+  covers:
+  - D1.1
+- id: ped.v3a063xi-d1-2
+  domain: D1
+  title: Elaborarea fișelor de activitate și a scenariilor pedagogice
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  - XI.CS.2.3
+  - XI.CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a063xi-d1-1
+- id: ped.v3a063xi-d2-1
+  domain: D2
+  title: Alegerea strategiilor pentru activități vizual-plastice, muzicale, teatrale
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  - XI.CS.2.2
+  - XI.CS.3.1
+  covers:
+  - D2.1
+- id: ped.v3a063xi-d2-2
+  domain: D2
+  title: Integrarea jocului, cooperării și explorării
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  - XI.CS.2.3
+  - XI.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a063xi-d2-1
+- id: ped.v3a063xi-d3-1
+  domain: D3
+  title: Metode alternative de evaluare
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  - XI.CS.2.2
+  - XI.CS.3.1
+  covers:
+  - D3.1
+- id: ped.v3a063xi-d3-2
+  domain: D3
+  title: Rubrici, fișe de observație, portofolii, jurnale reflexive
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  - XI.CS.2.3
+  - XI.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a063xi-d3-1
+- id: ped.v3a063xi-d4-1
+  domain: D4
+  title: Selectarea responsabilă a materialelor și instrumentelor artistice
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.3
+  - XI.CS.2.2
+  - XI.CS.3.1
+  covers:
+  - D4.1
+- id: ped.v3a063xi-d4-2
+  domain: D4
+  title: Norme etice și drepturi de autor
+  serves:
+  - XI.CS.1.2
+  - XI.CS.2.1
+  - XI.CS.2.3
+  - XI.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v3a063xi-d4-1
+- id: ped.v3a063xi-d5-1
+  domain: D5
+  title: Organizarea atelierelor și micro-proiectelor pe etape
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  - XI.CS.1.3
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  - XI.CS.3.1
+  - XI.CS.3.2
+  covers:
+  - D5.1
+- id: ped.v3a063xi-d6-1
+  domain: D6
+  title: Observație, portofoliu, feedback, autoevaluare și interevaluare
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  - XI.CS.1.3
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.2.3
+  - XI.CS.3.1
+  - XI.CS.3.2
+  covers:
+  - D6.1

@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-clarinet-258-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-clarinet-258-001
+title: 'Structura programei: Clarinet, clasa a X-a'
+concepts:
+- ins.clarinet-258-x-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: 'La planificarea unei teme de Clarinet pentru clasa a X-a, trebuie precizată competența generală vizată de X.CS.1.1: «Aplică tehnici interpretative variate (articulare, frazare, dinamică) în funcție de genul și stilul muzical abordat». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: 'Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate'
+    feedback: Textul indică CG.2, dar în programa clasei a X-a competența X.CS.1.1 aparține lui CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: 'Niciuna: competența specifică nu se leagă de vreo competență generală'
+    feedback: Programa de Clarinet (clasa a X-a) nu lasă competențe specifice nelegate; X.CS.1.1 aparține lui CG.1.
+  - id: c
+    text: 'Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale'
+  answer:
+    correct:
+    - c
+  on_correct: 'Pentru Clarinet, clasa a X-a, X.CS.1.1 contribuie la CG.1: «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: 'Pregătești anul final de studiu la Clarinet (clasa a X-a) și verifici cum se leagă X.CS.1.2 («Analizează structura formală și limbajul muzical al pieselor studiate, identificând relațiile dintre teme, tonalități și fraze») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: 'Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate'
+    feedback: CG.2 este o altă competență generală a programei de Clarinet; X.CS.1.2 rămâne legată de CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: 'Niciuna: competența specifică nu se leagă de vreo competență generală'
+    feedback: Orice competență specifică din programa de Clarinet are o competență generală; pentru X.CS.1.2 aceasta este CG.1.
+  - id: c
+    text: 'Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale'
+  answer:
+    correct:
+    - c
+  on_correct: 'La Clarinet, în clasa a X-a, X.CS.1.2 este legată de CG.1, adică «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.3
+  prompt: 'Pentru **Clarinet** (clasa a X-a) programa îmbină 2 competențe generale cu 6 competențe specifice; conținutul se așază în 7 domenii de conținut (D1–D7). Exemplu de legătură: X.CS.1.3, «Manifestă control sonor și expresivitate prin utilizarea conștientă a elementelor de limbaj muzical», aparține lui CG.1. În planificarea unei teme, pornești de la domeniu și ajungi la competențele exersate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.3
+  difficulty: 3
+  prompt: 'Programa de Clarinet (clasa a X-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează X.CS.1.3, «Manifestă control sonor și expresivitate prin utilizarea conștientă a elementelor de limbaj muzical»?'
+  options:
+  - id: a
+    text: 'Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate'
+    feedback: CG.2 acoperă alt aspect al pregătirii la Clarinet; competența «Manifestă control sonor și expresivitate prin utilizarea conștientă a elementelor de limbaj muzical» este sub CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: 'Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale'
+  - id: c
+    text: 'Niciuna: competența specifică nu se leagă de vreo competență generală'
+    feedback: La Clarinet (clasa a X-a) nu există competențe specifice fără competență generală; X.CS.1.3 se leagă de CG.1.
+  answer:
+    correct:
+    - b
+  on_correct: 'X.CS.1.3 se află sub CG.1, «Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale», în programa de Clarinet a clasei a X-a.'
+  review_card: true
+serves:
+- X.CS.1.1
+- X.CS.1.2
+- X.CS.1.3

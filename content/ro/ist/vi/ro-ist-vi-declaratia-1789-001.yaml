@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-ist-vi-declaratia-1789-001
+title: Declarația drepturilor omului și cetățeanului
+lang: ro
+programme: ro-ist-gimnaziu-vi
+grade: VI
+concepts:
+- ist.d3-3
+serves:
+- VI.CS.3.3
+- VI.CS.4.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: declaratie-an
+  description: Elevul confundă Declarația din 1789 cu cea din 1948.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.3.3
+  difficulty: 1
+  prompt: 'Declarația drepturilor omului și cetățeanului a fost adoptată în Franța în anul:'
+  options:
+  - id: a
+    text: '1789'
+  - id: b
+    text: '1848'
+    feedback: Este anul revoluțiilor europene.
+  - id: c
+    text: '1948'
+    feedback: În 1948 a fost adoptată Declarația Universală a Drepturilor Omului de către ONU, nu cea franceză.
+    misconception: declaratie-an
+  answer:
+    correct:
+    - a
+  on_correct: Declarația a fost adoptată în 1789, în timpul Revoluției franceze.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VI.CS.4.2
+  difficulty: 2
+  prompt: Care idee este centrală în Declarație?
+  options:
+  - id: a
+    text: puterea regelui este nelimitată
+    feedback: Declarația limitează puterea absolută.
+  - id: b
+    text: privilegiile nobilimii sunt ereditare
+    feedback: Declarația respinge privilegiile ereditare.
+  - id: c
+    text: oamenii se nasc liberi și egali în drepturi
+  answer:
+    correct:
+    - c
+  on_correct: Declarația proclamă libertatea și egalitatea în drepturi.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.3.3
+  prompt: În **1789**, Declarația proclamă **libertatea**, **egalitatea în fața legii** și **suveranitatea națiunii**; ea a influențat constituțiile moderne.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.3.3
+  difficulty: 2
+  prompt: Care a fost un efect al ideilor iluministe asupra revoluțiilor?
+  options:
+  - id: a
+    text: au susținut puterea absolută a monarhului
+    feedback: Iluminismul a criticat absolutismul.
+  - id: b
+    text: au susținut drepturile și separarea puterilor
+  - id: c
+    text: au oprit tiparul și circulația cărților
+    feedback: Tiparul a contribuit la difuzarea ideilor.
+  answer:
+    correct:
+    - b
+  on_correct: Ideile iluministe despre drepturi și separarea puterilor au inspirat revoluțiile.
+  review_card: true

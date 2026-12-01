@@ -1,0 +1,727 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-constructii-92-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Construcții, instalații și lucrări publice, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 92: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Construcții, instalații și lucrări publice (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_092_Constructii%20ILP_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 92 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 4 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (56 content headings in 4 module domains, extracted automatically from the text layer, sub-items, resource lists and methodological suggestions dropped, items cut at about 170 characters; the assignment of headings to modules follows the order of the tables and may be imperfect). Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision. Repaired on 2026-12-01 against the plain text of the annex: D3.3 restored to the source wording (a) direct methods with the instrument list, b) indirect methods); module II restored to the source order (the colour-code heading follows the legend heading across the page break) and completed with the three headings missing from the first extraction (Reprezentarea convențională a instalațiilor; Întocmirea planurilor și schemelor de instalații; Eficiență energetică și soluții sustenabile în desen); modules III and IV completed with the content headings that follow the earlier extraction in the source table (measurements of building elements, quantities of works, SSM/PSI norms, reception minutes; probes, quantities of materials, quality requirements, SSM/PSI norms), so the 56-heading count above no longer applies. The 'a)'/'b)' enumerators of the source remain inside items and make the validator's parenthesis check warn; this is not a cut item. Second-pass re-verification (2026-12-01): the content tables of the four modules were compared against the PDF text; the split of the 'Tipuri de formate standardizate' row into two items was undone (one table row; the source parenthesis is closed after 'SR EN 1992-1-1'), the concept-to-CS links now follow the module of each domain (D1 to Modulul I ... D4 to Modulul IV) instead of a rotation, and CG.3 names URÎ 4 (module IV belongs to the same URÎ as module III). Counts after the 2026-12-01 re-verification: 4 domains, 67 content items, 67 concepts, 4 specific competences."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 3: Utilizarea reprezentărilor convenționale în scopul realizării lucrărilor de construcții, instalații și lucrări publice'
+- id: CG.2
+  text: 'URÎ 4: Realizarea măsurătorilor specifice construcțiilor, instalațiilor și lucrărilor publice'
+- id: CG.3
+  text: 'URÎ 4: Realizarea măsurătorilor specifice construcțiilor, instalațiilor și lucrărilor publice (Modulul IV)'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Desen pentru construcții și lucrări publice (104 ore pe an)'
+- id: X.CS.1.2
+  cg: CG.1
+  text: 'Modulul II: Desen pentru instalații (52 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul III: Măsurători în construcții și lucrări publice (52 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul IV: Măsurători în instalații (52 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Desen pentru construcții și lucrări publice'
+  items:
+  - Importanța desenului de construcții și lucrări publice
+  - Standarde utilizate pentru reprezentările convenționale în scopul realizării lucrărilor specifice de construcții și lucrări publice
+  - Tipuri de formate standardizate, conform (SR EN 1990 și în SR EN 1992-1-1), simboluri, scrierea standardizată, dimensiuni specifice realizării reprezentărilor convenționale în domeniul construcții și lucrări publice
+  - Tipuri de linii utilizate pentru realizarea reprezentărilor convenționale specifice domeniului construcții și lucrări publice, conform (SR ISO 128)
+  - Construcții geometrice
+  - Cotarea în desenul de construcții și lucrări publice
+  - Chenarul și indicatorul utilizate în desenul tehnic de construcții
+  - Semne convenționale pentru reprezentarea materialelor de construcții și lucrări publice, care conduc și la eficiențe energetice și la soluții sustenabile a clădirilor
+  - Culori convenționale utilizate la planurile generale de arhitectură
+  - 'Reprezentări convenționale pentru: elemente de construcție din lemn; elemente de zidări; elemente de construcție din beton și beton armat; elemente de construcții metalice; elemente de tâmplărie; izolații în construcții; elemente de căi de comunicație'
+  - Scări de reprezentare specifice desenelor pentru lucrări de construcții și lucrări publice
+  - Schița de proiect/ Schița de releveu -definiții
+  - 'Reprezentări la scară (ale planurilor simple pentru construcții parter: plan parter, secțiune transversală, plan învelitoare, fațade; ale profilelor transversale pentru lucrări publice: drumuri, căi ferate)'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Desen pentru instalații'
+  items:
+  - Fundamentele desenului tehnic aplicat instalațiilor
+  - Rolul desenului tehnic în activitatea instalatorului (proiectare–execuție–recepție)
+  - 'Instrumente clasice și digitale de desen: AutoCAD, 3DHome'
+  - Construcții geometrice aplicate în instalații
+  - Standarde și reguli generale de reprezentare
+  - Formate, scări de reprezentare a desenelor și plierea desenelor (SR EN ISO 5457); alegerea scării potrivite pentru reprezentarea unui desen de instalații
+  - Tipuri de linii și grosimi (SR ISO 128)
+  - Chenarul și indicatorul pentru desenul de construcții
+  - Norme și reguli de cotare (SR ISO 129:2014)
+  - Cote de nivel și cotarea in plan
+  - Cotarea conductelor-lungime, diametre, grosime
+  - Indicații tehnologice pe desen
+  - Noțiuni de legendă tehnică și note explicative
+  - Coduri de culoare, semne convenționale, simboluri și notații comune pentru fluide transportate
+  - 'Reprezentarea convențională a instalațiilor: A. Instalații sanitare: alimentare cu apă și canalizare; semne convenționale pentru obiecte sanitare - reprezentare în plan și în schemă; B. Instalații gaze naturale: semne convenționale plan și schema izometrică; reguli de trasare și poziționare; marcaje de siguranță; C. Instalații termice și HVAC: semne convenționale reprezentare în plan și schema: corpuri de încălzire, conducte de agent termic, canale de aer, armături de închidere și siguranță, distribuitoare, utilaje, centrale, pompe, filtre baterii de încălzire/ răcire, ventilatoare, compresoare; elemente de reglaj și echilibrare; interpretarea informațiilor tehnice dintr-un plan de instalații'
+  - 'Întocmirea planurilor și schemelor de instalații: plan parter/ etaj; corelarea planului de instalații cu planul de arhitectură; schema coloanelor; schema axonometrică (izometrică); releveul instalației existente; aplicații: planul instalației de alimentare cu apă caldă și rece pentru o baie, schema coloanelor de canalizare, schema coloanelor de apă caldă și rece, releveu după o instalație reală din școală, citirea desenului, diferența dintre desenul de execuție și schiță de șantier'
+  - 'Eficiență energetică și soluții sustenabile în desen: reprezentarea izolațiilor; reprezentarea contoarelor și armăturilor de reglaj; pompe de căldură – reprezentare schematică; organizarea traseelor pentru reducerea pierderilor'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Măsurători în construcții și lucrări publice'
+  items:
+  - 'Unități de măsură pentru mărimi fizice: masă, volum, suprafață'
+  - 'Calcule simple pentru aflarea: lungimii, ariei, perimetrului, masei, volumului/ volumelor terasamentelor, ariei desfășurate'
+  - 'Metode și mijloace de măsurare: a) Metode directe pentru măsurarea de: dimensiuni (lungimi, lățimi, grosimi, înălțimi), diametre, unghiuri, planeități, cotelor de nivel, maselor cu ajutorul instrumentelor de măsurat: metru, panglica, ruleta, riglă gradată flexibilă, colțare; echere; compas; șubler, micrometru, raportor, goniometru, nivela clasică, nivelă digitală, riglă pentru verificarea planeității, teodolit, nivela cu laser, cântar electronic; b) Metode indirecte pentru măsurare de perimetre, suprafețe, volume, pante cu ajutorul formulelor de calcul corespunzătoare'
+  - Abateri și erori de măsurare
+  - Erori de măsurare-definiție
+  - Clasificare
+  - Evaluarea erorilor
+  - Eroarea absolută (Ea) - definiție
+  - Eroarea relativă (Er) - definiție
+  - Corecția - definiție
+  - Cauze principale ale erorilor de măsurare
+  - Abateri admisibile a măsurătorilor din teren față de cele din proiect a lucrărilor de construcții și lucrări publice
+  - Înregistrarea măsurătorilor în registru de intrări
+  - Eșantionarea elementelor de măsurat
+  - 'Măsurări a elementelor de construcții: lungimi, diametre, unghiuri, cote de nivel, mase, număr de bucăți etc./ calculul de perimetre, suprafețe, volume, greutăți și utilizarea corectă a unităților de măsură corespunzătoare'
+  - 'Măsurători și calcule pentru determinarea cantităților de lucrări, pentru cotarea și executarea releveelor la: lucrări de terasamente; lucrări de betoane; lucrări de zidărie; lucrări de finisaje; lucrări de izolații; lucrări pentru construcții metalice; lucrări de tâmplărie'
+  - Norme SSM și PSI specifice activităților de măsurări din domeniul lucrărilor de construcții și lucrări publice
+  - Procesul verbal de recepție calitativă și cantitativă a măsurătorilor; Registrul de intrări
+- id: D4
+  area: Tehnologii
+  title: 'Modulul IV: Măsurători în instalații'
+  items:
+  - Mărimi fizice și unități de măsură utilizate în instalații/ execuție și exploatare
+  - Metode și mijloace de măsurare
+  - Aparate de măsurare – verificarea parametrilor (Indicativ C56-02)
+  - Manometru, debitmetru, contor, termocuplu, furtun de nivel
+  - Camera de termoviziune
+  - Detector gaze
+  - Termometrele non contact
+  - Precizia și verificarea măsurătorilor
+  - Verificarea parametrilor specifici instalațiilor prin eșantionarea obiectelor de măsurat
+  - 'Defecte calitative de formă și mărime pentru: 1. materiale din oțel, fontă (fitinguri, țevi); documentație tehnică specifică; 2. materiale nemetalice – cupru, materiale plastice, materiale din fibră de sticlă (piese de legătură, tuburi)'
+  - Documentație tehnică specifică
+  - Determinarea mărimilor specifice lucrărilor de instalații
+  - 'Măsurarea dimensiunilor: lungimi, adâncimi, unghiuri, distanțe, cote de montaj, diametre, măsurarea rezistenței la izolație'
+  - 'Parametri funcționali: debit, presiune, temperatură, pierderilor de energie, viteze de circulație a fluidului, măsurarea vibrațiilor, nivelului de zgomot'
+  - Probe hidraulice, debit ventilare
+  - Măsurători și calcule pentru rezultate finale
+  - 'Măsurători și calcule pentru cantități de materiale specifice lucrărilor de: alimentare cu apă (branșamente de apă, stații de pompare, rezervoare de hidrofor, instalații de combatere a incendiilor); canalizare; instalații de încălzire, instalații care utilizează surse regenerabile; ventilare și condiționare a aerului'
+  - 'Cerințe de calitate a lucrărilor de instalații: 1. Verificări de calitate: probe specifice de presiune, etanșeitate și eficacitate, verificarea sudurilor; 2. Procese verbale de recepție a lucrărilor de instalații'
+  - 'Norme SSM și PSI specifice lucrărilor: canalizare; instalații de încălzire, instalații care utilizează surse regenerabile; ventilare și condiționare a aerului'
+concepte:
+- id: prf.092x-d1-1
+  domain: D1
+  title: Importanța desenului de construcții și lucrări publice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.092x-d1-2
+  domain: D1
+  title: Standarde utilizate pentru reprezentările convenționale în scopul realizării lucrărilor specifice de construcții și lucrări publice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.092x-d1-1
+- id: prf.092x-d1-3
+  domain: D1
+  title: Tipuri de formate standardizate, conform (SR EN 1990 și în SR EN 1992-1-1), simboluri, scrierea standardizată, dimensiuni specifice realizării
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.092x-d1-2
+- id: prf.092x-d1-4
+  domain: D1
+  title: Tipuri de linii utilizate pentru realizarea reprezentărilor convenționale specifice domeniului construcții și lucrări publice, conform (SR ISO 128)
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.092x-d1-3
+- id: prf.092x-d1-5
+  domain: D1
+  title: Construcții geometrice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.092x-d1-4
+- id: prf.092x-d1-6
+  domain: D1
+  title: Cotarea în desenul de construcții și lucrări publice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - prf.092x-d1-5
+- id: prf.092x-d1-7
+  domain: D1
+  title: Chenarul și indicatorul utilizate în desenul tehnic de construcții
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.7
+  prerequisites:
+  - prf.092x-d1-6
+- id: prf.092x-d1-8
+  domain: D1
+  title: Semne convenționale pentru reprezentarea materialelor de construcții și lucrări publice, care conduc și la eficiențe energetice și la soluții sustenabile a clădirilor
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.8
+  prerequisites:
+  - prf.092x-d1-7
+- id: prf.092x-d1-9
+  domain: D1
+  title: Culori convenționale utilizate la planurile generale de arhitectură
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.9
+  prerequisites:
+  - prf.092x-d1-8
+- id: prf.092x-d1-10
+  domain: D1
+  title: Reprezentări convenționale pentru
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.10
+  prerequisites:
+  - prf.092x-d1-9
+- id: prf.092x-d1-11
+  domain: D1
+  title: 'Scări de reprezentare specifice desenelor pentru lucrări de construcții și lucrări publice'
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.11
+  prerequisites:
+  - prf.092x-d1-10
+- id: prf.092x-d1-12
+  domain: D1
+  title: Schița de proiect/ Schița de releveu -definiții
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.12
+  prerequisites:
+  - prf.092x-d1-11
+- id: prf.092x-d1-13
+  domain: D1
+  title: Reprezentări la scară (ale planurilor simple pentru construcții parter
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.13
+  prerequisites:
+  - prf.092x-d1-12
+- id: prf.092x-d2-1
+  domain: D2
+  title: Fundamentele desenului tehnic aplicat instalațiilor
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.1
+- id: prf.092x-d2-2
+  domain: D2
+  title: Rolul desenului tehnic în activitatea instalatorului (proiectare–execuție–recepție)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.092x-d2-1
+- id: prf.092x-d2-3
+  domain: D2
+  title: 'Instrumente clasice și digitale de desen: AutoCAD, 3DHome'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.092x-d2-2
+- id: prf.092x-d2-4
+  domain: D2
+  title: 'Construcții geometrice aplicate în instalații'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.092x-d2-3
+- id: prf.092x-d2-5
+  domain: D2
+  title: Standarde și reguli generale de reprezentare
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.092x-d2-4
+- id: prf.092x-d2-6
+  domain: D2
+  title: Formate, scări de reprezentare a desenelor și plierea desenelor (SR EN ISO 5457); alegerea scării potrivite pentru reprezentarea unui desen de instalații
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.6
+  prerequisites:
+  - prf.092x-d2-5
+- id: prf.092x-d2-7
+  domain: D2
+  title: Tipuri de linii și grosimi (SR ISO 128)
+  serves:
+  - X.CS.1.2
+  - X.CS.1.1
+  covers:
+  - D2.7
+  prerequisites:
+  - prf.092x-d2-6
+- id: prf.092x-d2-8
+  domain: D2
+  title: Chenarul și indicatorul pentru desenul de construcții
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.8
+  prerequisites:
+  - prf.092x-d2-7
+- id: prf.092x-d2-9
+  domain: D2
+  title: Norme și reguli de cotare (SR ISO 129:2014)
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.9
+  prerequisites:
+  - prf.092x-d2-8
+- id: prf.092x-d2-10
+  domain: D2
+  title: Cote de nivel și cotarea in plan
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.10
+  prerequisites:
+  - prf.092x-d2-9
+- id: prf.092x-d2-11
+  domain: D2
+  title: Cotarea conductelor-lungime, diametre, grosime
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.11
+  prerequisites:
+  - prf.092x-d2-10
+- id: prf.092x-d2-12
+  domain: D2
+  title: Indicații tehnologice pe desen
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.12
+  prerequisites:
+  - prf.092x-d2-11
+- id: prf.092x-d2-13
+  domain: D2
+  title: Noțiuni de legendă tehnică și note explicative
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.13
+  prerequisites:
+  - prf.092x-d2-12
+- id: prf.092x-d2-14
+  domain: D2
+  title: Coduri de culoare, semne convenționale, simboluri și notații comune pentru fluide transportate
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.14
+  prerequisites:
+  - prf.092x-d2-13
+- id: prf.092x-d2-15
+  domain: D2
+  title: 'Reprezentarea convențională a instalațiilor'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.15
+  prerequisites:
+  - prf.092x-d2-14
+- id: prf.092x-d2-16
+  domain: D2
+  title: 'Întocmirea planurilor și schemelor de instalații'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.16
+  prerequisites:
+  - prf.092x-d2-15
+- id: prf.092x-d2-17
+  domain: D2
+  title: 'Eficiență energetică și soluții sustenabile în desen'
+  serves:
+  - X.CS.1.2
+  covers:
+  - D2.17
+  prerequisites:
+  - prf.092x-d2-16
+- id: prf.092x-d3-1
+  domain: D3
+  title: 'Unități de măsură pentru mărimi fizice: masă, volum, suprafață'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.1
+- id: prf.092x-d3-2
+  domain: D3
+  title: 'Calcule simple pentru aflarea: lungimii, ariei, perimetrului, masei, volumului/ volumelor terasamentelor, ariei desfășurate'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.092x-d3-1
+- id: prf.092x-d3-3
+  domain: D3
+  title: 'Metode și mijloace de măsurare'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.092x-d3-2
+- id: prf.092x-d3-4
+  domain: D3
+  title: Abateri și erori de măsurare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.092x-d3-3
+- id: prf.092x-d3-5
+  domain: D3
+  title: Erori de măsurare-definiție
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.092x-d3-4
+- id: prf.092x-d3-6
+  domain: D3
+  title: Clasificare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.092x-d3-5
+- id: prf.092x-d3-7
+  domain: D3
+  title: Evaluarea erorilor
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.092x-d3-6
+- id: prf.092x-d3-8
+  domain: D3
+  title: Eroarea absolută (Ea) - definiție
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.092x-d3-7
+- id: prf.092x-d3-9
+  domain: D3
+  title: Eroarea relativă (Er) - definiție
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.092x-d3-8
+- id: prf.092x-d3-10
+  domain: D3
+  title: Corecția - definiție
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.10
+  prerequisites:
+  - prf.092x-d3-9
+- id: prf.092x-d3-11
+  domain: D3
+  title: Cauze principale ale erorilor de măsurare
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.11
+  prerequisites:
+  - prf.092x-d3-10
+- id: prf.092x-d3-12
+  domain: D3
+  title: Abateri admisibile a măsurătorilor din teren față de cele din proiect a lucrărilor de construcții și lucrări publice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.12
+  prerequisites:
+  - prf.092x-d3-11
+- id: prf.092x-d3-13
+  domain: D3
+  title: Înregistrarea măsurătorilor în registru de intrări
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.13
+  prerequisites:
+  - prf.092x-d3-12
+- id: prf.092x-d3-14
+  domain: D3
+  title: Eșantionarea elementelor de măsurat
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.14
+  prerequisites:
+  - prf.092x-d3-13
+- id: prf.092x-d3-15
+  domain: D3
+  title: 'Măsurări a elementelor de construcții'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.15
+  prerequisites:
+  - prf.092x-d3-14
+- id: prf.092x-d3-16
+  domain: D3
+  title: 'Măsurători și calcule pentru determinarea cantităților de lucrări, pentru cotarea și executarea releveelor la'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.16
+  prerequisites:
+  - prf.092x-d3-15
+- id: prf.092x-d3-17
+  domain: D3
+  title: Norme SSM și PSI specifice activităților de măsurări din domeniul lucrărilor de construcții și lucrări publice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.17
+  prerequisites:
+  - prf.092x-d3-16
+- id: prf.092x-d3-18
+  domain: D3
+  title: Procesul verbal de recepție calitativă și cantitativă a măsurătorilor; Registrul de intrări
+  serves:
+  - X.CS.2.1
+  covers:
+  - D3.18
+  prerequisites:
+  - prf.092x-d3-17
+- id: prf.092x-d4-1
+  domain: D4
+  title: Mărimi fizice și unități de măsură utilizate în instalații/ execuție și exploatare
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.1
+- id: prf.092x-d4-2
+  domain: D4
+  title: Metode și mijloace de măsurare
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - prf.092x-d4-1
+- id: prf.092x-d4-3
+  domain: D4
+  title: Aparate de măsurare – verificarea parametrilor (Indicativ C56-02)
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - prf.092x-d4-2
+- id: prf.092x-d4-4
+  domain: D4
+  title: Manometru, debitmetru, contor, termocuplu, furtun de nivel
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.4
+  prerequisites:
+  - prf.092x-d4-3
+- id: prf.092x-d4-5
+  domain: D4
+  title: Camera de termoviziune
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - prf.092x-d4-4
+- id: prf.092x-d4-6
+  domain: D4
+  title: Detector gaze
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.6
+  prerequisites:
+  - prf.092x-d4-5
+- id: prf.092x-d4-7
+  domain: D4
+  title: Termometrele non contact
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.7
+  prerequisites:
+  - prf.092x-d4-6
+- id: prf.092x-d4-8
+  domain: D4
+  title: Precizia și verificarea măsurătorilor
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.8
+  prerequisites:
+  - prf.092x-d4-7
+- id: prf.092x-d4-9
+  domain: D4
+  title: Verificarea parametrilor specifici instalațiilor prin eșantionarea obiectelor de măsurat
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.9
+  prerequisites:
+  - prf.092x-d4-8
+- id: prf.092x-d4-10
+  domain: D4
+  title: 'Defecte calitative de formă și mărime pentru'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.10
+  prerequisites:
+  - prf.092x-d4-9
+- id: prf.092x-d4-11
+  domain: D4
+  title: Documentație tehnică specifică
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.11
+  prerequisites:
+  - prf.092x-d4-10
+- id: prf.092x-d4-12
+  domain: D4
+  title: Determinarea mărimilor specifice lucrărilor de instalații
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.12
+  prerequisites:
+  - prf.092x-d4-11
+- id: prf.092x-d4-13
+  domain: D4
+  title: 'Măsurarea dimensiunilor: lungimi, adâncimi, unghiuri, distanțe, cote de montaj, diametre, măsurarea rezistenței la izolație'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.13
+  prerequisites:
+  - prf.092x-d4-12
+- id: prf.092x-d4-14
+  domain: D4
+  title: 'Parametri funcționali: debit, presiune, temperatură, pierderilor de energie, viteze de circulație a fluidului, măsurarea vibrațiilor, nivelului de zgomot'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.14
+  prerequisites:
+  - prf.092x-d4-13
+- id: prf.092x-d4-15
+  domain: D4
+  title: Probe hidraulice, debit ventilare
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.15
+  prerequisites:
+  - prf.092x-d4-14
+- id: prf.092x-d4-16
+  domain: D4
+  title: Măsurători și calcule pentru rezultate finale
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.16
+  prerequisites:
+  - prf.092x-d4-15
+- id: prf.092x-d4-17
+  domain: D4
+  title: 'Măsurători și calcule pentru cantități de materiale specifice lucrărilor de'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.17
+  prerequisites:
+  - prf.092x-d4-16
+- id: prf.092x-d4-18
+  domain: D4
+  title: 'Cerințe de calitate a lucrărilor de instalații'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.18
+  prerequisites:
+  - prf.092x-d4-17
+- id: prf.092x-d4-19
+  domain: D4
+  title: 'Norme SSM și PSI specifice lucrărilor: canalizare; instalații de încălzire, instalații care utilizează surse regenerabile; ventilare și condiționare a aerului'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D4.19
+  prerequisites:
+  - prf.092x-d4-18

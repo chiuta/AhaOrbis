@@ -1,0 +1,128 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-tambal-321-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Țambal (instrument principal, instrument secundar și instrument la alegere), filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Țambal (instrument principal, instrument secundar și instrument la alegere), curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 321 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 321
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Re-verified on 2026-12-01 against the Monitorul Oficial text of annex 321 (class XI): the 2 CG, the 6 CS and the content table of class XI. 3 domains, 18 items, one item per source bullet (10 + 4 + 4); the continuation lines of the scale bullet (gamele frânte, arpegiile lor) are kept inside it, and the source's older spelling (frînt) is kept. The 'Repertoriu (sugestii)' lists of class XI (game, exerciții, studii; piese folclorice; piese; piese desfășurate; piese pentru ansamblu) are not modelled. 3 concepts, linked to the CS by content (the project's own layer). Weekly hours resolved on 2026-11-30: Instrument principal 3 h, secundar 2 h, la alegere 1 h; hours_per_week records the Instrument principal value (3 h). Reviewer needed: a specialty teacher of this discipline."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Operează cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorifică potențialul creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Redă la prima vedere o partitură muzicală.
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Interpretează elementele de limbaj din textul muzical, corelate cu tehnica instrumentală corespunzătoare.
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Corelează execuția dinamică și indicațiile din partitură.
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Consolidează expresivitatea artistică prin diverse procedee de emisie, atac și frazare.
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Consolidează capacitatea interpretativă muzicală coerentă în diferite stiluri și perioade muzicale.
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Consolidează tehnicile de comunicare cu publicul prin intermediul unei interpretării expresive.
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - 'elemente de limbaj: intonație funcțională, efecte sonore'
+  - tehnica instrumentală de virtuozitate
+  - exerciții în atac și de relaxare pentru tremolo
+  - antrenarea loviturilor duble, triple etc.
+  - exerciții de însușire a formulelor de acompaniament
+  - gamele cu toate semnele de alterație în octave în diferite formule metro-ritmice (pe două sunete și în desfășurare); gamele frînte (terțe, cvarte, cvinte, sexte, octave); arpegiile lor (simplu și frînt)
+  - gama cromatică în octave și frîntă
+  - gama micșorată în octave și frînt
+  - septacordurile de sensibilă (dvii)
+  - septacordurile de dominantă (simplu și frînt)
+- id: D2
+  area: Arte
+  title: Elemente de notație și cultură muzicală
+  items:
+  - audiții comparate
+  - trăsături și tehnici specifice lucrărilor muzicale din diferite perioade ale istoriei muzicii
+  - utilizarea corectă a tehnicilor, în vederea păstrării caracterului lucrării interpretate
+  - gândirea critică în procesul de dezvoltare a personalității artistice
+- id: D3
+  area: Arte
+  title: Aspecte interpretative
+  items:
+  - 'combinații de articulații: legato-staccato'
+  - frazare expresivă și emotivă în lucrările rubato
+  - gestionarea eficientă a pasajelor dificile
+  - memorarea logică a repertoriului
+concepte:
+- id: ins.tambal-321-xi-d1-1
+  domain: D1
+  title: 'Tehnică instrumentală: tremolo, lovituri, game, arpegii și septacorduri'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  - XI.CS.2.1
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+  - D1.5
+  - D1.6
+  - D1.7
+  - D1.8
+  - D1.9
+  - D1.10
+- id: ins.tambal-321-xi-d2-1
+  domain: D2
+  title: 'Notație și cultură muzicală: audiții comparate, trăsături stilistice și gândire critică'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.2
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  - D2.4
+  prerequisites:
+  - ins.tambal-321-xi-d1-1
+- id: ins.tambal-321-xi-d3-1
+  domain: D3
+  title: 'Aspecte interpretative: articulații, frazare expresivă, pasaje dificile și memorare'
+  serves:
+  - XI.CS.1.3
+  - XI.CS.2.1
+  - XI.CS.2.3
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  - D3.4
+  prerequisites:
+  - ins.tambal-321-xi-d2-1

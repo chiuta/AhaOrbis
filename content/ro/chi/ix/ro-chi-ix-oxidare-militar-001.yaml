@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-militar-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-ix-oxidare-militar-001
+title: Numărul de oxidare în combinații cu oxigen
+concepts:
+- chi.ix-d1-3
+- chi.ix-d1-2
+misconceptions:
+- id: o-mereu-minus2
+  description: Elevul aplică regula „oxigenul are $-2$” fără excepții și o folosește și pentru peroxizi.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: 'Algoritmul de calcul presupune cunoașterea excepțiilor. Care este numărul de oxidare al oxigenului în peroxidul de hidrogen $\mathrm{H_2O_2}$ (H: $+1$)?'
+  options:
+  - id: a
+    text: $0$
+    feedback: Numărul de oxidare $0$ îl are oxigenul în substanța simplă $\mathrm{O_2}$, nu în $\mathrm{H_2O_2}$.
+  - id: b
+    text: $-2$
+    feedback: Valoarea $-2$ este cea uzuală, dar în peroxizi nu se aplică.
+    misconception: o-mereu-minus2
+  - id: c
+    text: $-1$
+  answer:
+    correct:
+    - c
+  on_correct: '$2\cdot(+1)+2x=0$, deci $x=-1$: în peroxizi oxigenul are $-1$.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: 'Rugina conține oxid de fier(III), $\mathrm{Fe_2O_3}$. Care este numărul de oxidare al fierului (O: $-2$)?'
+  answer:
+    value: 3
+  verify:
+    sympy: 6/2
+  hints:
+  - Fiecare atom de oxigen contribuie cu $-2$, iar suma pentru moleculă trebuie să fie nulă.
+  on_correct: $2x-6=0$, deci $x=+3$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.2
+  prompt: '**Algoritm**: (1) se scrie suma $\sum n_i\cdot x_i$, unde $n_i$ este numărul de atomi, iar $x_i$ numărul de oxidare; (2) se egalează cu sarcina speciei ($0$ pentru molecule neutre); (3) se rezolvă ecuația în necunoscută. Valori de reper: $\mathrm{H}=+1$, $\mathrm{O}=-2$, cu excepția peroxizilor, unde $\mathrm{O}=-1$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.2
+  difficulty: 2
+  prompt: 'Care este numărul de oxidare al azotului în pentoxidul de diazot $\mathrm{N_2O_5}$ (O: $-2$)?'
+  answer:
+    value: 5
+  verify:
+    sympy: 10/2
+  hints:
+  - Alcătuiește ecuația cu doi atomi de azot și cinci atomi de oxigen.
+  on_correct: $2x+5\cdot(-2)=0$, deci $2x=10$ și $x=+5$.
+serves:
+- IX.CS.1.2

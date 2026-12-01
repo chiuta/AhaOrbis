@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-cs-filologie-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-xii-integrare-euroatlantica-001
+title: 'România după 1989: tranziția și integrarea euro-atlantică'
+concepts:
+- ist.xii-d5-4
+- ist.xii-d5-5
+misconceptions:
+- id: nato-ue
+  description: Elevul inversează ordinea aderării României la NATO și la Uniunea Europeană.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - XII.CS.2.2
+  difficulty: 1
+  prompt: Ordonează cronologic evenimentele.
+  items:
+  - id: e1
+    text: Revoluția din decembrie 1989
+  - id: e2
+    text: Aderarea României la NATO (2004)
+  - id: e3
+    text: Aderarea României la Uniunea Europeană (2007)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: România a aderat întâi la NATO (2004), apoi la Uniunea Europeană (2007).
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: În ce an a aderat România la Uniunea Europeană?
+  options:
+  - id: a
+    text: '2007'
+  - id: b
+    text: '2004'
+    feedback: În 2004 România a aderat la NATO.
+    misconception: nato-ue
+  - id: c
+    text: '1991'
+    feedback: În 1991 a fost adoptată Constituția României.
+  answer:
+    correct:
+    - a
+  on_correct: România a devenit membră a Uniunii Europene la 1 ianuarie 2007.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.2
+  - XII.CS.3.1
+  prompt: Decembrie **1989** a pus capăt regimului comunist din România. Tranziția a însemnat revenirea la pluralism politic (**Constituția din 1991**), economie de piață și reorientare externă. **Integrarea euro-atlantică** s-a concretizat prin aderarea la **NATO** (2004) și la **Uniunea Europeană** (2007).
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.3.1
+  difficulty: 2
+  prompt: Ce drepturi sunt garantate într-un stat democratic de tip european?
+  options:
+  - id: a
+    text: Libertatea de exprimare și alegeri libere
+  - id: b
+    text: Partidul unic și cenzura
+    feedback: Acestea sunt caracteristici ale regimurilor totalitare.
+  - id: c
+    text: Controlul statului asupra tuturor mijloacelor de informare
+    feedback: Controlul total al informației contrazice pluralismul democratic.
+  answer:
+    correct:
+    - a
+  on_correct: Democrația garantează drepturi fundamentale, alegeri libere și pluralism.
+  review_card: true
+serves:
+- XII.CS.2.2
+- XII.CS.3.1

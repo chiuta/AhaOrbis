@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-stiinte-natura-primar-011-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-lant-trofic-001
+title: Lanțul trofic
+concepts:
+- ped.v1a011xii-d3-4
+misconceptions:
+- id: confuzie-lant
+  description: Elevul confundă rolurile din lanțul trofic (producător, consumator, descompunător) sau crede că dispariția unei verigi nu afectează restul lanțului.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Într-un lanț trofic, ce rol are iarba?
+  options:
+  - id: a
+    text: Consumator de ordinul II
+    feedback: Iarba nu consumă alte organisme.
+    misconception: confuzie-lant
+  - id: b
+    text: Descompunător
+    feedback: Descompunătorii sunt ciuperci și bacterii.
+    misconception: confuzie-lant
+  - id: c
+    text: Producător
+  answer:
+    correct:
+    - c
+  on_correct: Plantele sunt producători de substanță organică.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: 'Ordonează verigile unui lanț trofic: de la producător la consumatori.'
+  items:
+  - id: e1
+    text: iarba
+  - id: e2
+    text: iepurele
+  - id: e3
+    text: vulpea
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+  on_correct: Energia circulă de la producători spre consumatori.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  prompt: 'Un **lanț trofic** arată cine cu cine se hrănește: **producători** (plante), **consumatori** (ierbivore, carnivore) și **descompunători**. Dispariția unei verigi dezechilibrează ecosistemul.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.3
+  difficulty: 2
+  prompt: Dacă dispar șoarecii dintr-un ecosistem, ce se poate întâmpla cu prădătorii lor?
+  options:
+  - id: a
+    text: Nu li se întâmplă nimic
+    feedback: Lanțul trofic leagă toate verigile.
+    misconception: confuzie-lant
+  - id: b
+    text: Pot avea mai puțină hrană
+  - id: c
+    text: Devin producători
+    feedback: Prădătorii nu produc substanță organică.
+    misconception: confuzie-lant
+  answer:
+    correct:
+    - b
+  on_correct: Dispariția unei verigi afectează organismele care depind de ea.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2
+- XII.CS.1.3

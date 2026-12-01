@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stia-cs-filologie-166-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stia-xii-inv-166-001
+title: Etapele unei investigații științifice
+concepts:
+- stia.cs-filologie-166-d1-1
+misconceptions:
+- id: concluzie-prima
+  description: 'Elevul nu respectă logica investigației: trage concluzii înainte de date, generalizează dintr-un eșantion mic sau nu ține constante condițiile experimentului.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Vrei să afli dacă citirea cu voce tare ajută la memorarea unei strofe dintr-o poezie. Ce faci mai întâi?
+  options:
+  - id: a
+    text: Scriu concluzia că ajută, deoarece așa se spune.
+    feedback: O concluzie scrisă înaintea datelor nu este rezultatul unei investigații.
+    misconception: concluzie-prima
+  - id: b
+    text: 'Formulez întrebarea și ipoteza: cine citește cu voce tare reține mai multe versuri.'
+  - id: c
+    text: Aleg strofe diferite pentru fiecare elev, ca să fie variat.
+    feedback: Strofe diferite schimbă mai mult decât metoda și strică comparația.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - b
+  on_correct: Investigația începe cu întrebarea și ipoteza, iar apoi se proiectează comparația.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Pentru experimentul cu memorarea strofei, sortează fiecare element în categoria potrivită.
+  items:
+  - id: i1
+    text: Modul de învățare (cu voce tare sau în gând)
+  - id: i2
+    text: Strofa folosită, aceeași pentru toți
+  - id: i3
+    text: 'Timpul de învățare: 5 minute pentru toți'
+  - id: i4
+    text: Numărul de versuri redate corect
+  categories:
+  - id: c1
+    text: variabila modificată
+  - id: c2
+    text: ținut constant
+  - id: c3
+    text: măsurat
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c2
+      i4: c3
+  on_correct: Schimbi doar modul de învățare, păstrezi strofa și timpul, iar rezultatul măsurat este numărul de versuri redate corect.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Fenomenele culturale (memorarea poeziei, receptarea unui spectacol) pot fi investigate cu metode științifice. O **ipoteză** este un răspuns provizoriu care se verifică; schimbi o singură **variabilă**, iar **concluzia** spune dacă datele susțin ipoteza, în limitele eșantionului studiat.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 3
+  prompt: Grupa A (cu voce tare) a redat $6$, $8$ și $7$ versuri; grupa B (în gând) a redat $5$, $6$ și $7$ versuri. Ce concluzie este corectă?
+  options:
+  - id: a
+    text: Ipoteza este demonstrată definitiv pentru toți elevii din toate școlile.
+    feedback: Trei elevi pe grupă nu permit generalizarea la toți elevii.
+    misconception: concluzie-prima
+  - id: b
+    text: 'Mediile $7$ și $6$ susțin ipoteza, dar eșantionul e prea mic pentru a generaliza.'
+  - id: c
+    text: Datele infirmă ipoteza, pentru că un elev din grupa B a redat $7$ versuri.
+    feedback: Se compară mediile ($7$ față de $6$), nu un singur rezultat.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - b
+  on_correct: Mediile sunt $\dfrac{6+8+7}{3}=7$ și $\dfrac{5+6+7}{3}=6$, deci diferența merge în sensul ipotezei, dar eșantionul este mic.
+  review_card: true
+serves:
+- XII.CS.1.1

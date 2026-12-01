@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-x-sn-001
+title: 'Numere complexe: modulul unui număr'
+concepts:
+- mat.x-d4-1
+misconceptions:
+- id: modul-suma
+  description: Elevul calculează $|a+bi|$ ca $a+b$ (sau ca $a^2+b^2$, fără rădăcină), în loc de $\sqrt{a^2+b^2}$.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.5.1
+  difficulty: 1
+  prompt: Care este modulul numărului complex $z=8+15i$?
+  options:
+  - id: a
+    text: $289$
+    feedback: $289$ este $a^2+b^2=64+225$; mai trebuie extrasă rădăcina pătrată.
+    misconception: modul-suma
+  - id: b
+    text: $17$
+  - id: c
+    text: $23$
+    feedback: 'Modulul nu este suma $a+b$: $|z|=\sqrt{a^2+b^2}$.'
+    misconception: modul-suma
+  answer:
+    correct:
+    - b
+  on_correct: $|z|=\sqrt{64+225}=\sqrt{289}=17$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.5.4
+  difficulty: 2
+  prompt: Un robot de laborator se deplasează $20$ m spre est și $21$ m spre nord față de punctul de start, adică poziția $z=20+21i$ în planul complex. La ce distanță în linie dreaptă se află de start?
+  answer:
+    value: 29
+  verify:
+    sympy: (20**2+21**2)**0.5
+  hints:
+  - Distanța este $|z|=\sqrt{a^2+b^2}$.
+  on_correct: $|z|=\sqrt{400+441}=\sqrt{841}=29$ m.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.5.1
+  prompt: Modulul numărului complex $z=a+bi$, cu $a,b\in\mathbb{R}$, este $|z|=\sqrt{a^2+b^2}\ge0$, adică distanța de la origine la punctul $(a,b)$. Aceeași formulă dă mărimea unui vector din plan sau amplitudinea unei mărimi fizice descrise cu numere complexe.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.5.4
+  difficulty: 2
+  prompt: 'Impedanța unui circuit de curent alternativ se notează cu un număr complex (în fizică, adesea cu $j$ în loc de $i$): $Z=9+40i$ ohmi. Care este modulul $|Z|$, în ohmi?'
+  answer:
+    value: 41
+  verify:
+    sympy: (9**2+40**2)**0.5
+  hints:
+  - Calculează $9^2+40^2$ și extrage rădăcina pătrată.
+  on_correct: $|Z|=\sqrt{81+1600}=\sqrt{1681}=41\ \Omega$.
+  review_card: true
+serves:
+- X.CS.5.1
+- X.CS.5.4

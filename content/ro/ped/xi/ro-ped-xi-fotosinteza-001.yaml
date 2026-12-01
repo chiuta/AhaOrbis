@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-stiinte-natura-primar-011-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-fotosinteza-001
+title: Fotosinteza
+concepts:
+- ped.v1a011xi-d1-3
+misconceptions:
+- id: confuzie-fotosinteza
+  description: Elevul confundă substanțele consumate și produse în fotosinteză sau neagă rolul luminii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce eliberează plantele verzi în timpul fotosintezei?
+  options:
+  - id: a
+    text: Dioxid de carbon în cantitate mare
+    feedback: Plantele consumă dioxid de carbon în fotosinteză.
+    misconception: confuzie-fotosinteza
+  - id: b
+    text: Oxigen
+  - id: c
+    text: Doar apă
+    feedback: Apa este consumată, nu produsul principal gazos.
+    misconception: confuzie-fotosinteza
+  answer:
+    correct:
+    - b
+  on_correct: Fotosinteza produce oxigen și substanțe organice.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește elementul cu rolul lui în fotosinteză.
+  left:
+  - id: l1
+    text: Lumina
+  - id: l2
+    text: Dioxidul de carbon
+  - id: l3
+    text: Clorofila
+  right:
+  - id: r1
+    text: sursa de energie
+  - id: r2
+    text: materie primă din aer
+  - id: r3
+    text: pigment care captează lumina
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Fotosinteza folosește lumină, apă și dioxid de carbon.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  prompt: În **fotosinteză**, plantele verzi folosesc lumina, apa și dioxidul de carbon și produc substanțe organice și **oxigen**. Clorofila captează lumina. Procesul stă la baza majorității lanțurilor trofice.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.3
+  difficulty: 2
+  prompt: O plantă ținută mult timp în întuneric ajunge să se ofilească. De ce?
+  options:
+  - id: a
+    text: Nu are nevoie deloc de lumină
+    feedback: Fotosinteza are nevoie de lumină.
+    misconception: confuzie-fotosinteza
+  - id: b
+    text: Produce prea mult oxigen în întuneric
+    feedback: Nu aceasta este cauza.
+    misconception: confuzie-fotosinteza
+  - id: c
+    text: Nu mai poate face fotosinteza fără lumină
+  answer:
+    correct:
+    - c
+  on_correct: Fără lumină, fotosinteza se oprește.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2
+- XI.CS.1.3

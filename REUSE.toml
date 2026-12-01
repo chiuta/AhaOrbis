@@ -1,0 +1,33 @@
+# REUSE specification v3 annotations: one place that says which licence covers which path.
+# Verified by `reuse lint` in CI. Decision record: spec/adr/0007-licensing.md
+version = 1
+SPDX-PackageName = "Heurion"
+SPDX-PackageSupplier = "Alexandru-Ionut Chiuta <alexio@trom.tf>"
+SPDX-PackageDownloadLocation = "NOASSERTION"
+
+[[annotations]]
+path = [
+  "tools/**", "engine/**", "apps/**", ".github/workflows/**", ".github/dependabot.yml", ".gitignore", ".editorconfig",
+  "REUSE.toml", "curriculum/schema/**", "content/schema/**", "governance/*.json",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Heurion contributors"
+SPDX-License-Identifier = "MPL-2.0"
+
+[[annotations]]
+path = [
+  "content/ro/**", "curriculum/*.yaml", "curriculum/ro/**", "spec/**", "site/**", "docs/**", "governance/*.yaml",
+  "README.md", "README.ro.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "SECURITY.md",
+  "THIRD_PARTY.md", "TRADEMARKS.md", "LICENSE.md", "governance/README.md",
+  "content/README.md", "curriculum/README.md", ".github/CODEOWNERS", ".github/ISSUE_TEMPLATE/**",
+  ".github/PULL_REQUEST_TEMPLATE.md",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Heurion contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["DCO"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2004, 2006 The Linux Foundation and its contributors"
+SPDX-License-Identifier = "LicenseRef-DCO-1.1"

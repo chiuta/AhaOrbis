@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ouk-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-xi-ouk-parabola-001
+title: 'Pilda talanților: darul vieții'
+concepts:
+- rel.xi-d1-1
+misconceptions:
+- id: viata-proprietate
+  description: Elevul crede că viața îi aparține omului fără nicio răspundere față de Dăruitor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cum se numește suma încredințată slujitorilor în pilda din Matei 25:14-30?
+  options:
+  - id: a
+    text: Dinar
+    feedback: Dinarul era plata unei zile de muncă, în alte pilde.
+  - id: b
+    text: Talant
+  - id: c
+    text: Drahmă
+    feedback: Drahma apare în pilda drahmei pierdute (Luca 15).
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: talantul era o mare sumă de bani; de la el vine cuvântul „talent”.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce face slujitorul care a primit un singur talant?
+  options:
+  - id: a
+    text: Îl ascunde în pământ
+  - id: b
+    text: Îl înmulțește prin negoț
+    feedback: Aceasta fac primii doi slujitori.
+  - id: c
+    text: Îl cheltuie imediat
+    feedback: Slujitorul îl îngroapă, de frică.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: îl îngroapă și nu îl face să rodească.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.1
+  prompt: Pilda talanților (Matei 25:14-30) arată că stăpânul încredințează bunuri slujitorilor, apoi cere socoteală. Cuvântul „talent” a căpătat sensul de aptitudine tocmai din această pildă. În tradiția ortodoxă, viața este darul lui Dumnezeu, cu un **sens** (comuniunea cu El și slujirea aproapelui) și o **finalitate** (viața veșnică). Primim viața, timpul și darurile pentru a le face să rodească.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 2
+  prompt: Care este o aplicare potrivită a pildei în viața unui elev?
+  options:
+  - id: a
+    text: Dacă darul meu e mic, mai bine nu îl folosesc
+    feedback: Pilda îi laudă pe cei care au lucrat cu ce au primit, indiferent de sumă.
+  - id: b
+    text: Viața e doar a mea și nu dau socoteală nimănui pentru ea
+    feedback: Pilda arată că darurile sunt încredințate și vom da socoteală.
+    misconception: viata-proprietate
+  - id: c
+    text: Îmi pun darurile în slujba mea și a altora
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: darul primit se face să rodească.'
+  review_card: true
+serves:
+- XI.CS.1.1

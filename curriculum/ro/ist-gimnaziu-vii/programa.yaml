@@ -1,0 +1,272 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Approved text (OMEN 3393/2017, annex 2) read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ist-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: ist
+  variant: gimnaziu
+  title: Istorie, clasa a VII-a, gimnaziu
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Istorie, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://edumedia-depot.gei.de/bitstream/handle/11163/4741/1012248798_2017_A.pdf?sequence=2
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VII are verbatim (spelling normalised to comma-below diacritics); hours per week as stated in the presentation note (the copy states 1 per week). Domain and item titles are the project's condensation of the content tables, not re-checked item by item; concept-to-CS links are the project's own layer. The programme was rebuilt from the approved annex; earlier versions used a project-stage copy. Domain-title match against the text: 3/4. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Utilizarea în contexte diverse a coordonatelor și reprezentărilor de timp și spațiu
+- id: CG.2
+  text: Utilizarea critică și reflexivă a limbajului de specialitate și a surselor istorice
+- id: CG.3
+  text: Manifestarea comportamentului civic prin valorificarea experienței istorice și a diversității socio-culturale
+- id: CG.4
+  text: Folosirea autonomă și responsabilă a instrumentelor necesare învățării permanente
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Utilizarea coordonatelor de timp și spațiu în prezentarea faptelor și proceselor istorice
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Compararea faptelor/proceselor istorice din perspectivă temporală și spațială
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Folosirea surselor istorice în vederea descoperirii elementelor de continuitate și schimbare în procesele istorice
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Explorarea surselor istorice prin utilizarea instrumentelor specifice gândirii critice
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Determinarea relațiilor dintre personalitățile și grupurile umane în desfășurarea faptelor istorice
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Prezentarea unor elemente de continuitate și schimbare în evoluția sistemului de valori
+- id: VII.CS.4.1
+  cg: CG.4
+  text: Realizarea unor proiecte individuale sau de grup prin utilizarea resurselor multimedia
+- id: VII.CS.4.2
+  cg: CG.4
+  text: Aplicarea unor tehnici de muncă intelectuală care valorizează cooperarea, disciplina și perseverența
+- id: VII.CS.4.3
+  cg: CG.4
+  text: Folosirea perspectivelor multiple și a capacităților de analiză critică pentru luarea deciziilor pe bază de argumente și dovezi pertinente
+domenii:
+- id: D1
+  area: Om și societate
+  title: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea
+  items:
+  - Marile alianțe politico-militare
+  - Primul Război Mondial
+  - Tratatele de pace și noua hartă a Europei
+  - România și Primul Război Mondial
+- id: D2
+  area: Om și societate
+  title: Perioada interbelică
+  items:
+  - Viața cotidiană în perioada interbelică
+  - Cetățean și stat în democrație și totalitarism
+  - Crizele economice
+  - Comunismul și nazismul
+- id: D3
+  area: Om și societate
+  title: Lumea în război
+  items:
+  - Relațiile internaționale și agresiunea statelor totalitare
+  - 'Al Doilea Război Mondial: alianțe și fronturi, 1939–1945'
+  - România în al Doilea Război Mondial
+  - Holocaustul
+  - Conferința de pace
+- id: D4
+  area: Om și societate
+  title: Lumea postbelică
+  items:
+  - Reconstrucția și modele de dezvoltare economică
+  - Războiul Rece (1945–1991)
+  - Democrație versus comunism
+  - Uniunea Europeană
+  - Globalizarea, diversitatea culturală, revoluția informațională
+  - Declarația Universală a Drepturilor Omului
+concepte:
+- id: ist.d1-1
+  domain: D1
+  title: Marile alianțe politico-militare
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.1
+- id: ist.d1-2
+  domain: D1
+  title: Primul Război Mondial
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ist.d1-1
+- id: ist.d1-3
+  domain: D1
+  title: Tratatele de pace și noua hartă a Europei
+  serves:
+  - VII.CS.1.2
+  - VII.CS.4.3
+  covers:
+  - D1.3
+  prerequisites:
+  - ist.d1-2
+- id: ist.d1-4
+  domain: D1
+  title: România și Primul Război Mondial
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - ist.d1-3
+- id: ist.d2-1
+  domain: D2
+  title: Viața cotidiană în perioada interbelică
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.1
+- id: ist.d2-2
+  domain: D2
+  title: Cetățean și stat în democrație și totalitarism
+  serves:
+  - VII.CS.3.2
+  - VII.CS.4.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ist.d2-1
+- id: ist.d2-3
+  domain: D2
+  title: Crizele economice
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ist.d2-2
+- id: ist.d2-4
+  domain: D2
+  title: Comunismul și nazismul
+  serves:
+  - VII.CS.4.3
+  - VII.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ist.d2-3
+- id: ist.d3-1
+  domain: D3
+  title: Relațiile internaționale și agresiunea statelor totalitare
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D3.1
+- id: ist.d3-2
+  domain: D3
+  title: 'Al Doilea Război Mondial: alianțe și fronturi, 1939–1945'
+  serves:
+  - VII.CS.1.2
+  - VII.CS.1.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ist.d3-1
+- id: ist.d3-3
+  domain: D3
+  title: România în al Doilea Război Mondial
+  serves:
+  - VII.CS.3.1
+  - VII.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ist.d3-2
+- id: ist.d3-4
+  domain: D3
+  title: Holocaustul
+  serves:
+  - VII.CS.3.1
+  - VII.CS.4.3
+  covers:
+  - D3.4
+  prerequisites:
+  - ist.d3-3
+- id: ist.d3-5
+  domain: D3
+  title: Conferința de pace
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ist.d3-4
+- id: ist.d4-1
+  domain: D4
+  title: Reconstrucția și modele de dezvoltare economică
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.1
+- id: ist.d4-2
+  domain: D4
+  title: Războiul Rece (1945–1991)
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ist.d4-1
+- id: ist.d4-3
+  domain: D4
+  title: Democrație versus comunism
+  serves:
+  - VII.CS.4.2
+  covers:
+  - D4.3
+  prerequisites:
+  - ist.d4-2
+- id: ist.d4-4
+  domain: D4
+  title: Uniunea Europeană
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D4.4
+  prerequisites:
+  - ist.d4-3
+- id: ist.d4-5
+  domain: D4
+  title: Globalizarea, diversitatea culturală, revoluția informațională
+  serves:
+  - VII.CS.4.1
+  - VII.CS.3.2
+  covers:
+  - D4.5
+  prerequisites:
+  - ist.d4-4
+- id: ist.d4-6
+  domain: D4
+  title: Declarația Universală a Drepturilor Omului
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D4.6
+  prerequisites:
+  - ist.d4-5

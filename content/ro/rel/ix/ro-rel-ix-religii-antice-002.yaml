@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-pen-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-ix-religii-antice-002
+title: 'Grecia și Roma antice: panteonul și corespondențele zeilor'
+concepts:
+- rel.pen-d2-2
+misconceptions:
+- id: grecia-roma-zei-diferiti
+  description: Elevul crede că zeii romani nu au nicio legătură cu cei greci sau că religia Greciei și a Romei era monoteistă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.2
+  difficulty: 1
+  prompt: Cărui zeu grec îi corespunde Jupiter în religia romană?
+  options:
+  - id: a
+    text: Ares
+    feedback: Ares corespunde lui Marte.
+    misconception: grecia-roma-zei-diferiti
+  - id: b
+    text: Zeus
+  - id: c
+    text: Apolo
+    feedback: Apolo este păstrat sub același nume la romani.
+    misconception: grecia-roma-zei-diferiti
+  answer:
+    correct:
+    - b
+  on_correct: Jupiter este corespondentul roman al lui Zeus.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Asociază zeii cu panteonul lor.
+  items:
+  - id: i1
+    text: Atena
+  - id: i2
+    text: Afrodita
+  - id: i3
+    text: Minerva
+  - id: i4
+    text: Venus
+  categories:
+  - id: c1
+    text: panteon grec
+  - id: c2
+    text: panteon roman
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Atena și Minerva, Afrodita și Venus sunt perechi echivalente.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: '**Grecia și Roma antice** aveau religii politeiste: zeii erau antropomorfi, cu povești (mituri) și culte publice, temple și sărbători. Romanii au preluat mulți zei greci sub alte nume (Zeus–Jupiter, Atena–Minerva, Afrodita–Venus). În Faptele Apostolilor 17, Pavel descoperă la Atena un altar închinat „Dumnezeului necunoscut”, semn al diversității panteonului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Ce arată altarul „Dumnezeului necunoscut” văzut de Pavel la Atena?
+  options:
+  - id: a
+    text: panteonul politeist era larg, iar grecii voiau să nu omită vreo divinitate
+  - id: b
+    text: că atenienii erau monoteiști și aveau un singur zeu
+    feedback: Atenienii aveau multe divinități, deci erau politeiști.
+    misconception: grecia-roma-zei-diferiti
+  - id: c
+    text: că atenienii nu credeau în nicio divinitate
+    feedback: Altarul arată tocmai grija de a cinsti zeii.
+    misconception: grecia-roma-zei-diferiti
+  answer:
+    correct:
+    - a
+  on_correct: Altarul vorbește despre caracterul larg al politeismului atenian.
+  review_card: true
+serves:
+- IX.CS.2.2

@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-pen-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10peni-d1-4
+id: ro-rel-i-pen-teme-001
+title: 'Domeniile programei: Omul ființă creată de Dumnezeu'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul penticostal, clasa I, tema „Apostolii sunt modele de credință” face parte din domeniul...
+  options:
+  - id: a
+    text: Omul ființă creată de Dumnezeu
+  - id: b
+    text: Creștinul în Biserică și societate
+    feedback: Tema aparține altui domeniu al programei.
+    misconception: domenii-confuzie
+  - id: c
+    text: Trăirea vieții creștine
+    feedback: Tema aparține altui domeniu al programei.
+    misconception: domenii-confuzie
+  answer:
+    correct:
+    - a
+  on_correct: Tema face parte din domeniul „Omul ființă creată de Dumnezeu”.
+  serves:
+  - I.CS.3.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Apostolii sunt modele de credință
+  - id: i2
+    text: Pentru cine mă rog
+  - id: i3
+    text: Omul ascultă cuvântul lui Dumnezeu
+  - id: i4
+    text: Binefacerile rugăciunii
+  categories:
+  - id: c1
+    text: Omul ființă creată de Dumnezeu
+  - id: c2
+    text: Trăirea vieții creștine
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Apostolii sunt modele de credință” și „Omul ascultă cuvântul lui Dumnezeu” țin de „Omul ființă creată de Dumnezeu”, iar „Pentru cine mă rog” și „Binefacerile rugăciunii” de „Trăirea vieții creștine”.
+  serves:
+  - I.CS.3.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Omul ființă creată de Dumnezeu** cuprinde teme precum: Omul ascultă cuvântul lui Dumnezeu; Omul se bucură de creația lui Dumnezeu; Biblia ne vorbește despre oameni credincioși.'
+  serves:
+  - I.CS.3.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Trăirea vieții creștine”?
+  options:
+  - id: a
+    text: Apostolii sunt modele de credință
+    feedback: Aceasta aparține altui domeniu.
+  - id: b
+    text: Pentru cine mă rog
+  - id: c
+    text: Cum arată o biserică
+    feedback: Aceasta aparține altui domeniu.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Pentru cine mă rog” este în domeniul „Trăirea vieții creștine”.
+  serves:
+  - I.CS.3.1
+serves:
+- I.CS.3.1

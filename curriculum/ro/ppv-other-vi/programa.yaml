@@ -1,0 +1,149 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (optional discipline Pregătiți pentru viață, clasa a VI-a, OMEN 5863/2017 annex 3, third-party copy). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ppv-other-vi
+  country: RO
+  lang: ro
+  discipline: ppv
+  variant: other
+  title: Pregătiți pentru viață. Educație pentru viață și comunitate (opțional), clasa a VI-a
+  grades:
+  - VI
+  hours_per_week:
+    VI: 1
+  source:
+    publisher: Ministerul Educației Naționale (copie publicată pe lifelearning.ro, site al promotorilor opționalului)
+    document: Programa școlară pentru disciplina opțională Pregătiți pentru viață. Educație pentru viață și comunitate, clasele a V-a – a VIII-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5863/28.12.2017
+    url: https://lifelearning.ro/wp-content/uploads/2020/02/PREGATITI_Programa_0-VIII_cu_aprecieri_FINALE.pdf
+    order: Ordinul ministrului educației naționale nr. 5863/28.12.2017, anexa nr. 3
+    edition_label: omen-5863-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy published on a third-party site (lifelearning.ro; the PDF also carries three endorsement paragraphs by university professors before the programme). The title page of the annex says 'Anexa nr. 3 la ordinul ministrului educației naționale nr. 5863/28.12.2017', hence status official; the copy was NOT compared with the Monitorul Oficial or the ministry file, and not checked against portal document 197292. Read for class VI only: the three general competences, the specific competences of this class (own wording, spelling normalised to comma-below diacritics; the exact count is as printed) and the bullets of the content table (main sentences; sub-points after 'Forme de manifestare' and parentheses abridged; titles cut at about 170 characters; the domain labels are vertically centred in the table, so bullets were assigned to domains by position). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the endorsement texts. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; the programme deals with family life and sexuality education, so review by a teacher or counsellor is needed. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served."
+competente_generale:
+- id: CG.1
+  text: Manifestarea unor atitudini pozitive față de sine și față de mediul fizic și social
+- id: CG.2
+  text: Aplicarea adecvată a unor norme de relaționare dezirabile în contexte de viață variate
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva specificului vârstei pubertății și a adolescenței
+competente_specifice:
+- id: VI.CS.1.1
+  cg: CG.1
+  text: Analizarea efectelor pe care schimbările din perioada pubertății și a adolescenței le au asupra dezvoltării personale
+- id: VI.CS.1.2
+  cg: CG.1
+  text: Identificarea de valori morale care fundamentează relaționarea cu ceilalți
+- id: VI.CS.2.1
+  cg: CG.2
+  text: Prezentarea unor modalități de manifestare a fidelității și a respectului în relațiile cu ceilalți (familie, prieteni)
+- id: VI.CS.2.2
+  cg: CG.2
+  text: Aplicarea unor strategii simple de gestionare a conflictelor în contexte cunoscute
+- id: VI.CS.3.1
+  cg: CG.3
+  text: Analizarea unor caracteristici privind relațiile personale cu adulți și cu covârstnici, la vârsta pubertății și a adolescenței
+- id: VI.CS.3.2
+  cg: CG.3
+  text: Formularea de argumente pentru respingerea comportamentelor de risc cu efecte asupra sănătății
+domenii:
+- id: D1
+  area: consiliere
+  title: 'Eu și ceilalți: familia, prietenii, comunitatea'
+  items:
+  - Libertăți și responsabilități la vârsta pubertății și a adolescenței. Încredere în sine. Autonomie responsabilă. Autocontrol și autodisciplină
+  - Identitate de sine – aspecte specifice la pubertate și adolescență. Crize de identitate; popularitate și stimă de sine; cunoaștere și acceptare de sine.
+  - Dezvoltare personală și relații interpersonale. Conștiință comunitară
+  - 'Valori morale care fundamentează relaționarea cu ceilalți: fidelitate, altruism, sinceritate, respectarea cuvântului dat'
+  - Relații cu co-vârstnicii. Relații de prietenie; fidelitatea – fundament al oricărei prietenii
+  - Relații de familie. Familia în societate și istorie. Respectul datorat vârstnicilor. Conflictul între generații. Gestionarea conflictelor în familie
+- id: D2
+  area: consiliere
+  title: Schimbările din viața personală. Gestionarea unor aspecte specifice pubertății și adolescenței
+  items:
+  - 'Efecte ale schimbărilor specifice pubertății și adolescenței la nivel fizic, psihologic și social. Dreptul la intimitate.'
+  - Autocontrol și evitarea unor comportamente de risc la vârsta pubertății și a adolescenței
+  - Mișcare fizică, igienă, dietă corectă și odihnă – aspecte specifice la vârsta pubertății și a adolescenței. Sănătatea fizică, mentală, spirituală
+concepte:
+- id: ppv.z17vi-d1-1
+  domain: D1
+  title: Libertăți și responsabilități la vârsta pubertății și a adolescenței. Încredere în sine. Autonomie responsabilă. Autocontrol și autodisciplină
+  serves:
+  - VI.CS.3.1
+  covers:
+  - D1.1
+- id: ppv.z17vi-d1-2
+  domain: D1
+  title: Identitate de sine – aspecte specifice la pubertate și adolescență. Crize de identitate; popularitate și stimă de sine; cunoaștere și acceptare de sine. Rezistența la pre
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ppv.z17vi-d1-1
+- id: ppv.z17vi-d1-3
+  domain: D1
+  title: Dezvoltare personală și relații interpersonale. Conștiință comunitară
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ppv.z17vi-d1-2
+- id: ppv.z17vi-d1-4
+  domain: D1
+  title: 'Valori morale care fundamentează relaționarea cu ceilalți: fidelitate, altruism, sinceritate, respectarea cuvântului dat'
+  serves:
+  - VI.CS.1.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ppv.z17vi-d1-3
+- id: ppv.z17vi-d1-5
+  domain: D1
+  title: Relații cu co-vârstnicii. Relații de prietenie; fidelitatea – fundament al oricărei prietenii
+  serves:
+  - VI.CS.2.1
+  covers:
+  - D1.5
+  prerequisites:
+  - ppv.z17vi-d1-4
+- id: ppv.z17vi-d1-6
+  domain: D1
+  title: Relații de familie. Familia în societate și istorie. Respectul datorat vârstnicilor. Conflictul între generații. Gestionarea conflictelor în familie
+  serves:
+  - VI.CS.2.1
+  - VI.CS.2.2
+  covers:
+  - D1.6
+  prerequisites:
+  - ppv.z17vi-d1-5
+- id: ppv.z17vi-d2-1
+  domain: D2
+  title: 'Efecte ale schimbărilor specifice pubertății și adolescenței la nivel fizic, psihologic și social. Dreptul la intimitate. Schimbări de dispoziție: gestionarea depresiei,'
+  serves:
+  - VI.CS.1.1
+  covers:
+  - D2.1
+- id: ppv.z17vi-d2-2
+  domain: D2
+  title: Autocontrol și evitarea unor comportamente de risc la vârsta pubertății și a adolescenței
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ppv.z17vi-d2-1
+- id: ppv.z17vi-d2-3
+  domain: D2
+  title: Mișcare fizică, igienă, dietă corectă și odihnă – aspecte specifice la vârsta pubertății și a adolescenței. Sănătatea fizică, mentală, spirituală
+  serves:
+  - VI.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ppv.z17vi-d2-2

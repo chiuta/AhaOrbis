@@ -1,0 +1,283 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read in full as text. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ist-cs-stsoc-xii
+  country: RO
+  lang: ro
+  discipline: ist
+  variant: tc+cs
+  title: Istorie. Istoria românilor, clasa a XII-a, TC+CS, filiera teoretică, profilul umanist, specializarea științe sociale
+  grades:
+  - XII
+  hours_per_week:
+    XII: 3
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 84: Programa școlară pentru disciplina Istorie. Istoria românilor, clasa a XII-a, TC+CS, specializarea științe sociale (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_084_Ist_rom_%C8%99tiin%C8%9Be_sociale_XII_TC%2BCS.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 84 published on rocnee.eu for the public consultation of 21 May 2026 (175 high-school programmes; no order number: status stays draft-consultation, and the text may change before approval). Read: the 4 general competences, all 8 specific competences of class XII (wording as in the text, extraction spacing and cedilla letters normalised), the weekly hours from the presentation note (1 hour TC plus 2 hours CS = 3 hours per week for social sciences, class XII) and the content table (5 domains, 19 numbered content headings; bullet points and the case studies are not kept, items condensed by the project as heading plus bullet list, cut at about 170 characters). Not extracted: the learning-activity examples and the methodological suggestions. Not compared with the approved edition (when published) or the Monitorul Oficial. 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs a history teacher's review."
+competente_generale:
+- id: CG.1
+  text: Analizarea evenimentelor și proceselor istorice, folosind reperele de timp și spațiu, conceptele și limbajul specific istoriei, pentru a elabora explicații și interpretări argumentate
+- id: CG.2
+  text: Formularea de argumente și judecăți de valoare utilizând informațiile din surse care prezintă perspective multiple asupra evenimentelor și proceselor istorice
+- id: CG.3
+  text: Valorificarea experienței istorice și a diversității culturale pentru argumentarea atitudinilor civice
+- id: CG.4
+  text: Utilizarea gândirii critice și a strategiilor de învățare autonomă, colaborativă și continuă folosind exemple din istorie
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Formularea de puncte de vedere argumentate referitoare la impactul unor evenimente și procese istorice asupra lumii contemporane
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Corelarea evenimentelor și proceselor istorice naționale și internaționale pentru a analiza evoluția societății
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Argumentarea unei perspective personale asupra unui subiect istoric pe baza informațiilor din surse
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Evaluarea relevanței și credibilității informațiilor din surse în rezolvarea unor situații-problemă din viața cotidiană
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Argumentarea relevanței unor experiențe istorice pentru înțelegerea societății contemporane
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Justificarea contribuției identității culturale românești și a celei a minorităților naționale la democrația europeană
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Prezentarea unor demersuri civice valorificând critic experiența istorică
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Evaluarea propriei activități de învățare prin raportare la obiectivele stabilite în mod colaborativ
+domenii:
+- id: D1
+  area: Om și societate
+  title: Modernitatea în spațiul românesc
+  items:
+  - Epoca Luminilor în Transilvania (Unirea cu Biserica Romei; reformismul habsburgic; Edictul de Toleranță; Școala Ardeleană. Afirmarea latinității; Răscoala lui Horea, Cloșca și Crișan; Ioan Inochentie Micu-Klein; Petru Maior)
+  - Inițiative și acțiuni de modernizare în spațiul românesc în secolul al XVIII-lea și la începutul secolului al XIX-lea
+  - Revenirea la domniile pământene. Regulamentele Organice (Revoluția condusă de Tudor Vladimirescu (1821); Convenția de la Akkerman (1826); Tratatul de la Adrianopol (1829); Protectorat; Regulamentele Organice; Alexandru Ghica, Gheorghe Bibescu, Mihail Sturdza)
+- id: D2
+  area: Om și societate
+  title: Emanciparea politică și națională
+  items:
+  - Generația pașoptistă și idealul național (locotenență domnească; naționalism; liberalism politic; proiecte politice pașoptiste; activitatea din emigrație)
+  - Unirea Principatelor Române de la 1859 și domnia lui Alexandru Ioan Cuza (de la Congresul de la Paris (1856) la recunoașterea internațională a unirii; Reformele; Statutul Dezvoltător al Convenției de la Paris (1864) - domnia autoritară)
+  - Carol I – modernizarea și consolidarea politică a României (Aducerea Prințului străin; Constituția din 1866; vot cenzitar; Războiul de Independență (1877-1878); Regatul; partide politice; acțiuni de politică externă (1878-1914))
+  - Societatea românească la cumpăna secolelor al XIX-lea și al XX-lea (economie, societate, cultură) („Prin noi înșine”; politica „pașilor mărunți”; Academia Română; legislația modernă; capitalul străin și infrastructurile moderne; problema agrară; instituțiile culturale)
+  - Situația românilor din afara granițelor statului român (deznaționalizare; dualismul austro-ungar; gubernie; partide și grupări politice românești din Transilvania, Basarabia și Bucovina; Memorandum)
+- id: D3
+  area: Om și societate
+  title: De la război la pace. România și Întregirea Națională
+  items:
+  - „Marele Război” și unificarea națională (participarea României la război; viața cotidiană; Unirea Basarabiei, Bucovinei și Transilvaniei cu România; ratificarea actelor unirii; Regele Ferdinand I, Regina Maria)
+  - România în relațiile internaționale în perioada interbelică (autodeterminare națională; noua diplomație și Tratatele de Pace din 1919-1920; securitate colectivă și alianțe regionale - Mica Înțelegere și Antanta Balcanică; revizionism; Take Ionescu; Nicolae Titulescu)
+- id: D4
+  area: Om și societate
+  title: Democrație și autoritarism. Al Doilea Război Mondial
+  items:
+  - Evoluții politice în România interbelică (Constituția din 1923; sistem electoral; partide democratice și extremiste; criza dinastică; regimul de autoritate monarhică al lui Carol al II-lea)
+  - Diversitate etnică și confesională. Statutul minorităților naționale (unificarea legislativă; majoritate și minorități etnice și confesionale; partide etnice; politici educaționale și culturale)
+  - 'Societate, cultură și economie în România interbelică (reforma agrară (1918-1921); politicile interbelice privind industria și comerțul: neoliberalismul, politica „porților deschise” și corporatismul; Marea Criză Economică; tradiționalism și sincronism)'
+  - România în anii celui de-Al Doilea Război Mondial (sferele de influență și pierderile teritoriale; de la regimul național-legionar la regimul antonescian; Holocaustul; participarea României la campaniile militare (1941-1945); 23 august 1944)
+- id: D5
+  area: Om și societate
+  title: Regimul comunist. Revenirea la democrație și integrarea euro-atlantică
+  items:
+  - Drumul către totalitarism (1944-1947) (Convenția de Armistițiu (1944); sovietizare; coalițiile guvernamentale (1944-1945); activitatea guvernului dr. Petru Groza; alegerile din 1946; desființarea pluralismului politic; înlăturarea monarhiei)
+  - Regimul comunist în perioada Gheorghe Gheorghiu-Dej („democrația populară”; Constituțiile din 1948 și 1952; lupta pentru putere în structurile comuniste; naționalizare, etatizare, colectivizare; economie planificată; politicile represive; construcția Blocului Estic (Cominform, C.A.E.R., Tratatul de la Varșovia))
+  - Regimul comunist în perioada Nicolae Ceaușescu (Constituția din 1965; construcția partidului-stat; noile „revoluții” în industrie, agricultură și cultură; cultul personalității; politica externă de la deschidere la izolaționism; criza sistemului din anii ‘80)
+  - România în tranziția către democrație și economie de piață (Revoluția din 1989; forme de organizare politică (1989-1991); societate civilă; Fenomenul „Piața Universității”; „mineriadele”; Constituția din 1991; alegerile și alternanța la putere; privatizare)
+  - Integrarea euro-atlantică a României (evoluția României de la structurile Blocului Estic la Pactul de la Snagov (1990-1995); aderarea României la N.A.T.O. și integrarea în U.E.; migrația)
+concepte:
+- id: ist.xii-d1-1
+  domain: D1
+  title: Epoca Luminilor în Transilvania (Unirea cu Biserica Romei; reformismul habsburgic; Edictul de Toleranță; Școala Ardeleană. Afirmarea latinității; Răscoala lui Horea, Cloșca și Crișan; Ioan Inochentie Micu-Klein; Petru Maior)
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.2
+  - XII.CS.4.1
+  covers:
+  - D1.1
+- id: ist.xii-d1-2
+  domain: D1
+  title: Inițiative și acțiuni de modernizare în spațiul românesc în secolul al XVIII-lea și la începutul secolului al XIX-lea
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.1
+  - XII.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ist.xii-d1-1
+- id: ist.xii-d1-3
+  domain: D1
+  title: Revenirea la domniile pământene. Regulamentele Organice (Revoluția condusă de Tudor Vladimirescu (1821); Convenția de la Akkerman (1826); Tratatul de la Adrianopol (1829); Protectorat; Regulamentele Organice; Alexandru Ghica, Gheorghe Bibescu, Mihail Sturdza)
+  serves:
+  - XII.CS.2.1
+  - XII.CS.3.2
+  covers:
+  - D1.3
+  prerequisites:
+  - ist.xii-d1-2
+- id: ist.xii-d2-1
+  domain: D2
+  title: Generația pașoptistă și idealul național (locotenență domnească; naționalism; liberalism politic; proiecte politice pașoptiste; activitatea din emigrație)
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.2
+  covers:
+  - D2.1
+- id: ist.xii-d2-2
+  domain: D2
+  title: Unirea Principatelor Române de la 1859 și domnia lui Alexandru Ioan Cuza (de la Congresul de la Paris (1856) la recunoașterea internațională a unirii; Reformele; Statutul Dezvoltător al Convenției de la Paris (1864) - domnia autoritară)
+  serves:
+  - XII.CS.1.2
+  - XII.CS.4.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ist.xii-d2-1
+- id: ist.xii-d2-3
+  domain: D2
+  title: Carol I – modernizarea și consolidarea politică a României (Aducerea Prințului străin; Constituția din 1866; vot cenzitar; Războiul de Independență (1877-1878); Regatul; partide politice; acțiuni de politică externă (1878-1914))
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ist.xii-d2-2
+- id: ist.xii-d2-4
+  domain: D2
+  title: Societatea românească la cumpăna secolelor al XIX-lea și al XX-lea (economie, societate, cultură) („Prin noi înșine”; politica „pașilor mărunți”; Academia Română; legislația modernă; capitalul străin și infrastructurile moderne; problema agrară; instituțiile culturale)
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ist.xii-d2-3
+- id: ist.xii-d2-5
+  domain: D2
+  title: Situația românilor din afara granițelor statului român (deznaționalizare; dualismul austro-ungar; gubernie; partide și grupări politice românești din Transilvania, Basarabia și Bucovina; Memorandum)
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - ist.xii-d2-4
+- id: ist.xii-d3-1
+  domain: D3
+  title: „Marele Război” și unificarea națională (participarea României la război; viața cotidiană; Unirea Basarabiei, Bucovinei și Transilvaniei cu România; ratificarea actelor unirii; Regele Ferdinand I, Regina Maria)
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  - XII.CS.3.1
+  - XII.CS.4.1
+  covers:
+  - D3.1
+- id: ist.xii-d3-2
+  domain: D3
+  title: România în relațiile internaționale în perioada interbelică (autodeterminare națională; noua diplomație și Tratatele de Pace din 1919-1920; securitate colectivă și alianțe regionale - Mica Înțelegere și Antanta Balcanică; revizionism; Take Ionescu; Nicolae Titulescu)
+  serves:
+  - XII.CS.1.2
+  - XII.CS.2.2
+  - XII.CS.3.2
+  - XII.CS.4.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ist.xii-d3-1
+- id: ist.xii-d4-1
+  domain: D4
+  title: Evoluții politice în România interbelică (Constituția din 1923; sistem electoral; partide democratice și extremiste; criza dinastică; regimul de autoritate monarhică al lui Carol al II-lea)
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.1
+  covers:
+  - D4.1
+- id: ist.xii-d4-2
+  domain: D4
+  title: Diversitate etnică și confesională. Statutul minorităților naționale (unificarea legislativă; majoritate și minorități etnice și confesionale; partide etnice; politici educaționale și culturale)
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ist.xii-d4-1
+- id: ist.xii-d4-3
+  domain: D4
+  title: 'Societate, cultură și economie în România interbelică (reforma agrară (1918-1921); politicile interbelice privind industria și comerțul: neoliberalismul, politica „porților deschise” și corporatismul; Marea Criză Economică; tradiționalism și sincronism)'
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ist.xii-d4-2
+- id: ist.xii-d4-4
+  domain: D4
+  title: România în anii celui de-Al Doilea Război Mondial (sferele de influență și pierderile teritoriale; de la regimul național-legionar la regimul antonescian; Holocaustul; participarea României la campaniile militare (1941-1945); 23 august 1944)
+  serves:
+  - XII.CS.2.2
+  - XII.CS.4.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ist.xii-d4-3
+- id: ist.xii-d5-1
+  domain: D5
+  title: Drumul către totalitarism (1944-1947) (Convenția de Armistițiu (1944); sovietizare; coalițiile guvernamentale (1944-1945); activitatea guvernului dr. Petru Groza; alegerile din 1946; desființarea pluralismului politic; înlăturarea monarhiei)
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.2
+  covers:
+  - D5.1
+- id: ist.xii-d5-2
+  domain: D5
+  title: Regimul comunist în perioada Gheorghe Gheorghiu-Dej („democrația populară”; Constituțiile din 1948 și 1952; lupta pentru putere în structurile comuniste; naționalizare, etatizare, colectivizare; economie planificată; politicile represive; construcția Blocului Estic (Cominform, C.A.E.R., Tratatul de la Varșovia))
+  serves:
+  - XII.CS.1.2
+  - XII.CS.4.1
+  covers:
+  - D5.2
+  prerequisites:
+  - ist.xii-d5-1
+- id: ist.xii-d5-3
+  domain: D5
+  title: Regimul comunist în perioada Nicolae Ceaușescu (Constituția din 1965; construcția partidului-stat; noile „revoluții” în industrie, agricultură și cultură; cultul personalității; politica externă de la deschidere la izolaționism; criza sistemului din anii ‘80)
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.2
+  covers:
+  - D5.3
+  prerequisites:
+  - ist.xii-d5-2
+- id: ist.xii-d5-4
+  domain: D5
+  title: România în tranziția către democrație și economie de piață (Revoluția din 1989; forme de organizare politică (1989-1991); societate civilă; Fenomenul „Piața Universității”; „mineriadele”; Constituția din 1991; alegerile și alternanța la putere; privatizare)
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D5.4
+  prerequisites:
+  - ist.xii-d5-3
+- id: ist.xii-d5-5
+  domain: D5
+  title: Integrarea euro-atlantică a României (evoluția României de la structurile Blocului Estic la Pactul de la Snagov (1990-1995); aderarea României la N.A.T.O. și integrarea în U.E.; migrația)
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D5.5
+  prerequisites:
+  - ist.xii-d5-4

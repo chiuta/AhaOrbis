@@ -1,0 +1,190 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Text of the 2017 programme read from a copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dpc-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: dpc
+  variant: gimnaziu
+  title: Consiliere și dezvoltare personală, clasa a VII-a, gimnaziu
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Consiliere și dezvoltare personală, clasele a V-a – a VIII-a, Anexa nr. 2 la OMEN nr. 3393/28.02.2017, Monitorul Oficial nr. 164 bis/07.03.2017; copie de pe un site de inspectorat școlar sau arhivă
+    url: https://isj.vs.edu.ro/download/ProgramaConsiliere-si-dezvoltare-personala_Gimnaziu.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from a copy hosted by a school inspectorate or archive, whose heading reads Anexa nr. 2 la OMEN 3393/28.02.2017; not compared with the Monitorul Oficial page itself. CG and CS for class VII are verbatim (spelling normalised to comma-below diacritics); hours per week: 1 per week. Domain and item titles come from the content table of the copy (automatic extraction, light clean-up; sub-items omitted). Concept-to-CS links are the project's own layer. The 2017 text may have been superseded since."
+competente_generale:
+- id: CG.1
+  text: Adoptarea atitudinilor pozitive față de sine și a unui stil de viață sănătos și echilibrat
+- id: CG.2
+  text: Relaționarea armonioasă cu ceilalți în contexte școlare și extrașcolare
+- id: CG.3
+  text: Reflectarea asupra motivației și eficacității strategiilor pentru progres în învățare
+- id: CG.4
+  text: Luarea deciziilor legate de continuarea studiilor și carieră prin valorificarea informațiilor despre sine, educație și ocupații
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Planificarea acțiunilor specifice dezvoltării personale din perspectiva autoeficacității
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Autoevaluarea stilului de viață sănătos în raport cu mediul de viață
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Manifestarea empatiei în raport cu diferențele individuale și de grup
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Exprimarea asertivă în interacțiuni, școlare, familiale și comunitare
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Integrarea în programul zilnic a unor rutine privind autodisciplina și stilul de viață sănătos
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Raportarea reflexivă și constructivă asupra reușitelor și nereușitelor în învățare
+- id: VII.CS.4.1
+  cg: CG.4
+  text: Formularea unor scopuri personale referitoare la educație, carieră și stil de viață
+- id: VII.CS.4.2
+  cg: CG.4
+  text: Evaluarea corespondenței dintre aspirațiile personale, cerințele unei ocupații și nivelul de educație necesar
+domenii:
+- id: D1
+  area: Consiliere și orientare
+  title: Autocunoaștere și stil de viață sănătos și echilibrat
+  items:
+  - Autoeficacitate. Etichetări. Abilități și activități. Performanță și succes
+  - Provocări și oportunități. Schimbări la nivel fizic și emoțional la preadolescenți
+  - 'Comportamente responsabile. Agresivitate, violență, bullying: cauze, forme, soluții. Internetul, rețelele sociale și viața zilnică. Atitudini față de resurse și reciclare'
+- id: D2
+  area: Consiliere și orientare
+  title: Dezvoltare socio-emoțională
+  items:
+  - Empatia. Colaborarea și cooperarea
+  - Emoții, reacții comportamente față de diversitate (gen, vârstă, apartenență socială, apartenență etnică, situație economică, stare de sănătate, dizabilități/copii cu nevoi speciale de educație)
+  - Caracteristici ale comportamentului asertiv, pasiv, agresiv
+- id: D3
+  area: Consiliere și orientare
+  title: Managementul învățării
+  items:
+  - 'Elemente de management al timpului: organizare, planificare'
+  - Reușită și eșec în învățare
+  - Mentalitate de creștere versus mentalitate fixă în învățare
+- id: D4
+  area: Consiliere și orientare
+  title: Managementul carierei
+  items:
+  - Scopuri personale referitoare la educație, carieră și stil de viață. Dimensiunea de gen în educație și carieră
+  - Aspirații personale, cerințe ale unei ocupații și nivelul de educație necesar pentru exercitarea acesteia
+  - 'Opțiunile de carieră: relația dintre informațiile despre sine (caracteristici personale, abilități, interese, valori legate de muncă), nivelul de educație și alegerea'
+concepte:
+- id: dpc.vii-d1-1
+  domain: D1
+  title: Autoeficacitate. Etichetări. Abilități și activități. Performanță și succes
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.1
+- id: dpc.vii-d1-2
+  domain: D1
+  title: Provocări și oportunități. Schimbări la nivel fizic și emoțional la preadolescenți
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - dpc.vii-d1-1
+- id: dpc.vii-d1-3
+  domain: D1
+  title: 'Comportamente responsabile. Agresivitate, violență, bullying: cauze, forme, soluții. Internetul, rețelele sociale și viața zilnică. Atitudini față de resurse și reciclare'
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.3
+  prerequisites:
+  - dpc.vii-d1-2
+- id: dpc.vii-d2-1
+  domain: D2
+  title: Empatia. Colaborarea și cooperarea
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.1
+- id: dpc.vii-d2-2
+  domain: D2
+  title: Emoții, reacții comportamente față de diversitate (gen, vârstă, apartenență socială, apartenență etnică, situație economică, stare de sănătate, dizabilități/copii cu nevoi speciale de educație)
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - dpc.vii-d2-1
+- id: dpc.vii-d2-3
+  domain: D2
+  title: Caracteristici ale comportamentului asertiv, pasiv, agresiv
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D2.3
+  prerequisites:
+  - dpc.vii-d2-2
+- id: dpc.vii-d3-1
+  domain: D3
+  title: 'Elemente de management al timpului: organizare, planificare'
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.1
+- id: dpc.vii-d3-2
+  domain: D3
+  title: Reușită și eșec în învățare
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - dpc.vii-d3-1
+- id: dpc.vii-d3-3
+  domain: D3
+  title: Mentalitate de creștere versus mentalitate fixă în învățare
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - dpc.vii-d3-2
+- id: dpc.vii-d4-1
+  domain: D4
+  title: Scopuri personale referitoare la educație, carieră și stil de viață. Dimensiunea de gen în educație și carieră
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D4.1
+- id: dpc.vii-d4-2
+  domain: D4
+  title: Aspirații personale, cerințe ale unei ocupații și nivelul de educație necesar pentru exercitarea acesteia
+  serves:
+  - VII.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - dpc.vii-d4-1
+- id: dpc.vii-d4-3
+  domain: D4
+  title: 'Opțiunile de carieră: relația dintre informațiile despre sine (caracteristici personale, abilități, interese, valori legate de muncă), nivelul de educație și alegerea'
+  serves:
+  - VII.CS.4.2
+  covers:
+  - D4.3
+  prerequisites:
+  - dpc.vii-d4-2

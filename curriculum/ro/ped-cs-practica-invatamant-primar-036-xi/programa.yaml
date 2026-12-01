@@ -1,0 +1,183 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-practica-invatamant-primar-036-xi
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Practica pedagogică (invatamant primar), clasa a XI-a (CS, profil pedagogic)
+  grades:
+  - XI
+  hours_per_week:
+    XI: 4
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 036: Programa școlară pentru disciplina Practica pedagogică, clasa a XI-a (CS, filiera vocațională, profilul pedagogic, pedagogia învățământului primar) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_036_Practic%C4%83_%20pedagogic%C4%83_cl%20XI-XII_CS_Pedagogic_%20%C3%8Env%C4%83%C8%9B%C4%83m%C3%A2nt%20primar.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 036 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu (profil pedagogic, pedagogia învățământului primar); it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos left as in the annex; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (sub-points are folded into the item). 'x.CS.n.m' codes, the domain-to-competence links and the concept-to-CS links are the project's own layer. The lesson is AI-drafted and unreviewed; a teacher-training practitioner must review it. On 2026-11-30 the text of some CS that had absorbed the learning-activity examples (bulleted lines) and the start of the next CS during extraction was cut back to the competence sentence itself. Concept-to-CS links were re-assigned on 2026-12-01 by content (concept title against the wording of the CS, then by content domain; project layer, no longer a rotation) and every CS is served.
+competente_generale:
+- id: CG.1
+  text: Analizează specificul instituțiilor și organizațiilor educaționale, precum și contextul de desfășurare al activității pedagogice
+- id: CG.2
+  text: Proiectează intervenții educaționale în baza documentelor legislative și curriculare în vigoare, valorificând integrat achizițiile învățării din curriculumul de specialitate și disciplinele din trunchiul comun
+- id: CG.3
+  text: Realizează activități cu specific educațional, utilizând o diversitate de abordări metodologice, adecvate nivelurilor de școlaritate și contextelor de activitate pedagogică
+- id: CG.4
+  text: Evaluează rezultatele învățării beneficiarilor și impactul implementării activităților educaționale
+- id: CG.5
+  text: Reflectează critic asupra activității profesionale, a contribuției personale, a oportunităților de îmbunătățire și evoluție în carieră
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Evaluează tipul și structura instituției sau organizației educaționale în care se desfășoară practica pedagogică (instituții de învățământ).
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Aplică informații de la disciplinele de specialitate pentru a descrie mediul fizic și psihosocial al instituției / organizației de practică (spațiile, dotările, climatul educațional, relațiile între elevi și personalul didactic, cadrele didactice / personalul didactic auxiliar / personalul nedidactic, relațiile între elevi).
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Proiectează intervenții educaționale în învățământul primar, la toate clasele și disciplinele predate de institutorii/ profesorii pentru învățământul primar, pe baza documentelor legislative și curriculare
+- id: XI.CS.2.2
+  cg: CG.2
+  text: 'Aplică achizițiile învățării dobândite la disciplinele de specialitate și la cele din trunchiul comun în lecțiile și intervențiile educative desfășurate în învățământul primar'
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Realizează (organizează și predau) intervenții educaționale în învățământul primar
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Reflectează asupra eficienței abordărilor metodologice, formulând observații și posibile sugestii de îmbunătățire adaptate contextului educațional
+- id: XI.CS.4.1
+  cg: CG.4
+  text: 'Aplică metode, tehnici și instrumente de evaluare utilizate în învățământul primar'
+- id: XI.CS.4.2
+  cg: CG.4
+  text: 'Integrează situațiile de evaluare în intervențiile educaționale, raportându-se la efectele acestora asupra elevilor'
+- id: XI.CS.5.1
+  cg: CG.5
+  text: 'Structurează sarcinile desfășurate și experiențele dobândite în activitățile de predare-evaluare'
+- id: XI.CS.5.2
+  cg: CG.5
+  text: 'Evaluează propriile responsabilități și roluri în activitatea de practică pedagogică de predare'
+domenii:
+- id: D1
+  area: om-societate
+  title: Specificul instituțiilor și organizațiilor educaționale în context contemporan
+  items:
+  - 'Organizarea școlară între tradiție și digitalizare: identificarea dotărilor didactice'
+  - 'Cadrul normativ și arhitectura curriculară flexibilă; Explorarea legislaței școlare actualizată: Parcurgerea normelor privind organizarea învățământului primar'
+- id: D2
+  area: om-societate
+  title: Observare și implicare în ecosistemul clasei de elevi ●
+  items:
+  - 'Inventarierea mijloacelor de învățământ și analiza structurii lecției; Explorarea instrumentelor digitale și clasice în lecția modernă'
+  - 'Evaluarea modului de organizare a documentelor: de la planificarea lecțiilor la evidența progresului elevilor'
+  - 'Implicarea în activitățile clasei și analiza comportamentului elevilor în context de învățare'
+- id: D3
+  area: om-societate
+  title: 'Proiectarea didactică: creativitate, tehnologie și transdisciplinaritate ● Design centrat pe utilizator (elevul): Adaptarea materialelor pentru ● Utilizarea tehnologiei pentru generarea de idei noi în jocurile ● Analiza impactului resurselor: Evaluarea modului în care un anumit'
+  items:
+  - 'Organizarea unităților de învățare și managementul clasei de elevi; Organizarea logică și dozarea conținuturilor învățării în funcție de particularitățile de vârstă'
+  - 'Proiectarea materialelor didactice și utilizarea Resurselor Educaționale Deschise (RED)'
+  - 'Construirea demersului didactic și reflecția post-activitate asupra proiectării; Elaborarea proiectelor de lecție optimizate: Redactarea scenariilor didactice'
+- id: D4
+  area: om-societate
+  title: Reflecția profesională asupra experiențelor de practică pedagogică și brandul personal al viitorului pedagog
+  items:
+  - 'Metacogniția și autoreglarea practicii pedagogice; Tehnici de reflecție structurată: Aplicarea unor modele de reflecție'
+  - 'Instrumente digitale de documentare și e-Portofoliul; Digitalizarea jurnalului de practică: Utilizarea unor instrumente moderne (bloguri, vlogging pedagogic)'
+concepte:
+- id: ped.v2a036xi-d1-1
+  domain: D1
+  title: 'Organizarea școlară între tradiție și digitalizare: identificarea dotărilor didactice; Analiza profilului instituțional: Identificarea tipului de unitate (școală primară,'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.1.2
+  covers:
+  - D1.1
+- id: ped.v2a036xi-d1-2
+  domain: D1
+  title: 'Cadrul normativ și arhitectura curriculară flexibilă; Explorarea legislaței școlare actualizată: Parcurgerea normelor privind organizarea învățământului primar, cu accent'
+  serves:
+  - XI.CS.2.1
+  - XI.CS.2.2
+  - XI.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v2a036xi-d1-1
+- id: ped.v2a036xi-d2-1
+  domain: D2
+  title: 'Inventarierea mijloacelor de învățământ și analiza structurii lecției; Explorarea instrumentelor digitale și clasice în lecția modernă: Examinarea programelor școlare și'
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D2.1
+- id: ped.v2a036xi-d2-2
+  domain: D2
+  title: 'Evaluarea modului de organizare a documentelor: de la planificarea lecțiilor la evidența progresului elevilor; Studiul documentației digitale și analogice: Analiza portof'
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v2a036xi-d2-1
+- id: ped.v2a036xi-d2-3
+  domain: D2
+  title: 'Implicarea în activitățile clasei și analiza comportamentului elevilor în context de învățare; Co-participare și asistență strategică: Implicarea activă în secvențe de le'
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v2a036xi-d2-2
+- id: ped.v2a036xi-d3-1
+  domain: D3
+  title: 'Organizarea unităților de învățare și managementul clasei de elevi; Organizarea logică și dozarea conținuturilor învățării în funcție de particularitățile de vârstă: Adap'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.1
+- id: ped.v2a036xi-d3-2
+  domain: D3
+  title: 'Proiectarea materialelor didactice și utilizarea Resurselor Educaționale Deschise (RED); Crearea de resurse augmentate tehnologic: Elaborarea de fișe de lucru interactive'
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v2a036xi-d3-1
+- id: ped.v2a036xi-d3-3
+  domain: D3
+  title: 'Construirea demersului didactic și reflecția post-activitate asupra proiectării; Elaborarea proiectelor de lecție optimizate: Redactarea scenariilor didactice care integr'
+  serves:
+  - XI.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v2a036xi-d3-2
+- id: ped.v2a036xi-d4-1
+  domain: D4
+  title: 'Metacogniția și autoreglarea practicii pedagogice; Tehnici de reflecție structurată: Aplicarea unor modele de reflecție (ex: Ciclul lui Gibbs sau Modelul lui Rolfe – „Ce?'
+  serves:
+  - XI.CS.1.1
+  - XI.CS.5.1
+  - XI.CS.5.2
+  covers:
+  - D4.1
+- id: ped.v2a036xi-d4-2
+  domain: D4
+  title: 'Instrumente digitale de documentare și e-Portofoliul; Digitalizarea jurnalului de practică: Utilizarea unor instrumente moderne (bloguri, vlogging pedagogic, aplicații de'
+  serves:
+  - XI.CS.4.1
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v2a036xi-d4-1

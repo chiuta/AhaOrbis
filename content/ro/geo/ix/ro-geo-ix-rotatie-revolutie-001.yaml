@@ -1,0 +1,93 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-ix-rotatie-revolutie-001
+title: Rotația și revoluția Pământului
+lang: ro
+programme: ro-geo-tc-ix
+grade: IX
+concepts:
+- geo.d2-5
+serves:
+- IX.CS.3.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: anotimp-distanta
+  description: Elevul crede că anotimpurile apar din cauza distanței față de Soare.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.3.2
+  difficulty: 1
+  prompt: Ce fenomen explică succesiunea zi–noapte?
+  options:
+  - id: a
+    text: rotația Pământului în jurul axei sale
+  - id: b
+    text: revoluția în jurul Soarelui
+    feedback: Revoluția explică anul, nu ziua.
+  - id: c
+    text: înclinarea Lunii
+    feedback: Nu aceasta determină ziua.
+  answer:
+    correct:
+    - a
+  on_correct: Rotația durează aproximativ 24 de ore.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.3.2
+  difficulty: 2
+  prompt: Ce determină succesiunea anotimpurilor?
+  options:
+  - id: a
+    text: distanța variabilă față de Soare în timpul anului
+    feedback: Distanța variază puțin și nu explică anotimpurile; emisferele au anotimpuri opuse.
+    misconception: anotimp-distanta
+  - id: b
+    text: înclinarea axei Pământului combinată cu revoluția
+  - id: c
+    text: rotația Pământului în jurul axei sale
+    feedback: Rotația produce ziua și noaptea.
+  answer:
+    correct:
+    - b
+  on_correct: Axa este înclinată, iar insolația se schimbă în timpul anului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.3.2
+  prompt: '**Rotația** (în jurul axei, aprox. 24 h) produce alternanța zi–noapte. **Revoluția** (în jurul Soarelui, aprox. 365,25 zile) împreună cu **înclinarea axei** produce anotimpurile.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.3.2
+  difficulty: 2
+  prompt: 'Când este iarnă în emisfera nordică, în emisfera sudică este:'
+  options:
+  - id: a
+    text: iarnă
+    feedback: Anotimpurile sunt opuse.
+  - id: b
+    text: vară
+  - id: c
+    text: primăvară
+    feedback: Este opus, deci vară.
+  answer:
+    correct:
+    - b
+  on_correct: Emisferele primesc insolație diferită.
+  review_card: true

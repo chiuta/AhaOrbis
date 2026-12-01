@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-ix-tipuri-de-reactii-001
+title: Patru feluri de reacții chimice
+concepts:
+- chi.reactii
+misconceptions:
+- id: coeficient-implicit
+  description: Elevul nu numără coeficientul 1 (nescris) din ecuația reacției.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.1
+  difficulty: 1
+  prompt: 'Hidrogenul arde în oxigen: $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$. Din două substanțe se obține una singură. Cum se numește acest tip de reacție?'
+  options:
+  - id: a
+    text: descompunere
+    feedback: În descompunere pornești de la o singură substanță.
+  - id: b
+    text: schimb dublu
+    feedback: În schimbul dublu se schimbă ioni între doi compuși.
+  - id: c
+    text: combinare
+  answer:
+    correct:
+    - c
+  on_correct: Reacție de combinare.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Încadrează reacțiile după felul lor.
+  items:
+  - id: i1
+    text: $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$
+  - id: i2
+    text: $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$
+  - id: i3
+    text: $\text{Zn} + 2\text{HCl} \rightarrow \text{ZnCl}_2 + \text{H}_2$
+  - id: i4
+    text: $\text{NaCl} + \text{AgNO}_3 \rightarrow \text{AgCl} + \text{NaNO}_3$
+  categories:
+  - id: c1
+    text: combinare
+  - id: c2
+    text: descompunere
+  - id: c3
+    text: substituție
+  - id: c4
+    text: schimb dublu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c3
+      i4: c4
+  on_correct: 'Criteriul: câte substanțe intră și ies, și dacă un element îl înlocuiește pe altul.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.4.1
+  prompt: '**Combinare**: A + B → AB. **Descompunere**: AB → A + B. **Substituție**: A + BC → AC + B. **Schimb dublu**: AB + CD → AD + CB. Reacțiile se pot clasifica și după alte criterii (viteză, efect termic, reversibilitate).'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: În reacția $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$, care este **suma coeficienților** stoechiometrici?
+  answer:
+    value: 5
+  verify:
+    sympy: 2+1+2
+  hints:
+  - Coeficientul 1 nu se scrie, dar se numără.
+  on_correct: $2 + 1 + 2 = 5$.
+  on_wrong:
+  - match: 4
+    feedback: Coeficientul lui $\text{O}_2$ este 1 (nu se scrie, dar se numără).
+    misconception: coeficient-implicit
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.4.1

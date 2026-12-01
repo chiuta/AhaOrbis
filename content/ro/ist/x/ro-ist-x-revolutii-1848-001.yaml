@@ -1,0 +1,97 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ist-cs-stsoc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ist-x-revolutii-1848-001
+title: Revoluțiile de la 1848–1849
+concepts:
+- ist.x-tcs-d2-2
+misconceptions:
+- id: cons-liberal
+  description: Elevul confundă conservatorismul cu liberalismul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: 'Revoluțiile de la 1848–1849 au avut în comun cereri privind:'
+  options:
+  - id: a
+    text: Revenirea la regimuri absolutiste
+    feedback: Revoluționarii cereau reforme, nu întoarcerea la absolutism.
+  - id: b
+    text: Drepturi cetățenești și afirmarea națiunilor
+  - id: c
+    text: Desființarea oricărui stat
+    feedback: Cereau state și instituții noi, nu absența statului.
+  answer:
+    correct:
+    - b
+  on_correct: Libertăți, constituții și drepturi naționale au fost cereri frecvente.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Ordonează evenimentele cronologic.
+  items:
+  - id: e1
+    text: Revoluția franceză (1789)
+  - id: e2
+    text: Congresul de la Viena (1814–1815)
+  - id: e3
+    text: Revoluțiile de la 1848–1849
+  - id: e4
+    text: Proclamarea Imperiului German (1871)
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Repere cronologice ale secolului al XIX-lea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: În 1848–1849 revoluții au izbucnit în mai multe state europene. Au existat **cerințe liberale** (libertăți, constituții) și **naționale** (unitate sau autonomie); rezultatele au fost diferite de la o zonă la alta.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: 'În secolul al XIX-lea, conservatorismul urmărea mai ales:'
+  options:
+  - id: a
+    text: Extinderea rapidă a drepturilor politice pentru toți
+    feedback: Aceasta este mai apropiată de liberalism și curentele radicale.
+    misconception: cons-liberal
+  - id: b
+    text: Menținerea ordinii și instituțiilor tradiționale
+  - id: c
+    text: Abolirea proprietății private
+    feedback: Aceasta ține de unele curente socialiste.
+  answer:
+    correct:
+    - b
+  on_correct: Conservatorismul punea accent pe ordine și tradiție.
+  review_card: true
+serves:
+- X.CS.1.2
+- X.CS.3.1

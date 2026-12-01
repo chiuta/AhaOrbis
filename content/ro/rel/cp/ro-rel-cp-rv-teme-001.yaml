@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rv-primar-cp
+grade: CP
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10rvcp-d1-2
+id: ro-rel-cp-rv-teme-001
+title: Scurtă prezentare a Bisericii creștine ortodoxe de rit vechi
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Tema „Scurtă prezentare a Bisericii creștine ortodoxe de rit vechi” face parte, în programa de la clasa pregătitoare, din domeniul...
+  options:
+  - id: a
+    text: Sfânta Scriptură – cartea de căpătâi a unui creștin
+    feedback: 'Acesta este alt domeniu al programei: aici sunt, de exemplu, „Nașterea Maicii Domnului. Intrarea în Biserică a Maicii Domnului”.'
+    misconception: amestec-domenii
+  - id: b
+    text: Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi
+  answer:
+    correct:
+    - b
+  on_correct: Tema este în domeniul „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”.
+  serves:
+  - CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Scurtă prezentare a Bisericii creștine ortodoxe de rit vechi
+  - id: i2
+    text: 'Creștini ortodocși de rit vechi: rușii staroveri (lipoveni). Simbolul credinței'
+  - id: i3
+    text: Nașterea Maicii Domnului. Intrarea în Biserică a Maicii Domnului
+  - id: i4
+    text: Viața Maicii Domnului
+  categories:
+  - id: c1
+    text: Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi
+  - id: c2
+    text: Sfânta Scriptură – cartea de căpătâi a unui creștin
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două teme țin de „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”, ultimele două de „Sfânta Scriptură – cartea de căpătâi a unui creștin”.
+  serves:
+  - CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi** (clasa pregătitoare), programa enumeră, printre altele: Creștini ortodocși de rit vechi: rușii staroveri (lipoveni). Simbolul credinței; Scurtă prezentare a Bisericii creștine ortodoxe de rit vechi; Biserica – Casa lui Dumnezeu; Despre semnul Sfintei Cruci; Despre icoană.'
+  serves:
+  - CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme NU face parte din domeniul „Noțiuni generale cu privire la credința creștină ortodoxă de rit vechi”?
+  options:
+  - id: a
+    text: 'Creștini ortodocși de rit vechi: rușii staroveri (lipoveni). Simbolul credinței'
+    feedback: Este o temă a acestui domeniu.
+  - id: b
+    text: Nașterea Maicii Domnului. Intrarea în Biserică a Maicii Domnului
+  answer:
+    correct:
+    - b
+  on_correct: „Nașterea Maicii Domnului. Intrarea în Biserică a Maicii Domnului” este în domeniul „Sfânta Scriptură – cartea de căpătâi a unui creștin”.
+  serves:
+  - CS.1.2
+serves:
+- CS.1.2

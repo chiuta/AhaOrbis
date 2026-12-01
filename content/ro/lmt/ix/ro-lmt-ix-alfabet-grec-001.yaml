@@ -1,0 +1,89 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-el-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-alfabet-grec-001
+title: Alfabetul grec
+concepts:
+- lmt.el-d3-3
+misconceptions:
+- id: grec-litere
+  description: Elevul confundă numele literelor grecești.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.4.3
+  difficulty: 1
+  prompt: Cum se numește prima literă a alfabetului grec, α?
+  options:
+  - id: a
+    text: beta
+    feedback: Beta este a doua literă, β.
+    misconception: grec-litere
+  - id: b
+    text: alfa
+  - id: c
+    text: omega
+    feedback: Omega este ultima literă, ω.
+    misconception: grec-litere
+  answer:
+    correct:
+    - b
+  on_correct: Prima literă se numește alfa.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.4.3
+  difficulty: 1
+  prompt: Alfabetul grec modern are 24 de litere. Dacă știi deja primele 7 (α, β, γ, δ, ε, ζ, η), câte litere mai ai de învățat?
+  answer:
+    value: 17
+  verify:
+    sympy: 24-7
+  hints:
+  - Scade 7 din 24.
+  on_correct: $24 - 7 = 17$ litere.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.4.3
+  prompt: Alfabetul grec are **24 de litere**, de la **alfa** (α) la **omega** (ω). Cuvântul **alfabet** vine din numele primelor două litere, **alfa** și **beta**.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.4.3
+  difficulty: 1
+  prompt: De unde vine cuvântul „alfabet”?
+  options:
+  - id: a
+    text: din alfa și beta, primele litere grecești
+  - id: b
+    text: din omega, ultima literă a alfabetului grec
+    feedback: Omega este ultima literă, nu prima.
+    misconception: grec-litere
+  - id: c
+    text: din numele unei țări din Orient, unde s-a născocit scrierea
+    feedback: Cuvântul vine din numele literelor.
+  answer:
+    correct:
+    - a
+  on_correct: Alfabet = alfa + beta.
+  review_card: true
+serves:
+- IX.CS.4.3

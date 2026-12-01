@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-chi-cs-sn-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-chi-x-cantitate-sn-001
+title: Cantitatea de substanță și masa molară
+concepts:
+- chi.x-d1-12
+- chi.x-d1-10
+misconceptions:
+- id: h-omis
+  description: Elevul numără greșit atomii de hidrogen din formula $\mathrm{C_2H_5OH}$ și omite hidrogenul din grupa hidroxil, deci obține o masă molară prea mică.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Etanolul $\mathrm{C_2H_5OH}$ este un solvent uzual de laborator. Care este masa lui molară ($\mathrm{C}=12$, $\mathrm{H}=1$, $\mathrm{O}=16$)?
+  options:
+  - id: a
+    text: $45\ \text{g/mol}$
+    feedback: Ai numărat doar $5$ atomi de hidrogen; formula $\mathrm{C_2H_5OH}$ are $6$ (cinci din $\mathrm{C_2H_5}$ și unul din $\mathrm{OH}$).
+    misconception: h-omis
+  - id: b
+    text: $46\ \text{g/mol}$
+  - id: c
+    text: $40\ \text{g/mol}$
+    feedback: 'Această valoare ignoră toți atomii de hidrogen: $2\cdot12+16=40$.'
+  answer:
+    correct:
+    - b
+  on_correct: $M=2\cdot12+6\cdot1+16=46\ \text{g/mol}$.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.1
+  difficulty: 1
+  prompt: Într-un balon se cântăresc $23\ \text{g}$ de etanol. Câți moli reprezintă ($M=46\ \text{g/mol}$)?
+  answer:
+    value: 0.5
+  verify:
+    sympy: 23/46
+  hints:
+  - Împarte masa cântărită la masa molară.
+  on_correct: $n=23/46=0{,}5\ \text{mol}$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.3.1
+  prompt: '**Cantitatea de substanță** $n$ (în mol) leagă masa cântărită în laborator de numărul de particule: $n=m/M$ și $N=n\cdot N_A$, cu $N_A\approx6{,}02\cdot10^{23}\ \text{mol}^{-1}$. Masa molară a unui compus se obține adunând masele atomice ale tuturor atomilor din formulă, fiecare înmulțit cu numărul lui de atomi.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.3.1
+  difficulty: 2
+  prompt: Câte grame sunt în $0{,}25\ \text{mol}$ de propan $\mathrm{C_3H_8}$ ($M=44\ \text{g/mol}$)?
+  answer:
+    value: 11
+  verify:
+    sympy: 0.25*44
+  hints:
+  - Din $n=m/M$ rezultă $m=n\cdot M$.
+  on_correct: $m=0{,}25\cdot44=11\ \text{g}$.
+serves:
+- X.CS.3.1

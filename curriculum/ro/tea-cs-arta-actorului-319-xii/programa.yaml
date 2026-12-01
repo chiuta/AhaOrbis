@@ -1,0 +1,115 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-arta-actorului-319-xii
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Arta actorului, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Arta actorului, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 319 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 319
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 319) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared with the page layout. Weekly hours (1) read from the cadre plan, Anexa nr. 14 la OMEC 4350/2025 (plan-cadru liceal vocațional, coregrafie): Arta actorului in the dance contemporary section (the annex text is for specializarea coregrafie, dans contemporan) = 1 in every grade. Reviewer needed: a specialty teacher of this discipline. Re-audited on 2026-12-01 against the page layout of the source: domains are the printed content-table rows and items their first-level bullets (5 domains, 5 items; page headers, specialisation-column text and the repertoire tables are not content); concept-to-CS links are assigned by theme (project layer), no longer a rotation."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente ale artei actorului și improvizației scenice în jocuri, exerciții și situații scenice diverse, explorând potențialul creativ
+- id: CG.2
+  text: Participarea la activități artistice ce presupun exersarea adaptabilității și creativității, contribuind la dezvoltarea personală
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Aplicarea mecanismului logic specific pentru a realiza un proces scenic autentic
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Aplicarea mecanismului logic specific pentru a susține un moment individual – monolog
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Dezvoltarea mijloacelor de expresie specifice artei actorului
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Organizarea procesului de lucru pentru realizarea scenelor și a momentului individual
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Integrarea atitudinii profesioniste în procesul de lucru
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Manifestarea autonomiei artistice prin implicarea în noi contexte creative
+domenii:
+- id: D1
+  area: Arte
+  title: Textul dramatic abordat prin prisma autenticității
+  items:
+  - 'Jocuri teatrale, exerciții de arta actorului și scene de doi parteneri de mică întindere (1–2 pagini), pentru a experimenta: situația scenică: UNDE, CINE, CE, DE CE, CU CE SCOP?; relația text-context; text-subtext, intenție-realizare; conceptul de adevăr scenic (justețea și adecvarea la situație; lipsa prejudecăților/șabloanelor); modificarea organică, transformarea/evoluția psihologică; Abordarea unor scene simple (cu problematică adecvată vârstei și experienței elevilor) și de mică întindere și exersarea capacității de asumare a problemei, de susținere a unui conflict scenic, de identificare a unor motivații și urmărire a unui Scop; Scenele pot fi date de profesor sau alese împreună cu elevii (din dramaturgia clasică și contemporană), scrise împreună sau rezultate în urma unor improvizații colective'
+- id: D2
+  area: Arte
+  title: Tehnici și principii ale artei actorului aplicate
+  items:
+  - Ascultarea, preluarea (Viola Spolin, Cojar); Acțiunea fizică; Magicul Dacă (Stanislavski); Eu în situația dată (Stanislavski, Cojar); Spontaneitatea (Viola Spolin); PDC (Viola Spolin); Procesualitatea (Viola Spolin, Cojar); Eu, nu un Personaj (Spolin, Cojar); „Toate personajele sunt în noi.” (Cojar); „ACTOR=OM” (Cojar); Evitarea Cum-ului (dușman al spontaneității, al creativității) (Spolin, Cojar); Proces, transformare, modificare (Viola Spolin); Procesul, nu rezultatul (Viola Spolin)
+- id: D3
+  area: Arte
+  title: Analiza dramatică
+  items:
+  - 'sesiuni de lectură ghidată: selectarea unor piese reprezentative din dramaturgia universală și românească pentru realizarea unor lecturi ghidate cu scopul înțelegerii aprofundate a subiectului, ariei problematicii umane, relațiilor dintre personaje; analiza vizează identificarea structurii interne a textului, dată de momentele subiectului – expozițiune, intrigă, desfășurarea acțiunii, punctul culminant, deznodământul –, și observarea structurii externe (organizarea pe acte/secțiuni, interludii, etc.); se va discuta tema principală și mesajul piesei; dacă este cazul, li se va explica elevilor înainte de lectură contextul socio-istoric; profesorul și elevii vor lectura piesa împreună asumându-și prin rotație diferite roluri, unul dintre elevi citind didascaliile; profesorul și elevii vor explora ghidat, pas cu pas, motivațiile personajelor, intențiile lor, evoluția relațiilor dintre personaje, pentru a desluși sensurile profunde ale operei literare (și a se acomoda cu o analiză ce merge dincolo de șabloanele analizei literare sau de percepția “la prima mână”); exercițiul lecturii stimulează autonomia și gândirea critică a elevului'
+- id: D4
+  area: Arte
+  title: Expresivitatea integrată
+  items:
+  - 'sesiuni de antrenament, pentru a experimenta: rostirea scenică și proiecția vocală; sunet semnificativ; gestul semnificativ, energia și ritmul scenic; prezența scenică; relația corp–voce–emoție'
+- id: D5
+  area: Arte
+  title: Etica și profesionalismul artistic
+  items:
+  - 'sesiuni de evaluare formativă pentru a încuraja consolidarea profilului etic: disciplina de lucru/disciplina artistică; spiritul de echipă – concesie, cooperare, colaborare; responsabilitate artistică (asumare de roluri în sarcinile de grup); autoprotecția și protecția partenerului; atitudinea pozitivă și feedbackul colegial constructiv'
+concepte:
+- id: tea.arta-actorului-319-xii-d1-1
+  domain: D1
+  title: Textul dramatic abordat prin prisma autenticității
+  serves:
+  - XII.CS.1.1
+  - XII.CS.2.1
+  covers:
+  - D1.1
+- id: tea.arta-actorului-319-xii-d2-1
+  domain: D2
+  title: Tehnici și principii ale artei actorului aplicate
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D2.1
+- id: tea.arta-actorului-319-xii-d3-1
+  domain: D3
+  title: Analiza dramatică
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.1
+- id: tea.arta-actorului-319-xii-d4-1
+  domain: D4
+  title: Expresivitatea integrată
+  serves:
+  - XII.CS.1.3
+  - XII.CS.2.3
+  covers:
+  - D4.1
+- id: tea.arta-actorului-319-xii-d5-1
+  domain: D5
+  title: Etica și profesionalismul artistic
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D5.1

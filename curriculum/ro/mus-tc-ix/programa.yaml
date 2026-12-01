@@ -1,0 +1,123 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (read from the full text of MO Partea I nr. 4 bis/8.I.2026, anexa 40). See verification_note.
+
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-mus-tc-ix
+  country: RO
+  lang: ro
+  discipline: mus
+  variant: tc
+  title: Educație muzicală, clasele IX–X, trunchi comun (TC) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 0.5
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Educație muzicală, clasele a IX-a și a X-a, trunchi comun (TC) – anexa nr. 40
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-2_compressed.pdf
+    edition_label: mo-2026-01-08
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+    order: Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025
+    publication: Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 40
+  status: official
+  verification_note: "CG, the 6 class IX CS, weekly hours and the content table were read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 40); this replaces the consultation-draft reading. Weekly hours 0.5 for the theoretical and technological tracks (1 for the artistic profile). Concepts cover the items round-robin within each domain (coarse). Concept-to-CS links are the project's own layer."
+competente_generale:
+- id: CG.1
+  text: Exprimarea ideilor și emoțiilor prin interpretarea muzicală
+- id: CG.2
+  text: Explorarea muzicii în relație cu dimensiunile sale istorice și culturale
+- id: CG.3
+  text: Aprecierea critică a muzicii prin audiție activă și exprimare creativă
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Interpretarea, la nivel funcțional a unor lucrări muzicale din stiluri variate, cu exprimarea intenției artistice prin utilizarea conștientă a elementelor de limbaj muzical.
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Exersarea creativității și colaborării prin utilizarea instrumentelor muzicale și/sau a resurselor digitale, pentru interpretări expresive și coerente.
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Analizarea modului în care muzica reflectă valorile culturale, spirituale și estetice ale diferitelor perioade stilistice, prin selectarea unor exemple reprezentative și identificarea elementelor de limbaj muzical caracteristice fiecărei etape
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Realizarea conexiunilor între creația muzicală și alte forme de exprimare artistică (literatură, arte vizuale, dans), pentru a înțelege unitatea expresiei artistice a unei perioade stilistice.
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Analizarea critică a mesajelor și emoțiilor exprimate în lucrări muzicale din stiluri și perioade diferite, prin audiție activă și formularea de opinii argumentate oral și/sau în scris.
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Crearea de produse artistice proprii inspirate din lucrări muzicale audiate, prin integrarea mijloacelor tradiționale și, unde este posibil, digitale de exprimare.
+domenii:
+- id: D1
+  area: Arte
+  title: Limbaj muzical și interpretare expresivă
+  items:
+  - elemente ale limbajului muzical (dinamică, tempo, agogică, frazare) aplicate funcțional în interpretarea vocală și instrumentală;
+  - creație, improvizație, acompaniament și integrarea resurselor digitale
+- id: D2
+  area: Arte
+  title: Muzica și contextul cultural-istoric
+  items:
+  - 'epoci muzicale și trăsături stilistice: Antichitate, Evul Mediu, Renaștere, Baroc, Clasicism și Romantism;'
+  - 'relația muzicii cu alte arte: poezie, pictură, literatură, film, dans; interdisciplinaritate'
+- id: D3
+  area: Arte
+  title: Audiție muzicală, reflecție critică și creație artistică
+  items:
+  - 'audiție comparativă și analiză critică: stiluri, genuri, versiuni, expresie emoțională'
+  - 'creație artistică (de exemplu: colaj sonor, podcast, videoclip, improvizație muzicală)'
+concepte:
+- id: mus.d1-1
+  domain: D1
+  title: Elemente ale limbajului muzical (dinamică, tempo, agogică, frazare) în interpretare
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D1.1
+- id: mus.d1-2
+  domain: D1
+  title: Creație, improvizație, acompaniament și resurse digitale
+  serves:
+  - IX.CS.1.2
+  - IX.CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - mus.d1-1
+- id: mus.d2-1
+  domain: D2
+  title: 'Epoci muzicale și trăsături stilistice: Antichitate – Romantism'
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D2.1
+- id: mus.d2-2
+  domain: D2
+  title: Relația muzicii cu alte arte
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - mus.d2-1
+- id: mus.d3-1
+  domain: D3
+  title: Audiție comparativă și analiză critică
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D3.1
+- id: mus.d3-2
+  domain: D3
+  title: 'Creație artistică: colaj sonor, podcast, videoclip, improvizație'
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - mus.d3-1

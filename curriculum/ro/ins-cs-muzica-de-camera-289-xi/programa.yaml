@@ -1,0 +1,135 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-muzica-de-camera-289-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Muzică de cameră, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Muzică de cameră, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 289 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 289
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 4 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 289) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Weekly hours (1) read from the cadre plan, Anexa nr. 10 la OMEC 4350/2025 (plan-cadru liceal vocațional, muzică): Muzică de cameră = 1 wherever it appears (sections I and II.1). Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item. Audit 2026-12-01: domains and content items re-extracted from the ruled content table of the Monitorul Oficial page (one item per bullet; repertoire/suggestion tables, page headers and footers excluded) and compared with the source text; the concept layer was rebuilt one concept per item."
+  hours_per_week:
+    XI: 1
+competente_generale:
+- id: CG.1
+  text: Aplicarea cunoștințelor de tehnică instrumentală sau vocală în contexte camerale, adaptând interpretarea la cerințele ansamblului
+- id: CG.2
+  text: Cultivarea sensibilității estetice și a expresivității artistice
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Înțelegerea partiturilor camerale, din perspectiva formei, armoniei, polifoniei și relațiilor timbrale
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Formarea abilității de ascultare activă și interactivă, pentru echilibru sonor și frazare comună
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Dezvoltarea capacității de analiză muzicală de bază a partiturilor camerale
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Manifestarea atitudinii de responsabilitate și colaborare în activitatea de repetiție și în interpretarea publică
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente tehnice instrumentale/vocale
+  items:
+  - aplicarea elementelor de tehnică instrumentală/vocală în contexte camerale
+  - asumarea rolului propriu în ansamblu (solist, acompaniator, dialogic etc.)
+- id: D2
+  area: Arte
+  title: Elemente de structură muzicală
+  items:
+  - aplicarea principiilor de frazare comună și respirație muzicală în interpretarea colectivă
+  - analiza comparativă a lucrărilor camerale din diferite stiluri și perioade muzicale
+- id: D3
+  area: Arte
+  title: Interpretare în ansamblu
+  items:
+  - analiza partiturilor camerale prin prisma rolului aumat în cadrul ansamblului
+  - corelarea expresiei și a dinamicii între membrii formației pentru coerența interpretării
+  - negociere cu membri formației a elementelor definitorii care scot în evidență caracterul lucrărilor abordate din punct de vedere stilistic
+- id: D4
+  area: Arte
+  title: Elemente de conduită
+  items:
+  - demonstrerea unei autonomii crescute în studiul individual al partiturilor camerale
+  - valorificarea creativă a comunicării nonverbale (privire, gest, respirație) în cadrul ansamblului
+concepte:
+- id: ins.muzica-de-camera-289-xi-d1-1
+  domain: D1
+  title: aplicarea elementelor de tehnică instrumentală/vocală în contexte camerale
+  serves:
+  - XI.CS.1.1
+  covers:
+  - D1.1
+- id: ins.muzica-de-camera-289-xi-d1-2
+  domain: D1
+  title: asumarea rolului propriu în ansamblu (solist, acompaniator, dialogic etc.)
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D1.2
+- id: ins.muzica-de-camera-289-xi-d2-1
+  domain: D2
+  title: aplicarea principiilor de frazare comună și respirație muzicală în interpretarea colectivă
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D2.1
+- id: ins.muzica-de-camera-289-xi-d2-2
+  domain: D2
+  title: analiza comparativă a lucrărilor camerale din diferite stiluri și perioade muzicale
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D2.2
+- id: ins.muzica-de-camera-289-xi-d3-1
+  domain: D3
+  title: analiza partiturilor camerale prin prisma rolului aumat în cadrul ansamblului
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D3.1
+- id: ins.muzica-de-camera-289-xi-d3-2
+  domain: D3
+  title: corelarea expresiei și a dinamicii între membrii formației pentru coerența interpretării
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.2
+- id: ins.muzica-de-camera-289-xi-d3-3
+  domain: D3
+  title: negociere cu membri formației a elementelor definitorii care scot în evidență caracterul lucrărilor abordate din punct de vedere stilistic
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D3.3
+- id: ins.muzica-de-camera-289-xi-d4-1
+  domain: D4
+  title: demonstrerea unei autonomii crescute în studiul individual al partiturilor camerale
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D4.1
+- id: ins.muzica-de-camera-289-xi-d4-2
+  domain: D4
+  title: valorificarea creativă a comunicării nonverbale (privire, gest, respirație) în cadrul ansamblului
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D4.2

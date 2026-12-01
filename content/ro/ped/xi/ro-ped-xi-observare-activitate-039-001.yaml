@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-practica-educatie-nonformala-039-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-observare-activitate-039-001
+title: Observarea unei activități nonformale
+concepts:
+- ped.v2a039xi-d2-1
+misconceptions:
+- id: observare
+  description: Elevul crede că observarea se bazează pe impresii generale.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: Ce ajută la observarea unei activități nonformale?
+  options:
+  - id: a
+    text: O impresie generală
+    feedback: Impresia generală nu permite compararea și analiza.
+    misconception: observare
+  - id: b
+    text: Părerea celor mai zgomotoși participanți
+    feedback: Observarea nu se bazează pe părerea unor persoane.
+    misconception: observare
+  - id: c
+    text: O grilă cu criterii clare
+  answer:
+    correct:
+    - c
+  on_correct: Grilele cu criterii clare ajută la observare sistematică.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Așază fiecare notare în categoria potrivită.
+  items:
+  - id: i1
+    text: Șase din zece participanți au pus întrebări
+  - id: i2
+    text: Activitatea a fost plictisitoare
+  - id: i3
+    text: Facilitatorul a oferit instrucțiuni scrise și orale
+  - id: i4
+    text: Facilitatorul nu are talent
+  categories:
+  - id: c1
+    text: Observație (fapt)
+  - id: c2
+    text: Opinie
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Faptele sunt verificabile, opiniile nu.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: '**Observarea** unei activități se face cu o **grilă** de criterii (climat, participare, comunicare, utilizarea resurselor). Se notează **fapte** verificabile, iar opiniile se formulează separat, pe baza faptelor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Care notare este potrivită într-o grilă de observare?
+  options:
+  - id: a
+    text: Facilitatorul pare nesigur pe sine în fața grupului
+    feedback: Este o impresie, nu un fapt observabil.
+    misconception: observare
+  - id: b
+    text: Facilitatorul a cerut părerea tuturor participanților
+  - id: c
+    text: Activitatea nu a fost reușită, în general
+    feedback: Este o apreciere generală, fără fapte.
+    misconception: observare
+  answer:
+    correct:
+    - b
+  on_correct: Notarea unui fapt observabil este potrivită într-o grilă.
+  review_card: true
+serves:
+- XI.CS.1.2

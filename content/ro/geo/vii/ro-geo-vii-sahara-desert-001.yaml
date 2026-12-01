@@ -1,0 +1,94 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-geo-vii-sahara-desert-001
+title: 'Sahara: cel mai mare deșert cald'
+lang: ro
+programme: ro-geo-gimnaziu-vii
+grade: VII
+concepts:
+- geo.vii-d2-2
+serves:
+- VII.CS.3.1
+- VII.CS.4.3
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: sahara-continent
+  description: Elevul localizează Sahara pe alt continent decât Africa.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.3.1
+  difficulty: 1
+  prompt: 'Sahara se află în:'
+  options:
+  - id: a
+    text: Africa
+  - id: b
+    text: Asia
+    feedback: Deșertul Gobi este în Asia.
+    misconception: sahara-continent
+  - id: c
+    text: Australia
+    feedback: Australia are alte deșerturi; Sahara se află în Africa.
+  answer:
+    correct:
+    - a
+  on_correct: Africa de Nord.
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - VII.CS.4.3
+  difficulty: 1
+  prompt: 'Sahara este:'
+  options:
+  - id: a
+    text: un deșert polar acoperit cu gheață
+    feedback: Sahara este un deșert fierbinte, nu unul polar.
+  - id: b
+    text: cel mai mare deșert cald din lume
+  - id: c
+    text: o pădure ecuatorială deasă
+    feedback: Nu este pădure.
+  answer:
+    correct:
+    - b
+  on_correct: Climat arid.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.3.1
+  prompt: '**Sahara** are climat deșertic cu precipitații foarte puține și temperaturi diurne mari. Există dune, dar și platouri stâncoase și oaze.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VII.CS.4.3
+  difficulty: 2
+  prompt: 'O oază este:'
+  options:
+  - id: a
+    text: un lac sărat înghețat din Antarctica
+    feedback: 'Nu: oaza este o zonă cu apă într-un deșert, nu un lac înghețat din Antarctica.'
+  - id: b
+    text: o zonă cu apă și vegetație într-un deșert
+  - id: c
+    text: un vulcan activ dintr-o zonă aridă
+    feedback: Nu este vulcan.
+  answer:
+    correct:
+    - b
+  on_correct: În oaze apa provine din surse subterane, de aceea cresc plante.
+  review_card: true

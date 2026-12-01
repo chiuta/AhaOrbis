@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-x-atomi-carbon-001
+title: Tipuri de atomi de carbon
+lang: ro
+programme: ro-chi-tc-x
+grade: X
+concepts:
+- chi.x-d1-6
+serves:
+- X.CS.2.1
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: primar-secundar
+  description: Elevul confundă atomii de carbon primari cu cei secundari când numără vecinii de carbon.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: 'Un atom de carbon legat de un singur alt atom de carbon se numește:'
+  options:
+  - id: a
+    text: secundar
+    feedback: Secundar înseamnă două legături C–C.
+    misconception: primar-secundar
+  - id: b
+    text: primar
+  - id: c
+    text: terțiar
+    feedback: Terțiar înseamnă trei legături C–C.
+  answer:
+    correct:
+    - b
+  on_correct: Clasificarea se face după numărul atomilor de carbon vecini.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.2.1
+  difficulty: 1
+  prompt: În 2-metilbutan, CH₃–CH(CH₃)–CH₂–CH₃, câți atomi de carbon primari există?
+  answer:
+    value: 3
+  verify:
+    sympy: '3'
+  hints:
+  - Numără grupele CH₃.
+  on_correct: Cele trei grupe CH₃ sunt legate fiecare de un singur carbon.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.2.1
+  prompt: Atomii de carbon se clasifică în **primari** (1 vecin C), **secundari** (2), **terțiari** (3) și **cuaternari** (4), după numărul atomilor de carbon de care sunt legați.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Câți atomi de carbon terțiari are 2-metilbutanul?
+  answer:
+    value: 1
+  verify:
+    sympy: '1'
+  hints:
+  - Caută carbonul legat de trei alți atomi de carbon.
+  on_correct: Doar C2 este legat de trei atomi de carbon.
+  review_card: true

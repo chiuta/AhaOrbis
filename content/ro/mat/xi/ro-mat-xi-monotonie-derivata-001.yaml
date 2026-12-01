@@ -1,0 +1,123 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-monotonie-derivata-001
+title: Monotonia și punctele critice
+concepts:
+- mat.xi-d4-1
+misconceptions:
+- id: derivata-negativa-crescatoare
+  description: Elevul crede că f′(x) < 0 înseamnă că funcția crește.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.3.2
+  difficulty: 1
+  prompt: 'Dacă f′(x) < 0 pe un interval, funcția f este pe acel interval:'
+  options:
+  - id: a
+    text: strict crescătoare
+    feedback: Derivata negativă înseamnă pantă negativă, deci graficul coboară.
+    misconception: derivata-negativa-crescatoare
+  - id: b
+    text: constantă
+    feedback: Funcția constantă are derivata 0.
+  - id: c
+    text: strict descrescătoare
+  answer:
+    correct:
+    - c
+  on_correct: f′ < 0 ⇒ f strict descrescătoare.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.2
+  difficulty: 2
+  prompt: Pentru $f(x) = x^2 − 6x + 1$, în ce punct se anulează f′?
+  answer:
+    value: 3
+  verify:
+    sympy: 6/2
+  hints:
+  - Calculează f′(x) = 2x − 6.
+  - Rezolvă 2x − 6 = 0.
+  on_correct: x = 3.
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.2
+  difficulty: 2
+  prompt: Pentru $f(x) = x^3 − 12x$, care este cel mai mare punct critic?
+  answer:
+    value: 2
+  verify:
+    sympy: sqrt(12/3)
+  hints:
+  - Calculează $f′(x) = 3x^2 − 12$.
+  - Rezolvă ecuația f′(x) = 0.
+  on_correct: x = ±2, deci cel mai mare este 2.
+  on_wrong:
+  - match: -2
+    feedback: −2 este cel mai mic. Alege cel mai mare punct critic.
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.3.2
+  - XI.CS.6.4
+  prompt: 'Punctele critice sunt soluțiile ecuației f′(x) = 0. Semnul lui f′ arată monotonia: f′ > 0 ⇒ crește, f′ < 0 ⇒ scade. Schimbarea semnului arată un extrem local.'
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.2
+  - XI.CS.6.4
+  difficulty: 2
+  prompt: Care este valoarea maximă a lui $f(x) = −x^2 + 8x$?
+  answer:
+    value: 16
+  verify:
+    sympy: -4^2+8*4
+  hints:
+  - f′(x) = −2x + 8 se anulează în punctul de maxim.
+  - Calculează f în acel punct.
+  on_correct: f(4) = −16 + 32 = 16.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.2
+  - XI.CS.6.4
+  difficulty: 3
+  prompt: Pentru $f(x) = x^3 − 3x^2$, care este valoarea lui f în punctul de minim local?
+  answer:
+    value: -4
+  verify:
+    sympy: 2^3-3*2^2
+  hints:
+  - f′(x) = 3x² − 6x = 0 are soluțiile 0 și 2.
+  - Minimul local este acolo unde f′ trece de la − la +.
+  on_correct: f(2) = 8 − 12 = −4.
+  on_wrong:
+  - match: 0
+    feedback: 0 este valoarea în punctul de maxim local.
+serves:
+- XI.CS.3.2
+- XI.CS.6.4

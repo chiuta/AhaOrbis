@@ -1,0 +1,246 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft/consultation programme (project of 21 May 2026, no order number). See verification_note.
+# Lesson: AI-drafted, written in Romanian (no unreviewed minority-language text); a teacher must review it.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-stia-cs-filologie-166-xii
+  country: RO
+  lang: ro
+  discipline: stia
+  variant: cs
+  title: ȘTIAM (filologie), clasa a XII-a (CS)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 166: Programa școlară ȘTIAM, CS, filiera teoretică, profil umanist, filologie (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_166_STIAM_CS_UMANIST_FILOLOGIE%20-%20f_finala.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read as plain text (pdftotext -layout) from the consultation PDF published on rocnee.eu on 21 May 2026 (Anexa nr. 166); it is a project with no order number, so the status stays draft-consultation and the text was not compared with any approved edition. Taken over: the general competences and all specific competences of the grade (verbatim, spelling normalised to comma-below diacritics, extraction spacing repaired). The content domains are the project's grouping by general competence (each domain lists the specific competences of that competence); the 'Conținuturi' tables, activity examples, methodological suggestions and any text lists were not itemised. Hours: 1 h/week (stated in the presentation note). The registry has no ȘTIAM code; the programme is filed under stn (Științe ale naturii). The 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is AI-drafted, in Romanian, and needs review by a teacher of this subject."
+competente_generale:
+- id: CG.1
+  text: Investigarea fenomenelor și conceptelor științifice, tehnologice și artistice în contexte culturale și sociale diverse, pentru a înțelege și analiza relațiile dintre știință, tehnologie, artă și condiția umană.
+- id: CG.2
+  text: Aplicarea gândirii critice și creative în formularea și argumentarea de soluții interdisciplinare pentru probleme reale
+- id: CG.3
+  text: Aplicarea instrumentelor digitale, a limbajelor științifice și artistice pentru a comunica și reprezenta eficient idei, procese și produse în domeniul STEAM.
+- id: CG.4
+  text: Dezvoltarea colaborării, responsabilității și inițiativei personale în realizarea proiectelor interdisciplinare cu impact social sau cultural.
+- id: CG.5
+  text: Reflecția asupra modului în care știința și arta influențează percepția asupra lumii, identitatea culturală și deciziile etice într-o societate bazată pe cunoaștere.
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Analizarea fenomenelor sau produselor culturale prin integrarea explicațiilor științifice, tehnice și artistice în contexte socio-culturale relevante.
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Compararea și analiza critică a modurilor diferite de cunoaștere (științific, artistic, tehnologic) pentru a identifica cum acestea influențează
+- id: XII.CS.1.3
+  cg: CG.1
+  text: Evaluarea impactului cultural și social al tehnologiilor emergente prin raportare la contextul și evoluțiile științifice.
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Formularea de ipoteze interdisciplinare privind probleme cotidiene și testarea acestora prin metode investigativ-colaborative.
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Propunerea unor soluții inovative, cu fundament interdisciplinar, pentru provocări comunitare identificate prin investigație.
+- id: XII.CS.2.3
+  cg: CG.2
+  text: Evaluarea critică a informațiilor din multiple surse pentru a construi argumentări interdisciplinare coerente.
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Interpretarea și transpunerea datelor științifice în forme artistice sau narative, folosind instrumente digitale.
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Utilizarea de aplicații digitale pentru a crea produse multimedia (texte, imagini, grafice, audio) prin care se comunică în relațiile dintre știință, tehnologie și artă.
+- id: XII.CS.3.3
+  cg: CG.3
+  text: Elaborarea de prezentări interactive pentru a explica procese științifice sau creative în contexte interdisciplinare.
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Coordonarea sau contribuirea activă la proiecte de echipă cu tematică STEAM, asumând roluri clare în procesul investigativ.
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Participarea la realizarea unui produs cu impact social sau cultural fundamentat pe date colectate prin investigație interdisciplinară.
+- id: XII.CS.4.3
+  cg: CG.4
+  text: Monitorizarea progresului echipei și formularea unor propuneri de îmbunătățire a procesului colaborativ.
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Analizarea critică a reprezentărilor științei și tehnologiei în artă și media, raportându-le la valori culturale și dileme etice contemporane.
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Reflectarea asupra modului în care descoperirile științifice și inovațiile artistice influențează identitatea culturală individuală și colectivă.
+- id: XII.CS.5.3
+  cg: CG.5
+  text: Evaluarea impactului deciziilor individuale și colective asupra unui viitor sustenabil, pe baza unei înțelegeri integrate științifice și artistice.
+domenii:
+- id: D1
+  area: Mathematics and natural sciences
+  title: Investigarea fenomenelor și conceptelor științifice, tehnologice și artistice în contexte culturale și sociale
+  items:
+  - Analizarea fenomenelor sau produselor culturale prin integrarea explicațiilor științifice, tehnice și artistice în contexte socio-culturale relevante.
+  - Compararea și analiza critică a modurilor diferite de cunoaștere (științific, artistic, tehnologic) pentru a identifica cum acestea influențează
+  - Evaluarea impactului cultural și social al tehnologiilor emergente prin raportare la contextul și evoluțiile științifice.
+- id: D2
+  area: Mathematics and natural sciences
+  title: Aplicarea gândirii critice și creative în formularea și argumentarea de soluții interdisciplinare pentru probl
+  items:
+  - Formularea de ipoteze interdisciplinare privind probleme cotidiene și testarea acestora prin metode investigativ-colaborative.
+  - Propunerea unor soluții inovative, cu fundament interdisciplinar, pentru provocări comunitare identificate prin investigație.
+  - Evaluarea critică a informațiilor din multiple surse pentru a construi argumentări interdisciplinare coerente.
+- id: D3
+  area: Mathematics and natural sciences
+  title: Aplicarea instrumentelor digitale, a limbajelor științifice și artistice pentru a comunica și reprezenta efici
+  items:
+  - Interpretarea și transpunerea datelor științifice în forme artistice sau narative, folosind instrumente digitale.
+  - Utilizarea de aplicații digitale pentru a crea produse multimedia (texte, imagini, grafice, audio) prin care se comunică în relațiile dintre știință, tehnologie și artă.
+  - Elaborarea de prezentări interactive pentru a explica procese științifice sau creative în contexte interdisciplinare.
+- id: D4
+  area: Mathematics and natural sciences
+  title: Dezvoltarea colaborării, responsabilității și inițiativei personale în realizarea proiectelor interdisciplinar
+  items:
+  - Coordonarea sau contribuirea activă la proiecte de echipă cu tematică STEAM, asumând roluri clare în procesul investigativ.
+  - Participarea la realizarea unui produs cu impact social sau cultural fundamentat pe date colectate prin investigație interdisciplinară.
+  - Monitorizarea progresului echipei și formularea unor propuneri de îmbunătățire a procesului colaborativ.
+- id: D5
+  area: Mathematics and natural sciences
+  title: Reflecția asupra modului în care știința și arta influențează percepția asupra lumii, identitatea culturală și
+  items:
+  - Analizarea critică a reprezentărilor științei și tehnologiei în artă și media, raportându-le la valori culturale și dileme etice contemporane.
+  - Reflectarea asupra modului în care descoperirile științifice și inovațiile artistice influențează identitatea culturală individuală și colectivă.
+  - Evaluarea impactului deciziilor individuale și colective asupra unui viitor sustenabil, pe baza unei înțelegeri integrate științifice și artistice.
+concepte:
+- id: stia.cs-filologie-166-d1-1
+  domain: D1
+  title: Analizarea fenomenelor sau produselor culturale prin integrarea explicațiilor științifice, tehnice și artistice în contexte socio-culturale relevante.
+  serves:
+  - XII.CS.1.1
+  covers:
+  - D1.1
+- id: stia.cs-filologie-166-d1-2
+  domain: D1
+  title: Compararea și analiza critică a modurilor diferite de cunoaștere (științific, artistic, tehnologic) pentru a identifica cum acestea influențează
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - stia.cs-filologie-166-d1-1
+- id: stia.cs-filologie-166-d1-3
+  domain: D1
+  title: Evaluarea impactului cultural și social al tehnologiilor emergente prin raportare la contextul și evoluțiile științifice.
+  serves:
+  - XII.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - stia.cs-filologie-166-d1-2
+- id: stia.cs-filologie-166-d2-1
+  domain: D2
+  title: Formularea de ipoteze interdisciplinare privind probleme cotidiene și testarea acestora prin metode investigativ-colaborative.
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D2.1
+- id: stia.cs-filologie-166-d2-2
+  domain: D2
+  title: Propunerea unor soluții inovative, cu fundament interdisciplinar, pentru provocări comunitare identificate prin investigație.
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D2.2
+  prerequisites:
+  - stia.cs-filologie-166-d2-1
+- id: stia.cs-filologie-166-d2-3
+  domain: D2
+  title: Evaluarea critică a informațiilor din multiple surse pentru a construi argumentări interdisciplinare coerente.
+  serves:
+  - XII.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - stia.cs-filologie-166-d2-2
+- id: stia.cs-filologie-166-d3-1
+  domain: D3
+  title: Interpretarea și transpunerea datelor științifice în forme artistice sau narative, folosind instrumente digitale.
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D3.1
+- id: stia.cs-filologie-166-d3-2
+  domain: D3
+  title: Utilizarea de aplicații digitale pentru a crea produse multimedia (texte, imagini, grafice, audio) prin care se comunică în relațiile dintre știință, tehnologie și artă.
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - stia.cs-filologie-166-d3-1
+- id: stia.cs-filologie-166-d3-3
+  domain: D3
+  title: Elaborarea de prezentări interactive pentru a explica procese științifice sau creative în contexte interdisciplinare.
+  serves:
+  - XII.CS.3.3
+  covers:
+  - D3.3
+  prerequisites:
+  - stia.cs-filologie-166-d3-2
+- id: stia.cs-filologie-166-d4-1
+  domain: D4
+  title: Coordonarea sau contribuirea activă la proiecte de echipă cu tematică STEAM, asumând roluri clare în procesul investigativ.
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D4.1
+- id: stia.cs-filologie-166-d4-2
+  domain: D4
+  title: Participarea la realizarea unui produs cu impact social sau cultural fundamentat pe date colectate prin investigație interdisciplinară.
+  serves:
+  - XII.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - stia.cs-filologie-166-d4-1
+- id: stia.cs-filologie-166-d4-3
+  domain: D4
+  title: Monitorizarea progresului echipei și formularea unor propuneri de îmbunătățire a procesului colaborativ.
+  serves:
+  - XII.CS.4.3
+  covers:
+  - D4.3
+  prerequisites:
+  - stia.cs-filologie-166-d4-2
+- id: stia.cs-filologie-166-d5-1
+  domain: D5
+  title: Analizarea critică a reprezentărilor științei și tehnologiei în artă și media, raportându-le la valori culturale și dileme etice contemporane.
+  serves:
+  - XII.CS.5.1
+  covers:
+  - D5.1
+- id: stia.cs-filologie-166-d5-2
+  domain: D5
+  title: Reflectarea asupra modului în care descoperirile științifice și inovațiile artistice influențează identitatea culturală individuală și colectivă.
+  serves:
+  - XII.CS.5.2
+  covers:
+  - D5.2
+  prerequisites:
+  - stia.cs-filologie-166-d5-1
+- id: stia.cs-filologie-166-d5-3
+  domain: D5
+  title: Evaluarea impactului deciziilor individuale și colective asupra unui viitor sustenabil, pe baza unei înțelegeri integrate științifice și artistice.
+  serves:
+  - XII.CS.5.3
+  covers:
+  - D5.3
+  prerequisites:
+  - stia.cs-filologie-166-d5-2

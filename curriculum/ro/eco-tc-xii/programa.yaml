@@ -1,0 +1,207 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-eco-tc-xii
+  country: RO
+  lang: ro
+  discipline: eco
+  variant: tc
+  title: Economie și educație antreprenorială, clasa a XII-a (TC)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 091: Programa școlară pentru disciplina Economie și educație antreprenorială, clasa a XII-a (TC și CS fix) (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_091_Economie_Ed_antreprenoriala_TC_CS_XII.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 091 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table. 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. (*) = competence marked as CS fix in the annex; the TC programme keeps only the unmarked competences. Lessons are AI-drafted and unreviewed.
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice disciplinelor socio-umane pentru organizarea demersurilor de cunoaștere și explicare a unor fapte, evenimente, procese din viața personală și comunitară
+- id: CG.2
+  text: Raportarea critică la fapte, evenimente, idei, procese din viața personală și a diferitelor grupuri și comunități, prin utilizarea unor achiziții specifice domeniului social
+- id: CG.3
+  text: Aplicarea cunoștințelor specifice disciplinelor socio-umane în rezolvarea unor probleme teoretice și practice, atât în mod individual cât și prin cooperarea cu ceilalți
+- id: CG.4
+  text: Manifestarea unui comportament social, civic și economic activ și responsabil, adecvat unei lumi în schimbare
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Caracterizarea consumatorului ca agent economic, analizând factorii care influențează comportamentul de consum
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Explicarea conceptelor de cerere, ofertă, echilibru al pieței și a mecanismelor de formare a prețurilor
+- id: XII.CS.2.1
+  cg: CG.2
+  text: (TC) Evaluarea critică a deciziilor de consum proprii, pornind de la constrângerile bugetare de venit
+- id: XII.CS.2.2
+  cg: CG.2
+  text: (TC) Analizarea critică a formelor de piață și a impactului concurenței asupra consumatorilor și producătorilor
+- id: XII.CS.3.1
+  cg: CG.3
+  text: (TC) Aplicarea cunoștințelor despre factorii de producție în analiza eficienței utilizării resurselor
+- id: XII.CS.3.2
+  cg: CG.3
+  text: (TC) Elaborarea unui plan de afaceri simplificat, integrând cunoștințe despre costuri, venituri și profit
+- id: XII.CS.4.1
+  cg: CG.4
+  text: (TC) Manifestarea unui comportament de consum responsabil și sustenabil, luând în considerare impactul economic, social și de mediu
+- id: XII.CS.4.2
+  cg: CG.4
+  text: (TC) Asumarea unor decizii economice fundamentate privind economisirea, investiția și gestionarea finanțelor personale
+domenii:
+- id: D1
+  area: om-societate
+  title: Consumatorul și comportamentul său rațional
+  items:
+  - 'Consumatorul și comportamentul său: venituri, cheltuieli, economii, taxe și impozite, principii ale independenței financiare'
+- id: D2
+  area: om-societate
+  title: Producătorul
+  items:
+  - Factori de producție
+  - Productivitate și eficiență
+  - Costuri
+  - Profit și fiscalitate
+  - Planul de afaceri
+- id: D3
+  area: om-societate
+  title: Piața – locul de întâlnire a agenților economici
+  items:
+  - 'Piața: cerere, ofertă, echilibrul și dezechilibrul pieței'
+  - Concurența și libertatea economică
+  - 'Piața financiară: piața monetară, piața capitalurilor, investițiile și gestionarea riscurilor'
+  - 'Piața muncii: echilibrul și dezechilibrul pieței muncii'
+  - 'Piața mondială: comerțul internațional, eficiența comerțului internațional, piața valutară'
+- id: D4
+  area: om-societate
+  title: Economia viitorului și dezvoltarea durabilă
+  items:
+  - Economia sustenabilă
+  - Impactul noilor tehnologii în domeniul economico-financiar
+concepte:
+- id: eco.u5ecoxiitc-d1-1
+  domain: D1
+  title: 'Consumatorul și comportamentul său: venituri, cheltuieli, economii, taxe și impozite, principii ale independenței financiare'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.1.2
+  - XII.CS.3.1
+  - XII.CS.3.2
+  covers:
+  - D1.1
+- id: eco.u5ecoxiitc-d2-1
+  domain: D2
+  title: Factori de producție
+  serves:
+  - XII.CS.1.1
+  - XII.CS.4.2
+  covers:
+  - D2.1
+- id: eco.u5ecoxiitc-d2-2
+  domain: D2
+  title: Productivitate și eficiență
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - eco.u5ecoxiitc-d2-1
+- id: eco.u5ecoxiitc-d2-3
+  domain: D2
+  title: Costuri
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - eco.u5ecoxiitc-d2-2
+- id: eco.u5ecoxiitc-d2-4
+  domain: D2
+  title: Profit și fiscalitate
+  serves:
+  - XII.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - eco.u5ecoxiitc-d2-3
+- id: eco.u5ecoxiitc-d2-5
+  domain: D2
+  title: Planul de afaceri
+  serves:
+  - XII.CS.4.1
+  covers:
+  - D2.5
+  prerequisites:
+  - eco.u5ecoxiitc-d2-4
+- id: eco.u5ecoxiitc-d3-1
+  domain: D3
+  title: 'Piața: cerere, ofertă, echilibrul și dezechilibrul pieței'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.2
+  covers:
+  - D3.1
+- id: eco.u5ecoxiitc-d3-2
+  domain: D3
+  title: Concurența și libertatea economică
+  serves:
+  - XII.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - eco.u5ecoxiitc-d3-1
+- id: eco.u5ecoxiitc-d3-3
+  domain: D3
+  title: 'Piața financiară: piața monetară, piața capitalurilor, investițiile și gestionarea riscurilor'
+  serves:
+  - XII.CS.2.1
+  covers:
+  - D3.3
+  prerequisites:
+  - eco.u5ecoxiitc-d3-2
+- id: eco.u5ecoxiitc-d3-4
+  domain: D3
+  title: 'Piața muncii: echilibrul și dezechilibrul pieței muncii'
+  serves:
+  - XII.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - eco.u5ecoxiitc-d3-3
+- id: eco.u5ecoxiitc-d3-5
+  domain: D3
+  title: 'Piața mondială: comerțul internațional, eficiența comerțului internațional, piața valutară'
+  serves:
+  - XII.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - eco.u5ecoxiitc-d3-4
+- id: eco.u5ecoxiitc-d4-1
+  domain: D4
+  title: Economia sustenabilă
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.1
+  covers:
+  - D4.1
+- id: eco.u5ecoxiitc-d4-2
+  domain: D4
+  title: Impactul noilor tehnologii în domeniul economico-financiar
+  serves:
+  - XII.CS.2.2
+  - XII.CS.4.2
+  covers:
+  - D4.2
+  prerequisites:
+  - eco.u5ecoxiitc-d4-1

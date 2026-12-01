@@ -1,0 +1,112 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stia-cs-nonformal-168-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stia-xii-inv-168-001
+title: Etapele unei investigații științifice
+concepts:
+- stia.cs-nonformal-168-d1-1
+misconceptions:
+- id: concluzie-prima
+  description: 'Elevul nu respectă logica investigației: alege un material fără a-l testa, schimbă mai multe condiții deodată sau interpretează greșit datele măsurate.'
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'La un atelier de la muzeu, vrei să afli ce material reduce cel mai bine zgomotul unui difuzor: carton, burete sau pâslă. Ce faci mai întâi?'
+  options:
+  - id: a
+    text: Aleg buretele, fiindcă arată mai bine și e mai ușor de tăiat.
+    feedback: Aspectul nu este o dovadă; trebuie o întrebare, o ipoteză și măsurători.
+    misconception: concluzie-prima
+  - id: b
+    text: Formulez întrebarea și o ipoteză despre material.
+  - id: c
+    text: Măsor zgomotul în locuri diferite din sală, fără niciun plan.
+    feedback: Fără întrebare și condiții constante, măsurătorile nu pot fi comparate.
+    misconception: concluzie-prima
+  answer:
+    correct:
+    - b
+  on_correct: Investigația pornește de la întrebare și ipoteză, apoi se planifică măsurătorile.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Potrivește elementul investigației cu rolul lui.
+  left:
+  - id: l1
+    text: Materialul panoului (carton, burete, pâslă)
+  - id: l2
+    text: Distanța dintre difuzor și telefon
+  - id: l3
+    text: Nivelul de zgomot măsurat, în dB
+  - id: l4
+    text: Panoul care reduce cel mai mult zgomotul
+  right:
+  - id: r3
+    text: datele colectate
+  - id: r1
+    text: variabila modificată
+  - id: r4
+    text: concluzia
+  - id: r2
+    text: ținută constantă
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Schimbi doar materialul, ții constantă distanța, colectezi nivelurile în dB și tragi concluzia la final.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Un proiect STIAM leagă științele (sunetul), tehnologia (aplicația de măsurare), ingineria (panoul), arta (designul) și matematica (media datelor). Păstrezi aceeași sursă și aceeași distanță, schimbi un singur material, apoi compari rezultatele și formulezi concluzia argumentat.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Cu aceeași sursă și aceeași distanță, telefonul a măsurat $62$ dB cu cartonul, $55$ dB cu buretele și $58$ dB cu pâsla. Ce material a lăsat să treacă cel mai puțin zgomot?
+  options:
+  - id: a
+    text: Cartonul ($62$ dB)
+    feedback: Valoarea cea mai mare înseamnă cel mai mult zgomot rămas, deci cel mai slab rezultat.
+    misconception: concluzie-prima
+  - id: b
+    text: Pâsla ($58$ dB)
+    feedback: Rezultatul este mai bun decât al cartonului, dar nu cel mai mic.
+    misconception: concluzie-prima
+  - id: c
+    text: Buretele ($55$ dB)
+  answer:
+    correct:
+    - c
+  on_correct: Valoarea cea mai mică ($55$ dB) arată cel mai puțin zgomot rămas, deci cea mai bună izolare dintre cele trei.
+  review_card: true
+serves:
+- XII.CS.1.1

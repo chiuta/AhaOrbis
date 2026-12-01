@@ -1,0 +1,109 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-statistica-mediere-064-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-medie-mediana-064-001
+title: Media și mediana
+concepts:
+- ped.v3a064xii-d1-1
+misconceptions:
+- id: medie-mediana
+  description: Elevul confundă media cu mediana sau cu valoarea cea mai frecventă.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'O clasă are absențe în 5 zile: 2, 0, 3, 1, 4. Care este media zilnică a absențelor?'
+  answer:
+    value: 2
+  verify:
+    sympy: (2+0+3+1+4)/5
+  hints:
+  - Adună valorile.
+  - Împarte suma la numărul de zile (5).
+  on_correct: Media este (2+0+3+1+4)/5 = 2 absențe pe zi.
+  on_wrong:
+  - match: 10
+    feedback: 10 este suma absențelor; împarte-o la numărul de zile.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea statistică cu explicația ei.
+  left:
+  - id: l1
+    text: Medie
+  - id: l2
+    text: Mediană
+  - id: l3
+    text: Modul
+  - id: l4
+    text: Frecvență
+  right:
+  - id: r1
+    text: suma valorilor împărțită la numărul lor
+  - id: r2
+    text: valoarea din mijloc a șirului ordonat
+  - id: r3
+    text: valoarea cu cea mai mare frecvență
+  - id: r4
+    text: numărul de apariții ale unei valori
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare mărime descrie datele altfel.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  prompt: '**Media** este suma valorilor împărțită la numărul lor; **mediana** este valoarea din mijlocul șirului ordonat; **modul** este valoarea cea mai frecventă. În medierea școlară le folosim pentru a descrie absențe sau note.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: 'O clasă are absențe în 5 zile: 0, 1, 2, 3, 9. Care este mediana absențelor?'
+  options:
+  - id: a
+    text: '3'
+    feedback: '3 este media (15 : 5); mediana este valoarea din mijlocul șirului ordonat.'
+    misconception: medie-mediana
+  - id: b
+    text: '2'
+  - id: c
+    text: '9'
+    feedback: 9 este cea mai mare valoare; mediana este valoarea din mijlocul șirului ordonat.
+    misconception: medie-mediana
+  answer:
+    correct:
+    - b
+  on_correct: Șirul 0, 1, 2, 3, 9 este ordonat; valoarea din mijloc este 2, deci mediana este 2.
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2

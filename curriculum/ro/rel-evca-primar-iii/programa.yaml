@@ -1,0 +1,275 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie evanghelic C.A., clasa a III-a; OMEN 5001/2014, copy from rocnee.eu). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-evca-primar-iii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul evanghelic C.A., clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul evanghelic C.A., clasele a III-a și a IV-a, anexa nr. 3 la ordinul ministrului educației naționale nr. 5001/02.12.2014 (copie publicată pe rocnee.eu)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/Inv%20primar/OMEN%205001_RELIGII.pdf
+    order: Ordinul ministrului educației naționale nr. 5001/02.12.2014, anexa nr. 3
+    edition_label: omen-5001-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the file 'OMEN 5001_RELIGII.pdf' published on rocnee.eu (Programe școlare – Învățământ primar), received from the user. The file begins with the text of order 5001/02.12.2014, whose Art. 3 approves the III–IV programmes of annex 3, hence status official; the copy was NOT compared with the Monitorul Oficial. 1 hour per week (stated in the presentation note). Read for clasa a III-a: the three general competences, the seven specific competences of this class (own column of the two-column table) and the topic titles of the content table (headings and main bullets; Biblical references, parentheses and sub-points cut; domain assignment of a row follows the table layout). The cult's content table is given in German and in a Romanian translation ('traducere în limba română'); titles come from the Romanian translation. Not extracted: examples of learning activities, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Analizarea unor opinii cu semnificație religioasă, exprimate în raport cu anumite situații de viață
+- id: III.CS.1.2
+  cg: CG.1
+  text: Identificarea principalelor îndatoriri ale unui creștin în relație cu semenii, pe baza valorificării unor experiențe din viața cotidiană
+- id: III.CS.1.3
+  cg: CG.1
+  text: Formularea unor reguli de comportament creștin, cu ajutorul profesorului, pentru diferite contexte de viață familiare
+- id: III.CS.2.1
+  cg: CG.2
+  text: Exersarea unor roluri în cadrul grupurilor de apartenență, în acord cu valorile religioase
+- id: III.CS.2.2
+  cg: CG.2
+  text: Descrierea unor tipuri de relații și atitudini sociale, pornind de la situații concrete
+- id: III.CS.3.1
+  cg: CG.3
+  text: Analiza semnificației unor evenimente creștine din viața comunității
+- id: III.CS.3.2
+  cg: CG.3
+  text: Prezentarea importanței unor sărbători și evenimente cu semnificații religioase, din viața familiei și a comunității
+domenii:
+- id: D1
+  area: om-societate
+  title: Omul, copilul lui Dumnezeu
+  items:
+  - Grija lui Dumnezeu
+  - Dumnezeu are grijă de creațiile sale
+  - Dumnezeu ne-a dăruit „grădina Eden”
+  - Oamenii periclitează ordinea creației dumnezeiești
+  - Oamenii primesc, prin persoana lui Noe, promisiunea dumnezeiască
+  - Oamenii laudă pe Dumnezeu
+- id: D2
+  area: om-societate
+  title: Obligațiile omului față de sine, față de semeni și față de lumea creată
+  items:
+  - Obligațiile omului față de copiii lui Dumnezeu
+  - A trăi cu vinovăție
+  - Oamenii trebuie să îndrepte faptele comise
+  - Dumnezeu nu se dezice de cel vinovat
+- id: D3
+  area: om-societate
+  title: Relația omului cu Dumnezeu
+  items:
+  - Omul este recunoscător lui Dumnezeu
+  - Descoperim urme de viață
+  - Urme ale oamenilor și ale faptelor în viață
+  - Urme ale dragostei lui Dumnezeu în viața noastră
+  - A trăi sub binecuvântarea lui Dumnezeu
+  - Viața noastră este binecuvântată
+- id: D4
+  area: om-societate
+  title: Mari sărbători creștine
+  items:
+  - Descoperim împreună lumina Crăciunului
+  - Iisus, lumina lumii. Steaua din Betleem
+  - Noi sărbătorim Paștele
+  - Apostolul Petru își pune speranța în Iisus
+  - Apostolul Petru trăiește răstignirea și învierea lui Iisus
+concepte:
+- id: rel.z10evcaiii-d1-1
+  domain: D1
+  title: Grija lui Dumnezeu
+  serves:
+  - III.CS.1.1
+  covers:
+  - D1.1
+- id: rel.z10evcaiii-d1-2
+  domain: D1
+  title: Dumnezeu are grijă de creațiile sale
+  serves:
+  - III.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z10evcaiii-d1-1
+- id: rel.z10evcaiii-d1-3
+  domain: D1
+  title: Dumnezeu ne-a dăruit „grădina Eden”
+  serves:
+  - III.CS.1.3
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z10evcaiii-d1-2
+- id: rel.z10evcaiii-d1-4
+  domain: D1
+  title: Oamenii periclitează ordinea creației dumnezeiești
+  serves:
+  - III.CS.3.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.z10evcaiii-d1-3
+- id: rel.z10evcaiii-d1-5
+  domain: D1
+  title: Oamenii primesc, prin persoana lui Noe, promisiunea dumnezeiască
+  serves:
+  - III.CS.3.2
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.z10evcaiii-d1-4
+- id: rel.z10evcaiii-d1-6
+  domain: D1
+  title: Oamenii laudă pe Dumnezeu
+  serves:
+  - III.CS.1.1
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.z10evcaiii-d1-5
+- id: rel.z10evcaiii-d2-1
+  domain: D2
+  title: Obligațiile omului față de copiii lui Dumnezeu
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.1
+- id: rel.z10evcaiii-d2-2
+  domain: D2
+  title: A trăi cu vinovăție
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z10evcaiii-d2-1
+- id: rel.z10evcaiii-d2-3
+  domain: D2
+  title: Oamenii trebuie să îndrepte faptele comise
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z10evcaiii-d2-2
+- id: rel.z10evcaiii-d2-4
+  domain: D2
+  title: Dumnezeu nu se dezice de cel vinovat
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z10evcaiii-d2-3
+- id: rel.z10evcaiii-d3-1
+  domain: D3
+  title: Omul este recunoscător lui Dumnezeu
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.1
+- id: rel.z10evcaiii-d3-2
+  domain: D3
+  title: Descoperim urme de viață
+  serves:
+  - III.CS.1.2
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z10evcaiii-d3-1
+- id: rel.z10evcaiii-d3-3
+  domain: D3
+  title: Urme ale oamenilor și ale faptelor în viață
+  serves:
+  - III.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.z10evcaiii-d3-2
+- id: rel.z10evcaiii-d3-4
+  domain: D3
+  title: Urme ale dragostei lui Dumnezeu în viața noastră
+  serves:
+  - III.CS.2.1
+  covers:
+  - D3.4
+  prerequisites:
+  - rel.z10evcaiii-d3-3
+- id: rel.z10evcaiii-d3-5
+  domain: D3
+  title: A trăi sub binecuvântarea lui Dumnezeu
+  serves:
+  - III.CS.2.2
+  covers:
+  - D3.5
+  prerequisites:
+  - rel.z10evcaiii-d3-4
+- id: rel.z10evcaiii-d3-6
+  domain: D3
+  title: Viața noastră este binecuvântată
+  serves:
+  - III.CS.1.1
+  covers:
+  - D3.6
+  prerequisites:
+  - rel.z10evcaiii-d3-5
+- id: rel.z10evcaiii-d4-1
+  domain: D4
+  title: Descoperim împreună lumina Crăciunului
+  serves:
+  - III.CS.3.1
+  covers:
+  - D4.1
+- id: rel.z10evcaiii-d4-2
+  domain: D4
+  title: Iisus, lumina lumii. Steaua din Betleem
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z10evcaiii-d4-1
+- id: rel.z10evcaiii-d4-3
+  domain: D4
+  title: Noi sărbătorim Paștele
+  serves:
+  - III.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z10evcaiii-d4-2
+- id: rel.z10evcaiii-d4-4
+  domain: D4
+  title: Apostolul Petru își pune speranța în Iisus
+  serves:
+  - III.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z10evcaiii-d4-3
+- id: rel.z10evcaiii-d4-5
+  domain: D4
+  title: Apostolul Petru trăiește răstignirea și învierea lui Iisus
+  serves:
+  - III.CS.3.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z10evcaiii-d4-4

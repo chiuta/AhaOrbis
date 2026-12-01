@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-cs-sociale-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-xi-procente-succesive-001
+title: 'Crește cu 20%, scade cu 20%: ajungem unde am plecat?'
+concepts:
+- mat.soc-xi-d2-1
+misconceptions:
+- id: baza-procent
+  description: Elevul crede că două variații procentuale egale, de semn opus, se anulează, fără să observe că a doua se aplică unei baze diferite.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.2.2
+  difficulty: 1
+  prompt: Un preț **crește cu 20%**, apoi **scade cu 20%**. Cum este prețul final față de cel inițial?
+  options:
+  - id: a
+    text: Identic cu cel inițial
+    feedback: A doua variație se aplică prețului mărit, nu celui inițial.
+    misconception: baza-procent
+  - id: b
+    text: Cu 4% mai mic
+  - id: c
+    text: Cu 4% mai mare
+    feedback: Prețul final este sub cel inițial, nu peste.
+  answer:
+    correct:
+    - b
+  on_correct: Factorul total este $1,2\cdot 0,8=0,96$, deci prețul scade cu 4%.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.2
+  difficulty: 2
+  prompt: Un produs costă **200 de lei**. Prețul crește cu **25%**, apoi scade cu **20%**. Care este prețul final, în lei?
+  answer:
+    value: 200
+  verify:
+    sympy: 200*(1+25/100)*(1-20/100)
+  hints:
+  - Aplică pe rând factorii 1,25 și 0,8.
+  on_correct: $200\cdot 1,25\cdot 0,8 = 200$ lei.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.2.2
+  prompt: O creștere cu $p\%$ înseamnă înmulțire cu $1+\frac{p}{100}$, iar o scădere cu $p\%$ înseamnă înmulțire cu $1-\frac{p}{100}$. Variațiile succesive se compun prin înmulțirea factorilor, nu prin adunarea procentelor.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.2
+  difficulty: 2
+  prompt: Un preț de **500 de lei** crește cu **10%**, apoi scade cu **10%**. Care este prețul final, în lei?
+  answer:
+    value: 495
+  verify:
+    sympy: 500*(1+10/100)*(1-10/100)
+  hints:
+  - Înmulțește cu 1,1 și apoi cu 0,9.
+  on_correct: $500\cdot 1,1\cdot 0,9 = 495$ lei.
+  review_card: true
+serves:
+- XI.CS.2.2
+- XI.CS.3.2

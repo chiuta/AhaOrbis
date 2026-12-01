@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-educatie-interculturala-041-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-stereotip-prejudecata-041-001
+title: Stereotipuri, prejudecăți și discriminare
+concepts:
+- ped.v2a041xi-d1-2
+misconceptions:
+- id: stereotipuri
+  description: Elevul confundă stereotipul, prejudecata și discriminarea.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.2
+  difficulty: 1
+  prompt: '„Toți adolescenții sunt leneși” este un exemplu de:'
+  options:
+  - id: a
+    text: Discriminare
+    feedback: Discriminarea este tratamentul nefavorabil aplicat unei persoane sau unui grup.
+    misconception: stereotipuri
+  - id: b
+    text: Dovadă științifică
+    feedback: Este o generalizare fără temei.
+  - id: c
+    text: Stereotip
+  answer:
+    correct:
+    - c
+  on_correct: Este o generalizare simplificată despre un grup.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește termenul cu descrierea.
+  left:
+  - id: l1
+    text: Stereotip
+  - id: l2
+    text: Prejudecată
+  - id: l3
+    text: Discriminare
+  right:
+  - id: r1
+    text: idee simplificată despre un grup
+  - id: r2
+    text: atitudine negativă față de un grup, fără suficiente temeiuri
+  - id: r3
+    text: tratament nefavorabil aplicat din cauza apartenenței la un grup
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Cele trei concepte sunt legate, dar nu identice.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: '**Stereotipul** este o idee simplificată despre un grup, **prejudecata** este o atitudine negativă față de acesta, iar **discriminarea** este tratamentul nefavorabil aplicat unei persoane din cauza apartenenței la grup. Educația interculturală urmărește reducerea lor.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Un coleg nu este primit într-o echipă pentru că provine dintr-o altă comunitate. Ce descrie situația?
+  options:
+  - id: a
+    text: Discriminare
+  - id: b
+    text: Stereotip
+    feedback: Stereotipul este ideea, nu tratamentul aplicat.
+    misconception: stereotipuri
+  - id: c
+    text: Parteneriat
+    feedback: Excluderea nu este parteneriat.
+  answer:
+    correct:
+    - a
+  on_correct: Tratamentul nefavorabil pe baza apartenenței este discriminare.
+  review_card: true
+serves:
+- XI.CS.1.2

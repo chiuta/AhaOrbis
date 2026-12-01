@@ -1,0 +1,370 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-contrapunct-279-xi
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Contrapunct, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Contrapunct, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 279 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 279
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 279) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), compared with the page layout. Weekly hours (1) read from the budget-of-time table of the annex. Reviewer needed: a specialty teacher of this discipline. Re-audited on 2026-12-01 against the page layout of the source: domains are the printed content-table rows and items their first-level bullets (7 domains, 29 items; page headers, specialisation-column text and the repertoire tables are not content); concept-to-CS links are assigned by theme (project layer), no longer a rotation. Two printed bullets that only continue the previous bullet (a dash at the start of the wrapped line: \"vocii opuse\", \"număr mai mare de voci\") were joined to it; the item \"imitația simplă sau parțială ... și\" is printed as a separate bullet and kept as such."
+  hours_per_week:
+    XI: 1
+competente_generale:
+- id: CG.1
+  text: Formarea gândirii polifonice identificând elementele de limbaj contrapunctic
+- id: CG.2
+  text: Utilizarea creativă a scriiturii contrapunctice
+competente_specifice:
+- id: XI.CS.1.1
+  cg: CG.1
+  text: Tratarea contrapunctului fără cantus-firmus (contrapunctul liber)
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Demonstrarea contrapunctului imitativ
+- id: XI.CS.1.3
+  cg: CG.1
+  text: Tratarea disonanțelor în contrapunctul liber
+- id: XI.CS.1.4
+  cg: CG.1
+  text: Analizarea contrapunctului imitativ
+- id: XI.CS.1.5
+  cg: CG.1
+  text: Descoperirea muzicii instrumentale în Baroc
+- id: XI.CS.2.1
+  cg: CG.2
+  text: Elaborarea de linii melodice
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Utilizarea contrapunctului liber
+domenii:
+- id: D1
+  area: Arte
+  title: Contrapunct fără cantus firmus (contrapunct liber)
+  items:
+  - principii generale
+  - combinarea unor linii melodice cu note de durate diferite
+  - suprapuneri ritmice
+  - mișcarea vocilor și distanța dintre ele
+  - începutul și sfârșitul frazei la două voci
+- id: D2
+  area: Arte
+  title: Disonanțe
+  items:
+  - tratarea notelor melodico-ornamentale simple
+  - suprapuneri de note melodico-ornamentale
+  - diversitatea suprapunerilor (raporturi armonice consonante și disonante)
+  - importanța formulelor melodice în tratarea disonanțelor prin suprapuneri de note melodico-ornamentale
+- id: D3
+  area: Arte
+  title: Întârzieri
+  items:
+  - apariția întârzierilor în interiorul măsurii
+  - întârzieri la vocea superioară și la cea inferioară
+  - schimbarea consonanței de rezolvare a întârzierii prin mișcarea vocii opuse
+- id: D4
+  area: Arte
+  title: Canonul
+  items:
+  - principiul imitației
+  - intervalul imitației și distanța intrării vocilor
+  - imitația simplă sau parțială (fraze melodice cu început imitativ) și
+  - imitația continuă sau totală (canonul)
+  - succesiunea mai multor fraze imitative (forma motet)
+- id: D5
+  area: Arte
+  title: Contrapunct la mai multe voci
+  items:
+  - creșterea complexității contrapunctice prin suprapunerea unui număr mai mare de voci
+  - acordurile consonante, elemente de sprijin în țesătura polifonică
+  - tratarea disonanțelor
+- id: D6
+  area: Arte
+  title: Contrapunctul instrumental Baroc
+  items:
+  - caracteristici ale Barocului muzical instrumental
+  - dezvoltarea muzicii instrumentale
+  - figuri reprezentative ale muzicii Barocului
+  - stilul lui J. S. Bach, bază a contrapunctului instrumental
+- id: D7
+  area: Arte
+  title: Melodia
+  items:
+  - melodia monoritmică cu note din acorduri
+  - întregirea arpegiilor prin note melodico-ornamentale
+  - melodia poliritmică
+  - inflexiuni modulatorii ale liniei melodice
+  - procedee de dezvoltare a materialului melodic
+concepte:
+- id: tmz.contrapunct-279-xi-d1-1
+  domain: D1
+  title: principii generale
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  covers:
+  - D1.1
+- id: tmz.contrapunct-279-xi-d1-2
+  domain: D1
+  title: combinarea unor linii melodice cu note de durate diferite
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  covers:
+  - D1.2
+  prerequisites:
+  - tmz.contrapunct-279-xi-d1-1
+- id: tmz.contrapunct-279-xi-d1-3
+  domain: D1
+  title: suprapuneri ritmice
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  covers:
+  - D1.3
+  prerequisites:
+  - tmz.contrapunct-279-xi-d1-2
+- id: tmz.contrapunct-279-xi-d1-4
+  domain: D1
+  title: mișcarea vocilor și distanța dintre ele
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  covers:
+  - D1.4
+  prerequisites:
+  - tmz.contrapunct-279-xi-d1-3
+- id: tmz.contrapunct-279-xi-d1-5
+  domain: D1
+  title: începutul și sfârșitul frazei la două voci
+  serves:
+  - XI.CS.1.1
+  - XI.CS.2.2
+  covers:
+  - D1.5
+  prerequisites:
+  - tmz.contrapunct-279-xi-d1-4
+- id: tmz.contrapunct-279-xi-d2-1
+  domain: D2
+  title: tratarea notelor melodico-ornamentale simple
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.1
+- id: tmz.contrapunct-279-xi-d2-2
+  domain: D2
+  title: suprapuneri de note melodico-ornamentale
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.2
+  prerequisites:
+  - tmz.contrapunct-279-xi-d2-1
+- id: tmz.contrapunct-279-xi-d2-3
+  domain: D2
+  title: diversitatea suprapunerilor (raporturi armonice consonante și disonante)
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - tmz.contrapunct-279-xi-d2-2
+- id: tmz.contrapunct-279-xi-d2-4
+  domain: D2
+  title: importanța formulelor melodice în tratarea disonanțelor prin suprapuneri de note melodico-ornamentale
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.4
+  prerequisites:
+  - tmz.contrapunct-279-xi-d2-3
+- id: tmz.contrapunct-279-xi-d3-1
+  domain: D3
+  title: apariția întârzierilor în interiorul măsurii
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D3.1
+- id: tmz.contrapunct-279-xi-d3-2
+  domain: D3
+  title: întârzieri la vocea superioară și la cea inferioară
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D3.2
+  prerequisites:
+  - tmz.contrapunct-279-xi-d3-1
+- id: tmz.contrapunct-279-xi-d3-3
+  domain: D3
+  title: schimbarea consonanței de rezolvare a întârzierii prin mișcarea vocii opuse
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D3.3
+  prerequisites:
+  - tmz.contrapunct-279-xi-d3-2
+- id: tmz.contrapunct-279-xi-d4-1
+  domain: D4
+  title: principiul imitației
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.4
+  covers:
+  - D4.1
+- id: tmz.contrapunct-279-xi-d4-2
+  domain: D4
+  title: intervalul imitației și distanța intrării vocilor
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.4
+  covers:
+  - D4.2
+  prerequisites:
+  - tmz.contrapunct-279-xi-d4-1
+- id: tmz.contrapunct-279-xi-d4-3
+  domain: D4
+  title: imitația simplă sau parțială (fraze melodice cu început imitativ) și
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.4
+  covers:
+  - D4.3
+  prerequisites:
+  - tmz.contrapunct-279-xi-d4-2
+- id: tmz.contrapunct-279-xi-d4-4
+  domain: D4
+  title: imitația continuă sau totală (canonul)
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.4
+  covers:
+  - D4.4
+  prerequisites:
+  - tmz.contrapunct-279-xi-d4-3
+- id: tmz.contrapunct-279-xi-d4-5
+  domain: D4
+  title: succesiunea mai multor fraze imitative (forma motet)
+  serves:
+  - XI.CS.1.2
+  - XI.CS.1.4
+  covers:
+  - D4.5
+  prerequisites:
+  - tmz.contrapunct-279-xi-d4-4
+- id: tmz.contrapunct-279-xi-d5-1
+  domain: D5
+  title: creșterea complexității contrapunctice prin suprapunerea unui număr mai mare de voci
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D5.1
+- id: tmz.contrapunct-279-xi-d5-2
+  domain: D5
+  title: acordurile consonante, elemente de sprijin în țesătura polifonică
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D5.2
+  prerequisites:
+  - tmz.contrapunct-279-xi-d5-1
+- id: tmz.contrapunct-279-xi-d5-3
+  domain: D5
+  title: tratarea disonanțelor
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D5.3
+  prerequisites:
+  - tmz.contrapunct-279-xi-d5-2
+- id: tmz.contrapunct-279-xi-d6-1
+  domain: D6
+  title: caracteristici ale Barocului muzical instrumental
+  serves:
+  - XI.CS.1.5
+  covers:
+  - D6.1
+- id: tmz.contrapunct-279-xi-d6-2
+  domain: D6
+  title: dezvoltarea muzicii instrumentale
+  serves:
+  - XI.CS.1.5
+  covers:
+  - D6.2
+  prerequisites:
+  - tmz.contrapunct-279-xi-d6-1
+- id: tmz.contrapunct-279-xi-d6-3
+  domain: D6
+  title: figuri reprezentative ale muzicii Barocului
+  serves:
+  - XI.CS.1.5
+  covers:
+  - D6.3
+  prerequisites:
+  - tmz.contrapunct-279-xi-d6-2
+- id: tmz.contrapunct-279-xi-d6-4
+  domain: D6
+  title: stilul lui J. S. Bach, bază a contrapunctului instrumental
+  serves:
+  - XI.CS.1.5
+  covers:
+  - D6.4
+  prerequisites:
+  - tmz.contrapunct-279-xi-d6-3
+- id: tmz.contrapunct-279-xi-d7-1
+  domain: D7
+  title: melodia monoritmică cu note din acorduri
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.1
+- id: tmz.contrapunct-279-xi-d7-2
+  domain: D7
+  title: întregirea arpegiilor prin note melodico-ornamentale
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.2
+  prerequisites:
+  - tmz.contrapunct-279-xi-d7-1
+- id: tmz.contrapunct-279-xi-d7-3
+  domain: D7
+  title: melodia poliritmică
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.3
+  prerequisites:
+  - tmz.contrapunct-279-xi-d7-2
+- id: tmz.contrapunct-279-xi-d7-4
+  domain: D7
+  title: inflexiuni modulatorii ale liniei melodice
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.4
+  prerequisites:
+  - tmz.contrapunct-279-xi-d7-3
+- id: tmz.contrapunct-279-xi-d7-5
+  domain: D7
+  title: procedee de dezvoltare a materialului melodic
+  serves:
+  - XI.CS.2.1
+  covers:
+  - D7.5
+  prerequisites:
+  - tmz.contrapunct-279-xi-d7-4

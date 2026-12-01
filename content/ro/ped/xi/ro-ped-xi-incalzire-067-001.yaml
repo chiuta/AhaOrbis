@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-psihomotricitate-nonformala-067-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xi-incalzire-067-001
+title: Încălzirea și revenirea
+concepts:
+- ped.v3a067xi-d1-1
+misconceptions:
+- id: conf-incalzire
+  description: Elevul confundă etapele unei activități motrice (încălzire, parte principală, revenire) sau rolul lor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce rol are încălzirea înainte de o activitate motrică?
+  options:
+  - id: a
+    text: Obosește inutil participanții înainte de activitatea principală
+    feedback: 'Încălzirea nu obosește participanții; îi pregătește pentru efort.'
+    misconception: conf-incalzire
+  - id: b
+    text: Pregătește organismul pentru efort și reduce riscul de accidentare
+  - id: c
+    text: Înlocuiește complet activitatea principală din lecție
+    feedback: 'Încălzirea este doar prima parte a lecției; nu înlocuiește activitatea principală.'
+    misconception: conf-incalzire
+  answer:
+    correct:
+    - b
+  on_correct: 'Încălzirea pregătește organismul pentru efort și reduce riscul de accidentare.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XI.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Partea principală
+  - id: l2
+    text: Încălzire
+  - id: l3
+    text: Revenire
+  - id: l4
+    text: Evaluare
+  right:
+  - id: r1
+    text: etapa în care se urmăresc obiectivele activității motrice
+  - id: r2
+    text: pregătirea organismului pentru efort
+  - id: r3
+    text: readucerea treptată a organismului la repaus
+  - id: r4
+    text: aprecierea progresului
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.1.2
+  prompt: O activitate psihomotrică sportiv-recreativă începe cu **încălzirea**, continuă cu partea principală și se încheie cu **revenirea**. Evaluarea urmărește participarea și progresul.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Cum se numește etapa în care organismul revine treptat la repaus?
+  options:
+  - id: a
+    text: Revenirea
+  - id: b
+    text: Încălzirea
+    feedback: 'Încălzirea are loc la început, pentru a pregăti organismul de efort.'
+    misconception: conf-incalzire
+  - id: c
+    text: Concursul
+    feedback: 'Concursul este o formă de activitate, nu etapa de readucere la repaus.'
+    misconception: conf-incalzire
+  answer:
+    correct:
+    - a
+  on_correct: 'Revenirea readuce treptat organismul la repaus, la finalul activității.'
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.1.2

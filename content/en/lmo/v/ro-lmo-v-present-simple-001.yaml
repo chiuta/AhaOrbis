@@ -1,0 +1,116 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Modern-language lesson: needs review by a native speaker or authorised teacher of the language.
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Modern-language lesson: needs review by a native speaker or authorised teacher of the language.
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Modern-language lesson: needs review by a native speaker or authorised teacher of the language.
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Not releasable until reviewers are registered (spec 08, ADR 0013).
+schema: heurion/lesson@0.2
+id: ro-lmo-v-present-simple-001
+title: 'He plays, she watches: the -s ending'
+lang: en
+programme: ro-lmo-gimnaziu-v
+grade: V
+concepts:
+- lmo.l1-v-d3-7
+serves:
+- V.CS.4.2
+estimated_minutes: 7
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: no-s
+  description: The learner omits the -s/-es in the third person singular.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.4.2
+  difficulty: 1
+  prompt: Choose the correct sentence.
+  options:
+  - id: a
+    text: She play tennis on Monday.
+    feedback: 'With *she*, the verb needs an ending: plays.'
+    misconception: no-s
+  - id: b
+    text: She plays tennis on Monday.
+  answer:
+    correct:
+    - b
+  on_correct: 'Right: with he, she and it, the verb takes -s.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - V.CS.4.2
+  difficulty: 2
+  prompt: Match the verb with its form after *he/she/it*.
+  left:
+  - id: l1
+    text: go
+  - id: l2
+    text: watch
+  - id: l3
+    text: study
+  - id: l4
+    text: play
+  right:
+  - id: r1
+    text: goes
+  - id: r2
+    text: watches
+  - id: r3
+    text: studies
+  - id: r4
+    text: plays
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Verbs ending in -o, -ch, -s, -sh, -x take -es; consonant + y becomes -ies; the rest take -s.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.4.2
+  prompt: '**Present simple, third person singular:** base verb + **-s** (*he plays*), **-es** after -o, -ch, -sh, -s, -x (*she watches*), and **-ies** after consonant + y (*it studies*).'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.4.2
+  difficulty: 2
+  prompt: 'Complete: *My brother ___ his homework after school.*'
+  options:
+  - id: a
+    text: do
+    feedback: After *my brother* (= he) you need the -es form.
+    misconception: no-s
+  - id: b
+    text: does
+  - id: c
+    text: doing
+    feedback: The verb needs a present-simple form here, not -ing.
+  answer:
+    correct:
+    - b
+  on_correct: '*My brother does his homework.*'
+  review_card: true

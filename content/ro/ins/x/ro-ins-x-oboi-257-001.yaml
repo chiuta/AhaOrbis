@@ -1,0 +1,92 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ins-cs-oboi-257-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ins-x-oboi-257-001
+title: 'Oboiul: emisia sonoră constantă și sunetele lungi'
+concepts:
+- ins.oboi-257-x-d1-1
+misconceptions:
+- id: acord-fara-ambusura
+  description: Elevul crede că intonația oboiului se corectează numai din degetare, nu și prin ambușură și respirație.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.3
+  difficulty: 1
+  prompt: În orchestră, ce instrument dă de obicei La-ul de acord pentru ceilalți instrumentiști?
+  options:
+  - id: a
+    text: oboiul
+  - id: b
+    text: violoncelul
+    feedback: Violoncelul se acordă după La-ul dat de oboi.
+    misconception: acord-fara-ambusura
+  - id: c
+    text: toba mare
+    feedback: Toba mare nu are o înălțime fixă potrivită pentru acordaj.
+    misconception: acord-fara-ambusura
+  answer:
+    correct:
+    - a
+  on_correct: Oboiul are un La stabil și pătrunzător, de aceea orchestra se acordă după el.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Exersezi un sunet lung de 8 timpi la metronomul setat la 40 de bătăi pe minut. Cât durează sunetul, în secunde?
+  answer:
+    value: 12
+  verify:
+    sympy: 8*60/40
+  hints:
+  - Un timp durează $60/40$ secunde.
+  on_correct: Un timp = 1,5 s, deci $8\cdot1{,}5=12$ s.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  - X.CS.1.3
+  prompt: 'Sunetul oboiului este produs de o **trestie dublă**, ținută între buze. Pentru o emisie clară și constantă, fără oscilații, ambușura și respirația lucrează împreună: aerul se consumă puțin, dar împotriva unei rezistențe mari. Sunetele lungi cu aparatul de acordaj dezvoltă rezistența fizică și controlul sunetului; dacă acordorul arată o abatere, corectezi prin **ambușură și respirație**, nu doar prin degetare.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: De ce expiră oboistul adesea aerul rămas înainte de a inspira la sfârșitul unei fraze?
+  options:
+  - id: a
+    text: pentru că oboiul consumă puțin aer și rămâne aer uzat
+  - id: b
+    text: pentru că instrumentul are nevoie de aer mai rece și curat
+    feedback: Nu temperatura aerului este motivul, ci consumul redus al oboiului.
+    misconception: acord-fara-ambusura
+  - id: c
+    text: pentru a menține trestia umedă între două fraze
+    feedback: Umezirea nu se rezolvă prin expirare la finalul frazei.
+    misconception: acord-fara-ambusura
+  answer:
+    correct:
+    - a
+  on_correct: Oboiul consumă puțin aer, deci rămâne aer uzat în plămâni pe care îl elimini înainte de o nouă inspirație.
+  review_card: true
+serves:
+- X.CS.1.3
+- X.CS.1.1

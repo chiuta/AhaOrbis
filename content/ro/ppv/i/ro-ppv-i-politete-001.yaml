@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ppv-other-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- ppv.z17i-d3-4
+id: ro-ppv-i-politete-001
+title: Politețea
+misconceptions:
+- id: politete
+  description: Elevul nu asociază politețea cu amabilitatea și respectul față de ceilalți, ci cu competiția sau cu teama.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Ce exprimă politețea?
+  options:
+  - id: a
+    text: Dorința de a câștiga orice joc
+    feedback: Politețea înseamnă amabilitate și respect, nu dorința de a câștiga.
+    misconception: politete
+  - id: b
+    text: Teama de a greși în fața celorlalți
+    feedback: Politețea nu ține de teamă, ci de amabilitate și respect.
+    misconception: politete
+  - id: c
+    text: Amabilitate și respect față de ceilalți
+  answer:
+    correct:
+    - c
+  on_correct: Politețea este amabilitate și respect față de ceilalți.
+  serves:
+  - I.CS.3.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Politicos sau nepoliticos? Așază comportamentele.
+  items:
+  - id: i1
+    text: Salut când intru în clasă
+  - id: i2
+    text: Spun „te rog” când cer ceva
+  - id: i3
+    text: Iau un obiect fără să cer voie
+  - id: i4
+    text: Întrerup pe cel care vorbește
+  categories:
+  - id: c1
+    text: Politicos
+  - id: c2
+    text: Nepoliticos
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Salutul și formulele de politețe exprimă respect; luatul fără voie și întreruperea nu.
+  serves:
+  - I.CS.3.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La clasa I învățăm că **politețea** exprimă **amabilitate și respect față de ceilalți**. Ea face parte din **regulile de bază ale conviețuirii sociale**, alături de colaborare și folosirea de lucruri în comun.
+  serves:
+  - I.CS.3.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Care este o regulă de bază a conviețuirii sociale?
+  options:
+  - id: a
+    text: Câștigarea cu orice preț
+    feedback: Regulile de conviețuire cer colaborare, nu câștigarea cu orice preț.
+  - id: b
+    text: Luarea lucrurilor altora fără să ceri voie
+    feedback: Aceasta este un comportament nepoliticos, nu o regulă de bază a conviețuirii sociale.
+  - id: c
+    text: Colaborarea și folosirea de lucruri în comun
+  answer:
+    correct:
+    - c
+  on_correct: Colaborarea și folosirea lucrurilor în comun sunt reguli de bază.
+  serves:
+  - I.CS.3.2
+serves:
+- I.CS.3.2

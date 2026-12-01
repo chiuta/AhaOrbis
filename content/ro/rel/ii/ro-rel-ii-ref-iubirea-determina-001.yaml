@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-ref-primar-ii
+grade: II
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z2refii-d3-1
+id: ro-rel-ii-ref-iubirea-determina-001
+title: Iubirea Tatălui Ceresc ne determină
+misconceptions:
+- id: iubire-pasiva
+  description: Elevul crede că iubirea lui Dumnezeu nu cere nicio schimbare în fapte.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Programa clasei a II-a spune că iubirea Tatălui Ceresc ne determină să...
+  options:
+  - id: a
+    text: ne certăm
+    feedback: Programa enumeră alte consecințe ale iubirii Tatălui Ceresc, de pildă ascultarea și faptele bune.
+    misconception: iubire-pasiva
+  - id: b
+    text: facem fapte bune
+  - id: c
+    text: ne ferim de orice responsabilitate
+    misconception: iubire-pasiva
+    feedback: Programa enumeră alte consecințe ale iubirii Tatălui Ceresc, de pildă pocăința și corectarea greșelilor.
+  answer:
+    correct:
+    - b
+  on_correct: Fapte bune este una dintre cele patru consecințe.
+  serves:
+  - II.CS.1.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază ce ne determină iubirea Tatălui Ceresc.
+  items:
+  - id: i1
+    text: să devenim ascultători
+  - id: i2
+    text: să ne pocăim
+  - id: i3
+    text: să ne corectăm greșelile
+  - id: i4
+    text: să facem fapte bune
+  - id: i5
+    text: să ne certăm
+  categories:
+  - id: c1
+    text: din programă
+  - id: c2
+    text: nu e în programă
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c1
+      i4: c1
+      i5: c2
+  on_correct: Primele patru apar în domeniul „În grija lui Dumnezeu” al clasei a II-a; „să ne certăm” nu apare printre ele.
+  serves:
+  - II.CS.1.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'Domeniul **În grija lui Dumnezeu** (clasa a II-a): iubirea Tatălui Ceresc ne determină să devenim ascultători, să ne pocăim, să ne corectăm greșelile și să facem fapte bune.'
+  serves:
+  - II.CS.1.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Câte consecințe ale iubirii Tatălui Ceresc enumeră programa?
+  options:
+  - id: a
+    text: Patru
+  - id: b
+    text: Trei
+    feedback: Sunt patru.
+  - id: c
+    text: Cinci
+    feedback: Sunt patru.
+  answer:
+    correct:
+    - a
+  on_correct: Sunt patru.
+  serves:
+  - II.CS.1.1
+serves:
+- II.CS.1.1

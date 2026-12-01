@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-sport-nonformal-068-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-xii-organizare-siguranta-068-001
+title: Organizarea și siguranța activităților motrice
+concepts:
+- ped.v3a068xii-d1-9
+misconceptions:
+- id: conf-organizare-siguranta
+  description: Elevul nu leagă organizarea activității motrice de măsurile de siguranță și de evaluarea fără comparare publică.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Care este un prim pas pentru siguranța unei activități motrice?
+  options:
+  - id: a
+    text: Începerea activității fără pregătire
+    feedback: 'Fără pregătire nu pot fi prevenite accidentele; siguranța începe cu verificarea spațiului și a echipamentelor.'
+    misconception: conf-organizare-siguranta
+  - id: b
+    text: Verificarea spațiului și a echipamentelor
+  - id: c
+    text: Desemnarea unui câștigător
+    feedback: 'Desemnarea unui câștigător nu ține de siguranță.'
+    misconception: conf-organizare-siguranta
+  answer:
+    correct:
+    - b
+  on_correct: 'Siguranța începe cu verificarea spațiului și a echipamentelor.'
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - XII.CS.1.2
+  difficulty: 2
+  prompt: Potrivește noțiunea cu explicația ei.
+  left:
+  - id: l1
+    text: Planificare
+  - id: l2
+    text: Evaluare inițială
+  - id: l3
+    text: Feedback
+  - id: l4
+    text: Reguli de siguranță
+  right:
+  - id: r1
+    text: stabilirea obiectivelor, resurselor și etapelor
+  - id: r2
+    text: aflarea nivelului participanților
+  - id: r3
+    text: informare despre performanță
+  - id: r4
+    text: norme pentru prevenirea accidentelor
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+    - left: l4
+      right: r4
+  on_correct: Fiecare noțiune are un sens precis în disciplină.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.2
+  prompt: '**Organizarea** include planificarea, evaluarea inițială a participanților și **regulile de siguranță**. Evaluarea se face prin observare sistematică și **feedback**, nu doar prin măsurători.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ce metodă permite urmărirea progresului participanților fără notă și fără comparare publică?
+  options:
+  - id: a
+    text: Testul cu notă
+    feedback: 'Testul cu notă presupune notare.'
+    misconception: conf-organizare-siguranta
+  - id: b
+    text: Observarea sistematică
+  - id: c
+    text: Clasamentul public
+    feedback: 'Clasamentul public compară participanții între ei.'
+    misconception: conf-organizare-siguranta
+  answer:
+    correct:
+    - b
+  on_correct: 'Observarea sistematică urmărește progresul fiecărui participant, fără notă și fără clasament.'
+  review_card: true
+serves:
+- XII.CS.1.1
+- XII.CS.1.2

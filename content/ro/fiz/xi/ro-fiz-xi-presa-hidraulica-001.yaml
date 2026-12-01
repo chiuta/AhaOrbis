@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-cs-tehnic-xi
+grade: XI
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-xi-presa-hidraulica-001
+title: Presa hidraulică și legea lui Pascal
+concepts:
+- fiz.cstehnicxi-d2-1
+misconceptions:
+- id: forta-nu-presiune
+  description: Elevul confundă forța cu presiunea în presa hidraulică.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XI.CS.1.1
+  difficulty: 1
+  prompt: Ce se transmite integral prin lichid în legea lui Pascal?
+  options:
+  - id: a
+    text: variația presiunii
+  - id: b
+    text: forța, în mod egal în toate punctele lichidului
+    feedback: Se transmite presiunea; forțele diferă dacă suprafețele diferă.
+    misconception: forta-nu-presiune
+  - id: c
+    text: volumul de lichid, în mod egal în toate punctele
+    feedback: Lichidul este practic incompresibil, dar legea privește presiunea.
+  answer:
+    correct:
+    - a
+  on_correct: Variația presiunii se transmite integral în tot lichidul.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - XI.CS.3.1
+  difficulty: 1
+  prompt: Pistonul mic al unei prese hidraulice are aria **2 cm²**, iar cel mare **40 cm²**. Ce forță se obține pe pistonul mare dacă pe cel mic se aplică **50 N**, în N?
+  answer:
+    value: 1000
+  verify:
+    sympy: 50*40/2
+  hints:
+  - $F_1/A_1=F_2/A_2$.
+  on_correct: $F_2=50\cdot40/2=1000$ N.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XI.CS.4.2
+  prompt: 'Presa hidraulică multiplică forța: $F_2=F_1\,A_2/A_1$. Lucrul mecanic se conservă (fără pierderi): pistonul mare se deplasează de $A_2/A_1$ ori mai puțin.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - XI.CS.3.1
+  difficulty: 2
+  prompt: Cu cât se deplasează pistonul mare, în mm, dacă pistonul mic coboară **200 mm**?
+  answer:
+    value: 10
+  verify:
+    sympy: 200*2/40
+  hints:
+  - $A_1d_1=A_2d_2$ (volum constant).
+  on_correct: $d_2=200\cdot2/40=10$ mm.
+  review_card: true
+serves:
+- XI.CS.1.1
+- XI.CS.3.1
+- XI.CS.4.2

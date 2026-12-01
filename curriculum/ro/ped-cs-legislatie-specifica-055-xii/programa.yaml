@@ -1,0 +1,405 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme (public consultation of 21 May 2026, no order number). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ped-cs-legislatie-specifica-055-xii
+  country: RO
+  lang: ro
+  discipline: ped
+  variant: cs
+  title: Elemente de legislație specifică, clasa a XII-a (CS, profil pedagogic)
+  grades:
+  - XII
+  hours_per_week:
+    XII: 1
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 055: Programa școlară pentru disciplina Elemente de legislație specifică, clasa a XII-a, curriculum de specialitate (CS), filiera vocațională, profilul pedagogic (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_055_Elemente_%20de_%20legislatie_%20specifica_cl.XI%20-XII-a_CS_Ped_%20general%C4%83_%20%C8%99i_%20Med_%20scolara.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: Read in full (pdftotext, 2026-11-30) from annex 055 of the 21 May 2026 public-consultation set (175 programmes) published by the Ministry of Education and Research / CNCE on rocnee.eu; it is a draft with no order number, so status stays draft-consultation and the text may change before approval. General and specific competences are verbatim except spacing repaired, cedilla letters normalised and obvious typos corrected; the activity examples and methodological suggestions were not extracted. Content items are a condensation by the project of the 'Conținuturi' table (domain and item titles, at most 12 per domain, restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled); the table layout is irregular, so titles may be merged or truncated). 'x.CS.n.m' codes and the concept-to-CS links are the project's own layer. Pedagogic profile, vocational track. Lessons are AI-drafted and unreviewed; a teacher-training practitioner must review them.
+competente_generale:
+- id: CG.1
+  text: Analizează concepte, teorii și modele pedagogice pentru a interpreta rolul educației, în dezvoltarea umană
+- id: CG.2
+  text: Proiectează activități educaționale pentru diferite categorii de educabili adaptate nevoilor de învățare ale acestora
+- id: CG.3
+  text: Evaluează activități educaționale derulate, pentru diferite categorii de educabili
+- id: CG.4
+  text: Utilizează critic și responsabil resurse educaționale variate, pentru învățare și dezvoltare
+- id: CG.5
+  text: Comunică eficient cu beneficiarii, părinții și alți factori interesați, pentru construirea unui mediu de învățare sigur și incluziv
+- id: CG.6
+  text: Analizează critic cariera în domeniul educației, din perspectiva eticii profesionale
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Explică concepte juridice fundamentale (normă juridică, drept, obligație, răspundere) prin raportare la domeniul educațional și la activitatea de mediere școlară
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Analizează prevederi legislative relevante pentru sistemul de învățământ și medierea școlară, evidențiind rolul acestora în asigurarea incluziunii și echității educaționale
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Proiectează activități de prevenire și gestionare a conflictelor în mediul școlar, utilizând prevederi legislative specifice
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Integrează norme juridice privind drepturile copilului și nediscriminarea în elaborarea unor demersuri educaționale adaptate diversității elevilor și situațiilor apărute în mediul școlar și în comunitate
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Analizează conformitatea unor activități educaționale sau de mediere cu cadrul legislativ în vigoare
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Formulează aprecieri asupra impactului respectării/ nerespectării normelor legale în desfășurarea activităților educaționale și în gestionarea situațiilor conflictuale
+- id: XII.CS.4.1
+  cg: CG.4
+  text: Selectează și integrează surse legislative și documente oficiale relevante pentru activitatea de mediere școlară
+- id: XII.CS.4.2
+  cg: CG.4
+  text: Interpretează critic informații juridice din diverse resurse, în vederea aplicării acestora în contexte educaționale
+- id: XII.CS.5.1
+  cg: CG.5
+  text: Utilizează un limbaj adecvat în dialogul cu actorii implicați în procesul educațional pentru explicarea drepturilor și responsabilităților acestora, conform legislației în vigoare
+- id: XII.CS.5.2
+  cg: CG.5
+  text: Argumentează, în situații de comunicare, soluții bazate pe prevederi legale pentru prevenirea și gestionarea conflictelor școlare, pentru un mediu de învățare sigur și incluziv
+- id: XII.CS.6.1
+  cg: CG.6
+  text: Reflectează la conduita mediatorului școlar din perspectivă legală și etică, raportându-se la reglementările în vigoare
+- id: XII.CS.6.2
+  cg: CG.6
+  text: Evaluează implicațiile respectării normelor juridice și deontologice asupra exercitării rolului profesional în domeniul medierii școlare
+domenii:
+- id: D1
+  area: om-societate
+  title: Noțiuni fundamentale de legislație
+  items:
+  - 'Norma juridică: definiție, trăsături, tipuri'
+  - Raportul juridic. Drepturi și obligații. Răspunderea juridică
+  - Sistemul de drept. Izvoarele dreptului (Constituția, legi, acte normative)
+  - Interpretarea și aplicarea normei juridice în contexte educaționale
+- id: D2
+  area: om-societate
+  title: Cadrul legislativ al educației
+  items:
+  - Principii generale ale legislației educației
+  - Drepturile și obligațiile elevilor. Drepturile și responsabilitățile personalului didactic și ale altor actori educaționali
+  - Regulamente școlare (ROFUIP, regulament intern) – rol și aplicabilitate
+  - Siguranța în mediul școlar și responsabilități instituționale
+- id: D3
+  area: om-societate
+  title: Legislația privind drepturile copilului și incluziunea
+  items:
+  - Drepturile copilului – principii și reglementări
+  - Protecția copilului în mediul educațional
+  - Egalitatea de șanse și nediscriminarea în educație
+  - Prevenirea și combaterea violenței și bullying-ului în școală
+  - Incluziunea educațională a grupurilor vulnerabile
+- id: D4
+  area: om-societate
+  title: Legislația medierii și rolul mediatorului școlar
+  items:
+  - Medierea – definiție, principii, tipuri
+  - Cadrul legal al medierii (repere generale)
+  - Statutul și atribuțiile mediatorului școlar (conform reglementărilor legislative în vigoare)
+  - Etapele procesului de mediere în context educațional. Documente specifice activității de mediere (rapoarte, fișe, acorduri)
+- id: D5
+  area: om-societate
+  title: Aplicarea legislației în situații educaționale concrete
+  items:
+  - Analiza situațiilor conflictuale din perspectiva cadrului legal
+  - Aplicarea normelor juridice în prevenirea și gestionarea conflictelor
+  - Responsabilitatea juridică în mediul școlar (elev, profesor, instituție)
+  - 'Studii de caz: discriminare, absenteism, violență, încălcarea regulilor'
+  - Rolul medierii în soluționarea situațiilor problemă
+- id: D6
+  area: om-societate
+  title: Etica profesională și deontologia mediatorului școlar
+  items:
+  - Principii etice în activitatea de mediere (confidențialitate, neutralitate, imparțialitate)
+  - Coduri de etică și norme de conduită profesională
+  - Dileme etice în mediul educațional
+  - Relația dintre normele juridice și cele etice
+  - Responsabilitate profesională și consecințe ale nerespectării normelor
+concepte:
+- id: ped.v3a055xii-d1-1
+  domain: D1
+  title: 'Norma juridică: definiție, trăsături, tipuri'
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.1
+  - XII.CS.5.1
+  covers:
+  - D1.1
+- id: ped.v3a055xii-d1-2
+  domain: D1
+  title: Raportul juridic. Drepturi și obligații. Răspunderea juridică
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.2
+  - XII.CS.5.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ped.v3a055xii-d1-1
+- id: ped.v3a055xii-d1-3
+  domain: D1
+  title: Sistemul de drept. Izvoarele dreptului (Constituția, legi, acte normative)
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.1
+  - XII.CS.6.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ped.v3a055xii-d1-2
+- id: ped.v3a055xii-d1-4
+  domain: D1
+  title: Interpretarea și aplicarea normei juridice în contexte educaționale
+  serves:
+  - XII.CS.2.2
+  - XII.CS.4.2
+  - XII.CS.6.2
+  covers:
+  - D1.4
+  prerequisites:
+  - ped.v3a055xii-d1-3
+- id: ped.v3a055xii-d2-1
+  domain: D2
+  title: Principii generale ale legislației educației
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.1
+  - XII.CS.5.1
+  covers:
+  - D2.1
+- id: ped.v3a055xii-d2-2
+  domain: D2
+  title: Drepturile și obligațiile elevilor. Drepturile și responsabilitățile personalului didactic și ale altor actori educaționali
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.2
+  - XII.CS.5.2
+  covers:
+  - D2.2
+  prerequisites:
+  - ped.v3a055xii-d2-1
+- id: ped.v3a055xii-d2-3
+  domain: D2
+  title: Regulamente școlare (ROFUIP, regulament intern) – rol și aplicabilitate
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.1
+  - XII.CS.6.1
+  covers:
+  - D2.3
+  prerequisites:
+  - ped.v3a055xii-d2-2
+- id: ped.v3a055xii-d2-4
+  domain: D2
+  title: Siguranța în mediul școlar și responsabilități instituționale
+  serves:
+  - XII.CS.2.2
+  - XII.CS.4.2
+  - XII.CS.6.2
+  covers:
+  - D2.4
+  prerequisites:
+  - ped.v3a055xii-d2-3
+- id: ped.v3a055xii-d3-1
+  domain: D3
+  title: Drepturile copilului – principii și reglementări
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.2
+  - XII.CS.6.1
+  covers:
+  - D3.1
+- id: ped.v3a055xii-d3-2
+  domain: D3
+  title: Protecția copilului în mediul educațional
+  serves:
+  - XII.CS.1.2
+  - XII.CS.4.1
+  - XII.CS.6.2
+  covers:
+  - D3.2
+  prerequisites:
+  - ped.v3a055xii-d3-1
+- id: ped.v3a055xii-d3-3
+  domain: D3
+  title: Egalitatea de șanse și nediscriminarea în educație
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.2
+  covers:
+  - D3.3
+  prerequisites:
+  - ped.v3a055xii-d3-2
+- id: ped.v3a055xii-d3-4
+  domain: D3
+  title: Prevenirea și combaterea violenței și bullying-ului în școală
+  serves:
+  - XII.CS.2.2
+  - XII.CS.5.1
+  covers:
+  - D3.4
+  prerequisites:
+  - ped.v3a055xii-d3-3
+- id: ped.v3a055xii-d3-5
+  domain: D3
+  title: Incluziunea educațională a grupurilor vulnerabile
+  serves:
+  - XII.CS.3.1
+  - XII.CS.5.2
+  covers:
+  - D3.5
+  prerequisites:
+  - ped.v3a055xii-d3-4
+- id: ped.v3a055xii-d4-1
+  domain: D4
+  title: Medierea – definiție, principii, tipuri
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.1
+  - XII.CS.5.1
+  covers:
+  - D4.1
+- id: ped.v3a055xii-d4-2
+  domain: D4
+  title: Cadrul legal al medierii (repere generale)
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.2
+  - XII.CS.5.2
+  covers:
+  - D4.2
+  prerequisites:
+  - ped.v3a055xii-d4-1
+- id: ped.v3a055xii-d4-3
+  domain: D4
+  title: Statutul și atribuțiile mediatorului școlar (conform reglementărilor legislative în vigoare)
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.1
+  - XII.CS.6.1
+  covers:
+  - D4.3
+  prerequisites:
+  - ped.v3a055xii-d4-2
+- id: ped.v3a055xii-d4-4
+  domain: D4
+  title: Etapele procesului de mediere în context educațional. Documente specifice activității de mediere (rapoarte, fișe, acorduri)
+  serves:
+  - XII.CS.2.2
+  - XII.CS.4.2
+  - XII.CS.6.2
+  covers:
+  - D4.4
+  prerequisites:
+  - ped.v3a055xii-d4-3
+- id: ped.v3a055xii-d5-1
+  domain: D5
+  title: Analiza situațiilor conflictuale din perspectiva cadrului legal
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.2
+  - XII.CS.6.1
+  covers:
+  - D5.1
+- id: ped.v3a055xii-d5-2
+  domain: D5
+  title: Aplicarea normelor juridice în prevenirea și gestionarea conflictelor
+  serves:
+  - XII.CS.1.2
+  - XII.CS.4.1
+  - XII.CS.6.2
+  covers:
+  - D5.2
+  prerequisites:
+  - ped.v3a055xii-d5-1
+- id: ped.v3a055xii-d5-3
+  domain: D5
+  title: Responsabilitatea juridică în mediul școlar (elev, profesor, instituție)
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.2
+  covers:
+  - D5.3
+  prerequisites:
+  - ped.v3a055xii-d5-2
+- id: ped.v3a055xii-d5-4
+  domain: D5
+  title: 'Studii de caz: discriminare, absenteism, violență, încălcarea regulilor'
+  serves:
+  - XII.CS.2.2
+  - XII.CS.5.1
+  covers:
+  - D5.4
+  prerequisites:
+  - ped.v3a055xii-d5-3
+- id: ped.v3a055xii-d5-5
+  domain: D5
+  title: Rolul medierii în soluționarea situațiilor problemă
+  serves:
+  - XII.CS.3.1
+  - XII.CS.5.2
+  covers:
+  - D5.5
+  prerequisites:
+  - ped.v3a055xii-d5-4
+- id: ped.v3a055xii-d6-1
+  domain: D6
+  title: Principii etice în activitatea de mediere (confidențialitate, neutralitate, imparțialitate)
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.2
+  - XII.CS.6.1
+  covers:
+  - D6.1
+- id: ped.v3a055xii-d6-2
+  domain: D6
+  title: Coduri de etică și norme de conduită profesională
+  serves:
+  - XII.CS.1.2
+  - XII.CS.4.1
+  - XII.CS.6.2
+  covers:
+  - D6.2
+  prerequisites:
+  - ped.v3a055xii-d6-1
+- id: ped.v3a055xii-d6-3
+  domain: D6
+  title: Dileme etice în mediul educațional
+  serves:
+  - XII.CS.2.1
+  - XII.CS.4.2
+  covers:
+  - D6.3
+  prerequisites:
+  - ped.v3a055xii-d6-2
+- id: ped.v3a055xii-d6-4
+  domain: D6
+  title: Relația dintre normele juridice și cele etice
+  serves:
+  - XII.CS.2.2
+  - XII.CS.5.1
+  covers:
+  - D6.4
+  prerequisites:
+  - ped.v3a055xii-d6-3
+- id: ped.v3a055xii-d6-5
+  domain: D6
+  title: Responsabilitate profesională și consecințe ale nerespectării normelor
+  serves:
+  - XII.CS.3.1
+  - XII.CS.5.2
+  covers:
+  - D6.5
+  prerequisites:
+  - ped.v3a055xii-d6-4

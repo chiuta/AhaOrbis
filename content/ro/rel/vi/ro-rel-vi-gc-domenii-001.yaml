@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-vi-gc-domenii-001
+title: Domeniile programei de Religie, clasa a VI-a
+lang: ro
+programme: ro-rel-gc-gimnaziu-vi
+grade: VI
+concepts:
+- rel.vi-d1-1
+serves:
+- VI.CS.1.1
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: În programa clasei a VI-a, care este domeniul al treilea?
+  options:
+  - id: a
+    text: Viața omului în Cristos
+  - id: b
+    text: Dumnezeu revelat omului ca iubire milostivă
+    feedback: Acesta este primul domeniu, nu al treilea.
+    misconception: ordine
+  - id: c
+    text: Omul creștin în mijlocul semenilor
+    feedback: Acesta este al patrulea domeniu, nu al treilea.
+    misconception: ordine
+  answer:
+    correct:
+    - a
+  on_correct: Al treilea domeniu este „Viața omului în Cristos”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VI.CS.1.1
+  difficulty: 2
+  prompt: Așază temele clasei a VI-a în domeniul lor.
+  items:
+  - id: i1
+    text: Sfânta Liturghie
+  - id: i2
+    text: Sfințirea zilei Domnului
+  - id: i3
+    text: Viața monahală
+  - id: i4
+    text: Marea schismă și urmările ei
+  categories:
+  - id: c1
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  - id: c2
+    text: Omul creștin în mijlocul semenilor
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Liturghia și ziua Domnului țin de răspunsul omului; monahismul și schisma țin de Biserica în istorie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.1
+  prompt: Programa clasei a VI-a păstrează cele patru domenii. În **Răspunsul omului dat iubirii lui Dumnezeu** intră teme ca „Isus desăvârșește Legea”, sfințirea zilei Domnului și Sfânta Liturghie. În **Viața omului în Cristos** intră Euharistia și cultul euharistic, iar în **Omul creștin în mijlocul semenilor**, organizarea Bisericii în Evul Mediu, viața monahală și Marea schismă.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.1
+  difficulty: 2
+  prompt: La care domeniu se află tema „Euharistia – instituirea și roadele ei”?
+  options:
+  - id: a
+    text: Dumnezeu revelat omului ca iubire milostivă
+    feedback: 'Nu: acela cuprinde temele despre revelarea lui Dumnezeu.'
+    misconception: domeniu
+  - id: b
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+    feedback: 'Nu: acela cuprinde Legea, ziua Domnului și Liturghia.'
+    misconception: domeniu
+  - id: c
+    text: Viața omului în Cristos
+  answer:
+    correct:
+    - c
+  on_correct: Euharistia este în „Viața omului în Cristos”.
+  review_card: true

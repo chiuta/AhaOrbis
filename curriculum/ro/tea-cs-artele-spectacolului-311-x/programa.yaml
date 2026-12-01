@@ -1,0 +1,458 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tea-cs-artele-spectacolului-311-x
+  country: RO
+  lang: ro
+  discipline: tea
+  variant: cs
+  title: Artele spectacolului, filiera vocațională, profil artistic (CS) – clasa a X-a
+  grades:
+  - X
+  hours_per_week:
+    X: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Artele spectacolului, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 311 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 311
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 11 CS of class X and the content table of class X were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 311) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were then compared against the rendered pages (re-verification 2026-12-01). Weekly hours read from the presentation table. Concept-to-CS links are the project's own layer (each concept serves the CS its content item really supports; the digital CS 5.1, 5.2 and 5.4 have no content item of their own and are attached to the items where digital documentation, editing or integration naturally applies; every CS is served). Reviewer needed: a specialty teacher of this discipline."
+competente_generale:
+- id: CG.1
+  text: Formarea unei culturi artistice și estetice, explorând diverse forme de spectacol, în contexte performative variate
+- id: CG.2
+  text: Înțelegerea adecvată a conceptelor și limbajelor specifice artelor spectacolului
+- id: CG.3
+  text: Dezvoltarea capacității de analiză și interpretarea diferitelor forme de spectacol
+- id: CG.4
+  text: Stimularea exprimării creative și a inițiativei artistice
+- id: CG.5
+  text: Formarea abilităților digitale prin aplicarea acestora în practica artelor spectacolului
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: Identificarea elementelor de expresie scenică (voce, gest, mișcare, ritm, spațiu)
+- id: X.CS.1.2
+  cg: CG.1
+  text: Analizarea relației dintre actor, spațiu și public în structura actului scenic
+- id: X.CS.2.1
+  cg: CG.2
+  text: Analizarea reprezentației scenice, urmărind comunicarea teatrală scenă-sală
+- id: X.CS.2.2
+  cg: CG.2
+  text: Exersarea limbajului artistic în activități de reflecție și dialog estetic
+- id: X.CS.3.1
+  cg: CG.3
+  text: Descrierea etapelor de lucru într-un proces artistic (observare, experimentare, reflecție)
+- id: X.CS.3.2
+  cg: CG.3
+  text: Corelarea cunoștințelor teoretice despre spectacol cu experiența practică
+- id: X.CS.4.1
+  cg: CG.4
+  text: Explorează creativ diverse tehnici și mijloace de exprimare artistică proprii artelor spectacolului
+- id: X.CS.4.2
+  cg: CG.4
+  text: Argumentează și justifică alegerile artistice proprii
+- id: X.CS.5.1
+  cg: CG.5
+  text: Identificarea resurselor digitale relevante, utilizându-le pentru documentare, inspirație sau aprofundarea cunoștințelor.
+- id: X.CS.5.2
+  cg: CG.5
+  text: Integrarea instrumentelor digitale în procesul creativ pentru a experimenta forme noi de învățare și pentru a documenta evoluția propriei practici
+- id: X.CS.5.4
+  cg: CG.5
+  text: Utilizarea aplicațiilor digitale pentru editarea materialelor vizuale și sonore
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de analiză a spectacolului
+  items:
+  - 'Analiza textului dramatic: (prezentarea ideilor fundamentale; evidențierea structurii dramatice - acțiune, personaje, dialog; valoarea textului și valențele lui scenice)'
+  - Analiza concepției regizorale (identificarea elementelor de stil, raportarea față de textul dramatic, analiza limbajului regizoral, temă, idee, mesaj etc.)
+  - Analiza mijloacelor artistice care contribuie la atmosfera spectacolului (ritm, scenografie, plastică, lumini, costume, muzica etc.)
+  - 'Analiza jocului actoricesc/ rolurilor interpretate: Limbajul corpului și expresivitatea gestuală; Respirația, vocea, dicția și intenția expresivă; Mișcare scenică și ritm corporal; Relația dintre spațiu, corp și emoție; Construcția personajului prin mijloace expresive; Analiza expresiei corporale în diferite genuri performative.'
+- id: D2
+  area: Arte
+  title: Joc și spectacol
+  items:
+  - 'Tipuri de joc: Teorii despre joc, filozofia jocului; Rolul social și cultural al jocului. Tipuri de joc și de spectacol'
+  - 'Convenții de joc în artele spectacolului: (ex: „ca și cum”)'
+- id: D3
+  area: Arte
+  title: Forme și formulele de spectacol în lume
+  items:
+  - Genuri și forme de spectacol în lume (origini, teme, limbaj, trăsături caracteristice)
+  - 'Spectacolul în Orient: Teatrul Kabuki; Peking Opera; Nō; Wayang Kulit; Bunraku etc'
+  - 'America de Nord: Teatru ritual (Ceremoniile dramatizate în Mexic, legate de mitul lui Quetzalcoatl); Auto sacramentales (drame religioase creștine) și Comedias (piese moralizatoare); El Teatro campesino (Teatrul țăranilor); Teatru indigen, drama nativă americană (drame ritualice, dansuri sacre ale triburilor Navajo și Hop)'
+  - 'Spectacolul în America de Sud: Teatro de Sombras; Teatro de la Poesía; Teatro de Títeres; Teatro Clandestino; Teatrul Oprimaților'
+  - 'Spectacolul în Africa: Halqa; Teatru Anti-Apartheid, Hiragasy'
+  - 'Spectacolul în Australia și Oceania: Teatrul aborigen; Teatru Māori, Pacific Theatre'
+  - 'Spectacolul diversității: Broadway, Off-Broadway și Off-Off- Broadway; Teatru comunitar și educativ, al mișcărilor sociale (feminism, ecologie, drepturi indigene, identitate rasială, migrație); Teatru experimental, multimedia și performance etc.'
+- id: D4
+  area: Arte
+  title: Dialogul scenic și relația dintre personaje
+  items:
+  - Dialogul – nucleul conceptual al teatrului (Definiri)
+  - 'Actul dialogal: dialogul dramatic și dialogul scenic'
+  - Funcțiile dialogului sau a cuvântului-act
+  - Dialogul și didascaliile
+  - 'Actanții dialogului: Relația dintre actori; Relația dintre personaje'
+  - Dialogul, Monologul, Solilocviul - Antigona, în „Antigona” (Sofocle); Agamemnon, în „Agamemnon” (Euripide); Ofelia, în „Hamlet” (William Shakespeare); Hamlet, în „Hamlet” (William Shakespeare).
+- id: D5
+  area: Arte
+  title: Interpretare și lectură scenică de text dramatic
+  items:
+  - Lectura expresivă a textului dramatic – intonație, accent, pauză, ritm
+  - Situațiile dramatice și conflictul scenic
+  - 'Personajul: intenții, relații, scopuri, subtext'
+  - Valorile emoționale ale replicii
+  - Explorarea textului dramatic prin lectură în grup și citiri scenice pe roluri
+  - „Partitură actoricească” și rolul regizorului în lectura textului
+  - Sensuri ale lecturii colective (ritm, ascultare, reacție)
+- id: D6
+  area: Arte
+  title: Elemente de analiză critică a unui spectacol vizionat sau a unei producții proprii
+  items:
+  - 'Identificarea elementelor constitutive ale spectacolului: text, regie, interpretare, scenografie, muzică, lumină'
+  - Observarea rolului regizorului în articularea conceptului scenic
+  - Descrierea și interpretarea intenției artistice a spectacolului
+  - Analiza modului în care mijloacele expresive contribuie la mesajul artistic
+  - Compararea viziunilor regizorale și stilistice între două spectacole diferite
+  - 'Identificarea elementelor constitutive ale spectacolului: text, regie'
+  - Recunoașterea semnificațiilor estetice și simbolice ale imaginilor scenice.
+concepte:
+- id: tea.artele-spectacolului-311-x-d1-1
+  domain: D1
+  title: 'Analiza textului dramatic: (prezentarea ideilor fundamentale; evidențierea structurii dramatice - acțiune, personaje, dialog; valoarea textului și valențele lui scenice)'
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  - X.CS.3.1
+  covers:
+  - D1.1
+- id: tea.artele-spectacolului-311-x-d1-2
+  domain: D1
+  title: Analiza concepției regizorale (identificarea elementelor de stil, raportarea față de textul dramatic, analiza limbajului regizoral, temă, idee, mesaj etc.)
+  serves:
+  - X.CS.2.1
+  - X.CS.3.1
+  covers:
+  - D1.2
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d1-1
+- id: tea.artele-spectacolului-311-x-d1-3
+  domain: D1
+  title: Analiza mijloacelor artistice care contribuie la atmosfera spectacolului (ritm, scenografie, plastică, lumini, costume, muzica etc.)
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  covers:
+  - D1.3
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d1-2
+- id: tea.artele-spectacolului-311-x-d1-4
+  domain: D1
+  title: 'Analiza jocului actoricesc/ rolurilor interpretate: Limbajul corpului și expresivitatea gestuală; Respirația, vocea, dicția și intenția expresivă; Mișcare scenică și ritm corporal; Relația dintre spațiu, corp și emoție; Construcția personajului prin mijloace expresive; Analiza expresiei corporale în diferite genuri performative.'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  - X.CS.2.1
+  covers:
+  - D1.4
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d1-3
+- id: tea.artele-spectacolului-311-x-d2-1
+  domain: D2
+  title: 'Tipuri de joc: Teorii despre joc, filozofia jocului; Rolul social și cultural al jocului. Tipuri de joc și de spectacol'
+  serves:
+  - X.CS.3.2
+  - X.CS.4.1
+  covers:
+  - D2.1
+- id: tea.artele-spectacolului-311-x-d2-2
+  domain: D2
+  title: 'Convenții de joc în artele spectacolului: (ex: „ca și cum”)'
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  covers:
+  - D2.2
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d2-1
+- id: tea.artele-spectacolului-311-x-d3-1
+  domain: D3
+  title: Genuri și forme de spectacol în lume (origini, teme, limbaj, trăsături caracteristice)
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  - X.CS.5.1
+  covers:
+  - D3.1
+- id: tea.artele-spectacolului-311-x-d3-2
+  domain: D3
+  title: 'Spectacolul în Orient: Teatrul Kabuki; Peking Opera; Nō; Wayang Kulit; Bunraku etc'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  covers:
+  - D3.2
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d3-1
+- id: tea.artele-spectacolului-311-x-d3-3
+  domain: D3
+  title: 'America de Nord: Teatru ritual (Ceremoniile dramatizate în Mexic, legate de mitul lui Quetzalcoatl); Auto sacramentales (drame religioase creștine) și Comedias (piese moralizatoare); El Teatro campesino (Teatrul țăranilor); Teatru indigen, drama nativă americană (drame ritualice, dansuri sacre ale triburilor Navajo și Hop)'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  covers:
+  - D3.3
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d3-2
+- id: tea.artele-spectacolului-311-x-d3-4
+  domain: D3
+  title: 'Spectacolul în America de Sud: Teatro de Sombras; Teatro de la Poesía; Teatro de Títeres; Teatro Clandestino; Teatrul Oprimaților'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  covers:
+  - D3.4
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d3-3
+- id: tea.artele-spectacolului-311-x-d3-5
+  domain: D3
+  title: 'Spectacolul în Africa: Halqa; Teatru Anti-Apartheid, Hiragasy'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  covers:
+  - D3.5
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d3-4
+- id: tea.artele-spectacolului-311-x-d3-6
+  domain: D3
+  title: 'Spectacolul în Australia și Oceania: Teatrul aborigen; Teatru Māori, Pacific Theatre'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  covers:
+  - D3.6
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d3-5
+- id: tea.artele-spectacolului-311-x-d3-7
+  domain: D3
+  title: 'Spectacolul diversității: Broadway, Off-Broadway și Off-Off- Broadway; Teatru comunitar și educativ, al mișcărilor sociale (feminism, ecologie, drepturi indigene, identitate rasială, migrație); Teatru experimental, multimedia și performance etc.'
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  - X.CS.4.1
+  covers:
+  - D3.7
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d3-6
+- id: tea.artele-spectacolului-311-x-d4-1
+  domain: D4
+  title: Dialogul – nucleul conceptual al teatrului (Definiri)
+  serves:
+  - X.CS.1.1
+  - X.CS.2.1
+  covers:
+  - D4.1
+- id: tea.artele-spectacolului-311-x-d4-2
+  domain: D4
+  title: 'Actul dialogal: dialogul dramatic și dialogul scenic'
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  - X.CS.2.1
+  covers:
+  - D4.2
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d4-1
+- id: tea.artele-spectacolului-311-x-d4-3
+  domain: D4
+  title: Funcțiile dialogului sau a cuvântului-act
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D4.3
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d4-2
+- id: tea.artele-spectacolului-311-x-d4-4
+  domain: D4
+  title: Dialogul și didascaliile
+  serves:
+  - X.CS.2.1
+  - X.CS.3.2
+  covers:
+  - D4.4
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d4-3
+- id: tea.artele-spectacolului-311-x-d4-5
+  domain: D4
+  title: 'Actanții dialogului: Relația dintre actori; Relația dintre personaje'
+  serves:
+  - X.CS.1.2
+  - X.CS.2.1
+  covers:
+  - D4.5
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d4-4
+- id: tea.artele-spectacolului-311-x-d4-6
+  domain: D4
+  title: Dialogul, Monologul, Solilocviul - Antigona, în „Antigona” (Sofocle); Agamemnon, în „Agamemnon” (Euripide); Ofelia, în „Hamlet” (William Shakespeare); Hamlet, în „Hamlet” (William Shakespeare).
+  serves:
+  - X.CS.2.1
+  - X.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d4-5
+- id: tea.artele-spectacolului-311-x-d5-1
+  domain: D5
+  title: Lectura expresivă a textului dramatic – intonație, accent, pauză, ritm
+  serves:
+  - X.CS.1.1
+  - X.CS.4.1
+  covers:
+  - D5.1
+- id: tea.artele-spectacolului-311-x-d5-2
+  domain: D5
+  title: Situațiile dramatice și conflictul scenic
+  serves:
+  - X.CS.3.1
+  - X.CS.4.1
+  covers:
+  - D5.2
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d5-1
+- id: tea.artele-spectacolului-311-x-d5-3
+  domain: D5
+  title: 'Personajul: intenții, relații, scopuri, subtext'
+  serves:
+  - X.CS.1.2
+  - X.CS.4.1
+  - X.CS.4.2
+  covers:
+  - D5.3
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d5-2
+- id: tea.artele-spectacolului-311-x-d5-4
+  domain: D5
+  title: Valorile emoționale ale replicii
+  serves:
+  - X.CS.1.1
+  - X.CS.4.2
+  covers:
+  - D5.4
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d5-3
+- id: tea.artele-spectacolului-311-x-d5-5
+  domain: D5
+  title: Explorarea textului dramatic prin lectură în grup și citiri scenice pe roluri
+  serves:
+  - X.CS.3.1
+  - X.CS.4.1
+  - X.CS.5.2
+  covers:
+  - D5.5
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d5-4
+- id: tea.artele-spectacolului-311-x-d5-6
+  domain: D5
+  title: „Partitură actoricească” și rolul regizorului în lectura textului
+  serves:
+  - X.CS.3.1
+  - X.CS.3.2
+  - X.CS.4.2
+  covers:
+  - D5.6
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d5-5
+- id: tea.artele-spectacolului-311-x-d5-7
+  domain: D5
+  title: Sensuri ale lecturii colective (ritm, ascultare, reacție)
+  serves:
+  - X.CS.1.1
+  - X.CS.1.2
+  covers:
+  - D5.7
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d5-6
+- id: tea.artele-spectacolului-311-x-d6-1
+  domain: D6
+  title: 'Identificarea elementelor constitutive ale spectacolului: text, regie, interpretare, scenografie, muzică, lumină'
+  serves:
+  - X.CS.2.1
+  - X.CS.5.1
+  covers:
+  - D6.1
+- id: tea.artele-spectacolului-311-x-d6-2
+  domain: D6
+  title: Observarea rolului regizorului în articularea conceptului scenic
+  serves:
+  - X.CS.2.1
+  - X.CS.2.2
+  covers:
+  - D6.2
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d6-1
+- id: tea.artele-spectacolului-311-x-d6-3
+  domain: D6
+  title: Descrierea și interpretarea intenției artistice a spectacolului
+  serves:
+  - X.CS.2.2
+  - X.CS.4.2
+  covers:
+  - D6.3
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d6-2
+- id: tea.artele-spectacolului-311-x-d6-4
+  domain: D6
+  title: Analiza modului în care mijloacele expresive contribuie la mesajul artistic
+  serves:
+  - X.CS.2.1
+  - X.CS.5.4
+  covers:
+  - D6.4
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d6-3
+- id: tea.artele-spectacolului-311-x-d6-5
+  domain: D6
+  title: Compararea viziunilor regizorale și stilistice între două spectacole diferite
+  serves:
+  - X.CS.2.2
+  - X.CS.3.2
+  - X.CS.5.2
+  covers:
+  - D6.5
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d6-4
+- id: tea.artele-spectacolului-311-x-d6-6
+  domain: D6
+  title: 'Identificarea elementelor constitutive ale spectacolului: text, regie'
+  serves:
+  - X.CS.2.1
+  - X.CS.3.1
+  covers:
+  - D6.6
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d6-5
+- id: tea.artele-spectacolului-311-x-d6-7
+  domain: D6
+  title: Recunoașterea semnificațiilor estetice și simbolice ale imaginilor scenice.
+  serves:
+  - X.CS.2.2
+  - X.CS.5.4
+  covers:
+  - D6.7
+  prerequisites:
+  - tea.artele-spectacolului-311-x-d6-6

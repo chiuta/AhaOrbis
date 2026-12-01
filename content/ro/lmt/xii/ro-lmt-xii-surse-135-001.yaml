@@ -1,0 +1,105 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-sarba-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-surse-135-001
+title: Norma literară și variantele ortoepice în discursul oral (sârbă)
+concepts:
+- lmt.sarbxii-d2-1
+- lmt.sarbxii-d2-5
+misconceptions:
+- id: norma-o-singura-varianta
+  description: Elevul crede că norma literară admite o singură pronunție corectă sau că varianta din vorbirea locală este automat greșită.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: Ce este **norma literară** a limbii sârbe?
+  options:
+  - id: a
+    text: ansamblul regulilor acceptate pentru limba îngrijită, scrisă și orală
+  - id: b
+    text: vorbirea oricărui locuitor dintr-o regiune
+    feedback: Vorbirea locală este dialectală și nu coincide mereu cu norma.
+    misconception: norma-o-singura-varianta
+  - id: c
+    text: limba folosită doar în mesajele scrise între prieteni
+    feedback: Norma privește în primul rând registrul îngrijit, nu mesajele informale.
+    misconception: norma-o-singura-varianta
+  answer:
+    correct:
+    - a
+  on_correct: Norma stabilește ce este acceptat în limba standard.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Sortează formele după varianta ortoepică în care apar (pronunția lui „ě” vechi).
+  items:
+  - id: i1
+    text: mleko (lapte)
+  - id: i2
+    text: mlijeko (lapte)
+  - id: i3
+    text: lepo (frumos)
+  - id: i4
+    text: lijepo (frumos)
+  categories:
+  - id: c1
+    text: ecavică
+  - id: c2
+    text: ijecavică
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Ecavica și ijecavica sunt variante ortoepice ale limbii standard; sunt corecte în aria lor de uz.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: '**Norma literară** reglementează ortografia, ortoepia (pronunția) și gramatica limbii standard. Pot exista **variante ortoepice** acceptate: în sârbă, ecavica (mleko) și ijecavica (mlijeko). Într-un discurs oral persuasiv alegi o singură variantă și o păstrezi constant, ca să nu distragi ascultătorul, și o susții cu pauze, intonație și gestică adecvate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Ai de susținut un discurs la școală în sârbă. Ce faci în privința pronunției?
+  options:
+  - id: a
+    text: amestec la întâmplare ambele variante, ca să sune natural
+    feedback: Alternarea fără criteriu strică unitatea discursului.
+    misconception: norma-o-singura-varianta
+  - id: b
+    text: folosesc doar cuvintele locale din satul meu
+    feedback: Regionalismele pot îngreuna înțelegerea într-un discurs formal.
+    misconception: norma-o-singura-varianta
+  - id: c
+    text: aleg o variantă acceptată de normă și o păstrez pe tot parcursul discursului
+  answer:
+    correct:
+    - c
+  on_correct: Constanța variantei alese susține credibilitatea vorbitorului.
+  review_card: true
+serves:
+- XII.CS.2.1

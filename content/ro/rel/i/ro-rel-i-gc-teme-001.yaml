@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-gc-primar-i
+grade: I
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z10gci-d1-2
+id: ro-rel-i-gc-teme-001
+title: Îngerii, spirite create de Dumnezeu
+misconceptions:
+- id: amestec-domenii
+  description: Elevul amestecă temele domeniilor programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Tema „Îngerii, spirite create de Dumnezeu” face parte, în programa de la clasa I, din domeniul...
+  options:
+  - id: a
+    text: Cu Isus Cristos să-L cunoaștem pe Tatăl
+    feedback: 'Acesta este alt domeniu al programei: aici sunt, de exemplu, temele „Bucură-te, Marie” și „Numele lui Isus”.'
+    misconception: amestec-domenii
+  - id: b
+    text: Niciunul dintre domeniile programei
+    feedback: Fiecare temă a programei aparține unui domeniu; aceasta este în „Să descoperim iubirea lui Dumnezeu”.
+    misconception: amestec-domenii
+  - id: c
+    text: Să descoperim iubirea lui Dumnezeu
+  answer:
+    correct:
+    - c
+  on_correct: Tema este în domeniul „Să descoperim iubirea lui Dumnezeu”.
+  serves:
+  - I.CS.1.2
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Îngerii, spirite create de Dumnezeu
+  - id: i2
+    text: Dumnezeu, Creatorul universului
+  - id: i3
+    text: „Bucură-te, Marie”
+  - id: i4
+    text: Închinarea Îngerilor
+  categories:
+  - id: c1
+    text: Să descoperim iubirea lui Dumnezeu
+  - id: c2
+    text: Cu Isus Cristos să-L cunoaștem pe Tatăl
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Primele două teme țin de „Să descoperim iubirea lui Dumnezeu”, ultimele două de „Cu Isus Cristos să-L cunoaștem pe Tatăl”.
+  serves:
+  - I.CS.1.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În domeniul **Să descoperim iubirea lui Dumnezeu** (clasa I), programa enumeră, printre altele: Dumnezeu, Creatorul universului; Îngerii, spirite create de Dumnezeu; Omul, chipul lui Dumnezeu; Rugăciunea „Cred în Dumnezeu”; Păcatul, neascultarea de Dumnezeu.'
+  serves:
+  - I.CS.1.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme NU face parte din domeniul „Să descoperim iubirea lui Dumnezeu”?
+  options:
+  - id: a
+    text: Dumnezeu, Creatorul universului
+    feedback: Este o temă a acestui domeniu.
+  - id: b
+    text: Omul, chipul lui Dumnezeu
+    feedback: Este o temă a acestui domeniu.
+  - id: c
+    text: „Bucură-te, Marie”
+  answer:
+    correct:
+    - c
+  on_correct: „Bucură-te, Marie” este în domeniul „Cu Isus Cristos să-L cunoaștem pe Tatăl”.
+  serves:
+  - I.CS.1.2
+serves:
+- I.CS.1.2

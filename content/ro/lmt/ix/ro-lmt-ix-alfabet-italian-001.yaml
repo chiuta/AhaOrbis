@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-it-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-ix-alfabet-italian-001
+title: 'Alfabetul italian: 21 de litere și 5 litere străine'
+concepts:
+- lmt.it-d1-18
+misconceptions:
+- id: alfabet-26
+  description: Elevul crede că alfabetul italian tradițional are 26 de litere, ca alfabetul latin de bază folosit în engleză.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.5
+  difficulty: 1
+  prompt: Câte litere are alfabetul italian tradițional?
+  options:
+  - id: a
+    text: '26'
+    feedback: 26 include și literele străine j, k, w, x, y.
+    misconception: alfabet-26
+  - id: b
+    text: '24'
+    feedback: 'Nu: sunt 21 de litere tradiționale.'
+  - id: c
+    text: '21'
+  answer:
+    correct:
+    - c
+  on_correct: Alfabetul italian tradițional are 21 de litere.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - IX.CS.1.5
+  difficulty: 1
+  prompt: Alfabetul italian tradițional are 21 de litere, dintre care 5 vocale (a, e, i, o, u). Câte litere notează consoane?
+  answer:
+    value: 16
+  verify:
+    sympy: 21-5
+  hints:
+  - Scade vocalele din totalul de 21 de litere.
+  on_correct: $21-5=16$ consoane.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.5
+  prompt: Literele **j, k, w, x, y** nu fac parte din alfabetul italian tradițional; apar în cuvinte împrumutate (de exemplu *jeans*, *kiwi*, *whisky*, *taxi*, *yogurt*).
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.1.5
+  difficulty: 1
+  prompt: Cu cele 5 litere străine, câte litere are alfabetul folosit astăzi în italiană, în total?
+  answer:
+    value: 26
+  verify:
+    sympy: 21+5
+  hints:
+  - Adună cele 5 litere străine la cele 21 tradiționale.
+  on_correct: $21+5=26$ litere.
+  review_card: true
+serves:
+- IX.CS.1.5

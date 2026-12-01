@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-rc-primar-iv
+grade: IV
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- rel.z11rciv-d1-5
+id: ro-rel-iv-rc-teme-001
+title: 'Domeniile programei: Dumnezeu revelat omului ca iubire milostivă'
+misconceptions:
+- id: domenii-confuzie
+  description: Elevul amestecă temele celor două domenii ale programei.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: În programa de Religie, cultul romano-catolic de limba română, clasa a IV-a, tema „Harul lucrător” face parte din domeniul...
+  options:
+  - id: a
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: b
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+    feedback: Aceasta este altă temă a programei.
+    misconception: domenii-confuzie
+  - id: c
+    text: Omul în mijlocul semenilor săi
+    feedback: Acesta este alt domeniu al programei.
+  answer:
+    correct:
+    - a
+  on_correct: Tema face parte din domeniul „Dumnezeu revelat omului ca iubire milostivă”.
+  serves:
+  - IV.CS.1.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte.
+  items:
+  - id: i1
+    text: Harul lucrător
+  - id: i2
+    text: Virtutea Tăriei
+  - id: i3
+    text: Harul sfințitor
+  - id: i4
+    text: Virtutea Iubirii
+  categories:
+  - id: c1
+    text: Dumnezeu revelat omului ca iubire milostivă
+  - id: c2
+    text: Răspunsul omului dat iubirii lui Dumnezeu
+  answer:
+    assign:
+      i1: c1
+      i2: c2
+      i3: c1
+      i4: c2
+  on_correct: Temele „Harul lucrător” și „Harul sfințitor” țin de „Dumnezeu revelat omului ca iubire milostivă”, iar „Virtutea Tăriei” și „Virtutea Iubirii” de „Răspunsul omului dat iubirii lui Dumnezeu”.
+  serves:
+  - IV.CS.1.1
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: 'În programa clasei, domeniul **Dumnezeu revelat omului ca iubire milostivă** cuprinde teme precum: Chemarea omului la fericire; Fericirea creștină; Libertate și responsabilitate.'
+  serves:
+  - IV.CS.1.1
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 1
+  prompt: Care dintre aceste teme face parte din domeniul „Răspunsul omului dat iubirii lui Dumnezeu”?
+  options:
+  - id: a
+    text: Harul lucrător
+    feedback: Aceasta aparține altui domeniu.
+  - id: b
+    text: Virtutea Tăriei
+  - id: c
+    text: Bunătatea
+    feedback: Această temă aparține domeniului „Omul în mijlocul semenilor săi”.
+  answer:
+    correct:
+    - b
+  on_correct: Tema „Virtutea Tăriei” este în domeniul „Răspunsul omului dat iubirii lui Dumnezeu”.
+  serves:
+  - IV.CS.1.1
+serves:
+- IV.CS.1.1

@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher or counsellor. Facts only from the programme text.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dpc-other-vi
+grade: VI
+status: draft
+estimated_minutes: 6
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+concepts:
+- dpc.z15epvvi-d2-2
+id: ro-dpc-vi-eu-actionez-001
+title: 'De la dorință la obiectiv și la monitorizarea progresului'
+misconceptions:
+- id: activitate-confundata
+  description: Elevul confundă activitățile de stabilire a obiectivelor și de monitorizare a progresului cu activități de autocunoaștere a valorilor sau de comunicare pozitivă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  difficulty: 1
+  prompt: Ce urmărește formularea unui obiectiv de tip SMART?
+  options:
+  - id: a
+    text: Transformarea unei dorințe vagi într-un obiectiv specific, măsurabil și limitat în timp
+  - id: b
+    text: Alegerea a 5 valori personale și ierarhizarea lor într-un clasament
+    feedback: Alegerea valorilor personale ține de autocunoaștere și valori (VI.CS.1.1), nu de stabilirea obiectivelor.
+    misconception: activitate-confundata
+  - id: c
+    text: Crearea unui panou colorat cu victoriile clasei, la sfârșit de semestru
+    feedback: Panoul cu victoriile clasei ține de comunicarea pozitivă și cooperare (VI.CS.3.2), nu de stabilirea obiectivelor.
+    misconception: activitate-confundata
+  answer:
+    correct:
+    - a
+  on_correct: Un obiectiv SMART este specific, măsurabil și limitat în timp.
+  serves:
+  - VI.CS.2.1
+- id: s2
+  type: categorize
+  phase: discover
+  difficulty: 2
+  prompt: Stabilirea obiectivelor sau monitorizarea progresului? Așază activitățile.
+  items:
+  - id: i1
+    text: crearea unui plan de 7 zile
+  - id: i2
+    text: realizarea unei hărți a pașilor
+  - id: i3
+    text: completarea săptămânală a unei fișe de progres individual
+  - id: i4
+    text: prezentarea scurtă a stadiului obiectivului ales
+  categories:
+  - id: c1
+    text: Stabilirea obiectivelor (VI.CS.2.1)
+  - id: c2
+    text: Monitorizarea progresului (VI.CS.2.2)
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Planul de 7 zile și harta pașilor ajută la stabilirea obiectivelor; fișa de progres și prezentarea stadiului ajută la monitorizarea progresului.
+  serves:
+  - VI.CS.2.1
+  - VI.CS.2.2
+- id: s3
+  type: explain
+  phase: formalize
+  prompt: La această disciplină elevii pornesc de la **intenții** și ajung la **obiective clare și realizabile** (de exemplu, un plan de 7 zile, un obiectiv SMART, o hartă a pașilor), apoi **monitorizează progresul** și își ajustează pașii.
+  serves:
+  - VI.CS.2.1
+  - VI.CS.2.2
+- id: s4
+  type: choice
+  phase: transfer
+  difficulty: 2
+  prompt: Ce face un elev când își monitorizează progresul?
+  options:
+  - id: a
+    text: Completează săptămânal o fișă de progres individual
+  - id: b
+    text: Alege 5 valori personale și le ierarhizează
+    feedback: Aceasta ține de autocunoașterea valorilor personale (VI.CS.1.1), nu de monitorizarea progresului.
+    misconception: activitate-confundata
+  - id: c
+    text: Scrie o scrisoare către sine despre valori
+    feedback: Scrisoarea către sine despre valori ține de reflecția asupra valorilor personale, nu de monitorizarea progresului.
+    misconception: activitate-confundata
+  answer:
+    correct:
+    - a
+  on_correct: O fișă de progres completată regulat arată ce s-a realizat și ce pași trebuie ajustați.
+  serves:
+  - VI.CS.2.2
+serves:
+- VI.CS.2.1
+- VI.CS.2.2

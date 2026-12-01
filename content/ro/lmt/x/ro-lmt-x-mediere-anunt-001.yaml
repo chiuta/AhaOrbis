@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-turca-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-x-mediere-anunt-001
+title: 'Medierea: transmiți sensul, nu cuvintele (turcă – română)'
+concepts:
+- lmt.tux-d4-3
+misconceptions:
+- id: cuvant-cu-cuvant
+  description: Elevul nu transmite corect informațiile esențiale ale mesajului (ce, când, ora), fie prin greșeli de înțelegere, fie prin traducere mecanică sau omisiuni.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.4.3
+  difficulty: 1
+  prompt: Un coleg care știe doar română vede anunțul „Toplantı yarın saat 9'da.” Ce îi spui?
+  options:
+  - id: a
+    text: Ședința a fost ieri la ora 9.
+    feedback: '*Yarın* înseamnă „mâine”, nu „ieri”.'
+    misconception: cuvant-cu-cuvant
+  - id: b
+    text: Ședința este mâine la ora 19.
+    feedback: '*Saat 9* înseamnă ora 9, nu 19.'
+    misconception: cuvant-cu-cuvant
+  - id: c
+    text: Ședința este mâine la ora 9.
+  answer:
+    correct:
+    - c
+  on_correct: 'Păstrezi informațiile esențiale: ce (ședința), când (mâine) și ora (9).'
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.4.3
+  difficulty: 2
+  prompt: Ce păstrezi într-o mediere? Sortează.
+  items:
+  - id: i1
+    text: ora și ziua
+  - id: i2
+    text: locul evenimentului
+  - id: i3
+    text: formulele de politețe repetate
+  - id: i4
+    text: detalii care nu schimbă mesajul
+  categories:
+  - id: c1
+    text: esențial
+  - id: c2
+    text: poate fi omis
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Medierea selectează informația relevantă pentru destinatar.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.4.3
+  prompt: '**Medierea** între turcă și română înseamnă să transmiți **informația esențială**, adaptată destinatarului și canalului (oral/scris), nu să traduci cuvânt cu cuvânt. Poți rezuma, reformula și clarifica, păstrând fidel sensul.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.4.3
+  difficulty: 1
+  prompt: 'Cel mai bun mod de a media un text scurt în turcă pentru un coleg care înțelege doar româna:'
+  options:
+  - id: a
+    text: Îi citești textul turcesc în continuu, cu voce tare.
+    feedback: Colegul nu înțelege turca; nu e mediere.
+    misconception: cuvant-cu-cuvant
+  - id: b
+    text: Îi spui pe scurt ideile principale, în română, păstrând datele importante.
+  - id: c
+    text: Îi spui doar titlul, fără alte detalii din text.
+    feedback: Pierzi informațiile esențiale.
+    misconception: cuvant-cu-cuvant
+  answer:
+    correct:
+    - b
+  on_correct: Rezumarea fidelă este forma de bază a medierii.
+  review_card: true
+serves:
+- X.CS.4.3

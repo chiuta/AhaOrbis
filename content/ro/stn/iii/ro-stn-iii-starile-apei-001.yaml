@@ -1,0 +1,91 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-stn-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-stn-iii-starile-apei-001
+title: Gheață, apă, abur
+misconceptions:
+- id: topire-fierbere
+  description: Elevul confundă topirea cu fierberea.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.2.1
+  difficulty: 1
+  prompt: Ce se întâmplă cu un cub de gheață lăsat într-o cameră caldă?
+  options:
+  - id: a
+    text: Se topește și devine apă lichidă
+  - id: b
+    text: Fierbe imediat și se evaporă
+    feedback: Fierberea are loc la temperaturi mult mai mari; gheața se topește.
+    misconception: topire-fierbere
+  - id: c
+    text: Rămâne la fel, neschimbat, ca gheață
+    feedback: La căldură, gheața se topește.
+  answer:
+    correct:
+    - a
+  on_correct: 'Gheața se topește: trece din stare solidă în stare lichidă.'
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - III.CS.2.2
+  difficulty: 1
+  prompt: Un elev încălzește apa dintr-o cană de la **20 °C** la **100 °C**. Cu câte grade a crescut temperatura?
+  answer:
+    value: 80
+  verify:
+    sympy: 100-20
+  hints:
+  - Scade temperatura de început din cea de sfârșit.
+  on_correct: $100 - 20 = 80$ grade Celsius.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.2.1
+  prompt: Apa poate fi **solidă** (gheață), **lichidă** (apă) sau **gazoasă** (vapori). Topirea, înghețarea, evaporarea și condensarea sunt schimbări ale stării apei.
+- id: s4
+  type: reorder
+  phase: transfer
+  serves:
+  - III.CS.2.1
+  difficulty: 2
+  prompt: Pune în ordine etapele circuitului apei în natură.
+  items:
+  - id: e1
+    text: Apa se evaporă din mări și râuri
+  - id: e2
+    text: Vaporii se condensează în nori
+  - id: e3
+    text: Cad precipitații
+  - id: e4
+    text: Apa se scurge în râuri și mări
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Circuitul apei se repetă continuu.
+  review_card: true
+concepts:
+- stn.iii-apa-circuit-stari
+serves:
+- III.CS.2.1
+- III.CS.2.2

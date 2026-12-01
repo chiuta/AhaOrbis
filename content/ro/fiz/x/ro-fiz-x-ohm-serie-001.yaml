@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-tc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-x-ohm-serie-001
+title: Legea lui Ohm într-un circuit cu rezistoare în serie
+concepts:
+- fiz.tcx-d2-5
+misconceptions:
+- id: ohm-inversat
+  description: Elevul inversează relația dintre tensiune, intensitate și rezistență (I = R/U).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.2.2
+  difficulty: 1
+  prompt: Care relație exprimă legea lui Ohm pentru o porțiune pasivă de circuit?
+  options:
+  - id: a
+    text: $I=\dfrac{U}{R}$
+  - id: b
+    text: $I=\dfrac{R}{U}$
+    feedback: Dacă rezistența crește la aceeași tensiune, intensitatea scade, deci R apare la numitor.
+    misconception: ohm-inversat
+  - id: c
+    text: $I=U\cdot R$
+    feedback: Produsul U·R nu este o intensitate; la aceeași tensiune un rezistor mai mare lasă să treacă un curent mai mic.
+  answer:
+    correct:
+    - a
+  on_correct: Intensitatea este direct proporțională cu tensiunea și invers proporțională cu rezistența.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - X.CS.3.3
+  difficulty: 1
+  prompt: Un rezistor de **6 Ω** este legat în serie cu unul de **12 Ω**, la o sursă ideală de **9 V**. Care este intensitatea curentului prin circuit, în A?
+  answer:
+    value: 0.5
+  verify:
+    sympy: 9/(6+12)
+  hints:
+  - 'În serie, rezistențele se adună: $R_s=R_1+R_2$.'
+  - Apoi aplică $I=U/R_s$.
+  on_correct: $R_s=18$ Ω, deci $I=9/18=0{,}5$ A.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.4.1
+  prompt: 'Într-un circuit serie intensitatea este aceeași prin toate rezistoarele, iar tensiunile se împart proporțional cu rezistențele: $U_1=I R_1$, $U_2=I R_2$, cu $U_1+U_2=U$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - X.CS.3.4
+  difficulty: 2
+  prompt: În circuitul de mai sus, care este tensiunea la bornele rezistorului de **12 Ω**, în V?
+  answer:
+    value: 6
+  verify:
+    sympy: 0.5*12
+  hints:
+  - Folosește $I=0{,}5$ A și $U_2=I\cdot R_2$.
+  on_correct: $U_2=0{,}5\cdot12=6$ V; $U_1=3$ V, iar suma este $9$ V.
+  review_card: true
+serves:
+- X.CS.2.2
+- X.CS.3.3
+- X.CS.3.4
+- X.CS.4.1

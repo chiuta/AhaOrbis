@@ -1,0 +1,116 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-rel-gc-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-rel-x-gc-parabola-001
+title: 'Parabola semănătorului: Isus învață prin imagini'
+concepts:
+- rel.x-d1-1
+misconceptions:
+- id: parabola-fapt
+  description: Elevul crede că o parabolă relatează un fapt istoric exact, nu o poveste cu înțeles.
+- id: samanta-diferita
+  description: Elevul crede că în parabola semănătorului diferă calitatea semințelor, nu felul pământului în care cad.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Cuvântul „parabolă” vine din grecescul parabolē. Ce sens are, în esență?
+  options:
+  - id: a
+    text: Relatare exactă a unui eveniment istoric
+    feedback: O parabolă nu este o cronică; folosește o poveste ca exemplu.
+    misconception: parabola-fapt
+  - id: b
+    text: Comparație, punere alături
+  - id: c
+    text: Poruncă dată de un conducător
+    feedback: Parabola explică prin comparație; nu este o poruncă.
+  answer:
+    correct:
+    - b
+  on_correct: 'Corect: parabola așază alături o poveste simplă și un înțeles mai adânc.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: De ce vorbește Isus în parabole, folosind imagini cu semănători și semințe?
+  options:
+  - id: a
+    text: Pentru că nu putea spune lucrurile direct
+    feedback: Isus învață și direct, de exemplu în Predica de pe Munte.
+  - id: b
+    text: Ca să nu fie înțeles de nimeni
+    feedback: Isus explică parabola ucenicilor (Matei 13:18-23).
+  - id: c
+    text: Folosește imagini familiare ascultătorilor
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: imaginile familiare fac mesajul accesibil.'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'În **parabola semănătorului** (**Matei 13:1-9**, explicată în **13:18-23**), sămânța este cuvântul Împărăției, iar cele patru tipuri de pământ sunt patru feluri de a primi cuvântul: lângă drum, pe teren pietros, printre spini și pe pământ bun, care aduce rod. Sămânța este aceeași, iar rezultatul diferă după pământ. Programa greco-catolică propune analiza parabolelor ca mijloace de transmitere a mesajului evanghelic: sensul stă în învățătura pentru viața ascultătorului.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce reprezintă pământul bun din parabolă?
+  options:
+  - id: a
+    text: Omul care aude cuvântul, dar îl uită repede
+    feedback: Acesta este cel de lângă drum, de unde sămânța este luată.
+  - id: b
+    text: Omul care primește cuvântul cu bucurie, dar fără rădăcini
+    feedback: Acesta este terenul pietros; nu rezistă când vin greutățile.
+  - id: c
+    text: Omul care aude cuvântul, îl înțelege și aduce rod
+  answer:
+    correct:
+    - c
+  on_correct: 'Corect: pământul bun este ascultătorul care înțelege și rodește (13:23).'
+- id: s5
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ce variază în parabola semănătorului?
+  options:
+  - id: a
+    text: Felul pământului în care cade sămânța
+  - id: b
+    text: Calitatea semințelor semănate
+    feedback: Sămânța este aceeași; diferența este în pământ.
+    misconception: samanta-diferita
+  - id: c
+    text: Numărul de semănători care lucrează ogorul
+    feedback: Parabola vorbește despre un singur semănător.
+  answer:
+    correct:
+    - a
+  on_correct: 'Corect: mesajul privește modul în care ascultătorul primește cuvântul.'
+  review_card: true
+serves:
+- X.CS.1.1

@@ -1,0 +1,85 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-fiz-tc-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-fiz-ix-mru-001
+title: 'Mișcarea rectilinie uniformă: distanța în funcție de timp'
+concepts:
+- fiz.mru
+misconceptions:
+- id: viteza-timp-adunare
+  description: Elevul adună viteza și timpul în loc să le înmulțească.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: Un tren merge cu viteză constantă de **20 m/s**. Ce distanță parcurge în **15 s**?
+  answer:
+    value: 300
+  verify:
+    sympy: 20*15
+  hints:
+  - Într-o secundă parcurge 20 m.
+  on_correct: $d = v\cdot t = 20\cdot 15 = 300$ m.
+  on_wrong:
+  - match: 35
+    feedback: Ai adunat 20 și 15. Distanța se obține prin înmulțire.
+    misconception: viteza-timp-adunare
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.2.2
+  difficulty: 2
+  prompt: Un mobil se mișcă rectiliniu uniform. Cum arată graficul distanței în funcție de timp?
+  options:
+  - id: a
+    text: o parabolă cu ramurile îndreptate în sus
+    feedback: Parabola ar însemna viteză care se schimbă (MRUV).
+  - id: b
+    text: o dreaptă care pornește din origine
+  - id: c
+    text: o linie orizontală paralelă cu axa timpului
+    feedback: Linia orizontală ar însemna că mobilul stă pe loc.
+  answer:
+    correct:
+    - b
+  on_correct: La viteză constantă, distanța crește proporțional cu timpul.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.2
+  prompt: 'În **mișcarea rectilinie uniformă (MRU)** viteza este constantă și traiectoria este o dreaptă: $x = x_0 + v\cdot t$, iar dacă $x_0 = 0$, $d = v\cdot t$.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - IX.CS.2.3
+  difficulty: 3
+  prompt: Un biciclist merge uniform cu **6 m/s**. În cât timp, în secunde, parcurge **900 m**?
+  answer:
+    value: 150
+  verify:
+    sympy: 900/6
+  hints:
+  - Din $d = v\cdot t$ obții $t = d/v$.
+  on_correct: $t = 900/6 = 150$ s.
+  review_card: true
+serves:
+- IX.CS.2.2
+- IX.CS.2.3

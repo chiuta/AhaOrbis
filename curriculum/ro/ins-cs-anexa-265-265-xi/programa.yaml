@@ -1,0 +1,202 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-anexa-265-265-xi
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Anexa 265, filiera vocațională, profil artistic (CS) – clasa a XI-a
+  grades:
+  - XI
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Anexa 265, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 265 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 265
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 7 CS of class XI and the content table of class XI were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 265) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give Instrument principal 3 h, Instrument secundar 2 h, Instrument la alegere 1 h (classes IX–XII). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    XI: 3
+competente_generale:
+- id: CG.1
+  text: Dezvoltarea simțului ritmic, a resurselor mișcării corporale și a expresivității dinamice, necesare interpretării la instrumentele de percuție CS 1. 1.Consolidarea tehnicii la instrumentele melodice de percuție (Marimbă, Vibrafon), inclusiv tehnica la patru bețe
+- id: CG.2
+  text: Formarea capacității de a interpreta lucrări muzicale de dificultate medie și avansată, cu expresivitate și precizie ritmică 0CS 2.1. Redarea și interpretarea textului muzical respectând indicațiile din partitură
+- id: CG.3
+  text: Dezvoltarea abilității de a înțelege și interpreta partituri complexe, aplicând cunoștințele teoretice în practica instrumentală
+competente_specifice:
+- id: XI.CS.1.2
+  cg: CG.1
+  text: Perfecționarea capacității de combinare a timbrelor diferitelor tipuri de instrumente de percuție
+- id: XI.CS.1.3
+  cg: CG.1
+  text: 'Dezvoltarea rezistenței fizice și a mobilității: menținerea unui efort tehnic susținut pentru perioade îndelungate, esențial pentru interpretarea repertoriului caracteristic'
+- id: XI.CS.2.2
+  cg: CG.2
+  text: Dezvoltarea expresivității artistice în interpretare, integrând toate mijloacele de expresivitate muzicală
+- id: XI.CS.2.3
+  cg: CG.2
+  text: Dezvoltarea creativității, a imaginației interpretative și a gândirii critice în repertoriul abordat
+- id: XI.CS.3.1
+  cg: CG.3
+  text: Înțelegerea structurii partiturii
+- id: XI.CS.3.2
+  cg: CG.3
+  text: Corelarea cunoștințelor teoretice cu execuția instrumentală
+- id: XI.CS.3.3
+  cg: CG.3
+  text: Dezvoltarea gândirii reflexive în relația cu partitura
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de interpretare muzicală
+  items:
+  - 'Tempo și agogică: stabilitatea pulsului, folosirea subdivizării ca puls intern, consolidarea semnificației termenilor (Largo, Andante, Allegro etc.), tranziții coerente'
+- id: D2
+  area: Arte
+  title: Elemente de tehnică instrumentală principal, instrument secundar și instrument la specializarea muzică
+  items:
+  - 'Postura și ergonomia în interpretare: poziția corectă a corpului în funcție de tipul instrumentului (tobă mică, marimbafon, vibrafon, set-up, set de tobe, timpani)'
+- id: D3
+  area: Arte
+  title: Elemente stilistice principal, instrument secundar și instrument l specializarea muzică
+  items:
+  - 'Trăsăturile stilistice ale diferitelor epoci muzicale: particularități ale interpretării muzicii baroce (claritate ritmică, articulație precisă, echilibru dinamic), caracteristici ale stilului clasic (fraze simetrice, echilibru formal, control al expresiei), elemente romantice (libertate agogică, contrast dinamic, expresivitate timbrală), elemente ale modernismului și avangardei (ritm liber, poliritmie, tehnici extinse, varietate timbrală), reper interpretativ: raportul dintre forma muzicală și mijloacele expresive specifice fiecărei epoci.'
+- id: D4
+  area: Arte
+  title: Marimba
+  items:
+  - Ney Rosauro – Concertele nr. 1 și 2 pentru marimba și orchestră David R. Gillingham – Concertul nr. 2 pentru marimba și orchestră de suflători Keiko Abe – Michi/ Tambourine paraphrase/ Dream of the cherry blossoms Toshimitsu Tanaka – Two movements for marimba Emmanuel Séjourné – Concertul pentru marimba Serghei Golovko – Concert pentru marimba Nebojša Jovan Živković – Illijas/ Prokleti koreni/ Homo balcanicus Eric Sammut – Hombre d aout/ Libertango/ Four Rotations Matthias W. Schmitt – Corrido Lin Chin Cheng- Concert pentu Marimba Ludwig Albert - Five scenes on sakura II John Serry – Rhapsody for marimba Mitchell Peters – Barcelona Christopher Deane – Three shells Michael Burritt – Azure/ Caritas/ Shadow chaser Leigh Howard Stevens – Great wall/ Rhythmic caprice David Maslanka – Variations on lost love Mark Ford - Polaris Eric Ewanzen – Northern lights Dave Hollinden – Of wind and whater
+- id: D5
+  area: Arte
+  title: Vibrafon
+  items:
+  - Nebojša Jovan Živković – Funny Vibraphone Mark Glentworth – Blues for Gilbert Ney Rosauro - Two reflections for solo vibraphone/ Concertul nr.1 și 2 Emmanuel Séjourné – Concertul pentru vibrafon
+- id: D6
+  area: Arte
+  title: Multipercuție
+  items:
+  - S. Fink – Salut de Serdika/ Salut de Genevre/ Suită pentru tobă mică I. Xenakis – Rebonds A și B/ Psappha S. Ianculov – Cascadă D. Milhaud – Concert pentru instrumente de percuție A. Riedhammer – Drums for fun C. Cangelosi – Einherjar/ Naglfar/ Meditation nr. 1 G. Koshinski - Swerve A. Miyamoto – Dualites K.Volans - Asanga D. Holinden - Cold pressed R. Tagawa - Inspirations diabolique
+- id: D7
+  area: Arte
+  title: Timpane
+  items:
+  - P. Sadlo – Cadenza pentru șase timpani P. Glass – Concerto fantasia pentru timpani și orchestră J. Beck – Concert pentru timpani N. Rosauro – Concert pentru timpani W. Kraft - – Concert pentru timpani și orchestra A. Aigmuller – Toccata pentru patru timpani
+- id: D8
+  area: Arte
+  title: Toba mică principal, instrument secundar și instr specializarea muzică
+  items:
+  - E. Keune - Kleine Trommel R. Hochreiner – Studii de tobă mică H. Knauer – Metodă de tobă mică S. Fink – Metodă de tobă mică (vol. V) V. Osadciuc – Metodă de tobă mică W. Skowera – Metoda de tobă mică M. Goldenberg – Studii de tobă mică, studii de orchestră H. Muller – Studii de tobă mică și solo- uri de orchestră M. Peters – Intermediate/Anvanced snare drum studies
+- id: D9
+  area: Arte
+  title: COMPETENȚE SPE EXEMPLE DE ACTIVITĂ CG 1 - Dezvoltarea simțului ritmic, a resursel necesare interpretării la instrumentele de per CS 1.1.
+  items:
+  - CIFICE (CS) ȘI ȚI DE ÎNVĂȚARE (EAI) or mișcării corporale și a expresivității dinamice, cuție ritmice complexe ale cu structuri ritmice complexe; ale; metronom, cu
+- id: D10
+  area: Arte
+  title: Elemente de interpretare muzicală
+  items:
+  - 'Tempo și agogică: stabilitatea pulsului, folosirea subdivizării ca puls intern, consolidarea semnificației termenilor (Largo, Andante, Allegro etc.), tranziții coerente'
+- id: D11
+  area: Arte
+  title: Elemente de tehnică instrumentală principal, instrument secundar și instrument la al specializarea muzică
+  items:
+  - 'Postura și ergonomia în interpretare: poziția corectă a corpului în funcție de tipul instrumentului (tobă mică, marimbă, vibrafon, set-up, set de tobe, timpani)'
+- id: D12
+  area: Arte
+  title: 'Tobă mică Studii: Anika Nilles Anthony Ciro Bent Lylloff Eckehardt Ke George Lawre Jacques Delé Claire Markus Leoso Mitchell Pet Advanced Sna Morris'
+  items:
+  - ne – Portraits in Rhythm une – Kleine Trommel nce Stone – Accents and Rebounds, Stick Control cluse – Méthode de Caisse-Claire, Douze Études pour Caisse-n – The Yin &
+concepte:
+- id: ins.anexa-265-265-xi-d1-1
+  domain: D1
+  title: 'Tempo și agogică: stabilitatea pulsului, folosirea subdivizării ca puls intern, consolidarea semnificației termenilor (Largo, Andante, Allegro etc.), tranziții coerente'
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D1.1
+- id: ins.anexa-265-265-xi-d2-1
+  domain: D2
+  title: 'Postura și ergonomia în interpretare: poziția corectă a corpului în funcție de tipul instrumentului (tobă mică, marimbafon, vibrafon, set-up, set de tobe, timpani)'
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D2.1
+- id: ins.anexa-265-265-xi-d3-1
+  domain: D3
+  title: 'Trăsăturile stilistice ale diferitelor epoci muzicale: particularități ale interpretării muzicii baroce (claritate ritmică, articulație precisă, echilibru dinamic), caracteristici ale stilului clasic (fraze simetrice, echilibru formal, control al expresiei), elemente romantice (libertate agogică, contrast dinamic, expresivitate timbrală), elemente ale modernismului și avangardei (ritm liber, poliritmie, tehnici extinse, varietate timbrală), reper interpretativ: raportul dintre forma muzicală și mijloacele expresive specifice fiecărei epoci.'
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D3.1
+- id: ins.anexa-265-265-xi-d4-1
+  domain: D4
+  title: Ney Rosauro – Concertele nr. 1 și 2 pentru marimba și orchestră David R. Gillingham – Concertul nr. 2 pentru marimba și orchestră de suflători Keiko Abe – Michi/ Tambourine paraphrase/ Dream of the cherry blossoms Toshimitsu Tanaka – Two movements for marimba Emmanuel Séjourné – Concertul pentru marimba Serghei Golovko – Concert pentru marimba Nebojša Jovan Živković – Illijas/ Prokleti koreni/ Homo balcanicus Eric Sammut – Hombre d aout/ Libertango/ Four Rotations Matthias W. Schmitt – Corrido Lin Chin Cheng- Concert pentu Marimba Ludwig Albert - Five scenes on sakura II John Serry – Rhapsody for marimba Mitchell Peters – Barcelona Christopher Deane – Three shells Michael Burritt – Azure/ Caritas/ Shadow chaser Leigh Howard Stevens – Great wall/ Rhythmic caprice David Maslanka – Variations on lost love Mark Ford - Polaris Eric Ewanzen – Northern lights Dave Hollinden – Of wind and whater
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D4.1
+- id: ins.anexa-265-265-xi-d5-1
+  domain: D5
+  title: Nebojša Jovan Živković – Funny Vibraphone Mark Glentworth – Blues for Gilbert Ney Rosauro - Two reflections for solo vibraphone/ Concertul nr.1 și 2 Emmanuel Séjourné – Concertul pentru vibrafon
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D5.1
+- id: ins.anexa-265-265-xi-d6-1
+  domain: D6
+  title: S. Fink – Salut de Serdika/ Salut de Genevre/ Suită pentru tobă mică I. Xenakis – Rebonds A și B/ Psappha S. Ianculov – Cascadă D. Milhaud – Concert pentru instrumente de percuție A. Riedhammer – Drums for fun C. Cangelosi – Einherjar/ Naglfar/ Meditation nr. 1 G. Koshinski - Swerve A. Miyamoto – Dualites K.Volans - Asanga D. Holinden - Cold pressed R. Tagawa - Inspirations diabolique
+  serves:
+  - XI.CS.3.2
+  covers:
+  - D6.1
+- id: ins.anexa-265-265-xi-d7-1
+  domain: D7
+  title: P. Sadlo – Cadenza pentru șase timpani P. Glass – Concerto fantasia pentru timpani și orchestră J. Beck – Concert pentru timpani N. Rosauro – Concert pentru timpani W. Kraft - – Concert pentru timpani și orchestra A. Aigmuller – Toccata pentru patru timpani
+  serves:
+  - XI.CS.3.3
+  covers:
+  - D7.1
+- id: ins.anexa-265-265-xi-d8-1
+  domain: D8
+  title: E. Keune - Kleine Trommel R. Hochreiner – Studii de tobă mică H. Knauer – Metodă de tobă mică S. Fink – Metodă de tobă mică (vol. V) V. Osadciuc – Metodă de tobă mică W. Skowera – Metoda de tobă mică M. Goldenberg – Studii de tobă mică, studii de orchestră H. Muller – Studii de tobă mică și solo- uri de orchestră M. Peters – Intermediate/Anvanced snare drum studies
+  serves:
+  - XI.CS.1.2
+  covers:
+  - D8.1
+- id: ins.anexa-265-265-xi-d9-1
+  domain: D9
+  title: CIFICE (CS) ȘI ȚI DE ÎNVĂȚARE (EAI) or mișcării corporale și a expresivității dinamice, cuție ritmice complexe ale cu structuri ritmice complexe; ale; metronom, cu
+  serves:
+  - XI.CS.1.3
+  covers:
+  - D9.1
+- id: ins.anexa-265-265-xi-d10-1
+  domain: D10
+  title: 'Tempo și agogică: stabilitatea pulsului, folosirea subdivizării ca puls intern, consolidarea semnificației termenilor (Largo, Andante, Allegro etc.), tranziții coerente (2)'
+  serves:
+  - XI.CS.2.2
+  covers:
+  - D10.1
+- id: ins.anexa-265-265-xi-d11-1
+  domain: D11
+  title: 'Postura și ergonomia în interpretare: poziția corectă a corpului în funcție de tipul instrumentului (tobă mică, marimbă, vibrafon, set-up, set de tobe, timpani)'
+  serves:
+  - XI.CS.2.3
+  covers:
+  - D11.1
+- id: ins.anexa-265-265-xi-d12-1
+  domain: D12
+  title: ne – Portraits in Rhythm une – Kleine Trommel nce Stone – Accents and Rebounds, Stick Control cluse – Méthode de Caisse-Claire, Douze Études pour Caisse-n – The Yin &
+  serves:
+  - XI.CS.3.1
+  covers:
+  - D12.1

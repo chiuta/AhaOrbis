@@ -1,0 +1,333 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie romano-catolic HU, CP–II, OMEN 3418/2013 annex 2, copy from varad.org). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-rc-hu-primar-cp
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: primar
+  title: Religie, cultul romano-catolic de limba maghiară, clasa pregătitoare
+  grades:
+  - CP
+  hours_per_week:
+    CP: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, cultul romano-catolic de limba maghiară, clasa pregătitoare, clasa I și clasa a II-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013 (copie publicată pe varad.org, Dieceza Romano-Catolică de Oradea)
+    url: https://varad.org/wp-content/uploads/2022/09/programa-scolara_o_I_II_din_2013_Religie_Cultul-romano-catolic-de-limba-maghiara_CP_I_II_OME.pdf
+    order: Ordinul ministrului educației naționale nr. 3418/19.03.2013, anexa nr. 2
+    edition_label: omen-3418-2013
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme published on a diocesan site (varad.org). The title page says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3418/19.03.2013' and 'Aprobată prin ordin al ministrului Nr. 3418/19.03.2013', hence status official; the copy was NOT compared with the Monitorul Oficial / the ministry file. Read for clasa pregătitoare: the three general competences, the seven specific competences of this class (own column of the three-column table, spelling normalised to comma-below diacritics) and the main topic titles of the content table in its five domains (the table is bilingual Romanian/Hungarian; only the Romanian part is kept, transcribed by hand, worksheet sub-entries abridged). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, the Hungarian wording, the lists of prayers, biblical texts and hymns, methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Aplicarea unor norme de comportament specific moralei religioase, în diferite contexte de viață
+- id: CG.2
+  text: Colaborarea cu copiii și cu adulții din mediul familiar, în acord cu valorile religioase
+- id: CG.3
+  text: Explorarea activă a unor elemente din viața de zi cu zi, din perspectiva propriei credințe
+competente_specifice:
+- id: CS.1.1
+  cg: CG.1
+  text: Recunoașterea unor elemente de bază ale credinței religioase
+- id: CS.1.2
+  cg: CG.1
+  text: Observarea caracteristicilor comportamentale ale unui creștin, pe baza valorificării unor situații din viața de zi cu zi
+- id: CS.1.3
+  cg: CG.1
+  text: Aplicarea unor reguli de comportament moral-creștin în contexte de viață familiare
+- id: CS.2.1
+  cg: CG.2
+  text: Asumarea unor responsabilități în cadrul grupurilor din care face parte, la propunerea adultului
+- id: CS.2.2
+  cg: CG.2
+  text: Identificarea unor elemente comune și de diferențiere între oameni
+- id: CS.3.1
+  cg: CG.3
+  text: Explicarea semnificației unor evenimente religioase cunoscute
+- id: CS.3.2
+  cg: CG.3
+  text: Identificarea unor sărbători și evenimente cu semnificații religioase, cu incidență asupra vieții familiei
+domenii:
+- id: D1
+  area: om-societate
+  title: Să cunoaștem lumea creată de Dumnezeu
+  items:
+  - Facerea – darul lui Dumnezeu
+  - Dumnezeu a creat lumea
+  - Isus și natura
+- id: D2
+  area: om-societate
+  title: Suntem fii ai lui Dumnezeu
+  items:
+  - Cele cinci simțuri
+  - Vederea
+  - Pipăitul
+  - Mirosul
+  - Auzul
+  - Gustul
+  - Isus și oamenii
+  - Simțurile
+- id: D3
+  area: om-societate
+  title: Providența lui Dumnezeu
+  items:
+  - Sentimentele și darurile – Sf. Nicolae
+  - Dumnezeu a dat sentimentele
+- id: D4
+  area: om-societate
+  title: Familia lui Dumnezeu
+  items:
+  - Familia
+  - Familia mea
+  - Masa familială
+  - Copilul Isus
+  - Isus și familia Sa
+  - Familia lui Dumnezeu
+  - Familia Sfântă
+  - Familia lui Dumnezeu se roagă
+  - Isus și Tatăl Ceresc
+- id: D5
+  area: om-societate
+  title: Sărbătoare în familia lui Dumnezeu
+  items:
+  - Marea familie sărbătorește
+  - De la omidă la fluture (Viața nouă)
+  - Viața nouă a lui Isus
+  - Noul fluture de Paști
+concepte:
+- id: rel.z6rchucp-d1-1
+  domain: D1
+  title: Facerea – darul lui Dumnezeu
+  serves:
+  - CS.3.1
+  covers:
+  - D1.1
+- id: rel.z6rchucp-d1-2
+  domain: D1
+  title: Dumnezeu a creat lumea
+  serves:
+  - CS.3.2
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.z6rchucp-d1-1
+- id: rel.z6rchucp-d1-3
+  domain: D1
+  title: Isus și natura
+  serves:
+  - CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.z6rchucp-d1-2
+- id: rel.z6rchucp-d2-1
+  domain: D2
+  title: Cele cinci simțuri
+  serves:
+  - CS.1.1
+  covers:
+  - D2.1
+- id: rel.z6rchucp-d2-2
+  domain: D2
+  title: Vederea
+  serves:
+  - CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.z6rchucp-d2-1
+- id: rel.z6rchucp-d2-3
+  domain: D2
+  title: Pipăitul
+  serves:
+  - CS.1.3
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.z6rchucp-d2-2
+- id: rel.z6rchucp-d2-4
+  domain: D2
+  title: Mirosul
+  serves:
+  - CS.3.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.z6rchucp-d2-3
+- id: rel.z6rchucp-d2-5
+  domain: D2
+  title: Auzul
+  serves:
+  - CS.3.2
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.z6rchucp-d2-4
+- id: rel.z6rchucp-d2-6
+  domain: D2
+  title: Gustul
+  serves:
+  - CS.1.1
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.z6rchucp-d2-5
+- id: rel.z6rchucp-d2-7
+  domain: D2
+  title: Isus și oamenii
+  serves:
+  - CS.1.2
+  covers:
+  - D2.7
+  prerequisites:
+  - rel.z6rchucp-d2-6
+- id: rel.z6rchucp-d2-8
+  domain: D2
+  title: Simțurile
+  serves:
+  - CS.1.3
+  covers:
+  - D2.8
+  prerequisites:
+  - rel.z6rchucp-d2-7
+- id: rel.z6rchucp-d3-1
+  domain: D3
+  title: Sentimentele și darurile – Sf. Nicolae
+  serves:
+  - CS.1.1
+  - CS.1.3
+  - CS.3.2
+  covers:
+  - D3.1
+- id: rel.z6rchucp-d3-2
+  domain: D3
+  title: Dumnezeu a dat sentimentele
+  serves:
+  - CS.1.2
+  - CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.z6rchucp-d3-1
+- id: rel.z6rchucp-d4-1
+  domain: D4
+  title: Familia
+  serves:
+  - CS.2.1
+  covers:
+  - D4.1
+- id: rel.z6rchucp-d4-2
+  domain: D4
+  title: Familia mea
+  serves:
+  - CS.2.2
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.z6rchucp-d4-1
+- id: rel.z6rchucp-d4-3
+  domain: D4
+  title: Masa familială
+  serves:
+  - CS.2.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.z6rchucp-d4-2
+- id: rel.z6rchucp-d4-4
+  domain: D4
+  title: Copilul Isus
+  serves:
+  - CS.2.2
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.z6rchucp-d4-3
+- id: rel.z6rchucp-d4-5
+  domain: D4
+  title: Isus și familia Sa
+  serves:
+  - CS.2.1
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.z6rchucp-d4-4
+- id: rel.z6rchucp-d4-6
+  domain: D4
+  title: Familia lui Dumnezeu
+  serves:
+  - CS.2.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.z6rchucp-d4-5
+- id: rel.z6rchucp-d4-7
+  domain: D4
+  title: Familia Sfântă
+  serves:
+  - CS.2.1
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.z6rchucp-d4-6
+- id: rel.z6rchucp-d4-8
+  domain: D4
+  title: Familia lui Dumnezeu se roagă
+  serves:
+  - CS.2.2
+  covers:
+  - D4.8
+  prerequisites:
+  - rel.z6rchucp-d4-7
+- id: rel.z6rchucp-d4-9
+  domain: D4
+  title: Isus și Tatăl Ceresc
+  serves:
+  - CS.2.1
+  covers:
+  - D4.9
+  prerequisites:
+  - rel.z6rchucp-d4-8
+- id: rel.z6rchucp-d5-1
+  domain: D5
+  title: Marea familie sărbătorește
+  serves:
+  - CS.1.1
+  - CS.2.2
+  covers:
+  - D5.1
+- id: rel.z6rchucp-d5-2
+  domain: D5
+  title: De la omidă la fluture (Viața nouă)
+  serves:
+  - CS.1.2
+  - CS.3.1
+  covers:
+  - D5.2
+  prerequisites:
+  - rel.z6rchucp-d5-1
+- id: rel.z6rchucp-d5-3
+  domain: D5
+  title: Viața nouă a lui Isus
+  serves:
+  - CS.1.3
+  - CS.3.2
+  covers:
+  - D5.3
+  prerequisites:
+  - rel.z6rchucp-d5-2
+- id: rel.z6rchucp-d5-4
+  domain: D5
+  title: Noul fluture de Paști
+  serves:
+  - CS.2.1
+  covers:
+  - D5.4
+  prerequisites:
+  - rel.z6rchucp-d5-3

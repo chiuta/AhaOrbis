@@ -1,0 +1,160 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme read through a mirror. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-efs-primar-iii
+  country: RO
+  lang: ro
+  discipline: efs
+  variant: primar
+  title: Educație fizică, clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Educație fizică, clasele a III-a și a IV-a
+    url: https://isj.vs.edu.ro/download/Programa-scolara-pentru-disciplina-EDUCATIE-FIZICA-clasele-a-III-a-si-a-IV-a.pdf
+    order: Ordinul ministrului educației naționale nr. 5003/02.12.2014, anexa nr. 2 (Monitorul Oficial nr. 24/13.01.2015)
+    edition_label: omen-5003-2014
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "CG and CS wording is verbatim from the full text of the programme, extracted as plain text from the mirror of annex 2 to OMEN 5003/02.12.2014 (school-inspectorate or ministry copy); diacritics normalised to comma-below. Hours per week as stated in the presentation note (III: 2). Domain and item titles are the project's condensation of the content tables; concept-to-CS links are the project's design layer. Not compared with the paper edition of the Monitorul Oficial, and not checked whether a later order replaced this programme."
+competente_generale:
+- id: CG.1
+  text: Utilizarea limbajului de specialitate în relațiile de comunicare specifice activităților de practicare a exercițiilor fizice și sportului
+- id: CG.2
+  text: Integrarea achizițiilor specifice dobândite în acțiuni de optimizare a stării de sănătate, a creșterii și dezvoltării fizice și a capacității motrice proprii
+- id: CG.3
+  text: Adoptarea unui comportament adecvat în relațiile interpersonale și de grup, bazat pe respect și fair-play în activitățile motrice desfășurate în școală și în afara acesteia
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Utilizarea noțiunilor specifice domeniului, în situații de instruire
+- id: III.CS.1.2
+  cg: CG.1
+  text: Respectarea regulilor specifice activităților sportive, din lecție și din afara acesteia
+- id: III.CS.2.1
+  cg: CG.2
+  text: Respectarea regulilor de igienă colectivă în activități motrice
+- id: III.CS.2.2
+  cg: CG.2
+  text: Aplicarea regulilor de bază în folosirea factorilor naturali de călire a organismului
+- id: III.CS.2.3
+  cg: CG.2
+  text: Menținerea posturii corporale corecte, în activitățile școlare și extrașcolare
+- id: III.CS.2.4
+  cg: CG.2
+  text: Acționarea permanentă asupra armoniei propriei dezvoltări fizice
+- id: III.CS.2.5
+  cg: CG.2
+  text: Manifestarea unor indici corespunzători ai calităților motrice, în funcție de specificul acțiunilor motrice
+- id: III.CS.2.6
+  cg: CG.2
+  text: Aplicarea deprinderilor motrice fundamentale și sportive elementare, în acțiuni motrice variate
+- id: III.CS.2.7
+  cg: CG.2
+  text: Manifestarea achizițiilor motrice cu componente estetice în activități cultural – artistice și sportive
+- id: III.CS.3.1
+  cg: CG.3
+  text: Manifestarea atitudinii de cooperare și întrajutorare în timpul activităților motrice
+- id: III.CS.3.2
+  cg: CG.3
+  text: Asumarea rolurilor de conducere sau subordonare specifice activităților motrice
+- id: III.CS.3.3
+  cg: CG.3
+  text: Manifestarea constantă a unui comportament asertiv, în activitățile motrice curriculare și extracurriculare
+domenii:
+- id: D1
+  area: Educație fizică
+  title: Organizarea activităților motrice
+  items:
+  - Formații, aliniere, poziții de bază, apel scurt
+- id: D2
+  area: Educație fizică
+  title: Dezvoltarea fizică armonioasă
+  items:
+  - Postura corectă și exerciții corective
+- id: D3
+  area: Educație fizică
+  title: Calități motrice
+  items:
+  - Viteză, îndemânare, forță, rezistență
+- id: D4
+  area: Educație fizică
+  title: Deprinderi motrice
+  items:
+  - 'Deprinderi fundamentale: locomoție, manipulare, stabilitate'
+  - 'Deprinderi sportive: atletism, gimnastică, mini-baschet, mini-fotbal, mini-handbal'
+- id: D5
+  area: Educație fizică
+  title: Igienă și protecție personală
+  items:
+  - Igiena activităților motrice și factorii naturali de călire
+- id: D6
+  area: Educație fizică
+  title: Componente ale personalității
+  items:
+  - Cooperare, roluri, asertivitate
+concepte:
+- id: efs.iii-organizare
+  domain: D1
+  title: Formații, aliniere, poziții de bază, apel scurt
+  serves:
+  - III.CS.1.1
+  - III.CS.1.2
+  covers:
+  - D1.1
+- id: efs.iii-postura
+  domain: D2
+  title: Postura corectă și exerciții corective
+  serves:
+  - III.CS.2.3
+  - III.CS.2.4
+  covers:
+  - D2.1
+- id: efs.iii-calitati-motrice
+  domain: D3
+  title: Viteză, îndemânare, forță, rezistență
+  serves:
+  - III.CS.2.5
+  covers:
+  - D3.1
+- id: efs.iii-deprinderi-fundamentale
+  domain: D4
+  title: 'Deprinderi fundamentale: locomoție, manipulare, stabilitate'
+  serves:
+  - III.CS.2.6
+  covers:
+  - D4.1
+- id: efs.iii-deprinderi-sportive
+  domain: D4
+  title: 'Deprinderi sportive: atletism, gimnastică, mini-baschet, mini-fotbal, mini-handbal'
+  serves:
+  - III.CS.2.6
+  - III.CS.2.7
+  covers:
+  - D4.2
+  prerequisites:
+  - efs.iii-deprinderi-fundamentale
+- id: efs.iii-igiena-calire
+  domain: D5
+  title: Igiena activităților motrice și factorii naturali de călire
+  serves:
+  - III.CS.2.1
+  - III.CS.2.2
+  covers:
+  - D5.1
+- id: efs.iii-cooperare-roluri
+  domain: D6
+  title: Cooperare, roluri, asertivitate
+  serves:
+  - III.CS.3.1
+  - III.CS.3.2
+  - III.CS.3.3
+  covers:
+  - D6.1

@@ -1,0 +1,190 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-tmz-cs-istoria-muzicii-si-forme-muzicale-281-ix
+  country: RO
+  lang: ro
+  discipline: tmz
+  variant: cs
+  title: Istoria muzicii și forme muzicale, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  hours_per_week:
+    IX: 1
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Istoria muzicii și forme muzicale, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 281 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 281
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 8 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 281) and extracted by script. Domains are the left column of the content table and items all of its bullets (continuation lines joined; second-level markers kept as part of the item), re-extracted by script on 2026-12-01 from the same text layer after the earlier extraction was found to hold only fragments of the bullets; every item was matched against the annex text after normalising whitespace, case and diacritics, and ambiguous table layouts were checked on rendered pages. Weekly hours read from the presentation table. Concept-to-CS links are the project's own layer (each concept serves the CS whose wording and learning-activity examples share the most vocabulary with it, and every CS is served). Reviewer needed: a specialty teacher of this discipline."
+competente_generale:
+- id: CG.1
+  text: Analizează funcțiile sociale și culturale ale muzicii
+- id: CG.2
+  text: Investighează genuri, stiluri, forme și tehnici muzicale
+- id: CG.3
+  text: Valorifică identitatea culturală românească
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Identifică relații, procese, evenimente istorice determinante înțelegând cultura și ideologia epocilor
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Recunoaște caracteristicile epocilor analizând evoluția muzicii
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Recunoaște caracteristicile definitorii ale genurilor artistice abordate, în funcție de elementele de limbaj specific analizându-le conform epocii și stilului artistic studiat
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Identifică elemente morfologice în lucrări din perioadele studiate comparând elementele de limbaj muzical
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Integrează fenomenul muzical în context cultural, artistic și istoric, evidențiind compozitori reprezentativi ai epocilor
+- id: IX.CS.3.1
+  cg: CG.3
+  text: Identificarea etapelor și direcțiilor principale din evoluția muzicii de pe teritoriile românești de la origini până în secolul al XVIII-lea
+- id: IX.CS.3.2
+  cg: CG.3
+  text: Recunoaște și caracterizează creații reprezentative din diferite perioade și regiuni românești
+- id: IX.CS.3.3
+  cg: CG.3
+  text: Analizează relația dintre muzica românească și contextul istoric, social și cultural în care s-a dezvoltat
+domenii:
+- id: D1
+  area: Arte
+  title: Epoci muzicale
+  items:
+  - Antichitatea; Ars Antiqua, muzica trubadurilor, Ars Nova; Renașterea; Barocul.
+- id: D2
+  area: Arte
+  title: Tehnici și scriituri muzicale, caracteristici de limbaj
+  items:
+  - monodia liturgică (gregoriană), muzica bizantină
+  - apariția și dezvoltarea notației muzicale
+  - polifonia vocală (de la organum până la Palestrina)
+  - polifonia instrumentală în baroc
+  - sistemul temperat și efectele sale în creația muzicală.
+- id: D3
+  area: Arte
+  title: Genuri și forme muzicale în Renaștere și Baroc
+  items:
+  - diferențierea între formă și gen muzical
+  - trăsături generale ale genurilor de missă, motet, madrigal, chanson (în Renaștere); opera, oratoriul, cantata, suita și sonata instrumentală, concertul (în Baroc).
+- id: D4
+  area: Arte
+  title: Reprezentanți ai muzicii din Renaștere și Baroc
+  items:
+  - Guillaume Dufay, Josquin des Prez, William Byrd, Orlando di Lasso, Giovanni Pierluigi da Palestrina (Renaștere)
+  - Henry Purcell, Arcangelo Corelli, Antonio Vivaldi, Jean Philippe Rameau, Jean Baptiste Lully (Baroc).
+- id: D5
+  area: Arte
+  title: Muzica românească
+  items:
+  - etape și direcții principale din evoluția muzicii de pe teritoriile românești de la origini până în secolul al XVIII-lea
+  - relația dintre muzica românească și contextul istoric, social și cultural în care s-a dezvoltat. Școala de la Putna. Practici muzicale la curțile fanariote. Tradiții transilvănene
+  - 'personalități muzicale: Ioan Căianu, Valentin Bakfark, Dimitrie Cantemir.'
+concepte:
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d1-1
+  domain: D1
+  title: Antichitatea; Ars Antiqua, muzica trubadurilor, Ars Nova; Renașterea; Barocul.
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D1.1
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d2-1
+  domain: D2
+  title: monodia liturgică (gregoriană), muzica bizantină
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.1
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d2-2
+  domain: D2
+  title: apariția și dezvoltarea notației muzicale
+  serves:
+  - IX.CS.3.1
+  - IX.CS.3.3
+  covers:
+  - D2.2
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d2-3
+  domain: D2
+  title: polifonia vocală (de la organum până la Palestrina)
+  serves:
+  - IX.CS.2.2
+  covers:
+  - D2.3
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d2-4
+  domain: D2
+  title: polifonia instrumentală în baroc
+  serves:
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D2.4
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d2-5
+  domain: D2
+  title: sistemul temperat și efectele sale în creația muzicală.
+  serves:
+  - IX.CS.3.2
+  covers:
+  - D2.5
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d3-1
+  domain: D3
+  title: diferențierea între formă și gen muzical
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D3.1
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d3-2
+  domain: D3
+  title: trăsături generale ale genurilor de missă, motet, madrigal, chanson (în Renaștere); opera, oratoriul, cantata, suita și sonata instrumentală, concertul (în Baroc).
+  serves:
+  - IX.CS.2.1
+  covers:
+  - D3.2
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d4-1
+  domain: D4
+  title: Guillaume Dufay, Josquin des Prez, William Byrd, Orlando di Lasso, Giovanni Pierluigi da Palestrina (Renaștere)
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.1
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d4-2
+  domain: D4
+  title: Henry Purcell, Arcangelo Corelli, Antonio Vivaldi, Jean Philippe Rameau, Jean Baptiste Lully (Baroc).
+  serves:
+  - IX.CS.1.1
+  covers:
+  - D4.2
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d5-1
+  domain: D5
+  title: etape și direcții principale din evoluția muzicii de pe teritoriile românești de la origini până în secolul al XVIII-lea
+  serves:
+  - IX.CS.3.1
+  covers:
+  - D5.1
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d5-2
+  domain: D5
+  title: relația dintre muzica românească și contextul istoric, social și cultural în care s-a dezvoltat. Școala de la Putna. Practici muzicale la curțile fanariote. Tradiții transilvănene
+  serves:
+  - IX.CS.3.3
+  covers:
+  - D5.2
+- id: tmz.istoria-muzicii-si-forme-muzicale-281-ix-d5-3
+  domain: D5
+  title: 'personalități muzicale: Ioan Căianu, Valentin Bakfark, Dimitrie Cantemir.'
+  serves:
+  - IX.CS.1.2
+  - IX.CS.2.1
+  covers:
+  - D5.3

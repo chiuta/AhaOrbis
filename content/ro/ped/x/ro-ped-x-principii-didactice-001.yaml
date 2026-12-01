@@ -1,0 +1,107 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-instruire-evaluare-et-015-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-principii-didactice-001
+title: Principiile didactice în educația timpurie
+concepts:
+- ped.v1a015x-d1-3
+misconceptions:
+- id: confuzie-principii
+  description: Elevul nu asociază principiul didactic cu situația de la grupă sau alege practici nepotrivite vârstei copiilor.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.2
+  difficulty: 1
+  prompt: Educatoarea folosește jucării reale și imagini pentru a explica „fructele”. Ce principiu respectă?
+  options:
+  - id: a
+    text: Principiul sancțiunii
+    feedback: Nu este un principiu didactic.
+    misconception: confuzie-principii
+  - id: b
+    text: Principiul intuiției
+  - id: c
+    text: Principiul memorării mecanice
+    feedback: Nu este un principiu didactic recunoscut.
+    misconception: confuzie-principii
+  answer:
+    correct:
+    - b
+  on_correct: Intuiția presupune folosirea obiectelor și imaginilor concrete.
+- id: s2
+  type: match
+  phase: discover
+  serves:
+  - X.CS.1.2
+  difficulty: 2
+  prompt: Potrivește principiul didactic cu semnificația lui.
+  left:
+  - id: l1
+    text: Principiul intuiției
+  - id: l2
+    text: Principiul accesibilității
+  - id: l3
+    text: Principiul participării active
+  right:
+  - id: r1
+    text: învățarea pornește de la obiecte și imagini concrete
+  - id: r2
+    text: conținutul se adaptează vârstei
+  - id: r3
+    text: copilul acționează, explorează, nu doar ascultă
+  answer:
+    pairs:
+    - left: l1
+      right: r1
+    - left: l2
+      right: r2
+    - left: l3
+      right: r3
+  on_correct: Principiile orientează proiectarea activităților.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.2
+  prompt: '**Principiile didactice** (intuiția, accesibilitatea, participarea activă, individualizarea) ghidează activitatea la creșă și la grădiniță. Metodele alese trebuie să se potrivească vârstei și să implice copilul în acțiune.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.2.1
+  difficulty: 2
+  prompt: Un copil de 3 ani se plictisește la o activitate lungă, doar cu ascultare. Ce ajustare ai face?
+  options:
+  - id: a
+    text: Aș cere liniște deplină și mai mult timp
+    feedback: Nu respectă particularitățile de vârstă.
+    misconception: confuzie-principii
+  - id: b
+    text: Aș scurta activitatea și aș adăuga mișcare și obiecte
+  - id: c
+    text: Aș renunța la orice activitate cu copiii
+    feedback: Nu sprijină învățarea.
+    misconception: confuzie-principii
+  answer:
+    correct:
+    - b
+  on_correct: Activitățile se adaptează vârstei și nevoii de mișcare.
+  review_card: true
+serves:
+- X.CS.1.2
+- X.CS.2.1

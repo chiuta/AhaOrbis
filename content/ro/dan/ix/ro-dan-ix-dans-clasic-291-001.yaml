@@ -1,0 +1,100 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-clasic-291-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-ix-dans-clasic-291-001
+title: 'Structura programei: Dans clasic, clasa a IX-a'
+concepts:
+- dan.dans-clasic-291-ix-d1-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.1.2
+  difficulty: 1
+  prompt: 'La planificarea unei teme de Dans clasic pentru clasa a IX-a, trebuie precizată competența generală vizată de IX.CS.1.2: «Perfecționarea elementelor de limbaj coregrafic pentru redarea formei scenice a mișcării». Pe care o alegi din programă?'
+  options:
+  - id: a
+    text: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic
+    feedback: Textul indică CG.3, dar în programa clasei a IX-a competența IX.CS.1.2 aparține lui CG.1.
+    misconception: cg-confundata
+  - id: b
+    text: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu
+    feedback: Textul indică CG.2, dar în programa clasei a IX-a competența IX.CS.1.2 aparține lui CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu
+  answer:
+    correct:
+    - c
+  on_correct: 'Pentru Dans clasic, clasa a IX-a, IX.CS.1.2 contribuie la CG.1: «Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu».'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.3
+  difficulty: 2
+  prompt: 'Pregătești anul final de studiu la Dans clasic (clasa a IX-a) și verifici cum se leagă IX.CS.1.3 («Dezvoltarea creativității și a imaginației în mișcare») de competențele generale. Care este legătura din programă?'
+  options:
+  - id: a
+    text: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu
+  - id: b
+    text: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu
+    feedback: CG.2 este o altă competență generală a programei de Dans clasic; IX.CS.1.3 rămâne legată de CG.1.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic
+    feedback: CG.3 este o altă competență generală a programei de Dans clasic; IX.CS.1.3 rămâne legată de CG.1.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'La Dans clasic, în clasa a IX-a, IX.CS.1.3 este legată de CG.1, adică «Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu».'
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.2.1
+  prompt: 'Pentru **Dans clasic** (clasa a IX-a) programa îmbină 3 competențe generale cu 9 competențe specifice; conținutul se așază în 3 domenii de conținut (D1–D3). Exemplu de legătură: IX.CS.2.1, «Dezvoltarea conștientizării corporale», aparține lui CG.2. În planificarea unei teme, pornești de la domeniu și ajungi la competențele exersate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.1
+  difficulty: 3
+  prompt: 'Programa de Dans clasic (clasa a IX-a) grupează competențele specifice sub competențe generale. Sub care CG se încadrează IX.CS.2.1, «Dezvoltarea conștientizării corporale»?'
+  options:
+  - id: a
+    text: Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu
+  - id: b
+    text: Dezvoltarea capacității de coordonare, echilibru și control al corpului în mișcare, pentru a executa cu precizie și expresivitate elementele tehnice specifice dansului clasic
+    feedback: CG.3 acoperă alt aspect al pregătirii la Dans clasic; competența «Dezvoltarea conștientizării corporale» este sub CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Dezvoltarea tehnicii și expresivității elevului, prin aplicarea lor în combinații complexe adaptate anului de studiu
+    feedback: CG.1 acoperă alt aspect al pregătirii la Dans clasic; competența «Dezvoltarea conștientizării corporale» este sub CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - a
+  on_correct: 'IX.CS.2.1 se află sub CG.2, «Formarea controlului postural, a rezistenței fizice în vederea executării corecte a elementelor de tehnică specifice anului de studiu», în programa de Dans clasic a clasei a IX-a.'
+  review_card: true
+serves:
+- IX.CS.1.2
+- IX.CS.1.3
+- IX.CS.2.1

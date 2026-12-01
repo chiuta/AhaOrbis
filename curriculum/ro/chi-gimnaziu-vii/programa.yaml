@@ -1,0 +1,221 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (approved annex), read in full as text from a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-chi-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: chi
+  variant: gimnaziu
+  title: Chimie, clasa a VII-a, gimnaziu
+  grades:
+  - VII
+  hours_per_week:
+    VII: 2
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: 'Programa școlară pentru Chimie, clasele a VII-a – a VIII-a (anexă la OMEN 3393/28.02.2017; antetul copiei de pe lego.rdsor.ro: „Anexa nr. 2 la ordinul … nr. 3393 / 28.02.2017”)'
+    url: http://www.lego.rdsor.ro/Programe_Gimnaziu/26-Chimie.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017
+    edition_label: omen-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext) from the PDF of the 2017 gimnaziu programme for Chimie hosted on lego.rdsor.ro (a third-party copy; the PDF header reads 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393 / 28.02.2017', the document itself carries no Monitorul Oficial reference). Read: the 4 general competences, all 10 specific competences of class VII (wording as in the text, extraction spacing and cedilla letters normalised), hours per week (VII: 2, from the presentation note) and the content table (3 domains, 13 content headings; bullet points kept inside the heading in brackets, items condensed by the project and cut at about 170 characters). Not extracted: the learning-activity examples, the list of practical work and the methodological suggestions. Not compared with the Monitorul Oficial; not checked whether a later order replaced this programme. 'x.CS.n.m' codes and concept-to-CS links are the project's own layer. Content items were transcribed by hand from the content table (the two-column layout does not extract automatically). In the VII table the line 'Identificarea unor acizi și baze cu ajutorul indicatorilor. Scala de pH' sits between the domain labels in the text layout; the project placed it under 'Atom. Element chimic. Compuși chimici'. The lesson(s) are AI drafts and need a teacher's review."
+competente_generale:
+- id: CG.1
+  text: Explorarea unor fenomene și proprietăți ale substanțelor întâlnite în activitatea cotidiană
+- id: CG.2
+  text: Interpretarea unor date și informații obținute în cadrul unui demers investigativ
+- id: CG.3
+  text: Rezolvarea de probleme în situații concrete, utilizând algoritmi și instrumente specifice chimiei
+- id: CG.4
+  text: Evaluarea consecințelor proceselor și acțiunii substanțelor chimice asupra propriei persoane și asupra mediului înconjurător
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Identificarea unor proprietăți/fenomene, substanțe/amestecuri în contexte cunoscute
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Descrierea unor fenomene și proprietăți ale substanțelor întâlnite în contexte cunoscute prin utilizarea terminologiei specifice chimiei
+- id: VII.CS.1.3
+  cg: CG.1
+  text: Utilizarea simbolurilor specifice chimiei pentru reprezentarea unor elemente, substanțe simple sau compuse și transformări ale substanțelor
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Formularea unor ipoteze cu privire la caracteristicile substanțelor și a relațiilor dintre ele
+- id: VII.CS.2.2
+  cg: CG.2
+  text: Utilizarea echipamentelor de laborator și a tehnologiilor informatice pentru a studia proprietăți/fenomene
+- id: VII.CS.2.3
+  cg: CG.2
+  text: Investigarea unor procese și fenomene în scopul identificării noțiunilor și relațiilor relevante
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Identificarea informațiilor și datelor necesare rezolvării unei probleme în contexte variate
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Rezolvarea de probleme calitative și cantitative pe baza conceptelor studiate
+- id: VII.CS.4.1
+  cg: CG.4
+  text: Identificarea consecințelor proceselor chimice asupra organismului și asupra mediului înconjurător
+- id: VII.CS.4.2
+  cg: CG.4
+  text: Aprecierea impactului substanțelor chimice asupra organismului și asupra mediului înconjurător
+domenii:
+- id: D1
+  area: Matematică și științe ale naturii
+  title: Chimia și viața. Substanțele în natură
+  items:
+  - 'Chimia, știință a naturii: materie, substanță, substanțe anorganice și organice, fenomene fizice și chimice, proprietăți fizice și chimice, substanță pură și amestecuri (omogene și eterogene), puritatea substanțelor'
+  - Metode de separare a amestecurilor omogene (cristalizare, distilare) și eterogene (decantare, filtrare)
+  - 'Aerul. Apa. Solul: aerul – amestec omogen, compoziția aerului, arderea, poluarea aerului; apa în natură, apa potabilă și apa distilată, rolul apei în organism; soluții apoase, dizolvarea, concentrația procentuală de masă; solul – amestec eterogen'
+  - 'Laboratorul de chimie: aparatură și ustensile, protecția propriei persoane și a mediului în timpul experimentelor'
+- id: D2
+  area: Matematică și științe ale naturii
+  title: Atom. Element chimic. Compuși chimici
+  items:
+  - 'Atomul: structura atomului, număr atomic, număr de masă, element chimic, simbol chimic, izotopi, masă atomică, învelișul de electroni (primele 20 de elemente)'
+  - 'Tabelul Periodic al elementelor: grupe și perioade; relația dintre structura învelișului de electroni și poziția elementului'
+  - 'Ioni: metale și formarea ionilor pozitivi (Na+, K+, Mg2+, Ca2+, Al3+); nemetale și formarea ionilor negativi (F-, Cl-, O2-, S2-); metale și nemetale, aliaje; formarea și proprietățile compușilor ionici'
+  - 'Molecule: formarea moleculelor de H2, Cl2, HCl, H2O, NH3, CH4; proprietățile fizice ale unor compuși moleculari'
+  - Valența. Formula chimică a unei substanțe
+  - 'Substanțe chimice: substanțe simple (metale și nemetale) și substanțe compuse (oxizi, acizi, baze, săruri)'
+  - Identificarea unor acizi și baze cu ajutorul indicatorilor. Scala de pH
+- id: D3
+  area: Matematică și științe ale naturii
+  title: Calcule pe baza formulei chimice
+  items:
+  - Mol. Masă molară
+  - 'Calcule pe baza formulei chimice a unei substanțe: raport atomic, raport de masă, compoziție procentuală elementală, determinarea formulei chimice, masa unui element dintr-o cantitate dată de substanță'
+concepte:
+- id: chi.vii-d1-1
+  domain: D1
+  title: 'Chimia, știință a naturii: materie, substanță, substanțe anorganice și organice, fenomene fizice și chimice, proprietăți fizice și chimice, substanță pură și amestecuri (omogene și eterogene), puritatea substanțelor'
+  serves:
+  - VII.CS.1.1
+  - VII.CS.2.2
+  - VII.CS.4.1
+  covers:
+  - D1.1
+- id: chi.vii-d1-2
+  domain: D1
+  title: Metode de separare a amestecurilor omogene (cristalizare, distilare) și eterogene (decantare, filtrare)
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.3
+  - VII.CS.4.2
+  covers:
+  - D1.2
+  prerequisites:
+  - chi.vii-d1-1
+- id: chi.vii-d1-3
+  domain: D1
+  title: 'Aerul. Apa. Solul: aerul – amestec omogen, compoziția aerului, arderea, poluarea aerului; apa în natură, apa potabilă și apa distilată, rolul apei în organism; soluții apoase, dizolvarea, concentrația procentuală de masă; solul – amestec eterogen'
+  serves:
+  - VII.CS.1.3
+  - VII.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - chi.vii-d1-2
+- id: chi.vii-d1-4
+  domain: D1
+  title: 'Laboratorul de chimie: aparatură și ustensile, protecția propriei persoane și a mediului în timpul experimentelor'
+  serves:
+  - VII.CS.2.1
+  - VII.CS.3.2
+  covers:
+  - D1.4
+  prerequisites:
+  - chi.vii-d1-3
+- id: chi.vii-d2-1
+  domain: D2
+  title: 'Atomul: structura atomului, număr atomic, număr de masă, element chimic, simbol chimic, izotopi, masă atomică, învelișul de electroni (primele 20 de elemente)'
+  serves:
+  - VII.CS.1.1
+  - VII.CS.3.2
+  covers:
+  - D2.1
+- id: chi.vii-d2-2
+  domain: D2
+  title: 'Tabelul Periodic al elementelor: grupe și perioade; relația dintre structura învelișului de electroni și poziția elementului'
+  serves:
+  - VII.CS.1.2
+  - VII.CS.4.1
+  covers:
+  - D2.2
+  prerequisites:
+  - chi.vii-d2-1
+- id: chi.vii-d2-3
+  domain: D2
+  title: 'Ioni: metale și formarea ionilor pozitivi (Na+, K+, Mg2+, Ca2+, Al3+); nemetale și formarea ionilor negativi (F-, Cl-, O2-, S2-); metale și nemetale, aliaje; formarea și proprietățile compușilor ionici'
+  serves:
+  - VII.CS.1.3
+  - VII.CS.4.2
+  covers:
+  - D2.3
+  prerequisites:
+  - chi.vii-d2-2
+- id: chi.vii-d2-4
+  domain: D2
+  title: 'Molecule: formarea moleculelor de H2, Cl2, HCl, H2O, NH3, CH4; proprietățile fizice ale unor compuși moleculari'
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - chi.vii-d2-3
+- id: chi.vii-d2-5
+  domain: D2
+  title: Valența. Formula chimică a unei substanțe
+  serves:
+  - VII.CS.2.2
+  covers:
+  - D2.5
+  prerequisites:
+  - chi.vii-d2-4
+- id: chi.vii-d2-6
+  domain: D2
+  title: 'Substanțe chimice: substanțe simple (metale și nemetale) și substanțe compuse (oxizi, acizi, baze, săruri)'
+  serves:
+  - VII.CS.2.3
+  covers:
+  - D2.6
+  prerequisites:
+  - chi.vii-d2-5
+- id: chi.vii-d2-7
+  domain: D2
+  title: Identificarea unor acizi și baze cu ajutorul indicatorilor. Scala de pH
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D2.7
+  prerequisites:
+  - chi.vii-d2-6
+- id: chi.vii-d3-1
+  domain: D3
+  title: Mol. Masă molară
+  serves:
+  - VII.CS.1.1
+  - VII.CS.1.3
+  - VII.CS.2.2
+  - VII.CS.3.1
+  - VII.CS.4.1
+  covers:
+  - D3.1
+- id: chi.vii-d3-2
+  domain: D3
+  title: 'Calcule pe baza formulei chimice a unei substanțe: raport atomic, raport de masă, compoziție procentuală elementală, determinarea formulei chimice, masa unui element dintr-o cantitate dată de substanță'
+  serves:
+  - VII.CS.1.2
+  - VII.CS.2.1
+  - VII.CS.2.3
+  - VII.CS.3.2
+  - VII.CS.4.2
+  covers:
+  - D3.2
+  prerequisites:
+  - chi.vii-d3-1

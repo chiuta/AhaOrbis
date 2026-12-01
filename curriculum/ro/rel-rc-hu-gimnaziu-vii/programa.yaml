@@ -1,0 +1,309 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (Religie romano-catolic de limba maghiară, clasa a VII-a, OMEN 3393/2017). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-rel-rc-hu-gimnaziu-vii
+  country: RO
+  lang: ro
+  discipline: rel
+  variant: gimnaziu
+  title: Religie, cultul romano-catolic de limba maghiară, clasa a VII-a
+  grades:
+  - VII
+  hours_per_week:
+    VII: 1
+  source:
+    publisher: Ministerul Educației Naționale
+    document: Programa școlară pentru disciplina Religie, clasele V–VIII, cultul romano-catolic de limba maghiară, Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017, București, 2017 (Monitorul Oficial nr. 164 bis/2017; copie publicată pe rocnee.eu, fișierul 3393_RELIGII MINORITĂȚI.pdf)
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/gimnazial/21102024/3393_RELIGII%20MINORIT%C4%82%C8%9AI.pdf
+    order: Ordinul ministrului educației naționale nr. 3393/28.02.2017, anexa nr. 2
+    edition_label: OMEN-3393-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from the ministry-published PDF compilation of the Religie programmes for the minority cults (3393_RELIGII MINORITĂȚI.pdf, hosted on rocnee.eu, the site of the național curriculum and assessment centre). The cult's section opens with 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 3393/28.02.2017', hence status official; the copy was NOT compared with the Monitorul Oficial. Read for clasa a VII-a: the three general competences, all specific competences of this class (verbatim, spelling normalised to comma-below diacritics) and the topic titles of the content table in its four domains (the bullet lines; the bracketed sub-points and the confessional details were not transcribed, the titles were restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled)). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities and the methodological suggestions. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; review authorised by the cult is needed."
+competente_generale:
+- id: CG.1
+  text: Utilizarea conceptelor specifice religiei proprii, în conexiune cu diferite manifestări ale credinței
+- id: CG.2
+  text: Manifestarea unui comportament moral, în viața personală și în societate, în acord cu valorile religioase
+- id: CG.3
+  text: Raportarea experiențelor din viața de zi cu zi la principiile religioase, cu respectarea identității și diversității religioase
+competente_specifice:
+- id: VII.CS.1.1
+  cg: CG.1
+  text: Utilizarea corectă a conceptelor legate de exprimarea și trăirea credinței
+- id: VII.CS.1.2
+  cg: CG.1
+  text: Explicarea semnificației evenimentelor vieții bisericești și a interrelaționării acestora
+- id: VII.CS.2.1
+  cg: CG.2
+  text: Identificarea virtuților unor mari personalități ale istoriei bisericii
+- id: VII.CS.3.1
+  cg: CG.3
+  text: Argumentarea nevoii unei responsabilități personale față de dezvoltarea vieții Bisericii
+- id: VII.CS.3.2
+  cg: CG.3
+  text: Formularea unor opinii proprii privind asumarea solidarității și a activităților caritative
+domenii:
+- id: D1
+  area: om-societate
+  title: Dumnezeu revelat omului ca iubire milostivă
+  items:
+  - Lumea văzută și nevăzută
+  - „Cred în învierea morților...”
+  - „Priviți păsările cerului...“
+  - Isaia – poporul care umblă în întuneric
+  - „Lumina adevărată a venit în lume” – Isus mă acceptă
+  - Maica Fecioară – revelația universală, revelația privată
+  - Isus în Duminica Paștelui se arată apostolilor săi – istorisiri de revelații
+- id: D2
+  area: om-societate
+  title: Răspunsul omului dat iubirii lui Dumnezeu
+  items:
+  - Protecția florei și faunei terestre
+  - Sfântul Paul
+  - Boboteaza
+  - Drumul către Isus; rugăciunea
+  - „Fericiți cei curați cu inima” – curățarea sufletească
+  - „Duhul... vă va aduce aminte” – viața în Duhul Sfânt
+- id: D3
+  area: om-societate
+  title: Viața omului în Cristos
+  items:
+  - Înmulțirea miraculoasă a pâinii
+  - „Luați, mâncați!”
+  - Sacramentul Reconcilierii
+- id: D4
+  area: om-societate
+  title: Omul creștin în mijlocul semenilor
+  items:
+  - Înțelepciunea Părinților din deșert – nașterea pustniciei și a monahismului
+  - Don Bosco
+  - Papa Leon cel Mare – Popoarele migratoare, Europa devine creștină
+  - Sfinții maghiari – Sfântul István și Sfântul László
+  - Un Cristos, mai multe Biserici? – Schisma
+  - Papa Grigore al VII-lea – Biserica între putere și misiune
+  - Reformația religioasă și reînnoirea catolică – Filip Neri
+  - Biserica în timpul iluminismului și al Revoluției franceze
+  - Papa Ioan al XXIII-lea – Biserica între păstrarea credinței și reînnoire
+concepte:
+- id: rel.vii-d1-1
+  domain: D1
+  title: Lumea văzută și nevăzută
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.1
+- id: rel.vii-d1-2
+  domain: D1
+  title: „Cred în învierea morților...”
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - rel.vii-d1-1
+- id: rel.vii-d1-3
+  domain: D1
+  title: „Priviți păsările cerului...“
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - rel.vii-d1-2
+- id: rel.vii-d1-4
+  domain: D1
+  title: Isaia – poporul care umblă în întuneric
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - rel.vii-d1-3
+- id: rel.vii-d1-5
+  domain: D1
+  title: „Lumina adevărată a venit în lume” – Isus mă acceptă
+  serves:
+  - VII.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - rel.vii-d1-4
+- id: rel.vii-d1-6
+  domain: D1
+  title: Maica Fecioară – revelația universală, revelația privată
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.6
+  prerequisites:
+  - rel.vii-d1-5
+- id: rel.vii-d1-7
+  domain: D1
+  title: Isus în Duminica Paștelui se arată apostolilor săi – istorisiri de revelații
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D1.7
+  prerequisites:
+  - rel.vii-d1-6
+- id: rel.vii-d2-1
+  domain: D2
+  title: Protecția florei și faunei terestre
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D2.1
+- id: rel.vii-d2-2
+  domain: D2
+  title: Sfântul Paul
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D2.2
+  prerequisites:
+  - rel.vii-d2-1
+- id: rel.vii-d2-3
+  domain: D2
+  title: Boboteaza
+  serves:
+  - VII.CS.1.2
+  covers:
+  - D2.3
+  prerequisites:
+  - rel.vii-d2-2
+- id: rel.vii-d2-4
+  domain: D2
+  title: Drumul către Isus; rugăciunea
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - rel.vii-d2-3
+- id: rel.vii-d2-5
+  domain: D2
+  title: „Fericiți cei curați cu inima” – curățarea sufletească
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - rel.vii-d2-4
+- id: rel.vii-d2-6
+  domain: D2
+  title: „Duhul... vă va aduce aminte” – viața în Duhul Sfânt
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D2.6
+  prerequisites:
+  - rel.vii-d2-5
+- id: rel.vii-d3-1
+  domain: D3
+  title: Înmulțirea miraculoasă a pâinii
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D3.1
+- id: rel.vii-d3-2
+  domain: D3
+  title: „Luați, mâncați!”
+  serves:
+  - VII.CS.2.1
+  covers:
+  - D3.2
+  prerequisites:
+  - rel.vii-d3-1
+- id: rel.vii-d3-3
+  domain: D3
+  title: Sacramentul Reconcilierii
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - rel.vii-d3-2
+- id: rel.vii-d4-1
+  domain: D4
+  title: Înțelepciunea Părinților din deșert – nașterea pustniciei și a monahismului
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D4.1
+- id: rel.vii-d4-2
+  domain: D4
+  title: Don Bosco
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D4.2
+  prerequisites:
+  - rel.vii-d4-1
+- id: rel.vii-d4-3
+  domain: D4
+  title: Papa Leon cel Mare – Popoarele migratoare, Europa devine creștină
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D4.3
+  prerequisites:
+  - rel.vii-d4-2
+- id: rel.vii-d4-4
+  domain: D4
+  title: Sfinții maghiari – Sfântul István și Sfântul László
+  serves:
+  - VII.CS.3.1
+  covers:
+  - D4.4
+  prerequisites:
+  - rel.vii-d4-3
+- id: rel.vii-d4-5
+  domain: D4
+  title: Un Cristos, mai multe Biserici? – Schisma
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.5
+  prerequisites:
+  - rel.vii-d4-4
+- id: rel.vii-d4-6
+  domain: D4
+  title: Papa Grigore al VII-lea – Biserica între putere și misiune
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.6
+  prerequisites:
+  - rel.vii-d4-5
+- id: rel.vii-d4-7
+  domain: D4
+  title: Reformația religioasă și reînnoirea catolică – Filip Neri
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.7
+  prerequisites:
+  - rel.vii-d4-6
+- id: rel.vii-d4-8
+  domain: D4
+  title: Biserica în timpul iluminismului și al Revoluției franceze
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.8
+  prerequisites:
+  - rel.vii-d4-7
+- id: rel.vii-d4-9
+  domain: D4
+  title: Papa Ioan al XXIII-lea – Biserica între păstrarea credinței și reînnoire
+  serves:
+  - VII.CS.3.2
+  covers:
+  - D4.9
+  prerequisites:
+  - rel.vii-d4-8

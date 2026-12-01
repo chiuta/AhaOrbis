@@ -1,0 +1,156 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (optional discipline Pregătiți pentru viață, clasa a III-a, OMEN 5863/2017 annex 2, third-party copy). See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ppv-other-iii
+  country: RO
+  lang: ro
+  discipline: ppv
+  variant: other
+  title: Pregătiți pentru viață. Educație pentru viață și comunitate (opțional), clasa a III-a
+  grades:
+  - III
+  hours_per_week:
+    III: 1
+  source:
+    publisher: Ministerul Educației Naționale (copie publicată pe lifelearning.ro, site al promotorilor opționalului)
+    document: Programa școlară pentru disciplina opțională Pregătiți pentru viață. Educație pentru viață și comunitate, clasa pregătitoare – clasa a IV-a, anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017
+    url: https://lifelearning.ro/wp-content/uploads/2020/02/PREGATITI_Programa_0-VIII_cu_aprecieri_FINALE.pdf
+    order: Ordinul ministrului educației naționale nr. 5863/28.12.2017, anexa nr. 2
+    edition_label: omen-5863-2017
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy published on a third-party site (lifelearning.ro; the PDF also carries three endorsement paragraphs by university professors before the programme). The title page of the annex says 'Anexa nr. 2 la ordinul ministrului educației naționale nr. 5863/28.12.2017', hence status official; the copy was NOT compared with the Monitorul Oficial or the ministry file, and not checked against portal document 197292. Read for class III only: the three general competences, the specific competences of this class (own wording, spelling normalised to comma-below diacritics; the exact count is as printed) and the bullets of the content table (main sentences; sub-points after 'Forme de manifestare' and parentheses abridged; titles cut at about 170 characters; the domain labels are vertically centred in the table, so bullets were assigned to domains by position). In the printed programme class III has no specific competence 2.2 (as printed). 1 hour per week (stated in the presentation note). Not extracted: examples of learning activities, methodological suggestions, the endorsement texts. Concept-to-CS links are the project's own layer. The seed lesson is an unreviewed AI draft; the programme deals with family life and sexuality education, so review by a teacher or counsellor is needed."
+competente_generale:
+- id: CG.1
+  text: Manifestarea unor atitudini pozitive față de sine și față de mediul înconjurător
+- id: CG.2
+  text: Identificarea unor norme de relaționare dezirabile în contexte de viață familiare
+- id: CG.3
+  text: Aplicarea unor comportamente adecvate, din perspectiva sănătății și a vieții de familie
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Explorarea unor caracteristici personale, din perspectiva propriei dezvoltări fizice și psihice
+- id: III.CS.1.2
+  cg: CG.1
+  text: Identificarea unor aspecte caracteristice comunității, pornind de la experiențe personale
+- id: III.CS.2.1
+  cg: CG.2
+  text: Identificarea unor modalități de cooperare în cadrul unei comunități
+- id: III.CS.3.1
+  cg: CG.3
+  text: Analizarea unor beneficii și responsabilități în viața de familie
+- id: III.CS.3.2
+  cg: CG.3
+  text: Sintetizarea unor norme de comportament sănătos, în relație cu dezvoltarea personală și a celorlalți
+domenii:
+- id: D1
+  area: consiliere
+  title: Autocunoaștere și stil de viață sănătos
+  items:
+  - Sentimente, emoții și impulsuri proprii. Efort, autodisciplină și perseverență
+  - Identitate personală
+  - Igienă personală. Cum mă îmbrac, ce haine mi se potrivesc
+- id: D2
+  area: consiliere
+  title: Dezvoltare emoțională, morală și socială; familie și comunitate
+  items:
+  - 'Identitate de grup: familia, școala, clasa, grupul de prieteni. Aspecte caracteristice grupului'
+  - 'Familia – prima comunitate din care facem parte. Viața de familie: obiceiuri, beneficii, responsabilități.'
+  - Deținerea unor lucruri în posesie și împărțirea lucrurilor, a timpului și a activităților cu ceilalți
+  - Generozitate, recunoștință și egoism
+  - Respectarea promisiunilor, onoare și credibilitate
+  - Perseverență și corectitudine în viața de zi cu zi și în sport
+  - Exprimarea recunoștinței, a iertării și a scuzelor
+concepte:
+- id: ppv.z17iii-d1-1
+  domain: D1
+  title: Sentimente, emoții și impulsuri proprii. Efort, autodisciplină și perseverență
+  serves:
+  - III.CS.1.1
+  - III.CS.3.2
+  covers:
+  - D1.1
+- id: ppv.z17iii-d1-2
+  domain: D1
+  title: Identitate personală
+  serves:
+  - III.CS.1.2
+  covers:
+  - D1.2
+  prerequisites:
+  - ppv.z17iii-d1-1
+- id: ppv.z17iii-d1-3
+  domain: D1
+  title: Igienă personală. Cum mă îmbrac, ce haine mi se potrivesc
+  serves:
+  - III.CS.3.1
+  covers:
+  - D1.3
+  prerequisites:
+  - ppv.z17iii-d1-2
+- id: ppv.z17iii-d2-1
+  domain: D2
+  title: 'Identitate de grup: familia, școala, clasa, grupul de prieteni. Aspecte caracteristice grupului'
+  serves:
+  - III.CS.2.1
+  covers:
+  - D2.1
+- id: ppv.z17iii-d2-2
+  domain: D2
+  title: 'Familia – prima comunitate din care facem parte. Viața de familie: obiceiuri, beneficii, responsabilități. Aspecte ale vieții de familie și ale celei publice, din comunit'
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.2
+  prerequisites:
+  - ppv.z17iii-d2-1
+- id: ppv.z17iii-d2-3
+  domain: D2
+  title: Deținerea unor lucruri în posesie și împărțirea lucrurilor, a timpului și a activităților cu ceilalți
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.3
+  prerequisites:
+  - ppv.z17iii-d2-2
+- id: ppv.z17iii-d2-4
+  domain: D2
+  title: Generozitate, recunoștință și egoism
+  serves:
+  - III.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - ppv.z17iii-d2-3
+- id: ppv.z17iii-d2-5
+  domain: D2
+  title: Respectarea promisiunilor, onoare și credibilitate
+  serves:
+  - III.CS.3.1
+  covers:
+  - D2.5
+  prerequisites:
+  - ppv.z17iii-d2-4
+- id: ppv.z17iii-d2-6
+  domain: D2
+  title: Perseverență și corectitudine în viața de zi cu zi și în sport
+  serves:
+  - III.CS.3.2
+  covers:
+  - D2.6
+  prerequisites:
+  - ppv.z17iii-d2-5
+- id: ppv.z17iii-d2-7
+  domain: D2
+  title: Exprimarea recunoștinței, a iertării și a scuzelor
+  serves:
+  - III.CS.2.1
+  covers:
+  - D2.7
+  prerequisites:
+  - ppv.z17iii-d2-6

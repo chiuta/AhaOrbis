@@ -1,0 +1,106 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-turca-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-registre-001
+title: 'Registre și stiluri: literar, publicistic, colocvial'
+concepts:
+- lmt.tuxii-d1-3
+misconceptions:
+- id: un-singur-stil
+  description: Elevul nu deosebește registrul (literar, publicistic, colocvial) după vocabular și scop.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.3
+  difficulty: 1
+  prompt: „Gece usulca tarlalara iniyordu, yanında saman kokusunu getiriyordu.” Ce registru are acest enunț?
+  options:
+  - id: a
+    text: publicistic
+    feedback: Textul publicistic informează concis, nu folosește imagini poetice.
+    misconception: un-singur-stil
+  - id: b
+    text: literar
+  - id: c
+    text: colocvial
+    feedback: Registrul colocvial e spontan, nu are imagini artistice.
+    misconception: un-singur-stil
+  answer:
+    correct:
+    - b
+  on_correct: Imaginea și ritmul indică stilul literar.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - XII.CS.2.3
+  difficulty: 2
+  prompt: Sortează enunțurile turcești după registru.
+  items:
+  - id: i1
+    text: Bakanlık yeni sınav takvimini açıkladı.
+  - id: i2
+    text: Ay, çatıların üstüne altın tozu serpiyordu.
+  - id: i3
+    text: Hadi, ne dersin, sen de bu gece gelir misin?
+  - id: i4
+    text: Muhtar, onarımın pazartesi günü yapılacağını açıkladı.
+  categories:
+  - id: c1
+    text: literar
+  - id: c2
+    text: publicistic
+  - id: c3
+    text: colocvial
+  answer:
+    assign:
+      i1: c2
+      i2: c1
+      i3: c3
+      i4: c2
+  on_correct: Vocabularul și scopul comunicării ghidează alegerea registrului.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.3
+  prompt: '**Registrul** depinde de scop și de situație: **literar** (imagini, expresivitate), **publicistic** (informare clară, precisă), **colocvial** (spontan, familiar). Analiza se face pe texte turcești, urmărind vocabularul și scopul comunicării.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.3
+  difficulty: 1
+  prompt: Un articol care informează despre un eveniment folosește mai ales registrul…
+  options:
+  - id: a
+    text: colocvial
+    feedback: Articolul de presă nu folosește limbajul familiar.
+    misconception: un-singur-stil
+  - id: b
+    text: publicistic
+  - id: c
+    text: literar
+    feedback: Registrul literar folosește imagini artistice; un articol informativ urmărește claritatea.
+    misconception: un-singur-stil
+  answer:
+    correct:
+    - b
+  on_correct: Informarea clară este scopul stilului publicistic.
+  review_card: true
+serves:
+- XII.CS.2.3

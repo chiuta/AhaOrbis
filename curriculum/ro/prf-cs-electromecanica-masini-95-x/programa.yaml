@@ -1,0 +1,241 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Draft programme from the 21.05.2026 consultation (rocnee.eu), read as text. Technological track, class X, CS. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-prf-cs-electromecanica-masini-95-x
+  country: RO
+  lang: ro
+  discipline: prf
+  variant: cs
+  title: Electromecanică, mașini, clasa a X-a, CS, filiera tehnologică
+  grades:
+  - X
+  hours_per_week:
+    X: 10
+  source:
+    publisher: Ministerul Educației și Cercetării (CNCE), transparență 21.05.2026
+    document: 'Anexa nr. 95: Curriculum pentru clasa a X-a, învățământ liceal, filiera tehnologică, domeniul Electromecanică, mașini (proiect în consultare publică, 21 mai 2026; fără număr de ordin)'
+    url: https://rocnee.eu/images/rocnee/fisiere/programe_scolare/2026/21052026/Anexa_nr_095_Electromecanic%C4%83%20masini_CS_X.pdf
+    order: ''
+    edition_label: consultation-2026-05-21
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: draft-consultation
+  verification_note: "Read on 2026-11-30 as plain text (pdftotext) from the PDF of annex no. 95 published on rocnee.eu for the public consultation of 21 May 2026 (CNCE/CNDIPT; no order number: status stays draft-consultation and the text may change before approval). This curriculum is organised by modules and units of learning outcomes (URÎ) taken from the professional training standards (SPP), not by general and specific competences: here the CG are the URÎ units, the CS are the project's mapping of the 3 modules (title and yearly hours as in the plan), and the SPP outcome codes (knowledge, skills, attitudes) are not reproduced. Read: the module list and hours (weekly total 10 h, practical-training stages and CDEOȘ not modelled) and the 'Conținuturile învățării' tables (19 numbered content headings in 3 module domains: 5 + 5 + 9, with sub-items folded into the item text; re-checked on 2026-12-01 against the 'Conținuturile învățării' tables of the module text, resource lists and methodological suggestions excluded). Note: module I also implements URÎ 3 (Realizarea circuitelor electrice), which the CG list does not carry because a CS has a single CG link. Not compared with the approved edition (when published). 'X.CS.n.m' codes and the concept-to-CS links are the project's own layer. The lesson is an AI draft and needs review by a teacher of this specialisation; any safety-related item must be taught under teacher supervision."
+competente_generale:
+- id: CG.1
+  text: 'URÎ 4: Măsurarea mărimilor neelectrice și electrice'
+- id: CG.2
+  text: 'URÎ 6: Utilizarea echipamentelor electrice și de automatizare în instalații electromecanice'
+- id: CG.3
+  text: 'URÎ 7: Utilizarea și reglarea sistemelor electrohidropneumatice în instalații'
+competente_specifice:
+- id: X.CS.1.1
+  cg: CG.1
+  text: 'Modulul I: Circuite și măsurări electrice (78 ore pe an)'
+- id: X.CS.2.1
+  cg: CG.2
+  text: 'Modulul II: Mașini, aparate și elemente de automatizare (104 ore pe an)'
+- id: X.CS.3.1
+  cg: CG.3
+  text: 'Modulul III: Sisteme electro-hidropneumatice (78 ore pe an)'
+domenii:
+- id: D1
+  area: Tehnologii
+  title: 'Modulul I: Circuite și măsurări electrice'
+  items:
+  - 'Mărimi electrice din instalațiile electromecanice (definiții, relații de calcul, unități de măsură, simboluri): regimul electrostatic (forțe electrostatice, intensitatea câmpului electrostatic, inducția electrică, fluxul electric, tensiunea electrică, potențialul electrostatic, capacitatea electrică); regimul electrocinetic (intensitatea curentului de conducție, efectele curentului electric, rezistența electrică, legea lui Ohm, legea lui Joule, legea conservării sarcinii electrice); mărimile câmpului magnetic (forțe magnetice, intensitatea câmpului magnetic, tensiunea magnetică, fluxul magnetic, inductivitatea, inducția electromagnetică, energia magnetică)'
+  - 'Circuite simple de curent continuu: elemente de circuit (rezistoare, bobine, condensatoare, surse de tensiune, conductoare de legătură și întrerupătoare, rețeaua electrică - laturi, noduri, ochiuri); circuite electrice dipolare (reguli de asociere a sensurilor tensiunii și curentului, divizoare de tensiune și curent, asocierea surselor de tensiune și curent); documente de lucru (cataloage, fișe tehnologice, fișe de constatare, caiete de sarcini); norme de protecția mediului, norme de calitate, norme de sănătatea și securitatea muncii privind realizarea circuitelor electrice de joasă tensiune, colectarea deșeurilor electrice, principii ale economiei circulare'
+  - 'Analiza circuitelor electrice: metode de rezolvare a circuitelor electrice de curent continuu cu ajutorul Teoremelor lui Kirchhoff'
+  - 'Aparate electrice (analogice și digitale) pentru măsurarea mărimilor electrice: clasificarea aparatelor pentru măsurarea mărimilor electrice, criterii de clasificare; aparate pentru măsurarea intensității curentului electric (ampermetre și multimetre analogice și digitale); aparate pentru măsurarea tensiunii electrice (voltmetre și multimetre analogice și digitale); aparate pentru măsurarea rezistenței electrice (ohmmetre, montaje volt-ampermetrice și multimetre analogice și digitale); aparate pentru măsurarea puterii electrice (wattmetre și montaje volt-ampermetrice); aparate pentru măsurarea energiei electrice (contoare electrice); norme de sănătate și securitate în muncă, norme de protecția mediului, norme de calitate, norme de sănătatea și securitatea muncii privind realizarea circuitelor electrice de joasă tensiune, colectarea deșeurilor electrice, principii ale economiei circulare'
+  - 'Analiza metodelor de măsurare a mărimilor electrice în instalațiile electromecanice: măsurarea intensității curentului; măsurarea tensiunilor; măsurarea rezistențelor (metoda ampermetrului și voltmetrului, metoda cu ohmmetru, metoda cu puntea Wheatstone); măsurarea puterii electrice în curent continuu; măsurarea energiei electrice în circuitele de curent continuu; norme de sănătate și securitate în muncă și de protecția mediului specifice'
+- id: D2
+  area: Tehnologii
+  title: 'Modulul II: Mașini, aparate și elemente de automatizare'
+  items:
+  - 'Subansambluri/Componente ale aparatelor electrice (clasificare, materiale din care se execută, caracteristici constructive, domenii de utilizare, reprezentări schematice): conductori electrici; elemente de legătură conductori, aparate (cose, papuci, cuple); contacte electrice; elemente arcuitoare; izolatoare și piese izolante; mecanisme de acționare; camere de stingere; miezuri magnetice; electromagneți; metode de montare a componentelor în subansambluri ale aparatelor electrice (asamblări demontabile, asamblări nedemontabile); documentația tehnică pentru asamblarea aparatelor electrice (cataloage de specialitate, manuale de utilizare a aparatelor electrice, scheme funcționale, alte surse de documentare și informare privind componentele aparatelor electrice); norme de securitate și sănătate în muncă și de protecția mediului privind gestionarea deșeurilor electrice'
+  - 'Aparate electrice (simboluri, părți componente, domenii de utilizare, rol funcțional, mărimi caracteristice): aparate electrice de comutație (întrerupătoare, comutatoare, separatoare, prize și fișe); aparate electrice de comandă (butoane de comandă, chei de comandă, relee, contactoare, întreruptoare automate, declanșatoare, controlere, inversoare de sens de rotație); aparate electrice de reglare; aparate electrice de protecție (relee termice, electromagnetice, relee electronice, siguranțe fuzibile, siguranțe automate); aparate electrice auxiliare (lămpi și casete de semnalizare, limitatoare de cursă, microîntreruptoare, sonerii); criterii de selecție a aparatelor electrice (tehnice, economice, privind încadrarea în mediul ambient); tehnologia de montare a aparatelor electrice în circuite electrice; norme specifice de sănătatea și securitatea în muncă și de PSI la montarea aparatelor electrice în circuit; noțiuni de legislație pentru protecția mediului înconjurător privind gestionarea deșeurilor electrice'
+  - 'Mașini electrice utilizate în instalațiile electromecanice (semne convenționale, părți componente, domeniul de utilizare, rol funcțional, mărimi caracteristice): transformatorul electric (transformatorul monofazat, transformatorul trifazat, convertorul electric); mașini de curent continuu (generatoare de curent continuu, motoare de curent continuu); mașini de curent alternativ (mașini electrice asincrone, mașini electrice sincrone); lucrări de verificare a componentelor mașinilor electrice; documentația tehnică specifică funcționării și întreținerii mașinilor electrice (cataloage, manual de utilizare, scheme electrice); norme de sănătatea și securitatea în muncă și PSI specifice funcționării și întreținerii mașinilor electrice; noțiuni de legislație pentru protecția mediului înconjurător privind gestionarea deșeurilor electrice'
+  - 'Elemente de automatizare din instalațiile electromecanice (simboluri standardizate, părți componente, mărimi caracteristice, rol funcțional, domenii de utilizare): traductoare (parametrice - rezistive, capacitive, inductive; generatoare; de mărimi neelectrice - temperatură, deplasare, viteză, debit, presiune; de mărimi electrice - curent, frecvență, putere, fază); elemente de comparație; regulatoare automate (electrice, hidraulice, pneumatice, mixte); elemente de execuție (electrice, hidraulice, pneumatice); documentația tehnică specifică elementelor de automatizare (cataloage, reviste de specialitate, studii, scheme de automatizare, manuale tehnice, Internet); instalații de automatizare a proceselor tehnologice; norme de sănătatea și securitatea în muncă și PSI specifice funcționării elementelor de automatizare'
+  - 'Scheme electrice de forță (conțin aparate electrice, mașini electrice și elemente de automatizare): pornirea și inversarea sensului de rotație a motorului asincron; comanda și protecția unui motor asincron cu pornire stea-triunghi; documentația tehnică specifică schemelor electrice de forță (cataloage aparate electrice, mașini electrice, elemente de automatizare; reviste de specialitate, articole, studii; manual de utilizare; programe informatice pentru desenarea și simularea funcționării circuitelor electrice de forță); NSSM și PSI specifice funcționării schemelor electrice de forță; noțiuni de legislație pentru protecția mediului înconjurător privind funcționarea schemelor electrice de forță'
+- id: D3
+  area: Tehnologii
+  title: 'Modulul III: Sisteme electro-hidropneumatice'
+  items:
+  - 'Fluide utilizate în industrie (definiție, proprietăți): lichide (uleiuri, lichid de frână, lichid hidraulic, apă, antigel); gaze (aer, freon, oxigen, acetilenă, CO2); puritatea fluidelor; parametrii fluidelor (debit, presiune, volum, temperatură, vâscozitate); etichetare și marcare fluide'
+  - 'Părți componente ale instalațiilor pentru circulația fluidelor (definire, rol funcțional): generatoare de energie hidropneumatică (pompe, compresoare); elemente pentru reținerea fluidelor (rezervoare, recipiente, cilindri sub presiune); elemente pentru conducerea fluidelor - conductoare și tuburi; elemente de comandă și reglare a circulației fluidelor (vane, robineți, diafragme, ventile, distribuitoare, supape, valve, electrorobineți, servovalve); elemente de acționare; filtre; transmițătoare de semnal; elemente de execuție (cilindri de acționare, motoare hidraulice, motoare pneumatice); compactarea echipamentelor hidropneumatice; circuite logice hidropneumatice'
+  - 'Elemente de automatizare a instalațiilor: citirea schemelor; senzori (rol funcțional, clasificare, parametri, mod de utilizare); reglarea circulației fluidelor; scheme de reglare'
+  - Modalități de recuperare a fluidelor uzate
+  - 'Documentație tehnică: cataloage de specialitate, manual de utilizare a elementelor de circuit, cărți tehnice, programe informatice pentru reprezentarea elementelor de circuit hidraulic și pneumatic'
+  - Norme de sănătate și securitate a muncii, împotriva incendiilor, de protecție a mediului la transportul fluidelor
+  - 'Tehnici de măsurare a proceselor de comandă și control (semnale, valori de măsurat): presiunea, debitul și temperatura în sistemele cu fluid - procedee de măsurare și de reglare; norme de sănătate și securitate în muncă și de protecția mediului specifice privind procesele de măsurare, norme de calitate, norme de sănătatea și securitatea muncii privind realizarea circuitelor electro-hidropneumatice, colectarea deșeurilor, principii ale economiei circulare'
+  - 'Conexiunile sistemelor electro-hidropneumatice (conectare, reglare, verificare, erori): sisteme hidropneumatice automatizate – generalități; circuite electrice și de fluid; interconexiunea dintre instalația hidraulică și instalația electrică de comandă și control; sisteme de reglare automată a debitului, a presiunii; sisteme de comandă a fazelor de lucru; sisteme de semnalizare avarie'
+  - 'Sisteme de acționare electro-hidropneumatice conform documentației tehnice: scheme de acționare electro-hidropneumatică, ciclograme; programe informatice pentru desenarea schemelor de acționare'
+concepte:
+- id: prf.095x-d1-1
+  domain: D1
+  title: Mărimi electrice din instalațiile electromecanice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.1
+- id: prf.095x-d1-2
+  domain: D1
+  title: Circuite simple de curent continuu
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.2
+  prerequisites:
+  - prf.095x-d1-1
+- id: prf.095x-d1-3
+  domain: D1
+  title: Analiza circuitelor electrice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.3
+  prerequisites:
+  - prf.095x-d1-2
+- id: prf.095x-d1-4
+  domain: D1
+  title: Aparate electrice pentru măsurarea mărimilor electrice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.4
+  prerequisites:
+  - prf.095x-d1-3
+- id: prf.095x-d1-5
+  domain: D1
+  title: Analiza metodelor de măsurare a mărimilor electrice în instalațiile electromecanice
+  serves:
+  - X.CS.1.1
+  covers:
+  - D1.5
+  prerequisites:
+  - prf.095x-d1-4
+- id: prf.095x-d2-1
+  domain: D2
+  title: Subansambluri/Componente ale aparatelor electrice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.1
+- id: prf.095x-d2-2
+  domain: D2
+  title: Aparate electrice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.2
+  prerequisites:
+  - prf.095x-d2-1
+- id: prf.095x-d2-3
+  domain: D2
+  title: 'Mașini electrice utilizate în instalațiile electromecanice'
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.3
+  prerequisites:
+  - prf.095x-d2-2
+- id: prf.095x-d2-4
+  domain: D2
+  title: Elemente de automatizare din instalațiile electromecanice
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.4
+  prerequisites:
+  - prf.095x-d2-3
+- id: prf.095x-d2-5
+  domain: D2
+  title: Scheme electrice de forță
+  serves:
+  - X.CS.2.1
+  covers:
+  - D2.5
+  prerequisites:
+  - prf.095x-d2-4
+- id: prf.095x-d3-1
+  domain: D3
+  title: Fluide utilizate în industrie
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.1
+- id: prf.095x-d3-2
+  domain: D3
+  title: Părți componente ale instalațiilor pentru circulația fluidelor
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.2
+  prerequisites:
+  - prf.095x-d3-1
+- id: prf.095x-d3-3
+  domain: D3
+  title: Elemente de automatizare a instalațiilor
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.3
+  prerequisites:
+  - prf.095x-d3-2
+- id: prf.095x-d3-4
+  domain: D3
+  title: 'Modalități de recuperare a fluidelor uzate'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.4
+  prerequisites:
+  - prf.095x-d3-3
+- id: prf.095x-d3-5
+  domain: D3
+  title: Documentație tehnică pentru instalațiile hidropneumatice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.5
+  prerequisites:
+  - prf.095x-d3-4
+- id: prf.095x-d3-6
+  domain: D3
+  title: 'Norme de sănătate și securitate în transportul fluidelor'
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.6
+  prerequisites:
+  - prf.095x-d3-5
+- id: prf.095x-d3-7
+  domain: D3
+  title: Tehnici de măsurare a proceselor de comandă și control
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.7
+  prerequisites:
+  - prf.095x-d3-6
+- id: prf.095x-d3-8
+  domain: D3
+  title: Conexiunile sistemelor electro-hidropneumatice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.8
+  prerequisites:
+  - prf.095x-d3-7
+- id: prf.095x-d3-9
+  domain: D3
+  title: Sisteme de acționare electro-hidropneumatice
+  serves:
+  - X.CS.3.1
+  covers:
+  - D3.9
+  prerequisites:
+  - prf.095x-d3-8

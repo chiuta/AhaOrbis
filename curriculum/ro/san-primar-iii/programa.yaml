@@ -1,0 +1,374 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official optional programme (OMEC 4496/2004), read through a third-party copy. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-san-primar-iii
+  country: RO
+  lang: ro
+  discipline: san
+  variant: primar
+  title: Educație pentru sănătate, clasa a III-a (modulul III–IV)
+  grades:
+  - III
+  source:
+    publisher: Ministerul Educației și Cercetării (CNC)
+    document: Programe școlare revizuite pentru disciplina opțională Educație pentru sănătate, clasele I – a XII-a (variantă modulară), București, 2004
+    url: https://old.isj-db.ro/static/files/curriculum/BIOLOGIE/sem._II_2016/Programa_educatie_pentru_sanatate.pdf
+    order: Ordinul ministrului educației și cercetării nr. 4496/11.08.2004
+    edition_label: omec-4496-2004
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "Read in full on 2026-11-30 as plain text (pdftotext -layout) from a copy of the programme hosted by an inspectorate (old.isj-db.ro); its cover states 'Programe școlare revizuite pentru disciplina opțională Educație pentru sănătate, clasele I–a XII-a (variantă modulară)', approved by 'Ordin al Ministrului Nr. 4496 / 11.08.2004'. The copy was not compared with the Monitorul Oficial, and whether this 2004 programme is still the current național offer for this optional was not checked. It is built on objectives, not competences: the 'obiective cadru' are modelled as CG and the 10 'obiective de referință' of the III–IV module as CS (wording from the module table, 'elevul va fi capabil' prefix added by the project, spelling normalised). The module is shared by two classes; this programme carries the first of them. The content domains and their listed topics are modelled as domains and items (source numbering of some lists is inconsistent and was replaced). Concept-to-CS links are the project's own layer. The source numbers the first obiectiv cadru of the III–IV table as 3 instead of 1; it is modelled as CG.1. Health content needs review by a school-health practitioner. Weekly hours (III: 1) are an assumption, not a source value: the programme copy leaves the number of hours to the teacher ('Numărul de ore … va fi decis de profesor') because this is an optional (CDȘ) discipline; 1 hour per week is the usual allocation of a one-year optional and is used here so that every programme carries a figure. A school may allocate differently."
+  hours_per_week:
+    III: 1
+competente_generale:
+- id: CG.1
+  text: Utilizarea limbajului specific educației pentru sănătate
+- id: CG.2
+  text: Dezvoltarea unor comportamente de protejare a sănătății personale și a mediului
+competente_specifice:
+- id: III.CS.1.1
+  cg: CG.1
+  text: Elevul va fi capabil să identifice tipuri de boli și pericolul acestora pentru sănătate, folosind un limbaj simplu
+- id: III.CS.1.2
+  cg: CG.1
+  text: Elevul va fi capabil să descrie beneficiile alimentației sănătoase, activității fizice, odihnei
+- id: III.CS.1.3
+  cg: CG.1
+  text: Elevul va fi capabil să-și formeze opinii referitor la sănătatea personală, a mediului
+- id: III.CS.2.1
+  cg: CG.2
+  text: Elevul va fi capabil să identifice factorii interni și externi care determină starea de boală și de sănătate
+- id: III.CS.2.2
+  cg: CG.2
+  text: Elevul va fi capabil să identifice aspectele fizice și comportamentele omului sănătos
+- id: III.CS.2.3
+  cg: CG.2
+  text: Elevul va fi capabil să aplice conștient reguli pentru menținerea sănătății acasă, la școală, în comunitate
+- id: III.CS.2.4
+  cg: CG.2
+  text: Elevul va fi capabil să recunoască situațiile de abuz ale adulților asupra copiilor și formele violenței intragrupale
+- id: III.CS.2.5
+  cg: CG.2
+  text: Elevul va fi capabil să analizeze efectele pe termen scurt și lung ale substanțelor nocive asupra organismului
+- id: III.CS.2.6
+  cg: CG.2
+  text: Elevul va fi capabil să găsească soluții proprii pentru rezolvarea problemelor de sănătate specifice vârstei
+- id: III.CS.2.7
+  cg: CG.2
+  text: Elevul va fi capabil să manifeste un comportament ecologic responsabil
+domenii:
+- id: D1
+  area: ed-fizica-sanatate
+  title: Noțiuni elementare de anatomie și fiziologie
+  items:
+  - Rolul organelor în corp
+  - Organismul, un tot unitar
+- id: D2
+  area: ed-fizica-sanatate
+  title: Igiena personală
+  items:
+  - Vaccinările și importanța lor
+  - Reguli de igienă intimă
+  - Rolul igienei personale în prevenirea bolilor transmisibile
+  - Parazitozele frecvente la copii; bolile transmise de animale
+  - Controlul stomatologic periodic
+- id: D3
+  area: ed-fizica-sanatate
+  title: Activitate și odihnă
+  items:
+  - Rolul educației fizice și sportive în dezvoltarea armonioasă
+  - Refacerea după efort
+  - Efort fizic și efort intelectual
+  - Modalități de diminuare a oboselii
+- id: D4
+  area: ed-fizica-sanatate
+  title: Sănătatea mediului
+  items:
+  - Poluarea aerului și influența ei asupra sănătății
+  - Pentru o planetă sănătoasă
+  - Obiectele noi devin deșeuri; deșeurile pot deveni obiecte noi?
+- id: D5
+  area: ed-fizica-sanatate
+  title: Sănătate mintală
+  items:
+  - Recompense și satisfacție
+  - Porecle și etichetări
+  - Calități ale copiilor
+  - Reacții la teamă
+- id: D6
+  area: ed-fizica-sanatate
+  title: Sănătatea alimentației
+  items:
+  - Influența alimentelor de origine vegetală și animală
+  - Efectele alimentației unilaterale
+  - Consecințele excesului de dulciuri
+- id: D7
+  area: ed-fizica-sanatate
+  title: Sănătatea reproducerii și a familiei
+  items:
+  - Percepții reciproce ale băieților și fetelor
+  - Modificări corporale la pubertate
+- id: D8
+  area: ed-fizica-sanatate
+  title: Consumul și abuzul de substanțe toxice
+  items:
+  - 'Uzul și abuzul de substanțe: medicamente'
+  - Cum să spunem NU îndemnului de a consuma
+- id: D9
+  area: ed-fizica-sanatate
+  title: Accidente, violență, abuz, valori umanitare
+  items:
+  - Jocul, între dinamism și agresivitate
+  - Răspunsul la agresivitatea celorlalți
+  - Abuzul adulților asupra copiilor
+concepte:
+- id: san.iii-d1-1
+  domain: D1
+  title: Rolul organelor în corp
+  serves:
+  - III.CS.2.1
+  covers:
+  - D1.1
+- id: san.iii-d1-2
+  domain: D1
+  title: Organismul, un tot unitar
+  serves:
+  - III.CS.2.1
+  covers:
+  - D1.2
+  prerequisites:
+  - san.iii-d1-1
+- id: san.iii-d2-1
+  domain: D2
+  title: Vaccinările și importanța lor
+  serves:
+  - III.CS.1.1
+  - III.CS.2.3
+  covers:
+  - D2.1
+- id: san.iii-d2-2
+  domain: D2
+  title: Reguli de igienă intimă
+  serves:
+  - III.CS.1.1
+  - III.CS.2.3
+  covers:
+  - D2.2
+  prerequisites:
+  - san.iii-d2-1
+- id: san.iii-d2-3
+  domain: D2
+  title: Rolul igienei personale în prevenirea bolilor transmisibile
+  serves:
+  - III.CS.1.1
+  - III.CS.2.3
+  covers:
+  - D2.3
+  prerequisites:
+  - san.iii-d2-2
+- id: san.iii-d2-4
+  domain: D2
+  title: Parazitozele frecvente la copii; bolile transmise de animale
+  serves:
+  - III.CS.1.1
+  - III.CS.2.3
+  covers:
+  - D2.4
+  prerequisites:
+  - san.iii-d2-3
+- id: san.iii-d2-5
+  domain: D2
+  title: Controlul stomatologic periodic
+  serves:
+  - III.CS.1.1
+  - III.CS.2.3
+  covers:
+  - D2.5
+  prerequisites:
+  - san.iii-d2-4
+- id: san.iii-d3-1
+  domain: D3
+  title: Rolul educației fizice și sportive în dezvoltarea armonioasă
+  serves:
+  - III.CS.1.2
+  - III.CS.2.2
+  covers:
+  - D3.1
+- id: san.iii-d3-2
+  domain: D3
+  title: Refacerea după efort
+  serves:
+  - III.CS.1.2
+  - III.CS.2.2
+  covers:
+  - D3.2
+  prerequisites:
+  - san.iii-d3-1
+- id: san.iii-d3-3
+  domain: D3
+  title: Efort fizic și efort intelectual
+  serves:
+  - III.CS.1.2
+  - III.CS.2.2
+  covers:
+  - D3.3
+  prerequisites:
+  - san.iii-d3-2
+- id: san.iii-d3-4
+  domain: D3
+  title: Modalități de diminuare a oboselii
+  serves:
+  - III.CS.1.2
+  - III.CS.2.2
+  covers:
+  - D3.4
+  prerequisites:
+  - san.iii-d3-3
+- id: san.iii-d4-1
+  domain: D4
+  title: Poluarea aerului și influența ei asupra sănătății
+  serves:
+  - III.CS.1.3
+  - III.CS.2.7
+  covers:
+  - D4.1
+- id: san.iii-d4-2
+  domain: D4
+  title: Pentru o planetă sănătoasă
+  serves:
+  - III.CS.1.3
+  - III.CS.2.7
+  covers:
+  - D4.2
+  prerequisites:
+  - san.iii-d4-1
+- id: san.iii-d4-3
+  domain: D4
+  title: Obiectele noi devin deșeuri; deșeurile pot deveni obiecte noi?
+  serves:
+  - III.CS.1.3
+  - III.CS.2.7
+  covers:
+  - D4.3
+  prerequisites:
+  - san.iii-d4-2
+- id: san.iii-d5-1
+  domain: D5
+  title: Recompense și satisfacție
+  serves:
+  - III.CS.2.6
+  covers:
+  - D5.1
+- id: san.iii-d5-2
+  domain: D5
+  title: Porecle și etichetări
+  serves:
+  - III.CS.2.6
+  covers:
+  - D5.2
+  prerequisites:
+  - san.iii-d5-1
+- id: san.iii-d5-3
+  domain: D5
+  title: Calități ale copiilor
+  serves:
+  - III.CS.2.6
+  covers:
+  - D5.3
+  prerequisites:
+  - san.iii-d5-2
+- id: san.iii-d5-4
+  domain: D5
+  title: Reacții la teamă
+  serves:
+  - III.CS.2.6
+  covers:
+  - D5.4
+  prerequisites:
+  - san.iii-d5-3
+- id: san.iii-d6-1
+  domain: D6
+  title: Influența alimentelor de origine vegetală și animală
+  serves:
+  - III.CS.1.2
+  covers:
+  - D6.1
+- id: san.iii-d6-2
+  domain: D6
+  title: Efectele alimentației unilaterale
+  serves:
+  - III.CS.1.2
+  covers:
+  - D6.2
+  prerequisites:
+  - san.iii-d6-1
+- id: san.iii-d6-3
+  domain: D6
+  title: Consecințele excesului de dulciuri
+  serves:
+  - III.CS.1.2
+  covers:
+  - D6.3
+  prerequisites:
+  - san.iii-d6-2
+- id: san.iii-d7-1
+  domain: D7
+  title: Percepții reciproce ale băieților și fetelor
+  serves:
+  - III.CS.2.6
+  covers:
+  - D7.1
+- id: san.iii-d7-2
+  domain: D7
+  title: Modificări corporale la pubertate
+  serves:
+  - III.CS.2.6
+  covers:
+  - D7.2
+  prerequisites:
+  - san.iii-d7-1
+- id: san.iii-d8-1
+  domain: D8
+  title: 'Uzul și abuzul de substanțe: medicamente'
+  serves:
+  - III.CS.2.5
+  covers:
+  - D8.1
+- id: san.iii-d8-2
+  domain: D8
+  title: Cum să spunem NU îndemnului de a consuma
+  serves:
+  - III.CS.2.5
+  covers:
+  - D8.2
+  prerequisites:
+  - san.iii-d8-1
+- id: san.iii-d9-1
+  domain: D9
+  title: Jocul, între dinamism și agresivitate
+  serves:
+  - III.CS.2.4
+  covers:
+  - D9.1
+- id: san.iii-d9-2
+  domain: D9
+  title: Răspunsul la agresivitatea celorlalți
+  serves:
+  - III.CS.2.4
+  covers:
+  - D9.2
+  prerequisites:
+  - san.iii-d9-1
+- id: san.iii-d9-3
+  domain: D9
+  title: Abuzul adulților asupra copiilor
+  serves:
+  - III.CS.2.4
+  covers:
+  - D9.3
+  prerequisites:
+  - san.iii-d9-2

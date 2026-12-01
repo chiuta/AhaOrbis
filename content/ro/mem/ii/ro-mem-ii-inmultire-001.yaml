@@ -1,0 +1,79 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mem-primar-ii
+grade: II
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mem-ii-inmultire-001
+title: Pungi cu bomboane
+misconceptions:
+- id: aduna-factorii
+  description: Elevul adună factorii în loc să calculeze produsul.
+steps:
+- id: s1
+  type: numeric
+  phase: hook
+  serves:
+  - II.CS.1.5
+  difficulty: 1
+  prompt: Sunt **3 pungi** cu câte **4 bomboane**. Câte bomboane sunt în total?
+  answer:
+    value: 12
+  verify:
+    sympy: 3*4
+  hints:
+  - Adună 4 de trei ori.
+  on_correct: $4 + 4 + 4 = 3 \cdot 4 = 12$.
+  on_wrong:
+  - match: 7
+    feedback: Ai adunat 3 și 4. Trebuie să aduni 4 de 3 ori.
+    misconception: aduna-factorii
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - II.CS.1.5
+  difficulty: 1
+  prompt: $5 + 5 + 5 + 5 + 5$ se scrie $5 \cdot 5$. Cât face?
+  answer:
+    value: 25
+  verify:
+    sympy: 5*5
+  hints:
+  - Adună de cinci ori numărul 5.
+  on_correct: $5 \cdot 5 = 25$.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - II.CS.1.6
+  prompt: 'Numerele care se înmulțesc se numesc **factori**, iar rezultatul este **produsul**: $3 \cdot 4 = 12$. Înmulțirea este o adunare repetată.'
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - II.CS.1.5
+  difficulty: 2
+  prompt: În sală sunt **6 rânduri** cu câte **5 scaune**. Câte scaune sunt?
+  answer:
+    value: 30
+  verify:
+    sympy: 6*5
+  hints:
+  - Adună 5 de șase ori.
+  on_correct: $6 \cdot 5 = 30$.
+  review_card: true
+concepts:
+- mem.ii-inmultire-100
+serves:
+- II.CS.1.5
+- II.CS.1.6

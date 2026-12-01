@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+id: ro-chi-vii-concentratie-simpla-001
+title: Concentrația procentuală a soluțiilor
+lang: ro
+programme: ro-chi-gimnaziu-vii
+grade: VII
+concepts:
+- chi.vii-d1-3
+serves:
+- VII.CS.3.1
+- VII.CS.3.2
+estimated_minutes: 8
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: masa-solutie
+  description: Elevul omite una dintre componente (substanța dizolvată sau solventul) când calculează masa soluției.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VII.CS.3.1
+  difficulty: 1
+  prompt: 'Masa soluției este:'
+  options:
+  - id: a
+    text: masa substanței dizolvate plus masa solventului
+  - id: b
+    text: masa solventului, fără substanța dizolvată
+    feedback: Se omite substanța dizolvată.
+    misconception: masa-solutie
+  - id: c
+    text: masa substanței dizolvate, fără solvent
+    feedback: Se omite solventul.
+    misconception: masa-solutie
+  answer:
+    correct:
+    - a
+  on_correct: ms = md + m solvent.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - VII.CS.3.2
+  difficulty: 2
+  prompt: Dizolvi **40 g** de zahăr în **160 g** de apă. Care este concentrația procentuală, în %?
+  answer:
+    value: 20
+  verify:
+    sympy: 40/200*100
+  hints:
+  - Masa soluției este 200 g.
+  on_correct: c = 40/200 · 100 = 20%.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VII.CS.3.1
+  prompt: $c = \frac{m_d}{m_s}\cdot 100$, cu $m_s = m_d + m_{solvent}$.
+- id: s4
+  type: numeric
+  phase: transfer
+  serves:
+  - VII.CS.3.2
+  difficulty: 2
+  prompt: Ce masă de substanță dizolvată conțin **200 g** soluție de concentrație **5%**, în g?
+  answer:
+    value: 10
+  verify:
+    sympy: 200*5/100
+  hints:
+  - $m_d = c\, m_s/100$.
+  on_correct: 200·5/100 = 10 g.
+  review_card: true

@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-ped-cs-literatura-comparata-hu-119-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-ped-x-motive-comune-119-001
+title: Elemente comune și distincte în texte din culturi diferite
+concepts:
+- ped.a119-d1-1
+- ped.a119-d1-3
+misconceptions:
+- id: comparatie-ierarhie
+  description: Compararea textelor înseamnă să decizi care text este mai bun.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Compari două poezii despre libertate, din culturi diferite. Care este un prim pas potrivit?
+  options:
+  - id: a
+    text: Declar imediat care dintre ele este superioară.
+    feedback: Compararea urmărește asemănări și deosebiri, nu un clasament.
+    misconception: comparatie-ierarhie
+  - id: b
+    text: Identific temele și motivele comune și deosebirile dintre ele.
+  - id: c
+    text: Citesc doar una și o ignor complet pe cealaltă.
+    feedback: Pentru comparație ai nevoie de ambele texte.
+    misconception: comparatie-ierarhie
+  answer:
+    correct:
+    - b
+  on_correct: Comparatismul pornește de la elementele comune și distincte.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează elementele.
+  items:
+  - id: i1
+    text: motivul călătoriei inițiatice
+  - id: i2
+    text: tema iubirii
+  - id: i3
+    text: limba și forma versificației
+  - id: i4
+    text: contextul istoric al autorului
+  categories:
+  - id: c1
+    text: element comun între culturi
+  - id: c2
+    text: element specific unei culturi sau epoci
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Temele și motivele pot reapărea în culturi diferite; limba și contextul sunt specifice.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: '**Literatura comparată** pune în relație texte din culturi și epoci diferite. Căutăm **elemente comune** (teme, motive, tipuri de personaje) și **elemente distincte** (limbă, formă, context). Concluzia vine din analiza textelor, nu dintr-un clasament.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 1
+  prompt: Care este un exemplu de element specific, care diferă de la o cultură la alta?
+  options:
+  - id: a
+    text: Existența unei teme universale, cum este iubirea.
+    feedback: Aceasta este un element comun între culturi.
+  - id: b
+    text: Motivul călătoriei, care apare în multe culturi.
+    feedback: Și acesta poate fi un motiv comun.
+  - id: c
+    text: Limba în care este scris textul.
+  answer:
+    correct:
+    - c
+  on_correct: Limba și contextul sunt specifice fiecărei culturi.
+  review_card: true
+serves:
+- X.CS.1.1

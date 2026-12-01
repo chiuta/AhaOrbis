@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-repertoriu-ansamblu-293-ix
+grade: IX
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-ix-repertoriu-ansamblu-293-001
+title: 'Structura programei: Repertoriu ansamblu, clasa a IX-a'
+concepts:
+- dan.repertoriu-ansamblu-293-ix-d1-1
+- dan.repertoriu-ansamblu-293-ix-d2-1
+misconceptions:
+- id: cg-confundata
+  description: Elevul leagă o competență specifică de altă competență generală decât cea din programă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - IX.CS.2.3
+  difficulty: 1
+  prompt: Care dintre aceste coduri de competențe specifice ale clasei a IX-a (disciplina Repertoriu ansamblu) se grupează sub CG.2, «Interpretarea expresivă și conștientă a repertoriului clasic de ansamblu»?
+  options:
+  - id: a
+    text: IX.CS.1.3
+    feedback: Codul acesta aparține lui CG.1 («Aplică principii de sincronizare în cadrul ansamblului de balet»), nu lui CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: IX.CS.2.3
+  - id: c
+    text: IX.CS.1.2
+    feedback: Codul acesta aparține lui CG.1 («Utilizează elemente de limbaj clasic (poziții, coordonări, dinamici) în lucrul de ansamblu»), nu lui CG.2.
+    misconception: cg-confundata
+  answer:
+    correct:
+    - b
+  on_correct: 'Așa este: în codul IX.CS.2.3 («Identifică diferențele stilistice între structuri coregrafice din repertoriul clasic»), cifra de după CS indică CG.2.'
+- id: s2
+  type: choice
+  phase: discover
+  serves:
+  - IX.CS.1.1
+  difficulty: 2
+  prompt: Numără în programa clasei a IX-a (disciplina Repertoriu ansamblu) competențele specifice grupate sub CG.1. Câte sunt?
+  options:
+  - id: a
+    text: '2'
+    feedback: 'Numără din nou: CG.1 are 3 competențe specifice în clasa a IX-a (IX.CS.1.1, IX.CS.1.2, IX.CS.1.3).'
+  - id: b
+    text: '3'
+  - id: c
+    text: '4'
+    feedback: 'Numără din nou: CG.1 are 3 competențe specifice în clasa a IX-a (IX.CS.1.1, IX.CS.1.2, IX.CS.1.3).'
+  answer:
+    correct:
+    - b
+  on_correct: În programa clasei a IX-a, CG.1 cuprinde 3 competențe specifice, de la IX.CS.1.1 la IX.CS.1.3; una dintre ele este «Analizează structura mișcării și a textului coregrafic din perspectiva spațială, ritmică și formală».
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - IX.CS.1.1
+  prompt: 'Structura programei de **Repertoriu ansamblu** (clasa a IX-a) este simplă: 3 competențe generale, apoi 6 competențe specifice, fiecare cu cod de forma clasă.CS.CG.ordine. Exemplu: IX.CS.1.1 → competența generală CG.1, poziția 1. Folosește codul ca să găsești rapid CG-ul unei activități. Disciplina are 1 ore pe săptămână în clasa a IX-a.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - IX.CS.2.2
+  difficulty: 3
+  prompt: Competența specifică IX.CS.2.2, «Adaptează elementele de limbaj coregrafic la tipologia personajelor», din clasa a IX-a, se subordonează…
+  options:
+  - id: a
+    text: Colaborarea și participarea responsabilă în cadrul ansamblului de balet
+    feedback: Aceasta este CG.3; IX.CS.2.2 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: b
+    text: Operarea cu elemente de limbaj coregrafic specific dansului clasic, în abordarea repertoriului de ansamblu
+    feedback: Aceasta este CG.1; IX.CS.2.2 se leagă de CG.2.
+    misconception: cg-confundata
+  - id: c
+    text: Interpretarea expresivă și conștientă a repertoriului clasic de ansamblu
+  answer:
+    correct:
+    - c
+  on_correct: 'În programă, IX.CS.2.2 se leagă de CG.2: «Interpretarea expresivă și conștientă a repertoriului clasic de ansamblu».'
+  review_card: true
+serves:
+- IX.CS.1.1
+- IX.CS.2.2
+- IX.CS.2.3

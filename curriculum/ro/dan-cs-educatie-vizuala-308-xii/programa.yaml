@@ -1,0 +1,131 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-dan-cs-educatie-vizuala-308-xii
+  country: RO
+  lang: ro
+  discipline: dan
+  variant: cs
+  title: Educație vizuală, filiera vocațională, profil artistic (CS) – clasa a XII-a
+  grades:
+  - XII
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Educație vizuală, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 308 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 308
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class XII and the content table of class XII were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 308) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched and where the text layer garbled glyphs. Weekly hours (1) read from the budget-of-time table of the annex. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Re-verified 2026-12-01 against the rendered pages 7023-7024: content table has 4 domains, each item a bold-headed paragraph (4+3+3+3); the source table itself repeats the three paragraphs of \"Arta și media\" under \"Arta și publicul\" (kept as printed)."
+  hours_per_week:
+    XII: 1
+competente_generale:
+- id: CG.1
+  text: Receptarea și decodificarea limbajului vizual specific artelor spectacolului (costum, machiaj, scenografie, lumină)
+- id: CG.2
+  text: Proiectarea unei identități vizuale coerente a personajului și a propriei prezențe scenice/ profesionale
+- id: CG.3
+  text: Analiza critică a mesajelor vizuale în contextul cultural, istoric și promoțional al spectacolului
+competente_specifice:
+- id: XII.CS.1.1
+  cg: CG.1
+  text: Decodificarea stilului vizual și a curentelor artistice aplicate în scenografie
+- id: XII.CS.1.2
+  cg: CG.1
+  text: Interpretarea imaginii vizuale în contextul cinematografic (cadru, cromatică filmică)
+- id: XII.CS.2.1
+  cg: CG.2
+  text: Crearea unei identități vizuale profesionale coerente (actor branding)
+- id: XII.CS.2.2
+  cg: CG.2
+  text: Aplicarea principiilor de marketing cultural vizual pentru promovarea unui eveniment
+- id: XII.CS.3.1
+  cg: CG.3
+  text: Analiza critică a modului în care vizualul unui spectacol poate genera reacție socială sau controversă
+- id: XII.CS.3.2
+  cg: CG.3
+  text: Argumentarea alegerilor vizuale proprii și ale echipei, utilizând un limbaj plastic adecvat
+domenii:
+- id: D1
+  area: Arte
+  title: Arta în scenă
+  items:
+  - Costumul conceptual. Transformarea costumului dintr-o simplă vestimentație într-un simbol dramatic sau o instalație sculpturală pe scenă, folosind exagerarea și materialele neconvenționale.
+  - Arta măștii. Modalități de realizare a măștilor, tehnici și materiale specfice.
+  - Masca - istorie și evoluție. Scurtă istorie a evoluției măsților, tipologie, bun de patrimoniu universal.
+  - Identitatea și ambiguitatea vizuală. Aplicarea tehnicilor vizuale complexe (machiaj extrem, peruci, recuzită) pentru a crea o identitate nouă, radicală sau ambiguă (schimbare de gen/vârstă), explorând impactul transformării asupra publicului.
+- id: D2
+  area: Arte
+  title: Arta și spațiul
+  items:
+  - 'Stiluri scenografice. Elevul decodifică stilurile vizuale (Expresionism, Minimalism) pentru a-și adapta gestica și tonalitatea la cerințele estetice ale scenografiei (Ex: mișcare unghiulară vs. prezență corporală maximă).'
+  - Arhitectura scenei și jocul. Se analizează cum elementele arhitecturale (scări, rampe, pereți) și raportul Plin/Gol influențează dinamica psihologică și fizică a personajului (izolare versus libertate).
+  - Spațiul multifuncțional (scena circulară). Se studiază adaptarea mișcării și a focalizării vizuale a actorului în spațiile moderne (circulare, modulare), unde publicul îl înconjoară, schimbând relația frontală tradițională.
+- id: D3
+  area: Arte
+  title: Arta și media
+  items:
+  - Viziunea regizorală. Transpunerea unui concept în limbaj vizual. Se decodifică Mood Board-ul (paletă cromatică, texturi) ca ghid stilistic esențial pentru a transpune o idee abstractă în referință vizuală concretă pentru jocul scenic.
+  - Ritm și montaj vizual. Se studiază adaptarea ritmului cinematografic (montajul rapid) pe scenă, folosind schimbări rapide de lumină sau proiecții, pentru a sincroniza acțiunile actoricești cu dinamica impusă de media.
+  - Cadrul scenic. Se explorează cum să se simuleze pe scenă efectul de cadrul cinematografic (close-up vs. plan general) prin economia sau expansiunea mișcării, pentru a modifica focalizarea și intensitatea emoțională.
+- id: D4
+  area: Arte
+  title: Arta și publicul
+  items:
+  - Viziunea regizorală. Transpunerea unui concept în limbaj vizual. Se decodifică Mood Board-ul (paletă cromatică, texturi) ca ghid stilistic esențial pentru a transpune o idee abstractă în referință vizuală concretă pentru jocul scenic.
+  - Ritm și montaj vizual. Se studiază adaptarea ritmului cinematografic (montajul rapid) pe scenă, folosind schimbări rapide de lumină sau proiecții, pentru a sincroniza acțiunile actoricești cu dinamica impusă de media.
+  - Cadrul scenic. Se explorează cum să se simuleze pe scenă efectul de cadrul cinematografic (close-up vs. plan general) prin economia sau expansiunea mișcării, pentru a modifica focalizarea și intensitatea emoțională.
+concepte:
+- id: dan.educatie-vizuala-308-xii-d1-1
+  domain: D1
+  title: Arta în scenă
+  serves:
+  - XII.CS.2.1
+  - XII.CS.3.2
+  covers:
+  - D1.1
+  - D1.2
+  - D1.3
+  - D1.4
+- id: dan.educatie-vizuala-308-xii-d2-1
+  domain: D2
+  title: Arta și spațiul
+  serves:
+  - XII.CS.1.1
+  - XII.CS.3.1
+  covers:
+  - D2.1
+  - D2.2
+  - D2.3
+  prerequisites:
+  - dan.educatie-vizuala-308-xii-d1-1
+- id: dan.educatie-vizuala-308-xii-d3-1
+  domain: D3
+  title: Arta și media
+  serves:
+  - XII.CS.1.2
+  - XII.CS.3.2
+  covers:
+  - D3.1
+  - D3.2
+  - D3.3
+  prerequisites:
+  - dan.educatie-vizuala-308-xii-d2-1
+- id: dan.educatie-vizuala-308-xii-d4-1
+  domain: D4
+  title: Arta și publicul
+  serves:
+  - XII.CS.2.2
+  - XII.CS.3.1
+  covers:
+  - D4.1
+  - D4.2
+  - D4.3
+  prerequisites:
+  - dan.educatie-vizuala-308-xii-d3-1

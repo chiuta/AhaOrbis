@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher. Religion lessons need review authorised by the cult (spec 08, ADR 0013). Not releasable until reviewers are registered.
+schema: heurion/lesson@0.2
+id: ro-rel-vi-mus-domenii-001
+title: Domeniile programei de Religie, clasa a VI-a
+lang: ro
+programme: ro-rel-mus-gimnaziu-vi
+grade: VI
+concepts:
+- rel.vi-d1-1
+- rel.vi-d2-1
+serves:
+- VI.CS.1.1
+- VI.CS.1.3
+estimated_minutes: 6
+status: draft
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+misconceptions:
+- id: ordine
+  description: Elevul nu reține ordinea domeniilor.
+- id: domeniu
+  description: Elevul amestecă temele dintre domenii.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - VI.CS.1.1
+  difficulty: 1
+  prompt: Programa de Religie (cultul musulman, clasa a VI-a) are patru domenii de conținut. Care dintre ele este al treilea?
+  options:
+  - id: a
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+  - id: b
+    text: Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate
+    feedback: Acesta este al patrulea domeniu al programei, nu al treilea.
+    misconception: ordine
+  - id: c
+    text: Iubirea lui Allah și răspunsul omului
+    feedback: Acesta este al doilea domeniu al programei, nu al treilea.
+    misconception: ordine
+  answer:
+    correct:
+    - a
+  on_correct: Al treilea domeniu al programei pentru clasa a VI-a este „Viața Preasfântului Mohammed, pildă pentru toți oamenii”.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - VI.CS.1.1
+  - VI.CS.1.3
+  difficulty: 2
+  prompt: Așază temele în domeniul din care fac parte în programa de Religie (cultul musulman, clasa a VI-a).
+  items:
+  - id: i1
+    text: Ce este ritualul de cult și de ce se face
+  - id: i3
+    text: Cartea Sfântă Coranul cel Sublim
+  - id: i2
+    text: Ritualurile de cult le învățăm din Coran și de la Preasfântul Mohammed
+  - id: i4
+    text: Coranul, Cartea sfântă ce i-a fost revelată Preasfântului Mohammed
+  categories:
+  - id: c1
+    text: Iubirea lui Allah și răspunsul omului
+  - id: c2
+    text: Allah se face cunoscut omului
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Temele „Ce este ritualul de cult și de ce se face” și „Ritualurile de cult le învățăm din Coran și de la Preasfântul Mohammed” țin de „Iubirea lui Allah și răspunsul omului”, iar „Cartea Sfântă Coranul cel Sublim” și „Coranul, Cartea sfântă ce i-a fost revelată Preasfântului Mohammed” de „Allah se face cunoscut omului”.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - VI.CS.1.1
+  - VI.CS.1.3
+  prompt: 'Programa de Religie (cultul musulman) pentru clasa a VI-a grupează temele în patru domenii, în această ordine: primul **Allah se face cunoscut omului** (de exemplu „Cartea Sfântă Coranul cel Sublim”); al doilea **Iubirea lui Allah și răspunsul omului** (de exemplu „Ce este ritualul de cult și de ce se face”); al treilea **Viața Preasfântului Mohammed, pildă pentru toți oamenii** (de exemplu „Începutul revelației”); al patrulea **Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate** (de exemplu „Primele valori morale și spirituale se învață în familie”). Când vezi o temă nouă, caută-o mai întâi în domeniul ei.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - VI.CS.1.3
+  difficulty: 1
+  prompt: La care domeniu se află tema „Primele valori morale și spirituale se învață în familie”?
+  options:
+  - id: a
+    text: Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate
+  - id: b
+    text: Viața Preasfântului Mohammed, pildă pentru toți oamenii
+    feedback: 'Nu: „Viața Preasfântului Mohammed, pildă pentru toți oamenii” este al treilea domeniu și cuprinde alte teme, de exemplu „Începutul revelației”; tema „Primele valori morale și spirituale se învață în familie” se află în al patrulea domeniu.'
+    misconception: domeniu
+  - id: c
+    text: Iubirea lui Allah și răspunsul omului
+    feedback: 'Nu: „Iubirea lui Allah și răspunsul omului” este al doilea domeniu și cuprinde alte teme, de exemplu „Ce este ritualul de cult și de ce se face”; tema „Primele valori morale și spirituale se învață în familie” se află în al patrulea domeniu.'
+    misconception: domeniu
+  answer:
+    correct:
+    - a
+  on_correct: Tema „Primele valori morale și spirituale se învață în familie” este în domeniul „Viața musulmanului împreună cu semenii; sărbătorile sfinte în comunitate”, al patrulea domeniu al programei pentru clasa a VI-a.
+  review_card: true

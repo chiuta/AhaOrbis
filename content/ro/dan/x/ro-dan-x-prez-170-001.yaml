@@ -1,0 +1,108 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-dan-cs-dans-clasic-repertoriu-individual-170-x
+grade: X
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-dan-x-prez-170-001
+title: Pregătirea interpretării unei variații de balet clasic (clasa a X-a)
+concepts:
+- dan.cs-dans-clasic-repertoriu-individual-170-d1-1
+misconceptions:
+- id: variatie-sarita
+  description: Elevul crede că o variație de balet se învață dintr-o singură trecere, fără a lucra frazele separat și fără a integra muzica și expresia.
+steps:
+- id: s1
+  type: reorder
+  phase: hook
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ordonează etapele lucrului la o variație de balet clasic.
+  items:
+  - id: e1
+    text: Observarea variației demonstrate de profesor
+  - id: e2
+    text: Învățarea frazelor coregrafice, una câte una
+  - id: e3
+    text: Legarea frazelor într-o singură variație
+  - id: e4
+    text: Repetiția cu muzica, cu dinamică și respirație
+  - id: e5
+    text: Interpretarea cu intenție scenică
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+    - e5
+  on_correct: Lucrul merge de la fraze izolate la variația întreagă, apoi la interpretare.
+- id: s2
+  type: categorize
+  phase: discover
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Sortează activitățile după scopul lor în lucrul la variație.
+  items:
+  - id: i1
+    text: Repet separat o frază de piruete
+  - id: i2
+    text: Leg finalul unei fraze de începutul următoarei
+  - id: i3
+    text: Caut calitatea mișcării care se potrivește muzicii
+  - id: i4
+    text: Îmi spun ce emoție vreau să transmit publicului
+  categories:
+  - id: c1
+    text: construiesc structura variației
+  - id: c2
+    text: dezvolt interpretarea
+  answer:
+    assign:
+      i1: c1
+      i2: c1
+      i3: c2
+      i4: c2
+  on_correct: Interpretarea se bazează pe o structură stăpânită, apoi se îmbogățește cu intenție și calitate.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - X.CS.1.1
+  prompt: 'Interpretarea unei **variații de balet clasic** înseamnă mai mult decât executarea pașilor: structurezi mișcările în **fraze coregrafice**, le legi între ele și le adaugi dinamică, ritm și respirație. Lecția prezintă ordinea etapelor; tehnica propriu-zisă se lucrează cu profesorul de specialitate.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - X.CS.1.1
+  difficulty: 2
+  prompt: Ai învățat toate frazele separat. Care este pasul următor?
+  options:
+  - id: a
+    text: le leg într-o variație continuă și o repet cu muzica
+  - id: b
+    text: mă opresc, pentru că toate pașii sunt cunoscuți
+    feedback: Variația nu este încă legată într-un tot și nu are muzicalitate.
+    misconception: variatie-sarita
+  - id: c
+    text: încep cu o altă variație fără să o repet pe aceasta
+    feedback: Fără legare și repetiție, interpretarea rămâne nesigură.
+    misconception: variatie-sarita
+  answer:
+    correct:
+    - a
+  on_correct: După fraze urmează legarea lor și lucrul cu muzica.
+  review_card: true
+serves:
+- X.CS.1.1

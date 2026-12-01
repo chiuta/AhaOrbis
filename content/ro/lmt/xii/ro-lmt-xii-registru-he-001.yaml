@@ -1,0 +1,99 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-lmt-ebraica-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-lmt-xii-registru-he-001
+title: Structura unui argument
+concepts:
+- lmt.ebraica-d2-1
+misconceptions:
+- id: parere-argument
+  description: Elevul crede că o părere repetată sau reformulată, ori un enunț fără legătură cu teza, este un argument.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.2.1
+  difficulty: 1
+  prompt: 'Teza este: «Ebraica merită învățată.» Care enunț o susține printr-un argument?'
+  options:
+  - id: a
+    text: Ebraica merită învățată, pentru că toți spun că e utilă.
+    feedback: Apelul la «toți spun» nu este un motiv verificabil.
+    misconception: parere-argument
+  - id: b
+    text: Ebraica merită învățată, pentru că este principala limbă oficială a Israelului.
+  - id: c
+    text: Ebraica merită învățată, serios, fără nicio îndoială!
+    feedback: Insistența nu este un motiv.
+    misconception: parere-argument
+  answer:
+    correct:
+    - b
+  on_correct: Argumentul leagă teza de un motiv (*pentru că…*) pe care îl putem verifica.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Pune în ordine părțile unui monolog argumentativ despre limba ebraică.
+  items:
+  - id: e1
+    text: 'Teza: ebraica este o limbă veche și vie'
+  - id: e2
+    text: 'Argumentul 1: se folosește astăzi în viața de zi cu zi în Israel'
+  - id: e3
+    text: 'Argumentul 2: a fost readusă în uz cotidian la sfârșitul secolului al XIX-lea și în secolul al XX-lea'
+  - id: e4
+    text: 'Concluzia: învățarea ei deschide uși spre o cultură bogată'
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Monologul pornește de la teză, o susține prin argumente cu exemple și se încheie cu o concluzie.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.2.1
+  prompt: '**Argumentul** are trei părți: *teza* (ce susții), *motivul* (de ce) și *exemplul* sau dovada. Într-un monolog în ebraică poți începe cu *אני חושב ש...* («Eu cred că...»), poți da motivul cu *כי...* («pentru că...») și poți încheia cu *לסיכום,...* («În concluzie,...»). O concluzie bună reia teza, fără să repete aceleași cuvinte.'
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.2.1
+  difficulty: 2
+  prompt: Ce completează cel mai bine teza «Ebraica este o limbă vie»?
+  options:
+  - id: a
+    text: 'un exemplu verificabil: numărul vorbitorilor, cu sursa'
+  - id: b
+    text: încă o dată teza, cu alte cuvinte
+    feedback: Repetarea nu aduce un motiv nou.
+    misconception: parere-argument
+  - id: c
+    text: o glumă fără nicio legătură cu subiectul discuției
+    feedback: Nu susține teza.
+    misconception: parere-argument
+  answer:
+    correct:
+    - a
+  on_correct: Un exemplu verificabil, cu sursă, susține teza.
+  review_card: true
+serves:
+- XII.CS.2.1

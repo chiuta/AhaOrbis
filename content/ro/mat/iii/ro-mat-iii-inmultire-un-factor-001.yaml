@@ -1,0 +1,124 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+# gen: groupS4
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-mat-primar-iii
+grade: III
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-iii-inmultire-un-factor-001
+title: Înmulțirea cu un număr de o cifră
+concepts:
+- mat.iii-inmultire
+misconceptions:
+- id: uita-reportul
+  description: Elevul scrie doar ultima cifră a unui produs parțial și uită reportul.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - III.CS.2.5
+  difficulty: 1
+  prompt: Cât este 38 × 2?
+  options:
+  - id: a
+    text: '66'
+    feedback: '8 × 2 = 16: scrii 6 și reții 1 zece. Apoi 3 × 2 = 6 și 6 + 1 = 7.'
+    misconception: uita-reportul
+  - id: b
+    text: '76'
+  - id: c
+    text: '616'
+    feedback: Nu scrii alăturat 6 și 16. Produsele parțiale se adună.
+  answer:
+    correct:
+    - b
+  on_correct: 38 × 2 = 76.
+- id: s2
+  type: numeric
+  phase: discover
+  serves:
+  - III.CS.2.5
+  difficulty: 2
+  prompt: 47 × 3 = ?
+  answer:
+    value: 141
+  verify:
+    sympy: 47*3
+  hints:
+  - 'Înmulțește întâi unitățile: 7 × 3.'
+  - Adaugă zecile reținute la produsul zecilor.
+  on_correct: '7 × 3 = 21 (scrii 1, reții 2), 4 × 3 = 12, 12 + 2 = 14. Rezultat: 141.'
+  on_wrong:
+  - match: 121
+    feedback: 'Ai uitat cele 2 zeci reținute: 4 × 3 + 2 = 14.'
+    misconception: uita-reportul
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - III.CS.2.5
+  difficulty: 2
+  prompt: 126 × 4 = ?
+  answer:
+    value: 504
+  verify:
+    sympy: 126*4
+  hints:
+  - 'Începe cu unitățile: 6 × 4.'
+  - Nu uita reportul la fiecare ordin.
+  on_correct: '6 × 4 = 24, 2 × 4 + 2 = 10, 1 × 4 + 1 = 5. Rezultat: 504.'
+  on_wrong:
+  - match: 484
+    feedback: Ai uitat reporturile la zeci și la sute.
+    misconception: uita-reportul
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - III.CS.2.5
+  prompt: Înmulțim pe rând unitățile, zecile și sutele. Când un produs parțial depășește 9, scriem unitățile și reținem zecile pentru ordinul următor.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.2.5
+  - III.CS.5.3
+  difficulty: 2
+  prompt: O carte are 135 de pagini. Câte pagini au 5 astfel de cărți?
+  answer:
+    value: 675
+  verify:
+    sympy: 135*5
+  hints:
+  - Înmulțește 135 cu numărul de cărți.
+  - Atenție la reporturi.
+  on_correct: 135 × 5 = 675.
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - III.CS.2.5
+  - III.CS.5.3
+  difficulty: 3
+  prompt: Un magazin are 4 lăzi cu câte 126 de mere și 3 lăzi cu câte 48 de mere. Câte mere are în total?
+  answer:
+    value: 648
+  verify:
+    sympy: 4*126+3*48
+  hints:
+  - Calculează separat merele din fiecare fel de lădițe.
+  - Adună cele două totaluri.
+  on_correct: 4 × 126 = 504 și 3 × 48 = 144, deci 648.
+serves:
+- III.CS.2.5
+- III.CS.5.3

@@ -1,0 +1,95 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Official programme (MO 410 bis/14.V.2026), extracted by script. See verification_note.
+schema: heurion/curriculum@0.2
+programme:
+  id: ro-ins-cs-taragot-320-ix
+  country: RO
+  lang: ro
+  discipline: ins
+  variant: cs
+  title: Taragot, filiera vocațională, profil artistic (CS) – clasa a IX-a
+  grades:
+  - IX
+  source:
+    publisher: Ministerul Educației și Cercetării
+    document: Programa școlară pentru disciplina Taragot, curriculum de specialitate (CS), filiera vocațională, profilul artistic – anexa nr. 320 la OMEC nr. 3.716/2026
+    url: https://cdn.edupedu.ro/wp-content/uploads/2026/05/2.Programe-scolare-liceu-Anexele-nr.-1-321-la-OMEC-nr.-3.7162026.pdf
+    order: Ordinul ministrului educației și cercetării nr. 3.716/2026
+    publication: Monitorul Oficial al României, Partea I, nr. 410 bis din 14.05.2026, anexa nr. 320
+    edition_label: mo-2026-05-14
+    retrieved: '2026-11-30'
+    verified: text
+    verified_on: '2026-11-30'
+  status: official
+  verification_note: "All CG and all 6 CS of class IX and the content table of class IX were read from the Monitorul Oficial text (nr. 410 bis/14.V.2026, annex 320) and extracted by script. Domains are the left column of the content table and items its first-level bullets (second-level bullets only when a domain has none), restored to the full wording of the source where the source text could be matched (some items may still be shortened or garbled) and where the text layer garbled glyphs; they were not compared line by line against the page. Concept-to-CS links are the project's own layer (rotation so that every CS is served). Reviewer needed: a specialty teacher of this discipline. Weekly hours resolved on 2026-11-30: the annex's own time-budget table (bugetul de timp) and the cadre plan for muzică (OMEC 4350/2025, annex 10) give 3 h Instrument principal and 2 h Instrument secundar (classes IX–XII; annex introduction). The annex covers several roles of the instrument, so hours_per_week records the Instrument principal value (3 h) as an assumption; the other roles of the same programme run with fewer hours."
+  hours_per_week:
+    IX: 3
+competente_generale:
+- id: CG.1
+  text: Operarea cu elemente de limbaj specific în abordarea creațiilor muzicale
+- id: CG.2
+  text: Valorificarea potențialului creativ în interpretare, operând cu limbajul de specialitate
+competente_specifice:
+- id: IX.CS.1.1
+  cg: CG.1
+  text: Formarea deprinderilor de tehnică instrumentală în intonație
+- id: IX.CS.1.2
+  cg: CG.1
+  text: Identificarea elementelor de limbaj muzical
+- id: IX.CS.1.3
+  cg: CG.1
+  text: Redarea textului muzical corelată cu elemente de tehnică instrumentală
+- id: IX.CS.2.1
+  cg: CG.2
+  text: Descifrarea unei partituri la prima vedere
+- id: IX.CS.2.2
+  cg: CG.2
+  text: Realizarea tehnică a textului muzical specifice zonei muzicale studiate
+- id: IX.CS.2.3
+  cg: CG.2
+  text: Realizarea expresivă a unei lucrări muzicale specifice zonei muzicale studiate
+domenii:
+- id: D1
+  area: Arte
+  title: Elemente de tehnică instrumentală
+  items:
+  - Controlul respirației în timpul interpretării Tehnica articulării sunetelor prin utilizarea staccato-ului Tehnica utilizării legato-ului
+- id: D2
+  area: Arte
+  title: Elemente de limbaj muzical
+  items:
+  - Apogiatura - element de ornamentare specific folclorului românesc
+- id: D3
+  area: Arte
+  title: Aspecte culturale muzicale și interdisciplinare
+  items:
+  - Repertoriu folcloric de dificultate medie
+concepte:
+- id: ins.taragot-320-ix-d1-1
+  domain: D1
+  title: Controlul respirației în timpul interpretării Tehnica articulării sunetelor prin utilizarea staccato-ului Tehnica utilizării legato-ului
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  - IX.CS.1.3
+  covers:
+  - D1.1
+- id: ins.taragot-320-ix-d2-1
+  domain: D2
+  title: Apogiatura - element de ornamentare specific folclorului românesc
+  serves:
+  - IX.CS.1.1
+  - IX.CS.1.2
+  - IX.CS.1.3
+  covers:
+  - D2.1
+- id: ins.taragot-320-ix-d3-1
+  domain: D3
+  title: Repertoriu folcloric de dificultate medie
+  serves:
+  - IX.CS.2.1
+  - IX.CS.2.2
+  - IX.CS.2.3
+  covers:
+  - D3.1

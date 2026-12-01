@@ -1,0 +1,142 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Seed curriculum file: Matematică, trunchi comun (TC), clasa a IX-a.
+# CG and CS wording, weekly hours and the five content domains were read verbatim on 2026-11-30 from the full text of
+# Monitorul Oficial, Partea I, nr. 4 bis / 8.I.2026, volume 1 (copy on cdn.edupedu.ro), anexa nr. 3, class IX part.
+# The order's own text gives: Ordinul ministrului educației și cercetării nr. 6.930, București, 19 decembrie 2025.
+# `concepte` is the project's own design layer (atomic teachable units + prerequisites).
+schema: heurion/curriculum@0.2
+
+programme:
+  id: ro-mat-tc-ix
+  country: RO
+  lang: ro
+  discipline: mat
+  variant: tc
+  title: "Matematică – trunchi comun (TC), clasa a IX-a"
+  grades: ["IX"]
+  hours_per_week:
+    "IX": 2
+  teacher_reserve_percent: 25
+  source:
+    publisher: "Ministerul Educației și Cercetării"
+    document: "Programa școlară pentru disciplina Matematică, clasele a IX-a și a X-a, trunchi comun (TC) – anexa nr. 3"
+    url: "https://cdn.edupedu.ro/wp-content/uploads/2026/01/Ordinul-Nr.-6.930-Programe-scolare-liceu-Monitorul-Oficial-Partea-I-nr.-4Bis-1_compressed.pdf"
+    order: "Ordinul ministrului educației și cercetării nr. 6.930 din 19.12.2025"
+    publication: "Monitorul Oficial al României, Partea I, nr. 4 din 08.01.2026 (reprodus în nr. 4 bis), anexa nr. 3"
+    edition_label: "mo-2026-01-08"
+    retrieved: "2026-11-30"
+    verified: text
+    verified_on: "2026-11-30"
+  status: official
+  verification_note: "Read verbatim from the full Monitorul Oficial text (nr. 4 bis/8.I.2026, anexa nr. 3, class IX): CG, CS, weekly hours (2 TC) and the five content domains match. The signing date (19.12.2025) and the number come from the order's own text. Text extracted with pdftotext, so a few glyphs (pi, degrees) in the content notes are not reproduced. Concept-to-CS links are the project's own layer. Re-verified 2026-12-01 against the rendered pages 52-53 of the source PDF: the five domain headings and every content bullet (5 domains, 1+1+3+6+2 bullets) now carry the official wording, including the trigonometric formulas (previously paraphrased and split into smaller items); concepts keep their ids and cover the bullet they teach."
+
+competente_generale:
+- {id: CG.1, text: "Identificarea unor date, mărimi și relații matematice, în contextul în care acestea apar"}
+- {id: CG.2, text: "Prelucrarea unor date matematice de tip cantitativ, calitativ, structural, cuprinse în diverse surse informaționale"}
+- {id: CG.3, text: "Utilizarea conceptelor și a algoritmilor specifici în diverse contexte matematice"}
+- {id: CG.4, text: "Exprimarea în limbajul specific matematicii a informațiilor, concluziilor și demersurilor de rezolvare pentru o situație dată"}
+- {id: CG.5, text: "Analizarea caracteristicilor matematice ale unei situații date"}
+- {id: CG.6, text: "Modelarea matematică a unei situații date, prin integrarea achizițiilor din diferite domenii"}
+
+competente_specifice:
+- {id: IX.CS.1.1, cg: CG.1, text: "Identificarea unor elemente specifice logicii matematice (propoziții, variabile, predicate) din enunțuri date"}
+- {id: IX.CS.1.2, cg: CG.1, text: "Identificarea elementelor specifice ale unei progresii aritmetice și ale unei progresii geometrice în diferite contexte"}
+- {id: IX.CS.1.3, cg: CG.1, text: "Identificarea unor elemente specifice geometriei analitice în diferite contexte"}
+- {id: IX.CS.1.4, cg: CG.1, text: "Identificarea unor relații de tip dependență funcțională între două mulțimi, pentru a evidenția legătura între acestea"}
+- {id: IX.CS.1.5, cg: CG.1, text: "Identificarea pe cercul trigonometric a punctelor asociate unor măsuri de arce exprimate în grade sau în radiani"}
+- {id: IX.CS.2.1, cg: CG.2, text: "Determinarea operațiilor cu propoziții dintr-un enunț matematic"}
+- {id: IX.CS.2.2, cg: CG.2, text: "Determinarea unor caracteristici numerice ale unei progresii"}
+- {id: IX.CS.2.3, cg: CG.2, text: "Prelucrarea unor date specifice geometriei analitice pentru a determina poziția unor elemente ale unei figuri"}
+- {id: IX.CS.2.4, cg: CG.2, text: "Extragerea unor date matematice de tip cantitativ, calitativ și structural, din reprezentări grafice date, pentru a descrie proprietăți ale unei funcții (atingerea unei anumite valori, monotonie, puncte de extrem)"}
+- {id: IX.CS.2.5, cg: CG.2, text: "Determinarea unor valori ale unor funcții trigonometrice S"}
+- {id: IX.CS.3.1, cg: CG.3, text: "Determinarea valorii de adevăr a unui enunț matematic format din propoziții legate prin operatori logici"}
+- {id: IX.CS.3.2, cg: CG.3, text: "Utilizarea formulelor adecvate pentru a obține informații referitoare la progresii date, în diferite contexte"}
+- {id: IX.CS.3.3, cg: CG.3, text: "Determinarea caracteristicilor matematice ale elementelor unei figuri geometrice"}
+- {id: IX.CS.3.4, cg: CG.3, text: "Utilizarea reprezentării grafice a unei funcții în vederea extragerii unor informații referitoare la valorile relevante ale acesteia, în rezolvarea unor probleme practice"}
+- {id: IX.CS.3.5, cg: CG.3, text: "Determinarea valorii unei funcții trigonometrice când se cunosc alte informații"}
+- {id: IX.CS.4.1, cg: CG.4, text: "Precizarea structurii logice a unui enunț matematic"}
+- {id: IX.CS.4.2, cg: CG.4, text: "Transpunerea în limbaj matematic a unor situații practice care se descriu prin intermediul unei progresii"}
+- {id: IX.CS.4.3, cg: CG.4, text: "Utilizarea limbajului geometriei analitice pentru a descrie și a justifica rezultatele obținute în rezolvarea unor situații concrete"}
+- {id: IX.CS.4.4, cg: CG.4, text: "Exprimarea, în limbaj matematic, a informațiilor și a concluziilor extrase din reprezentări grafice ale funcțiilor, referitoare la contexte practice"}
+- {id: IX.CS.4.5, cg: CG.4, text: "Determinarea valorilor funcțiilor trigonometrice cu ajutorul simetriei față de axele de coordonate sau față de origine 4S"}
+- {id: IX.CS.5.1, cg: CG.5, text: "Analizarea relațiilor logice dintre componentele unui enunț matematic asociat unei situații date"}
+- {id: IX.CS.5.2, cg: CG.5, text: "Analizarea unei situații care se descrie numeric printr-o progresie, utilizând proprietăți ale acesteia"}
+- {id: IX.CS.5.3, cg: CG.5, text: "Analizarea relațiilor de poziționare dintre obiecte, prin reprezentarea lor în planul cartezian"}
+- {id: IX.CS.5.4, cg: CG.5, text: "Analizarea proprietăților unor dependențe funcționale, identificate în reprezentări grafice, pentru a descrie situații cotidiene"}
+- {id: IX.CS.5.5, cg: CG.5, text: "Analizarea proprietăților graficelor funcțiilor trigonometrice"}
+- {id: IX.CS.6.1, cg: CG.6, text: "Validarea unui enunț matematic asociat unei situații date"}
+- {id: IX.CS.6.2, cg: CG.6, text: "Modelarea matematică a unor situații cotidiene, folosind progresii și informații din alte domenii"}
+- {id: IX.CS.6.3, cg: CG.6, text: "Modelarea unor situații practice prin utilizarea conceptelor de geometrie analitică"}
+- {id: IX.CS.6.4, cg: CG.6, text: "Definirea, pe baza datelor extrase dintr-o reprezentare grafică, a unei relații funcționale pentru a explica, a anticipa sau a optimiza rezultate în contexte precum biologie, fizică, sociologie, economie etc."}
+- {id: IX.CS.6.5, cg: CG.6, text: "Modelarea cu ajutorul funcțiilor trigonometrice a unor relații din diferite domenii"}
+
+domenii:
+- id: D1
+  area: Algebră
+  title: "Elemente de logică matematică"
+  items:
+  - "Propoziții și predicate; operații: negația, conjuncția, disjuncția, implicația, echivalența; cuantificatori; reguli de negare"
+- id: D2
+  area: Algebră
+  title: "Progresii"
+  items:
+  - "Progresii aritmetice și progresii geometrice: determinarea termenului general al unei progresii; suma primilor n termeni ai unei progresii"
+- id: D3
+  area: Geometrie
+  title: "Geometrie analitică"
+  items:
+  - "Reper cartezian în plan; coordonatele carteziene ale unui punct din plan, distanța dintre două puncte în plan, coordonatele mijlocului unui segment"
+  - "Panta unei drepte (ca raport)"
+  - "Ecuația dreptei care trece printr-un punct dat și are panta dată, ecuația dreptei care trece prin două puncte date; intersecțiile dreptei cu axele de coordonate"
+- id: D4
+  area: Algebră
+  title: "Funcții - observarea unor proprietăți ale funcțiilor utilizând lecturi grafice"
+  items:
+  - "Funcția afină"
+  - "Funcția de gradul al doilea"
+  - "Funcții obținute prin operații de înmulțire și/sau de împărțire, cu funcții afine și funcții de gradul al doilea"
+  - "Funcția radical de ordin 2"
+  - "Funcția exponențială (numărul irațional e)"
+  - "Funcția logaritmică (logaritmi, logaritm natural, logaritm zecimal)"
+- id: D5
+  area: Trigonometrie
+  title: "Elemente de trigonometrie"
+  items:
+  - "Cercul trigonometric: studiul funcțiilor sinus și cosinus pe intervalul [0, 2π], studiul funcției tangentă pe intervalul [0, 2π] − {π/2, 3π/2}; valorile funcțiilor trigonometrice pentru: 0, π/6, π/4, π/3, π/2, π, 3π/2, 2π"
+  - "Formule trigonometrice de bază: sin²x + cos²x = 1, sin(π − x) = sin x, sin(π + x) = −sin x, sin(2π − x) = −sin x, cos(π − x) = −cos x, cos(π + x) = −cos x, cos(2π − x) = cos x, sin(π/2 − x) = cos x, cos(π/2 − x) = sin x, tg(π + x) = tg x, tg(π − x) = −tg x"
+
+concepte:
+  # D1 – Logică
+- {id: logica.propozitii, domain: D1, title: "Propoziții și predicate", serves: [IX.CS.1.1, IX.CS.4.1], covers: ["D1.1"]}
+- {id: logica.operatori, domain: D1, title: "Negație, conjuncție, disjuncție", serves: [IX.CS.2.1, IX.CS.3.1], prerequisites: [logica.propozitii], covers: ["D1.1"]}
+- {id: logica.implicatie, domain: D1, title: "Implicație și echivalență", serves: [IX.CS.3.1, IX.CS.5.1], prerequisites: [logica.operatori], covers: ["D1.1"]}
+- {id: logica.cuantificatori, domain: D1, title: "Cuantificatori și negarea enunțurilor", serves: [IX.CS.4.1, IX.CS.5.1, IX.CS.6.1], prerequisites: [logica.propozitii, logica.operatori], covers: ["D1.1"]}
+  # D2 – Progresii
+- {id: progresii.aritmetice-termen, domain: D2, title: "Progresia aritmetică: rația și termenul general", serves: [IX.CS.1.2, IX.CS.2.2, IX.CS.3.2, IX.CS.4.2], covers: ["D2.1"]}
+- {id: progresii.aritmetice-suma, domain: D2, title: "Suma primilor n termeni ai unei progresii aritmetice", serves: [IX.CS.2.2, IX.CS.3.2], prerequisites: [progresii.aritmetice-termen], covers: ["D2.1"]}
+- {id: progresii.geometrice-termen, domain: D2, title: "Progresia geometrică: rația și termenul general", serves: [IX.CS.1.2, IX.CS.2.2, IX.CS.3.2, IX.CS.4.2], prerequisites: [progresii.aritmetice-termen], covers: ["D2.1"]}
+- {id: progresii.geometrice-suma, domain: D2, title: "Suma primilor n termeni ai unei progresii geometrice", serves: [IX.CS.2.2, IX.CS.3.2], prerequisites: [progresii.geometrice-termen], covers: ["D2.1"]}
+- {id: progresii.modelare, domain: D2, title: "Modelare: dobândă simplă și compusă, creșteri de populație", serves: [IX.CS.5.2, IX.CS.6.2], prerequisites: [progresii.aritmetice-suma, progresii.geometrice-suma], covers: ["D2.1"]}
+  # D3 – Geometrie analitică
+- {id: ga.reper, domain: D3, title: "Reperul cartezian și coordonatele unui punct", serves: [IX.CS.1.3, IX.CS.5.3], covers: ["D3.1"]}
+- {id: ga.distanta-mijloc, domain: D3, title: "Distanța dintre două puncte; mijlocul unui segment", serves: [IX.CS.2.3, IX.CS.3.3], prerequisites: [ga.reper], covers: ["D3.1"]}
+- {id: ga.panta, domain: D3, title: "Panta unei drepte", serves: [IX.CS.2.3, IX.CS.3.3], prerequisites: [ga.reper], covers: ["D3.2"]}
+- {id: ga.ecuatia-dreptei, domain: D3, title: "Ecuația dreptei; intersecția cu axele", serves: [IX.CS.3.3, IX.CS.4.3], prerequisites: [ga.panta], covers: ["D3.3"]}
+- {id: ga.modelare, domain: D3, title: "Modelare cu geometrie analitică", serves: [IX.CS.5.3, IX.CS.6.3], prerequisites: [ga.distanta-mijloc, ga.ecuatia-dreptei]}
+  # D4 – Funcții
+- {id: fn.dependenta-functionala, domain: D4, title: "Dependențe funcționale și lectura graficelor", serves: [IX.CS.1.4, IX.CS.2.4, IX.CS.4.4], prerequisites: [ga.reper], covers: ["D4.1"]}
+- {id: fn.afina, domain: D4, title: "Funcția afină", serves: [IX.CS.3.4], prerequisites: [fn.dependenta-functionala, ga.ecuatia-dreptei], covers: ["D4.1"]}
+- {id: fn.gradul-doi, domain: D4, title: "Funcția de gradul al doilea", serves: [IX.CS.3.4, IX.CS.5.4], prerequisites: [fn.afina], covers: ["D4.2"]}
+- {id: fn.operatii, domain: D4, title: "Funcții obținute prin înmulțire și împărțire (produs și cât cu funcții afine sau de gradul al doilea)", serves: [IX.CS.3.4, IX.CS.5.4], prerequisites: [fn.gradul-doi], covers: ["D4.3"]}
+- {id: fn.radical, domain: D4, title: "Funcția radical de ordin 2", serves: [IX.CS.3.4, IX.CS.5.4], prerequisites: [fn.dependenta-functionala], covers: ["D4.4"]}
+- {id: fn.exponentiala, domain: D4, title: "Funcția exponențială", serves: [IX.CS.3.4, IX.CS.5.4], prerequisites: [fn.dependenta-functionala, progresii.geometrice-termen], covers: ["D4.5"]}
+- {id: fn.logaritmica, domain: D4, title: "Funcția logaritmică (ln, lg)", serves: [IX.CS.3.4, IX.CS.5.4], prerequisites: [fn.exponentiala], covers: ["D4.6"]}
+- {id: fn.modelare, domain: D4, title: "Definirea unei relații funcționale din grafic", serves: [IX.CS.5.4, IX.CS.6.4], prerequisites: [fn.afina, fn.gradul-doi]}
+  # D5 – Trigonometrie
+- {id: trig.cerc, domain: D5, title: "Cercul trigonometric și măsuri de arce", serves: [IX.CS.1.5], prerequisites: [ga.reper], covers: ["D5.1"]}
+- {id: trig.valori-remarcabile, domain: D5, title: "Valori ale funcțiilor trigonometrice pentru unghiuri remarcabile", serves: [IX.CS.2.5], prerequisites: [trig.cerc], covers: ["D5.1"]}
+- {id: trig.simetrii, domain: D5, title: "Reducerea la primul cadran prin simetrii", serves: [IX.CS.4.5], prerequisites: [trig.valori-remarcabile], covers: ["D5.2"]}
+- {id: trig.formule-baza, domain: D5, title: "Identitatea fundamentală și relații între unghiuri", serves: [IX.CS.3.5], prerequisites: [trig.simetrii], covers: ["D5.2"]}
+- {id: trig.grafice, domain: D5, title: "Graficele funcțiilor sinus, cosinus, tangentă", serves: [IX.CS.5.5], prerequisites: [trig.cerc, fn.dependenta-functionala], covers: ["D5.1"]}
+- {id: trig.modelare, domain: D5, title: "Modelare cu funcții trigonometrice", serves: [IX.CS.6.5], prerequisites: [trig.grafice, trig.formule-baza]}

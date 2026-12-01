@@ -1,0 +1,98 @@
+# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a native speaker or teacher.
+schema: heurion/lesson@0.2
+lang: ro
+programme: ro-eco-cs-xii
+grade: XII
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-eco-xii-cost-oportunitate-001
+title: Costul de oportunitate
+concepts:
+- eco.u5ecoxiics-d1-1
+misconceptions:
+- id: cost-bani
+  description: Elevul crede că singurul cost al unei decizii este suma plătită.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: Ai 50 de lei și alegi să mergi la cinema în loc să cumperi o carte. Care este costul de oportunitate?
+  options:
+  - id: a
+    text: Cartea la care renunți
+  - id: b
+    text: Cei 50 de lei
+    feedback: Banii sunt costul direct; costul de oportunitate este alternativa la care renunți.
+    misconception: cost-bani
+  - id: c
+    text: Nu există niciun cost
+    feedback: Orice alegere implică renunțarea la o alternativă.
+    misconception: cost-bani
+  answer:
+    correct:
+    - a
+  on_correct: Costul de oportunitate este valoarea celei mai bune alternative la care renunți.
+- id: s2
+  type: reorder
+  phase: discover
+  serves:
+  - XII.CS.1.1
+  difficulty: 2
+  prompt: Ordonează pașii unei decizii de cumpărare cu atenție la costul de oportunitate.
+  items:
+  - id: e1
+    text: Stabilești banii disponibili
+  - id: e2
+    text: Identifici alternativele posibile
+  - id: e3
+    text: Compari ce câștigi și ce pierzi la fiecare
+  - id: e4
+    text: Alegi și accepți renunțarea la celelalte
+  answer:
+    order:
+    - e1
+    - e2
+    - e3
+    - e4
+  on_correct: Evaluarea alternativelor precede alegerea.
+- id: s3
+  type: explain
+  phase: formalize
+  serves:
+  - XII.CS.1.1
+  prompt: Resursele sunt limitate, deci orice alegere înseamnă renunțare. **Costul de oportunitate** este valoarea celei mai bune alternative sacrificate; el nu se reduce la suma de bani plătită.
+- id: s4
+  type: choice
+  phase: transfer
+  serves:
+  - XII.CS.1.1
+  difficulty: 1
+  prompt: O firmă folosește un teren al ei ca parcare, deși l-ar fi putut închiria cu 10 000 de lei pe an. Care este costul de oportunitate al folosirii terenului ca parcare?
+  options:
+  - id: a
+    text: 0 lei, pentru că terenul este proprietatea firmei, deci nu plătește nimic
+    feedback: Chiar dacă firma nu plătește nimic, renunță la venitul din închiriere.
+    misconception: cost-bani
+  - id: b
+    text: 10 000 de lei pe an, chiria la care firma renunță
+  - id: c
+    text: Costul amenajării și întreținerii parcării
+    feedback: Amenajarea este un cost direct; costul de oportunitate este alternativa sacrificată.
+  answer:
+    correct:
+    - b
+  on_correct: 'Costul de oportunitate este valoarea celei mai bune alternative sacrificate: aici, chiria pierdută.'
+  review_card: true
+serves:
+- XII.CS.1.1
