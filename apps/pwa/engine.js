@@ -70,6 +70,26 @@
     const pts = [[2, 3, 5, 7], [3, 5, 2, 1.5], [-2, 1, 4, 6], [5, 7, 3, 2], [1.5, 2.5, 3.5, 4.5]];
     return pts.every(p => { const v = {}; vars.forEach((n, i) => v[n] = p[i % p.length] + Math.floor(i / p.length)); const x = a(v), y = b(v); return isFinite(x) && isFinite(y) ? Math.abs(x - y) <= 1e-7 * Math.max(1, Math.abs(y)) : false; });
   }
+  // Text normalisation (spec 04 §4.4): trim, collapse spaces, NFC, case folding, optional diacritics folding; cedilla = comma-below.
+  function norm(x, o) {
+    o = o || {}; let v = String(x == null ? "" : x).normalize("NFC").replace(/ş/g, "ș").replace(/Ş/g, "Ș").replace(/ţ/g, "ț").replace(/Ţ/g, "Ț").replace(/\s+/g, " ").trim();
+    if (o.case !== "strict") v = v.toLowerCase();
+    if (o.diacritics === "ignore") v = v.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[șț]/g, c => c === "ș" ? "s" : "t");
+    return v;
+  }
+  const near = (g, w, tol) => isFinite(g) && Math.abs(g - w) <= (tol || 0) + 1e-9;
+  function checkWidget(step, resp) {
+    const a = step.answer || {};
+    if (step.type === "plot" && a.kind === "points") {
+      const want = a.value || [], tol = (step.props && step.props.tolerance) || 0, got = resp || [];
+      return {ok: got.length === want.length && want.every(w => got.some(g => near(g[0], w[0], tol) && near(g[1], w[1], tol)))};
+    }
+    if (step.type === "plot" && a.kind === "function") {
+      const v = a.value || {}, tol = (step.props && step.props.tolerance) || 0, g = resp || {};
+      return {ok: near(g.m, v.m, tol) && near(g.b, v.b, tol)};
+    }
+    return {ok: near(Number(resp), a.value, a.tolerance)};
+  }
   // ---- step checking. Every checker returns {ok, feedback?} ----
   const sameSet = (a, b) => a.length === b.length && a.every(x => b.includes(x));
   function check(step, resp) {
@@ -95,6 +115,15 @@
       case "reorder": return {ok: JSON.stringify(resp) === JSON.stringify(ans.order)};
       case "categorize": return {ok: Object.keys(ans.assign || {}).every(k => resp && resp[k] === ans.assign[k])};
       case "match": return {ok: (ans.pairs || []).every(p => resp && resp[p.left] === p.right)};
+      case "fill": {
+        const r = resp || {};
+        const bad = (ans.blanks || []).filter(b => b.numeric ? !numEq(parseNum(r[b.id]), Number((b.accept || [])[0]), b.tolerance) : !(b.accept || []).some(x => norm(x, {case: "ignore", diacritics: "ignore"}) === norm(r[b.id], {case: "ignore", diacritics: "ignore"})));
+        return {ok: !bad.length};
+      }
+      case "text": return {ok: (ans.accept || []).some(x => norm(x, ans) === norm(resp, ans))};
+      case "select-text": return {ok: sameSet(resp || [], ans.select || [])};
+      case "hotspot": return {ok: sameSet(resp || [], ans.regions || [])};
+      case "manipulate": case "plot": return "answer" in step ? checkWidget(step, resp) : {ok: true};
       default: return {ok: true};
     }
   }
@@ -108,6 +137,12 @@
       case "reorder": return ans.order;
       case "categorize": return ans.assign;
       case "match": { const m = {}; (ans.pairs || []).forEach(p => m[p.left] = p.right); return m; }
+      case "fill": { const m = {}; (ans.blanks || []).forEach(b => m[b.id] = b.accept[0]); return m; }
+      case "text": return (ans.accept || [""])[0];
+      case "select-text": return ans.select;
+      case "hotspot": return ans.regions;
+      case "manipulate": return "answer" in step ? ans.value : null;
+      case "plot": return ans.kind === "points" || ans.kind === "function" ? ans.value : null;
       default: return null;
     }
   }
@@ -137,6 +172,6 @@
     return {box, due: now + GAP[box] * DAY};
   }
   const reviewDue = (cards, now) => Object.keys(cards).filter(k => cards[k].due <= now).sort((a, b) => cards[a].due - cards[b].due);
-  root.AhaEngine = {tex, parseNum, numEq, exprEq, check, solve, shuffled, segments, reviewNew, reviewGrade, reviewDue};
+  root.AhaEngine = {norm, tex, parseNum, numEq, exprEq, check, solve, shuffled, segments, reviewNew, reviewGrade, reviewDue};
   if (typeof module !== "undefined") module.exports = root.AhaEngine;
 })(typeof self !== "undefined" ? self : globalThis);

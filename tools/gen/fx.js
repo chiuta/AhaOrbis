@@ -2,7 +2,7 @@
 (function(){
  var root=document.documentElement,btns=[].slice.call(document.querySelectorAll('.tt'));
  function cur(){return root.getAttribute('data-theme')==='dark'?'dark':'light'}
- function paint(){var d=cur()==='dark';btns.forEach(function(b){var l=b.getAttribute(d?'data-l':'data-d');b.textContent=(d?'\u2600 ':'\u263E ')+l;b.setAttribute('aria-label',l)})}
+ function paint(){var d=cur()==='dark';btns.forEach(function(b){var l=b.getAttribute(d?'data-l':'data-d');b.textContent=d?'\u2600':'\u263E';var sp=document.createElement('span');sp.className='tl';sp.textContent=' '+l;b.appendChild(sp);b.setAttribute('aria-label',l)})}
  var t=null;try{t=localStorage.getItem('ahaorbis-theme')}catch(e){}
  if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
  root.setAttribute('data-theme',t);paint();

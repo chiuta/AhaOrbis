@@ -7,6 +7,8 @@ const T = {
   en: {home: "Disciplines", search: "Search a lesson", results: "%n results", more: "Showing the first 50.", start: "Start", next: "Continue", check: "Check", ok: "Correct. ", no: "Not yet. ", hint: "Hint", done: "Lesson finished", score: "First-try score", back: "Back", lessons: "lessons", foot: "Local, no account, no tracking. Draft: AI-written, unreviewed lessons.", ans: "Your answer", skip: "Skip", up: "Move up", down: "Move down", pick: "choose…", nextLesson: "Next lesson", completed: "done", reset: "Reset progress", resetq: "Delete all progress on this device?", min: "min", steps: "steps", empty: "No lesson matches.", multi: "More than one answer is correct.", order: "Your order", show: "Show answer", right: "Correct answer: ", grade: "Grade", dark: "Dark theme", light: "Light theme", review: "Review", hero1: "Learn by discovering, one step at a time", hero2: "Interactive lessons following the Romanian school curriculum. Free, offline, no tracking.", iamL: "I'm a learner", iamT: "I'm a parent or teacher", why: "Why?", cont: "Continue", good: "That's it! ", exit: "Leave lesson", sparks: "points", cd1: "Color half of the shape.", cd2: "Write a recursive function.", cd3: "Complete the expression.", cd4: "How many marbles make a volume of 40?", cd5: "Put the steps in order.", cd6: "When is sin(x) equal to −1?", cd7: "Find the missing angle.", reviewDue: "%n cards to review now", reviewNone: "Review cards appear here after you finish lessons that have them.", listen: "Listen", stopl: "Stop", transcript: "Transcript", media: "Media", reviewDone: "Review finished", cards: "cards"},
 };
 let lang = (navigator.language || "ro").startsWith("en") ? "en" : "ro", idx = null; const cache = {};
+Object.assign(T.ro, {pts: "Puncte puse", gridhelp: "Atinge grila sau folosește săgețile; Enter pune sau scoate un punct.", sliderL: "Valoare", slope: "Panta m", icpt: "Termenul liber b", tapreg: "Atinge zona potrivită din imagine.", drag: "Trage pentru a muta", tapw: "Atinge cuvintele potrivite.", fillh: "Completează spațiile.", line: "Dreapta ta", yours: "Răspunsul tău"});
+Object.assign(T.en, {pts: "Points placed", gridhelp: "Tap the grid or use the arrow keys; Enter adds or removes a point.", sliderL: "Value", slope: "Slope m", icpt: "Intercept b", tapreg: "Tap the matching area of the image.", drag: "Drag to move", tapw: "Tap the matching words.", fillh: "Fill in the blanks.", line: "Your line", yours: "Your answer"});
 const t = k => T[lang][k], tx = s => E.tex(s);
 const store = {
   get() { try { return JSON.parse(localStorage.getItem("ahaorbis.progress") || "{}"); } catch (_) { return {}; } },
@@ -136,7 +138,7 @@ function run(l, nextL, code) {
     const foot = el("div", {class: "pfoot"});
     card.classList.add("pframe");
     main.append(el("div", {class: "ptop"}, el("h1", {class: "sr"}, l.title), btn("\u2715", () => (code ? discipline(code) : home()), "ghost px", {"aria-label": t("exit"), title: t("exit")}), el("progress", {max: l.steps.length, value: i, "aria-label": `${l.title} ${i + 1}/${l.steps.length}`}), el("span", {class: "spk"}, `${score * 15} \u2726`)), card, foot, el("div", {class: "mascot", "aria-hidden": "true"}), bub);
-    card.append(paras(s.prompt), mediaBlock(s)); const lb = listenBtn(s, s._lang || l.lang); if (lb) card.append(lb);
+    card.append(paras(s.prompt), s.type === "hotspot" ? "" : mediaBlock(s)); const lb = listenBtn(s, s._lang || l.lang); if (lb) card.append(lb);
     let tried = false, hint = 0;
     const go = () => { i++; step(); };
     const finish = r => {
@@ -162,8 +164,10 @@ function run(l, nextL, code) {
     } else if (s.type === "reorder") {
       const items = Object.fromEntries(s.items.map(x => [x.id, x.text]));
       let order = E.shuffled(s.items.map(x => x.id), l.id + s.id); if (JSON.stringify(order) === JSON.stringify(s.answer.order)) order.push(order.shift());
-      const ol = el("ol", {class: "ord"}), draw = () => { ol.replaceChildren(); order.forEach((id, k) => { ol.append(el("li", {}, el("span", {}, inl(items[id])), btn("↑", () => { if (k > 0) { [order[k - 1], order[k]] = [order[k], order[k - 1]]; draw(); } }, "sq"), btn("↓", () => { if (k < order.length - 1) { [order[k + 1], order[k]] = [order[k], order[k + 1]]; draw(); } }, "sq"))); ol.querySelectorAll("button")[k * 2].setAttribute("aria-label", t("up")); ol.querySelectorAll("button")[k * 2 + 1].setAttribute("aria-label", t("down")); }); };
-      draw(); card.append(el("p", {class: "sm"}, t("order")), ol); foot.append(checkBtn(() => order)); extras();
+      const ol = el("ol", {class: "ord"}), draw = () => { ol.replaceChildren(); order.forEach((id, k) => { ol.append(el("li", {"data-id": id}, el("span", {class: "grip", "aria-hidden": "true"}, "\u283F"), el("span", {class: "ot"}, inl(items[id])), btn("↑", () => { if (k > 0) { [order[k - 1], order[k]] = [order[k], order[k - 1]]; draw(); } }, "sq"), btn("↓", () => { if (k < order.length - 1) { [order[k + 1], order[k]] = [order[k], order[k + 1]]; draw(); } }, "sq"))); ol.querySelectorAll("button")[k * 2].setAttribute("aria-label", t("up")); ol.querySelectorAll("button")[k * 2 + 1].setAttribute("aria-label", t("down")); }); };
+      draw();
+      ol.addEventListener("pointerdown", e => { const h = e.target.closest(".grip"); if (!h) return; e.preventDefault(); const id = h.parentNode.dataset.id; const mv = ev => { const lis = [...ol.children]; let k = lis.findIndex(li => ev.clientY < li.getBoundingClientRect().top + li.offsetHeight / 2); if (k < 0) k = lis.length - 1; const from = order.indexOf(id); if (k !== from) { order.splice(k, 0, order.splice(from, 1)[0]); draw(); ol.querySelector(`[data-id="${id}"]`).classList.add("dragging"); } }; const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); const d = ol.querySelector(".dragging"); if (d) d.classList.remove("dragging"); }; document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up); h.parentNode.classList.add("dragging"); });
+      card.append(el("p", {class: "sm"}, t("order") + " · " + t("drag")), ol); foot.append(checkBtn(() => order)); extras();
     } else if (s.type === "categorize") {
       const resp = {};
       s.items.forEach(it => { const sel = el("select", {"aria-label": tx(it.text)}); sel.append(el("option", {value: ""}, t("pick"))); s.categories.forEach(c => sel.append(el("option", {value: c.id}, tx(c.text)))); sel.onchange = () => { resp[it.id] = sel.value; }; card.append(el("div", {class: "row"}, el("span", {}, tx(it.text)), sel)); });
@@ -172,9 +176,95 @@ function run(l, nextL, code) {
       const resp = {}, rights = E.shuffled(s.right.map(x => x.id), l.id + s.id), rt = Object.fromEntries(s.right.map(x => [x.id, x.text]));
       s.left.forEach(it => { const sel = el("select", {"aria-label": tx(it.text)}); sel.append(el("option", {value: ""}, t("pick"))); rights.forEach(id => sel.append(el("option", {value: id}, tx(rt[id])))); sel.onchange = () => { resp[it.id] = sel.value; }; card.append(el("div", {class: "row"}, el("span", {}, tx(it.text)), sel)); });
       foot.append(checkBtn(() => resp)); extras();
+    } else if (s.type === "fill") {
+      const resp = {}; card.append(el("p", {class: "sm"}, t("fillh"))); const pr = el("p", {class: "pr fillp"});
+      String(s.text).split(/\{\{([a-z0-9-]+)\}\}/).forEach((part, k) => { if (k % 2 === 0) pr.append(inl(part)); else { const b = (s.answer.blanks || []).find(x => x.id === part) || {}; const inp = el("input", {type: "text", class: "blank", size: Math.max(4, Math.min(14, Math.max(...(b.accept || ["x"]).map(a => String(a).length)) + 2)), autocomplete: "off", "aria-label": t("ans") + " " + (k + 1) / 2}); inp.oninput = () => { resp[part] = inp.value; }; pr.append(inp); } });
+      card.append(pr); foot.append(checkBtn(() => resp)); extras();
+    } else if (s.type === "text") {
+      const inp = el("input", {type: "text", autocomplete: "off", "aria-label": t("ans")}); inp.onkeydown = e => { if (e.key === "Enter") finish(E.check(s, inp.value)); };
+      card.append(inp); foot.append(checkBtn(() => inp.value)); extras();
+    } else if (s.type === "select-text") {
+      const picked = new Set(), box = el("p", {class: "pr toks"}); card.append(el("p", {class: "sm"}, t("tapw")));
+      s.tokens.forEach(tk => { const b = btn(tx(tk.text), () => { picked.has(tk.id) ? picked.delete(tk.id) : picked.add(tk.id); b.setAttribute("aria-pressed", String(picked.has(tk.id))); }, "tok", {"aria-pressed": "false"}); box.append(b, " "); });
+      card.append(box); foot.append(checkBtn(() => [...picked])); extras();
+    } else if (s.type === "hotspot") {
+      const sel = new Set(); card.append(el("p", {class: "sm"}, t("tapreg")), hotspotNode(s, sel, id => { sel.has(id) ? sel.delete(id) : sel.add(id); }));
+      foot.append(checkBtn(() => [...sel])); extras();
+    } else if ((s.type === "manipulate" || s.type === "plot") && ["slider.number", "numberline.point", "graph.points", "graph.line"].includes(s.widget)) {
+      const w = widget(s, () => {}); card.append(w.node);
+      if ("answer" in s) { foot.append(checkBtn(() => w.get())); extras(); } else foot.append(btn(t("cont"), go, "go"));
     } else { foot.append(btn(t("cont"), go, "go")); }
   };
   step();
+}
+
+// ---- interactive widgets (spec 05 §5.6): slider.number, numberline.point, graph.points, graph.line. All keyboard operable.
+const NS = "http://www.w3.org/2000/svg";
+const sv = (tag, a = {}, ...k) => { const e = document.createElementNS(NS, tag); for (const [x, v] of Object.entries(a)) e.setAttribute(x, v); for (const c of k) if (c != null) e.append(c); return e; };
+const fmtN = n => String(Math.round(n * 1000) / 1000).replace(".", lang === "ro" ? "," : ".");
+function wSlider(p, line, on) {
+  const min = +p.min, max = +p.max, step = +(p.step || 1); let v = p.start != null ? +p.start : min;
+  const out = el("output", {class: "big", "aria-live": "off"}), unit = p.unit ? " " + p.unit : "";
+  const inp = el("input", {type: "range", min, max, step, value: v, "aria-label": tx(p.label || t("sliderL"))});
+  const svg = sv("svg", {viewBox: "0 0 100 18", class: "wnl", "aria-hidden": "true"}), X = x => 5 + 90 * (x - min) / (max - min);
+  const nt = Math.min(10, Math.round((max - min) / step)); svg.append(sv("line", {x1: 5, x2: 95, y1: 9, y2: 9, class: "ax"}));
+  for (let k = 0; k <= nt; k++) { const x = min + (max - min) * k / nt; svg.append(sv("line", {x1: X(x), x2: X(x), y1: 6.5, y2: 11.5, class: "ax"}), sv("text", {x: X(x), y: 17, "text-anchor": "middle", class: "tk"}, document.createTextNode(fmtN(x)))); }
+  const fill = sv("rect", {x: 5, y: 7.5, height: 3, rx: 1.5, class: "wf"}), dot = sv("circle", {cy: 9, r: 3.2, class: "wd"});
+  if (!line) svg.append(fill); svg.append(dot);
+  const draw = () => { out.textContent = fmtN(v) + unit; fill.setAttribute("width", Math.max(0, X(v) - 5)); dot.setAttribute("cx", X(v)); inp.value = v; inp.setAttribute("aria-valuetext", out.textContent); };
+  const set = x => { v = Math.min(max, Math.max(min, Math.round((x - min) / step) * step + min)); v = Math.round(v * 1e6) / 1e6; draw(); on(); };
+  inp.oninput = () => set(+inp.value);
+  let dr = false; const at = e => { const r = svg.getBoundingClientRect(); return min + (max - min) * Math.min(1, Math.max(0, ((e.clientX - r.left) / r.width * 100 - 5) / 90)); };
+  svg.onpointerdown = e => { dr = true; svg.setPointerCapture(e.pointerId); set(at(e)); }; svg.onpointermove = e => { if (dr) set(at(e)); }; svg.onpointerup = () => { dr = false; };
+  draw();
+  return {node: el("div", {class: "widget"}, out, svg, inp), get: () => v};
+}
+function gridBox(p) {
+  const x0 = +(p.xmin != null ? p.xmin : -5), x1 = +(p.xmax != null ? p.xmax : 5), y0 = +(p.ymin != null ? p.ymin : -5), y1 = +(p.ymax != null ? p.ymax : 5), u = 20, pad = 16;
+  const W = (x1 - x0) * u + 2 * pad, H = (y1 - y0) * u + 2 * pad, X = x => pad + (x - x0) * u, Y = y => pad + (y1 - y) * u;
+  const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, class: "wgraph"});
+  for (let x = x0; x <= x1; x++) { svg.append(sv("line", {x1: X(x), x2: X(x), y1: Y(y1), y2: Y(y0), class: x === 0 ? "ax" : "gl"})); if (x && (x1 - x0) <= 20) svg.append(sv("text", {x: X(x), y: Y(0) + 11, "text-anchor": "middle", class: "tk"}, document.createTextNode(x))); }
+  for (let y = y0; y <= y1; y++) { svg.append(sv("line", {x1: X(x0), x2: X(x1), y1: Y(y), y2: Y(y), class: y === 0 ? "ax" : "gl"})); if (y && (y1 - y0) <= 20) svg.append(sv("text", {x: X(0) - 4, y: Y(y) + 3, "text-anchor": "end", class: "tk"}, document.createTextNode(y))); }
+  return {svg, x0, x1, y0, y1, u, X, Y, W, H, pad};
+}
+function wPoints(p, on) {
+  const g = gridBox(p), pts = [], cur = {x: Math.round((g.x0 + g.x1) / 2), y: Math.round((g.y0 + g.y1) / 2)}, max = p.count ? +p.count : 99;
+  const layer = sv("g"), cs = sv("rect", {width: 12, height: 12, rx: 3, class: "cur"}), list = el("p", {class: "sm", "aria-live": "polite"});
+  g.svg.append(layer, cs); g.svg.setAttribute("tabindex", "0"); g.svg.setAttribute("role", "application"); g.svg.setAttribute("aria-label", t("gridhelp"));
+  const draw = () => { layer.replaceChildren(...pts.map(q => sv("circle", {cx: g.X(q[0]), cy: g.Y(q[1]), r: 5, class: "pt"}))); cs.setAttribute("x", g.X(cur.x) - 6); cs.setAttribute("y", g.Y(cur.y) - 6); list.textContent = t("pts") + ": " + (pts.map(q => `(${q[0]}; ${q[1]})`).join("  ") || "–"); };
+  const tog = (x, y) => { const k = pts.findIndex(q => q[0] === x && q[1] === y); if (k >= 0) pts.splice(k, 1); else { pts.push([x, y]); if (pts.length > max) pts.shift(); } cur.x = x; cur.y = y; draw(); on(); };
+  g.svg.onpointerdown = e => { const r = g.svg.getBoundingClientRect(), k = g.W / r.width, x = Math.round(((e.clientX - r.left) * k - g.pad) / g.u + g.x0), y = Math.round(g.y1 - ((e.clientY - r.top) * k - g.pad) / g.u); if (x >= g.x0 && x <= g.x1 && y >= g.y0 && y <= g.y1) tog(x, y); };
+  g.svg.onkeydown = e => { const d = {ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1]}[e.key]; if (d) { e.preventDefault(); cur.x = Math.min(g.x1, Math.max(g.x0, cur.x + d[0])); cur.y = Math.min(g.y1, Math.max(g.y0, cur.y + d[1])); draw(); list.textContent = `(${cur.x}; ${cur.y})`; } else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); tog(cur.x, cur.y); } };
+  draw();
+  return {node: el("div", {class: "widget"}, g.svg, list), get: () => pts.map(q => q.slice())};
+}
+function wLine(p, on) {
+  const g = gridBox(p), r = {m: p.m0 != null ? +p.m0 : 1, b: p.b0 != null ? +p.b0 : 0}, ln = sv("line", {class: "ln"}), out = el("output", {class: "big"});
+  (p.marks || []).forEach(q => g.svg.append(sv("circle", {cx: g.X(q[0]), cy: g.Y(q[1]), r: 4.5, class: "mk"})));
+  g.svg.append(ln);
+  const draw = () => { const a = g.x0 - 1, b = g.x1 + 1; ln.setAttribute("x1", g.X(a)); ln.setAttribute("x2", g.X(b)); ln.setAttribute("y1", g.Y(r.m * a + r.b)); ln.setAttribute("y2", g.Y(r.m * b + r.b)); out.textContent = `y = ${fmtN(r.m)}·x ${r.b < 0 ? "−" : "+"} ${fmtN(Math.abs(r.b))}`; };
+  const mk = (key, lab, lo, hi, st) => { const i = el("input", {type: "range", min: lo, max: hi, step: st, value: r[key], "aria-label": t(lab)}); i.oninput = () => { r[key] = +i.value; draw(); on(); }; return el("label", {class: "sl"}, el("span", {}, t(lab)), i); };
+  draw();
+  return {node: el("div", {class: "widget"}, out, g.svg, mk("m", "slope", p.mmin != null ? p.mmin : -5, p.mmax != null ? p.mmax : 5, p.mstep || 0.5), mk("b", "icpt", p.bmin != null ? p.bmin : g.y0, p.bmax != null ? p.bmax : g.y1, p.bstep || 1)), get: () => ({m: r.m, b: r.b})};
+}
+function widget(s, on) {
+  const w = s.widget || "", p = s.props || {};
+  if (w === "slider.number") return wSlider(p, false, on);
+  if (w === "numberline.point") return wSlider(p, true, on);
+  if (w === "graph.points") return wPoints(p, on);
+  if (w === "graph.line") return wLine(p, on);
+  return null;
+}
+function hotspotNode(s, sel, onTog) {
+  const m = (s.media || []).find(x => x.id === s.image); if (!m) return el("p", {}, "?");
+  const svg = sv("svg", {viewBox: "0 0 100 100", preserveAspectRatio: "none", class: "hot"});
+  s.regions.forEach(r => {
+    const c = r.coords, sh = r.shape === "rect" ? sv("rect", {x: c[0], y: c[1], width: c[2], height: c[3]}) : r.shape === "circle" ? sv("circle", {cx: c[0], cy: c[1], r: c[2]}) : sv("polygon", {points: c.reduce((a, v, k) => a + (k % 2 ? "," : " ") + v, "").trim()});
+    sh.setAttribute("class", "reg"); sh.setAttribute("tabindex", "0"); sh.setAttribute("role", "button"); sh.setAttribute("aria-label", tx(r.label)); sh.setAttribute("aria-pressed", "false");
+    const f = () => { onTog(r.id); sh.setAttribute("aria-pressed", String(sel.has(r.id))); sh.classList.toggle("on", sel.has(r.id)); };
+    sh.onclick = f; sh.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); f(); } }; svg.append(sh);
+  });
+  return el("div", {class: "hotwrap"}, el("img", {src: m.src, alt: m.alt || ""}), svg);
 }
 const theme = () => document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
 function themeLabel() { const b = $("#theme"), d = theme() === "dark"; b.textContent = (d ? "\u2600 " : "\u263E ") + t(d ? "light" : "dark"); b.setAttribute("aria-label", t(d ? "light" : "dark")); }

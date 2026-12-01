@@ -1,0 +1,159 @@
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# EXAMPLE LESSON showing the interactive step types (slider, number line, graph points, graph line, fill, text, select-text, hotspot) (see spec/04-content-format.md).
+# It is NOT releasable: no reviewer, not piloted.
+# It is a draft written to exercise the schema and has NOT been teacher-reviewed.
+schema: ahaorbis/lesson@0.2
+id: ro-mat-ix-interactiv-001
+title: "Progresii în mișcare: cursor, grafic și atingere"
+lang: ro
+programme: ro-mat-tc-ix
+grade: IX
+concepts: [progresii.aritmetice-termen]   # the sum (s6) is only a teaser; its own lesson will teach progresii.aritmetice-suma
+serves: [IX.CS.1.2, IX.CS.2.2, IX.CS.3.2, IX.CS.4.2]
+estimated_minutes: 10
+status: draft
+authors:
+- {name: "Exemplu (schiță)", role: "autor"}
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+
+misconceptions:
+- id: off-by-one-n
+  description: "Elevul numără n salturi în loc de n−1 între primul termen și al n-lea."
+
+steps:
+- id: s1
+  type: manipulate
+  phase: hook
+  serves: [IX.CS.1.2]
+  difficulty: 1
+  widget: slider.number
+  props: {min: 1, max: 15, step: 1, start: 1, label: "Numărul rândului"}
+  prompt: |
+    Primul rând al unei săli are 12 locuri, iar fiecare rând următor are cu 2 mai multe.
+
+    Mută cursorul la **rândul care are 30 de locuri**.
+  answer: {value: 10, tolerance: 0}
+  hints:
+  - "De la 12 la 30 sunt 18 locuri în plus. Câte salturi de câte 2 încap în 18?"
+  on_correct: "Rândul 10: $12 + 9 \\cdot 2 = 30$. Nouă salturi, nu zece."
+
+- id: s2
+  type: plot
+  phase: discover
+  serves: [IX.CS.2.2]
+  difficulty: 2
+  widget: graph.points
+  props: {xmin: 0, xmax: 6, ymin: 0, ymax: 8, count: 3}
+  prompt: |
+    Progresia $2, 4, 6, \\dots$ are $a_1 = 2$, $a_2 = 4$, $a_3 = 6$.
+
+    Pune pe grilă cele trei puncte $(n, a_n)$ pentru $n = 1, 2, 3$.
+  answer: {kind: points, value: [[1, 2], [2, 4], [3, 6]]}
+  hints:
+  - "Primul punct este $(1; 2)$. Ce se întâmplă cu înălțimea când $n$ crește cu 1?"
+  on_correct: "Punctele stau pe o dreaptă: într-o progresie aritmetică, termenii cresc cu aceeași rație."
+
+- id: s3
+  type: plot
+  phase: discover
+  serves: [IX.CS.3.2]
+  difficulty: 3
+  widget: graph.line
+  props: {xmin: -2, xmax: 6, ymin: -2, ymax: 12, m0: 1, b0: 0, mmin: -3, mmax: 4, mstep: 1, bmin: -2, bmax: 6, bstep: 1, marks: [[0, 1], [2, 5]]}
+  prompt: |
+    Dreapta trebuie să treacă prin cele două puncte portocalii, $(0; 1)$ și $(2; 5)$.
+
+    Reglează panta $m$ și termenul liber $b$ până când dreapta le atinge pe amândouă.
+  answer: {kind: function, value: {m: 2, b: 1}}
+  hints:
+  - "Din punctul $(0; 1)$ la $(2; 5)$ urci 4 unități pe 2 unități spre dreapta. Cât urci pe 1 unitate?"
+  on_correct: "Dreapta $y = 2x + 1$: panta 2 este chiar rația, iar $b = 1$ este valoarea de la $x = 0$."
+
+- id: s4
+  type: fill
+  phase: formalize
+  serves: [IX.CS.1.2]
+  difficulty: 2
+  text: "Într-o progresie aritmetică cu $a_1 = 3$ și rația $r = 4$ avem $a_2 = {{a}}$ și $a_3 = {{b}}$."
+  blanks: [{id: a}, {id: b}]
+  prompt: "Completează termenii."
+  answer:
+    blanks:
+    - {id: a, accept: ["7"], numeric: true}
+    - {id: b, accept: ["11"], numeric: true}
+  on_correct: "Fiecare termen se obține adăugând rația la precedentul: $3 + 4 = 7$, $7 + 4 = 11$."
+
+- id: s5
+  type: select-text
+  phase: formalize
+  serves: [IX.CS.1.2]
+  difficulty: 1
+  prompt: "Atinge cuvântul care numește diferența constantă dintre doi termeni consecutivi."
+  tokens:
+  - {id: t1, text: "Diferența"}
+  - {id: t2, text: "constantă"}
+  - {id: t3, text: "dintre"}
+  - {id: t4, text: "doi"}
+  - {id: t5, text: "termeni"}
+  - {id: t6, text: "consecutivi"}
+  - {id: t7, text: "se"}
+  - {id: t8, text: "numește"}
+  - {id: t9, text: "rația"}
+  answer: {select: [t9]}
+  on_correct: "Rația $r$ este diferența $a_{n+1} - a_n$, aceeași pentru orice $n$."
+
+- id: s6
+  type: hotspot
+  phase: transfer
+  serves: [IX.CS.2.2]
+  difficulty: 1
+  alt_text: "Desenul arată cinci rânduri de scaune, cu 12, 14, 16, 18 și 20 de locuri, de sus în jos."
+  media:
+  - id: randuri-sala
+    kind: image
+    src: assets/ro-mat-ix-interactiv-001/randuri-sala.svg
+    alt: "Cinci rânduri de scaune, de sus în jos: 12, 14, 16, 18 și 20 de locuri. Fiecare rând are cu două scaune mai mult decât cel de deasupra."
+    license: CC-BY-SA-4.0
+    source: "Original work by AhaOrbis contributors, drawn for the progressions lessons"
+    attribution: "AhaOrbis contributors, CC BY-SA 4.0"
+  image: randuri-sala
+  regions:
+  - {id: r1, label: "Rândul 1", shape: rect, coords: [0, 16, 100, 11]}
+  - {id: r2, label: "Rândul 2", shape: rect, coords: [0, 31, 100, 11]}
+  - {id: r3, label: "Rândul 3", shape: rect, coords: [0, 46, 100, 11]}
+  - {id: r4, label: "Rândul 4", shape: rect, coords: [0, 61, 100, 11]}
+  - {id: r5, label: "Rândul 5", shape: rect, coords: [0, 76, 100, 11]}
+  prompt: "Atinge rândul care are **20 de locuri**."
+  answer: {regions: [r5]}
+  on_correct: "Rândul 5 are $12 + 4 \\cdot 2 = 20$ locuri."
+
+- id: s7
+  type: manipulate
+  phase: transfer
+  serves: [IX.CS.1.2]
+  difficulty: 3
+  review_card: true
+  widget: numberline.point
+  props: {min: -10, max: 20, step: 1, start: 0, label: "Valoarea lui a₇"}
+  prompt: |
+    O progresie aritmetică are $a_1 = -4$ și rația $r = 3$.
+
+    Pune punctul pe axă la valoarea lui $a_7$.
+  answer: {value: 14, tolerance: 0}
+  hints:
+  - "De la $a_1$ la $a_7$ sunt 6 salturi de câte 3."
+  on_correct: "$a_7 = -4 + 6 \\cdot 3 = 14$."
+  on_wrong:
+  - {match: 17, misconception: off-by-one-n, feedback: "Ai numărat șapte salturi; între $a_1$ și $a_7$ sunt doar șase."}
+
+- id: s8
+  type: text
+  phase: transfer
+  serves: [IX.CS.4.2]
+  difficulty: 2
+  prompt: "Cum se numește un șir în care diferența dintre doi termeni consecutivi este mereu aceeași? (două cuvinte)"
+  answer: {accept: ["progresie aritmetică"], diacritics: ignore, case: ignore}
+  on_correct: "Exact: progresie aritmetică."
