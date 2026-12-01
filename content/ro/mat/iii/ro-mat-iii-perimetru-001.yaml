@@ -54,6 +54,8 @@ steps:
 - id: s3
   type: explain
   phase: formalize
+  puzzle:
+    kind: geoboard
   serves:
   - III.CS.3.2
   prompt: '**Perimetrul** unei figuri este suma lungimilor laturilor ei. La dreptunghi: $2 \cdot (L + l)$. La pătrat: $4 \cdot l$.'
