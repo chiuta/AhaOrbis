@@ -39,5 +39,9 @@ if (E.reviewDue({a: {box: 1, due: 5}, b: {box: 1, due: 1}, c: {box: 1, due: 99}}
   if (E.stars(5, 5) !== 3 || E.stars(4, 5) !== 2 || E.stars(2, 5) !== 1 || E.stars(0, 5) !== 0 || E.stars(0, 0) !== 0) { console.log("FAIL stars"); bad++; }
   if (E.lessonXp(5, 5) !== 70 || E.lessonXp(3, 5) !== 58) { console.log("FAIL xp"); bad++; }
   if (E.badges({lessons: 1, streak: 3, xp: 0, aces: 0, reviews: 0}).join() !== "first,s3") { console.log("FAIL badges"); bad++; } }
+{ const c = E.famEnc("C", {n: "Familia Ionescu", g: 200, s: "2026-11-30"}), r = E.famEnc("R", {n: "Ana", x: 55, s: "2026-11-30"});
+  const dc = E.famDec("C", c), dr = E.famDec("R", r);
+  if (!dc || dc.n !== "Familia Ionescu" || dc.g !== 200 || !dr || dr.x !== 55 || E.famDec("C", r) || E.famDec("R", c) || E.famDec("C", "AHA-C.@@@@") || E.famDec("R", E.famEnc("R", {n: "x", x: -1, s: "2026-11-30"})) || E.famDec("R", E.famEnc("R", {n: "x", x: 1, s: "bad"}))) { console.log("FAIL family codes"); bad++; }
+  const dd = {}; dd["2026-11-30"] = 10; dd["2026-12-02"] = 20; dd["2026-12-07"] = 99; if (E.weekXp(dd, "2026-11-30") !== 30) { console.log("FAIL weekXp"); bad++; } }
 console.log(`lessons ${lessons}, steps ${steps}, failures ${bad}`);
 process.exit(bad ? 1 : 0);

@@ -182,6 +182,20 @@
   const BADGES = [["first", s => s.lessons >= 1], ["five", s => s.lessons >= 5], ["twenty", s => s.lessons >= 20], ["s3", s => s.streak >= 3], ["s7", s => s.streak >= 7], ["s30", s => s.streak >= 30], ["xp500", s => s.xp >= 500], ["xp2000", s => s.xp >= 2000], ["ace", s => s.aces >= 1], ["ace10", s => s.aces >= 10], ["rev", s => s.reviews >= 10]];
   const badges = st => BADGES.filter(b => b[1](st)).map(b => b[0]);
   const BADGE_IDS = BADGES.map(b => b[0]);
-  root.AhaEngine = {dayKey, dayAt, streak, level, stars, lessonXp, badges, BADGE_IDS, norm, tex, parseNum, numEq, exprEq, check, solve, shuffled, segments, reviewNew, reviewGrade, reviewDue};
+  // Family challenge codes (no server): a challenge code and per-person result codes, plain base64url JSON with strict checks.
+  const b64e = o => btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  const b64d = t => JSON.parse(decodeURIComponent(escape(atob(String(t).replace(/-/g, "+").replace(/_/g, "/")))));
+  const isDay = x => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x);
+  const famEnc = (tag, o) => "AHA-" + tag + "." + b64e(o);
+  function famDec(tag, str) {
+    try {
+      const m = /^AHA-([CR])\.([A-Za-z0-9_-]{4,600})$/.exec(String(str).trim()); if (!m || m[1] !== tag) return null; const o = b64d(m[2]);
+      if (tag === "C") return typeof o.n === "string" && o.n.length <= 30 && Number.isInteger(o.g) && o.g >= 10 && o.g <= 100000 && isDay(o.s) ? {n: o.n, g: o.g, s: o.s} : null;
+      return typeof o.n === "string" && o.n.length >= 1 && o.n.length <= 20 && Number.isInteger(o.x) && o.x >= 0 && o.x <= 100000 && isDay(o.s) ? {n: o.n, x: o.x, s: o.s} : null;
+    } catch (_) { return null; }
+  }
+  // xp earned in the 7 days starting at day key s
+  function weekXp(days, s) { let t = 0; const [y, m, d] = s.split("-").map(Number); for (let k = 0; k < 7; k++) t += days[dayKey(new Date(y, m - 1, d + k, 12).getTime())] || 0; return t; }
+  root.AhaEngine = {famEnc, famDec, weekXp, dayKey, dayAt, streak, level, stars, lessonXp, badges, BADGE_IDS, norm, tex, parseNum, numEq, exprEq, check, solve, shuffled, segments, reviewNew, reviewGrade, reviewDue};
   if (typeof module !== "undefined") module.exports = root.AhaEngine;
 })(typeof self !== "undefined" ? self : globalThis);
