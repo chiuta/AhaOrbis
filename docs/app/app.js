@@ -7,8 +7,8 @@ const T = {
   en: {home: "Disciplines", search: "Search a lesson", results: "%n results", more: "Showing the first 50.", start: "Start", next: "Continue", check: "Check", ok: "Correct. ", no: "Not yet. ", hint: "Hint", done: "Lesson finished", score: "First-try score", back: "Back", lessons: "lessons", foot: "Local, no account, no tracking. Draft: AI-written, unreviewed lessons.", ans: "Your answer", skip: "Skip", up: "Move up", down: "Move down", pick: "choose…", nextLesson: "Next lesson", completed: "done", reset: "Reset progress", resetq: "Delete all progress on this device?", min: "min", steps: "steps", empty: "No lesson matches.", multi: "More than one answer is correct.", order: "Your order", show: "Show answer", right: "Correct answer: ", grade: "Grade", dark: "Dark theme", light: "Light theme", review: "Review", hero1: "Learn by discovering, one step at a time", hero2: "Interactive lessons following the Romanian school curriculum. Free, offline, no tracking.", iamL: "I'm a learner", iamT: "I'm a parent or teacher", why: "Why?", cont: "Continue", good: "That's it! ", exit: "Leave lesson", sparks: "points", cd1: "Color half of the shape.", cd2: "Write a recursive function.", cd3: "Complete the expression.", cd4: "How many marbles make a volume of 40?", cd5: "Put the steps in order.", cd6: "When is sin(x) equal to −1?", cd7: "Find the missing angle.", reviewDue: "%n cards to review now", reviewNone: "Review cards appear here after you finish lessons that have them.", listen: "Listen", stopl: "Stop", transcript: "Transcript", media: "Media", reviewDone: "Review finished", cards: "cards"},
 };
 let lang = (navigator.language || "ro").startsWith("en") ? "en" : "ro", idx = null; const cache = {};
-Object.assign(T.ro, {pts: "Puncte puse", gridhelp: "Atinge grila sau folosește săgețile; Enter pune sau scoate un punct.", sliderL: "Valoare", slope: "Panta m", icpt: "Termenul liber b", tapreg: "Atinge zona potrivită din imagine.", drag: "Trage pentru a muta", tapw: "Atinge cuvintele potrivite.", fillh: "Completează spațiile.", line: "Dreapta ta", yours: "Răspunsul tău"});
-Object.assign(T.en, {pts: "Points placed", gridhelp: "Tap the grid or use the arrow keys; Enter adds or removes a point.", sliderL: "Value", slope: "Slope m", icpt: "Intercept b", tapreg: "Tap the matching area of the image.", drag: "Drag to move", tapw: "Tap the matching words.", fillh: "Fill in the blanks.", line: "Your line", yours: "Your answer"});
+Object.assign(T.ro, {tapcat: "Atinge un element, apoi coșul potrivit.", putin: "Pune aici", remove: "scoate", tapmatch: "Atinge un element din stânga, apoi perechea lui din dreapta. Atinge o pereche ca s-o desfaci.", pts: "Puncte puse", gridhelp: "Atinge grila sau folosește săgețile; Enter pune sau scoate un punct.", sliderL: "Valoare", slope: "Panta m", icpt: "Termenul liber b", tapreg: "Atinge zona potrivită din imagine.", drag: "Trage pentru a muta", tapw: "Atinge cuvintele potrivite.", fillh: "Completează spațiile.", line: "Dreapta ta", yours: "Răspunsul tău"});
+Object.assign(T.en, {tapcat: "Tap an item, then the matching bin.", putin: "Put here", remove: "remove", tapmatch: "Tap an item on the left, then its pair on the right. Tap a pair to undo it.", pts: "Points placed", gridhelp: "Tap the grid or use the arrow keys; Enter adds or removes a point.", sliderL: "Value", slope: "Slope m", icpt: "Intercept b", tapreg: "Tap the matching area of the image.", drag: "Drag to move", tapw: "Tap the matching words.", fillh: "Fill in the blanks.", line: "Your line", yours: "Your answer"});
 const t = k => T[lang][k], tx = s => E.tex(s);
 const store = {
   get() { try { return JSON.parse(localStorage.getItem("ahaorbis.progress") || "{}"); } catch (_) { return {}; } },
@@ -129,6 +129,7 @@ function run(l, nextL, code) {
     if (i >= l.steps.length) {
       if (!l.review) { store.done(l.id, score, graded); rev.enroll(l); }
       main.append(el("div", {class: "card"}, el("h2", {}, t(l.review ? "reviewDone" : "done")), el("p", {}, `${t("score")}: ${score}/${graded}`)));
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches && !document.documentElement.classList.contains("a11y-rm") && !document.body.classList.contains("a11y-rm")) { const cf = el("div", {class: "confetti", "aria-hidden": "true"}); const cols = ["#13803a", "#4b3fb5", "#c2410c", "#a16207", "#0f766e", "#a21caf"]; for (let k = 0; k < 36; k++) { const c = el("i"); c.style.left = (Math.random() * 100) + "%"; c.style.background = cols[k % 6]; c.style.animationDelay = (Math.random() * .6) + "s"; c.style.setProperty("--dx", (Math.random() * 120 - 60) + "px"); cf.append(c); } document.body.append(cf); setTimeout(() => cf.remove(), 3200); }
       if (nextL) main.append(btn(t("nextLesson") + ": " + nextL.title, () => run(nextL, null, code), "primary"));
       main.append(btn(t("back"), () => code ? discipline(code) : home()));
       return;
@@ -169,13 +170,26 @@ function run(l, nextL, code) {
       ol.addEventListener("pointerdown", e => { const h = e.target.closest(".grip"); if (!h) return; e.preventDefault(); const id = h.parentNode.dataset.id; const mv = ev => { const lis = [...ol.children]; let k = lis.findIndex(li => ev.clientY < li.getBoundingClientRect().top + li.offsetHeight / 2); if (k < 0) k = lis.length - 1; const from = order.indexOf(id); if (k !== from) { order.splice(k, 0, order.splice(from, 1)[0]); draw(); ol.querySelector(`[data-id="${id}"]`).classList.add("dragging"); } }; const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); const d = ol.querySelector(".dragging"); if (d) d.classList.remove("dragging"); }; document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up); h.parentNode.classList.add("dragging"); });
       card.append(el("p", {class: "sm"}, t("order") + " · " + t("drag")), ol); foot.append(checkBtn(() => order)); extras();
     } else if (s.type === "categorize") {
-      const resp = {};
-      s.items.forEach(it => { const sel = el("select", {"aria-label": tx(it.text)}); sel.append(el("option", {value: ""}, t("pick"))); s.categories.forEach(c => sel.append(el("option", {value: c.id}, tx(c.text)))); sel.onchange = () => { resp[it.id] = sel.value; }; card.append(el("div", {class: "row"}, el("span", {}, tx(it.text)), sel)); });
-      foot.append(checkBtn(() => resp)); extras();
+      const resp = {}, pool = el("div", {class: "chips"}), bins = el("div", {class: "bins"}); let cur = null; card.append(el("p", {class: "sm"}, t("tapcat")));
+      const byId = Object.fromEntries(s.items.map(x => [x.id, x]));
+      const draw = () => {
+        pool.replaceChildren(); bins.replaceChildren();
+        s.items.filter(it => !resp[it.id]).forEach(it => pool.append(btn(tx(it.text), () => { cur = cur === it.id ? null : it.id; draw(); }, "chip" + (cur === it.id ? " sel" : ""), {"aria-pressed": String(cur === it.id)})));
+        s.categories.forEach((c, k) => { const box = el("div", {class: "bin b" + (k % 6)}, el("strong", {}, tx(c.text)));
+          s.items.filter(it => resp[it.id] === c.id).forEach(it => box.append(btn(tx(it.text), () => { delete resp[it.id]; draw(); }, "chip in", {"aria-label": tx(it.text) + " – " + t("remove")})));
+          const put = btn(t("putin"), () => { if (cur) { resp[cur] = c.id; cur = null; draw(); } }, "put", {"aria-label": t("putin") + " " + tx(c.text)}); put.disabled = !cur; box.append(put); bins.append(box); });
+      };
+      draw(); card.append(pool, bins); foot.append(checkBtn(() => resp)); extras();
     } else if (s.type === "match") {
-      const resp = {}, rights = E.shuffled(s.right.map(x => x.id), l.id + s.id), rt = Object.fromEntries(s.right.map(x => [x.id, x.text]));
-      s.left.forEach(it => { const sel = el("select", {"aria-label": tx(it.text)}); sel.append(el("option", {value: ""}, t("pick"))); rights.forEach(id => sel.append(el("option", {value: id}, tx(rt[id])))); sel.onchange = () => { resp[it.id] = sel.value; }; card.append(el("div", {class: "row"}, el("span", {}, tx(it.text)), sel)); });
-      foot.append(checkBtn(() => resp)); extras();
+      const resp = {}, rights = E.shuffled(s.right.map(x => x.id), l.id + s.id), rt = Object.fromEntries(s.right.map(x => [x.id, x.text])); let cur = null; card.append(el("p", {class: "sm"}, t("tapmatch")));
+      const cols = el("div", {class: "mcols"}), L = el("div", {class: "mcol"}), R = el("div", {class: "mcol"}); cols.append(L, R);
+      const col = id => { const ks = Object.keys(resp); const k = ks.findIndex(x => x === id || resp[x] === id); return k < 0 ? "" : " p" + (k % 6); };
+      const draw = () => {
+        L.replaceChildren(); R.replaceChildren();
+        s.left.forEach(it => L.append(btn(tx(it.text), () => { if (resp[it.id]) delete resp[it.id]; cur = cur === it.id ? null : it.id; draw(); }, "mb" + col(it.id) + (cur === it.id ? " sel" : ""), {"aria-pressed": String(cur === it.id)})));
+        rights.forEach(id => R.append(btn(tx(rt[id]), () => { const o = Object.keys(resp).find(x => resp[x] === id); if (o) delete resp[o]; else if (cur) { resp[cur] = id; cur = null; } draw(); }, "mb" + col(id))));
+      };
+      draw(); card.append(cols); foot.append(checkBtn(() => resp)); extras();
     } else if (s.type === "fill") {
       const resp = {}; card.append(el("p", {class: "sm"}, t("fillh"))); const pr = el("p", {class: "pr fillp"});
       String(s.text).split(/\{\{([a-z0-9-]+)\}\}/).forEach((part, k) => { if (k % 2 === 0) pr.append(inl(part)); else { const b = (s.answer.blanks || []).find(x => x.id === part) || {}; const inp = el("input", {type: "text", class: "blank", size: Math.max(4, Math.min(14, Math.max(...(b.accept || ["x"]).map(a => String(a).length)) + 2)), autocomplete: "off", "aria-label": t("ans") + " " + (k + 1) / 2}); inp.oninput = () => { resp[part] = inp.value; }; pr.append(inp); } });
