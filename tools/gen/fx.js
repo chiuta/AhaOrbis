@@ -55,16 +55,8 @@ document.addEventListener('click',function(ev){
  var bars=[];
  function total(){return Math.round(A*z*100)/100}
  function apply(){var T=total();if(Math.abs(T-1)<.005)root.style.removeProperty('zoom');else root.style.zoom=String(T);if(typeof zp!=='undefined'){zp.textContent=Math.round(T*100)+'%';zp.classList.toggle('on',Math.abs(z-1)>=.005)}bars.forEach(function(b){b.style.zoom=String(Math.round(1e4/T)/1e4)});try{if(Math.abs(z-1)<.005)localStorage.removeItem(KEY);else localStorage.setItem(KEY,String(z))}catch(e){}}
- // optimal default: base text size to a comfortable target for the screen, checked against new horizontal scrolling
- function fit(){
-  A=1;root.style.removeProperty('zoom');
-  var base=parseFloat(getComputedStyle(document.body).fontSize)||16,vw=window.innerWidth,tgt=vw<600?18:vw<1024?19:20;
-  var f=Math.min(tgt/base,26/base,2.2);if(!(f>1.02)){apply();return}
-  var h0=root.scrollWidth>root.clientWidth+1;if(h0){apply();return}
-  for(var k=0;k<3;k++){A=Math.round(f*100)/100;root.style.zoom=String(A);if(h0||root.scrollWidth<=root.clientWidth+1)break;f=1+(f-1)/2;if(f<1.03){A=1;break}}
-  if(!h0&&root.scrollWidth>root.clientWidth+1)A=1;
-  apply();
- }
+ // default is 100%; the user's own choice is remembered
+ function fit(){A=1;apply()}
  function mk(tag,cls,txt,label){var n=document.createElement(tag);n.className=cls;if(txt)n.textContent=txt;if(label){n.setAttribute('aria-label',label);n.title=label}return n}
  var zb=mk('aside','vbar zbar');zb.setAttribute('aria-label',S.zl);
  var zp=mk('div','vb vp','100%');zp.setAttribute('role','status');var zr=mk('button','vb','\u21BA',S.zr);zr.type='button';
@@ -82,5 +74,5 @@ document.addEventListener('click',function(ev){
  function vis(on){sb.hidden=!on;show.hidden=on;try{localStorage.setItem(SK,on?'1':'0')}catch(e){}}
  hide.addEventListener('click',function(){vis(false);show.focus()});show.addEventListener('click',function(){vis(true)});
  document.body.appendChild(zb);document.body.appendChild(sb);document.body.appendChild(show);bars=[zb,sb,show];
- var on=true;try{on=localStorage.getItem(SK)!=='0'}catch(e){}sb.hidden=!on;show.hidden=on;fit();window.addEventListener('load',fit);
+ var on=innerWidth>=768;try{var sv=localStorage.getItem(SK);if(sv==='0')on=false;else if(sv==='1')on=true}catch(e){}sb.hidden=!on;show.hidden=on;fit();window.addEventListener('load',fit);
 })();
