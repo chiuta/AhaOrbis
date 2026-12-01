@@ -2,13 +2,19 @@
 # DRAFT, never run before: builds an unsigned/debug APK and an unsigned IPA from apps/mobile and attaches
 # them to the pre-release "draft-latest". No secrets beyond the job's own token; nothing goes to a store.
 name: mobile-draft
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: "all, android or ios"
+        default: all
 permissions:
   contents: write
 env:
   TAG: draft-latest
 jobs:
   android:
+    if: ${{ inputs.platform != 'ios' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 90
     steps:
@@ -39,6 +45,7 @@ jobs:
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --prerelease --title "AhaOrbis drafts (unreviewed)" --notes "Draft builds of the AhaOrbis apps. Not reviewed, not device-tested, not for stores. The APK is signed with a debug key; the IPA is unsigned (it needs re-signing before it installs on an iPhone)."
           gh release upload "$TAG" "$RUNNER_TEMP/AhaOrbis-draft.apk" --clobber
   ios:
+    if: ${{ inputs.platform != 'android' }}
     runs-on: macos-latest
     timeout-minutes: 90
     steps:
@@ -53,7 +60,29 @@ jobs:
           npx tauri icon ../pwa/icon.png
           npx tauri ios init
           npm run prepare-web
-          PROJ=$(ls -d src-tauri/gen/apple/*.xcodeproj | head -n 1)
+          # Xcode's pre-build script needs a running `tauri ios build` server, which cannot sign here.
+          # So: remove that script from project.yml, build the Rust library ourselves, then run xcodebuild.
+          cd src-tauri/gen/apple
+          cat project.yml
+          python3 - <<'PY'
+          lines = open("project.yml").read().split("\n"); out = []; skip = None
+          for l in lines:
+              ind = len(l) - len(l.lstrip())
+              if skip is not None and (l.strip() == "" or ind > skip):
+                  continue
+              skip = None
+              if l.strip().startswith("preBuildScripts:"):
+                  skip = ind; continue
+              out.append(l)
+          open("project.yml", "w").write("\n".join(out))
+          PY
+          xcodegen generate
+          cd ../..
+          cargo build --release --target aarch64-apple-ios
+          mkdir -p gen/apple/Externals/arm64/Release gen/apple/assets
+          cp target/aarch64-apple-ios/release/libahaorbis_mobile_lib.a gen/apple/Externals/arm64/Release/libapp.a
+          cd gen/apple
+          PROJ=$(ls -d *.xcodeproj | head -n 1)
           SCHEME=$(xcodebuild -list -project "$PROJ" | awk '/Schemes:/{f=1;next} f&&/_iOS$/{gsub(/^ +/,"");print;exit}')
           echo "scheme: $SCHEME"
           xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release \
