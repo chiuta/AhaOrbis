@@ -40,5 +40,7 @@
   const setOpen = o => { panel.hidden = !o; open.setAttribute("aria-expanded", String(o)); if (o) dn.focus(); else open.focus(); };
   open.onclick = () => setOpen(panel.hidden); x.onclick = () => setOpen(false);
   panel.addEventListener("keydown", ev => { if (ev.key === "Escape") setOpen(false); });
-  document.body.append(open, panel); apply();
+  const host = document.querySelector("header .tools, header .bar");
+  if (host) { open.classList.add("a11y-top"); panel.classList.add("a11y-panel-top"); host.prepend(open); document.body.append(panel); } else document.body.append(open, panel);
+  apply();
 })();
