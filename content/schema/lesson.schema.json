@@ -906,6 +906,34 @@
               "maxLength": 400
             }
           }
+        },
+        "panels": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "description": "Comic-style opener panels (explain steps only).",
+          "items": {
+            "type": "object",
+            "required": [
+              "who",
+              "text"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "who": {
+                "enum": [
+                  "buddy",
+                  "you",
+                  "narrator"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              }
+            }
+          }
         }
       },
       "allOf": [

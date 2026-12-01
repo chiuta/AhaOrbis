@@ -59,6 +59,13 @@ steps:
 - id: s3
   type: explain
   phase: formalize
+  panels:
+  - who: buddy
+    text: Am două numere și vreau cel mai mare număr care le împarte pe amândouă.
+  - who: you
+    text: Pot încerca toți divizorii, dar durează mult.
+  - who: buddy
+    text: Există un drum scurt, bazat pe resturi. Hai să-l vedem.
   serves:
   - IX.CS.1.2
   prompt: '**Algoritmul lui Euclid** (cu împărțiri repetate): cât timp $b\ne0$, se înlocuiește perechea $(a,b)$ cu $(b,\ a \bmod b)$. Când $b$ devine $0$, valoarea lui $a$ este cel mai mare divizor comun. Algoritmul se oprește mereu, pentru că restul scade strict la fiecare pas.'

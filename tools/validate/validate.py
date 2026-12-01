@@ -328,7 +328,7 @@ def check_gen(s: dict, rep, where) -> None:
 
 
 ALLOWED = {
-    "explain": set(),
+    "explain": {"panels"},
     "numeric": {"answer", "gen"},
     "expression": {"answer"},
     "choice": {"options", "select", "answer"},

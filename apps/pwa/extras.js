@@ -311,3 +311,11 @@ function xapiExport() {
   Object.keys(p).forEach(id => { const r = p[id]; rows.push(JSON.stringify({actor: who, verb: {id: "http://adlnet.gov/expapi/verbs/completed", display: {"en-US": "completed"}}, object: {id: "https://ahaorbis.invalid/lesson/" + id, objectType: "Activity", definition: {name: {"en-US": id}}}, result: {score: {raw: r.sc, max: r.tot, scaled: r.tot ? Math.round(r.sc / r.tot * 100) / 100 : 0}, completion: true}})); });
   saveFile("ahaorbis-xapi.jsonl", rows.join("\n") + "\n", "application/x-ndjson");
 }
+
+// ---- story panels (comic-style opener for an explain step)
+function panelsNode(panels) {
+  const b = buddy.get(), row = el("div", {class: "panels", role: "list"});
+  panels.forEach(p => { const who = p.who === "buddy" ? b.name : p.who === "you" ? (lang === "ro" ? "Tu" : "You") : "", face = p.who === "buddy" ? buddyNode(false) : null;
+    row.append(el("div", {class: "panel " + p.who, role: "listitem"}, face, el("div", {class: "pbub"}, who ? el("strong", {class: "pwho"}, who + ": ") : null, tx(p.text)))); });
+  return row;
+}

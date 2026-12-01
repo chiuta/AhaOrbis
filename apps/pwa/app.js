@@ -274,7 +274,7 @@ function run(l, nextL, code) {
     const foot = el("div", {class: "pfoot"});
     card.classList.add("pframe");
     main.append(el("div", {class: "ptop"}, el("h1", {class: "sr"}, l.title), btn("\u2715", () => (code ? discipline(code) : home()), "ghost px", {"aria-label": t("exit"), title: t("exit")}), el("progress", {max: l.steps.length, value: i, "aria-label": `${l.title} ${i + 1}/${l.steps.length}`}), typeof flagBtn === "function" ? flagBtn(l, s) : null, el("span", {class: "spk"}, endAt ? "" : `${score * 15} \u2726`)), card, foot, el("div", {class: "mascot", "aria-hidden": "true"}), bub);
-    card.append(paras(s.prompt), s.type === "hotspot" ? "" : mediaBlock(s)); const lb = listenBtn(s, s._lang || l.lang); if (lb) card.append(lb); if (lb && document.body.classList.contains("little") && !l.exam) { try { lb.click(); } catch (_) {} }
+    if (s.panels && typeof panelsNode === "function") card.append(panelsNode(s.panels)); card.append(paras(s.prompt), s.type === "hotspot" ? "" : mediaBlock(s)); const lb = listenBtn(s, s._lang || l.lang); if (lb) card.append(lb); if (lb && document.body.classList.contains("little") && !l.exam) { try { lb.click(); } catch (_) {} }
     let tried = false, hint = 0, wrongs = 0, revealed = false;
     const go = () => { i++; step(); };
     const finish = r => {
