@@ -27,6 +27,10 @@ def main():
         html = src.read_text(encoding="utf-8")
         html = re.sub(r'href="\.\./([^"]*)"', lambda m: f'href="{base}{m.group(1)}"', html)
         (out / src.name).write_text(html, encoding="utf-8")
+    app = out / "app"   # the web app draft, served at <pages>/app/
+    app.mkdir(exist_ok=True)
+    for f in ["index.html", "app.js", "style.css", "sw.js", "lessons.json", "manifest.webmanifest", "icon.svg", "icon.png"]:
+        (app / f).write_bytes((ROOT / "apps/pwa" / f).read_bytes())
     print("pages ok:", ", ".join(p.name for p in sorted(out.glob("*.html"))))
 
 

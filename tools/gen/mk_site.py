@@ -145,7 +145,7 @@ h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin:0 0 .6rem;letter
 .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.2rem 1.25rem}
 .card h3{margin:.1rem 0 .4rem;font:700 1.08rem system-ui,sans-serif}.card p{margin:0;color:var(--mute);font-size:1rem}
-.gsteps{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr))}.gstep{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem}.gstep figure{margin:0;flex:0 0 9rem}.gdark{margin:0;max-width:16rem}.gstep img,.gdark img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.6rem;display:block}.gstep figcaption,.gdark figcaption{font-size:.8rem;color:var(--mute);margin-top:.3rem}.gstep h3{margin:.1rem 0 .3rem}.gstep p{margin:0;color:var(--mute)}
+.getapps{margin-bottom:1.4rem}.getapps .cta{display:flex;gap:.6rem;flex-wrap:wrap;margin:.6rem 0}.gsteps{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr))}.gstep{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem}.gstep figure{margin:0;flex:0 0 9rem}.gdark{margin:0;max-width:16rem}.gstep img,.gdark img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.6rem;display:block}.gstep figcaption,.gdark figcaption{font-size:.8rem;color:var(--mute);margin-top:.3rem}.gstep h3{margin:.1rem 0 .3rem}.gstep p{margin:0;color:var(--mute)}
 .lesson{background:var(--card);border:1.5px solid var(--ink);border-radius:1rem;padding:1.4rem;max-width:40rem}
 .lesson p.q{font-size:1.15rem;margin-top:0}
 .row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}
@@ -177,6 +177,12 @@ SVG = """<svg class="orb" viewBox="0 0 400 400" aria-hidden="true" focusable="fa
 <circle cx="200" cy="200" r="22" fill="var(--ink)"/><text x="200" y="208" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="22" fill="var(--paper)">H</text></svg>"""
 
 
+GH = "https://github.com/chiuta/AhaOrbis/"
+APP_URL = "https://chiuta.github.io/AhaOrbis/app/"
+GET = {
+"en": ("Get the apps (drafts)", "Web app", "Open the web app", "Android (APK)", "Download the APK", "iPhone (IPA)", "Download the IPA", "Releases page", "The web app is the reference version. The APK is debug-signed and the IPA is unsigned (it needs re-signing before it installs on an iPhone). Both are unreviewed drafts built by a manual workflow; until that workflow has run, the two download links return \u201cnot found\u201d."),
+"ro": ("Obține aplicațiile (ciorne)", "Aplicația web", "Deschide aplicația web", "Android (APK)", "Descarcă APK-ul", "iPhone (IPA)", "Descarcă IPA-ul", "Pagina de versiuni", "Aplicația web este versiunea de referință. APK-ul e semnat cu cheie de depanare, iar IPA-ul e nesemnat (trebuie re-semnat ca să se instaleze pe iPhone). Ambele sunt ciorne nerevizuite, construite de un workflow rulat manual; până nu a rulat acel workflow, cele două linkuri de descărcare dau „negăsit”."),
+}
 GUIDE = {
 "en": dict(h="User guide", p="How to use the AhaOrbis apps. Everything below is a draft: the screenshots are captured from the web app (apps/pwa) in a phone-sized browser window. The Android and iOS apps wrap the same interface; they have not been built or run on a device yet.",
  steps=[("1-list","Pick a lesson","The start screen lists the available lessons. Tap or press a lesson to open it. The button RO / EN switches the interface language."),
@@ -211,7 +217,12 @@ def guide_html(code):
     items = "".join(f'<li class="gstep"><figure>{shot(code + "-" + n, h)}</figure><div><h3>{e(h)}</h3><p>{e(d)}</p></div></li>' for n, h, d in g["steps"])
     dark = f'<figure class="gdark">{shot("ro-8-dark", g["dark"])}<figcaption>{e(g["dark"])}</figcaption></figure>'
     tips = "".join(f"<li>{e(x)}</li>" for x in g["tips"])
-    return f'<section id="guide"><div class="wrap"><h2>{e(g["h"])}</h2><p class="sub">{e(g["p"])}</p><ol class="gsteps">{items}</ol><h3 class="area mt2">{e(g["tips_h"])}</h3><div class="two"><ul class="tick">{tips}</ul>{dark}</div></div></section>'
+    k = GET[code]
+    get = (f'<div class="card getapps"><h3>{e(k[0])}</h3><p class="cta"><a class="btn p" href="{APP_URL}">{e(k[2])}</a> '
+           f'<a class="btn s" href="{GH}releases/download/draft-latest/AhaOrbis-draft.apk">{e(k[4])}</a> '
+           f'<a class="btn s" href="{GH}releases/download/draft-latest/AhaOrbis-draft.ipa">{e(k[6])}</a> '
+           f'<a class="btn s" href="{GH}releases/tag/draft-latest">{e(k[7])}</a></p><p class="small">{e(k[8])}</p></div>')
+    return f'<section id="guide"><div class="wrap"><h2>{e(g["h"])}</h2><p class="sub">{e(g["p"])}</p>{get}<ol class="gsteps">{items}</ol><h3 class="area mt2">{e(g["tips_h"])}</h3><div class="two"><ul class="tick">{tips}</ul>{dark}</div></div></section>'
 def build(code):
     t = T[code]
     e = html.escape

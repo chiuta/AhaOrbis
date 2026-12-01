@@ -1,0 +1,13 @@
+:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#1d1d22;--ac:#4b3fb5;--ok:#136c3a;--bad:#a1281f;--card:#fff;--bd:#c9c6bd}
+@media (prefers-color-scheme:dark){:root{--bg:#16161a;--fg:#ececf1;--ac:#a79cff;--ok:#6fd49a;--bad:#ff8f86;--card:#202026;--bd:#44444d}}
+*{box-sizing:border-box}body{margin:0;font:1.1rem/1.55 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+header,main,footer{max-width:42rem;margin:0 auto;padding:.75rem 1rem}
+h1{margin:.2rem 0}.badge{font-size:.85rem;border:1px dashed var(--bd);padding:.3rem .5rem;border-radius:.4rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:.6rem;padding:1rem;margin:.75rem 0}
+button,input{font:inherit;min-height:2.75rem;padding:.4rem .9rem;border-radius:.5rem;border:2px solid var(--ac);background:var(--card);color:var(--fg)}
+button{cursor:pointer}button.primary{background:var(--ac);color:var(--bg)}
+button.opt{display:block;width:100%;text-align:left;margin:.4rem 0}button[aria-pressed=true]{outline:3px solid var(--ac)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.skip{position:absolute;left:-999px}.skip:focus{left:.5rem;top:.5rem;background:var(--card);padding:.4rem}
+progress{width:100%}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

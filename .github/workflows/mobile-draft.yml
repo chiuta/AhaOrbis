@@ -1,13 +1,16 @@
 # SPDX-License-Identifier: MPL-2.0
-# DRAFT, never run: builds unsigned debug mobile shells on demand. No secrets, no publishing.
+# DRAFT, never run before: builds an unsigned/debug APK and an unsigned IPA from apps/mobile and attaches
+# them to the pre-release "draft-latest". No secrets beyond the job's own token; nothing goes to a store.
 name: mobile-draft
 on: workflow_dispatch
 permissions:
-  contents: read
+  contents: write
+env:
+  TAG: draft-latest
 jobs:
   android:
     runs-on: ubuntu-26.04
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -16,24 +19,49 @@ jobs:
         run: |
           node -e 'if (Number(process.versions.node.split(".")[0]) < 24) { console.error("Node too old: " + process.version); process.exit(1) }'
           rustup toolchain install stable --profile minimal
-          rustup target add aarch64-linux-android
-      - name: Build debug APK
+          rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android x86_64-linux-android
+          test -n "$ANDROID_HOME" || { echo "ANDROID_HOME is not set on this runner" >&2; exit 1; }
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0" "ndk;27.2.12479018"
+          echo "NDK_HOME=$ANDROID_HOME/ndk/27.2.12479018" >> "$GITHUB_ENV"
+      - name: Build debug APK (signed with the debug key, installable by sideloading)
         working-directory: apps/mobile
         run: |
           npm install
+          npx tauri icon ../pwa/icon.png
           npx tauri android init
           npm run android:build
+          cp "$(find src-tauri/gen/android -name '*.apk' | head -n 1)" "$RUNNER_TEMP/AhaOrbis-draft.apk"
+      - name: Attach to the pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --prerelease --title "AhaOrbis drafts (unreviewed)" --notes "Draft builds of the AhaOrbis apps. Not reviewed, not device-tested, not for stores. The APK is signed with a debug key; the IPA is unsigned (it needs re-signing before it installs on an iPhone)."
+          gh release upload "$TAG" "$RUNNER_TEMP/AhaOrbis-draft.apk" --clobber
   ios:
     runs-on: macos-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
-      - name: Build unsigned debug (simulator)
+      - name: Build unsigned IPA
         working-directory: apps/mobile
         run: |
-          rustup target add aarch64-apple-ios-sim
+          rustup target add aarch64-apple-ios
           npm install
+          npx tauri icon ../pwa/icon.png
           npx tauri ios init
-          npm run ios:build
+          npm run prepare-web
+          xcodebuild -project src-tauri/gen/apple/*.xcodeproj -scheme AhaOrbis_iOS -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/dd" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$RUNNER_TEMP"/dd/Build/Products/Release-iphoneos/*.app "$RUNNER_TEMP/ipa/Payload/"
+          (cd "$RUNNER_TEMP/ipa" && zip -qr "$RUNNER_TEMP/AhaOrbis-draft.ipa" Payload)
+      - name: Attach to the pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --prerelease --title "AhaOrbis drafts (unreviewed)" --notes "Draft builds of the AhaOrbis apps. Not reviewed, not device-tested, not for stores."
+          gh release upload "$TAG" "$RUNNER_TEMP/AhaOrbis-draft.ipa" --clobber

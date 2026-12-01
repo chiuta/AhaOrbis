@@ -5,6 +5,8 @@ designed against the **Romanian national curriculum**, across **all school disci
 
 🇷🇴 [Citește în română → README.ro.md](README.ro.md) · 🌐 [Presentation page](https://chiuta.github.io/AhaOrbis/) · [Pagina de prezentare](https://chiuta.github.io/AhaOrbis/ro.html)
 
+> **Apps (drafts):** [web app](https://chiuta.github.io/AhaOrbis/app/) · [Android APK](https://github.com/chiuta/AhaOrbis/releases/download/draft-latest/AhaOrbis-draft.apk) · [iPhone IPA, unsigned](https://github.com/chiuta/AhaOrbis/releases/download/draft-latest/AhaOrbis-draft.ipa) · [releases](https://github.com/chiuta/AhaOrbis/releases/tag/draft-latest). The APK and IPA links work only after the `mobile-draft` workflow has run (manual trigger).
+>
 > **Status: specification v0.3.** There is no finished app. Drafts only: an offline web app (`apps/pwa`) and Tauri mobile shells (`apps/mobile`), unreviewed and not device-tested. What exists: a full specification (12
 > sections, 13 recorded decisions), a curriculum data layer with 908 programmes (651 official, 256 consultation drafts, 1 superseded; 607 of the official programmes and 254 of the consultation drafts were read at text level, the rest at structure level (some copies, notably Religie, were not compared with the Monitorul Oficial); primary, lower and upper
 > secondary, minority languages and religions), and 1011 AI-drafted, unreviewed seed lessons, a registry of 39 disciplines, a content
