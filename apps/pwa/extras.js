@@ -69,7 +69,7 @@ const stepCopy = (L, s, extra) => Object.assign({}, s, {_lang: L.lang}, extra ||
 // ---- hub
 function toolsCard() {
   const c = cfg.get(), o = prog.get(), box = el("div", {class: "card tools"}, el("h3", {}, t("tools")), el("p", {class: "sm"}, t("toolsD")));
-  const row = el("div", {class: "row"}, btn(t("play"), playShelf, "go"), btn(t("exam"), examSetup, "gray"), btn(t("klass"), classPack, "gray"), btn(t("pilot"), pilotKit, "gray"), btn(t("practice"), () => practiceRun(null), "gray"), btn(t("anki"), ankiExport, "gray"));
+  const row = el("div", {class: "row"}, btn(t("play"), playShelf, "go"), btn(t("exam"), examSetup, "gray"), btn(t("klass"), classPack, "gray"), btn(t("pilot"), pilotKit, "gray"), btn(t("practice"), () => practiceRun(null), "gray"), btn(t("anki"), ankiExport, "gray"), btn("xAPI", xapiExport, "gray"));
   box.append(row);
   if (E.checkpointDue(o.xp, o.ck) && Object.keys(rev.get()).length >= 4) box.append(el("p", {}, btn(t("checkpoint"), checkpoint, "go"), " ", el("span", {class: "sm"}, t("checkpointD"))));
   const tog = (k, lab) => { const cb = el("input", {type: "checkbox", id: "cfg-" + k}); cb.checked = !!c[k]; cb.onchange = () => cfg.set(k, cb.checked); return el("label", {class: "cfgl", for: "cfg-" + k}, cb, " " + lab); };
@@ -274,4 +274,40 @@ function geoboard() {
   for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) { const [cx, cy] = P(i, j), c = sv("circle", {cx, cy, r: 8, class: "peg", tabindex: 0, role: "button", "aria-label": `(${i}, ${j})`}); const tap = () => { if (closed) return; if (pts.length && pts[pts.length - 1][0] === i && pts[pts.length - 1][1] === j) return; pts.push([i, j]); draw(); }; c.addEventListener("click", tap); c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); tap(); } }); pegs.append(c); }
   svg.append(poly, pegs);
   box.append(svg, el("div", {class: "row"}, btn(t("closePoly"), () => { if (pts.length >= 3) { closed = true; draw(); } }, "go"), btn(t("reset"), () => { pts.length = 0; closed = false; draw(); }, "ghost")), out); draw(); return box;
+}
+
+// ---- run-the-code step (JavaScript, Worker sandbox, 2 s limit)
+Object.assign(T.ro, {runCode: "Rulează testele", codeOk: "Toate testele trec", codeFail: "Un test nu trece", codeTimeout: "Programul nu s-a oprit în 2 secunde.", codeNoFn: "Definește funcția solve(input).", codeSubmit: "Trimite", codeIn: "intrare", codeExp: "așteptat", codeGot: "obținut", codeHid: "test ascuns", codeNoRun: "Nu pot rula codul aici.", codeLab: "Cod JavaScript"});
+Object.assign(T.en, {runCode: "Run tests", codeOk: "All tests pass", codeFail: "A test fails", codeTimeout: "The program did not stop within 2 seconds.", codeNoFn: "Define the function solve(input).", codeSubmit: "Submit", codeIn: "input", codeExp: "expected", codeGot: "got", codeHid: "hidden test", codeNoRun: "I cannot run the code here.", codeLab: "JavaScript code"});
+function runCode(src, tests) {
+  return new Promise(res => {
+    let w; try { w = new Worker("coderun.js"); } catch (_) { res({err: "norun"}); return; }
+    const k = setTimeout(() => { w.terminate(); res({err: "timeout"}); }, 2000);
+    w.onmessage = e => { clearTimeout(k); w.terminate(); res(e.data); }; w.onerror = () => { clearTimeout(k); w.terminate(); res({err: "norun"}); };
+    w.postMessage({src, tests});
+  });
+}
+function codeNode(s, foot, finish) {
+  const ta = el("textarea", {rows: 10, spellcheck: "false", autocapitalize: "off", class: "codeta", "aria-label": t("codeLab")}), out = el("div", {role: "status", "aria-live": "polite"}), box = el("div", {class: "codebox"});
+  ta.value = s.starter || ""; let passed = false;
+  ta.addEventListener("keydown", e => { if (e.key === "Tab" && !e.shiftKey) { e.preventDefault(); const p = ta.selectionStart; ta.setRangeText("  ", p, ta.selectionEnd, "end"); } });
+  const run = async () => {
+    out.replaceChildren(el("p", {class: "sm"}, "…")); const r = await runCode(ta.value, s.tests); out.replaceChildren(); passed = false;
+    if (r.err === "timeout") return out.append(el("p", {class: "bad"}, t("codeTimeout")));
+    if (r.err === "solve") return out.append(el("p", {class: "bad"}, t("codeNoFn")));
+    if (r.err) return out.append(el("p", {class: "bad"}, r.err === "norun" ? t("codeNoRun") : r.err));
+    passed = r.out.every(x => x.ok);
+    r.out.forEach((x, k) => { const tt = s.tests[k]; out.append(el("p", {class: x.ok ? "ok" : "bad"}, (x.ok ? "✓ " : "✗ ") + (tt.hidden ? t("codeHid") : `${t("codeIn")}: ${tt.input} · ${t("codeExp")}: ${tt.expected}${x.ok ? "" : " · " + t("codeGot") + ": " + x.got}`))); });
+    out.append(el("p", {class: passed ? "ok" : "bad"}, el("strong", {}, passed ? t("codeOk") : t("codeFail"))));
+  };
+  box.append(ta, el("div", {class: "row"}, btn(t("runCode"), run, "gray")), out);
+  foot.append(btn(t("codeSubmit"), async () => { if (!out.childNodes.length || !passed) await run(); finish({ok: passed, feedback: passed ? "" : t("codeFail")}); }, "dark"));
+  return box;
+}
+
+// ---- xAPI statements (JSON lines) for school LMS / LRS import; no network, anonymous actor
+function xapiExport() {
+  const p = store.get(), o = lsGet("ahaorbis.key", null), who = {objectType: "Agent", account: {homePage: "https://ahaorbis.invalid", name: o ? o.pub.x.slice(0, 12) : "anonymous"}}, rows = [];
+  Object.keys(p).forEach(id => { const r = p[id]; rows.push(JSON.stringify({actor: who, verb: {id: "http://adlnet.gov/expapi/verbs/completed", display: {"en-US": "completed"}}, object: {id: "https://ahaorbis.invalid/lesson/" + id, objectType: "Activity", definition: {name: {"en-US": id}}}, result: {score: {raw: r.sc, max: r.tot, scaled: r.tot ? Math.round(r.sc / r.tot * 100) / 100 : 0}, completion: true}})); });
+  saveFile("ahaorbis-xapi.jsonl", rows.join("\n") + "\n", "application/x-ndjson");
 }

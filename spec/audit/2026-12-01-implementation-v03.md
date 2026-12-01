@@ -22,3 +22,8 @@ Code-step runner (C15), audio for little ones, Kolibri/SCORM export, optional lo
 
 ## Limits of verification
 Local Chrome only; no devices (APK/IPA), no screen reader or human accessibility audit; axe not re-run on the new screens. The key audit checks structure and consistency, not mathematical or pedagogical correctness. All lessons remain AI-drafted and unreviewed.
+
+## Addendum (same day)
+- Run-the-code step (JavaScript only): `coderun.js` Worker, 2 s limit, network functions removed, first lesson step in `ro-inf-ix-euclid-matinfo-001`. It is not a hard security boundary; Python and block languages are not supported.
+- Little-ones mode now reads each step aloud with the device voice (no audio files).
+- xAPI export (JSON lines, anonymous actor). Not done: SCORM package, Kolibri channel, story panels, wordless lessons, local-model tutor (needs a looser CSP `connect-src`; left out on purpose).

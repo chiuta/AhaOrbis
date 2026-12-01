@@ -9,7 +9,7 @@ out = root / "apps/pwa/data"
 shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
 y = YAML(typ="safe")
 reg = y.load((root / "curriculum/disciplines.yaml").read_text(encoding="utf-8"))
-KEEP = ("id", "type", "prompt", "options", "answer", "hints", "on_correct", "on_wrong", "items", "categories", "left", "right", "difficulty", "review_card", "text", "blanks", "tokens", "regions", "image", "widget", "props", "exploratory", "gen", "predict")
+KEEP = ("id", "type", "prompt", "options", "answer", "hints", "on_correct", "on_wrong", "items", "categories", "left", "right", "difficulty", "review_card", "text", "blanks", "tokens", "regions", "image", "widget", "props", "exploratory", "gen", "predict", "language", "starter", "tests")
 def step(s, f, lid):
     o = {k: s[k] for k in KEEP if k in s}
     ms = []

@@ -274,7 +274,7 @@ function run(l, nextL, code) {
     const foot = el("div", {class: "pfoot"});
     card.classList.add("pframe");
     main.append(el("div", {class: "ptop"}, el("h1", {class: "sr"}, l.title), btn("\u2715", () => (code ? discipline(code) : home()), "ghost px", {"aria-label": t("exit"), title: t("exit")}), el("progress", {max: l.steps.length, value: i, "aria-label": `${l.title} ${i + 1}/${l.steps.length}`}), typeof flagBtn === "function" ? flagBtn(l, s) : null, el("span", {class: "spk"}, endAt ? "" : `${score * 15} \u2726`)), card, foot, el("div", {class: "mascot", "aria-hidden": "true"}), bub);
-    card.append(paras(s.prompt), s.type === "hotspot" ? "" : mediaBlock(s)); const lb = listenBtn(s, s._lang || l.lang); if (lb) card.append(lb);
+    card.append(paras(s.prompt), s.type === "hotspot" ? "" : mediaBlock(s)); const lb = listenBtn(s, s._lang || l.lang); if (lb) card.append(lb); if (lb && document.body.classList.contains("little") && !l.exam) { try { lb.click(); } catch (_) {} }
     let tried = false, hint = 0, wrongs = 0, revealed = false;
     const go = () => { i++; step(); };
     const finish = r => {
@@ -342,6 +342,8 @@ function run(l, nextL, code) {
       const resp = {}; card.append(el("p", {class: "sm"}, t("fillh"))); const pr = el("p", {class: "pr fillp"});
       String(s.text).split(/\{\{([a-z0-9-]+)\}\}/).forEach((part, k) => { if (k % 2 === 0) pr.append(inl(part)); else { const b = (s.answer.blanks || []).find(x => x.id === part) || {}; const inp = el("input", {type: "text", class: "blank", size: Math.max(4, Math.min(14, Math.max(...(b.accept || ["x"]).map(a => String(a).length)) + 2)), autocomplete: "off", "aria-label": t("ans") + " " + (k + 1) / 2}); inp.oninput = () => { resp[part] = inp.value; }; pr.append(inp); } });
       card.append(pr); foot.append(checkBtn(() => resp)); extras();
+    } else if (s.type === "code" && typeof codeNode === "function") {
+      card.append(codeNode(s, foot, finish, checkBtn)); extras();
     } else if (s.type === "text") {
       const inp = el("input", {type: "text", autocomplete: "off", "aria-label": t("ans")}); inp.onkeydown = e => { if (e.key === "Enter") finish(E.check(s, inp.value)); };
       card.append(inp); foot.append(checkBtn(() => inp.value)); extras();

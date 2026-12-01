@@ -76,6 +76,31 @@ steps:
   hints:
   - Aplică aceiași pași și oprește-te când restul este nul.
   on_correct: $84=2\cdot36+12$, $36=3\cdot12+0$, deci cel mai mare divizor comun este $12$.
+- id: s5
+  type: code
+  phase: transfer
+  serves:
+  - IX.CS.3.1
+  difficulty: 3
+  language: javascript
+  prompt: 'Scrie funcția `solve(input)` care primește un text de forma `"a b"` și returnează cel mai mare divizor comun al celor două numere, cu algoritmul lui Euclid. Rezultatul se compară ca text.'
+  starter: |
+    function solve(input) {
+      let [a, b] = input.split(" ").map(Number);
+      // cât timp b != 0: (a, b) devine (b, a % b)
+      return a;
+    }
+  tests:
+  - input: 84 36
+    expected: '12'
+  - input: 17 5
+    expected: '1'
+  - input: 0 9
+    expected: '9'
+    hidden: true
+  hints:
+  - Folosește o buclă while (b !== 0) și o variabilă temporară pentru restul împărțirii.
+  on_correct: Exact aceeași idee ca pe hârtie, repetată de calculator până când restul este zero.
 serves:
 - IX.CS.1.2
 - IX.CS.3.1
