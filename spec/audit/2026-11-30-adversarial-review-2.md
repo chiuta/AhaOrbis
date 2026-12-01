@@ -539,4 +539,6 @@ On 2026-12-01 the owner reinstated the name **AhaOrbis** everywhere (text, paths
 
 Added as drafts, clearly labelled: `apps/pwa` (offline web app: HTML/JS, strict CSP, service worker, `explain`/`numeric`/`choice` steps, math as plain text), `apps/mobile` (Tauri 2 shell for Android and iOS, ADR 0004) and `.github/workflows/mobile-draft.yml` (manual, unsigned). None of it was built on a device or audited for accessibility; the mobile CI was never run; no icons, lockfile or signing exist yet. The identifier `tf.trom.ahaorbis.draft` is a placeholder.
 
+The presentation pages (RO/EN) gained a user guide with 9 screenshots plus a dark-mode capture, embedded as data URIs so the page CSP stays `img-src data:`. The captures come from the web draft in a phone-sized headless Chrome window (`tools/gen/guide_shots.mjs`, run by hand, not in CI); they are not captures of the Android or iOS apps, which do not exist as builds yet.
+
 Verification: validator OK (908 programmes, 1011 lessons, 0 errors), selftest 0 FAIL, REUSE compliant.

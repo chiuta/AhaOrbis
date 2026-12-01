@@ -34,7 +34,7 @@ T = {
  lang="en", file="index.html", other="ro.html", other_name="Română", other_lang="ro", dname="en", aname="en",
  title="AhaOrbis · Discover to understand",
  desc="An open-source, offline-first, trade-free learning app with courses built on the Romanian national curriculum, for every school discipline.",
- skip="Skip to content", nav=["The idea","Try a step","Disciplines","How it works","Status","Languages","Join"], navlabel="Main",
+ skip="Skip to content", nav=["The idea","Try a step","User guide","Disciplines","How it works","Status","Languages","Join"], navlabel="Main",
  badge="Specification v0.3 · working name",
  h1="Discover to <em>understand</em>.",
  lead="AhaOrbis is a free, open-source learning app that works offline, without accounts or tracking. Its courses follow the Romanian national curriculum, for <strong>every</strong> school discipline.",
@@ -72,7 +72,7 @@ T = {
  lang="ro", file="ro.html", other="index.html", other_name="English", other_lang="en", dname="ro", aname="ro",
  title="AhaOrbis · Descoperă ca să înțelegi",
  desc="O aplicație de învățare open-source, offline și fără comerț cu datele, cu cursuri construite pe programele școlare naționale din România, pentru toate disciplinele.",
- skip="Sari la conținut", nav=["Ideea","Încearcă un pas","Discipline","Cum funcționează","Stadiu","Limbi","Alătură-te"], navlabel="Principal",
+ skip="Sari la conținut", nav=["Ideea","Încearcă un pas","Ghid de utilizare","Discipline","Cum funcționează","Stadiu","Limbi","Alătură-te"], navlabel="Principal",
  badge="Specificație v0.3 · nume de lucru",
  h1="Descoperă ca să <em>înțelegi</em>.",
  lead="AhaOrbis este o aplicație de învățare gratuită și open-source, care funcționează offline, fără conturi și fără urmărire. Cursurile urmează programele școlare naționale din România, pentru <strong>toate</strong> disciplinele.",
@@ -145,6 +145,7 @@ h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin:0 0 .6rem;letter
 .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.2rem 1.25rem}
 .card h3{margin:.1rem 0 .4rem;font:700 1.08rem system-ui,sans-serif}.card p{margin:0;color:var(--mute);font-size:1rem}
+.gsteps{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr))}.gstep{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem}.gstep figure{margin:0;flex:0 0 9rem}.gdark{margin:0;max-width:16rem}.gstep img,.gdark img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.6rem;display:block}.gstep figcaption,.gdark figcaption{font-size:.8rem;color:var(--mute);margin-top:.3rem}.gstep h3{margin:.1rem 0 .3rem}.gstep p{margin:0;color:var(--mute)}
 .lesson{background:var(--card);border:1.5px solid var(--ink);border-radius:1rem;padding:1.4rem;max-width:40rem}
 .lesson p.q{font-size:1.15rem;margin-top:0}
 .row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}
@@ -175,10 +176,46 @@ SVG = """<svg class="orb" viewBox="0 0 400 400" aria-hidden="true" focusable="fa
 <g class="sp"><circle cx="270" cy="200" r="10" fill="var(--amber)"/><g stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round"><path d="M270 178v-9M270 222v9M248 200h-9M292 200h9"/></g></g>
 <circle cx="200" cy="200" r="22" fill="var(--ink)"/><text x="200" y="208" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="22" fill="var(--paper)">H</text></svg>"""
 
+
+GUIDE = {
+"en": dict(h="User guide", p="How to use the AhaOrbis apps. Everything below is a draft: the screenshots are captured from the web app (apps/pwa) in a phone-sized browser window. The Android and iOS apps wrap the same interface; they have not been built or run on a device yet.",
+ steps=[("1-list","Pick a lesson","The start screen lists the available lessons. Tap or press a lesson to open it. The button RO / EN switches the interface language."),
+ ("2-numeric","Answer a step","Each lesson is a short series of steps. A numeric step asks for a number: type it and press Check. The bar at the top shows how far you are."),
+ ("3-wrong","Wrong answer: learn from it","A wrong answer is never just \u201cwrong\u201d. If it matches a known misconception, the app says what went wrong and where to look."),
+ ("4-hint","Ask for a hint","Press Hint for a nudge; each press shows the next hint, from gentle to more direct. Hints cost nothing."),
+ ("5-correct","Correct answer","The app confirms and explains why it is right. Press Continue for the next step."),
+ ("6-unsupported","Steps the draft cannot show yet","Some step types (expressions, ordering, drawing) are not in the draft yet; the app says so and lets you continue."),
+ ("7-explain","Short explanations","Explanation steps introduce the idea you just discovered. Formulas are shown as plain text for now."),
+ ("9-choice","Multiple choice","Select an option (it stays outlined) and press Check."),
+ ("10-choice-ok","Result of a choice","Feedback appears under the buttons; Continue moves on. At the end of the lesson you see your score.")],
+ tips_h="Good to know", tips=["Works offline after the first load; nothing is sent anywhere, no account, no tracking.","Keyboard: Tab to move, Enter or Space to press. A skip link at the top jumps to the content.","Dark mode follows the system setting; animations respect the reduced-motion setting.","Open the web app: serve the folder apps/pwa with any static web server and open it in a browser, or install it from the browser menu as an app.","Mobile: apps/mobile builds Android (debug APK) and iOS (unsigned) from the same interface; see its README. Not yet tested."],
+ dark="Dark mode", cap="Screenshot"),
+"ro": dict(h="Ghid de utilizare", p="Cum folosești aplicațiile AhaOrbis. Tot ce urmează este o ciornă: capturile sunt făcute din aplicația web (apps/pwa), într-o fereastră de browser de mărimea unui telefon. Aplicațiile Android și iOS împachetează aceeași interfață; nu au fost încă construite sau rulate pe un dispozitiv.",
+ steps=[("1-list","Alege o lecție","Ecranul de start listează lecțiile disponibile. Atinge sau apasă o lecție ca să o deschizi. Butonul RO / EN schimbă limba interfeței."),
+ ("2-numeric","Răspunde la un pas","Fiecare lecție e o serie scurtă de pași. Un pas numeric cere un număr: scrie-l și apasă Verifică. Bara de sus arată cât ai parcurs."),
+ ("3-wrong","Răspuns greșit: înveți din el","Un răspuns greșit nu e doar „greșit”. Dacă seamănă cu o neînțelegere cunoscută, aplicația spune ce s-a întâmplat și unde să te uiți."),
+ ("4-hint","Cere un indiciu","Apasă Indiciu pentru un imbold; fiecare apăsare arată următorul indiciu, de la discret la mai direct. Indiciile nu costă nimic."),
+ ("5-correct","Răspuns corect","Aplicația confirmă și explică de ce e corect. Apasă Continuă pentru pasul următor."),
+ ("6-unsupported","Pași pe care ciorna nu îi poate arăta încă","Unele tipuri de pași (expresii, ordonare, desen) nu sunt încă în ciornă; aplicația spune asta și te lasă să continui."),
+ ("7-explain","Explicații scurte","Pașii de explicație pun nume ideii pe care tocmai ai descoperit-o. Formulele apar deocamdată ca text simplu."),
+ ("9-choice","Alegere multiplă","Selectează o variantă (rămâne conturată) și apasă Verifică."),
+ ("10-choice-ok","Rezultatul unei alegeri","Răspunsul apare sub butoane; Continuă te duce mai departe. La finalul lecției vezi scorul."),],
+ tips_h="Bine de știut", tips=["Funcționează offline după prima încărcare; nu se trimite nimic nicăieri, fără cont, fără urmărire.","Tastatură: Tab pentru a te muta, Enter sau Spațiu pentru a apăsa. O legătură de salt la început duce direct la conținut.","Modul întunecat urmează setarea sistemului; animațiile respectă setarea de mișcare redusă.","Deschide aplicația web: servește folderul apps/pwa cu orice server web static și deschide-l în browser, sau instalează-l din meniul browserului ca aplicație.","Mobil: apps/mobile construiește Android (APK de depanare) și iOS (nesemnat) din aceeași interfață; vezi README-ul. Netestat încă."],
+ dark="Mod întunecat", cap="Captură"),
+}
+def shot(name, alt):
+    b = base64.b64encode((ROOT / "site/guide" / f"{name}.png").read_bytes()).decode()
+    return f'<img src="data:image/png;base64,{b}" alt="{html.escape(alt)}" width="260">'
+def guide_html(code):
+    g, e = GUIDE[code], html.escape
+    items = "".join(f'<li class="gstep"><figure>{shot(code + "-" + n, h)}</figure><div><h3>{e(h)}</h3><p>{e(d)}</p></div></li>' for n, h, d in g["steps"])
+    dark = f'<figure class="gdark">{shot("ro-8-dark", g["dark"])}<figcaption>{e(g["dark"])}</figcaption></figure>'
+    tips = "".join(f"<li>{e(x)}</li>" for x in g["tips"])
+    return f'<section id="guide"><div class="wrap"><h2>{e(g["h"])}</h2><p class="sub">{e(g["p"])}</p><ol class="gsteps">{items}</ol><h3 class="area mt2">{e(g["tips_h"])}</h3><div class="two"><ul class="tick">{tips}</ul>{dark}</div></div></section>'
 def build(code):
     t = T[code]
     e = html.escape
-    nav_ids = ["idea","try","disc","how","status","lang","join"]
+    nav_ids = ["idea","try","guide","disc","how","status","lang","join"]
     nav = "".join(f'<li><a href="#{i}">{e(n)}</a></li>' for i,n in zip(nav_ids,t["nav"]))
     idea = "".join(f'<div class="card"><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h,p in t["idea"])
     # disciplines
@@ -228,6 +265,8 @@ def build(code):
 <form class="row" id="f" autocomplete="off"><div><label for="a">{e(t['lab'])}</label><input id="a" type="text" inputmode="numeric" aria-describedby="fb"></div>
 <button type="submit">{e(t['check'])}</button><button type="button" class="ghost" id="h">{e(t['hint'])}</button></form>
 <p class="fb" id="fb" role="status" aria-live="polite"></p></div></div></section>
+
+{guide_html(code)}
 
 <section id="disc"><div class="wrap"><h2>{e(t['disc_h'])}</h2><p class="sub">{e(t['disc_p'].format(**N))}</p>{disc}</div></section>
 
