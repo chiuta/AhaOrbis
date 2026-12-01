@@ -49,18 +49,29 @@ document.addEventListener('click',function(ev){
 // zoom bar (right, centred) and share bar (left): same idea as the other chiuta.ro apps. No external scripts.
 (function(){
  if(window.self!==window.top||!(window.CSS&&CSS.supports&&CSS.supports('zoom','1.1')))return;
- var ro=document.documentElement.lang==='ro',root=document.documentElement,z=1,KEY='ahaorbis.view';
- var S=ro?{zin:'Mărește',zout:'Micșorează',zr:'Mărime implicită',zl:'Zoom',sh:'Distribuie',cp:'Copiază linkul',ok:'Link copiat',nat:'Distribuie…',mail:'E-mail',hide:'Ascunde bara de distribuire'}:{zin:'Zoom in',zout:'Zoom out',zr:'Default size',zl:'Zoom',sh:'Share',cp:'Copy link',ok:'Link copied',nat:'Share…',mail:'Email',hide:'Hide share bar'};
- try{var v=parseFloat(localStorage.getItem(KEY));if(v>=.8&&v<=2.2)z=v}catch(e){}
+ var ro=document.documentElement.lang==='ro',root=document.documentElement,z=1,A=1,KEY='ahaorbis.view';
+ var S=ro?{zin:'Mărește',zout:'Micșorează',zr:'Resetează zoom-ul',zl:'Zoom',sh:'Distribuie',cp:'Copiază linkul',ok:'Link copiat',nat:'Distribuie…',mail:'E-mail',hide:'Ascunde bara de distribuire'}:{zin:'Zoom in',zout:'Zoom out',zr:'Reset zoom',zl:'Zoom',sh:'Share',cp:'Copy link',ok:'Link copied',nat:'Share…',mail:'Email',hide:'Hide share bar'};
+ try{var v=parseFloat(localStorage.getItem(KEY));if(v>=.6&&v<=2.2)z=v}catch(e){}
  var bars=[];
- function apply(){if(Math.abs(z-1)<.005)root.style.removeProperty('zoom');else root.style.zoom=String(z);if(typeof zp!=='undefined'){zp.textContent=Math.round(z*100)+'%';zp.classList.toggle('on',Math.abs(z-1)>=.005)}bars.forEach(function(b){b.style.zoom=String(Math.round(1e4/z)/1e4)});try{if(Math.abs(z-1)<.005)localStorage.removeItem(KEY);else localStorage.setItem(KEY,String(z))}catch(e){}}
+ function total(){return Math.round(A*z*100)/100}
+ function apply(){var T=total();if(Math.abs(T-1)<.005)root.style.removeProperty('zoom');else root.style.zoom=String(T);if(typeof zp!=='undefined'){zp.textContent=Math.round(T*100)+'%';zp.classList.toggle('on',Math.abs(z-1)>=.005)}bars.forEach(function(b){b.style.zoom=String(Math.round(1e4/T)/1e4)});try{if(Math.abs(z-1)<.005)localStorage.removeItem(KEY);else localStorage.setItem(KEY,String(z))}catch(e){}}
+ // optimal default: base text size to a comfortable target for the screen, checked against new horizontal scrolling
+ function fit(){
+  A=1;root.style.removeProperty('zoom');
+  var base=parseFloat(getComputedStyle(document.body).fontSize)||16,vw=window.innerWidth,tgt=vw<600?18:vw<1024?19:20;
+  var f=Math.min(tgt/base,26/base,2.2);if(!(f>1.02)){apply();return}
+  var h0=root.scrollWidth>root.clientWidth+1;if(h0){apply();return}
+  for(var k=0;k<3;k++){A=Math.round(f*100)/100;root.style.zoom=String(A);if(h0||root.scrollWidth<=root.clientWidth+1)break;f=1+(f-1)/2;if(f<1.03){A=1;break}}
+  if(!h0&&root.scrollWidth>root.clientWidth+1)A=1;
+  apply();
+ }
  function mk(tag,cls,txt,label){var n=document.createElement(tag);n.className=cls;if(txt)n.textContent=txt;if(label){n.setAttribute('aria-label',label);n.title=label}return n}
  var zb=mk('aside','vbar zbar');zb.setAttribute('aria-label',S.zl);
- var zp=mk('button','vb vp','100%',S.zr);zp.type='button';
- function step(d){z=Math.min(2.2,Math.max(.8,Math.round((z+d)*10)/10));apply()}
+ var zp=mk('div','vb vp','100%');zp.setAttribute('role','status');var zr=mk('button','vb','\u21BA',S.zr);zr.type='button';
+ function step(d){z=Math.max(.6,Math.min(2.2/A,Math.round((z+d)*10)/10));apply()}
  var zi=mk('button','vb','+',S.zin),zo=mk('button','vb','\u2212',S.zout);zi.type=zo.type='button';
- zi.addEventListener('click',function(){step(.1)});zo.addEventListener('click',function(){step(-.1)});zp.addEventListener('click',function(){z=1;apply()});
- zb.appendChild(zi);zb.appendChild(zp);zb.appendChild(zo);
+ zi.addEventListener('click',function(){step(.1)});zo.addEventListener('click',function(){step(-.1)});zr.addEventListener('click',function(){z=1;fit()});
+ zb.appendChild(zi);zb.appendChild(zp);zb.appendChild(zo);zb.appendChild(zr);
  var url=location.protocol==='file:'?'https://ahaorbis.chiuta.ro/':location.origin+location.pathname,title=document.title,q=encodeURIComponent;
  var sb=mk('aside','vbar sbar');sb.setAttribute('aria-label',S.sh);var SK='ahaorbis.share';
  [['W','WhatsApp','https://wa.me/?text='+q(title+' '+url)],['T','Telegram','https://t.me/share/url?url='+q(url)+'&text='+q(title)],['f','Facebook','https://www.facebook.com/sharer/sharer.php?u='+q(url)],['X','X','https://twitter.com/intent/tweet?url='+q(url)+'&text='+q(title)],['in','LinkedIn','https://www.linkedin.com/sharing/share-offsite/?url='+q(url)],['@',S.mail,'mailto:?subject='+q(title)+'&body='+q(url)]].forEach(function(d){var a=mk('a','vb',d[0],d[1]);a.href=d[2];a.target='_blank';a.rel='noopener noreferrer';sb.appendChild(a)});
@@ -71,5 +82,5 @@ document.addEventListener('click',function(ev){
  function vis(on){sb.hidden=!on;show.hidden=on;try{localStorage.setItem(SK,on?'1':'0')}catch(e){}}
  hide.addEventListener('click',function(){vis(false);show.focus()});show.addEventListener('click',function(){vis(true)});
  document.body.appendChild(zb);document.body.appendChild(sb);document.body.appendChild(show);bars=[zb,sb,show];
- var on=true;try{on=localStorage.getItem(SK)!=='0'}catch(e){}sb.hidden=!on;show.hidden=on;apply();
+ var on=true;try{on=localStorage.getItem(SK)!=='0'}catch(e){}sb.hidden=!on;show.hidden=on;fit();window.addEventListener('load',fit);
 })();
