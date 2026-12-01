@@ -121,6 +121,62 @@ steps:
   on_wrong:
   - match: 36
     feedback: 36 este doar costul kilometrilor. Nu uita pornirea.
+- id: s7
+  type: plot
+  phase: transfer
+  serves:
+  - VIII.CS.4.3
+  difficulty: 3
+  widget: graph.line
+  props:
+    xmin: -2
+    xmax: 6
+    ymin: -2
+    ymax: 12
+    m0: 1
+    b0: 0
+    mmin: -3
+    mmax: 4
+    mstep: 1
+    bmin: -2
+    bmax: 6
+    bstep: 1
+    marks:
+    - [1, 5]
+    - [3, 9]
+  prompt: Reglează dreapta $y = ax + b$ astfel încât să treacă prin A(1, 5) și B(3, 9), cele două puncte portocalii.
+  answer:
+    kind: function
+    value:
+      m: 2
+      b: 3
+  hints:
+  - Panta este $\frac{9 − 5}{3 − 1}$. Apoi caută $b$ din $5 = a \cdot 1 + b$.
+  on_correct: $f(x) = 2x + 3$. Panta 2 este diferența ordonatelor împărțită la diferența absciselor, iar $b = 3$ este ordonata la $x = 0$.
+- id: s8
+  type: manipulate
+  phase: transfer
+  serves:
+  - VIII.CS.5.3
+  difficulty: 3
+  widget: numberline.point
+  props:
+    min: -5
+    max: 10
+    step: 1
+    start: 0
+    label: Zeroul funcției
+  prompt: Pune punctul pe axă în zeroul funcției $f(x) = 2x - 6$, adică acolo unde $f(x) = 0$.
+  answer:
+    value: 3
+    tolerance: 0
+  hints:
+  - Rezolvă ecuația $2x - 6 = 0$.
+  on_correct: $2x - 6 = 0$ dă $x = 3$, intersecția graficului cu Ox.
+  on_wrong:
+  - match: -6
+    misconception: zero-si-f0
+    feedback: -6 este f(0), adică intersecția cu Oy, nu zeroul funcției.
 serves:
 - VIII.CS.4.3
 - VIII.CS.5.3

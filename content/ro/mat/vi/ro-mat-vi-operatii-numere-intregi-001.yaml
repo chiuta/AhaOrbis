@@ -122,5 +122,25 @@ steps:
   - Calculează mai întâi produsul și câtul.
   - Apoi adună rezultatele.
   on_correct: −12 + 3 = −9.
+- id: s7
+  type: manipulate
+  phase: transfer
+  serves:
+  - VI.CS.3.3
+  difficulty: 3
+  widget: numberline.point
+  props:
+    min: -10
+    max: 10
+    step: 1
+    start: 0
+    label: Rezultatul
+  prompt: Pornești de la −3 pe axă și scazi numărul negativ $-8$. Pune punctul pe rezultat.
+  answer:
+    value: 5
+    tolerance: 0
+  hints:
+  - A scădea un număr negativ înseamnă a aduna opusul lui.
+  on_correct: $-3 - (-8) = -3 + 8 = 5$.
 serves:
 - VI.CS.3.3
