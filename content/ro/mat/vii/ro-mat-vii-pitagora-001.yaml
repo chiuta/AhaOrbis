@@ -80,5 +80,41 @@ steps:
   - Din $a^2=b^2+c^2$ rezultă $c^2=a^2-b^2$.
   on_correct: $\sqrt{169-25}=\sqrt{144}=12$ cm.
   review_card: true
+- id: s5
+  type: plot
+  phase: transfer
+  serves:
+  - VII.CS.2.7
+  difficulty: 3
+  widget: graph.points
+  props:
+    xmin: 0
+    xmax: 6
+    ymin: 0
+    ymax: 5
+    count: 2
+  prompt: "Triunghiul $ABC$ are $A(0; 0)$, unghiul drept în $B$, $AB = 4$ pe axa Ox și $BC = 3$ în sus. Pune pe grilă punctele $B$ și $C$."
+  answer:
+    kind: points
+    value: [[4, 0], [4, 3]]
+  on_correct: "$B(4; 0)$ și $C(4; 3)$. Ipotenuza $AC$ are $\\sqrt{16 + 9} = 5$."
+- id: s6
+  type: manipulate
+  phase: transfer
+  serves:
+  - VII.CS.2.7
+  difficulty: 3
+  widget: numberline.point
+  props:
+    min: 0
+    max: 15
+    step: 1
+    start: 0
+    label: "Ipotenuza (cm)"
+  prompt: "Un triunghi dreptunghic are catetele de 6 cm și 8 cm. Pune punctul pe axă la lungimea ipotenuzei."
+  answer:
+    value: 10
+    tolerance: 0
+  on_correct: "$\\sqrt{36 + 64} = \\sqrt{100} = 10$ cm."
 serves:
 - VII.CS.2.7

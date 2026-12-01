@@ -115,6 +115,25 @@ steps:
   - Toate unghiurile au 60°, iar $\sin 60° = \frac{\sqrt{3}}{2}$.
   - Calculează jumătate din produsul laturilor, înmulțit cu sinusul unghiului.
   on_correct: $\mathcal{A} = 4\sqrt{3}$.
+- id: s7
+  type: manipulate
+  phase: transfer
+  serves:
+  - X.CS.1.4
+  difficulty: 3
+  widget: slider.number
+  props:
+    min: 0
+    max: 90
+    step: 5
+    start: 45
+    unit: "°"
+    label: "Unghiul C"
+  prompt: "Un triunghi are laturile $a = 8$ și $b = 6$ și aria 12. Mută cursorul la măsura unghiului ascuțit $C$ dintre ele."
+  answer:
+    value: 30
+    tolerance: 0
+  on_correct: "$\\mathcal{A} = \\frac{1}{2} \\cdot 8 \\cdot 6 \\sin C = 12$ dă $\\sin C = \\frac{1}{2}$, deci $C = 30°$."
 serves:
 - X.CS.1.4
 - X.CS.6.1

@@ -119,6 +119,24 @@ steps:
   - Calculează fiecare cantitate din capacitatea totală.
   - Adună cele două cantități.
   on_correct: 240 + 60 = 300 l.
+- id: s7
+  type: manipulate
+  phase: transfer
+  serves:
+  - IV.CS.2.2
+  difficulty: 3
+  widget: slider.number
+  props:
+    min: 0
+    max: 1
+    step: 0.25
+    start: 0
+    label: "Fracția"
+  prompt: "Mută cursorul la $\\frac{3}{4}$ din întreg (între 0 și 1)."
+  answer:
+    value: 0.75
+    tolerance: 0
+  on_correct: "$\\frac{3}{4} = 0{,}75$, adică trei sferturi din drumul de la 0 la 1."
 serves:
 - IV.CS.2.2
 - IV.CS.2.4

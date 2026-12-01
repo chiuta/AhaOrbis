@@ -72,6 +72,24 @@ steps:
   - 75% sunt trei sferturi.
   on_correct: $\frac{3}{4} \cdot 200 = 150$.
   review_card: true
+- id: s5
+  type: manipulate
+  phase: transfer
+  serves:
+  - IV.CS.2.1
+  difficulty: 3
+  widget: numberline.point
+  props:
+    min: 0
+    max: 80
+    step: 5
+    start: 0
+    label: "25% din 80"
+  prompt: "Pune punctul pe axă la valoarea lui 25% din 80."
+  answer:
+    value: 20
+    tolerance: 0
+  on_correct: "25% înseamnă un sfert: $80 : 4 = 20$."
 concepts:
 - mat.iv-procente
 serves:
