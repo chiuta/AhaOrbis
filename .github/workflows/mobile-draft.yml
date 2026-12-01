@@ -79,17 +79,17 @@ jobs:
           xcodegen generate
           cd ../..
           cargo build --release --target aarch64-apple-ios
-          mkdir -p gen/apple/Externals/arm64/Release gen/apple/assets
-          cp target/aarch64-apple-ios/release/libahaorbis_mobile_lib.a gen/apple/Externals/arm64/Release/libapp.a
+          mkdir -p gen/apple/Externals/arm64/release gen/apple/assets
+          cp target/aarch64-apple-ios/release/libahaorbis_mobile_lib.a gen/apple/Externals/arm64/release/libapp.a
           cd gen/apple
           PROJ=$(ls -d *.xcodeproj | head -n 1)
           SCHEME=$(xcodebuild -list -project "$PROJ" | awk '/Schemes:/{f=1;next} f&&/_iOS$/{gsub(/^ +/,"");print;exit}')
           echo "scheme: $SCHEME"
-          xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release \
+          xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration release \
             -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/dd" \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
           mkdir -p "$RUNNER_TEMP/ipa/Payload"
-          cp -R "$RUNNER_TEMP"/dd/Build/Products/Release-iphoneos/*.app "$RUNNER_TEMP/ipa/Payload/"
+          cp -R "$(find "$RUNNER_TEMP/dd/Build/Products" -maxdepth 2 -name "*.app" | head -n 1)" "$RUNNER_TEMP/ipa/Payload/"
           (cd "$RUNNER_TEMP/ipa" && zip -qr "$RUNNER_TEMP/AhaOrbis-draft.ipa" Payload)
       - name: Attach to the pre-release
         env:
