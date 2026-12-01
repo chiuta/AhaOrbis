@@ -226,9 +226,9 @@ def guide_html(code):
 
 LP = {
 "en": dict(file="lessons.html", nav="All lessons", browse="Browse all {lessons} seed lessons", title="AhaOrbis · All seed lessons", h="All seed lessons", back="Back to the presentation", home="index.html", other="lectii.html", other_name="Română", other_lang="ro",
-  p="Every seed lesson in the repository, grouped by discipline and grade. Each link opens the lesson source (YAML) on GitHub. All lessons are AI-drafted and not yet reviewed by teachers.", search="Filter by title, id or grade", count="{n} lessons shown", none="No lesson matches.", lessons="lessons", skip="Skip to content"),
+  p="Every seed lesson in the repository, grouped by discipline and grade. Each link opens the lesson source (YAML) on GitHub. All lessons are AI-drafted and not yet reviewed by teachers.", src="Source of this lesson (YAML)", search="Filter by title, id or grade", count="{n} lessons shown", none="No lesson matches.", lessons="lessons", skip="Skip to content"),
 "ro": dict(file="lectii.html", nav="Toate lecțiile", browse="Răsfoiește toate cele {lessons} lecții-sămânță", title="AhaOrbis · Toate lecțiile-sămânță", h="Toate lecțiile-sămânță", back="Înapoi la prezentare", home="ro.html", other="lessons.html", other_name="English", other_lang="en",
-  p="Toate lecțiile-sămânță din depozit, grupate pe discipline și clase. Fiecare legătură deschide sursa lecției (YAML) pe GitHub. Toate lecțiile sunt schițe scrise cu AI și încă nerevizuite de profesori.", search="Filtrează după titlu, id sau clasă", count="{n} lecții afișate", none="Nicio lecție nu se potrivește.", lessons="lecții", skip="Sari la conținut"),
+  p="Toate lecțiile-sămânță din depozit, grupate pe discipline și clase. Fiecare legătură deschide sursa lecției (YAML) pe GitHub. Toate lecțiile sunt schițe scrise cu AI și încă nerevizuite de profesori.", src="Sursa acestei lecții (YAML)", search="Filtrează după titlu, id sau clasă", count="{n} lecții afișate", none="Nicio lecție nu se potrivește.", lessons="lecții", skip="Sari la conținut"),
 }
 GRADES = ["cp","i","ii","iii","iv","v","vi","vii","viii","ix","x","xi","xii"]
 def lessons_page(code):
@@ -247,7 +247,7 @@ def lessons_page(code):
         for g in sorted(by[disc], key=gk):
             li = "".join(f'<li lang="{e(lg)}" data-s="{e((tt + " " + i + " " + g).lower())}"><a href="{L(path)}">{e(tt)}</a> <small>{e(i)}</small></li>' for tt, i, lg, path in sorted(by[disc][g], key=lambda x: x[1]))
             inner += f'<h4>{e(g.upper())}</h4><ul class="ll">{li}</ul>'
-        blocks += f'<details class="disc"><summary>{e(names.get(disc, disc))} <small>· {n} {e(lp["lessons"])}</small></summary>{inner}</details>'
+        blocks += f'<details class="disc" id="d-{e(disc)}"><summary>{e(names.get(disc, disc))} <small>· {n} {e(lp["lessons"])}</small></summary>{inner}</details>'
     total = sum(len(v) for g in by.values() for v in g.values())
     cfg = json.dumps({"count": lp["count"], "none": lp["none"]}, ensure_ascii=False).replace("</", "<\\/")
     return f"""<!doctype html>
@@ -270,11 +270,20 @@ function run(){{var v=q.value.trim().toLowerCase(),c=0;L.forEach(function(li){{v
 D.forEach(function(d){{var any=d.querySelector('li:not([hidden])');d.hidden=!any;if(v)d.open=!!any;}});
 [].slice.call(document.querySelectorAll('h4')).forEach(function(h){{h.hidden=!h.nextElementSibling.querySelector('li:not([hidden])')}});
 n.textContent=C.count.replace('{{n}}',c);no.hidden=c>0}}
-q.addEventListener('input',run);run();}})();
+q.addEventListener('input',run);run();function go(){{var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){{d.open=true;d.scrollIntoView()}}}}window.addEventListener('hashchange',go);go();}})();
 </script>
 </body></html>
 """
 LCSS = ".plain{border-top:0}.ll{margin:.2rem 0 .8rem;padding-left:1.2rem;font:1rem system-ui,sans-serif}.ll li{margin:.15rem 0}.ll small{color:var(--mute)}details.disc{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.4rem .9rem;background:var(--card)}details.disc summary{cursor:pointer;font:600 1.05rem system-ui,sans-serif;padding:.3rem 0}h4{margin:.6rem 0 .1rem;font:700 .9rem system-ui,sans-serif;color:var(--mute)}input[type=search]{font:inherit;padding:.5rem .7rem;min-width:18rem;max-width:100%;border:1.5px solid var(--ink);border-radius:.5rem;background:var(--card);color:var(--ink)}[hidden]{display:none!important}"
+DISC_N = {}
+for _f in (ROOT / "content").glob("*/*/*/*.yaml"):
+    if "schema" not in _f.parts: DISC_N[_f.parts[-3]] = DISC_N.get(_f.parts[-3], 0) + 1
+def disc_link(d, t, code):
+    """Discipline name; a link to its lessons on the lessons page when it has seed lessons."""
+    name = html.escape(d[t["dname"]])
+    n = DISC_N.get(d["code"], 0)
+    if not n: return name
+    return f'<a href="{LP[code]["file"]}#d-{html.escape(d["code"])}">{name}</a> <small>({n})</small>'
 def build(code):
     t = T[code]
     e = html.escape
@@ -286,7 +295,7 @@ def build(code):
     disc = ""
     for aid,a in areas.items():
         items = [d for d in reg["disciplines"] if d["area"]==aid]
-        chips = "".join(f'<li class="chip {d["status"]}">{e(d[t["dname"]])} <small>· {e(t["st"].get(d["status"], d["status"]))}</small></li>' for d in items)
+        chips = "".join(f'<li class="chip {d["status"]}">{disc_link(d, t, code)} <small>· {e(t["st"].get(d["status"], d["status"]))}</small></li>' for d in items)
         disc += f'<h3 class="area">{e(a[t["aname"]])}</h3><ul class="chips">{chips}</ul>'
     phases = "".join(f'<li><b>{e(h)}</b><span>{e(p)}</span></li>' for h,p in t["phases"])
     types = " ".join(f'<code class="t">{e(x)}</code>' for x in t["types"])
@@ -328,7 +337,8 @@ def build(code):
 <div class="lesson" id="lesson"><p class="q">{t['q']}</p>
 <form class="row" id="f" autocomplete="off"><div><label for="a">{e(t['lab'])}</label><input id="a" type="text" inputmode="numeric" aria-describedby="fb"></div>
 <button type="submit">{e(t['check'])}</button><button type="button" class="ghost" id="h">{e(t['hint'])}</button></form>
-<p class="fb" id="fb" role="status" aria-live="polite"></p></div></div></section>
+<p class="fb" id="fb" role="status" aria-live="polite"></p></div>
+<p class="small mt1"><a href="{L('content/ro/mat/ix/ro-mat-ix-progresii-001.yaml')}">{e(LP[code]["src"])}</a> · <a href="{LP[code]["file"]}">{e(LP[code]["browse"].format(**N))}</a></p></div></section>
 
 {guide_html(code)}
 
