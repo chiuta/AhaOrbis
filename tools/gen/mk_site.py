@@ -108,7 +108,7 @@ T = {
  sources="Faptele despre program au fost verificate la 30.11.2026 față de Monitorul Oficial, Partea I, nr. 4 bis din 8.I.2026; ordinul de aprobare OMEC 6.930/2025, după comunicatele Ministerului."),
 }
 
-CSS = (ROOT / "tools/gen/site.css").read_text(encoding="utf-8")
+CSS = (ROOT / "tools/gen/site.css").read_text(encoding="utf-8") + (ROOT / "apps/pwa/a11y.css").read_text(encoding="utf-8")
 
 import math
 MAPT = {
@@ -271,7 +271,7 @@ def step_html(st, x):
     if st.get("hints"): extra += f'<details class="a"><summary>{x["hints"]}</summary><ol>' + "".join(f"<li>{_rich(h)}</li>" for h in st["hints"]) + "</ol></details>"
     if st.get("on_correct"): extra += f'<details class="a"><summary>{x["why"]}</summary><div>{_rich(st["on_correct"])}</div></details>'
     return f'<li class="ex"><span class="ty">{html.escape(x["type"].get(ty, ty or ""))}</span>{body}{extra}</li>'
-FX = (ROOT / "tools/gen/fx.js").read_text(encoding="utf-8")
+FX = (ROOT / "tools/gen/fx.js").read_text(encoding="utf-8") + "\n" + (ROOT / "apps/pwa/a11y.js").read_text(encoding="utf-8")
 SUBCSS = (ROOT / "tools/gen/sub.css").read_text(encoding="utf-8")
 THEME_L = {"en": ("Dark theme", "Light theme"), "ro": ("Temă întunecată", "Temă luminoasă")}
 def tt(code):
