@@ -117,6 +117,7 @@ function endExtras(endc, l) {
   if (l.review || l.mine || l.exam || l.placement) return;
   if (l.steps.some(s => s.gen)) endc.append(btn(t("practice"), () => practiceRun(null, l), "gray"));
   endc.append(btn(t("print"), () => printLesson(l), "ghost"));
+  endc.append(btn(t("scorm"), () => scormExport(l), "ghost"));
   if (l.steps.some(s => s.review_card)) endc.append(btn(t("ankiLesson"), () => saveFile(l.id + ".txt", E.ankiTsv([l]), "text/plain"), "ghost"));
   const o = prog.get(); if (E.checkpointDue(o.xp, o.ck) && Object.keys(rev.get()).length >= 4) endc.append(btn(t("checkpoint"), checkpoint, "go"));
 }
@@ -325,4 +326,35 @@ Object.assign(T.ro, {puzTry: "Încearcă mai întâi, fără cuvinte:"}); Object
 function puzzleNode(pz) {
   const f = {fractions: fractionBands, numberline: hopLine, balance: balancePuzzle, geoboard: geoboard}[pz.kind];
   return el("div", {class: "puzzle"}, el("p", {class: "sm"}, t("puzTry")), f ? f() : null);
+}
+
+// ---- SCORM 1.2 export (one lesson = one SCO; choice/numeric/text/fill steps; score reported to the LMS)
+Object.assign(T.ro, {scorm: "Export SCORM 1.2"}); Object.assign(T.en, {scorm: "SCORM 1.2 export"});
+const crcT = (() => { const c = new Uint32Array(256); for (let n = 0; n < 256; n++) { let v = n; for (let k = 0; k < 8; k++) v = v & 1 ? 0xEDB88320 ^ (v >>> 1) : v >>> 1; c[n] = v >>> 0; } return c; })();
+const crc32 = u => { let c = 0xFFFFFFFF; for (let i = 0; i < u.length; i++) c = crcT[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+function zipStore(files) {
+  const parts = [], cen = []; let off = 0; const u16 = v => [v & 255, v >> 8 & 255], u32 = v => [v & 255, v >> 8 & 255, v >> 16 & 255, v >>> 24 & 255];
+  files.forEach(([name, data]) => { const nb = enc.encode(name), d = typeof data === "string" ? enc.encode(data) : data, c = crc32(d);
+    const h = Uint8Array.from([0x50, 0x4b, 3, 4, ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(c), ...u32(d.length), ...u32(d.length), ...u16(nb.length), ...u16(0)]);
+    parts.push(h, nb, d); cen.push(Uint8Array.from([0x50, 0x4b, 1, 2, ...u16(20), ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(c), ...u32(d.length), ...u32(d.length), ...u16(nb.length), ...u16(0), ...u16(0), ...u16(0), ...u16(0), ...u32(0), ...u32(off)]), nb); off += h.length + nb.length + d.length; });
+  const csz = cen.reduce((a, b) => a + b.length, 0), end = Uint8Array.from([0x50, 0x4b, 5, 6, 0, 0, 0, 0, ...u16(files.length), ...u16(files.length), ...u32(csz), ...u32(off), 0, 0]);
+  return new Blob([...parts, ...cen, end], {type: "application/zip"});
+}
+const xe = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+async function scormExport(l) {
+  const steps = l.steps.filter(s => ["explain", "choice", "numeric", "text", "fill", "expression"].includes(s.type) && !s.gen).map(s => { const o = Object.assign({}, s); delete o._lang; return o; });
+  const eng = await (await fetch("engine.js")).text(), data = JSON.stringify({id: l.id, title: l.title, lang: l.lang, steps}).replace(/</g, "\\u003c");
+  const html = `<!doctype html><html lang="${xe(l.lang)}"><head><meta charset="utf-8"><title>${xe(l.title)}</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:1.05rem/1.6 system-ui;max-width:40rem;margin:1rem auto;padding:0 1rem}button{font:inherit;padding:.6rem 1rem;margin:.3rem .3rem .3rem 0}input{font:inherit;padding:.5rem}.ok{color:#10663a}.bad{color:#a3331a}</style></head><body><h1 id="h"></h1><div id="m"></div><p><small>CC BY-SA 4.0 · AhaOrbis</small></p><script>${eng.replace(/<\/script/gi, "<\\/script")}</script><script>
+var L=${data},E=window.AhaEngine,api=null,w=window;for(var k=0;k<8&&!api&&w;k++){if(w.API)api=w.API;w=w.parent===w?null:w.parent}
+function S(a,b){try{if(api)api.LMSSetValue(a,b)}catch(e){}}try{if(api)api.LMSInitialize("")}catch(e){}
+var i=0,sc=0,gr=0,m=document.getElementById("m");document.getElementById("h").textContent=L.title;
+function esc(s){var d=document.createElement("div");d.textContent=String(s==null?"":s);return d.innerHTML}
+function step(){var s=L.steps[i];if(!s){var p=gr?Math.round(sc/gr*100):100;S("cmi.core.score.min","0");S("cmi.core.score.max","100");S("cmi.core.score.raw",String(p));S("cmi.core.lesson_status",p>=60?"passed":"failed");try{if(api){api.LMSCommit("");api.LMSFinish("")}}catch(e){}m.innerHTML="<h2>"+sc+"/"+gr+"</h2>";return}
+var h="<p>"+esc(s.prompt)+"</p>";if(s.type==="explain"){m.innerHTML=h+"<button id=n>OK</button>";n.onclick=function(){i++;step()};return}
+var tried=false;if(s.type==="choice"){h+=(s.options||[]).map(function(o){return "<button data-id='"+esc(o.id)+"'>"+esc(o.text)+"</button>"}).join("");m.innerHTML=h+"<p id=f></p>";var picked=null;[].forEach.call(m.querySelectorAll("button[data-id]"),function(b){b.onclick=function(){done(E.check(s,[b.dataset.id]))}})}
+else{m.innerHTML=h+"<input id=a aria-label='answer'> <button id=c>OK</button><p id=f></p>";c.onclick=function(){done(E.check(s,a.value))}}
+function done(r){if(tried)return;tried=true;gr++;if(r.ok)sc++;f.className=r.ok?"ok":"bad";f.textContent=r.ok?(s.on_correct||"✓"):(r.feedback||"✗");var b=document.createElement("button");b.textContent="→";b.onclick=function(){i++;step()};m.appendChild(b)}}
+step();</script></body></html>`;
+  const man = `<?xml version="1.0" encoding="UTF-8"?>\n<manifest identifier="${xe(l.id)}" version="1" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd"><metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata><organizations default="o"><organization identifier="o"><title>${xe(l.title)}</title><item identifier="i1" identifierref="r1"><title>${xe(l.title)}</title></item></organization></organizations><resources><resource identifier="r1" type="webcontent" adlcp:scormtype="sco" href="index.html"><file href="index.html"/></resource></resources></manifest>\n`;
+  const a = el("a", {href: URL.createObjectURL(zipStore([["imsmanifest.xml", man], ["index.html", html]])), download: l.id + "-scorm12.zip"}); document.body.append(a); a.click(); a.remove();
 }
