@@ -231,6 +231,99 @@ LP = {
   p="Toate lecțiile-sămânță din depozit, grupate pe discipline și clase. Fiecare legătură deschide sursa lecției (YAML) pe GitHub. Toate lecțiile sunt schițe scrise cu AI și încă nerevizuite de profesori.", src="Sursa acestei lecții (YAML)", search="Filtrează după titlu, id sau clasă", count="{n} lecții afișate", none="Nicio lecție nu se potrivește.", lessons="lecții", skip="Sari la conținut"),
 }
 GRADES = ["cp","i","ii","iii","iv","v","vi","vii","viii","ix","x","xi","xii"]
+
+_ALL = None
+def all_lessons():
+    global _ALL
+    if _ALL is None:
+        y = YAML(typ="safe"); _ALL = []
+        for f in sorted((ROOT / "content").glob("*/*/*/*.yaml")):
+            if "schema" in f.parts: continue
+            _ALL.append((f.parts[-3], f.parts[-2], f.relative_to(ROOT).as_posix(), y.load(f.read_text(encoding="utf-8"))))
+    return _ALL
+EX = {
+"en": dict(pre="lessons-", h="Exercises", ans="Answer", hints="Hints", why="Explanation", steps="steps", back="All lessons", yaml="Lesson source (YAML)", type={"explain": "Explanation", "choice": "Multiple choice", "numeric": "Numeric", "expression": "Expression", "reorder": "Put in order", "categorize": "Sort into categories", "match": "Match pairs"}, correct="correct", cats="Categories", items="Items", note="Answers are shown for reviewers. All lessons are AI-drafted and unreviewed."),
+"ro": dict(pre="lectii-", h="Exerciții", ans="Răspuns", hints="Indicii", why="Explicație", steps="pași", back="Toate lecțiile", yaml="Sursa lecției (YAML)", type={"explain": "Explicație", "choice": "Alegere multiplă", "numeric": "Numeric", "expression": "Expresie", "reorder": "Pune în ordine", "categorize": "Sortează pe categorii", "match": "Potrivește perechi"}, correct="corect", cats="Categorii", items="Elemente", note="Răspunsurile sunt afișate pentru revizori. Toate lecțiile sunt schițe scrise cu AI, nerevizuite."),
+}
+_SUB = dict(zip("0123456789+-=()aeoxhklmnpst", "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₐₑₒₓₕₖₗₘₙₚₛₜ"))
+_SUP = dict(zip("0123456789+-=()ni", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱ"))
+def _script(m, tbl, mark):
+    g = m.group(1) if m.group(1) is not None else m.group(2)
+    return "".join(tbl[c] for c in g) if all(c in tbl for c in g) else (mark + "(" + g + ")" if len(g) > 1 else mark + g)
+def _tex(t):
+    """Light LaTeX-to-text: enough to read formulas without a math renderer."""
+    t = t.replace("$$", "").replace("$", "")
+    for _ in range(3): t = re.sub(r"\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}", r"(\1)/(\2)", t)
+    t = re.sub(r"\\sqrt\{([^{}]*)\}", r"√(\1)", t)
+    for k, v in {"\\cdot": "·", "\\times": "×", "\\le": "≤", "\\ge": "≥", "\\neq": "≠", "\\pm": "±", "\\pi": "π", "\\infty": "∞", "\\Rightarrow": "⇒", "\\rightarrow": "→", "\\to": "→", "\\in": "∈", "\\left": "", "\\right": "", "\\,": " ", "\\%": "%"}.items(): t = t.replace(k, v)
+    t = re.sub(r"\\(?:text|mathrm|mathbf|operatorname)\{([^{}]*)\}", r"\1", t).replace("\\displaystyle", "")
+    _G = dict(alpha="α", beta="β", gamma="γ", delta="δ", theta="θ", lambda_="λ", mu="μ", sigma="σ", omega="ω", Delta="Δ", Omega="Ω", varphi="φ", phi="φ", epsilon="ε", varepsilon="ε", rho="ρ", tau="τ", ne="≠", leq="≤", geq="≥", approx="≈", circ="°", ldots="…", dots="…", cdots="…", mid="|", lvert="|", rvert="|", sum="Σ", prod="Π", int="∫", forall="∀", exists="∃", cup="∪", cap="∩", subset="⊂", emptyset="∅", neq="≠", equiv="≡", sim="~", perp="⊥", parallel="∥", angle="∠", triangle="△", degree="°", quad=" ", qquad="  ", lt="<", gt=">")
+    t = t.replace("\\\\", " ")
+    t = re.sub(r"\\([A-Za-z]+)", lambda m: _G.get(m.group(1), m.group(1)), t)
+    t = t.replace("\\", "")
+    t = re.sub(r"_\{([^{}]*)\}|_([A-Za-z0-9])", lambda m: _script(m, _SUB, "_"), t)
+    t = re.sub(r"\^\{([^{}]*)\}|\^([A-Za-z0-9])", lambda m: _script(m, _SUP, "^"), t)
+    return t
+def _rich(txt):
+    t = html.escape(_tex(str(txt))); t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t); return t
+def _paras(txt): return "".join(f"<p>{_rich(p)}</p>" for p in str(txt or "").strip().split("\n\n") if p.strip())
+def step_html(st, x):
+    ty, ans = st.get("type"), st.get("answer") or {}
+    body = _paras(st.get("prompt")); key = ""
+    if ty == "choice":
+        good = set(ans.get("correct") or [])
+        body += "<ul class=\"opts\">" + "".join(f'<li{" class=\"good\"" if o["id"] in good else ""}>{_rich(o["text"])}{(" <b>✓ " + x["correct"] + "</b>") if o["id"] in good else ""}</li>' for o in st.get("options", [])) + "</ul>"
+    elif ty == "numeric":
+        key = _rich(ans.get("value"))
+    elif ty == "expression":
+        key = f"<code>{html.escape(str(ans.get('value')))}</code>"
+    elif ty == "reorder":
+        items = {i["id"]: i["text"] for i in st.get("items", [])}
+        body += f'<p class="sm">{x["items"]}:</p><ul class="opts">' + "".join(f"<li>{_rich(i['text'])}</li>" for i in st.get("items", [])) + "</ul>"
+        key = "<ol>" + "".join(f"<li>{_rich(items.get(i, i))}</li>" for i in ans.get("order", [])) + "</ol>"
+    elif ty == "categorize":
+        cats = {c["id"]: c["text"] for c in st.get("categories", [])}; items = {i["id"]: i["text"] for i in st.get("items", [])}
+        body += f'<p class="sm">{x["cats"]}: ' + " · ".join(f"<b>{_rich(c)}</b>" for c in cats.values()) + f'</p><p class="sm">{x["items"]}:</p><ul class="opts">' + "".join(f"<li>{_rich(i)}</li>" for i in items.values()) + "</ul>"
+        key = "<ul>" + "".join(f"<li>{_rich(items.get(i, i))} → <b>{_rich(cats.get(c, c))}</b></li>" for i, c in (ans.get("assign") or {}).items()) + "</ul>"
+    elif ty == "match":
+        L = {i["id"]: i["text"] for i in st.get("left", [])}; R = {i["id"]: i["text"] for i in st.get("right", [])}
+        body += '<div class="two2"><ul class="opts">' + "".join(f"<li>{_rich(v)}</li>" for v in L.values()) + '</ul><ul class="opts">' + "".join(f"<li>{_rich(v)}</li>" for v in R.values()) + "</ul></div>"
+        key = "<ul>" + "".join(f"<li>{_rich(L.get(p['left'], p['left']))} — {_rich(R.get(p['right'], p['right']))}</li>" for p in ans.get("pairs", [])) + "</ul>"
+    extra = ""
+    if key: extra += f'<details class="a"><summary>{x["ans"]}</summary><div>{key}</div></details>'
+    if st.get("hints"): extra += f'<details class="a"><summary>{x["hints"]}</summary><ol>' + "".join(f"<li>{_rich(h)}</li>" for h in st["hints"]) + "</ol></details>"
+    if st.get("on_correct"): extra += f'<details class="a"><summary>{x["why"]}</summary><div>{_rich(st["on_correct"])}</div></details>'
+    return f'<li class="ex"><span class="ty">{html.escape(x["type"].get(ty, ty or ""))}</span>{body}{extra}</li>'
+def exercises_page(code, disc):
+    t, lp, x, e = T[code], LP[code], EX[code], html.escape
+    names = {d["code"]: d[t["dname"]] for d in reg["disciplines"]}
+    rows = [(g, path, d) for dd, g, path, d in all_lessons() if dd == disc]
+    rows.sort(key=lambda r: (GRADES.index(r[0].lower()) if r[0].lower() in GRADES else 99, r[2].get("id", "")))
+    out = ""; cur = None
+    for g, path, d in rows:
+        if g != cur: out += f"<h2>{e(g.upper())}</h2>"; cur = g
+        steps = "".join(step_html(st, x) for st in d.get("steps", []))
+        out += f'<details class="lsn" id="{e(d["id"])}"><summary>{e(d["title"])} <small>{e(d["id"])} · {len(d.get("steps", []))} {x["steps"]}</small></summary><p class="sm"><a href="{L(path)}">{e(x["yaml"])}</a></p><ol class="exl" lang="{e(d.get("lang", "ro"))}">{steps}</ol></details>'
+    title = f'AhaOrbis · {names.get(disc, disc)} · {x["h"]}'
+    cfg_back = f'{lp["file"]}#d-{disc}'
+    return f"""<!doctype html>
+<html lang="{t['lang']}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)}</title>
+<style>{CSS}{LCSS}{XCSS}</style>
+</head>
+<body>
+<a class="skip" href="#main">{e(lp['skip'])}</a>
+<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}">AhaOrbis</a></div></header>
+<main id="main"><section class="plain"><div class="wrap"><p><a href="{cfg_back}">&larr; {e(x['back'])}</a></p><h1>{e(names.get(disc, disc))} · {e(x['h'])} <small>({len(rows)})</small></h1><p class="sub">{e(x['note'])}</p>{out}</div></section></main>
+<script>
+(function(){{function go(){{var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){{d.open=true;d.scrollIntoView()}}}}window.addEventListener('hashchange',go);go()}})();
+</script>
+</body></html>
+"""
+XCSS = ".exl{list-style:none;padding:0;margin:.4rem 0}.ex{border-top:1px dashed var(--line);padding:.7rem 0;font:1rem/1.5 system-ui,sans-serif}.ex p{margin:.3rem 0;white-space:pre-line}.ty{display:inline-block;font:700 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--teal);margin-bottom:.2rem}.opts{margin:.3rem 0;padding-left:1.2rem}.opts li.good{font-weight:600}details.a{margin:.3rem 0 .3rem .6rem}details.a summary{cursor:pointer;color:var(--teal)}details.a div,details.a ol,details.a ul{margin:.3rem 0 .3rem 1rem}.sm{font-size:.9rem;color:var(--mute)}.two2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}details.lsn{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.3rem .9rem;background:var(--card)}details.lsn>summary{cursor:pointer;font:600 1.05rem system-ui,sans-serif;padding:.3rem 0}"
+
 def lessons_page(code):
     t, lp, e = T[code], LP[code], html.escape
     y = YAML(typ="safe"); by = {}
@@ -245,7 +338,7 @@ def lessons_page(code):
     for disc in sorted(by, key=lambda c: names.get(c, c).lower()):
         n = sum(len(v) for v in by[disc].values()); inner = ""
         for g in sorted(by[disc], key=gk):
-            li = "".join(f'<li lang="{e(lg)}" data-s="{e((tt + " " + i + " " + g).lower())}"><a href="{L(path)}">{e(tt)}</a> <small>{e(i)}</small></li>' for tt, i, lg, path in sorted(by[disc][g], key=lambda x: x[1]))
+            li = "".join(f'<li lang="{e(lg)}" data-s="{e((tt + " " + i + " " + g).lower())}"><a href="{EX[code]["pre"]}{e(disc)}.html#{e(i)}">{e(tt)}</a> <small>{e(i)} · <a href="{L(path)}">YAML</a></small></li>' for tt, i, lg, path in sorted(by[disc][g], key=lambda x: x[1]))
             inner += f'<h4>{e(g.upper())}</h4><ul class="ll">{li}</ul>'
         blocks += f'<details class="disc" id="d-{e(disc)}"><summary>{e(names.get(disc, disc))} <small>· {n} {e(lp["lessons"])}</small></summary>{inner}</details>'
     total = sum(len(v) for g in by.values() for v in g.values())
@@ -388,4 +481,6 @@ def finalize(doc):
 for code in T:
     (ROOT / "site" / T[code]["file"]).write_text(finalize(build(code)), encoding="utf-8", newline="\n")
     (ROOT / "site" / LP[code]["file"]).write_text(finalize(lessons_page(code)), encoding="utf-8", newline="\n")
+    for _d in sorted({r[0] for r in all_lessons()}):
+        (ROOT / "site" / f'{EX[code]["pre"]}{_d}.html').write_text(finalize(exercises_page(code, _d)), encoding="utf-8", newline="\n")
 print("built")

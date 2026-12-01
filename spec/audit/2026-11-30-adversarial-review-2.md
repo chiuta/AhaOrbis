@@ -545,4 +545,6 @@ The web app draft is also published at `/app/` on GitHub Pages (`docs/app`, gene
 
 The presentation also has a browsable index of all seed lessons (`site/lessons.html`, `site/lectii.html`: grouped by discipline and grade, with a filter; each entry links to the lesson YAML on GitHub), linked from the navigation, the guide, the sample step and every discipline chip (38 of 39 disciplines have seed lessons; the link opens that discipline on the lessons page).
 
+Every lesson in that index opens its exercises (`site/lectii-<discipline>.html`, `site/lessons-<discipline>.html`, 38 disciplines × 2 languages): each step with its options, answer, hints and explanation, collapsed for reviewers. Formulas are converted from LaTeX to plain Unicode text by a light converter in `mk_site.py` (fractions, indices, common symbols); a few exotic constructs stay approximate. The pages are static; they do not grade answers.
+
 Verification: validator OK (908 programmes, 1011 lessons, 0 errors), selftest 0 FAIL, REUSE compliant.

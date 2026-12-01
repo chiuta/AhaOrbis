@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-NoydQbMpNuHnqtizzSgQQzFwpeC9wDCtBWNbz1FvRBg='; script-src 'sha256-7lf6r+niHWImSb7WkOdH48lkMtY02mdNWBQQrBrYmMQ='; img-src data:; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AhaOrbis · Educație tehnologică / Tehnologii · Exerciții</title>
+<style>
+:root{color-scheme:light dark;--paper:#f6f1e7;--paper2:#ece4d2;--ink:#1d2433;--mute:#4a5365;--teal:#0b5560;--amber:#e0a100;--line:#cfc4aa;--card:#fffaf0;--ok:#1d6b3a;--bad:#9a3412;--focus:#0b5560}
+@media (prefers-color-scheme:dark){:root{--paper:#121a22;--paper2:#1a242f;--ink:#f1ead9;--mute:#b4bccb;--teal:#7fd1d9;--amber:#f2bd2f;--line:#33414f;--card:#18222c;--ok:#7fd49a;--bad:#f2a07a;--focus:#f2bd2f}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.65 Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif}
+a{color:var(--teal)}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem;z-index:9}.skip:focus{left:0}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font:700 1.3rem/1 system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.brand svg{width:1.6rem;height:1.6rem}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;list-style:none;margin:0;padding:0;font:.95rem system-ui,sans-serif}
+nav a{color:var(--ink);text-decoration:none;display:inline-block;padding:.55rem 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--amber)}
+.lang{font:600 .9rem system-ui,sans-serif;border:1.5px solid var(--ink);border-radius:2rem;padding:.6rem .9rem;color:var(--ink);text-decoration:none;display:inline-block}
+.hero{padding:4.5rem 0 3.5rem;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+@media(max-width:52rem){.hero .wrap{grid-template-columns:1fr}.orb{max-width:16rem;margin:0 auto}}
+.badge{display:inline-block;font:600 .8rem system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--paper2);border:1px solid var(--line);padding:.3rem .7rem;border-radius:2rem;color:var(--mute)}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.04;margin:.9rem 0 1rem;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--teal);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--amber) 25%,transparent) 62%)}
+.lead{font-size:1.25rem;max-width:34rem;color:var(--ink)}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.6rem 0 .8rem}
+.btn{font:600 1rem system-ui,sans-serif;padding:.75rem 1.3rem;border-radius:.6rem;text-decoration:none;border:2px solid var(--ink);display:inline-block}
+.btn.p{background:var(--ink);color:var(--paper)}.btn.s{color:var(--ink)}
+.btn:hover{transform:translateY(-1px)}
+.small{font:.92rem system-ui,sans-serif;color:var(--mute)}
+.orb{width:100%;height:auto}.ring{fill:none;stroke:var(--teal);stroke-width:1.4;opacity:.55}
+.sp{transform-origin:200px 200px;animation:spin 5s ease-out 1 both}.sp2{animation-direction:reverse}.sp3{animation-duration:4s}
+@keyframes spin{to{transform:rotate(360deg)}}
+section{padding:3.2rem 0;border-top:1px solid var(--line)}.hero{border-top:0}.mt2{margin-top:2rem}.mb6{margin-bottom:.6rem}.mt1{margin-top:1rem}.mt12{margin-top:1.2rem}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin:0 0 .6rem;letter-spacing:-.01em}
+.sub{color:var(--mute);max-width:44rem;margin:0 0 1.6rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.2rem 1.25rem}
+.card h3{margin:.1rem 0 .4rem;font:700 1.08rem system-ui,sans-serif}.card p{margin:0;color:var(--mute);font-size:1rem}
+.getapps{margin-bottom:1.4rem}.getapps .cta{display:flex;gap:.6rem;flex-wrap:wrap;margin:.6rem 0}.gsteps{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr))}.gstep{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem}.gstep figure{margin:0;flex:0 0 9rem}.gdark{margin:0;max-width:16rem}.gstep img,.gdark img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.6rem;display:block}.gstep figcaption,.gdark figcaption{font-size:.8rem;color:var(--mute);margin-top:.3rem}.gstep h3{margin:.1rem 0 .3rem}.gstep p{margin:0;color:var(--mute)}
+.lesson{background:var(--card);border:1.5px solid var(--ink);border-radius:1rem;padding:1.4rem;max-width:40rem}
+.lesson p.q{font-size:1.15rem;margin-top:0}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}
+label{display:block;font:600 .9rem system-ui,sans-serif;margin-bottom:.25rem}
+input[type=text]{font:1.15rem system-ui,sans-serif;padding:.6rem .8rem;border:2px solid var(--ink);border-radius:.5rem;width:9rem;background:var(--paper);color:var(--ink)}
+button{font:600 1rem system-ui,sans-serif;padding:.65rem 1.1rem;border-radius:.5rem;border:2px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+.fb{min-height:3.2rem;margin:.9rem 0 0;font:1rem/1.5 system-ui,sans-serif}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb b{font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.6rem 0 1.4rem;padding:0;list-style:none}
+.chip{font:.92rem system-ui,sans-serif;border:1px solid var(--line);background:var(--card);border-radius:2rem;padding:.3rem .8rem}
+.chip.seeded{border-color:var(--teal);border-width:2px}.chip small{color:var(--mute)}.chip.seeded small{color:var(--teal);font-weight:700}
+h3.area{font:700 .85rem system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:1.4rem 0 .2rem}
+ol.arc{counter-reset:p;list-style:none;margin:0;padding:0;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr))}
+ol.arc li{counter-increment:p;background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1rem}
+ol.arc li::before{content:counter(p);display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--amber);color:#1d2433;font:700 .95rem system-ui,sans-serif;margin-bottom:.5rem}
+ol.arc b{font-family:system-ui,sans-serif}ol.arc span{display:block;color:var(--mute);font-size:.98rem}
+code.t{font:.9rem ui-monospace,Menlo,Consolas,monospace;background:var(--paper2);border:1px solid var(--line);border-radius:.35rem;padding:.12rem .45rem}
+.two{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+ul.tick{padding-left:1.2rem;margin:.4rem 0}ul.tick li{margin:.35rem 0}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--mute);font:.95rem/1.6 system-ui,sans-serif}
+footer a{color:var(--mute)}
+.plain{border-top:0}.ll{margin:.2rem 0 .8rem;padding-left:1.2rem;font:1rem system-ui,sans-serif}.ll li{margin:.15rem 0}.ll small{color:var(--mute)}details.disc{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.4rem .9rem;background:var(--card)}details.disc summary{cursor:pointer;font:600 1.05rem system-ui,sans-serif;padding:.3rem 0}h4{margin:.6rem 0 .1rem;font:700 .9rem system-ui,sans-serif;color:var(--mute)}input[type=search]{font:inherit;padding:.5rem .7rem;min-width:18rem;max-width:100%;border:1.5px solid var(--ink);border-radius:.5rem;background:var(--card);color:var(--ink)}[hidden]{display:none!important}.exl{list-style:none;padding:0;margin:.4rem 0}.ex{border-top:1px dashed var(--line);padding:.7rem 0;font:1rem/1.5 system-ui,sans-serif}.ex p{margin:.3rem 0;white-space:pre-line}.ty{display:inline-block;font:700 .75rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--teal);margin-bottom:.2rem}.opts{margin:.3rem 0;padding-left:1.2rem}.opts li.good{font-weight:600}details.a{margin:.3rem 0 .3rem .6rem}details.a summary{cursor:pointer;color:var(--teal)}details.a div,details.a ol,details.a ul{margin:.3rem 0 .3rem 1rem}.sm{font-size:.9rem;color:var(--mute)}.two2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}details.lsn{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.3rem .9rem;background:var(--card)}details.lsn>summary{cursor:pointer;font:600 1.05rem system-ui,sans-serif;padding:.3rem 0}</style>
+</head>
+<body>
+<a class="skip" href="#main">Sari la conținut</a>
+<header class="top"><div class="wrap"><a class="brand" href="ro.html">AhaOrbis</a></div></header>
+<main id="main"><section class="plain"><div class="wrap"><p><a href="lectii.html#d-tec">&larr; Toate lecțiile</a></p><h1>Educație tehnologică / Tehnologii · Exerciții <small>(1)</small></h1><p class="sub">Răspunsurile sunt afișate pentru revizori. Toate lecțiile sunt schițe scrise cu AI, nerevizuite.</p><h2>VI</h2><details class="lsn" id="ro-tec-vi-proprietati-materiale-001"><summary>Din ce facem cablul și din ce facem izolația? <small>ro-tec-vi-proprietati-materiale-001 · 4 pași</small></summary><p class="sm"><a href="../content/ro/tec/vi/ro-tec-vi-proprietati-materiale-001.yaml">Sursa lecției (YAML)</a></p><ol class="exl" lang="ro"><li class="ex"><span class="ty">Alegere multiplă</span><p>Un cablu electric are miez metalic și înveliș de plastic. De ce?</p><ul class="opts"><li>amândouă conduc la fel</li><li class="good">metalul conduce curentul, plasticul izolează <b>✓ corect</b></li><li>plasticul conduce curentul, iar metalul îl oprește</li></ul><details class="a"><summary>Explicație</summary><div>Conductor la miez, izolator la exterior.</div></details></li><li class="ex"><span class="ty">Potrivește perechi</span><p>Potrivește materialul cu proprietatea lui.</p><div class="two2"><ul class="opts"><li>cupru</li><li>sticlă</li><li>cauciuc</li><li>lemn</li></ul><ul class="opts"><li>conduce bine electricitatea</li><li>transparentă</li><li>elastic, izolator electric</li><li>se prelucrează ușor (se taie, se rindeluiește)</li></ul></div><details class="a"><summary>Răspuns</summary><div><ul><li>cupru — conduce bine electricitatea</li><li>sticlă — transparentă</li><li>cauciuc — elastic, izolator electric</li><li>lemn — se prelucrează ușor (se taie, se rindeluiește)</li></ul></div></details><details class="a"><summary>Explicație</summary><div>Alegem materialul după proprietăți.</div></details></li><li class="ex"><span class="ty">Explicație</span><p>Alegem materialele după <strong>proprietăți</strong> (conductibilitate, rezistență, aspect, preț), nu doar după aspect.</p></li><li class="ex"><span class="ty">Alegere multiplă</span><p>Care material este potrivit pentru mânerul unei șurubelnițe pentru electricieni?</p><ul class="opts"><li>oțel inoxidabil</li><li>cupru electrolitic</li><li class="good">plastic rezistent <b>✓ corect</b></li></ul><details class="a"><summary>Explicație</summary><div>Mânerul trebuie să fie izolator.</div></details></li></ol></details></div></section></main>
+<script>
+(function(){function go(){var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}window.addEventListener('hashchange',go);go()})();
+</script>
+</body></html>
