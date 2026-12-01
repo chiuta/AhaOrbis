@@ -180,8 +180,8 @@ SVG = """<svg class="orb" viewBox="0 0 400 400" aria-hidden="true" focusable="fa
 GH = "https://github.com/chiuta/AhaOrbis/"
 APP_URL = "https://chiuta.github.io/AhaOrbis/app/"
 GET = {
-"en": ("Get the apps (drafts)", "Web app", "Open the web app", "Android (APK)", "Download the APK", "iPhone (IPA)", "Download the IPA", "Releases page", "The web app is the reference version. The APK is debug-signed and the IPA is unsigned (it needs re-signing before it installs on an iPhone). Both are unreviewed drafts built by a manual workflow; until that workflow has run, the two download links return \u201cnot found\u201d."),
-"ro": ("Obține aplicațiile (ciorne)", "Aplicația web", "Deschide aplicația web", "Android (APK)", "Descarcă APK-ul", "iPhone (IPA)", "Descarcă IPA-ul", "Pagina de versiuni", "Aplicația web este versiunea de referință. APK-ul e semnat cu cheie de depanare, iar IPA-ul e nesemnat (trebuie re-semnat ca să se instaleze pe iPhone). Ambele sunt ciorne nerevizuite, construite de un workflow rulat manual; până nu a rulat acel workflow, cele două linkuri de descărcare dau „negăsit”."),
+"en": ("Get the apps (drafts)", "Web app", "Open the web app", "Android (APK)", "Download the APK", "iPhone (IPA)", "Download the IPA", "Releases page", "The web app is the reference version. The APK is debug-signed and the IPA is unsigned (it needs re-signing before it installs on an iPhone). Both are unreviewed drafts built by a manual workflow and never run on a device."),
+"ro": ("Obține aplicațiile (ciorne)", "Aplicația web", "Deschide aplicația web", "Android (APK)", "Descarcă APK-ul", "iPhone (IPA)", "Descarcă IPA-ul", "Pagina de versiuni", "Aplicația web este versiunea de referință. APK-ul e semnat cu cheie de depanare, iar IPA-ul e nesemnat (trebuie re-semnat ca să se instaleze pe iPhone). Ambele sunt ciorne nerevizuite, construite de un workflow rulat manual și niciodată rulate pe un dispozitiv."),
 }
 GUIDE = {
 "en": dict(h="User guide", p="How to use the AhaOrbis apps. Everything below is a draft: the screenshots are captured from the web app (apps/pwa) in a phone-sized browser window. The Android and iOS apps wrap the same interface; they have not been built or run on a device yet.",
@@ -221,13 +221,66 @@ def guide_html(code):
     get = (f'<div class="card getapps"><h3>{e(k[0])}</h3><p class="cta"><a class="btn p" href="{APP_URL}">{e(k[2])}</a> '
            f'<a class="btn s" href="{GH}releases/download/draft-latest/AhaOrbis-draft.apk">{e(k[4])}</a> '
            f'<a class="btn s" href="{GH}releases/download/draft-latest/AhaOrbis-draft.ipa">{e(k[6])}</a> '
-           f'<a class="btn s" href="{GH}releases/tag/draft-latest">{e(k[7])}</a></p><p class="small">{e(k[8])}</p></div>')
+           f'<a class="btn s" href="{GH}releases/tag/draft-latest">{e(k[7])}</a> <a class="btn s" href="{LP[code]["file"]}">{e(LP[code]["browse"].format(**N))}</a></p><p class="small">{e(k[8])}</p></div>')
     return f'<section id="guide"><div class="wrap"><h2>{e(g["h"])}</h2><p class="sub">{e(g["p"])}</p>{get}<ol class="gsteps">{items}</ol><h3 class="area mt2">{e(g["tips_h"])}</h3><div class="two"><ul class="tick">{tips}</ul>{dark}</div></div></section>'
+
+LP = {
+"en": dict(file="lessons.html", nav="All lessons", browse="Browse all {lessons} seed lessons", title="AhaOrbis · All seed lessons", h="All seed lessons", back="Back to the presentation", home="index.html", other="lectii.html", other_name="Română", other_lang="ro",
+  p="Every seed lesson in the repository, grouped by discipline and grade. Each link opens the lesson source (YAML) on GitHub. All lessons are AI-drafted and not yet reviewed by teachers.", search="Filter by title, id or grade", count="{n} lessons shown", none="No lesson matches.", lessons="lessons", skip="Skip to content"),
+"ro": dict(file="lectii.html", nav="Toate lecțiile", browse="Răsfoiește toate cele {lessons} lecții-sămânță", title="AhaOrbis · Toate lecțiile-sămânță", h="Toate lecțiile-sămânță", back="Înapoi la prezentare", home="ro.html", other="lessons.html", other_name="English", other_lang="en",
+  p="Toate lecțiile-sămânță din depozit, grupate pe discipline și clase. Fiecare legătură deschide sursa lecției (YAML) pe GitHub. Toate lecțiile sunt schițe scrise cu AI și încă nerevizuite de profesori.", search="Filtrează după titlu, id sau clasă", count="{n} lecții afișate", none="Nicio lecție nu se potrivește.", lessons="lecții", skip="Sari la conținut"),
+}
+GRADES = ["cp","i","ii","iii","iv","v","vi","vii","viii","ix","x","xi","xii"]
+def lessons_page(code):
+    t, lp, e = T[code], LP[code], html.escape
+    y = YAML(typ="safe"); by = {}
+    for f in sorted((ROOT / "content").glob("*/*/*/*.yaml")):
+        if "schema" in f.parts: continue
+        d = y.load(f.read_text(encoding="utf-8"))
+        lang_dir, disc, grade = f.parts[-4], f.parts[-3], f.parts[-2]
+        by.setdefault(disc, {}).setdefault(grade, []).append((d.get("title", f.stem), d.get("id", f.stem), d.get("lang", lang_dir), f.relative_to(ROOT).as_posix()))
+    names = {d["code"]: d[t["dname"]] for d in reg["disciplines"]}
+    gk = lambda g: GRADES.index(g.lower()) if g.lower() in GRADES else 99
+    blocks = ""
+    for disc in sorted(by, key=lambda c: names.get(c, c).lower()):
+        n = sum(len(v) for v in by[disc].values()); inner = ""
+        for g in sorted(by[disc], key=gk):
+            li = "".join(f'<li lang="{e(lg)}" data-s="{e((tt + " " + i + " " + g).lower())}"><a href="{L(path)}">{e(tt)}</a> <small>{e(i)}</small></li>' for tt, i, lg, path in sorted(by[disc][g], key=lambda x: x[1]))
+            inner += f'<h4>{e(g.upper())}</h4><ul class="ll">{li}</ul>'
+        blocks += f'<details class="disc"><summary>{e(names.get(disc, disc))} <small>· {n} {e(lp["lessons"])}</small></summary>{inner}</details>'
+    total = sum(len(v) for g in by.values() for v in g.values())
+    cfg = json.dumps({"count": lp["count"], "none": lp["none"]}, ensure_ascii=False).replace("</", "<\\/")
+    return f"""<!doctype html>
+<html lang="{t['lang']}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(lp['title'])}</title>
+<link rel="alternate" hreflang="{lp['other_lang']}" href="{lp['other']}">
+<style>{CSS}{LCSS}</style>
+</head>
+<body>
+<a class="skip" href="#main">{e(lp['skip'])}</a>
+<header class="top"><div class="wrap"><a class="brand" href="{lp['home']}">AhaOrbis</a><a class="lang" href="{lp['other']}" hreflang="{lp['other_lang']}">{e(lp['other_name'])}</a></div></header>
+<main id="main"><section class="plain"><div class="wrap"><p><a href="{lp['home']}">&larr; {e(lp['back'])}</a></p><h1>{e(lp['h'])} <small>({total})</small></h1><p class="sub">{e(lp['p'])}</p>
+<p><label for="q">{e(lp['search'])}</label><br><input id="q" type="search" autocomplete="off"> <span id="n" role="status" aria-live="polite"></span></p>
+{blocks}<p id="none" hidden>{e(lp['none'])}</p></div></section></main>
+<script>
+(function(){{var C={cfg},q=document.getElementById('q'),n=document.getElementById('n'),no=document.getElementById('none'),L=[].slice.call(document.querySelectorAll('li[data-s]')),D=[].slice.call(document.querySelectorAll('details.disc'));
+function run(){{var v=q.value.trim().toLowerCase(),c=0;L.forEach(function(li){{var m=!v||li.getAttribute('data-s').indexOf(v)>-1;li.hidden=!m;if(m)c++}});
+D.forEach(function(d){{var any=d.querySelector('li:not([hidden])');d.hidden=!any;if(v)d.open=!!any;}});
+[].slice.call(document.querySelectorAll('h4')).forEach(function(h){{h.hidden=!h.nextElementSibling.querySelector('li:not([hidden])')}});
+n.textContent=C.count.replace('{{n}}',c);no.hidden=c>0}}
+q.addEventListener('input',run);run();}})();
+</script>
+</body></html>
+"""
+LCSS = ".plain{border-top:0}.ll{margin:.2rem 0 .8rem;padding-left:1.2rem;font:1rem system-ui,sans-serif}.ll li{margin:.15rem 0}.ll small{color:var(--mute)}details.disc{border:1px solid var(--line);border-radius:.6rem;margin:.5rem 0;padding:.4rem .9rem;background:var(--card)}details.disc summary{cursor:pointer;font:600 1.05rem system-ui,sans-serif;padding:.3rem 0}h4{margin:.6rem 0 .1rem;font:700 .9rem system-ui,sans-serif;color:var(--mute)}input[type=search]{font:inherit;padding:.5rem .7rem;min-width:18rem;max-width:100%;border:1.5px solid var(--ink);border-radius:.5rem;background:var(--card);color:var(--ink)}[hidden]{display:none!important}"
 def build(code):
     t = T[code]
     e = html.escape
     nav_ids = ["idea","try","guide","disc","how","status","lang","join"]
     nav = "".join(f'<li><a href="#{i}">{e(n)}</a></li>' for i,n in zip(nav_ids,t["nav"]))
+    nav += f'<li><a href="{LP[code]["file"]}">{e(LP[code]["nav"])}</a></li>'
     idea = "".join(f'<div class="card"><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h,p in t["idea"])
     # disciplines
     disc = ""
@@ -324,4 +377,5 @@ def finalize(doc):
 
 for code in T:
     (ROOT / "site" / T[code]["file"]).write_text(finalize(build(code)), encoding="utf-8", newline="\n")
+    (ROOT / "site" / LP[code]["file"]).write_text(finalize(lessons_page(code)), encoding="utf-8", newline="\n")
 print("built")
