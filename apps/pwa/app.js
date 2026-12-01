@@ -144,14 +144,14 @@ function run(l, nextL, code) {
     const go = () => { i++; step(); };
     const finish = r => {
       if (!tried) { graded++; if (r.ok) score++; rev.grade((s._l || l.id) + "#" + s.id, r.ok); } tried = true;
-      fb.hidden = false; fb.className = "bubble " + (r.ok ? "ok" : "bad"); fb.replaceChildren(r.ok ? t("good") : t("no"), inl(r.ok ? s.on_correct || "" : r.feedback || "")); if (r.ok) { const pgb = main.querySelector(".ptop progress"); if (pgb) pgb.value = i + 1; } card.classList.toggle("good", r.ok); card.classList.toggle("bad", !r.ok);
-      if (r.ok && !foot.querySelector(".nxt")) { const b = btn(t("cont"), go, "go nxt"); foot.replaceChildren(b); b.focus(); }
+      fb.hidden = false; fb.className = "bubble " + (r.ok ? "ok" : "bad"); fb.replaceChildren(el("strong", {class: "bt"}, r.ok ? t("good") : t("no")), inl(r.ok ? s.on_correct || "" : r.feedback || "")); foot.prepend(fb); foot.classList.remove("ok", "bad"); foot.classList.add("res", r.ok ? "ok" : "bad"); if (r.ok) { const pgb = main.querySelector(".ptop progress"); if (pgb) pgb.value = i + 1; } card.classList.toggle("good", r.ok); card.classList.toggle("bad", !r.ok);
+      if (r.ok && !foot.querySelector(".nxt")) { const b = btn(t("cont"), go, "go nxt"); foot.replaceChildren(fb, b); b.focus(); }
     };
     const extras = () => {
       if (s.hints && s.hints.length) { const hp = el("p", {class: "sm"}); card.append(hp); foot.prepend(btn(t("why"), () => { hp.replaceChildren(inl(s.hints[Math.min(hint++, s.hints.length - 1)])); }, "gray")); }
       foot.append(btn(t("skip"), go, "ghost sk"));
     };
-    const checkBtn = fn => btn(t("check"), () => finish(E.check(s, fn())), "dark");
+    const checkBtn = (fn, after) => { const b = btn(t("check"), () => { const r = E.check(s, fn()); finish(r); if (after) after(r); }, "dark"); b.disabled = true; const arm = () => { b.disabled = false; }; card.addEventListener("input", arm); card.addEventListener("click", arm); card.addEventListener("pointerdown", arm); card.addEventListener("keydown", arm); return b; };
     if (s.type === "explain") {
       const ps = [...card.querySelectorAll("p.pr")]; let shown = 1; ps.slice(1).forEach(x => { x.hidden = true; });
       const nx = btn(t("cont"), () => { if (shown < ps.length) { const x = ps[shown++]; x.hidden = false; x.classList.add("rev"); x.scrollIntoView({block: "nearest"}); if (shown >= ps.length) nx.textContent = t("cont"); else nx.textContent = t("more"); } else go(); }, "go");
@@ -168,8 +168,8 @@ function run(l, nextL, code) {
     } else if (s.type === "choice") {
       const multi = (s.answer.correct || []).length > 1, picked = new Set(), bs = [];
       if (multi) card.append(el("p", {class: "sm"}, t("multi")));
-      (s.options || []).forEach(o => { const b = btn(inl(o.text), () => { if (!multi) picked.clear(); picked.has(o.id) && multi ? picked.delete(o.id) : picked.add(o.id); bs.forEach((x, k) => x.setAttribute("aria-pressed", picked.has(s.options[k].id))); }, "opt"); b.setAttribute("aria-pressed", "false"); bs.push(b); card.append(b); });
-      foot.append(checkBtn(() => [...picked])); extras();
+      (s.options || []).forEach((o, oi) => { const lab = document.createDocumentFragment(); lab.append(el("span", {class: "lt", "aria-hidden": "true"}, String.fromCharCode(65 + oi)), el("span", {class: "ot"}, inl(o.text))); const b = btn(lab, () => { if (!multi) picked.clear(); picked.has(o.id) && multi ? picked.delete(o.id) : picked.add(o.id); bs.forEach((x, k) => { x.setAttribute("aria-pressed", picked.has(s.options[k].id)); x.classList.remove("ok", "no"); }); }, "opt tile"); b.setAttribute("aria-pressed", "false"); bs.push(b); card.append(b); });
+      foot.append(checkBtn(() => [...picked], r => bs.forEach((x, k) => { const id = s.options[k].id, c = (s.answer.correct || []).includes(id); x.classList.toggle("ok", picked.has(id) && c); x.classList.toggle("no", picked.has(id) && !c); }))); extras();
     } else if (s.type === "reorder") {
       const items = Object.fromEntries(s.items.map(x => [x.id, x.text]));
       let order = E.shuffled(s.items.map(x => x.id), l.id + s.id); if (JSON.stringify(order) === JSON.stringify(s.answer.order)) order.push(order.shift());
