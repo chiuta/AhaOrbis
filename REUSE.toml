@@ -38,3 +38,16 @@ path = ["apps/pwa/data/**", "docs/app/data/**"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 AhaOrbis contributors"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Vendored KaTeX 0.19.1 (MIT), unmodified except that katex.min.css lists only the woff2 font sources.
+[[annotations]]
+path = ["apps/pwa/vendor/katex/**", "docs/app/vendor/katex/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2013-2020 Khan Academy and other contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["site/fonts/*.woff2", "docs/fonts/*.woff2", "site/fonts/LICENSE-*.txt", "docs/fonts/LICENSE-*.txt"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "The Bricolage Grotesque and Literata Project Authors"
+SPDX-License-Identifier = "OFL-1.1"

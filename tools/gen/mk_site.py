@@ -35,11 +35,11 @@ T = {
  title="AhaOrbis · Discover to understand",
  desc="An open-source, offline-first, trade-free learning app with courses built on the Romanian national curriculum, for every school discipline.",
  skip="Skip to content", nav=["The idea","Try a step","User guide","Disciplines","How it works","Status","Languages","Join"], navlabel="Main",
- badge="Specification v0.3 · working name",
+ badge="Specification v0.3 · app drafts",
  h1="Discover to <em>understand</em>.",
  lead="AhaOrbis is a free, open-source learning app that works offline, without accounts or tracking. Its courses follow the Romanian national curriculum, for <strong>every</strong> school discipline.",
  cta1="Read the specification", cta2="Help review a lesson",
- note_status="No app yet: today there is a specification, curriculum data, a content format and a working validator.",
+ note_status="Drafts you can try today: a web app, an Android APK and an iPhone IPA. The lessons are AI-drafted and not yet reviewed by teachers.",
  idea_h="The courses matter more than the app",
  idea=[("Problem first","A pupil tries before being told. The explanation arrives after the struggle, so it has something to attach to."),
        ("Faithful to the programă","Every step points to the competențe specifice it serves. A coverage gate shows what is covered and what is not, instead of claiming it."),
@@ -58,8 +58,8 @@ T = {
  types_h="Fifteen kinds of step", types_p="From numbers and formulas to maps, sorting, cloze, code and open reflection that is never auto-graded.",
  types=["explain","numeric","expression","choice","reorder","match","categorize","fill","text","select-text","hotspot","manipulate","plot","code","reflect"],
  stat_h="Where it stands", stat_p="An honest list.",
- done_h="Done", done=["Specification: {spec} sections, {adr} recorded decisions","Licences decided: MPL-2.0 for code, CC BY-SA 4.0 for content, DCO sign-off, no CLA","Curriculum model with release gates R1–R6","{prog} programmes ({official} official, {consult} consultation drafts) across primary, lower secondary and upper secondary","Registry of {disc} disciplines and {lessons} AI-drafted, unreviewed seed lessons","Content format with 15 step types","Validator with {neg} negative tests that must fail for their declared reason","Signed, reproducible lesson packs (Ed25519, k-of-n signatures)","Two adversarial reviews and their fixes"],
- open_h="Still open", open=["Name clearance: official trademark search (TMview), handle and domain checks, native-speaker checks","Legal notes (official texts, DCO and GDPR) confirmed by counsel","Verbatim wording of the seed programă compared with the original","Reviewers and signing keys: real people, not yet recruited","The app itself: engine, player, shells"],
+ done_h="Done", done=["Specification: {spec} sections, {adr} recorded decisions","Licences decided: MPL-2.0 for code, CC BY-SA 4.0 for content, DCO sign-off, no CLA","Curriculum model with release gates R1–R6","{prog} programmes ({official} official, {consult} consultation drafts) across primary, lower secondary and upper secondary","Registry of {disc} disciplines and {lessons} AI-drafted, unreviewed seed lessons","Content format with 15 step types","Validator with {neg} negative tests that must fail for their declared reason","Signed, reproducible lesson packs (Ed25519, k-of-n signatures)","Two adversarial reviews and their fixes","Draft apps: a web app with all {lessons} lessons and every step type, an Android APK and an iPhone IPA"],
+ open_h="Still open", open=["Name clearance: official trademark search (TMview), handle and domain checks, native-speaker checks","Legal notes (official texts, DCO and GDPR) confirmed by counsel","Verbatim wording of the seed programă compared with the original","Reviewers and signing keys: real people, not yet recruited","The apps beyond the draft: reviewed lessons, accessibility audit with real users, device tests, store releases"],
  lang_h="Many languages, five scripts", lang_p="Romanian first. Then the languages of Romania's national minorities and more: 27 target languages, each offered only once a native-speaking teacher has reviewed it.",
  langs=["Romanian","English","French","Italian","Spanish","Portuguese","German","Hungarian","Albanian","Armenian","Bulgarian","Croatian","Czech","Greek","Hebrew / Yiddish","Macedonian","Polish","Romani","Lipovan Russian","Ruthenian","Serbian","Slovak","Tatar","Turkish","Ukrainian","Esperanto","Latin"],
  scripts="Latin · Cyrillic · Greek · Armenian · Hebrew",
@@ -73,11 +73,11 @@ T = {
  title="AhaOrbis · Descoperă ca să înțelegi",
  desc="O aplicație de învățare open-source, offline și fără comerț cu datele, cu cursuri construite pe programele școlare naționale din România, pentru toate disciplinele.",
  skip="Sari la conținut", nav=["Ideea","Încearcă un pas","Ghid de utilizare","Discipline","Cum funcționează","Stadiu","Limbi","Alătură-te"], navlabel="Principal",
- badge="Specificație v0.3 · nume de lucru",
+ badge="Specificație v0.3 · ciorne de aplicații",
  h1="Descoperă ca să <em>înțelegi</em>.",
  lead="AhaOrbis este o aplicație de învățare gratuită și open-source, care funcționează offline, fără conturi și fără urmărire. Cursurile urmează programele școlare naționale din România, pentru <strong>toate</strong> disciplinele.",
  cta1="Citește specificația", cta2="Ajută la recenzia unei lecții",
- note_status="Aplicația nu există încă: astăzi există o specificație, date de curriculum, un format de lecții și un validator funcțional.",
+ note_status="Ciorne pe care le poți încerca azi: o aplicație web, un APK Android și un IPA pentru iPhone. Lecțiile sunt schițe scrise cu AI, încă nerevizuite de profesori.",
  idea_h="Cursurile contează mai mult decât aplicația",
  idea=[("Problema întâi","Elevul încearcă înainte să i se spună. Explicația vine după efort, deci are de ce să se agațe."),
        ("Fidel programei","Fiecare pas indică competențele specifice pe care le servește. O poartă de acoperire arată ce e acoperit și ce nu, în loc să afirme."),
@@ -96,8 +96,8 @@ T = {
  types_h="Cincisprezece feluri de pași", types_p="De la numere și formule la hărți, sortări, texte lacunare, cod și reflecție deschisă, care nu e notată automat.",
  types=["explain","numeric","expression","choice","reorder","match","categorize","fill","text","select-text","hotspot","manipulate","plot","code","reflect"],
  stat_h="Unde suntem", stat_p="O listă sinceră.",
- done_h="Făcut", done=["Specificația: {spec} {de_spec}secțiuni, {adr} {de_adr}decizii consemnate","Licențe decise: MPL-2.0 pentru cod, CC BY-SA 4.0 pentru conținut, semnătură DCO, fără CLA","Modelul de curriculum cu porți de lansare R1–R6","{prog} {de_prog}programe ({official} oficiale, {consult} în consultare), pentru primar, gimnaziu și liceu","Registru de {disc} {de_disc}discipline și {lessons} {de_lessons}lecții-sămânță redactate cu AI (nerecenzate)","Format de lecții cu 15 tipuri de pași","Validator cu {neg} {de_neg}teste negative, fiecare trebuind să pice din motivul declarat","Pachete de lecții semnate și reproductibile (Ed25519, semnături k din n)","Două recenzii adversariale și corecturile lor"],
- open_h="Încă deschis", open=["Verificarea numelui: căutare oficială de mărci (TMview), identificatori și domenii, verificări cu vorbitori nativi","Notele juridice (texte oficiale, DCO și GDPR) confirmate de un jurist","Formularea textuală a programelor-sămânță comparată cu originalul","Recenzenți și chei de semnare: oameni reali, încă nerecrutați","Aplicația propriu-zisă: motor, player, aplicații pe platforme"],
+ done_h="Făcut", done=["Specificația: {spec} {de_spec}secțiuni, {adr} {de_adr}decizii consemnate","Licențe decise: MPL-2.0 pentru cod, CC BY-SA 4.0 pentru conținut, semnătură DCO, fără CLA","Modelul de curriculum cu porți de lansare R1–R6","{prog} {de_prog}programe ({official} oficiale, {consult} în consultare), pentru primar, gimnaziu și liceu","Registru de {disc} {de_disc}discipline și {lessons} {de_lessons}lecții-sămânță redactate cu AI (nerecenzate)","Format de lecții cu 15 tipuri de pași","Validator cu {neg} {de_neg}teste negative, fiecare trebuind să pice din motivul declarat","Pachete de lecții semnate și reproductibile (Ed25519, semnături k din n)","Două recenzii adversariale și corecturile lor","Aplicații-ciornă: o aplicație web cu toate cele {lessons} {de_lessons}lecții și toate tipurile de pași, un APK Android și un IPA pentru iPhone"],
+ open_h="Încă deschis", open=["Verificarea numelui: căutare oficială de mărci (TMview), identificatori și domenii, verificări cu vorbitori nativi","Notele juridice (texte oficiale, DCO și GDPR) confirmate de un jurist","Formularea textuală a programelor-sămânță comparată cu originalul","Recenzenți și chei de semnare: oameni reali, încă nerecrutați","Aplicațiile dincolo de ciornă: lecții revizuite, audit de accesibilitate cu utilizatori reali, teste pe dispozitive, lansări în magazine"],
  lang_h="Multe limbi, cinci alfabete", lang_p="Întâi româna. Apoi limbile minorităților naționale din România și altele: 27 de limbi țintă, fiecare oferită doar după ce un profesor vorbitor nativ a recenzat-o.",
  langs=["română","engleză","franceză","italiană","spaniolă","portugheză","germană","maghiară","albaneză","armeană","bulgară","croată","cehă","greacă","ebraică / idiș","macedoneană","poloneză","romani","rusă lipovenească","rutenă","sârbă","slovacă","tătară","turcă","ucraineană","esperanto","latină"],
  scripts="latin · chirilic · grecesc · armean · ebraic",
@@ -108,73 +108,36 @@ T = {
  sources="Faptele despre program au fost verificate la 30.11.2026 față de Monitorul Oficial, Partea I, nr. 4 bis din 8.I.2026; ordinul de aprobare OMEC 6.930/2025, după comunicatele Ministerului."),
 }
 
-CSS = """
-:root{color-scheme:light dark;--paper:#f6f1e7;--paper2:#ece4d2;--ink:#1d2433;--mute:#4a5365;--teal:#0b5560;--amber:#e0a100;--line:#cfc4aa;--card:#fffaf0;--ok:#1d6b3a;--bad:#9a3412;--focus:#0b5560}
-@media (prefers-color-scheme:dark){:root{--paper:#121a22;--paper2:#1a242f;--ink:#f1ead9;--mute:#b4bccb;--teal:#7fd1d9;--amber:#f2bd2f;--line:#33414f;--card:#18222c;--ok:#7fd49a;--bad:#f2a07a;--focus:#f2bd2f}}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.65 Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif}
-a{color:var(--teal)}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
-.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem;z-index:9}.skip:focus{left:0}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
-header.top{border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}
-.brand{font:700 1.3rem/1 system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:.5rem}
-.brand svg{width:1.6rem;height:1.6rem}
-nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;list-style:none;margin:0;padding:0;font:.95rem system-ui,sans-serif}
-nav a{color:var(--ink);text-decoration:none;display:inline-block;padding:.55rem 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--amber)}
-.lang{font:600 .9rem system-ui,sans-serif;border:1.5px solid var(--ink);border-radius:2rem;padding:.6rem .9rem;color:var(--ink);text-decoration:none;display:inline-block}
-.hero{padding:4.5rem 0 3.5rem;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
-@media(max-width:52rem){.hero .wrap{grid-template-columns:1fr}.orb{max-width:16rem;margin:0 auto}}
-.badge{display:inline-block;font:600 .8rem system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--paper2);border:1px solid var(--line);padding:.3rem .7rem;border-radius:2rem;color:var(--mute)}
-h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.04;margin:.9rem 0 1rem;letter-spacing:-.02em}
-h1 em{font-style:italic;color:var(--teal);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--amber) 25%,transparent) 62%)}
-.lead{font-size:1.25rem;max-width:34rem;color:var(--ink)}
-.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.6rem 0 .8rem}
-.btn{font:600 1rem system-ui,sans-serif;padding:.75rem 1.3rem;border-radius:.6rem;text-decoration:none;border:2px solid var(--ink);display:inline-block}
-.btn.p{background:var(--ink);color:var(--paper)}.btn.s{color:var(--ink)}
-.btn:hover{transform:translateY(-1px)}
-.small{font:.92rem system-ui,sans-serif;color:var(--mute)}
-.orb{width:100%;height:auto}.ring{fill:none;stroke:var(--teal);stroke-width:1.4;opacity:.55}
-.sp{transform-origin:200px 200px;animation:spin 5s ease-out 1 both}.sp2{animation-direction:reverse}.sp3{animation-duration:4s}
-@keyframes spin{to{transform:rotate(360deg)}}
-section{padding:3.2rem 0;border-top:1px solid var(--line)}.hero{border-top:0}.mt2{margin-top:2rem}.mb6{margin-bottom:.6rem}.mt1{margin-top:1rem}.mt12{margin-top:1.2rem}
-h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin:0 0 .6rem;letter-spacing:-.01em}
-.sub{color:var(--mute);max-width:44rem;margin:0 0 1.6rem}
-.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.2rem 1.25rem}
-.card h3{margin:.1rem 0 .4rem;font:700 1.08rem system-ui,sans-serif}.card p{margin:0;color:var(--mute);font-size:1rem}
-details.area-d{border-top:1px solid var(--line);padding:.2rem 0}details.area-d>summary{cursor:pointer;padding:.6rem 0;list-style:revert}details.area-d .area{display:inline;margin:0;font:700 1.05rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em}details.area-d[open]>summary{margin-bottom:.4rem}.getapps{margin-bottom:1.4rem}.getapps .cta{display:flex;gap:.6rem;flex-wrap:wrap;margin:.6rem 0}.gsteps{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr))}.gstep{display:flex;gap:1rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem}.gstep figure{margin:0;flex:0 0 9rem}.gdark{margin:0;max-width:16rem}.gstep img,.gdark img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.6rem;display:block}.gstep figcaption,.gdark figcaption{font-size:.8rem;color:var(--mute);margin-top:.3rem}.gstep h3{margin:.1rem 0 .3rem}.gstep p{margin:0;color:var(--mute)}
-.lesson{background:var(--card);border:1.5px solid var(--ink);border-radius:1rem;padding:1.4rem;max-width:40rem}
-.lesson p.q{font-size:1.15rem;margin-top:0}
-.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}
-label{display:block;font:600 .9rem system-ui,sans-serif;margin-bottom:.25rem}
-input[type=text]{font:1.15rem system-ui,sans-serif;padding:.6rem .8rem;border:2px solid var(--ink);border-radius:.5rem;width:9rem;background:var(--paper);color:var(--ink)}
-button{font:600 1rem system-ui,sans-serif;padding:.65rem 1.1rem;border-radius:.5rem;border:2px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
-button.ghost{background:transparent;color:var(--ink)}
-.fb{min-height:3.2rem;margin:.9rem 0 0;font:1rem/1.5 system-ui,sans-serif}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb b{font-weight:700}
-.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.6rem 0 1.4rem;padding:0;list-style:none}
-.chip{font:.92rem system-ui,sans-serif;border:1px solid var(--line);background:var(--card);border-radius:2rem;padding:.3rem .8rem}
-.chip.seeded{border-color:var(--teal);border-width:2px}.chip small{color:var(--mute)}.chip.seeded small{color:var(--teal);font-weight:700}
-h3.area{font:700 .85rem system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:1.4rem 0 .2rem}
-ol.arc{counter-reset:p;list-style:none;margin:0;padding:0;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr))}
-ol.arc li{counter-increment:p;background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1rem}
-ol.arc li::before{content:counter(p);display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--amber);color:#1d2433;font:700 .95rem system-ui,sans-serif;margin-bottom:.5rem}
-ol.arc b{font-family:system-ui,sans-serif}ol.arc span{display:block;color:var(--mute);font-size:.98rem}
-code.t{font:.9rem ui-monospace,Menlo,Consolas,monospace;background:var(--paper2);border:1px solid var(--line);border-radius:.35rem;padding:.12rem .45rem}
-.two{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
-ul.tick{padding-left:1.2rem;margin:.4rem 0}ul.tick li{margin:.35rem 0}
-footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--mute);font:.95rem/1.6 system-ui,sans-serif}
-footer a{color:var(--mute)}
-"""
+CSS = (ROOT / "tools/gen/site.css").read_text(encoding="utf-8")
 
-SVG = """<svg class="orb" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
-<circle class="ring" cx="200" cy="200" r="170"/><circle class="ring" cx="200" cy="200" r="120"/><circle class="ring" cx="200" cy="200" r="70"/>
-<g class="sp sp3"><circle cx="370" cy="200" r="9" fill="var(--teal)"/></g>
-<g class="sp sp2"><circle cx="80" cy="200" r="7" fill="var(--teal)" opacity=".8"/></g>
-<g class="sp"><circle cx="270" cy="200" r="10" fill="var(--amber)"/><g stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round"><path d="M270 178v-9M270 222v9M248 200h-9M292 200h9"/></g></g>
-<circle cx="200" cy="200" r="22" fill="var(--ink)"/><text x="200" y="208" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="22" fill="var(--paper)">H</text></svg>"""
+import math
+MAPT = {
+"en": dict(h="Thirty-eight disciplines, seven orbits", p="Each planet is a discipline with seed lessons; its size follows the number of lessons. Hover, focus or tap one to open its lessons.", aria="Map of the disciplines, grouped by area", lessons="lessons", pause="Pause motion", play="Play motion", all="All areas"),
+"ro": dict(h="Treizeci și opt de discipline, șapte orbite", p="Fiecare planetă este o disciplină cu lecții-sămânță; mărimea ei urmează numărul de lecții. Trece cu mouse-ul, focalizează sau atinge una ca să-i deschizi lecțiile.", aria="Harta disciplinelor, grupate pe arii", lessons="lecții", pause="Oprește mișcarea", play="Pornește mișcarea", all="Toate ariile"),
+}
+def orrery(code):
+    t, m, e = T[code], MAPT[code], html.escape
+    rings, planets_total, maxn = "", 0, max(DISC_N.values())
+    groups = ""
+    for i, (aid, area) in enumerate(areas.items()):
+        ds = sorted([d for d in reg["disciplines"] if d["area"] == aid and DISC_N.get(d["code"])], key=lambda d: d[t["dname"]])
+        R = 112 + i * 50; ph = (i * 37) % 360
+        rings += f'<circle class="rr k{i}" cx="500" cy="500" r="{R}" pathLength="1"/>'
+        pl = ""
+        for k, d in enumerate(ds):
+            th = math.radians(ph + 360 * k / max(len(ds), 1)); n = DISC_N[d["code"]]
+            r = 6 + 14 * math.sqrt(n / maxn)
+            nm = d[t["dname"]]; cnt = f'{n} {m["lessons"]}'
+            pl += f'<a href="{LP[code]["file"]}#d-{e(d["code"])}" data-n="{e(nm)}" data-c="{e(cnt)}" aria-label="{e(nm)}, {e(cnt)}"><circle class="pl c{i}" cx="{500 + R * math.cos(th):.1f}" cy="{500 + R * math.sin(th):.1f}" r="{r:.1f}"/></a>'
+            planets_total += 1
+        groups += f'<g class="rg k{i}">{pl}</g>'
+    spark = '<g class="spark"><circle cx="500" cy="500" r="44" opacity=".18"/><path d="M500 440 L513 487 L560 500 L513 513 L500 560 L487 513 L440 500 L487 487Z"/><circle class="core" cx="500" cy="500" r="9"/></g>'
+    return f'<svg class="orrery" viewBox="0 0 1000 1000" role="group" aria-label="{e(m["aria"])}">{rings}{groups}{spark}</svg>'
+def legend(code):
+    m = MAPT[code]
+    items = "".join(f'<li><button type="button" class="d{i}" data-k="{i}" aria-pressed="false">{html.escape(a[T[code]["aname"]])}</button></li>' for i, a in enumerate(areas.values()))
+    return f'<ul class="legend">{items}<li><button type="button" class="pause" id="pause" aria-pressed="false">{html.escape(m["pause"])}</button></li></ul>'
+
 
 
 GH = "https://github.com/chiuta/AhaOrbis/"
@@ -218,18 +181,26 @@ GUIDE = {
 def shot(name, alt):
     b = base64.b64encode((ROOT / "site/guide" / f"{name}.png").read_bytes()).decode()
     return f'<img src="data:image/png;base64,{b}" alt="{html.escape(alt)}" width="260">'
+TILES = {
+"en": ("No install, works offline after the first visit", "Android, debug-signed, about 460 MB", "iPhone, unsigned: re-sign it before installing"),
+"ro": ("Fără instalare, funcționează offline după prima vizită", "Android, semnat de depanare, circa 460 MB", "iPhone, nesemnat: trebuie re-semnat înainte de instalare"),
+}
+RAIL = {"en": ("Screens of the app", "Scroll sideways to see each step."), "ro": ("Ecranele aplicației", "Derulează lateral ca să vezi fiecare pas.")}
 def guide_html(code):
-    g, e = GUIDE[code], html.escape
-    items = "".join(f'<li class="gstep"><figure>{shot(code + "-" + n, h)}</figure><div><h3>{e(h)}</h3><p>{e(d)}</p></div></li>' for n, h, d in g["steps"])
-    dark = f'<figure class="gdark">{shot("ro-8-dark", g["dark"])}<figcaption>{e(g["dark"])}</figcaption></figure>'
+    g, e, k, tl, rl = GUIDE[code], html.escape, GET[code], TILES[code], RAIL[code]
+    tiles = (f'<a class="tile big" href="{APP_URL}"><b>{e(k[2])}</b><span>{e(tl[0])}</span></a>'
+             f'<a class="tile" href="{GH}releases/download/draft-latest/AhaOrbis-draft.apk"><b>{e(k[4])}</b><span>{e(tl[1])}</span></a>'
+             f'<a class="tile" href="{GH}releases/download/draft-latest/AhaOrbis-draft.ipa"><b>{e(k[6])}</b><span>{e(tl[2])}</span></a>')
+    shots = [(n, h, d) for n, h, d in g["steps"]]
+    items = "".join(f'<li><figure class="phone">{shot(code + "-" + n, h)}</figure><h3>{e(h)}</h3><p>{e(d)}</p></li>' for n, h, d in shots)
+    items += f'<li><figure class="phone">{shot("ro-8-dark", g["dark"])}</figure><h3>{e(g["dark"])}</h3><p>{e(g["tips"][2])}</p></li>'
     tips = "".join(f"<li>{e(x)}</li>" for x in g["tips"])
-    k = GET[code]
-    get = (f'<div class="card getapps"><h3>{e(k[0])}</h3><p class="cta"><a class="btn p" href="{APP_URL}">{e(k[2])}</a> '
-           f'<a class="btn s" href="{GH}releases/download/draft-latest/AhaOrbis-draft.apk">{e(k[4])}</a> '
-           f'<a class="btn s" href="{GH}releases/download/draft-latest/AhaOrbis-draft.ipa">{e(k[6])}</a> '
-           f'<a class="btn s" href="{GH}releases/tag/draft-latest">{e(k[7])}</a> <a class="btn s" href="{LP[code]["file"]}">{e(LP[code]["browse"].format(**N))}</a></p><p class="small">{e(k[8])}</p></div>')
-    return f'<section id="guide"><div class="wrap"><h2>{e(g["h"])}</h2><p class="sub">{e(g["p"].format(**N))}</p>{get}<ol class="gsteps">{items}</ol><h3 class="area mt2">{e(g["tips_h"])}</h3><div class="two"><ul class="tick">{tips}</ul>{dark}</div></div></section>'
-
+    links = f'<a class="btn s" href="{GH}releases/tag/draft-latest">{e(k[7])}</a> <a class="btn s" href="{LP[code]["file"]}">{e(LP[code]["browse"].format(**N))}</a>'
+    return (f'<section id="guide"><div class="wrap"><h2>{e(g["h"])}</h2><p class="sub">{e(g["p"].format(**N))}</p>'
+            f'<div class="getapps">{tiles}</div><p class="small">{e(k[8])}</p><p class="cta">{links}</p>'
+            f'<div class="railbar mt2"><h3 class="rt">{e(rl[0])}</h3><div class="railbtns"><button type="button" class="ghost" data-rail="-1" aria-label="&larr;">&larr;</button><button type="button" class="ghost" data-rail="1" aria-label="&rarr;">&rarr;</button></div></div>'
+            f'<ul class="rail" id="rail" tabindex="0" aria-label="{e(rl[0])}. {e(rl[1])}">{items}</ul>'
+            f'<h3 class="mt2 h3d">{e(g["tips_h"])}</h3><ul class="tick">{tips}</ul></div></section>')
 LP = {
 "en": dict(file="lessons.html", nav="All lessons", browse="Browse all {lessons} seed lessons", title="AhaOrbis · All seed lessons", h="All seed lessons", back="Back to the presentation", home="index.html", other="lectii.html", other_name="Română", other_lang="ro",
   p="Every seed lesson in the repository, grouped by discipline and grade. Each link opens the lesson source (YAML) on GitHub. All lessons are AI-drafted and not yet reviewed by teachers.", src="Source of this lesson (YAML)", search="Filter by title, id or grade", count="{n} lessons shown", none="No lesson matches.", lessons="lessons", skip="Skip to content"),
@@ -389,19 +360,22 @@ def build(code):
     nav_ids = ["idea","try","guide","disc","how","status","lang","join"]
     nav = "".join(f'<li><a href="#{i}">{e(n)}</a></li>' for i,n in zip(nav_ids,t["nav"]))
     nav += f'<li><a href="{LP[code]["file"]}">{e(LP[code]["nav"])}</a></li>'
-    idea = "".join(f'<div class="card"><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h,p in t["idea"])
+    idea = "".join(f'<div><dt>{e(h)}</dt><dd>{e(p)}</dd></div>' for h,p in t["idea"])
     # disciplines
     disc = ""
-    for aid,a in areas.items():
+    for ai,(aid,a) in enumerate(areas.items()):
         items = [d for d in reg["disciplines"] if d["area"]==aid]
         chips = "".join(f'<li class="chip {d["status"]}">{disc_link(d, t, code)} <small>· {e(t["st"].get(d["status"], d["status"]))}</small></li>' for d in items)
-        disc += f'<details class="area-d" name="areas"><summary><span class="area">{e(a[t["aname"]])}</span> <small>({len(items)})</small></summary><ul class="chips">{chips}</ul></details>'
+        disc += f'<details class="area-d d{ai}" name="areas"><summary><span class="area">{e(a[t["aname"]])}</span> <small>({len(items)})</small></summary><ul class="chips">{chips}</ul></details>'
     phases = "".join(f'<li><b>{e(h)}</b><span>{e(p)}</span></li>' for h,p in t["phases"])
     types = " ".join(f'<code class="t">{e(x)}</code>' for x in t["types"])
     done = "".join(f"<li>{e(x.format(**N))}</li>" for x in t["done"]); opn = "".join(f"<li>{e(x)}</li>" for x in t["open"])
     langs = "".join(f'<li class="chip">{e(x)}</li>' for x in t["langs"])
     join = "".join(f'<div class="card"><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h,p in t["join"])
     js_cfg = json.dumps({k: t[k] for k in ("ok","wrong","hints","empty","nohints","hint","again","check")}, ensure_ascii=False).replace("</", "<\\/")
+    js_cfg = json.dumps({**{k: t[k] for k in ("ok","wrong","hints","empty","nohints","hint","again","check")}, "pause": MAPT[code]["pause"], "play": MAPT[code]["play"]}, ensure_ascii=False).replace("</", "<\\/")
+    JS = (ROOT / "tools/gen/site.js").read_text(encoding="utf-8").replace("__CFG__", js_cfg)
+    mp = MAPT[code]; h1 = re.sub(r"</?em>", "", t["h1"])
     return f"""<!doctype html>
 <html lang="{t['lang']}">
 <head>
@@ -410,66 +384,54 @@ def build(code):
 <meta name="description" content="{e(t['desc'])}">
 <link rel="alternate" hreflang="{t['other_lang']}" href="{t['other']}">
 <link rel="alternate" hreflang="{t['lang']}" href="{t['file']}">
-<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121a22" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#eef2fb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#070c24" media="(prefers-color-scheme: dark)">
 <style>{CSS}</style>
 </head>
 <body>
 <a class="skip" href="#main">{e(t['skip'])}</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="#top" id="top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="var(--teal)" stroke-width="2.4"/><circle cx="31" cy="12" r="4" fill="var(--amber)"/></svg>AhaOrbis</a>
+<a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a>
 <nav aria-label="{e(t['navlabel'])}"><ul>{nav}</ul></nav>
 <a class="lang" href="{t['other']}" hreflang="{t['other_lang']}" lang="{t['other_lang']}">{e(t['other_name'])}</a>
 </div></header>
 <main id="main">
-<section class="hero"><div class="wrap">
+<section class="hero" id="top"><div class="wrap">
 <div><span class="badge">{e(t['badge'])}</span>
-<h1>{t['h1']}</h1>
+<h1>{h1}</h1>
 <p class="lead">{t['lead']}</p>
-<div class="cta"><a class="btn p" href="{L('spec/README.md')}">{e(t['cta1'])}</a><a class="btn s" href="{L('CONTRIBUTING.md')}">{e(t['cta2'])}</a></div>
+<div class="cta"><a class="btn p" href="{APP_URL}">{e(GET[code][2])}</a><a class="btn s" href="#guide">{e(GUIDE[code]["h"])}</a><a class="btn s" href="{LP[code]["file"]}">{e(LP[code]["nav"])}</a></div>
 <p class="small">{e(t['note_status'])}</p></div>
-{SVG}
+<figure class="map" id="map">{orrery(code)}<div class="tip" id="tip" role="tooltip" hidden></div>
+<figcaption class="small cap">{e(mp['p'])}</figcaption>{legend(code)}</figure>
 </div></section>
 
-<section id="idea"><div class="wrap"><h2>{e(t['idea_h'])}</h2><div class="grid">{idea}</div></div></section>
+<section id="idea"><div class="wrap"><h2>{e(t['idea_h'])}</h2><dl class="principles">{idea}</dl></div></section>
 
-<section id="try"><div class="wrap"><h2>{e(t['try_h'])}</h2><p class="sub">{e(t['try_p'])}</p>
-<div class="lesson" id="lesson"><p class="q">{t['q']}</p>
+<section id="try"><div class="wrap try"><div><h2>{e(t['try_h'])}</h2><p class="sub">{e(t['try_p'])}</p><p><a class="btn s" href="{L('content/ro/mat/ix/ro-mat-ix-progresii-001.yaml')}">{e(LP[code]["src"])}</a></p></div>
+<div><div class="lesson" id="lesson"><p class="q">{t['q']}</p>
 <form class="row" id="f" autocomplete="off"><div><label for="a">{e(t['lab'])}</label><input id="a" type="text" inputmode="numeric" aria-describedby="fb"></div>
 <button type="submit">{e(t['check'])}</button><button type="button" class="ghost" id="h">{e(t['hint'])}</button></form>
-<p class="fb" id="fb" role="status" aria-live="polite"></p></div>
-<p class="small mt1"><a href="{L('content/ro/mat/ix/ro-mat-ix-progresii-001.yaml')}">{e(LP[code]["src"])}</a> · <a href="{LP[code]["file"]}">{e(LP[code]["browse"].format(**N))}</a></p></div></section>
+<p class="fb" id="fb" role="status" aria-live="polite"></p></div></div></div></section>
 
 {guide_html(code)}
 
 <section id="disc"><div class="wrap"><h2>{e(t['disc_h'])}</h2><p class="sub">{e(t['disc_p'].format(**N))}</p>{disc}</div></section>
 
 <section id="how"><div class="wrap"><h2>{e(t['how_h'])}</h2><p class="sub">{e(t['how_p'])}</p><ol class="arc">{phases}</ol>
-<h3 class="area mt2">{e(t['types_h'])}</h3><p class="sub mb6">{e(t['types_p'])}</p><p>{types}</p></div></section>
+<h3 class="mt2 h3d">{e(t['types_h'])}</h3><p class="sub mb6">{e(t['types_p'])}</p><p>{types}</p></div></section>
 
 <section id="status"><div class="wrap"><h2>{e(t['stat_h'])}</h2><p class="sub">{e(t['stat_p'])}</p>
-<div class="two"><div class="card"><h3>{e(t['done_h'])}</h3><ul class="tick">{done}</ul></div><div class="card"><h3>{e(t['open_h'])}</h3><ul class="tick">{opn}</ul></div></div>
+<div class="two"><div><h3>{e(t['done_h'])}</h3><ul class="tick">{done}</ul></div><div class="open"><h3>{e(t['open_h'])}</h3><ul class="tick">{opn}</ul></div></div>
 <p class="small mt1">{e(t['sources'])}</p></div></section>
 
-<section id="lang"><div class="wrap"><h2>{e(t['lang_h'])}</h2><p class="sub">{e(t['lang_p'])}</p><ul class="chips">{langs}</ul><p class="small">{e(t['scripts'])}</p></div></section>
+<section id="lang"><div class="wrap"><h2>{e(t['lang_h'])}</h2><p class="sub">{e(t['lang_p'])}</p><ul class="langs">{langs}</ul><p class="small">{e(t['scripts'])}</p></div></section>
 
 <section id="join"><div class="wrap"><h2>{e(t['join_h'])}</h2><p class="sub">{e(t['join_p'])}</p><div class="grid">{join}</div>
 <p class="small mt12">{e(t['lic'])}</p></div></section>
 </main>
 <footer><div class="wrap"><p>{e(t['foot'])}</p>
-<p>{e(t['repo'])}: <a href="{L('README.md')}">{e(t['readme'])}</a> · <a href="{L('README.ro.md')}">README.ro</a> · <a href="{L('spec/README.md')}">spec</a> · <a href="{L('curriculum/disciplines.yaml')}">disciplines.yaml</a> · <a href="{L('spec/audit/')}">audit</a></p></div></footer>
-<script>
-(function(){{
-var C={js_cfg},hi=0,f=document.getElementById('f'),a=document.getElementById('a'),fb=document.getElementById('fb');
-function say(m,c,tick){{fb.className='fb '+(c||'');fb.textContent='';if(tick){{var b=document.createElement('b');b.textContent='\u2713 ';fb.appendChild(b)}}fb.appendChild(document.createTextNode(m))}}
-f.addEventListener('submit',function(ev){{ev.preventDefault();
- var v=a.value.replace(/\\s+/g,'').replace(',','.');
- if(!v){{say(C.empty);a.focus();return}}
- if(parseFloat(v)===20&&/^[0-9.]+$/.test(v)){{say(C.ok,'ok',true)}}
- else{{say(Object.prototype.hasOwnProperty.call(C.wrong,v)?C.wrong[v]:C.wrong._,'bad')}}}});
-document.getElementById('h').addEventListener('click',function(){{
- if(hi<C.hints.length){{say(C.hints[hi++])}}else{{say(C.nohints)}}}});
-}})();
-</script>
+<p>{e(t['repo'])}: <a href="{L('README.md')}">{e(t['readme'])}</a> &middot; <a href="{L('README.ro.md')}">README.ro</a> &middot; <a href="{L('spec/README.md')}">spec</a> &middot; <a href="{L('curriculum/disciplines.yaml')}">disciplines.yaml</a> &middot; <a href="{L('spec/audit/')}">audit</a></p></div></footer>
+<script>{JS}</script>
 </body></html>
 """
 import re
@@ -478,7 +440,7 @@ def finalize(doc):
     css = re.search(r"<style>(.*?)</style>", doc, re.S).group(1)
     js = re.search(r"<script>(.*?)</script>", doc, re.S).group(1)
     h = lambda s: "'sha256-" + base64.b64encode(hashlib.sha256(s.encode("utf-8")).digest()).decode() + "'"
-    csp = (f"default-src 'none'; style-src {h(css)}; script-src {h(js)}; img-src data:; "
+    csp = (f"default-src 'none'; style-src {h(css)}; script-src {h(js)}; img-src data:; font-src 'self'; "
            "base-uri 'none'; form-action 'none'")
     meta = (f'<meta http-equiv="Content-Security-Policy" content="{csp}">'
             '<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">')

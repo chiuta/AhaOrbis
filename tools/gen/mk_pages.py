@@ -28,6 +28,8 @@ def main():
         html = src.read_text(encoding="utf-8")
         html = re.sub(r'href="\.\./([^"]*)"', lambda m: f'href="{base}{m.group(1)}"', html)
         (out / src.name).write_text(html, encoding="utf-8")
+    shutil.rmtree(out / "fonts", ignore_errors=True)
+    shutil.copytree(ROOT / "site/fonts", out / "fonts")
     app = out / "app"   # the web app draft, served at <pages>/app/
     app.mkdir(exist_ok=True)
     for f in ["index.html", "app.js", "style.css", "sw.js", "manifest.webmanifest", "icon.svg", "icon.png", "engine.js"]:
