@@ -5,8 +5,10 @@
 :root{color-scheme:light dark;--paper:#eef2fb;--paper2:#e1e8f7;--ink:#0d1634;--mute:#46506f;--teal:#2036d8;--amber:#f2a900;--line:#cbd5ec;--card:#f9fbff;--ok:#10663a;--bad:#a3331a;--focus:#2036d8;
 --a0:#2740ff;--a1:#00a89d;--a2:#f2a900;--a3:#d6246e;--a4:#7b3fe4;--a5:#3f9e2f;--a6:#e8532b;
 --disp:"Bricolage",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--body:"Literata",Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;--ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-@media (prefers-color-scheme:dark){:root{--paper:#070c24;--paper2:#0f1738;--ink:#eaf0ff;--mute:#a9b6dc;--teal:#8fa2ff;--amber:#ffc83d;--line:#243060;--card:#0d1431;--ok:#7fe0a6;--bad:#ffa58a;--focus:#ffc83d;
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--paper:#070c24;--paper2:#0f1738;--ink:#eaf0ff;--mute:#a9b6dc;--teal:#8fa2ff;--amber:#ffc83d;--line:#243060;--card:#0d1431;--ok:#7fe0a6;--bad:#ffa58a;--focus:#ffc83d;
 --a0:#7a8bff;--a1:#2fd6c9;--a2:#ffc83d;--a3:#ff6aa6;--a4:#b18cff;--a5:#7fd96a;--a6:#ff8a63}}
+:root[data-theme=dark]{color-scheme:dark;--paper:#070c24;--paper2:#0f1738;--ink:#eaf0ff;--mute:#a9b6dc;--teal:#8fa2ff;--amber:#ffc83d;--line:#243060;--card:#0d1431;--ok:#7fe0a6;--bad:#ffa58a;--focus:#ffc83d;
+--a0:#7a8bff;--a1:#2fd6c9;--a2:#ffc83d;--a3:#ff6aa6;--a4:#b18cff;--a5:#7fd96a;--a6:#ff8a63}:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.7 var(--body);-webkit-font-smoothing:antialiased}
@@ -141,3 +143,4 @@ ul.tick li::before{content:"";position:absolute;left:0;top:.5em;width:.9rem;heig
 footer{border-top:1px solid var(--line);padding:2.4rem 0 3.4rem;color:var(--mute);font:.95rem/1.6 var(--ui)}
 footer a{color:var(--mute)}
 .phone{margin:0}.map{margin-bottom:0}.cap{margin-top:.6rem}.rt{margin:0;font:700 1.2rem var(--ui)}.h3d{font:800 1.5rem var(--disp);font-stretch:85%}
+.tt{font:600 .9rem var(--ui);border:1.5px solid var(--ink);border-radius:2rem;padding:.55rem 1rem;color:var(--ink);background:transparent;cursor:pointer;min-height:2.75rem;display:inline-flex;gap:.4rem;align-items:center}.tt:hover{background:var(--ink);color:var(--paper)}.tools{display:flex;gap:.6rem;align-items:center}

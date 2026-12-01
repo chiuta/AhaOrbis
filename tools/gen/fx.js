@@ -1,3 +1,13 @@
+// colour theme: saved choice, else system; toggled by .tt buttons; storage failures ignored
+(function(){
+ var root=document.documentElement,btns=[].slice.call(document.querySelectorAll('.tt'));
+ function cur(){return root.getAttribute('data-theme')==='dark'?'dark':'light'}
+ function paint(){var d=cur()==='dark';btns.forEach(function(b){var l=b.getAttribute(d?'data-l':'data-d');b.textContent=(d?'\u2600 ':'\u263E ')+l;b.setAttribute('aria-label',l)})}
+ var t=null;try{t=localStorage.getItem('ahaorbis-theme')}catch(e){}
+ if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+ root.setAttribute('data-theme',t);paint();
+ btns.forEach(function(b){b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('ahaorbis-theme',n)}catch(e){}paint()})});
+})();
 // click effect: ring + star/dot burst at the pointer; links wait a moment so it is seen. Off under reduced motion.
 (function(){
 var mq=window.matchMedia('(prefers-reduced-motion: reduce)');

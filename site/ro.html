@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ro">
 <head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-L3ub8FRVk6dDf4PVsb77/hkfWpFsXSnuNfwuCkM6jFQ='; script-src 'sha256-smCqaapMrGxoECtxJ4GlzOP2aKHH0IUF5kcW6dnZ/k0='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-hhHjKxqS8k0TqaXk31/4Q0U1Ej2boiocUQw38bAbLQc='; script-src 'sha256-7XHdbY7uyXuKi+5goD9b3xRRj3tFYNfrjRQGnI3FkKU='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AhaOrbis · Descoperă ca să înțelegi</title>
 <meta name="description" content="O aplicație de învățare open-source, offline și fără comerț cu datele, cu cursuri construite pe programele școlare naționale din România, pentru toate disciplinele.">
 <link rel="alternate" hreflang="en" href="index.html">
@@ -14,8 +14,10 @@
 :root{color-scheme:light dark;--paper:#eef2fb;--paper2:#e1e8f7;--ink:#0d1634;--mute:#46506f;--teal:#2036d8;--amber:#f2a900;--line:#cbd5ec;--card:#f9fbff;--ok:#10663a;--bad:#a3331a;--focus:#2036d8;
 --a0:#2740ff;--a1:#00a89d;--a2:#f2a900;--a3:#d6246e;--a4:#7b3fe4;--a5:#3f9e2f;--a6:#e8532b;
 --disp:"Bricolage",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--body:"Literata",Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;--ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-@media (prefers-color-scheme:dark){:root{--paper:#070c24;--paper2:#0f1738;--ink:#eaf0ff;--mute:#a9b6dc;--teal:#8fa2ff;--amber:#ffc83d;--line:#243060;--card:#0d1431;--ok:#7fe0a6;--bad:#ffa58a;--focus:#ffc83d;
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--paper:#070c24;--paper2:#0f1738;--ink:#eaf0ff;--mute:#a9b6dc;--teal:#8fa2ff;--amber:#ffc83d;--line:#243060;--card:#0d1431;--ok:#7fe0a6;--bad:#ffa58a;--focus:#ffc83d;
 --a0:#7a8bff;--a1:#2fd6c9;--a2:#ffc83d;--a3:#ff6aa6;--a4:#b18cff;--a5:#7fd96a;--a6:#ff8a63}}
+:root[data-theme=dark]{color-scheme:dark;--paper:#070c24;--paper2:#0f1738;--ink:#eaf0ff;--mute:#a9b6dc;--teal:#8fa2ff;--amber:#ffc83d;--line:#243060;--card:#0d1431;--ok:#7fe0a6;--bad:#ffa58a;--focus:#ffc83d;
+--a0:#7a8bff;--a1:#2fd6c9;--a2:#ffc83d;--a3:#ff6aa6;--a4:#b18cff;--a5:#7fd96a;--a6:#ff8a63}:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.7 var(--body);-webkit-font-smoothing:antialiased}
@@ -150,6 +152,7 @@ ul.tick li::before{content:"";position:absolute;left:0;top:.5em;width:.9rem;heig
 footer{border-top:1px solid var(--line);padding:2.4rem 0 3.4rem;color:var(--mute);font:.95rem/1.6 var(--ui)}
 footer a{color:var(--mute)}
 .phone{margin:0}.map{margin-bottom:0}.cap{margin-top:.6rem}.rt{margin:0;font:700 1.2rem var(--ui)}.h3d{font:800 1.5rem var(--disp);font-stretch:85%}
+.tt{font:600 .9rem var(--ui);border:1.5px solid var(--ink);border-radius:2rem;padding:.55rem 1rem;color:var(--ink);background:transparent;cursor:pointer;min-height:2.75rem;display:inline-flex;gap:.4rem;align-items:center}.tt:hover{background:var(--ink);color:var(--paper)}.tools{display:flex;gap:.6rem;align-items:center}
 </style>
 </head>
 <body>
@@ -157,7 +160,7 @@ footer a{color:var(--mute)}
 <header class="top"><div class="wrap">
 <a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--teal)" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="var(--amber)"/></svg>AhaOrbis</a>
 <nav aria-label="Principal"><ul><li><a href="#idea">Ideea</a></li><li><a href="#try">Încearcă un pas</a></li><li><a href="#guide">Ghid de utilizare</a></li><li><a href="#disc">Discipline</a></li><li><a href="#how">Cum funcționează</a></li><li><a href="#status">Stadiu</a></li><li><a href="#lang">Limbi</a></li><li><a href="#join">Alătură-te</a></li><li><a href="lectii.html">Toate lecțiile</a></li></ul></nav>
-<a class="lang" href="index.html" hreflang="en" lang="en">English</a>
+<span class="tools"><button class="tt" type="button" data-d="Temă întunecată" data-l="Temă luminoasă"></button><a class="lang" href="index.html" hreflang="en" lang="en">English</a></span>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="wrap">
@@ -196,7 +199,17 @@ footer a{color:var(--mute)}
 </main>
 <footer><div class="wrap"><p>AhaOrbis este un nume de lucru și nu este încă verificat ca marcă. Fără legătură cu vreo companie care folosește un cuvânt asemănător.</p>
 <p>Fișierele depozitului: <a href="../README.md">README</a> &middot; <a href="../README.ro.md">README.ro</a> &middot; <a href="../spec/README.md">spec</a> &middot; <a href="../curriculum/disciplines.yaml">disciplines.yaml</a> &middot; <a href="../spec/audit/">audit</a></p></div></footer>
-<script>// click effect: ring + star/dot burst at the pointer; links wait a moment so it is seen. Off under reduced motion.
+<script>// colour theme: saved choice, else system; toggled by .tt buttons; storage failures ignored
+(function(){
+ var root=document.documentElement,btns=[].slice.call(document.querySelectorAll('.tt'));
+ function cur(){return root.getAttribute('data-theme')==='dark'?'dark':'light'}
+ function paint(){var d=cur()==='dark';btns.forEach(function(b){var l=b.getAttribute(d?'data-l':'data-d');b.textContent=(d?'\u2600 ':'\u263E ')+l;b.setAttribute('aria-label',l)})}
+ var t=null;try{t=localStorage.getItem('ahaorbis-theme')}catch(e){}
+ if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+ root.setAttribute('data-theme',t);paint();
+ btns.forEach(function(b){b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('ahaorbis-theme',n)}catch(e){}paint()})});
+})();
+// click effect: ring + star/dot burst at the pointer; links wait a moment so it is seen. Off under reduced motion.
 (function(){
 var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
 var COL=['#2036d8','#f2a900','#0aa89a','#d6246e','#7a3fd0','#e8532a','#3d9a24'];

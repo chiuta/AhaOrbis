@@ -32,7 +32,7 @@ def main():
     shutil.copytree(ROOT / "site/fonts", out / "fonts")
     app = out / "app"   # the web app draft, served at <pages>/app/
     app.mkdir(exist_ok=True)
-    for f in ["index.html", "app.js", "style.css", "sw.js", "manifest.webmanifest", "icon.svg", "icon.png", "engine.js"]:
+    for f in ["index.html", "app.js", "style.css", "sw.js", "manifest.webmanifest", "icon.svg", "icon.png", "engine.js", "theme.js"]:
         (app / f).write_bytes((ROOT / "apps/pwa" / f).read_bytes())
     shutil.rmtree(app / "data", ignore_errors=True)
     shutil.copytree(ROOT / "apps/pwa/data", app / "data")

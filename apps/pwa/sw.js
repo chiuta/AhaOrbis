@@ -1,6 +1,6 @@
 // Offline-first: precache the shell and every lesson file, then serve from cache. No network beacons.
-const V = "ahaorbis-draft-2";
-const SHELL = ["./", "index.html", "app.js", "engine.js", "style.css", "manifest.webmanifest", "icon.svg", "icon.png", "data/index.json"];
+const V = "ahaorbis-draft-3";
+const SHELL = ["./", "index.html", "app.js", "engine.js", "theme.js", "style.css", "manifest.webmanifest", "icon.svg", "icon.png", "data/index.json"];
 self.addEventListener("install", e => e.waitUntil((async () => {
   const c = await caches.open(V); await c.addAll(SHELL);
   const idx = await (await c.match("data/index.json")).json();

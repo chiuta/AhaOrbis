@@ -3,8 +3,8 @@
 // DOM is built with textContent only (no innerHTML); formulas are shown as plain text via AhaEngine.tex.
 const E = AhaEngine, $ = s => document.querySelector(s), main = $("#main");
 const T = {
-  ro: {home: "Discipline", search: "Caută o lecție", results: "%n rezultate", more: "Se afișează primele 50.", start: "Începe", next: "Continuă", check: "Verifică", ok: "Corect. ", no: "Încă nu. ", hint: "Indiciu", done: "Lecție terminată", score: "Scor din prima încercare", back: "Înapoi", lessons: "lecții", foot: "Local, fără cont, fără urmărire. Ciornă: lecții scrise cu AI, nerevizuite.", ans: "Răspunsul tău", skip: "Sari peste", up: "Mai sus", down: "Mai jos", pick: "alege…", nextLesson: "Lecția următoare", completed: "terminată", reset: "Șterge progresul", resetq: "Ștergi tot progresul de pe acest dispozitiv?", min: "min", steps: "pași", empty: "Nicio lecție nu se potrivește.", multi: "Mai multe răspunsuri sunt corecte.", order: "Ordinea ta", show: "Arată răspunsul", right: "Răspuns corect: ", grade: "Clasa"},
-  en: {home: "Disciplines", search: "Search a lesson", results: "%n results", more: "Showing the first 50.", start: "Start", next: "Continue", check: "Check", ok: "Correct. ", no: "Not yet. ", hint: "Hint", done: "Lesson finished", score: "First-try score", back: "Back", lessons: "lessons", foot: "Local, no account, no tracking. Draft: AI-written, unreviewed lessons.", ans: "Your answer", skip: "Skip", up: "Move up", down: "Move down", pick: "choose…", nextLesson: "Next lesson", completed: "done", reset: "Reset progress", resetq: "Delete all progress on this device?", min: "min", steps: "steps", empty: "No lesson matches.", multi: "More than one answer is correct.", order: "Your order", show: "Show answer", right: "Correct answer: ", grade: "Grade"},
+  ro: {home: "Discipline", search: "Caută o lecție", results: "%n rezultate", more: "Se afișează primele 50.", start: "Începe", next: "Continuă", check: "Verifică", ok: "Corect. ", no: "Încă nu. ", hint: "Indiciu", done: "Lecție terminată", score: "Scor din prima încercare", back: "Înapoi", lessons: "lecții", foot: "Local, fără cont, fără urmărire. Ciornă: lecții scrise cu AI, nerevizuite.", ans: "Răspunsul tău", skip: "Sari peste", up: "Mai sus", down: "Mai jos", pick: "alege…", nextLesson: "Lecția următoare", completed: "terminată", reset: "Șterge progresul", resetq: "Ștergi tot progresul de pe acest dispozitiv?", min: "min", steps: "pași", empty: "Nicio lecție nu se potrivește.", multi: "Mai multe răspunsuri sunt corecte.", order: "Ordinea ta", show: "Arată răspunsul", right: "Răspuns corect: ", grade: "Clasa", dark: "Temă întunecată", light: "Temă luminoasă"},
+  en: {home: "Disciplines", search: "Search a lesson", results: "%n results", more: "Showing the first 50.", start: "Start", next: "Continue", check: "Check", ok: "Correct. ", no: "Not yet. ", hint: "Hint", done: "Lesson finished", score: "First-try score", back: "Back", lessons: "lessons", foot: "Local, no account, no tracking. Draft: AI-written, unreviewed lessons.", ans: "Your answer", skip: "Skip", up: "Move up", down: "Move down", pick: "choose…", nextLesson: "Next lesson", completed: "done", reset: "Reset progress", resetq: "Delete all progress on this device?", min: "min", steps: "steps", empty: "No lesson matches.", multi: "More than one answer is correct.", order: "Your order", show: "Show answer", right: "Correct answer: ", grade: "Grade", dark: "Dark theme", light: "Light theme"},
 };
 let lang = (navigator.language || "ro").startsWith("en") ? "en" : "ro", idx = null; const cache = {};
 const t = k => T[lang][k], tx = s => E.tex(s);
@@ -112,7 +112,10 @@ function run(l, nextL, code) {
   };
   step();
 }
-$("#lang").onclick = () => { lang = lang === "ro" ? "en" : "ro"; document.documentElement.lang = lang; home(); };
-document.documentElement.lang = lang;
+const theme = () => document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+function themeLabel() { const b = $("#theme"), d = theme() === "dark"; b.textContent = (d ? "\u2600 " : "\u263E ") + t(d ? "light" : "dark"); b.setAttribute("aria-label", t(d ? "light" : "dark")); }
+$("#theme").onclick = () => { const n = theme() === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", n); try { localStorage.setItem("ahaorbis-theme", n); } catch (e) {} themeLabel(); };
+$("#lang").onclick = () => { lang = lang === "ro" ? "en" : "ro"; document.documentElement.lang = lang; themeLabel(); home(); };
+document.documentElement.lang = lang; themeLabel();
 home().catch(() => { main.textContent = "data/index.json"; });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
