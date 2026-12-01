@@ -120,3 +120,10 @@ button.opt.tile[aria-pressed=true]{border-color:#1d4ed8;background:color-mix(in 
 button.opt.tile.ok{border-color:var(--go);background:color-mix(in srgb,var(--go) 14%,var(--card));box-shadow:0 3px 0 var(--go-d)}button.opt.tile.ok .lt{background:var(--go);color:#fff}
 button.opt.tile.no{border-color:#e5604c;background:color-mix(in srgb,#e5604c 13%,var(--card));box-shadow:0 3px 0 #b3321f}button.opt.tile.no .lt{background:#e5604c;color:#fff}
 @media (max-width:40rem){.pfoot,.pfoot{padding-left:1rem;padding-right:1rem;justify-content:center}}
+/* progress: streak orbit, level, week, badges */
+.stats{display:grid;gap:.9rem}.srow{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}.sinfo{display:grid;gap:.15rem;flex:1 1 9rem}.sbig{font:800 1.15rem var(--ui)}.slv{display:grid;gap:.25rem;flex:1 1 9rem}.slv progress{width:100%;height:.7rem}
+.orbit{position:relative;width:4.6rem;height:4.6rem;flex:none}.orbit svg{width:100%;height:100%}.orbit .o-bg{fill:none;stroke:var(--bg2);stroke-width:7}.orbit .o-fg{fill:none;stroke:var(--go);stroke-width:7;stroke-linecap:round;transition:stroke-dashoffset .8s}.orbit .on{position:absolute;inset:0;display:grid;place-items:center;font:800 1.4rem var(--ui)}.orbit::after{content:"✦";position:absolute;right:-.1rem;top:-.1rem;color:#f5b301;font-size:1.1rem}
+@media (prefers-reduced-motion:reduce){.orbit .o-fg{transition:none}}
+.week{display:flex;gap:.4rem;justify-content:space-between}.wd{flex:1;text-align:center;padding:.4rem 0;border-radius:.7rem;background:var(--bg2);font:700 .8rem var(--ui);color:var(--mute)}.wd.on{background:var(--go);color:#fff}
+.bdg{display:flex;flex-wrap:wrap;gap:.4rem}.bd{font:600 .8rem var(--ui);padding:.3rem .65rem;border-radius:2rem;background:color-mix(in srgb,#f5b301 20%,var(--card));border:1.5px solid #f5b301}
+.daily{border:2px dashed var(--go)}.endc .stars{font-size:2.4rem;color:#f5b301;letter-spacing:.2rem}.endc .gain{font:800 1.3rem var(--ui);color:var(--go-d)}.endc .newb{font-weight:700;color:#a16207}

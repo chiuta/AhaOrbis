@@ -7,8 +7,8 @@ const T = {
   en: {home: "Disciplines", search: "Search a lesson", results: "%n results", more: "Showing the first 50.", start: "Start", next: "Continue", check: "Check", ok: "Correct. ", no: "Not yet. ", hint: "Hint", done: "Lesson finished", score: "First-try score", back: "Back", lessons: "lessons", foot: "Local, no account, no tracking. Draft: AI-written, unreviewed lessons.", ans: "Your answer", skip: "Skip", up: "Move up", down: "Move down", pick: "choose…", nextLesson: "Next lesson", completed: "done", reset: "Reset progress", resetq: "Delete all progress on this device?", min: "min", steps: "steps", empty: "No lesson matches.", multi: "More than one answer is correct.", order: "Your order", show: "Show answer", right: "Correct answer: ", grade: "Grade", dark: "Dark theme", light: "Light theme", review: "Review", hero1: "Learn by discovering, one step at a time", hero2: "Interactive lessons following the Romanian school curriculum. Free, offline, no tracking.", iamL: "I'm a learner", iamT: "I'm a parent or teacher", why: "Why?", cont: "Continue", good: "That's it! ", exit: "Leave lesson", sparks: "points", cd1: "Color half of the shape.", cd2: "Write a recursive function.", cd3: "Complete the expression.", cd4: "How many marbles make a volume of 40?", cd5: "Put the steps in order.", cd6: "When is sin(x) equal to −1?", cd7: "Find the missing angle.", reviewDue: "%n cards to review now", reviewNone: "Review cards appear here after you finish lessons that have them.", listen: "Listen", stopl: "Stop", transcript: "Transcript", media: "Media", reviewDone: "Review finished", cards: "cards"},
 };
 let lang = (navigator.language || "ro").startsWith("en") ? "en" : "ro", idx = null; const cache = {};
-Object.assign(T.ro, {more: "Mai departe", axis: "Sau mută punctul pe axă:", tapcat: "Atinge un element, apoi coșul potrivit.", putin: "Pune aici", remove: "scoate", tapmatch: "Atinge un element din stânga, apoi perechea lui din dreapta. Atinge o pereche ca s-o desfaci.", pts: "Puncte puse", gridhelp: "Atinge grila sau folosește săgețile; Enter pune sau scoate un punct.", sliderL: "Valoare", slope: "Panta m", icpt: "Termenul liber b", tapreg: "Atinge zona potrivită din imagine.", drag: "Trage pentru a muta", tapw: "Atinge cuvintele potrivite.", fillh: "Completează spațiile.", line: "Dreapta ta", yours: "Răspunsul tău"});
-Object.assign(T.en, {more: "Next", axis: "Or move the point on the line:", tapcat: "Tap an item, then the matching bin.", putin: "Put here", remove: "remove", tapmatch: "Tap an item on the left, then its pair on the right. Tap a pair to undo it.", pts: "Points placed", gridhelp: "Tap the grid or use the arrow keys; Enter adds or removes a point.", sliderL: "Value", slope: "Slope m", icpt: "Intercept b", tapreg: "Tap the matching area of the image.", drag: "Drag to move", tapw: "Tap the matching words.", fillh: "Fill in the blanks.", line: "Your line", yours: "Your answer"});
+Object.assign(T.ro, {xpl: "puncte", lvl: "Nivel", streakl: "zile la rând", goal: "Țintă zilnică", goalDone: "Țintă atinsă azi!", week: "Săptămâna ta", badges: "Insigne", daily: "Provocarea zilei", gained: "câștigate", newb: "Insignă nouă", days: ["D", "L", "M", "M", "J", "V", "S"], bn: {first: "Prima orbită", five: "Cinci orbite", twenty: "Douăzeci de orbite", s3: "Trei zile la rând", s7: "O săptămână întreagă", s30: "O lună pe orbită", xp500: "500 de puncte", xp2000: "2000 de puncte", ace: "Lecție perfectă", ace10: "Zece lecții perfecte", rev: "Zece recapitulări"}, stl: "stele", keep: "Revino mâine ca să-ți păstrezi șirul.", more: "Mai departe", axis: "Sau mută punctul pe axă:", tapcat: "Atinge un element, apoi coșul potrivit.", putin: "Pune aici", remove: "scoate", tapmatch: "Atinge un element din stânga, apoi perechea lui din dreapta. Atinge o pereche ca s-o desfaci.", pts: "Puncte puse", gridhelp: "Atinge grila sau folosește săgețile; Enter pune sau scoate un punct.", sliderL: "Valoare", slope: "Panta m", icpt: "Termenul liber b", tapreg: "Atinge zona potrivită din imagine.", drag: "Trage pentru a muta", tapw: "Atinge cuvintele potrivite.", fillh: "Completează spațiile.", line: "Dreapta ta", yours: "Răspunsul tău"});
+Object.assign(T.en, {xpl: "points", lvl: "Level", streakl: "day streak", goal: "Daily goal", goalDone: "Goal reached today!", week: "Your week", badges: "Badges", daily: "Daily challenge", gained: "earned", newb: "New badge", days: ["S", "M", "T", "W", "T", "F", "S"], bn: {first: "First orbit", five: "Five orbits", twenty: "Twenty orbits", s3: "Three days running", s7: "A whole week", s30: "A month in orbit", xp500: "500 points", xp2000: "2000 points", ace: "Perfect lesson", ace10: "Ten perfect lessons", rev: "Ten reviews"}, stl: "stars", keep: "Come back tomorrow to keep your streak.", more: "Next", axis: "Or move the point on the line:", tapcat: "Tap an item, then the matching bin.", putin: "Put here", remove: "remove", tapmatch: "Tap an item on the left, then its pair on the right. Tap a pair to undo it.", pts: "Points placed", gridhelp: "Tap the grid or use the arrow keys; Enter adds or removes a point.", sliderL: "Value", slope: "Slope m", icpt: "Intercept b", tapreg: "Tap the matching area of the image.", drag: "Drag to move", tapw: "Tap the matching words.", fillh: "Fill in the blanks.", line: "Your line", yours: "Your answer"});
 const t = k => T[lang][k], tx = s => E.tex(s);
 const store = {
   get() { try { return JSON.parse(localStorage.getItem("ahaorbis.progress") || "{}"); } catch (_) { return {}; } },
@@ -76,6 +76,31 @@ function heroBlock(toList) {
   const tl = el("a", {class: "btn-s", href: "https://ahaorbis.chiuta.ro/", target: "_blank", rel: "noopener"}, t("iamT"));
   return el("section", {class: "hero2"}, el("h2", {class: "h1b"}, t("hero1")), el("p", {class: "sub"}, t("hero2")), el("div", {class: "ctas"}, btn(t("iamL"), toList, "go"), tl), cards);
 }
+const GOAL = 30;
+const prog = {
+  get() { try { const o = JSON.parse(localStorage.getItem("ahaorbis.prog") || "{}"); return {xp: o.xp || 0, days: o.days || {}, stars: o.stars || {}, reviews: o.reviews || 0, aces: o.aces || 0, seen: o.seen || []}; } catch (_) { return {xp: 0, days: {}, stars: {}, reviews: 0, aces: 0, seen: []}; } },
+  set(o) { try { localStorage.setItem("ahaorbis.prog", JSON.stringify(o)); } catch (_) {} },
+  stat(o) { o = o || this.get(); return {xp: o.xp, streak: E.streak(o.days, Date.now()), lessons: Object.keys(store.get()).length, aces: o.aces, reviews: o.reviews}; },
+  // Adds xp for today; returns what changed so the end screen can show it.
+  award(xp, extra) {
+    const o = this.get(), before = E.streak(o.days, Date.now()), k = E.dayKey(Date.now()), had = o.days[k] || 0;
+    o.xp += xp; o.days[k] = had + xp; if (extra) extra(o);
+    const names = E.badges(this.stat(o)), fresh = names.filter(b => !o.seen.includes(b)); o.seen = o.seen.concat(fresh); this.set(o);
+    return {xp, before, after: E.streak(o.days, Date.now()), fresh, today: o.days[k], goalNow: had < GOAL && o.days[k] >= GOAL};
+  }
+};
+const orbitSvg = (frac, n) => { const r = 34, c = 2 * Math.PI * r, g = el("div", {class: "orbit"}); const sv2 = document.createElementNS("http://www.w3.org/2000/svg", "svg"); sv2.setAttribute("viewBox", "0 0 80 80"); sv2.setAttribute("aria-hidden", "true"); const mk2 = (cls, o) => { const x = document.createElementNS("http://www.w3.org/2000/svg", "circle"); x.setAttribute("class", cls); x.setAttribute("cx", 40); x.setAttribute("cy", 40); x.setAttribute("r", r); for (const k in o) x.setAttribute(k, o[k]); return x; }; sv2.append(mk2("o-bg", {}), mk2("o-fg", {"stroke-dasharray": c, "stroke-dashoffset": c * (1 - Math.min(1, frac)), transform: "rotate(-90 40 40)"})); g.append(sv2, el("span", {class: "on"}, String(n))); return g; };
+function statsCard() {
+  const o = prog.get(), st = prog.stat(o), lv = E.level(o.xp), today = o.days[E.dayKey(Date.now())] || 0, bd = E.badges(st);
+  const wk = el("div", {class: "week", role: "img", "aria-label": t("week")}); for (let b = 6; b >= 0; b--) { const d = new Date(Date.now()); d.setDate(d.getDate() - b); wk.append(el("span", {class: "wd" + (o.days[E.dayAt(Date.now(), b)] ? " on" : "")}, t("days")[d.getDay()])); }
+  const card = el("div", {class: "card stats"}, el("div", {class: "srow"}, orbitSvg(today / GOAL, st.streak), el("div", {class: "sinfo"}, el("strong", {class: "sbig"}, `${st.streak} ${t("streakl")}`), el("span", {class: "sm"}, today >= GOAL ? t("goalDone") : `${t("goal")}: ${today}/${GOAL} ${t("xpl")}`)), el("div", {class: "slv"}, el("strong", {}, `${t("lvl")} ${lv.lv}`), el("progress", {max: lv.span, value: lv.into, "aria-label": `${t("lvl")} ${lv.lv}`}), el("span", {class: "sm"}, `${o.xp} ${t("xpl")}`))), wk);
+  if (bd.length) { const bs = el("div", {class: "bdg"}); bd.forEach(b => bs.append(el("span", {class: "bd", title: t("bn")[b]}, "✦ " + t("bn")[b]))); card.append(bs); }
+  return card;
+}
+function dailyChallenge() {
+  const ls = idx.lessons; if (!ls.length) return null; let h = 2166136261; for (const c of E.dayKey(Date.now())) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
+  const l = ls[h % ls.length]; return el("div", {class: "card daily"}, el("h3", {}, t("daily")), el("p", {class: "sm"}, `${l.t} · ${t("grade")} ${l.g.toUpperCase()} · ${l.n} ${t("steps")}`), btn(t("start"), () => openLesson(l.d, l.id), "primary"));
+}
 async function home() {
   await load(); clear(); $("#foot").textContent = t("foot");
   const q = el("input", {type: "search", "aria-label": t("search"), placeholder: t("search")}), out = el("div", {role: "status", "aria-live": "polite"}), list = el("div");
@@ -89,13 +114,13 @@ async function home() {
   };
   q.oninput = render;
   const rv = rev.get(), total = Object.keys(rv).length, due = E.reviewDue(rv, Date.now()).length;
-  main.append(heroBlock(() => list.scrollIntoView({behavior: reduced() ? "auto" : "smooth"})), el("h2", {id: "disc"}, t("home")), el("div", {class: "card rev"}, el("h3", {}, t("review") + (total ? ` · ${total} ${t("cards")}` : "")), el("p", {class: "sm"}, total ? t("reviewDue").replace("%n", due) : t("reviewNone")), due ? btn(t("start"), startReview, "primary") : null), el("div", {class: "card"}, q), out, list);
+  main.append(heroBlock(() => list.scrollIntoView({behavior: reduced() ? "auto" : "smooth"})), statsCard(), dailyChallenge(), el("h2", {id: "disc"}, t("home")), el("div", {class: "card rev"}, el("h3", {}, t("review") + (total ? ` · ${total} ${t("cards")}` : "")), el("p", {class: "sm"}, total ? t("reviewDue").replace("%n", due) : t("reviewNone")), due ? btn(t("start"), startReview, "primary") : null), el("div", {class: "card"}, q), out, list);
   const p = store.get();
   idx.disciplines.slice().sort((a, b) => dname(a).localeCompare(dname(b), lang)).forEach(d => {
     const ls = idx.lessons.filter(l => l.d === d.code), n = ls.filter(l => p[l.id]).length;
     list.append(btn(el("span", {class: "dn"}, dname(d)), () => discipline(d.code), "opt dcard")), list.lastChild.append(el("span", {class: "dm"}, `${ls.length} ${t("lessons")}${n ? " · ✓ " + n : ""}`), el("progress", {max: ls.length, value: n, "aria-hidden": "true"}));
   });
-  list.append(btn(t("reset"), () => { if (confirm(t("resetq"))) { store.set({}); rev.set({}); home(); } }, "ghost"));
+  list.append(btn(t("reset"), () => { if (confirm(t("resetq"))) { store.set({}); rev.set({}); prog.set({}); home(); } }, "ghost"));
 }
 async function startReview() {
   await load(); const o = rev.get(), keys = E.reviewDue(o, Date.now()).slice(0, 20), steps = [];
@@ -109,7 +134,7 @@ async function startReview() {
 }
 function lessonRow(l) {
   const dn = store.get()[l.id];
-  return el("div", {class: "card"}, btn(`${l.t}${dn ? " ✓" : ""}`, () => openLesson(l.d, l.id), "opt"), el("span", {class: "sm"}, `${t("grade")} ${l.g.toUpperCase()} · ${l.n} ${t("steps")} · ${l.id}`));
+  return el("div", {class: "card"}, btn(`${l.t}${dn ? " " + "★".repeat(prog.get().stars[l.id] || 0) + (prog.get().stars[l.id] ? "" : "✓") : ""}`, () => openLesson(l.d, l.id), "opt"), el("span", {class: "sm"}, `${t("grade")} ${l.g.toUpperCase()} · ${l.n} ${t("steps")} · ${l.id}`));
 }
 async function discipline(code) {
   await load(); clear();
@@ -127,8 +152,12 @@ function run(l, nextL, code) {
   const step = () => {
     clear();
     if (i >= l.steps.length) {
-      if (!l.review) { store.done(l.id, score, graded); rev.enroll(l); }
-      main.append(el("div", {class: "card"}, el("h2", {}, t(l.review ? "reviewDone" : "done")), el("p", {}, `${t("score")}: ${score}/${graded}`)));
+      let aw = null, stn = 0;
+      if (!l.review) { store.done(l.id, score, graded); rev.enroll(l); stn = E.stars(score, graded); aw = prog.award(E.lessonXp(score, graded), o => { if (stn === 3 && (o.stars[l.id] || 0) < 3) o.aces++; o.stars[l.id] = Math.max(o.stars[l.id] || 0, stn); }); }
+      else if (score) aw = prog.award(score * 2, o => { o.reviews = (o.reviews || 0) + score; });
+      const endc = el("div", {class: "card endc"}, el("h2", {}, t(l.review ? "reviewDone" : "done")), stn ? el("div", {class: "stars", role: "img", "aria-label": `${stn}/3 ${t("stl")}`}, "★".repeat(stn) + "☆".repeat(3 - stn)) : null, el("p", {}, `${t("score")}: ${score}/${graded}`));
+      if (aw) { endc.append(el("p", {class: "gain"}, `+${aw.xp} ${t("xpl")} ${t("gained")}`)); if (aw.after > aw.before) endc.append(el("p", {}, `✦ ${aw.after} ${t("streakl")}`)); else endc.append(el("p", {class: "sm"}, t("keep"))); if (aw.goalNow) endc.append(el("p", {}, t("goalDone"))); aw.fresh.forEach(b => endc.append(el("p", {class: "newb"}, `✦ ${t("newb")}: ${t("bn")[b]}`))); }
+      main.append(endc);
       if (!matchMedia("(prefers-reduced-motion: reduce)").matches && !document.documentElement.classList.contains("a11y-rm") && !document.body.classList.contains("a11y-rm")) { const cf = el("div", {class: "confetti", "aria-hidden": "true"}); const cols = ["#13803a", "#4b3fb5", "#c2410c", "#a16207", "#0f766e", "#a21caf"]; for (let k = 0; k < 36; k++) { const c = el("i"); c.style.left = (Math.random() * 100) + "%"; c.style.background = cols[k % 6]; c.style.animationDelay = (Math.random() * .6) + "s"; c.style.setProperty("--dx", (Math.random() * 120 - 60) + "px"); cf.append(c); } document.body.append(cf); setTimeout(() => cf.remove(), 3200); }
       if (nextL) main.append(btn(t("nextLesson") + ": " + nextL.title, () => run(nextL, null, code), "primary"));
       main.append(btn(t("back"), () => code ? discipline(code) : home()));

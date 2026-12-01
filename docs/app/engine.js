@@ -172,6 +172,16 @@
     return {box, due: now + GAP[box] * DAY};
   }
   const reviewDue = (cards, now) => Object.keys(cards).filter(k => cards[k].due <= now).sort((a, b) => cards[a].due - cards[b].due);
-  root.AhaEngine = {norm, tex, parseNum, numEq, exprEq, check, solve, shuffled, segments, reviewNew, reviewGrade, reviewDue};
+  // Progress rules (local only): days with xp, streak, level, stars, badges.
+  const dayKey = ts => { const d = new Date(ts); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+  const dayAt = (now, back) => { const d = new Date(now); return dayKey(new Date(d.getFullYear(), d.getMonth(), d.getDate() - back, 12).getTime()); };
+  function streak(days, now) { let k = days[dayAt(now, 0)] ? 0 : 1, n = 0; while (days[dayAt(now, k)]) { n++; k++; } return n; }
+  function level(xp) { const lv = Math.floor(Math.sqrt(Math.max(0, xp) / 40)) + 1, base = 40 * (lv - 1) * (lv - 1), next = 40 * lv * lv; return {lv, into: xp - base, span: next - base}; }
+  const stars = (sc, tot) => !tot ? 0 : sc >= tot ? 3 : sc / tot >= .7 ? 2 : sc / tot >= .4 ? 1 : 0;
+  const lessonXp = (sc, tot) => sc * 10 + Math.max(0, tot - sc) * 4 + 20;
+  const BADGES = [["first", s => s.lessons >= 1], ["five", s => s.lessons >= 5], ["twenty", s => s.lessons >= 20], ["s3", s => s.streak >= 3], ["s7", s => s.streak >= 7], ["s30", s => s.streak >= 30], ["xp500", s => s.xp >= 500], ["xp2000", s => s.xp >= 2000], ["ace", s => s.aces >= 1], ["ace10", s => s.aces >= 10], ["rev", s => s.reviews >= 10]];
+  const badges = st => BADGES.filter(b => b[1](st)).map(b => b[0]);
+  const BADGE_IDS = BADGES.map(b => b[0]);
+  root.AhaEngine = {dayKey, dayAt, streak, level, stars, lessonXp, badges, BADGE_IDS, norm, tex, parseNum, numEq, exprEq, check, solve, shuffled, segments, reviewNew, reviewGrade, reviewDue};
   if (typeof module !== "undefined") module.exports = root.AhaEngine;
 })(typeof self !== "undefined" ? self : globalThis);

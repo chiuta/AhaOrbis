@@ -33,5 +33,11 @@ if (E.segments("cost 5$ and 6").length !== 1) { console.log("FAIL lone dollar");
 let c = E.reviewNew(0); const c1 = E.reviewGrade(c, true, 0), c2 = E.reviewGrade(c1, true, 0), c3 = E.reviewGrade(c2, false, 0);
 if (c1.box !== 1 || c1.due !== 864e5 || c2.box !== 2 || c3.box !== 0 || c3.due !== 600e3) { console.log("FAIL leitner", c1, c2, c3); bad++; }
 if (E.reviewDue({a: {box: 1, due: 5}, b: {box: 1, due: 1}, c: {box: 1, due: 99}}, 10).join() !== "b,a") { console.log("FAIL due"); bad++; }
+{ const noon = (y, m, d) => new Date(y, m, d, 12).getTime(), D = {}; for (const d of [28, 29, 30]) D[E.dayKey(noon(2026, 10, d))] = 5;
+  if (E.streak(D, noon(2026, 11, 1)) !== 3 || E.streak(D, noon(2026, 11, 3)) !== 0 || E.streak({}, 0) !== 0) { console.log("FAIL streak"); bad++; }
+  if (E.level(0).lv !== 1 || E.level(40).lv !== 2 || E.level(160).lv !== 3 || E.level(50).into !== 10) { console.log("FAIL level"); bad++; }
+  if (E.stars(5, 5) !== 3 || E.stars(4, 5) !== 2 || E.stars(2, 5) !== 1 || E.stars(0, 5) !== 0 || E.stars(0, 0) !== 0) { console.log("FAIL stars"); bad++; }
+  if (E.lessonXp(5, 5) !== 70 || E.lessonXp(3, 5) !== 58) { console.log("FAIL xp"); bad++; }
+  if (E.badges({lessons: 1, streak: 3, xp: 0, aces: 0, reviews: 0}).join() !== "first,s3") { console.log("FAIL badges"); bad++; } }
 console.log(`lessons ${lessons}, steps ${steps}, failures ${bad}`);
 process.exit(bad ? 1 : 0);
