@@ -1,18 +1,16 @@
-# Heurion
+# AhaOrbis
 
 **Discover to understand.** An open-source, offline-first, trade-free learning app with courses
 designed against the **Romanian national curriculum**, across **all school disciplines**.
 
 🇷🇴 [Citește în română → README.ro.md](README.ro.md) · 🌐 [Presentation page](https://chiuta.github.io/AhaOrbis/) · [Pagina de prezentare](https://chiuta.github.io/AhaOrbis/ro.html)
 
-> **Repository name:** this repository is `chiuta/AhaOrbis` (the project's earlier working name); the project is now called **Heurion** (provisional, see ADR 0009).
-
-> **Status: specification v0.3.** There is no app yet. What exists: a full specification (12
+> **Status: specification v0.3.** There is no finished app. Drafts only: an offline web app (`apps/pwa`) and Tauri mobile shells (`apps/mobile`), unreviewed and not device-tested. What exists: a full specification (12
 > sections, 13 recorded decisions), a curriculum data layer with 908 programmes (651 official, 256 consultation drafts, 1 superseded; 607 of the official programmes and 254 of the consultation drafts were read at text level, the rest at structure level (some copies, notably Religie, were not compared with the Monitorul Oficial); primary, lower and upper
 > secondary, minority languages and religions), and 1011 AI-drafted, unreviewed seed lessons, a registry of 39 disciplines, a content
 > format with 15 step types, a validator whose negative fixtures (35) must each fail for their declared reason,
 > signed and reproducible lesson-pack tooling, decided licences, CI with hash-locked tools, and one
-> illustrative draft lesson (`ro-mat-ix-progresii-001`). The name Heurion is **provisional** and not yet cleared (ADR 0009).
+> illustrative draft lesson (`ro-mat-ix-progresii-001`). The name AhaOrbis is **provisional** and not yet cleared (ADR 0009).
 
 ## What it is
 
@@ -75,7 +73,7 @@ spec/        normative specification, ADRs, audit reports
 curriculum/  disciplines.yaml + official programe as data (schemas + YAML)
 content/     lessons per language/discipline/grade, schema, test fixtures
 engine/      lesson runner, answer checking, scheduler, progress store   (planned)
-apps/        PWA, desktop and mobile shells                              (planned)
+apps/        PWA draft, mobile shells draft (Tauri 2), desktop planned
 tools/       validate, pack (sign/verify), gen, ci, brand (exist); coverage, translate-check (planned)
 governance/  reviewer registry, trusted signing keys (empty until real people agree)
 site/        presentation pages, English and Romanian (static, self-contained)
@@ -83,8 +81,8 @@ site/        presentation pages, English and Romanian (static, self-contained)
 
 ## Open decisions (honest list)
 
-- **Name clearance** (ADR 0009): Heurion replaced AhaOrbis after the review found AHA! and ORBIS
-  marks in software classes. It is a screen by web search, not clearance: TMview/EUIPO/OSIM search,
+- **Name clearance** (ADR 0009): a review found AHA! and ORBIS marks in software classes; the owner
+  reinstated AhaOrbis on 2026-12-01 and accepted that risk. It is not cleared: TMview/EUIPO/OSIM search,
   handles, domains and native-speaker checks remain.
 - **Counsel** should confirm the legal notes (official texts, DCO and GDPR, trademark policy).
 - **Seed programă:** verbatim wording of the competențe compared with the original; the approving

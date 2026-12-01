@@ -1,12 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:heurion:schema:reviewers",
-  "title": "Heurion reviewers registry",
+  "$id": "urn:ahaorbis:schema:reviewers",
+  "title": "AhaOrbis reviewers registry",
   "type": "object",
   "required": ["schema", "reviewers"],
   "additionalProperties": false,
   "properties": {
-    "schema": {"const": "heurion/reviewers@0.1"},
+    "schema": {"const": "ahaorbis/reviewers@0.1"},
     "reviewers": {
       "type": "array",
       "items": {

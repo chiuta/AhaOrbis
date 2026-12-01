@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
 # SPDX-License-Identifier: MPL-2.0
 """Teacher-review pack generator: one Markdown file per discipline, index.md, review-tracker.csv.
-Reads curriculum/ro/*/programa.yaml and content/*/*/*/*.yaml; writes OUTSIDE the repo (default: a `heurion-review-pack` folder next to the repository).
+Reads curriculum/ro/*/programa.yaml and content/*/*/*/*.yaml; writes OUTSIDE the repo (default: a `ahaorbis-review-pack` folder next to the repository).
 Usage: /tmp/venv/bin/python -I tools/gen/mk_review_pack.py [outdir]"""
 import sys, csv, collections, re
 from pathlib import Path
 from ruamel.yaml import YAML
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "heurion-review-pack"
+OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "ahaorbis-review-pack"
 Y = YAML(typ="safe")
 DISC = re.compile(r"^[a-z0-9]{2,8}$")  # discipline codes become file names: nothing else may reach the file system
 if OUT.resolve() == ROOT or ROOT in OUT.resolve().parents or OUT.resolve() in ROOT.parents:
@@ -48,7 +48,7 @@ for p in sorted(ROOT.glob("content/*/*/*/*.yaml")):
     try: l = load(p)
     except Exception as e:
         print(f"skipped (unreadable): {p.relative_to(ROOT)}: {type(e).__name__}", file=sys.stderr); continue
-    if not isinstance(l, dict) or l.get("schema", "").split("@")[0] != "heurion/lesson": continue
+    if not isinstance(l, dict) or l.get("schema", "").split("@")[0] != "ahaorbis/lesson": continue
     pid = l.get("programme"); disc = progs[pid]["programme"]["discipline"] if pid in progs else p.parts[-3]
     if not DISC.match(str(disc)): sys.exit(f"unsafe discipline code {disc!r} in {p.relative_to(ROOT)}")
     lessons[disc].append((p, l))
@@ -108,14 +108,14 @@ for disc in sorted(set(discs) | set(lessons)):
                "" + (f"**⚠️ Necesită recenzent: {need}**" if need else ""), ""]
         for s in l.get("steps", []): md += [render_step(s)]
         md += ["#### Listă de verificare", ""] + [f"- [ ] {c}" for c in CHECK] + [""]
-        md += ["#### Comparație cu textul aprobat", "", "| CS id | formularea din Heurion | formularea din Monitorul Oficial / textul aprobat | corespunde? | observații |", "|---|---|---|---|---|"]
+        md += ["#### Comparație cu textul aprobat", "", "| CS id | formularea din AhaOrbis | formularea din Monitorul Oficial / textul aprobat | corespunde? | observații |", "|---|---|---|---|---|"]
         for c in l.get("serves", []): md.append(f"| {c} | {esc(cs.get(c,''))} | | | |")
         md += ["", "---", ""]
         rows.append([l.get("id"), disc, pid, l.get("grade"), l.get("status"), "da" if need else "nu", need or "", f"{disc}.md", "", "", "", ""])
     per[disc] = (len(discs.get(disc, [])), len(L), bool(need))
     (OUT / f"{disc}.md").write_text("\n".join(md), encoding="utf-8")
 
-ix = ["# Pachet de verificare Heurion pentru cadre didactice", "",
+ix = ["# Pachet de verificare AhaOrbis pentru cadre didactice", "",
       "Fiecare fișier `<disciplină>.md` conține programele, lecțiile (schițe generate cu AI, nerecenzate), o listă de verificare și un tabel de comparație cu textul aprobat.", "",
       "## Stări ale programelor", ""] + [f"- {k}: {v}" for k, v in sorted(stat.items())] + ["", "## Discipline", "", "| disciplină | programe | lecții | recenzent necesar |", "|---|---:|---:|---|"]
 for d, (a, b, n) in sorted(per.items(), key=lambda x: (not x[1][2], x[0])):

@@ -1,6 +1,6 @@
 # Code of Conduct
 
-Heurion is a project for children's education built by volunteers. We keep it welcoming, safe and
+AhaOrbis is a project for children's education built by volunteers. We keep it welcoming, safe and
 focused.
 
 **We expect:** respect for every contributor and every pupil; honest, kind and specific feedback;

@@ -1,4 +1,4 @@
-# Heurion
+# AhaOrbis
 
 **Descoperă ca să înțelegi.** O aplicație de învățare open-source, care funcționează offline și
 fără comerț cu datele (trade-free), cu cursuri construite pe **programele școlare naționale din
@@ -6,14 +6,13 @@ România**, pentru **toate disciplinele**.
 
 🇬🇧 [Read in English → README.md](README.md) · 🌐 [Pagina de prezentare](https://chiuta.github.io/AhaOrbis/ro.html) · [Presentation page](https://chiuta.github.io/AhaOrbis/)
 
-> **Numele depozitului:** acest depozit este `chiuta/AhaOrbis` (numele de lucru anterior al proiectului); proiectul se numește acum **Heurion** (provizoriu, vezi ADR 0009).
 
-> **Stadiu: specificație v0.3.** Aplicația nu există încă. Există: o specificație completă (12
+> **Stadiu: specificație v0.3.** Nu există încă o aplicație finalizată; există doar ciorne: aplicație web offline (`apps/pwa`) și învelișuri mobile Tauri (`apps/mobile`), nerevizuite și netestate pe dispozitive. Există: o specificație completă (12
 > secțiuni, 13 decizii consemnate), un strat de date curriculare cu 908 programe (651 oficiale, 256 în consultare, 1 înlocuit; 607 dintre cele oficiale și 254 dintre proiectele din consultare au fost citite la nivel de text, restul la nivel de structură (unele copii, mai ales la Religie, nu au fost comparate cu Monitorul Oficial); primar, gimnaziu, liceu,
 > limbi ale minorităților și culte) și 1011 lecții-sămânță redactate cu AI, nerecenzate, un registru de 39 de discipline, un
 > format de lecții cu 15 tipuri de pași, un validator ale cărui fixturi negative (35) trebuie să pice fiecare din
 > motivul declarat, unelte pentru pachete de lecții semnate și reproductibile, licențe decise, CI cu
-> unelte fixate prin hash-uri și o lecție-exemplu în formă de schiță. Numele Heurion este
+> unelte fixate prin hash-uri și o lecție-exemplu în formă de schiță. Numele AhaOrbis este
 > **provizoriu** și nu a fost încă verificat juridic (ADR 0009).
 
 ## Ce este
@@ -83,7 +82,7 @@ spec/        specificația normativă, ADR-uri, rapoarte de audit
 curriculum/  disciplines.yaml + programele oficiale ca date (scheme + YAML)
 content/     lecții pe limbă/disciplină/clasă, schemă, fixture-uri de test
 engine/      rulare lecții, verificare răspunsuri, planificator, progres   (planificat)
-apps/        PWA, aplicații desktop și mobile                              (planificat)
+apps/        ciornă PWA, ciornă aplicații mobile (Tauri 2), desktop planificat
 tools/       validate, pack (semnare/verificare), gen, ci, brand (există); coverage, translate-check (planificat)
 governance/  registrul recenzenților, chei publice de semnare (goale până acceptă oameni reali)
 site/        pagini de prezentare, engleză și română (statice, autonome)
@@ -91,8 +90,8 @@ site/        pagini de prezentare, engleză și română (statice, autonome)
 
 ## Decizii încă deschise (listă sinceră)
 
-- **Verificarea numelui** (ADR 0009): Heurion a înlocuit AhaOrbis după ce recenzia a găsit mărci
-  AHA! și ORBIS în clasele de software. Este o triere prin căutare web, nu o verificare oficială:
+- **Verificarea numelui** (ADR 0009): o recenzie a găsit mărci AHA! și ORBIS în clasele de software;
+  proprietarul a reintrodus numele AhaOrbis la 2026-12-01 și a acceptat acest risc. Nu este verificat oficial:
   rămân căutarea în TMview/EUIPO/OSIM, identificatorii, domeniile și verificările cu vorbitori nativi.
 - **Un jurist** ar trebui să confirme notele juridice (texte oficiale, DCO și GDPR, politica de marcă).
 - **Programa-sămânță:** formularea textuală a competențelor comparată cu originalul; ordinul de

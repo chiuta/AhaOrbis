@@ -5,7 +5,7 @@ Lessons, one YAML 1.2 file per lesson. See [`spec/04-content-format.md`](../spec
 [`spec/11-disciplines.md`](../spec/11-disciplines.md).
 
 ```
-schema/lesson.schema.json                        schema heurion/lesson@0.2
+schema/lesson.schema.json                        schema ahaorbis/lesson@0.2
 schema/fixtures/                                 valid + invalid test lessons (never shipped)
 <lang>/<discipline>/<grade>/<lesson-id>.yaml
 ```

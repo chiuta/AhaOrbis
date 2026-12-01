@@ -1,9 +1,9 @@
 # 0009. Name and trademark clearance
 
-- **Status:** Accepted (2026-11-30) as a **provisional** name with release conditions
-- **Date:** 2026-11-30
+- **Status:** Accepted (2026-12-01): the owner reinstated **AhaOrbis**, accepting the open risk below
+- **Date:** 2026-12-01 (supersedes the 2026-11-30 version, which had chosen Heurion)
 - **Deciders:** project owner
-- **Supersedes:** the first version of this ADR, which chose AhaOrbis
+- **History:** first version chose AhaOrbis; the second version (2026-11-30) replaced it with Heurion after the adversarial review; this version reinstates AhaOrbis by owner decision
 
 ## Context
 
@@ -17,33 +17,32 @@ searched public trademark data and found two problems:
 2. **ORBIS** is used or registered by several unrelated owners in classes 9 and 42 (mapping, content
    management, enterprise software, and others).
 
-Both halves of the name were therefore risky, so the name was dropped while a rename still costs
-almost nothing.
-
-Other candidates were screened by web search and rejected: **Zetesis** (an education-software
-vendor already uses it), **Manthano** (an AI language school uses it), **Heurisko** (reported to be an
-existing image-processing product; unverified), **Synesis** (crowded in education software). Earlier
-rounds had rejected ProbaLumen, MentisLux, AhaLemma (maths-only) and several Nova/Lume/Sapere names.
+On 2026-11-30 the name was therefore changed to Heurion while a rename still cost almost nothing.
+Other candidates screened by web search and rejected: **Zetesis** (an education-software vendor
+already uses it), **Manthano** (an AI language school uses it), **Heurisko** (reported to be an
+existing image-processing product; unverified), **Synesis** (crowded in education software).
 
 ## Decision
 
-Use **Heurion** (Greek *heuriskō*, "I find", plus the ending of *Orion*). A web search found no
-software or education product with that name; the nearest mark seen, HEURITECH (class 9, AI
-analytics), differs in sound and meaning. **This is a screen, not clearance.** TMview, EUIPO and the
-Romanian register (OSIM) could not be searched from the build environment, and GitHub handles and
-domains could not be checked.
+On 2026-12-01 the project owner decided to use **AhaOrbis** again as the project name, including
+the repository (`chiuta/AhaOrbis`), documents, schemas, packages and store identifiers. The review's
+findings about AHA! and ORBIS were **not** refuted: this is a conscious acceptance of a known
+likelihood-of-confusion risk, not a clearance. TMview, EUIPO and the Romanian register (OSIM) could
+not be searched from the build environment.
 
-Conditions before the first public release (spec 01 §1.7):
+Conditions before the first public release (spec 01 §1.7), unchanged:
 
-1. TMview/EUIPO/OSIM search in classes 9, 41 and 42, fuzzy, in Latin, Cyrillic and Greek forms.
-2. Domain and handle availability; reserve `heurion` where the project will live.
+1. TMview/EUIPO/OSIM search in classes 9, 41 and 42, fuzzy, in Latin, Cyrillic and Greek forms,
+   with particular attention to AHA! and ORBIS marks.
+2. Domain and handle availability; reserve `ahaorbis` where the project will live.
 3. Native-speaker meaning check in each target language.
 4. `TRADEMARKS.md` stays in force (ADR 0012).
 
-If any condition fails, rename with `python3 tools/brand/rename.py Heurion NewName --apply`, then
+If any condition fails, rename with `python3 tools/brand/rename.py AhaOrbis NewName --apply`, then
 rerun the validator and regenerate the site. The tool rewrites text and paths in one pass.
 
 ## Consequences
 
 A rename before release is cheap; after release it is not. Do not publish packages, store listings or
-domains under the name before the conditions are met.
+domains under the name before the conditions are met. The mobile applications and the website in
+this repository are drafts and carry the name only as a working title.

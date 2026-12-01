@@ -12,7 +12,7 @@ The first draft proposed AGPL-3.0-or-later for code and CC BY-SA 4.0 for content
 1. Apple's App Store terms are widely held to be incompatible with GPL-family licences when the
    code has several copyright holders, and nobody can add an exception later if contributors only
    sign a DCO. The project needs iOS users served (spec 01).
-2. AGPL's network clause protects hosted services, but Heurion is offline-first and has no server,
+2. AGPL's network clause protects hosted services, but AhaOrbis is offline-first and has no server,
    so it buys little here.
 3. The trade-free aim cannot be enforced by any open-source licence (a licence that forbids
    advertising or tracking is not open source); it can be enforced through the trademark.
@@ -55,7 +55,7 @@ Option 5.
 - iOS distribution through the App Store is a normal route, not an exception. (No store has
   certified MPL-2.0 as accepted; this precedent is the reason for the choice, not a guarantee.)
 - A third party may build a closed app that uses our MPL files, if it publishes its changes to those
-  files. It cannot call itself Heurion unless it keeps the trade-free promise.
+  files. It cannot call itself AhaOrbis unless it keeps the trade-free promise.
 - Re-licensing later requires every contributor's consent; do not promise it.
 - CI checks REUSE compliance and DCO sign-off (`tools/ci`).
 - Counsel should confirm the Romanian-law statements in spec 10 §10.3 before the first release;

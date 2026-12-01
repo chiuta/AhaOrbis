@@ -1,6 +1,6 @@
 # Specification
 
-Version **0.3 (draft)**, 2026-11-30. Project working name: **Heurion**.
+Version **0.3 (draft)**, 2026-11-30. Project working name: **AhaOrbis**.
 
 ## Reading conventions
 

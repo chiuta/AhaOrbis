@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MPL-2.0
-# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
 """Regenerate the registry tables in spec/11-disciplines.md (section 11.2) from the registry.
 
     python3 tools/gen/mk_disciplines_doc.py

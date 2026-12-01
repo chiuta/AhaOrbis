@@ -1,6 +1,6 @@
 # 11. Disciplines
 
-Heurion covers the **whole** Romanian pre-university curriculum, not only mathematics. This section
+AhaOrbis covers the **whole** Romanian pre-university curriculum, not only mathematics. This section
 explains how a discipline is added and what each one needs. The data is in
 [`curriculum/disciplines.yaml`](../curriculum/disciplines.yaml) (validated by
 `curriculum/schema/disciplines.schema.json`); section 11.2 is generated from it by
@@ -135,7 +135,7 @@ explains how a discipline is added and what each one needs. The data is in
 - **`log` Logică, argumentare și comunicare.** Formal-logic items share concept nodes with Matematică D1 (logică matematică); cross-link instead of duplicating.
 - **`eco` Economie și educație economico-financiară.** Examples use invented firms and neutral money amounts; no investment advice. Share concept nodes with progresii (dobândă) in Matematică.
 - **`soz` Sociologie.** Statistics shown must come from open sources with year and method cited.
-- **`rel` Religie (pe culte).** One programme per recognised denomination; content is authored and reviewed by a person authorised by that denomination. Heurion does not write doctrine. Optional in the UI. Never mixed with other disciplines' content.
+- **`rel` Religie (pe culte).** One programme per recognised denomination; content is authored and reviewed by a person authorised by that denomination. AhaOrbis does not write doctrine. Optional in the UI. Never mixed with other disciplines' content.
 - **`imn` Istoria și tradițiile minorităților naționale.** Authored and reviewed with the community concerned; one programme per minority.
 - **`arv` Arte vizuale / Educație plastică.** Artworks shown must be in the public domain with verified rights (see spec 10 §10.2) or our own; descriptions are always provided. Creative work is self-assessed, never scored.
 - **`mus` Educație muzicală / Muzică și mișcare.** Recordings: only public-domain performances, open-licensed or our own; notation as accessible markup, not images only. Songs in copyright are not reproduced.

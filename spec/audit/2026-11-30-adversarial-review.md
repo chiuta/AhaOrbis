@@ -1,6 +1,6 @@
 # Adversarial review, 2026-11-30
 
-> **Update (round 2):** findings 2 (approving order) and 15 (licensing) are resolved; see [`2026-11-30-adversarial-review-2.md`](2026-11-30-adversarial-review-2.md). The project name in this text was rewritten from AhaOrbis to Heurion by the rename tool.
+> **Update (round 2):** findings 2 (approving order) and 15 (licensing) are resolved; see [`2026-11-30-adversarial-review-2.md`](2026-11-30-adversarial-review-2.md). The project name in this text was rewritten from AhaOrbis to Heurion on 2026-11-30 and back to AhaOrbis on 2026-12-01 by the rename tool.
 
 **Method.** Read every file of the v0.1 repository as a hostile reviewer would: look for
 contradictions between sections, rules that cannot be implemented, claims without evidence,
@@ -25,7 +25,7 @@ Status: **Fixed** (in this commit set), **Open** (needs a human decision or outs
 | 10 | Medium | Rule R4 (every content item maps to a concept node) had no data to check. Implementing it exposed a real gap: *funcții obținute prin înmulțire și împărțire* (D4.2) had no concept node. | `covers` on concept nodes; new node `fn.operatii`; R4 is a hard validator error | Fixed |
 | 11 | Medium | "Released lessons MUST have a reviewer" existed only in prose. | Schema `if/then`: `pilot` and `released` need ≥ 1 reviewer; `verify` becomes mandatory at the same point | Fixed |
 | 12 | Medium | Nothing checked that a lesson's grade, id prefix, concepts or discipline matched its programme; nothing checked file name vs id or directory language vs `lang`. | Validator checks added | Fixed |
-| 13 | Medium | Schema `$id`s pointed to `example.org`; no schema version travelled with the data, although spec 07 requires bumping it. | `urn:heurion:schema:*` ids and a required `schema:` field in every file | Fixed |
+| 13 | Medium | Schema `$id`s pointed to `example.org`; no schema version travelled with the data, although spec 07 requires bumping it. | `urn:ahaorbis:schema:*` ids and a required `schema:` field in every file | Fixed |
 | 14 | Medium | Expression checking said "reject on domain errors", which would reject correct answers or accept wrong ones depending on sampling. | Explicit rule: skip points where both are undefined, non-equivalent if only one is; sample count, tolerance, time limit and a "could not check" outcome (spec 05 §5.4) | Fixed |
 | 15 | Medium | Licensing: AGPL plus DCO (no relicensing right) conflicts with the iOS target because of App Store terms; the spec did not notice. | Documented in spec 10 §10.6 and ADR 0007; outside code contributions are blocked until the maintainer decides | **Open** |
 | 16 | Medium | Scope, glossary and delivery order spoke only of mathematics. | Discipline registry (30 entries), spec 11, scope table, delivery order | Fixed |
@@ -38,7 +38,7 @@ Status: **Fixed** (in this commit set), **Open** (needs a human decision or outs
 | 23 | Low | The CI runner label `ubuntu-26.04` was assumed to exist; a missing label leaves jobs queued forever. | Warning in spec 06 and in the workflow comment; the workflow targets `ubuntu-26.04` as the project requires | **Open** (confirm label) |
 | 24 | Low | Tooling is Python (SymPy) while the engine is TypeScript; the split was implicit. | Made explicit in spec 06 | Fixed |
 | 25 | Info | The registry's discipline names and grade ranges come from public descriptions, not from the approved plans. | `verify: true` on every entry; reconciliation is step 2 of spec 11 §11.5 | **Open** |
-| 26 | Info | The name Heurion has had only web searches, no trademark-register search and no native-speaker check. | ADR 0009 lists the checks | **Open** |
+| 26 | Info | The name AhaOrbis has had only web searches, no trademark-register search and no native-speaker check. | ADR 0009 lists the checks | **Open** |
 | 27 | Info | The only lesson is an AI-assisted draft with no reviewer or pilot. | Marked `draft`; not releasable | **Open** |
 
 ## What the checks now guarantee

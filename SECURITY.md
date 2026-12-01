@@ -2,7 +2,7 @@
 
 Please report vulnerabilities **privately**, not in public issues.
 
-- Contact: alexio@trom.tf (subject: `SECURITY Heurion`).
+- Contact: alexio@trom.tf (subject: `SECURITY AhaOrbis`).
 - Include: what you found, how to reproduce it, and which file or version.
 - We aim to acknowledge within 7 days and to tell you what we decided within 30 days.
 

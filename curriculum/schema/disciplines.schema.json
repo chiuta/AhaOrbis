@@ -1,12 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:heurion:schema:disciplines:0.2",
-  "title": "Heurion discipline registry (schema 0.2)",
+  "$id": "urn:ahaorbis:schema:disciplines:0.2",
+  "title": "AhaOrbis discipline registry (schema 0.2)",
   "type": "object",
   "required": ["schema", "areas", "disciplines"],
   "additionalProperties": false,
   "properties": {
-    "schema": { "const": "heurion/disciplines@0.2" },
+    "schema": { "const": "ahaorbis/disciplines@0.2" },
     "basis": { "type": "string" },
     "areas": {
       "type": "array", "minItems": 1,

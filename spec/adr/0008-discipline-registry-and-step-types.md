@@ -22,5 +22,5 @@ The project grew from "mathematics first" to "all disciplines". The first schema
 
 ## Consequences
 
-- The schema is versioned `heurion/lesson@0.2`; the engine needs a checker for each type (spec 05).
+- The schema is versioned `ahaorbis/lesson@0.2`; the engine needs a checker for each type (spec 05).
 - New types require a schema bump, a checker, an accessibility story and a negative fixture.

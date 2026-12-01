@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MPL-2.0
-# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
 """Rename the project everywhere (ADR 0009 makes a rename cheap on purpose).
 
     python3 tools/brand/rename.py OldName NewName           # dry run

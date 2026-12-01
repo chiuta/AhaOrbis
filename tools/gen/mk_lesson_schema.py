@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MPL-2.0
-# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
 import json, pathlib
 CS = {"type":"string","pattern":r"^([IVX]+\.)?CS\.[0-9]+(\.[0-9]+)+$"}
 ID = {"type":"string","pattern":r"^[a-z0-9]+(-[a-z0-9]+)*$"}
@@ -70,13 +70,13 @@ step = {"type":"object","required":["id","type","phase","prompt"],"additionalPro
 ]}
 schema = {
  "$schema":"https://json-schema.org/draft/2020-12/schema",
- "$id":"urn:heurion:schema:lesson:0.2",
- "title":"Heurion lesson (schema 0.2)",
+ "$id":"urn:ahaorbis:schema:lesson:0.2",
+ "title":"AhaOrbis lesson (schema 0.2)",
  "type":"object",
  "required":["schema","id","title","lang","programme","grade","concepts","serves","estimated_minutes","status","authors","license","misconceptions","steps"],
  "additionalProperties":False,
  "properties":{
-  "schema":{"const":"heurion/lesson@0.2"},
+  "schema":{"const":"ahaorbis/lesson@0.2"},
   "id":{"type":"string","pattern":r"^[a-z]{2}-[a-z]{2,4}-[a-z0-9]+-[a-z0-9-]+-[0-9]{3}$","description":"Immutable: <country>-<discipline>-<grade>-<slug>-<NNN> (spec 02 §2.4)."},
   "title":{"type":"string","minLength":3,"maxLength":120},
   "lang":{"type":"string","pattern":r"^[a-z]{2,3}(-[A-Za-z0-9]+)*$"},

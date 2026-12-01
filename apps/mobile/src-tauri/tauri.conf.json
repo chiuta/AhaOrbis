@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "AhaOrbis",
+  "version": "0.0.1",
+  "identifier": "tf.trom.ahaorbis.draft",
+  "build": { "frontendDist": "../dist" },
+  "app": {
+    "windows": [{ "title": "AhaOrbis", "width": 420, "height": 800 }],
+    "security": { "csp": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'" }
+  },
+  "bundle": { "active": true, "targets": "all", "icon": ["icons/icon.png"] }
+}

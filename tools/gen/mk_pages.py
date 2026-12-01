@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
 # SPDX-License-Identifier: MPL-2.0
 """Copy the presentation pages (site/*.html, RO + EN) into docs/ for GitHub Pages
 (source: main branch, /docs). Relative links to repository files ("../X") are rewritten to
@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--repo", default="chiuta/Heurion")
+    ap.add_argument("--repo", default="chiuta/AhaOrbis")
     ap.add_argument("--branch", default="main")
     a = ap.parse_args()
     base = f"https://github.com/{a.repo}/blob/{a.branch}/"

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MPL-2.0
-# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
 """Fail if any non-merge commit in BASE..HEAD lacks a DCO sign-off (ADR 0007).
 
     check_dco.py BASE HEAD      # e.g. the pull request's base and head SHAs

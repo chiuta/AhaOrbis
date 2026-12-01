@@ -1,6 +1,6 @@
 # Licence / Licență
 
-Heurion uses two licences, by kind of file. The exact map is [`REUSE.toml`](REUSE.toml); full texts
+AhaOrbis uses two licences, by kind of file. The exact map is [`REUSE.toml`](REUSE.toml); full texts
 are in [`LICENSES/`](LICENSES/).
 
 - **Code** (tools, engine, apps, schemas, workflows): [Mozilla Public License 2.0](LICENSES/MPL-2.0.txt)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MPL-2.0
-# SPDX-FileCopyrightText: 2026 Heurion contributors
-"""Heurion content validator (spec 04 §4.7, spec 02 §2.6).
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
+"""AhaOrbis content validator (spec 04 §4.7, spec 02 §2.6).
 
 Treats every input file as UNTRUSTED (pull requests come from strangers):
   * YAML is parsed as YAML 1.2 safe (no tags, no sexagesimal numbers, no yes/no booleans);

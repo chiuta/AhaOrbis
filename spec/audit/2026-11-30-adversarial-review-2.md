@@ -11,7 +11,7 @@ project makes would be false or unenforced; **Medium** = real weakness; **Low** 
 
 | # | Sev. | Finding | Resolution | Status |
 |---|---|---|---|---|
-| 1 | Critical | The working name AhaOrbis collides with **AHA!**, a registered software mark of Aha! Labs Inc. in classes 9 and 42 (with further AHA! marks including AHA! ACADEMY); ORBIS is registered or used by several owners in classes 9 and 42. Both halves were risky. | Renamed to **Heurion**; other candidates screened and rejected (Zetesis, Manthano, Heurisko, Synesis); `tools/brand/rename.py` makes any later rename one command; conditions before release in ADR 0009. | Mitigated; official clearance still open |
+| 1 | Critical | The working name AhaOrbis collides with **AHA!**, a registered software mark of Aha! Labs Inc. in classes 9 and 42 (with further AHA! marks including AHA! ACADEMY); ORBIS is registered or used by several owners in classes 9 and 42. Both halves were risky. | Renamed to **AhaOrbis**; other candidates screened and rejected (Zetesis, Manthano, Heurisko, Synesis); `tools/brand/rename.py` makes any later rename one command; conditions before release in ADR 0009. | Mitigated; official clearance still open |
 | 2 | High | Licence undecided; AGPL + DCO cannot serve the App Store; outside code blocked. | **MPL-2.0** code, **CC BY-SA 4.0** content, **DCO**, no CLA (ADR 0007 accepted); REUSE map, license texts, `reuse lint` in CI; headers fixed. | Fixed |
 | 3 | High | "Trade-free" cannot be enforced by any open-source licence; forks could add ads under our name. | `TRADEMARKS.md`, spec 10 §10.7, ADR 0012: the name is only for builds that keep the promise. | Fixed as policy; registration pending |
 | 4 | High | `--selftest` only checked that invalid fixtures fail, not why: a fixture could fail for a wrong reason and leave its check untested. | Every invalid fixture declares `# expect: <text>`; the selftest requires that error. 19 invalid fixtures, plus two new media-licence fixtures. | Fixed |
@@ -21,7 +21,7 @@ project makes would be false or unenforced; **Medium** = real weakness; **Low** 
 | 8 | Medium | CI used floating action tags and unlocked dependencies; the `ubuntu-26.04` label was unconfirmed. | Label confirmed (GitHub changelog: Ubuntu 26.04 runner GA 2026-09-17). `actions/checkout` pinned to the v6.1.0 commit; no third-party actions; system Python ≥ 3.13 check; `pip --require-hashes` lockfile; Dependabot; concurrency; DCO, REUSE, pack and DCO self-tests and a generated-files diff added. | Fixed |
 | 9 | Medium | Generated files (lesson schema, site, spec 11 tables) had generators outside the repo with absolute paths to a directory that does not exist. | Generators shipped in `tools/gen/` with repo-relative paths; `mk_disciplines_doc.py` added; CI regenerates and diffs; generation verified idempotent. | Fixed |
 | 10 | Medium | Media `license` was free text; NC/ND licences or missing attribution could enter lessons and break CC BY-SA redistribution. | Schema allows CC0, CC BY 3.0/4.0, CC BY-SA 3.0/4.0, public domain; `source` required; `attribution` required for BY/BY-SA; two fixtures. | Fixed |
-| 11 | Medium | Presentation pages: inline `style` attributes, `innerHTML`, no CSP, `../` links that break when hosted elsewhere, hand-typed counts that go stale. | Hash-only CSP (`default-src 'none'`), `textContent`, `no-referrer`, `HEURION_REPO_URL` for absolute links, counts computed from the repo. Tested in headless Chrome with CSP active: no console errors; demo works in both languages; WCAG contrast ≥ 6.1 (light) and ≥ 7.7 (dark). | Fixed |
+| 11 | Medium | Presentation pages: inline `style` attributes, `innerHTML`, no CSP, `../` links that break when hosted elsewhere, hand-typed counts that go stale. | Hash-only CSP (`default-src 'none'`), `textContent`, `no-referrer`, `AHAORBIS_REPO_URL` for absolute links, counts computed from the repo. Tested in headless Chrome with CSP active: no console errors; demo works in both languages; WCAG contrast ≥ 6.1 (light) and ≥ 7.7 (dark). | Fixed |
 | 12 | Medium | `LICENSES/README.md` made REUSE invalid; nothing enforced REUSE. | Merged into `LICENSE.md`; `reuse lint` passes (91/91 files); CI step. | Fixed |
 | 13 | Medium | Seed lesson and registry could claim review that does not exist. | `released` impossible until reviewers exist (finding 5); lesson stays an unreviewed AI-assisted draft. | Fixed |
 | 14 | Low | Spec 10 said "only system fonts are bundled", spec 06 says self-hosted OFL fonts. | Spec 10 aligned with spec 06. | Fixed |
@@ -35,7 +35,7 @@ project makes would be false or unenforced; **Medium** = real weakness; **Low** 
 ## Residual risks (not fixable by editing files)
 
 1. The name is not cleared: only public web search was possible; TMview, EUIPO, OSIM, handles and
-   domains were not searched. "Heurion" could still collide.
+   domains were not searched. "AhaOrbis" could still collide.
 2. No reviewers, no pilots and no signing keys exist. The tooling blocks release until they do.
 3. MPL-2.0 on iOS rests on precedent (Firefox for iOS ships under it), not on a statement by Apple.
 4. CC BY-SA content can be reused commercially by anyone, including for AI training. Intended.
@@ -532,3 +532,11 @@ Wave 8 (20 agents): a similarity scan (4-gram Jaccard ≥0.35) found 425 near-cl
 Final: validator OK (908 programmes, 1011 lessons, 0 errors); warnings 6 → 57, of which 16 are the new near-clone warnings (tmz IX–XII lessons whose programmes share identical text), ~25 length-bias and 17 unbalanced-parenthesis advisories; selftest 0 FAIL; reuse compliant; cedilla forms normalized.
 
 Still open: the 16 tmz near-clones; condensed programme items documented as such (mem-primar, lmt-hu, bio, ped-cs-*, primary religion, efs, mat/stn/dpc primar); rotation-style `serves` in ≈9 programmes and ≈35 rel-* programmes; programmes not examined (fiz-sn-xi, fiz/mat-arhitectura, rom/ist-filologie, lcl-other-ix has no official text); canto-popular repertoire parsed from the text layer only; foreign-language, Romani and music-pedagogy texts need native/teacher review; confessional claims need cult review; all lessons remain unreviewed AI drafts.
+
+## Addendum 51 — rename back to AhaOrbis, site and mobile drafts (v3.23)
+
+On 2026-12-01 the owner reinstated the name **AhaOrbis** everywhere (text, paths, schema ids, generated site, review pack). Finding #1 of this review (collision with the AHA! mark of Aha! Labs Inc. and crowded ORBIS marks in classes 9 and 42) was **not refuted**: ADR 0009 now records a conscious acceptance of the risk, with the clearance conditions unchanged (TMview/EUIPO/OSIM, handles, domains, native-speaker checks). Historical mentions of Heurion remain only in ADR 0009, spec 01 §1.7 and the audit texts.
+
+Added as drafts, clearly labelled: `apps/pwa` (offline web app: HTML/JS, strict CSP, service worker, `explain`/`numeric`/`choice` steps, math as plain text), `apps/mobile` (Tauri 2 shell for Android and iOS, ADR 0004) and `.github/workflows/mobile-draft.yml` (manual, unsigned). None of it was built on a device or audited for accessibility; the mobile CI was never run; no icons, lockfile or signing exist yet. The identifier `tf.trom.ahaorbis.draft` is a placeholder.
+
+Verification: validator OK (908 programmes, 1011 lessons, 0 errors), selftest 0 FAIL, REUSE compliant.

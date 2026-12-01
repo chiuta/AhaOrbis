@@ -1,13 +1,13 @@
 # SPDX-License-Identifier: MPL-2.0
-# SPDX-FileCopyrightText: 2026 Heurion contributors
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
 import json, html, os, re, hashlib, base64, pathlib
 from ruamel.yaml import YAML
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-# Set HEURION_REPO_URL (e.g. https://github.com/<owner>/heurion/blob/main/) when the pages are hosted
+# Set AHAORBIS_REPO_URL (e.g. https://github.com/<owner>/ahaorbis/blob/main/) when the pages are hosted
 # away from the repository; by default links are repo-relative ("../").
-REPO = os.environ.get("HEURION_REPO_URL", "../")
+REPO = os.environ.get("AHAORBIS_REPO_URL", "../")
 if not re.fullmatch(r"(\.\./|https://[A-Za-z0-9._~:/%@+-]+/)", REPO):  # the value lands inside href="..."
-    raise SystemExit("HEURION_REPO_URL must be '../' or an https URL ending in '/'")
+    raise SystemExit("AHAORBIS_REPO_URL must be '../' or an https URL ending in '/'")
 def L(path): return REPO + path
 reg = YAML(typ="safe").load(open(ROOT / "curriculum/disciplines.yaml", encoding="utf-8"))
 LESSONS = len([f for f in (ROOT / "content").glob("*/*/*/*.yaml") if "schema" not in f.parts])
@@ -32,12 +32,12 @@ areas = {a["id"]: a for a in reg["areas"]}
 T = {
 "en": dict(
  lang="en", file="index.html", other="ro.html", other_name="Română", other_lang="ro", dname="en", aname="en",
- title="Heurion · Discover to understand",
+ title="AhaOrbis · Discover to understand",
  desc="An open-source, offline-first, trade-free learning app with courses built on the Romanian national curriculum, for every school discipline.",
  skip="Skip to content", nav=["The idea","Try a step","Disciplines","How it works","Status","Languages","Join"], navlabel="Main",
  badge="Specification v0.3 · working name",
  h1="Discover to <em>understand</em>.",
- lead="Heurion is a free, open-source learning app that works offline, without accounts or tracking. Its courses follow the Romanian national curriculum, for <strong>every</strong> school discipline.",
+ lead="AhaOrbis is a free, open-source learning app that works offline, without accounts or tracking. Its courses follow the Romanian national curriculum, for <strong>every</strong> school discipline.",
  cta1="Read the specification", cta2="Help review a lesson",
  note_status="No app yet: today there is a specification, curriculum data, a content format and a working validator.",
  idea_h="The courses matter more than the app",
@@ -66,16 +66,16 @@ T = {
  join_h="Join in", join_p="Teachers, translators, accessibility reviewers, designers and developers are welcome. Contributions are accepted under the licence of the file they change, signed off with the DCO.",
  join=[("Teachers","Review or write lessons for your subject."),("Translators","Native-speaking teachers for each language."),("Developers","Engine, player, widgets: code is accepted under MPL-2.0 with a DCO sign-off.")],
  lic="Code: MPL-2.0. Lessons, curriculum data, specification and these pages: CC BY-SA 4.0. The name and logo follow the trade-free trademark policy.",
- foot="Heurion is a working name and is not yet cleared as a trademark. Not affiliated with any company that uses a similar word.", repo="Repository files", readme="README",
+ foot="AhaOrbis is a working name and is not yet cleared as a trademark. Not affiliated with any company that uses a similar word.", repo="Repository files", readme="README",
  sources="Programme facts checked on 2026-11-30 against the Monitorul Oficial, Partea I, nr. 4 bis / 8.I.2026; approving order OMEC 6.930/2025 per Ministry press releases."),
 "ro": dict(
  lang="ro", file="ro.html", other="index.html", other_name="English", other_lang="en", dname="ro", aname="ro",
- title="Heurion · Descoperă ca să înțelegi",
+ title="AhaOrbis · Descoperă ca să înțelegi",
  desc="O aplicație de învățare open-source, offline și fără comerț cu datele, cu cursuri construite pe programele școlare naționale din România, pentru toate disciplinele.",
  skip="Sari la conținut", nav=["Ideea","Încearcă un pas","Discipline","Cum funcționează","Stadiu","Limbi","Alătură-te"], navlabel="Principal",
  badge="Specificație v0.3 · nume de lucru",
  h1="Descoperă ca să <em>înțelegi</em>.",
- lead="Heurion este o aplicație de învățare gratuită și open-source, care funcționează offline, fără conturi și fără urmărire. Cursurile urmează programele școlare naționale din România, pentru <strong>toate</strong> disciplinele.",
+ lead="AhaOrbis este o aplicație de învățare gratuită și open-source, care funcționează offline, fără conturi și fără urmărire. Cursurile urmează programele școlare naționale din România, pentru <strong>toate</strong> disciplinele.",
  cta1="Citește specificația", cta2="Ajută la recenzia unei lecții",
  note_status="Aplicația nu există încă: astăzi există o specificație, date de curriculum, un format de lecții și un validator funcțional.",
  idea_h="Cursurile contează mai mult decât aplicația",
@@ -104,7 +104,7 @@ T = {
  join_h="Alătură-te", join_p="Profesori, traducători, recenzenți de accesibilitate, designeri și dezvoltatori sunt bineveniți. Contribuțiile se acceptă sub licența fișierului modificat, semnate cu DCO.",
  join=[("Profesori","Recenzează sau scrie lecții la disciplina ta."),("Traducători","Profesori vorbitori nativi pentru fiecare limbă."),("Dezvoltatori","Motor, player, widget-uri: codul se acceptă sub MPL-2.0, cu semnătură DCO.")],
  lic="Cod: MPL-2.0. Lecții, date de curriculum, specificație și aceste pagini: CC BY-SA 4.0. Numele și sigla urmează politica de marcă fără comerț cu datele.",
- foot="Heurion este un nume de lucru și nu este încă verificat ca marcă. Fără legătură cu vreo companie care folosește un cuvânt asemănător.", repo="Fișierele depozitului", readme="README",
+ foot="AhaOrbis este un nume de lucru și nu este încă verificat ca marcă. Fără legătură cu vreo companie care folosește un cuvânt asemănător.", repo="Fișierele depozitului", readme="README",
  sources="Faptele despre program au fost verificate la 30.11.2026 față de Monitorul Oficial, Partea I, nr. 4 bis din 8.I.2026; ordinul de aprobare OMEC 6.930/2025, după comunicatele Ministerului."),
 }
 
@@ -207,7 +207,7 @@ def build(code):
 <body>
 <a class="skip" href="#main">{e(t['skip'])}</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="#top" id="top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="var(--teal)" stroke-width="2.4"/><circle cx="31" cy="12" r="4" fill="var(--amber)"/></svg>Heurion</a>
+<a class="brand" href="#top" id="top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="var(--teal)" stroke-width="2.4"/><circle cx="31" cy="12" r="4" fill="var(--amber)"/></svg>AhaOrbis</a>
 <nav aria-label="{e(t['navlabel'])}"><ul>{nav}</ul></nav>
 <a class="lang" href="{t['other']}" hreflang="{t['other_lang']}" lang="{t['other_lang']}">{e(t['other_name'])}</a>
 </div></header>

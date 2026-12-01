@@ -11,7 +11,7 @@ statement about alternatives.)
 
 ## 1.2 Goal
 
-**Heurion** is a free, open, offline-capable learning application for all major platforms, plus a
+**AhaOrbis** is a free, open, offline-capable learning application for all major platforms, plus a
 **carefully designed course library** that follows the Romanian national curriculum across **all
 disciplines** of pre-university education, from primar to liceu. Mathematics is the pilot because
 it exercises the whole pipeline; it is not the limit (spec 11).
@@ -63,11 +63,12 @@ equally advanced. Status per discipline is in `curriculum/disciplines.yaml`.
 
 ## 1.7 Naming and branding
 
-Working name: **Heurion**, from the Greek *heuriskō* ("I find", the root of "heuristic" and of
-*eureka*) with the ending of *Orion*: discovering, and a constellation to orbit. Repository: `heurion`.
+Working name: **AhaOrbis** ("Aha!", the moment of understanding, plus *orbis*, the world: discovering
+the world). Repository: `ahaorbis`.
 
-The name is **provisional**. The first name, AhaOrbis, was dropped after review because AHA! is a
-registered software mark of another company and ORBIS is crowded in classes 9 and 42 (ADR 0009).
+The name is **provisional** and carries a known risk. A review (2026-11-30) found that AHA! is a
+registered software mark of another company and that ORBIS is crowded in classes 9 and 42; the name
+was changed to Heurion, and on 2026-12-01 the owner reinstated AhaOrbis, accepting that risk (ADR 0009).
 Before the first public release the maintainer MUST run (1) a trademark search in TMview, EUIPO and
 OSIM for classes 9, 41 and 42 (fuzzy, in Latin, Cyrillic and Greek forms), (2) domain and handle
 checks, (3) a native-speaker check in each target language for unwanted meanings. If a check fails,

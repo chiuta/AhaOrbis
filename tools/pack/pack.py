@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MPL-2.0
-# SPDX-FileCopyrightText: 2026 Heurion contributors
-"""Build, sign and verify Heurion lesson packs (ADR 0011).
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
+"""Build, sign and verify AhaOrbis lesson packs (ADR 0011).
 
 A pack is a ZIP with fixed timestamps (so the same input gives the same bytes), a `manifest.json`
 listing every file with its SHA-256, and detached Ed25519 signatures over the manifest bytes in
@@ -23,7 +23,7 @@ from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
 from cryptography.hazmat.primitives import serialization
 
-FORMAT = "heurion/pack@0.1"
+FORMAT = "ahaorbis/pack@0.1"
 ALLOWED_EXT = {".yaml", ".json", ".md", ".txt", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".mp3", ".ogg", ".vtt"}
 MAX_FILES, MAX_FILE, MAX_TOTAL, MAX_MANIFEST = 5000, 20 * 2**20, 100 * 2**20, 2 * 2**20
 FIXED_TIME = (1980, 1, 1, 0, 0, 0)
@@ -293,7 +293,7 @@ def selftest() -> int:
         check("files differing only by case refused at build", lambda: collect(src2), True)
         mf = make_manifest({"A.md": b"1", "a.md": b"2"}, "x", "1")
         check("entries differing only by case refused at verify", lambda: check_integrity(mf, {"A.md": b"1", "a.md": b"2"}), True)
-        bad_m = d / "badm.zip"; write_zip(bad_m, b'{"format": "heurion/pack@0.1"}', {}, {})
+        bad_m = d / "badm.zip"; write_zip(bad_m, b'{"format": "ahaorbis/pack@0.1"}', {}, {})
         check("non-canonical manifest", lambda: verify(bad_m, trusted), True)
         check("cosign refuses a pack whose files do not match", lambda: (shutil.copy(tampered, d / "c.zip"), cmd_cosign(argparse.Namespace(pack=str(d / "c.zip"), key=str(d / "k3.key")))), True)
         # unsafe names written by hand

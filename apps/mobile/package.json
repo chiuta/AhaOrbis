@@ -1,0 +1,14 @@
+{
+  "name": "ahaorbis-mobile",
+  "private": true,
+  "version": "0.0.1-draft",
+  "license": "MPL-2.0",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "prepare-web": "node scripts/copy-web.mjs",
+    "tauri": "tauri",
+    "android:build": "npm run prepare-web && tauri android build --debug",
+    "ios:build": "npm run prepare-web && tauri ios build --debug"
+  },
+  "devDependencies": {"@tauri-apps/cli": "^2"}
+}

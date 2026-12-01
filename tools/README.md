@@ -15,4 +15,4 @@ Setup: `python3 -m venv .venv && .venv/bin/pip install --require-hashes -r tools
 (Python ≥ 3.13). Change dependencies in `requirements.in`, then `pip-compile --generate-hashes`.
 Content and contributions are treated as untrusted input (ADR 0010).
 
-`gen/mk_review_pack.py` builds a teacher-review pack (one Markdown file per discipline, an index and a CSV tracker, with reviewer checklists and an empty comparison table against the approved text) into a directory outside the repository (default: a `heurion-review-pack` folder next to the repository folder); it is not a committed output, so CI does not regenerate or diff it.
+`gen/mk_review_pack.py` builds a teacher-review pack (one Markdown file per discipline, an index and a CSV tracker, with reviewer checklists and an empty comparison table against the approved text) into a directory outside the repository (default: a `ahaorbis-review-pack` folder next to the repository folder); it is not a committed output, so CI does not regenerate or diff it.

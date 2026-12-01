@@ -3,7 +3,7 @@
 Content is **data**: authored in YAML 1.2, validated against JSON Schema, shipped as versioned,
 hashed packs.
 
-- Lesson schema: [`content/schema/lesson.schema.json`](../content/schema/lesson.schema.json) (`heurion/lesson@0.2`)
+- Lesson schema: [`content/schema/lesson.schema.json`](../content/schema/lesson.schema.json) (`ahaorbis/lesson@0.2`)
 - Curriculum schema: [`curriculum/schema/curriculum.schema.json`](../curriculum/schema/curriculum.schema.json)
 - Discipline registry schema: [`curriculum/schema/disciplines.schema.json`](../curriculum/schema/disciplines.schema.json)
 - Worked example: [`content/ro/mat/ix/ro-mat-ix-progresii-001.yaml`](../content/ro/mat/ix/ro-mat-ix-progresii-001.yaml)
@@ -48,7 +48,7 @@ One lesson per file. File name = lesson id. `<discipline>` is the code from the 
 
 | Field | Required | Notes |
 |---|---|---|
-| `schema` | ✔ | `heurion/lesson@0.2` |
+| `schema` | ✔ | `ahaorbis/lesson@0.2` |
 | `id` | ✔ | immutable; spec 02 §2.4 (`<cc>-<discipline>-<grade>-<slug>-<NNN>`) |
 | `title`, `lang`, `grade` | ✔ | `grade` is a roman numeral, `CP`, or digits for primar classes |
 | `programme` | ✔ | primary `programme.id` in the curriculum file |
@@ -176,7 +176,7 @@ case.
 A pack is a deterministic `.zip` built by `tools/pack/pack.py` (ADR 0011):
 
 ```
-manifest.json            canonical JSON: format "heurion/pack@0.1", id, version,
+manifest.json            canonical JSON: format "ahaorbis/pack@0.1", id, version,
                          files: [{path, sha256, size}]
 files/<path>             lessons, curriculum, media (allowed extensions only:
                          .yaml .json .md .txt .svg .png .jpg .jpeg .webp .mp3 .ogg .vtt)

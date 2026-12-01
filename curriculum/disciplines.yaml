@@ -1,10 +1,10 @@
-# Discipline registry: every discipline of the Romanian pre-university curriculum that Heurion
+# Discipline registry: every discipline of the Romanian pre-university curriculum that AhaOrbis
 # intends to cover, with its curricular area, levels and the step types that suit it.
 # Names and grade ranges are from public descriptions of the framework plans and MUST be reconciled
 # by the curriculum steward with the approved plans (OMEC 4350/2025 for liceu, the gimnaziu and
 # primar plans) before programme files are written (`verify: true`). A discipline entry is not a
 # promise of content: only `status: seeded` has a programme file today.
-schema: heurion/disciplines@0.2
+schema: ahaorbis/disciplines@0.2
 basis: "Public descriptions of framework plans; reconcile with OMEC 4350/2025 (liceu) and current gimnaziu/primar plans."
 
 areas:
@@ -240,7 +240,7 @@ disciplines:
     levels: [ { level: primar, grades: "I–IV" }, { level: gimnaziu, grades: "V–VIII" }, { level: liceu, grades: "IX–XII" } ]
     status: seeded
     step_profile: [explain, choice, match, categorize, reflect, select-text]
-    authoring: "One programme per recognised denomination; content is authored and reviewed by a person authorised by that denomination. Heurion does not write doctrine. Optional in the UI. Never mixed with other disciplines' content."
+    authoring: "One programme per recognised denomination; content is authored and reviewed by a person authorised by that denomination. AhaOrbis does not write doctrine. Optional in the UI. Never mixed with other disciplines' content."
     review_panel: extended
     variants: ["one programme per cult"]
     verify: true
