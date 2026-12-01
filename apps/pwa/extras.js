@@ -319,3 +319,10 @@ function panelsNode(panels) {
     row.append(el("div", {class: "panel " + p.who, role: "listitem"}, face, el("div", {class: "pbub"}, who ? el("strong", {class: "pwho"}, who + ": ") : null, tx(p.text)))); });
   return row;
 }
+
+// ---- wordless puzzle before the words (explain steps with `puzzle`)
+Object.assign(T.ro, {puzTry: "Încearcă mai întâi, fără cuvinte:"}); Object.assign(T.en, {puzTry: "Try it first, no words:"});
+function puzzleNode(pz) {
+  const f = {fractions: fractionBands, numberline: hopLine, balance: balancePuzzle, geoboard: geoboard}[pz.kind];
+  return el("div", {class: "puzzle"}, el("p", {class: "sm"}, t("puzTry")), f ? f() : null);
+}

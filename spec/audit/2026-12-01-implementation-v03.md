@@ -26,4 +26,4 @@ Local Chrome only; no devices (APK/IPA), no screen reader or human accessibility
 ## Addendum (same day)
 - Run-the-code step (JavaScript only): `coderun.js` Worker, 2 s limit, network functions removed, first lesson step in `ro-inf-ix-euclid-matinfo-001`. It is not a hard security boundary; Python and block languages are not supported.
 - Little-ones mode now reads each step aloud with the device voice (no audio files).
-- xAPI export (JSON lines, anonymous actor). Story panels added (`panels` on explain steps; one lesson uses them). Not done: SCORM package, Kolibri channel, wordless lessons, local-model tutor (needs a looser CSP `connect-src`; left out on purpose).
+- xAPI export (JSON lines, anonymous actor). Story panels added (`panels` on explain steps; one lesson uses them). Not done: SCORM package, Kolibri channel, wordless puzzles are now supported (`puzzle` on explain steps; 2 lessons use them) but there are few, local-model tutor (needs a looser CSP `connect-src`; left out on purpose).
