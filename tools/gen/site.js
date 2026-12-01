@@ -23,4 +23,19 @@ if(map){
 var rail=document.getElementById('rail');
 if(rail){[].slice.call(document.querySelectorAll('[data-rail]')).forEach(function(b){b.addEventListener('click',function(){rail.scrollBy({left:+b.getAttribute('data-rail')*rail.clientWidth*.8,behavior:'smooth'})})});
  rail.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){rail.scrollBy({left:260,behavior:'smooth'})}if(e.key==='ArrowLeft'){rail.scrollBy({left:-260,behavior:'smooth'})}})}
+// easter egg: the star in the centre
+var sp=document.querySelector('.spark');
+if(sp){var n=0,reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.classList.contains('a11y-rm');
+ var egg=document.createElement('p');egg.className='egg';egg.setAttribute('role','status');egg.hidden=true;map.appendChild(egg);
+ function say(m){egg.textContent=m;egg.hidden=false;egg.classList.remove('pop');void egg.offsetWidth;egg.classList.add('pop');clearTimeout(say.t);say.t=setTimeout(function(){egg.hidden=true},4200)}
+ function fire(){
+  say(C.egg[n%C.egg.length]);var k=n++%3;
+  if(reduce)return;
+  var svg=map.querySelector('.orrery'),pls=[].slice.call(svg.querySelectorAll('.pl'));
+  if(k===0){pls.forEach(function(c,i){var a=i*2.4,d=260+(i%5)*60,dx=Math.cos(a)*d,dy=Math.sin(a)*d;c.animate([{transform:'translate(0,0) scale(1)'},{transform:'translate('+dx+'px,'+dy+'px) scale(2.4)',offset:.45},{transform:'translate(0,0) scale(1)'}],{duration:1800,easing:'cubic-bezier(.3,.7,.3,1)',delay:i*12})})}
+  else if(k===1){svg.animate([{transform:'rotate(0) scale(1)'},{transform:'rotate(360deg) scale(.82)',offset:.5},{transform:'rotate(720deg) scale(1)'}],{duration:2200,easing:'cubic-bezier(.6,0,.2,1)'})}
+  else{pls.forEach(function(c,i){c.animate([{transform:'scale(1)',filter:'hue-rotate(0)'},{transform:'scale(1.9)',filter:'hue-rotate(180deg)',offset:.5},{transform:'scale(1)',filter:'hue-rotate(360deg)'}],{duration:1600,delay:i*30})})}
+ }
+ sp.addEventListener('click',fire);sp.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fire()}});
+}
 })();

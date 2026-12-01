@@ -31,6 +31,7 @@ function burst(x,y,big){
   an.onfinish=(function(q){return function(){q.remove()}})(p);
  }
 }
+window.__fxBurst=burst;
 document.addEventListener('click',function(ev){
  if(mq.matches||ev.button||document.documentElement.classList.contains('a11y-rm'))return;
  var el=ev.target.closest&&ev.target.closest('a[href],button,summary,[role=button],.rail');

@@ -157,3 +157,8 @@ footer a{color:var(--mute)}
 .vbar[hidden]{display:none}
 @media (max-width:48rem){.sbar .vb{width:2.15rem;height:2.15rem;font-size:.85rem}.sbar{gap:.1rem}}
 @media (min-width:62rem){nav ul{gap:.1rem .85rem;font-size:.9rem}header.top .wrap{flex-wrap:nowrap}.tools{flex:none}}
+.spark{cursor:pointer;transform-box:fill-box;transform-origin:center}.spark:hover path{filter:brightness(1.15)}.spark:focus-visible{outline:3px solid var(--focus);outline-offset:6px;border-radius:50%}
+.egg{position:absolute;left:50%;bottom:1rem;transform:translateX(-50%);margin:0;padding:.7rem 1.2rem;border-radius:2rem;background:var(--ink);color:var(--paper);font:700 1rem var(--ui);box-shadow:0 14px 34px -12px rgba(5,10,40,.6);z-index:5;max-width:90%;text-align:center}.egg[hidden]{display:none}
+@media (prefers-reduced-motion:no-preference){.egg.pop{animation:eggpop .5s cubic-bezier(.2,1.4,.4,1)}@keyframes eggpop{from{opacity:0;transform:translateX(-50%) scale(.6) translateY(20px)}}}
+.spark:focus:not(:focus-visible){outline:none}.egg{bottom:auto;top:1rem}
+@media (min-width:62rem){nav ul{gap:.1rem .65rem;font-size:.86rem}.lang,.tt{padding:.45rem .8rem}}

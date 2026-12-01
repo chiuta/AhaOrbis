@@ -111,6 +111,9 @@ T = {
 CSS = (ROOT / "tools/gen/site.css").read_text(encoding="utf-8") + (ROOT / "apps/pwa/a11y.css").read_text(encoding="utf-8")
 
 import math
+EGG = {"en": ["Aha! You found the centre.", "Every planet here started as a question.", "Curiosity has no offline mode: it just works.", "Thirty-eight worlds, one orbit at a time.", "Mistakes are just data with better manners.", "You pressed the star. The star is pleased."],
+       "ro": ["Aha! Ai găsit centrul.", "Fiecare planetă de aici a început ca o întrebare.", "Curiozitatea nu are mod offline: merge oricum.", "Treizeci și opt de lumi, câte o orbită pe rând.", "Greșelile sunt doar date cu maniere mai bune.", "Ai apăsat steaua. Steaua e încântată."]}
+EGGL = {"en": "Secret: the star in the centre", "ro": "Secret: steaua din centru"}
 MAPT = {
 "en": dict(h="Thirty-eight disciplines, seven orbits", p="Each planet is a discipline with seed lessons; its size follows the number of lessons. Hover, focus or tap one to open its lessons.", aria="Map of the disciplines, grouped by area", lessons="lessons", pause="Pause motion", play="Play motion", all="All areas"),
 "ro": dict(h="Treizeci și opt de discipline, șapte orbite", p="Fiecare planetă este o disciplină cu lecții-sămânță; mărimea ei urmează numărul de lecții. Trece cu mouse-ul, focalizează sau atinge una ca să-i deschizi lecțiile.", aria="Harta disciplinelor, grupate pe arii", lessons="lecții", pause="Oprește mișcarea", play="Pornește mișcarea", all="Toate ariile"),
@@ -131,7 +134,7 @@ def orrery(code):
             pl += f'<a href="{LP[code]["file"]}#d-{e(d["code"])}" data-n="{e(nm)}" data-c="{e(cnt)}" aria-label="{e(nm)}, {e(cnt)}"><circle class="pl c{i}" cx="{500 + R * math.cos(th):.1f}" cy="{500 + R * math.sin(th):.1f}" r="{r:.1f}"/></a>'
             planets_total += 1
         groups += f'<g class="rg k{i}">{pl}</g>'
-    spark = '<g class="spark"><circle cx="500" cy="500" r="44" opacity=".18"/><path d="M500 440 L513 487 L560 500 L513 513 L500 560 L487 513 L440 500 L487 487Z"/><circle class="core" cx="500" cy="500" r="9"/></g>'
+    spark = f'<g class="spark" role="button" tabindex="0" aria-label="{e(EGGL[code])}"><circle cx="500" cy="500" r="44" opacity=".18"/><path d="M500 440 L513 487 L560 500 L513 513 L500 560 L487 513 L440 500 L487 487Z"/><circle class="core" cx="500" cy="500" r="9"/></g>'
     return f'<svg class="orrery" viewBox="0 0 1000 1000" role="group" aria-label="{e(m["aria"])}">{rings}{groups}{spark}</svg>'
 def legend(code):
     m = MAPT[code]
@@ -381,7 +384,7 @@ def build(code):
     langs = "".join(f'<li class="chip">{e(x)}</li>' for x in t["langs"])
     join = "".join(f'<div class="card"><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h,p in t["join"])
     js_cfg = json.dumps({k: t[k] for k in ("ok","wrong","hints","empty","nohints","hint","again","check")}, ensure_ascii=False).replace("</", "<\\/")
-    js_cfg = json.dumps({**{k: t[k] for k in ("ok","wrong","hints","empty","nohints","hint","again","check")}, "pause": MAPT[code]["pause"], "play": MAPT[code]["play"]}, ensure_ascii=False).replace("</", "<\\/")
+    js_cfg = json.dumps({**{k: t[k] for k in ("ok","wrong","hints","empty","nohints","hint","again","check")}, "egg": EGG[code], "eggl": EGGL[code], "pause": MAPT[code]["pause"], "play": MAPT[code]["play"]}, ensure_ascii=False).replace("</", "<\\/")
     JS = (ROOT / "tools/gen/site.js").read_text(encoding="utf-8").replace("__CFG__", js_cfg)
     mp = MAPT[code]; h1 = re.sub(r"</?em>", "", t["h1"])
     return f"""<!doctype html>
