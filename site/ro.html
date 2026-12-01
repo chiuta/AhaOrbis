@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ro">
 <head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-hhHjKxqS8k0TqaXk31/4Q0U1Ej2boiocUQw38bAbLQc='; script-src 'sha256-7XHdbY7uyXuKi+5goD9b3xRRj3tFYNfrjRQGnI3FkKU='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-CXZNoM5a7F8UP2q2hfzDVBBaFUBfUPH6KHfLCH1Z9qU='; script-src 'sha256-8bfaQrV3d7gCvXga5CwQ4DmIMOW4nMnZFYu/lJPdKyk='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><link rel="canonical" href="https://ahaorbis.chiuta.ro/ro.html"><meta property="og:type" content="website"><meta property="og:site_name" content="AhaOrbis"><meta property="og:title" content="AhaOrbis · Descoperă ca să înțelegi"><meta property="og:description" content="O aplicație de învățare open-source, offline și fără comerț cu datele, cu cursuri construite pe programele școlare naționale din România, pentru toate disciplinele."><meta property="og:url" content="https://ahaorbis.chiuta.ro/ro.html"><meta property="og:locale" content="ro_RO"><meta property="og:image" content="https://ahaorbis.chiuta.ro/og-ro.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Descoperă ca să înțelegi. — AhaOrbis"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AhaOrbis · Descoperă ca să înțelegi"><meta name="twitter:description" content="O aplicație de învățare open-source, offline și fără comerț cu datele, cu cursuri construite pe programele școlare naționale din România, pentru toate disciplinele."><meta name="twitter:image" content="https://ahaorbis.chiuta.ro/og-ro.png"><meta name="theme-color" content="#eef2fb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#070c24" media="(prefers-color-scheme: dark)"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AhaOrbis · Descoperă ca să înțelegi</title>
 <meta name="description" content="O aplicație de învățare open-source, offline și fără comerț cu datele, cu cursuri construite pe programele școlare naționale din România, pentru toate disciplinele.">
 <link rel="alternate" hreflang="en" href="index.html">
@@ -153,6 +153,12 @@ footer{border-top:1px solid var(--line);padding:2.4rem 0 3.4rem;color:var(--mute
 footer a{color:var(--mute)}
 .phone{margin:0}.map{margin-bottom:0}.cap{margin-top:.6rem}.rt{margin:0;font:700 1.2rem var(--ui)}.h3d{font:800 1.5rem var(--disp);font-stretch:85%}
 .tt{font:600 .9rem var(--ui);border:1.5px solid var(--ink);border-radius:2rem;padding:.55rem 1rem;color:var(--ink);background:transparent;cursor:pointer;min-height:2.75rem;display:inline-flex;gap:.4rem;align-items:center}.tt:hover{background:var(--ink);color:var(--paper)}.tools{display:flex;gap:.6rem;align-items:center}
+.vbar{position:fixed;top:50%;display:flex;flex-direction:column;gap:.35rem;padding:.35rem;background:color-mix(in srgb,var(--card) 90%,transparent);border:1px solid var(--line);border-radius:2rem;box-shadow:0 8px 28px -10px rgba(5,10,40,.45);z-index:40;transform:translateY(-50%);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.zbar{right:.5rem}.sbar{left:.5rem}
+.vb{font:700 .95rem var(--ui);width:2.75rem;height:2.75rem;border-radius:50%;border:0;background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;transition:background .15s,transform .15s}
+.vb:hover{background:var(--amber);color:#0d1634;transform:scale(1.08)}
+@media (max-width:40rem){.vbar{top:auto;bottom:.5rem;transform:none;flex-direction:row;opacity:.94}.zbar{right:.5rem;left:auto}.sbar{left:.5rem;right:auto;max-width:calc(100vw - 11rem);overflow-x:auto}}
+@media print{.vbar{display:none}}
 </style>
 </head>
 <body>
@@ -245,6 +251,24 @@ document.addEventListener('click',function(ev){
   }
  }
 },true);
+})();
+// zoom bar (right, centred) and share bar (left): same idea as the other chiuta.ro apps. No external scripts.
+(function(){
+ if(window.self!==window.top||!(window.CSS&&CSS.supports&&CSS.supports('zoom','1.1')))return;
+ var ro=document.documentElement.lang==='ro',root=document.documentElement,z=1,KEY='ahaorbis.view';
+ var S=ro?{zin:'Mărește',zout:'Micșorează',zr:'Mărime implicită',zl:'Zoom',sh:'Distribuie',cp:'Copiază linkul',ok:'Link copiat',nat:'Distribuie…',mail:'E-mail'}:{zin:'Zoom in',zout:'Zoom out',zr:'Default size',zl:'Zoom',sh:'Share',cp:'Copy link',ok:'Link copied',nat:'Share…',mail:'Email'};
+ try{var v=parseFloat(localStorage.getItem(KEY));if(v>=.8&&v<=2.2)z=v}catch(e){}
+ var bars=[];
+ function apply(){if(Math.abs(z-1)<.005)root.style.removeProperty('zoom');else root.style.zoom=String(z);bars.forEach(function(b){b.style.zoom=String(Math.round(1e4/z)/1e4)});try{if(Math.abs(z-1)<.005)localStorage.removeItem(KEY);else localStorage.setItem(KEY,String(z))}catch(e){}}
+ function mk(tag,cls,txt,label){var n=document.createElement(tag);n.className=cls;if(txt)n.textContent=txt;if(label){n.setAttribute('aria-label',label);n.title=label}return n}
+ var zb=mk('aside','vbar zbar');zb.setAttribute('aria-label',S.zl);
+ [['+',S.zin,.1],['−',S.zout,-.1],['1×',S.zr,0]].forEach(function(d){var b=mk('button','vb',d[0],d[1]);b.type='button';b.addEventListener('click',function(){z=d[2]?Math.min(2.2,Math.max(.8,Math.round((z+d[2])*10)/10)):1;apply()});zb.appendChild(b)});
+ var url=location.protocol==='file:'?'https://ahaorbis.chiuta.ro/':location.origin+location.pathname,title=document.title,q=encodeURIComponent;
+ var sb=mk('aside','vbar sbar');sb.setAttribute('aria-label',S.sh);
+ [['W','WhatsApp','https://wa.me/?text='+q(title+' '+url)],['T','Telegram','https://t.me/share/url?url='+q(url)+'&text='+q(title)],['f','Facebook','https://www.facebook.com/sharer/sharer.php?u='+q(url)],['X','X','https://twitter.com/intent/tweet?url='+q(url)+'&text='+q(title)],['in','LinkedIn','https://www.linkedin.com/sharing/share-offsite/?url='+q(url)],['@',S.mail,'mailto:?subject='+q(title)+'&body='+q(url)]].forEach(function(d){var a=mk('a','vb',d[0],d[1]);a.href=d[2];a.target='_blank';a.rel='noopener noreferrer';sb.appendChild(a)});
+ var cp=mk('button','vb','⧉',S.cp);cp.type='button';cp.addEventListener('click',function(){var done=function(){cp.textContent='✓';cp.setAttribute('aria-label',S.ok);setTimeout(function(){cp.textContent='⧉';cp.setAttribute('aria-label',S.cp)},1600)};try{navigator.clipboard.writeText(url).then(done,function(){})}catch(e){}});sb.appendChild(cp);
+ if(navigator.share){var ns=mk('button','vb','↗',S.nat);ns.type='button';ns.addEventListener('click',function(){navigator.share({title:title,url:url}).catch(function(){})});sb.appendChild(ns)}
+ document.body.appendChild(zb);document.body.appendChild(sb);bars=[zb,sb];apply();
 })();
 (function(){
 var C={"ok": "Corect. Ai adăugat de patru ori câte 2 locuri la cele 12 din primul rând.", "wrong": {"22": "22 ar fi rândul 6. Între rândul 1 și rândul 5 sunt doar 4 salturi de câte 2 locuri.", "10": "10 = 5 · 2 ignoră cele 12 locuri de la început.", "_": "Încă nu. Uită-te cum se schimbă numărul de la un rând la următorul."}, "hints": ["Cu câte locuri crește fiecare rând?", "Scrie primele rânduri unul sub altul: 12, 14, …"], "empty": "Scrie întâi un număr.", "nohints": "Nu mai sunt indicii. Încearcă să scrii primele cinci rânduri.", "hint": "Arată un indiciu", "again": "Încearcă alt răspuns", "check": "Verifică", "pause": "Oprește mișcarea", "play": "Pornește mișcarea"};

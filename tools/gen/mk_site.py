@@ -443,7 +443,7 @@ def build(code):
 </body></html>
 """
 import re
-def finalize(doc):
+def finalize(doc, fname):
     """Add a Content-Security-Policy that allows only this page's own inline style and script (by hash)."""
     css = re.search(r"<style>(.*?)</style>", doc, re.S).group(1)
     js = re.search(r"<script>(.*?)</script>", doc, re.S).group(1)
@@ -452,11 +452,21 @@ def finalize(doc):
            "base-uri 'none'; form-action 'none'")
     meta = (f'<meta http-equiv="Content-Security-Policy" content="{csp}">'
             '<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">')
-    return doc.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + meta, 1)
+    lang = re.search(r'<html lang="(\w+)"', doc).group(1); ttl = re.search(r"<title>(.*?)</title>", doc, re.S).group(1)
+    dm = re.search(r'<meta name="description" content="([^"]*)"', doc)
+    desc = dm.group(1) if dm else T[lang]["desc"]
+    base = "https://ahaorbis.chiuta.ro/"; img = base + f"og-{lang}.png"
+    og = (f'<link rel="canonical" href="{base}{fname}"><meta property="og:type" content="website"><meta property="og:site_name" content="AhaOrbis">'
+          f'<meta property="og:title" content="{ttl}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{base}{fname}">'
+          f'<meta property="og:locale" content="{"ro_RO" if lang == "ro" else "en_US"}"><meta property="og:image" content="{img}"><meta property="og:image:type" content="image/png">'
+          f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{html.escape(T[lang]["h1"].replace("<em>", "").replace("</em>", ""))} — AhaOrbis">'
+          f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{ttl}"><meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="{img}">'
+          '<meta name="theme-color" content="#eef2fb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#070c24" media="(prefers-color-scheme: dark)">')
+    return doc.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + meta + og, 1)
 
 for code in T:
-    (ROOT / "site" / T[code]["file"]).write_text(finalize(build(code)), encoding="utf-8", newline="\n")
-    (ROOT / "site" / LP[code]["file"]).write_text(finalize(lessons_page(code)), encoding="utf-8", newline="\n")
+    (ROOT / "site" / T[code]["file"]).write_text(finalize(build(code), T[code]["file"]), encoding="utf-8", newline="\n")
+    (ROOT / "site" / LP[code]["file"]).write_text(finalize(lessons_page(code), LP[code]["file"]), encoding="utf-8", newline="\n")
     for _d in sorted({r[0] for r in all_lessons()}):
-        (ROOT / "site" / f'{EX[code]["pre"]}{_d}.html').write_text(finalize(exercises_page(code, _d)), encoding="utf-8", newline="\n")
+        (ROOT / "site" / f'{EX[code]["pre"]}{_d}.html').write_text(finalize(exercises_page(code, _d), f'{EX[code]["pre"]}{_d}.html'), encoding="utf-8", newline="\n")
 print("built")

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <title>AhaOrbis (ciornă)</title>
+<meta name="theme-color" content="#2036d8">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
@@ -12,10 +13,10 @@
 </head>
 <body>
 <a class="skip" href="#main">Sari la conținut / Skip to content</a>
-<header>
-  <h1>AhaOrbis</h1>
+<header class="top"><div class="in">
+  <h1><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M29 6 L31 12 L37 14 L31 16 L29 22 L27 16 L21 14 L27 12Z" fill="#f2a900"/></svg>AhaOrbis</a></h1>
+  <div class="bar"><button id="lang" type="button" aria-label="Limba / Language">RO / EN</button> <button id="theme" type="button"></button></div></div>
   <p class="badge" id="draft-note">Ciornă · Draft: neverificat, ne-testat pe dispozitive / unreviewed, not device-tested</p>
-  <div class="bar"><button id="lang" type="button" aria-label="Limba / Language">RO / EN</button> <button id="theme" type="button"></button></div>
 </header>
 <main id="main" tabindex="-1" aria-live="polite"></main>
 <footer><span id="foot"></span></footer>

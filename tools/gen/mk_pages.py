@@ -28,12 +28,16 @@ def main():
         html = src.read_text(encoding="utf-8")
         html = re.sub(r'href="\.\./([^"]*)"', lambda m: f'href="{base}{m.group(1)}"', html)
         (out / src.name).write_text(html, encoding="utf-8")
+    for png in (ROOT / "site").glob("og-*.png"):
+        (out / png.name).write_bytes(png.read_bytes())
     shutil.rmtree(out / "fonts", ignore_errors=True)
     shutil.copytree(ROOT / "site/fonts", out / "fonts")
     app = out / "app"   # the web app draft, served at <pages>/app/
     app.mkdir(exist_ok=True)
     for f in ["index.html", "app.js", "style.css", "sw.js", "manifest.webmanifest", "icon.svg", "icon.png", "engine.js", "theme.js"]:
         (app / f).write_bytes((ROOT / "apps/pwa" / f).read_bytes())
+    for d in ("vendor", "fonts"):
+        shutil.rmtree(app / d, ignore_errors=True); shutil.copytree(ROOT / "apps/pwa" / d, app / d)
     shutil.rmtree(app / "data", ignore_errors=True)
     shutil.copytree(ROOT / "apps/pwa/data", app / "data")
     print("pages ok:", ", ".join(p.name for p in sorted(out.glob("*.html"))))

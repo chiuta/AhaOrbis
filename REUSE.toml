@@ -16,7 +16,7 @@ SPDX-License-Identifier = "MPL-2.0"
 
 [[annotations]]
 path = [
-  "content/ro/**", "curriculum/*.yaml", "curriculum/ro/**", "spec/**", "site/**", "docs/*.html", "docs/CNAME", "docs/.nojekyll", "governance/*.yaml",
+  "content/ro/**", "curriculum/*.yaml", "curriculum/ro/**", "spec/**", "site/**", "docs/*.html", "docs/*.png", "docs/CNAME", "docs/.nojekyll", "governance/*.yaml",
   "README.md", "README.ro.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "SECURITY.md",
   "THIRD_PARTY.md", "TRADEMARKS.md", "LICENSE.md", "governance/README.md",
   "content/README.md", "curriculum/README.md", ".github/CODEOWNERS", ".github/ISSUE_TEMPLATE/**",
@@ -48,6 +48,12 @@ SPDX-License-Identifier = "MIT"
 
 [[annotations]]
 path = ["site/fonts/*.woff2", "docs/fonts/*.woff2", "site/fonts/LICENSE-*.txt", "docs/fonts/LICENSE-*.txt"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "The Bricolage Grotesque and Literata Project Authors"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = ["apps/pwa/fonts/*.woff2", "docs/app/fonts/*.woff2", "apps/pwa/fonts/LICENSE-*.txt", "docs/app/fonts/LICENSE-*.txt"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "The Bricolage Grotesque and Literata Project Authors"
 SPDX-License-Identifier = "OFL-1.1"

@@ -6,7 +6,7 @@ const E = createRequire(import.meta.url)("./engine.js"), dir = new URL("./data/"
 let steps = 0, bad = 0, rejected = 0, lessons = 0;
 const fail = (id, why) => { bad++; if (bad < 15) console.log("FAIL", id, why); };
 for (const f of readdirSync(dir)) {
-  if (f === "index.json") continue;
+  if (f === "index.json" || !f.endsWith(".json")) continue;
   for (const l of JSON.parse(readFileSync(new URL(f, dir), "utf8"))) {
     lessons++;
     for (const s of l.steps) {
@@ -25,5 +25,13 @@ for (const f of readdirSync(dir)) {
 const ex = {type: "expression", answer: {value: "2*n + 10", variables: ["n"]}};
 for (const [g, ok] of [["2n+10", true], ["10+2*n", true], ["2(n+5)", true], ["2n+12", false], ["n", false], ["", false]]) if (E.check(ex, g).ok !== ok) fail("expr", g);
 if (E.parseNum("3,5") !== 3.5 || E.parseNum("1/4") !== 0.25 || !isNaN(E.parseNum("abc"))) fail("parseNum", "");
+
+// Segments, math and review deck
+const seg = E.segments("a **b** $x^2$ c $$\\frac{1}{2}$$ d");
+if (seg.map(x => x.k).join("") !== "tbtmtMt") { console.log("FAIL segments", JSON.stringify(seg)); bad++; }
+if (E.segments("cost 5$ and 6").length !== 1) { console.log("FAIL lone dollar"); bad++; }
+let c = E.reviewNew(0); const c1 = E.reviewGrade(c, true, 0), c2 = E.reviewGrade(c1, true, 0), c3 = E.reviewGrade(c2, false, 0);
+if (c1.box !== 1 || c1.due !== 864e5 || c2.box !== 2 || c3.box !== 0 || c3.due !== 600e3) { console.log("FAIL leitner", c1, c2, c3); bad++; }
+if (E.reviewDue({a: {box: 1, due: 5}, b: {box: 1, due: 1}, c: {box: 1, due: 99}}, 10).join() !== "b,a") { console.log("FAIL due"); bad++; }
 console.log(`lessons ${lessons}, steps ${steps}, failures ${bad}`);
 process.exit(bad ? 1 : 0);

@@ -9,15 +9,25 @@ out = root / "apps/pwa/data"
 shutil.rmtree(out, ignore_errors=True); out.mkdir(parents=True)
 y = YAML(typ="safe")
 reg = y.load((root / "curriculum/disciplines.yaml").read_text(encoding="utf-8"))
-KEEP = ("id", "type", "prompt", "options", "answer", "hints", "on_correct", "on_wrong", "items", "categories", "left", "right", "difficulty")
+KEEP = ("id", "type", "prompt", "options", "answer", "hints", "on_correct", "on_wrong", "items", "categories", "left", "right", "difficulty", "review_card")
+def step(s, f, lid):
+    o = {k: s[k] for k in KEEP if k in s}
+    ms = []
+    for m in s.get("media") or []:
+        src = (f.parent / m["src"]).resolve(); dst = out / "assets" / lid / src.name
+        dst.parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(src, dst)
+        ms.append({k: m[k] for k in ("id", "kind", "alt", "transcript") if k in m} | {"src": f"data/assets/{lid}/{src.name}"})
+    if ms: o["media"] = ms
+    return o
 by = {}
 for f in sorted((root / "content").glob("*/*/*/*.yaml")):
     if "schema" in f.parts: continue
     d = y.load(f.read_text(encoding="utf-8"))
     by.setdefault(f.parts[-3], []).append({
         "id": d["id"], "title": d["title"], "lang": d.get("lang", "ro"), "grade": str(d.get("grade", f.parts[-2])), "min": d.get("estimated_minutes"),
-        "steps": [{k: s[k] for k in KEEP if k in s} for s in d["steps"]]})
-index = {"disciplines": [{"code": x["code"], "ro": x["ro"], "en": x["en"]} for x in reg["disciplines"] if x["code"] in by], "lessons": []}
+        "steps": [step(s, f, d["id"]) for s in d["steps"]]})
+assets = sorted(p.relative_to(out).as_posix() for p in (out / "assets").rglob("*") if p.is_file()) if (out / "assets").exists() else []
+index = {"assets": ["data/" + a for a in assets], "disciplines": [{"code": x["code"], "ro": x["ro"], "en": x["en"]} for x in reg["disciplines"] if x["code"] in by], "lessons": []}
 for code, ls in by.items():
     for l in ls: index["lessons"].append({"id": l["id"], "t": l["title"], "d": code, "g": l["grade"], "l": l["lang"], "n": len(l["steps"])})
     (out / f"{code}.json").write_text(json.dumps(ls, ensure_ascii=False, separators=(",", ":"), default=str), encoding="utf-8")

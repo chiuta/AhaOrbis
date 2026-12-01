@@ -117,6 +117,26 @@
     const a = ids.slice(); for (let i = a.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822519) >>> 0; const j = h % (i + 1); [a[i], a[j]] = [a[j], a[i]]; }
     return a;
   }
-  root.AhaEngine = {tex, parseNum, numEq, exprEq, check, solve, shuffled};
+  // Split text into plain / bold / inline-math / display-math segments (no HTML is ever produced).
+  function segments(text) {
+    const out = [], re = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$|\*\*([^*]+?)\*\*/g; let i = 0, m; text = String(text == null ? "" : text);
+    while ((m = re.exec(text))) {
+      if (m.index > i) out.push({k: "t", v: text.slice(i, m.index)});
+      out.push(m[1] != null ? {k: "M", v: m[1].trim()} : m[2] != null ? {k: "m", v: m[2].trim()} : {k: "b", v: m[3]});
+      i = re.lastIndex;
+    }
+    if (i < text.length) out.push({k: "t", v: text.slice(i)});
+    return out;
+  }
+  // Review deck (Leitner boxes). A card is {box, due}; intervals in days per box.
+  const DAY = 864e5, GAP = [0, 1, 3, 7, 21, 60];
+  const reviewNew = now => ({box: 0, due: now});
+  function reviewGrade(card, ok, now) {
+    if (!ok) return {box: 0, due: now + 10 * 60e3};
+    const box = Math.min((card ? card.box : 0) + 1, GAP.length - 1);
+    return {box, due: now + GAP[box] * DAY};
+  }
+  const reviewDue = (cards, now) => Object.keys(cards).filter(k => cards[k].due <= now).sort((a, b) => cards[a].due - cards[b].due);
+  root.AhaEngine = {tex, parseNum, numEq, exprEq, check, solve, shuffled, segments, reviewNew, reviewGrade, reviewDue};
   if (typeof module !== "undefined") module.exports = root.AhaEngine;
 })(typeof self !== "undefined" ? self : globalThis);
