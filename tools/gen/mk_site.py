@@ -212,6 +212,16 @@ LP = {
 }
 GRADES = ["cp","i","ii","iii","iv","v","vi","vii","viii","ix","x","xi","xii"]
 
+def grade_label(code, g):
+    g = g.lower()
+    if g == "cp": return "Clasa pregătitoare" if code == "ro" else "Preparatory grade"
+    if g not in GRADES: return g.upper()
+    n = GRADES.index(g)  # cp is 0, so i -> 1
+    rom = g.upper()
+    if code == "ro": return "Clasa I" if n == 1 else f"Clasa a {rom}-a"
+    suf = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return f"{n}{suf} Grade"
+
 _ALL = None
 def all_lessons():
     global _ALL
@@ -292,7 +302,7 @@ def exercises_page(code, disc):
     rows.sort(key=lambda r: (GRADES.index(r[0].lower()) if r[0].lower() in GRADES else 99, r[2].get("id", "")))
     out = ""; cur = None
     for g, path, d in rows:
-        if g != cur: out += f"<h2>{e(g.upper())}</h2>"; cur = g
+        if g != cur: out += f"<h2>{e(grade_label(code, g))}</h2>"; cur = g
         steps = "".join(step_html(st, x) for st in d.get("steps", []))
         out += f'<details class="lsn" id="{e(d["id"])}"><summary>{e(d["title"])} <small>{e(d["id"])} · {len(d.get("steps", []))} {x["steps"]}</small></summary><p class="sm"><a href="{L(path)}">{e(x["yaml"])}</a></p><ol class="exl" lang="{e(d.get("lang", "ro"))}">{steps}</ol></details>'
     title = f'AhaOrbis · {names.get(disc, disc)} · {x["h"]}'
@@ -310,7 +320,7 @@ def exercises_page(code, disc):
 <main id="main"><section class="plain"><div class="wrap"><p><a href="{cfg_back}">&larr; {e(x['back'])}</a></p><h1>{e(names.get(disc, disc))} · {e(x['h'])} <small>({len(rows)})</small></h1><p class="sub">{e(x['note'])}</p>{out}</div></section></main>
 <script>
 {FX}
-(function(){{function go(){{var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){{d.open=true;d.scrollIntoView()}}}}window.addEventListener('hashchange',go);go()}})();
+(function(){{function go(){{var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){{d.open=true;var z=function(){{var b=document.querySelector('header.top'),o=b?b.getBoundingClientRect().height:0;window.scrollTo({{top:d.getBoundingClientRect().top+window.pageYOffset-o-8,behavior:'instant'}})}};z();setTimeout(z,120);setTimeout(z,500)}}}}window.addEventListener('hashchange',go);go()}})();
 </script>
 </body></html>
 """
@@ -331,7 +341,7 @@ def lessons_page(code):
         n = sum(len(v) for v in by[disc].values()); inner = ""
         for g in sorted(by[disc], key=gk):
             li = "".join(f'<li lang="{e(lg)}" data-s="{e((tt + " " + i + " " + g).lower())}"><a href="{EX[code]["pre"]}{e(disc)}.html#{e(i)}">{e(tt)}</a> <small>{e(i)} · <a href="{L(path)}">YAML</a></small></li>' for tt, i, lg, path in sorted(by[disc][g], key=lambda x: x[1]))
-            inner += f'<h4>{e(g.upper())}</h4><ul class="ll">{li}</ul>'
+            inner += f'<h4>{e(grade_label(code, g))}</h4><ul class="ll">{li}</ul>'
         blocks += f'<details class="disc" id="d-{e(disc)}"><summary>{e(names.get(disc, disc))} <small>· {n} {e(lp["lessons"])}</small></summary>{inner}</details>'
     total = sum(len(v) for g in by.values() for v in g.values())
     cfg = json.dumps({"count": lp["count"], "none": lp["none"]}, ensure_ascii=False).replace("</", "<\\/")
@@ -356,7 +366,7 @@ function run(){{var v=q.value.trim().toLowerCase(),c=0;L.forEach(function(li){{v
 D.forEach(function(d){{var any=d.querySelector('li:not([hidden])');d.hidden=!any;if(v)d.open=!!any;}});
 [].slice.call(document.querySelectorAll('h4')).forEach(function(h){{h.hidden=!h.nextElementSibling.querySelector('li:not([hidden])')}});
 n.textContent=C.count.replace('{{n}}',c);no.hidden=c>0}}
-q.addEventListener('input',run);run();function go(){{var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){{d.open=true;d.scrollIntoView()}}}}window.addEventListener('hashchange',go);go();}})();
+q.addEventListener('input',run);run();function go(){{var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){{d.open=true;var z=function(){{var b=document.querySelector('header.top'),o=b?b.getBoundingClientRect().height:0;window.scrollTo({{top:d.getBoundingClientRect().top+window.pageYOffset-o-8,behavior:'instant'}})}};z();setTimeout(z,120);setTimeout(z,500)}}}}window.addEventListener('hashchange',go);go();}})();
 </script>
 </body></html>
 """
