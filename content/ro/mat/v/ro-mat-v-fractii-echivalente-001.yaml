@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: ahaorbis/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-v-fractii-echivalente-001
+title: Fracții echivalente, amplificare și simplificare
+concepts:
+- mat.d3-2
+misconceptions:
+- id: adun-la-numarator-numitor
+  description: Elevul adaugă același număr la numărător și la numitor ca să obțină o fracție echivalentă.
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.1.2
+  difficulty: 1
+  prompt: Care dintre fracții este egală cu $\frac{1}{2}$?
+  options:
+  - id: a
+    text: $\frac{2}{4}$
+  - id: b
+    text: $\frac{2}{3}$
+    feedback: 'Două treimi sunt mai mult de jumătate: $\frac{1}{2}=\frac{3}{6}$, iar $\frac{2}{3}=\frac{4}{6}$.'
+  - id: c
+    text: $\frac{1}{4}$
+    feedback: O pătrime este jumătate din jumătate, deci mai puțin decât $\frac{1}{2}$.
+  answer:
+    correct:
+    - a
+  on_correct: $\frac{2}{4}=\frac{1\cdot 2}{2\cdot 2}=\frac{1}{2}$.
+- id: s2
+  type: explain
+  phase: discover
+  puzzle:
+    kind: fractions
+  serves:
+  - V.CS.1.2
+  prompt: 'Colorează $2$ din $4$ părți în banda A și apoi $1$ din $2$ părți în banda B. Ce observi la comparație?'
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.2.2
+  difficulty: 2
+  prompt: 'Amplifică fracția $\frac{3}{4}$ astfel încât numitorul să fie $12$. Care este noul numărător?'
+  answer:
+    value: 9
+  verify:
+    sympy: 3*(12/4)
+  hints:
+  - De câte ori încape $4$ în $12$?
+  - Înmulțești și numărătorul cu același număr.
+  on_correct: $\frac{3}{4}=\frac{3\cdot 3}{4\cdot 3}=\frac{9}{12}$.
+  on_wrong:
+  - match: 6
+    feedback: Ai adunat $3$ la numitor ($4+3$ nu dă $12$) și ai adunat la numărător. Se înmulțește cu același număr sus și jos.
+    misconception: adun-la-numarator-numitor
+- id: s4
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.1.2
+  prompt: Două fracții sunt **echivalente** dacă au aceeași valoare. Înmulțind sau împărțind numărătorul și numitorul cu același număr nenul obții o fracție echivalentă. Înmulțirea se numește **amplificare**, iar împărțirea **simplificare**.
+- id: s5
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.2.2
+  difficulty: 2
+  prompt: Simplifică $\frac{18}{24}$ până la fracția ireductibilă. Care este numitorul ei?
+  answer:
+    value: 4
+  verify:
+    sympy: 24/gcd(18,24)
+  hints:
+  - Găsește c.m.m.d.c. al lui $18$ și $24$.
+  on_correct: 'c.m.m.d.c.(18, 24) = 6, deci $\frac{18}{24}=\frac{3}{4}$.'
+  on_wrong:
+  - match: 12
+    feedback: Ai simplificat doar cu $2$; mai poți simplifica, $\frac{9}{12}=\frac{3}{4}$.
+- id: s6
+  type: choice
+  phase: transfer
+  serves:
+  - V.CS.1.2
+  difficulty: 3
+  prompt: 'Maria spune că $\frac{2}{3}=\frac{4}{5}$, pentru că a adăugat $2$ sus și jos. Este corect?'
+  options:
+  - id: a
+    text: Da, aceeași operație sus și jos păstrează valoarea.
+    feedback: Doar înmulțirea sau împărțirea cu același număr păstrează valoarea, nu adunarea.
+    misconception: adun-la-numarator-numitor
+  - id: b
+    text: Nu, $\frac{2}{3}<\frac{4}{5}$ ($\frac{10}{15}<\frac{12}{15}$).
+  - id: c
+    text: Nu, $\frac{2}{3}>\frac{4}{5}$.
+    feedback: Aduse la numitor $15$, $\frac{10}{15}$ este mai mic decât $\frac{12}{15}$.
+  answer:
+    correct:
+    - b
+  on_correct: Adunarea schimbă valoarea. Comparând la numitor comun $15$, vezi că fracțiile sunt diferite.
+serves:
+- V.CS.1.2
+- V.CS.2.2
