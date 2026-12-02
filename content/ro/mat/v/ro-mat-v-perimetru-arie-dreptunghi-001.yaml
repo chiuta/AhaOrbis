@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 AhaOrbis contributors
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# DRAFT, AI-assisted, not reviewed by a teacher.
+schema: ahaorbis/lesson@0.2
+lang: ro
+programme: ro-mat-gimnaziu-v
+grade: V
+status: draft
+estimated_minutes: 8
+authors:
+- name: Schiță generată cu AI (neverificată)
+  role: autor
+reviewers: []
+ai_assisted: true
+license: CC-BY-SA-4.0
+id: ro-mat-v-perimetru-arie-dreptunghi-001
+title: Perimetrul și aria dreptunghiului
+concepts:
+- mat.d7-2
+misconceptions:
+- id: perimetru-arie-confuzie
+  description: Elevul confundă perimetrul (lungimea conturului) cu aria (suprafața acoperită).
+steps:
+- id: s1
+  type: choice
+  phase: hook
+  serves:
+  - V.CS.3.3
+  difficulty: 1
+  prompt: Un gard înconjoară o grădină dreptunghiulară. Ce măsori ca să afli cât gard ai nevoie?
+  options:
+  - id: a
+    text: Lungimea conturului (perimetrul)
+  - id: b
+    text: Suprafața grădinii (aria)
+    feedback: Aria arată cât pământ acoperă grădina, nu cât gard o înconjoară.
+    misconception: perimetru-arie-confuzie
+  - id: c
+    text: Doar o latură
+    feedback: Gardul merge pe toate cele patru laturi.
+  answer:
+    correct:
+    - a
+  on_correct: Gardul urmează conturul, deci ai nevoie de perimetru.
+- id: s2
+  type: explain
+  phase: discover
+  puzzle:
+    kind: geoboard
+  serves:
+  - V.CS.3.3
+  prompt: 'Formează un dreptunghi pe geoplan, de exemplu de $4$ pe $3$ pătrățele. Citește aria și perimetrul. Apoi încearcă alt dreptunghi și observă ce se schimbă.'
+- id: s3
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.3.3
+  difficulty: 2
+  prompt: Un dreptunghi are lungimea $8$ cm și lățimea $5$ cm. Care este aria lui, în $\text{cm}^2$?
+  answer:
+    value: 40
+  verify:
+    sympy: 8*5
+  hints:
+  - Aria este numărul de pătrățele de $1\ \text{cm}^2$ care acoperă dreptunghiul.
+  on_correct: $A = L \cdot l = 8 \cdot 5 = 40\ \text{cm}^2$.
+  on_wrong:
+  - match: 26
+    feedback: 26 este perimetrul, $2(8+5)$. Aria se obține înmulțind lungimea cu lățimea.
+    misconception: perimetru-arie-confuzie
+- id: s4
+  type: numeric
+  phase: discover
+  serves:
+  - V.CS.3.3
+  difficulty: 2
+  prompt: Pentru același dreptunghi, cu lungimea $8$ cm și lățimea $5$ cm, care este perimetrul, în cm?
+  answer:
+    value: 26
+  verify:
+    sympy: 2*(8+5)
+  hints:
+  - Adună toate cele patru laturi.
+  on_correct: $P = 2(L + l) = 2 \cdot 13 = 26$ cm.
+  on_wrong:
+  - match: 40
+    feedback: 40 este aria. Perimetrul este suma celor patru laturi.
+    misconception: perimetru-arie-confuzie
+- id: s5
+  type: explain
+  phase: formalize
+  serves:
+  - V.CS.3.3
+  prompt: 'Pentru un dreptunghi cu lungimea $L$ și lățimea $l$: **perimetrul** este $P = 2(L + l)$ și se măsoară în unități de lungime, iar **aria** este $A = L \cdot l$ și se măsoară în unități pătrate.'
+- id: s6
+  type: numeric
+  phase: transfer
+  serves:
+  - V.CS.3.3
+  difficulty: 3
+  prompt: Un dreptunghi are perimetrul $24$ cm și lungimea $7$ cm. Care este aria lui, în $\text{cm}^2$?
+  answer:
+    value: 35
+  verify:
+    sympy: 7*(24/2-7)
+  hints:
+  - Jumătate din perimetru este $L + l$.
+  on_correct: 'Lățimea: $24 : 2 - 7 = 5$ cm, deci $A = 7 \cdot 5 = 35\ \text{cm}^2$.'
+serves:
+- V.CS.3.3
