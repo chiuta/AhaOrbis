@@ -348,7 +348,7 @@ async function scormExport(l) {
 var L=${data},E=window.AhaEngine,api=null,w=window;for(var k=0;k<8&&!api&&w;k++){if(w.API)api=w.API;w=w.parent===w?null:w.parent}
 function S(a,b){try{if(api)api.LMSSetValue(a,b)}catch(e){}}try{if(api)api.LMSInitialize("")}catch(e){}
 var i=0,sc=0,gr=0,m=document.getElementById("m");document.getElementById("h").textContent=L.title;
-function esc(s){var d=document.createElement("div");d.textContent=String(s==null?"":s);return d.innerHTML}
+function esc(s){var d=document.createElement("div");d.textContent=String(s==null?"":s);return d.innerHTML.replace(/"/g,"&quot;").replace(/'/g,"&#39;")}
 function step(){var s=L.steps[i];if(!s){var p=gr?Math.round(sc/gr*100):100;S("cmi.core.score.min","0");S("cmi.core.score.max","100");S("cmi.core.score.raw",String(p));S("cmi.core.lesson_status",p>=60?"passed":"failed");try{if(api){api.LMSCommit("");api.LMSFinish("")}}catch(e){}m.innerHTML="<h2>"+sc+"/"+gr+"</h2>";return}
 var h="<p>"+esc(s.prompt)+"</p>";if(s.type==="explain"){m.innerHTML=h+"<button id=n>OK</button>";n.onclick=function(){i++;step()};return}
 var tried=false;if(s.type==="choice"){h+=(s.options||[]).map(function(o){return "<button data-id='"+esc(o.id)+"'>"+esc(o.text)+"</button>"}).join("");m.innerHTML=h+"<p id=f></p>";var picked=null;[].forEach.call(m.querySelectorAll("button[data-id]"),function(b){b.onclick=function(){done(E.check(s,[b.dataset.id]))}})}
